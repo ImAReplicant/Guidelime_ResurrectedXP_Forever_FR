@@ -2,7 +2,9 @@
 """Met a jour les guides anglais d'origine (upstream/) depuis CurseForge.
 
 Modes :
-    --check           compare la version locale a la derniere publiee (0 = a jour, 2 = a jour dispo)
+    --check           compare la version locale a la derniere publiee (0 = a jour, 2 = mise a jour dispo) ;
+                      telecharge l'archive quand le nom du fichier ne porte pas de numero, pour lire
+                      son ## Version
     --apply           telecharge la derniere version et remplace upstream/<addon>/
     --from-zip ZIP    meme chose depuis une archive locale (ni reseau ni cle)
     --selftest        verifie le parsing d'une reponse factice, sans reseau
@@ -52,11 +54,19 @@ def fetch_json(url):
         raise SystemExit("cfwidget injoignable (%s) : %s" % (exc, url))
 
 
-def local_version(path=TOC):
-    for line in open(path, encoding="utf-8"):
+def toc_version(text):
+    """Version declaree dans un .toc, ou "" si la ligne manque."""
+    for line in text.splitlines():
         if line.startswith("## Version:"):
             return line.split(":", 1)[1].strip()
-    raise SystemExit("## Version introuvable dans %s" % path)
+    return ""
+
+
+def local_version(path=TOC):
+    version = toc_version(open(path, encoding="utf-8").read())
+    if not version:
+        raise SystemExit("## Version introuvable dans %s" % path)
+    return version
 
 
 def parse_version(text):
@@ -83,6 +93,60 @@ def file_version(f):
         if m:
             return m.group(1)
     return ""
+
+
+def up_to_date(remote, local):
+    """Une version illisible ne vaut jamais « a jour » : l'auteur publie souvent des archives
+    sans numero dans le nom, et parse_version("") vaut () donc <= a tout."""
+    return bool(parse_version(remote)) and parse_version(remote) <= parse_version(local)
+
+
+def open_addon_zip(path):
+    """Zip de l'addon, deja verifie (zip valide et .toc present)."""
+    try:
+        zf = zipfile.ZipFile(path)
+    except zipfile.BadZipFile:
+        raise SystemExit("ce n'est pas une archive zip : %s" % path)
+    if EN_ADDON + "/" + EN_ADDON + ".toc" not in zf.namelist():
+        zf.close()
+        raise SystemExit("archive inattendue : %s/%s.toc absent de %s" % (EN_ADDON, EN_ADDON, path))
+    return zf
+
+
+def zip_version(path):
+    """Version lue dans le .toc de l'archive, sans extraire (fichier publie sans numero)."""
+    with open_addon_zip(path) as zf:
+        text = zf.read(EN_ADDON + "/" + EN_ADDON + ".toc").decode("utf-8", "replace")
+    version = toc_version(text)
+    if not version:
+        raise SystemExit("## Version introuvable dans %s/%s.toc" % (EN_ADDON, EN_ADDON))
+    return version
+
+
+def save(f, data, tmp):
+    """Ecrit l'archive dans un dossier temporaire dont l'appelant garde la propriete."""
+    path = os.path.join(tmp, f["name"])
+    with open(path, "wb") as fh:
+        fh.write(data)
+    return path
+
+
+def remote_version(f, key=None, fetch=None):
+    """(version publiee, dossier temporaire de l'archive ou None). Sans numero dans le nom, on
+    telecharge l'archive pour lire son .toc ; avec un numero, aucun acces reseau."""
+    version = file_version(f)
+    if version:
+        return version, None
+    print("version inconnue dans le nom du fichier (%s), lecture du .toc de l'archive"
+          % f["name"], file=sys.stderr)
+    tmp = tempfile.mkdtemp(prefix="cf-")
+    try:
+        version = zip_version(save(f, (fetch or download)(f, key), tmp))
+    except BaseException:
+        shutil.rmtree(tmp, ignore_errors=True)
+        raise
+    print("version lue dans l'archive : %s" % version, file=sys.stderr)
+    return version, tmp
 
 
 def cdn_urls(f):
@@ -114,14 +178,7 @@ def install_zip(path):
     """Remplace upstream/<addon>/ par le contenu du zip (le seul dossier qui bouge)."""
     if not os.path.exists(path):
         raise SystemExit("archive introuvable : %s" % path)
-    try:
-        zf = zipfile.ZipFile(path)
-    except zipfile.BadZipFile:
-        raise SystemExit("ce n'est pas une archive zip : %s" % path)
-    with zf:
-        names = zf.namelist()
-        if not any(n == EN_ADDON + "/" + EN_ADDON + ".toc" for n in names):
-            raise SystemExit("archive inattendue : %s/%s.toc absent de %s" % (EN_ADDON, EN_ADDON, path))
+    with open_addon_zip(path) as zf:
         tmp = tempfile.mkdtemp(prefix="upstream-")
         zf.extractall(tmp)
     src = os.path.join(tmp, EN_ADDON)
@@ -155,6 +212,38 @@ def selftest():
     assert parse_version("1.8.0") > parse_version("1.7.6")
     assert parse_version("1.7.7-fr.2") == (1, 7, 7)
 
+    assert up_to_date("1.8.0", "1.8.0")
+    assert not up_to_date("1.9.0", "1.8.0")
+    assert not up_to_date("", "1.8.0"), "une version illisible ne doit jamais etre « a jour »"
+
+    nameless = {"id": 9800000, "name": EN_ADDON + ".zip", "display": EN_ADDON + ".zip",
+                "type": "release", "version": "1.60.1", "uploaded_at": "2026-12-01T10:00:00Z"}
+    assert file_version(nameless) == ""
+    tmp = tempfile.mkdtemp(prefix="selftest-")
+    try:
+        path = os.path.join(tmp, EN_ADDON + ".zip")
+        with zipfile.ZipFile(path, "w") as zf:
+            zf.writestr(EN_ADDON + "/" + EN_ADDON + ".toc",
+                        "## Interface: 16001\n## Version: 1.9.0\n")
+        assert zip_version(path) == "1.9.0"
+
+        def fake_fetch(f, key):
+            return open(path, "rb").read()
+
+        remote, got = remote_version(nameless, fetch=fake_fetch)
+        assert remote == "1.9.0", remote
+        assert not up_to_date(remote, "1.8.0")
+        assert zip_version(os.path.join(got, nameless["name"])) == "1.9.0"
+        shutil.rmtree(got, ignore_errors=True)
+
+        def no_fetch(f, key):
+            raise AssertionError("le nom porte une version : aucun telechargement attendu")
+
+        versioned = dict(nameless, name=EN_ADDON + "-1.8.0.zip", display=EN_ADDON + " 1.8.0.zip")
+        assert remote_version(versioned, fetch=no_fetch) == ("1.8.0", None)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
     with tempfile.NamedTemporaryFile("w", suffix=".toc", delete=False, encoding="utf-8") as tmp:
         tmp.write("## Interface: 16001\n## Version: 1.8.0\n")
     try:
@@ -175,19 +264,23 @@ def main():
         return 0
     key = os.environ.get("CF_API_KEY")
     latest = latest_release(fetch_json(CFWIDGET % SLUG))
-    remote, local = file_version(latest), local_version()
-    if parse_version(remote) <= parse_version(local):
-        print("a jour : %s (derniere publiee : %s)" % (local, remote))
+    remote, tmpdir = remote_version(latest, key)
+    try:
+        local = local_version()
+        if up_to_date(remote, local):
+            print("a jour : %s (derniere publiee : %s)" % (local, remote))
+            return 0
+        print("mise a jour disponible : %s -> %s (%s)" % (local, remote, latest["name"]))
+        if "--apply" not in args:
+            return 2
+        if tmpdir is None:
+            tmpdir = tempfile.mkdtemp(prefix="cf-")
+            save(latest, download(latest, key), tmpdir)
+        install_zip(os.path.join(tmpdir, latest["name"]))
         return 0
-    print("mise a jour disponible : %s -> %s (%s)" % (local, remote, latest["name"]))
-    if "--apply" not in args:
-        return 2
-    tmp = tempfile.mkdtemp(prefix="cf-")
-    path = os.path.join(tmp, latest["name"])
-    open(path, "wb").write(download(latest, key))
-    install_zip(path)
-    shutil.rmtree(tmp, ignore_errors=True)
-    return 0
+    finally:
+        if tmpdir:
+            shutil.rmtree(tmpdir, ignore_errors=True)
 
 
 if __name__ == "__main__":

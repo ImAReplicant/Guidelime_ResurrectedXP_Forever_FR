@@ -60,7 +60,7 @@ et sont recopiés dans `upstream/` par `tools/update_upstream.py` :
 
 | Commande | Effet |
 |---|---|
-| `--check` | compare la version de `upstream/…/*.toc` à la dernière publiée ; code 0 = à jour, **2 = mise à jour disponible**, 1 = erreur |
+| `--check` | compare la version de `upstream/…/*.toc` à la dernière publiée ; code 0 = à jour, **2 = mise à jour disponible**, 1 = erreur. Quand le nom du fichier publié ne porte pas de numéro (`Guidelime_…_Alliance.zip`), l'archive est téléchargée pour lire le `## Version` de son `.toc` : `--check` peut donc être lent et dépendre du CDN |
 | `--apply` | télécharge et remplace `upstream/Guidelime_ResurrectedXP_Forever_Alliance/` (rien d'autre ne bouge) |
 | `--from-zip <archive>` | même chose depuis un zip téléchargé à la main — utile si le service tiers tombe |
 | `--selftest` | vérifie le parsing d'une réponse factice, hors ligne |
@@ -72,7 +72,9 @@ CDN `mediafilez.forgecdn.net`. L'API officielle `api.curseforge.com/v1` demander
 
 `CF_API_KEY` reste **optionnelle** : si elle est fournie, elle sert de repli sur `edge.forgecdn.net`, qui
 exige un `x-api-key` depuis juillet 2026. Si cfwidget est injoignable, `--check` échoue avec un message
-explicite ; on passe alors par un téléchargement manuel + `--from-zip`.
+explicite ; on passe alors par un téléchargement manuel + `--from-zip`. Une version illisible ne vaut
+**jamais** « à jour » : sans numéro dans le nom et sans `## Version` lisible dans l'archive, `--check`
+sort en code 1.
 
 Enchaînement après une mise à jour (ou laisser la CI le faire) :
 
