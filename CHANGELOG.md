@@ -4,6 +4,9 @@ Toutes les versions notables de la traduction française de *Guidelime — Resur
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versionnement : `<version amont>-fr.<n>`,
 où la version amont est celle de l'addon anglais (`## Version` de son `.toc`).
 
+La section d'une version est lue par les joueurs : les détails d'outillage (`glossaire/`, `tools/`, `CI`,
+`RAPPORT-`) vont dans le corps du commit, pas ici.
+
 ## [1.8.0-fr.1] — 2026-11-24
 
 Mise à jour vers les guides anglais **1.8.0** (73 fichiers amont modifiés).

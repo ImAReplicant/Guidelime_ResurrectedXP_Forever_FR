@@ -24,6 +24,8 @@ from addon import ADDON, OUT, TOC as ADDON_TOC  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ZIP = os.path.join(ROOT, "dist", ADDON + ".zip")
 TOC = os.path.join(OUT, ADDON_TOC)
+CHANGELOG = os.path.join(ROOT, "CHANGELOG.md")
+INTERNES = ("glossaire/", "tools/", "CI ", "RAPPORT-")
 CURSE_URL = "https://wow.curseforge.com/api/projects/%s/upload-file"
 WAGO_URL = "https://addons.wago.io/api/projects/%s/version"
 WAGO_URL = "https://addons.wago.io/api/projects/%s/version"
@@ -103,13 +105,26 @@ def version():
     raise SystemExit("## Version introuvable dans %s" % TOC)
 
 
-def changelog():
-    """Section de CHANGELOG.md pour la version courante, sinon les 30 premieres lignes utiles."""
-    text = open(os.path.join(ROOT, "CHANGELOG.md"), encoding="utf-8").read()
-    m = re.search(r"^## \[?%s\]?.*?$(.*?)(?=^## |\Z)" % re.escape(version()), text, re.M | re.S)
-    if m:
-        return m.group(1).strip()
-    return "\n".join(text.split("\n")[6:36]).strip()
+def internes(notes):
+    """Marqueurs d'outillage presents dans les notes : elles sont lues par les joueurs."""
+    return [x for x in INTERNES if x in notes]
+
+
+def avertir_internes(notes):
+    marques = internes(notes)
+    if marques:
+        print("ATTENTION : la section %s cite de l'outillage (%s) ; elle est lue par les joueurs,"
+              " ces details vont dans le corps du commit" % (version(), ", ".join(marques)), file=sys.stderr)
+
+
+def changelog(text=None):
+    """Section de CHANGELOG.md de la version courante ; absente = erreur, jamais de repli."""
+    ver = version()
+    text = open(CHANGELOG, encoding="utf-8").read() if text is None else text
+    m = re.search(r"^## \[?%s\]?(?=[\s—]|$).*?$(.*?)(?=^## |\Z)" % re.escape(ver), text, re.M | re.S)
+    if not m:
+        raise SystemExit("section %s absente de CHANGELOG.md" % ver)
+    return m.group(1).strip()
 
 
 def multipart(fields, path):
@@ -136,7 +151,9 @@ def notes_file():
     if "--notes" not in sys.argv:
         return None
     path = sys.argv[sys.argv.index("--notes") + 1]
-    open(path, "w", encoding="utf-8").write(changelog() + "\n")
+    notes = changelog()
+    avertir_internes(notes)
+    open(path, "w", encoding="utf-8").write(notes + "\n")
     print("notes de version ecrites dans %s" % path)
     return 0
 
@@ -168,8 +185,23 @@ def selftest():
     ver = version()
     assert ver.count("-fr.") == 1, ver
     notes = changelog()
-    assert notes.startswith("Mise a jour vers les guides anglais") or notes.startswith("Mise à jour"), notes[:40]
+    assert notes, "section vide"
     assert not [ln for ln in notes.split("\n") if ln.startswith("## ")], "les notes ne doivent contenir qu'une version"
+
+    try:
+        changelog(text="## [0.0.0-fr.1] — 2000-01-01\n\n- rien\n")
+    except SystemExit:
+        pass
+    else:
+        raise AssertionError("section absente : SystemExit attendu")
+    try:
+        changelog(text="## [%s0] — 2000-01-01\n\n- rien\n" % ver)
+    except SystemExit:
+        pass
+    else:
+        raise AssertionError("section %s0 : SystemExit attendu (pas de prefixe commun)" % ver)
+    assert internes("- `glossaire/` regenere"), "marqueur d'outillage non detecte"
+    assert not internes("- Les instructions du guide sont a l'infinitif"), "faux positif d'outillage"
 
     os.environ.pop("CF_RELEASE_TYPE", None)
     os.environ.pop("WAGO_STABILITY", None)
@@ -216,6 +248,7 @@ def main():
     if not os.path.exists(ZIP):
         raise SystemExit("archive absente : lancer python3 tools/package.py")
     ver, notes = version(), changelog()
+    avertir_internes(notes)
     # version de jeu CurseForge : 17053 = Forever 1.60.1. Sans elle, le fichier s'affiche
     # « no game version » et n'est pas propose par l'application.
     game_version = int(os.environ.get("CF_GAME_VERSION_ID", "17053"))

@@ -108,12 +108,16 @@ modifiés et les restes à traduire ; si l'amont n'a pas bougé, il ne produit r
 - Pas de commentaire dans le code Python/Lua produit ; les commentaires existants expliquent un « pourquoi ».
 - `glossaire/trad/` est fusionné par ordre alphabétique (le dernier fichier gagne) : `merge_trad()`
   affiche un avertissement à chaque clé écrasée, à garder à zéro.
+- La section de `CHANGELOG.md` d'une version est **lue par les joueurs** : les détails d'outillage
+  (`glossaire/`, `tools/`, `CI`, `RAPPORT-`) vont dans le corps du commit, pas dans le journal.
+  `release.py` échoue si la section de la version courante manque et avertit si elle cite de l'outillage.
 
 ## Version et publication
 
 1. Bumper `## Version` dans `upstream/Guidelime_ResurrectedXP_Forever_Alliance/Guidelime_ResurrectedXP_Forever_Alliance.toc`
    (version amont) et `FR_SUFFIX` (`-fr.1` → `-fr.2`) dans `tools/build_fr.py` si seule la traduction change.
-2. Ajouter la section correspondante dans `CHANGELOG.md`.
+2. Ajouter la section correspondante dans `CHANGELOG.md` (contenu joueur uniquement, cf. « Règles dures ») :
+   sans elle, `release.py` échoue.
 3. `extract` → `build_fr` → `validate` → `package`, puis commit.
 4. Tag `v<version>` (ex. `v1.7.6-fr.2`) et push : la CI reconstruit, vérifie, publie la release GitHub
    et envoie l'archive sur CurseForge et Wago.
