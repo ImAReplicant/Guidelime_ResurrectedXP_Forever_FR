@@ -19,8 +19,8 @@ Guidelime.registerGuide([==[
 [A Dwarf,Paladin][OC][G 27.62,12.18,12 Ironforge]Se diriger vers *Tiza Forgeguerre* à l'étage
 [A Dwarf,Paladin][G 27.62,12.18 Ironforge]Parler à *Tiza Forgeguerre* à l'étage \\ Rendre [QT1778 Le Tome de divinité] \\ Accepter [QA1779 Le Tome de divinité]
 [A Dwarf,Paladin][G 23.54,8.3 Ironforge]Parler à *Muiredon Forgeguerre* à l'étage \\ Rendre [QT1779 Le Tome de divinité] \\ Accepter [QA1783 Le Tome de divinité]
-[A Paladin][OC][L 55.5,47.74 Ironforge]Depuis Forgefer, parlez à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
-[OC][L 34.83,49.28 Loch Modan]Si *Les boudins de Thelsamar* est prête, rendez-la à *Vidra Poêlâtre* dans *Stoutlager Inn*. Si la quête est inachevée, continuez et utiliser le rendu plus tard, après avoir réuni les composants.
+[A Paladin][OC][L 55.5,47.74 Ironforge]Depuis Forgefer, parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
+[OC][L 34.83,49.28 Loch Modan]Si *Les boudins de Thelsamar* est prête, la rendre à *Vidra Poêlâtre* dans *Stoutlager Inn*. Si la quête est inachevée, continuer et utiliser le rendu plus tard, après avoir réuni les composants.
 [G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ [V]Acheter *Petites bourses brunes* chez elle si nécessaire[TAR1682-]
 [A Warrior,Rogue][G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Pain fraîchement cuit* si nécessaire[TAR6734-]
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Pain fraîchement cuit* et *Lait glacé* chez elle si besoin[TAR6734-]
@@ -48,7 +48,7 @@ Guidelime.registerGuide([==[
 [OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine de Silver Stream
 [A Warrior,Paladin][G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs* dans la mine. Les fouiller pour *Equipement de mineur* \\ [QC307,1 Bas les pattes !]
 [A Rogue,Priest,Shaman,Mage,Warlock,Druid][G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs* dans la mine. Les fouiller pour *Equipement de mineur* \\ [QC307,1 Bas les pattes !]
-[A Warrior,Paladin][OR][G 42.87,9.88 Loch Modan]Parler à *Nillen Andemar* \\ Acheter *Masse lourde à pointes* OU *Maillet en bois de fer* chez lui (s'ils sont dispo) \\ Si vous n'avez pas les moyens, farmez l'argent sur les *Rats des tunnels* proches jusqu'à avoir assez \\ Faire vite, un autre joueur pourrait l'acheter avant vous \\ Si vous ne voulez pas faire ça ou préférez acheter une arme moins chère/meilleure à l'HV bientôt, ignorez cette étape \\ Récupérer [CI4778,1] \\ Récupérer [CI4777,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)[TAR222-]
+[A Warrior,Paladin][OR][G 42.87,9.88 Loch Modan]Parler à *Nillen Andemar* \\ Acheter *Masse lourde à pointes* OU *Maillet en bois de fer* chez lui (s'ils sont dispo) \\ Si vous n'avez pas les moyens, farmer l'argent sur les *Rats des tunnels* proches jusqu'à avoir assez \\ Faire vite, un autre joueur pourrait l'acheter avant vous \\ Si vous ne voulez pas faire ça ou préférez acheter une arme moins chère/meilleure à l'HV bientôt, ignorer cette étape \\ Récupérer [CI4778,1] \\ Récupérer [CI4777,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR222-]
 [A Warrior,Paladin][A IT4778][OC]Équiper *Masse lourde à pointes* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI4778-]
 [A Warrior,Paladin][A IT4777][OC]Équiper *Maillet en bois de fer* \\ (si c'est une amélioration) \\ (à partir du niveau 13)[UI4777-]
 [A Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][G 35.48,16.82,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
@@ -73,7 +73,7 @@ Guidelime.registerGuide([==[
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT416 Chasse au rat]
 [G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres*. Les fouiller pour leurs *Trogg Stone Teeth* \\ Attention : *Eclaireurs Brisepierres* lancent *Tir* (sort à distance : 14-20 dégâts) \\ Zone à respawn rapide. Vous ne devriez pas avoir besoin de bouger d'ici \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi] \\ [QC267,1 La menace trogg]
 [G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres* ici. \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi]
-[G 26.67,56.94 Loch Modan][XP13+9600 Farmer jusqu'à 9600+/11400 xp] \\ Si vous prévoyez de faire le donjon Hall of Thanes à Forgefer plus tard, ignorez cette étape
+[G 26.67,56.94 Loch Modan][XP13+9600 Farmer jusqu'à 9600+/11400 xp] \\ Si vous prévoyez de faire le donjon Hall of Thanes à Forgefer plus tard, ignorer cette étape
 [A Shaman][OC][G 33.42,59.2,20 Loch Modan][G 31.93,60.94,20 Loch Modan]Suivre les points de passage lime dans l'ordre
 [A Shaman][OC][G 30.9,63.61,15 Loch Modan]Remonter le sentier vers *Braldir Houppecendre*
 [A Shaman][G 32.16,65.99 Loch Modan]Parler à *Braldir Houppecendre* \\ Rendre [QT94466 L'appel du feu] \\ Accepter [QA94467 L'appel du feu]
@@ -129,7 +129,7 @@ Guidelime.registerGuide([==[
 [OC][L 57.74,47.87 Stormwind City]Parler à *Baros Alexston* \\ Accepter [QA399 Débuts modestes] \\ (à partir du niveau 15)
 [A Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ Acheter jusqu'à 2 *Scimitars* chez elle si vous en avez les moyens, ou mieux à l'hôtel des ventes \\ Récupérer [CI2027,1] \\ (uniquement si vous avez au moins 38 pièces d'argent et 15 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
 [A Rogue][A IT2027][OC]Équiper *Scimitar* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI2027-]
-[A Priest,Mage,Warlock][O][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter *Grande baguette magique* si vous en avez les moyens \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorez cette étape \\ Récupérer [CI11288,1] \\ (si c'est une amélioration)[TAR15659-]
+[A Priest,Mage,Warlock][O][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter *Grande baguette magique* si vous en avez les moyens \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Récupérer [CI11288,1] \\ (si c'est une amélioration)[TAR15659-]
 [A Priest,Mage,Warlock][A IT11288][OC]Équiper *Grande baguette magique* \\ (si c'est une amélioration)[UI11288-]
 [A Priest,Mage,Warlock][A IT11288<1][OC][L 52.86,74.82 Stormwind City]Parler à *Ardwyn Cailen* \\ Acheter *Baguette de fonte* chez elle \\ Récupérer [CI5208,1] \\ (uniquement si vous avez au moins 33 pièces d'argent et 40 de cuivre) \\ (si c'est une amélioration)[TAR1312-]
 [A Priest,Mage,Warlock][A IT5208][OC]Équiper *Baguette de fonte* \\ (si c'est une amélioration)[UI5208-]

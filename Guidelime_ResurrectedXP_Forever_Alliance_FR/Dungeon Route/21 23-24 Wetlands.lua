@@ -28,7 +28,7 @@ Guidelime.registerGuide([==[
 [G 11.87,58.77 Wetlands]Parler à *Caitlin Grassman* \\ Rendre [QT95737 À la recherche de Caitlin]
 [G 11.87,58.77 Wetlands]Parler à *Caitlin Grassman* \\ Accepter [QA98282 Dangers alchimiques]
 [G 11.8,57.99 Wetlands]Parler à *Sidonie* \\ Accepter [QA470 En creusant dans la vase]
-[A Hunter][O][L 11,58.6 Wetlands]Parler à *Edwina Monzor*. Remplissez votre carquois de *Flèches aiguisées* sous le niveau 25. Si vous approchez de 25, vous pouvez acheter *Flèches rasoir* pour plus tard. À partir du niveau 25, remplissez votre carquois de *Flèches rasoir* et faire clic droit pour les équiper. Cocher cette étape si votre carquois est plein ou si vous quittez Menethil.[TAR1462-]
+[A Hunter][O][L 11,58.6 Wetlands]Parler à *Edwina Monzor*. Remplir votre carquois de *Flèches aiguisées* sous le niveau 25. Si vous approchez de 25, vous pouvez acheter *Flèches rasoir* pour plus tard. À partir du niveau 25, remplir votre carquois de *Flèches rasoir* et faire clic droit pour les équiper. Cocher cette étape si votre carquois est plein ou si vous quittez Menethil.[TAR1462-]
 [A IT4371<1][C][G 10.4,56,25 Wetlands][G 10.1,56.9,25 Wetlands][G 10.6,57.2,25 Wetlands][G 10.76,56.74 Wetlands]Acheter *Tube en bronze* chez *Neal Allen* pour *Les yeux dans les étoiles*. \\ Cocher cette étape si le vendeur n'a plus de stock. \\ Récupérer [CI4371,1][TAR1448-]
 [A IT4371][O][OR][V]Terminer l'échange avec *Neal Allen* une fois que vous avez le tube pour *Viktori Prism'Antras*.[QC174-][CI4371,1][TAR1448-]
 [A Hunter][G 11.46,52.16 Wetlands]Parler à *Tarrel Tisseroche* \\ Accepter [QA305 À la recherche de l'équipe de fouilles]
@@ -42,7 +42,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 38.91,52.34 Wetlands][G 38.81,52.39 Wetlands]Parler à *Merrin Tisseroche* et *Prospecteur Whelgar* \\ Rendre [QT305 À la recherche de l'équipe de fouilles] \\ Accepter [QA299 Découverte du passé]
 [A Hunter][G 38.86,52.21 Wetlands]Fouiller *Fossile d'Outrepanse* au sol \\ [QC943,2 Les absences du Prospecteur]
 [A Hunter][G 36.41,41.72,100 Wetlands]Descendre la rampe et sortir du site de fouilles de Whelgar
-[A Hunter][OC]Guetter *Limons noirs* en tuant les raptors. Tuez-les et fouiller pour *Sac de Sidonie* \\ Cet objet a un faible taux de chute : ne faites pas de détour pour les gelées, vous pourrez valider cet objectif plus tard \\ [QC470,1 En creusant dans la vase]
+[A Hunter][OC]Guetter *Limons noirs* en tuant les raptors. Les tuer et fouiller pour *Sac de Sidonie* \\ Cet objet a un faible taux de chute : ne faire pas de détour pour les gelées, vous pourrez valider cet objectif plus tard \\ [QC470,1 En creusant dans la vase]
 [A Hunter][G 22.8,50.6 Wetlands]Tuer *Raptors tachetés* et *Hurleurs tachetés* \\ [QC294,1 La vengeance d'Ormer] \\ [QC294,2 La vengeance d'Ormer]
 [A Hunter][G 37.22,43.89,45 Wetlands][G 38.17,50.88 Wetlands]Parler à *Ormer Tressefer* \\ Rendre [QT294 La vengeance d'Ormer] \\ Accepter [QA295 La vengeance d'Ormer]
 [A Hunter][OC]Ouvrir *Reliques anciennes* et *Terre meuble*. Les fouiller pour *Fragments* \\ Les *Fragments* ont des points d'apparition aléatoires sur le site de fouilles \\ [QC299,1 Découverte du passé] \\ [QC299,2 Découverte du passé] \\ [QC299,3 Découverte du passé] \\ [QC299,4 Découverte du passé]

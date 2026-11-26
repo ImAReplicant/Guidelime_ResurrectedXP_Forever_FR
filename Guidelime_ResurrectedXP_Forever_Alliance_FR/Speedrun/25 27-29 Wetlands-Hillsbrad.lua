@@ -33,8 +33,8 @@ Guidelime.registerGuide([==[
 [A Mage][A Teleport: Ironforge][A IT17031][OC]Se téléporter à Forgefer
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer
-[A Mage][OC][L 69.2,30.7 Stormwind City]Si vous prenez le tram, entrez dans le tram des profondeurs à Hurlevent. Prenez-le jusqu'à Forgefer.
-[A Mage][G 50,50,480 Ironforge]Arrivez à Forgefer.
+[A Mage][OC][L 69.2,30.7 Stormwind City]Si vous prenez le tram, entrer dans le tram des profondeurs à Hurlevent. Le prendre jusqu'à Forgefer.
+[A Mage][G 50,50,480 Ironforge]Arriver à Forgefer.
 [G 69.54,50.33 Ironforge]Parler à *Maître-bricoleur Suprétincelle* \\ Rendre [QT2923 Maître-artisan Overspark]
 [L 55.51,47.75 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Wetlands]
 [G 10.59,60.59 Wetlands]Parler à *Glorin Front-d'acier* \\ Rendre [QT270 La Flotte perdue]
@@ -63,10 +63,10 @@ Guidelime.registerGuide([==[
 [G 17.6,29,70 Wetlands]Tuer *Crocilisques géants des Paluns*. Les fouiller pour leurs *Peau* \\ [QC471,1 Les devoirs de l'apprenti]
 [OC][L 30.8,31 Wetlands][L 37.8,29.6 Wetlands][L 43,33.2 Wetlands]Tuer *Mosshides*. Les fouiller pour leurs *Silex bruts* \\ [QC277,1 Feu interdit]
 [G 44.25,25.61 Wetlands]Tuer *Limons cramoisis*, *Limons monstrueux* et *Limons noirs*. Les fouiller pour *Sac de Sidonie* \\ [QC470,1 En creusant dans la vase]
-[OC][L 30.8,31 Wetlands][L 37.8,29.6 Wetlands][L 43,33.2 Wetlands]Tuer *Mosshides* en allant au camp des orcs. Les fouiller pour leurs *Silex bruts* \\ Pas besoin de valider cet objectif maintenant, mais essayez d'avancer un peu \\ [QC277,1 Feu interdit]
+[OC][L 30.8,31 Wetlands][L 37.8,29.6 Wetlands][L 43,33.2 Wetlands]Tuer *Mosshides* en allant au camp des orcs. Les fouiller pour leurs *Silex bruts* \\ Pas besoin de valider cet objectif maintenant, mais essayer d'avancer un peu \\ [QC277,1 Feu interdit]
 [OC][G 43.04,41.63,80 Wetlands]Se rendre au campement des orcs Gueule-de-dragon
 [OC]Tuer *Dragonmaw Orcs*. Les fouiller pour leurs *Bannières de guerre* \\ Attention : *Ecumeurs Gueules-de-dragon* vous lanceront *Filet* si nécessaire \\ [QC464,1 Bannières de guerre]
-[G 45.59,42.6 Wetlands][L 45.42,45.72 Wetlands][L 49.46,46.81 Wetlands][L 38.46,46.01 Wetlands]Cliquer sur *Attack Plans* au sol \\ Éloignez les monstres des camps pour réinitialiser ceux qui vous ont aggro en plus \\ [QC98221,1 Tiré des cendres] \\ [QC98221,3 Tiré des cendres] \\ [QC98221,2 Tiré des cendres] \\ [QC98221,4 Tiré des cendres]
+[G 45.59,42.6 Wetlands][L 45.42,45.72 Wetlands][L 49.46,46.81 Wetlands][L 38.46,46.01 Wetlands]Cliquer sur *Attack Plans* au sol \\ Éloigner les monstres des camps pour réinitialiser ceux qui vous ont aggro en plus \\ [QC98221,1 Tiré des cendres] \\ [QC98221,3 Tiré des cendres] \\ [QC98221,2 Tiré des cendres] \\ [QC98221,4 Tiré des cendres]
 [G 45.22,44.25 Wetlands]Tuer *Dragonmaw Orcs*. Les fouiller pour leurs *Bannières de guerre* \\ Attention : *Ecumeurs Gueules-de-dragon* vous lanceront *Filet* \\ [QC464,1 Bannières de guerre]
 [OC][G 38.79,48.99,20 Wetlands]Aller vers le raccourci de la montagne
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 38.17,50.88 Wetlands]Parler à *Ormer Tressefer* \\ Accepter [QA294 La vengeance d'Ormer]
@@ -79,8 +79,8 @@ Guidelime.registerGuide([==[
 [G 64.78,75.31 Wetlands]Fouiller *Racine de Musquash* au sol \\ [QC335,2 Un noble brassage]
 [A Shaman][OC][L 65.5,76 Wetlands]Monter la rampe vers *Hervdana Saegrund* dans la grotte
 [A Shaman][G 65.77,76.54 Wetlands]Parler à *Hervdana Saegrund* \\ Rendre [QT94499 L'appel de l'eau] \\ Accepter [QA94500 L'appel de l'eau]
-[A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ Si vous venez d'apprendre vos sorts, ignorez cette étape
-[A Druid][G 52.53,40.57 Moonglade]Se rendre à Reflet-de-Lune \\ Parler à *Loganaar* \\ Si vous venez d'apprendre vos sorts, ignorez cette étape \\ [T]Apprendre vos sorts de classe[TAR12042-]
+[A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ Si vous venez d'apprendre vos sorts, ignorer cette étape
+[A Druid][G 52.53,40.57 Moonglade]Se rendre à Reflet-de-Lune \\ Parler à *Loganaar* \\ Si vous venez d'apprendre vos sorts, ignorer cette étape \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Warrior,Rogue]Retourner à l'auberge [H Menethil Harbor] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Menethil Harbor] \\ Acheter nourriture/eau si nécessaire
 [A Hunter]Retourner à l'auberge [H Menethil Harbor] \\ Acheter nourriture/eau si nécessaire \\ Acheter quelques *Côtelettes de mouton* en plus comme nourriture pour familier si besoin
@@ -150,7 +150,7 @@ Guidelime.registerGuide([==[
 [OC][L 58.91,45.13 Wetlands]Cliquer sur *Armement gueule-de-dragon* au sol \\ Accepter [QA98293 Désarmement forcé] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
 [OC][L 60.62,44.79 Wetlands]Tuer *Récupérateurs gueules-de-dragon*, *Lieurs d'âme gueules-de-dragon* et *Infitrateur gueule-de-dragon* \\ Fouiller *Armement gueule-de-dragon* au sol \\ [QC98291,1 Mort aux Gueules-de-Dragon] \\ [QC98291,2 Mort aux Gueules-de-Dragon] \\ [QC98291,3 Mort aux Gueules-de-Dragon] \\ [QC98293,1 Désarmement forcé] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
 [OC][L 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Passer la suite. C'est difficile et long \\ Rendre [QT98291 Mort aux Gueules-de-Dragon] \\ (quête de groupe : facultative, à ignorer en solo)
-[L 52.36,66.23 Wetlands]C'est le bon moment pour faire le donjon du site de fouilles des Paluns si vous le prévoyez. Farmer les *Raptors* en cherchant un groupe \\ Une fois le donjon terminé, ou si vous ne voulez pas le finir, ignorez cette étape
+[L 52.36,66.23 Wetlands]C'est le bon moment pour faire le donjon du site de fouilles des Paluns si vous le prévoyez. Farmer les *Raptors* en cherchant un groupe \\ Une fois le donjon terminé, ou si vous ne voulez pas le finir, ignorer cette étape
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT95646 Horreurs dans les hautes-terres]
 [A IT270865][OC][G 38.81,52.39 Wetlands]Parler à *Prospecteur Whelgar* \\ Utiliser *Relique des Titans* pour lancer la quête \\ Accepter [QA95810 La relique égarée] \\ Rendre [QT95810 La relique égarée] \\ Accepter [QA98824 Prisme préhistorique][UI270865-]
 [OC][L 38.81,52.39 Wetlands]Parler à *Prospecteur Whelgar* \\ Accepter [QA98824 Prisme préhistorique] \\ (uniquement si vous avez rendu La relique égarée)
@@ -164,8 +164,8 @@ Guidelime.registerGuide([==[
 [OC][L 49.67,18.23 Wetlands]Parler à *Motley Garmaçon* \\ Rendre [QT303 La guerre contre les Sombrefer] \\ (quête de groupe : facultative, à ignorer en solo)
 [OC][L 49.8,18.26 Wetlands]Parler à *Tresse-longue le Macabre* \\ Rendre [QT304 Une tâche sinistre] \\ (quête de groupe : facultative, à ignorer en solo)
 [G 49.91,18.23 Wetlands]Parler à *Rhag Garmaçon* \\ Rendre [QT632 Le viaduc de Thandol] \\ Accepter [QA633 Le viaduc de Thandol]
-[G 43.24,92.64 Arathi Highlands]Parler à *Foggy MacKreel* \\ Sauter d'abord sur la chaîne invisible, puis sur la poutre cassée du pont. Toutes les classes peuvent faire ce saut. Si vous n'y arrivez pas, ignorez cette étape \\ Accepter [QA647 Le tord-boyaux de MacKreel] \\ Vidéo explicative : https://youtu.be/YZn1Uy47cb8
-[OC]Attention : Le tord-boyaux de MacKreel est une quête à durée limitée. Vous avez 15 minutes pour la livrer, ne faites pas de pause pendant ce segment !
+[G 43.24,92.64 Arathi Highlands]Parler à *Foggy MacKreel* \\ Sauter d'abord sur la chaîne invisible, puis sur la poutre cassée du pont. Toutes les classes peuvent faire ce saut. Si vous n'y arrivez pas, ignorer cette étape \\ Accepter [QA647 Le tord-boyaux de MacKreel] \\ Vidéo explicative : https://youtu.be/YZn1Uy47cb8
+[OC]Attention : Le tord-boyaux de MacKreel est une quête à durée limitée. Vous avez 15 minutes pour la livrer, ne faire pas de pause pendant ce segment !
 [A Softcore][OC]Mourir fait échouer *Tord-boyaux de MacKreel*.
 [G 44.28,92.88 Arathi Highlands]Plonger sous l'eau \\ Ouvrir *Lettre détrempée*. Le fouiller pour *Enveloppe détrempée* \\ Utiliser *Enveloppe détrempée* pour lancer la quête \\ Accepter [QA637 Lettre de Sully Balloo][UI4433-]
 [OC][G 52.5,90.4,30 Arathi Highlands]Nager vers l'est en direction de la rampe
@@ -173,12 +173,12 @@ Guidelime.registerGuide([==[
 [G 49.91,18.23 Wetlands]Parler à *Rhag Garmaçon* \\ Rendre [QT633 Le viaduc de Thandol] \\ Accepter [QA634 L'appel à l'Alliance]
 [OC][G 45.83,47.55,150 Arathi Highlands]Se rendre à Refuge Pointe
 [G 45.83,47.55 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT634 L'appel à l'Alliance]
-[G 45.73,46.09 Arathi Highlands]Parler à *Cedrik Prose* pour obtenir le [P Refuge Pointe] point de vol. Si vous connaissez déjà ce point de vol ou êtes déjà à Austrivage, cochez cette étape.[TAR2835-]
-[OC][L 45.73,46.09 Arathi Highlands]Si *Cedrik Prose* propose la route, prenez le vol vers [F Southshore].
-[G 50.71,58.76,350 Hillsbrad Foothills]Rejoindre Austrivage. Si vous ne pouvez pas y voler, suivez la route à l'ouest depuis Refuge Pointe vers Hillsbrad, puis la route au sud jusqu'à Austrivage.
+[G 45.73,46.09 Arathi Highlands]Parler à *Cedrik Prose* pour obtenir le [P Refuge Pointe] point de vol. Si vous connaissez déjà ce point de vol ou êtes déjà à Austrivage, cocher cette étape.[TAR2835-]
+[OC][L 45.73,46.09 Arathi Highlands]Si *Cedrik Prose* propose la route, prendre le vol vers [F Southshore].
+[G 50.71,58.76,350 Hillsbrad Foothills]Rejoindre Austrivage. Si vous ne pouvez pas y voler, suivre la route à l'ouest depuis Refuge Pointe vers Hillsbrad, puis la route au sud jusqu'à Austrivage.
 [OC]Attention à ne pas croiser *Messagère des Réprouvés* qui patrouille parfois la route de la ferme de Go'Shek à Moulin-de-Tarren[TAR2714-][TAR2721-]
-[OC]Attention en entrant à Austrivage ! Des *Camouflé* niveau 37-38 *Assassins ténébreux* tendent régulièrement une embuscade en ville ! \\ Si vous arrivez à en tuer un, vous pourrez fouiller un objet qui lance une quête : *Contrat de l'assassin*. L'événement est rare et les monstres sont difficiles à ce niveau, ne faites pas de détour pour l'obtenir \\ Récupérer [CI3668,1][TAR2434-]
-[OC][G 50.71,58.76,15 Hillsbrad Foothills][G 52.09,58.7 Hillsbrad Foothills]Parler à *Brasseur Sentine* au sous-sol \\ Si vous échouez la quête à durée limitée, abandonnez-la et ignorer cette étape \\ If Guidelime brings back the earlier line that accepts *MacKreel's Moonshine* once you abandon it: tick that line off \\ Rendre [QT647 Le tord-boyaux de MacKreel]
+[OC]Attention en entrant à Austrivage ! Des *Camouflé* niveau 37-38 *Assassins ténébreux* tendent régulièrement une embuscade en ville ! \\ Si vous arrivez à en tuer un, vous pourrez fouiller un objet qui lance une quête : *Contrat de l'assassin*. L'événement est rare et les monstres sont difficiles à ce niveau, ne faire pas de détour pour l'obtenir \\ Récupérer [CI3668,1][TAR2434-]
+[OC][G 50.71,58.76,15 Hillsbrad Foothills][G 52.09,58.7 Hillsbrad Foothills]Parler à *Brasseur Sentine* au sous-sol \\ Si vous échouez la quête à durée limitée, l'abandonner et ignorer cette étape \\ If Guidelime brings back the earlier line that accepts *MacKreel's Moonshine* once you abandon it: tick that line off \\ Rendre [QT647 Le tord-boyaux de MacKreel]
 [A Hunter][OC][G 50.41,58.8 Hillsbrad Foothills]Aller à l'endroit indiqué
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Parler à *Wesley* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Ancienne Rampemousse* bientôt[TAR9978-]
 [G 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le [P Southshore] Point de vol[TAR2432-]
@@ -203,7 +203,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 9.54,69.7 Wetlands][XP29+29000 Farmer les murlocs jusqu'à 29000/44300 xp] \\ (uniquement si Les devoirs de l'apprenti est terminée)
 [A Hunter][A IT3348<6][OC][L 9.54,69.7 Wetlands][XP29+31100 Farmer les murlocs jusqu'à 31100/44300 xp]
 [A Hunter][A IT3625<1][OC][L 9.54,69.7 Wetlands][XP29+31550 Farmer les murlocs jusqu'à 31550/44300 xp] \\ (uniquement si Les devoirs de l'apprenti est terminée)
-[A Hunter][A IT3625<1][G 9.54,69.7 Wetlands][XP29+33650 Farmer les murlocs jusqu'à 33650/44300 xp] \\ (uniquement si vous avez moins de 6 peaux de crocilisque géant : sinon cochez l'étape)
+[A Hunter][A IT3625<1][G 9.54,69.7 Wetlands][XP29+33650 Farmer les murlocs jusqu'à 33650/44300 xp] \\ (uniquement si vous avez moins de 6 peaux de crocilisque géant : sinon cocher l'étape)
 [OC][L 10.58,60.59 Wetlands]Parler à *Glorin Front-d'acier* \\ Rendre [QT324 Les lingots perdus] \\ Accepter [QA322 Béni soit ce bras]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 7.94,55.85 Wetlands]Parler à *Sylessa Murmesoir* \\ Rendre [QT98208 Fleur des cieux] \\ Accepter [QA98209 Fleur des cieux]
 [A Hunter][G 7.94,55.85 Wetlands]Parler à *Sylessa Murmesoir* \\ Rendre [QT98208 Fleur des cieux]

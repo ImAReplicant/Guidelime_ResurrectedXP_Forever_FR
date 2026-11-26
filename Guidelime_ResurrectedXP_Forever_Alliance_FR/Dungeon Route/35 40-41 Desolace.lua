@@ -32,11 +32,11 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 45.8,3.9 Feralas]Se rendre à Feralas
 [OC]Abandonner Chasse à l'ectoplasme si vous ne l'avez pas terminée \\ (si Guidelime réaffiche la ligne précédente qui accepte *Chasse à l'ectoplasme* après que vous l'ayez abandonnée : cocher cette ligne)
 [A Softcore][OC][G 40.6,8.6 Feralas]Aller à l'endroit indiqué
-[A Softcore][OC][L 40.6,8.6 Feralas]Arrivé à Feralas, longez les montagnes à l'ouest pour éviter d'aggro les monstres, puis mourir près des obélisques de pierre \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
+[A Softcore][OC][L 40.6,8.6 Feralas]Arrivé à Feralas, longer les montagnes à l'ouest pour éviter d'aggro les monstres, puis mourir près des obélisques de pierre \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [A Softcore][G 30.24,43.25 Feralas]Parler à *Fyldren Plumelune* \\ Prendre le [P Feathermoon] Point de vol[TAR8019-]
 [A Softcore][OC][L 30.24,43.25 Feralas]Parler à *Fyldren Plumelune* \\ Prendre le vol vers [F]Tanaris[TAR8019-]
 [A Hardcore][OC]Se rendre au comptoir de Nijel
-[A Hardcore][OC][L 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Ne vous souciez pas encore des rendus, vous retournerez bientôt à la Désolace par la pierre de foyer \\ Prendre le vol vers [F]Tanaris[TAR6706-]
+[A Hardcore][OC][L 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Ne pas se soucier encore des rendus, vous retournerez bientôt à la Désolace par la pierre de foyer \\ Prendre le vol vers [F]Tanaris[TAR6706-]
 [A Hunter][OC][G 52.25,28 Tanaris]Aller à l'endroit indiqué \\ (ignorer si vous connaissez déjà Griffe (rang 6))
 [A Hunter][OC][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Scorpide chasseur* bientôt \\ (ignorer si vous connaissez déjà Griffe (rang 6))[TAR9985-]
 [A Hunter][OC][G 54.07,32.21 Tanaris]Lancer *Apprivoiser une bête* sur un *Scorpide chasseur* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 6)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
@@ -54,9 +54,9 @@ Guidelime.registerGuide([==[
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1466 Des réactifs pour les Récupérateurs] \\ Accepter [QA1467 Des réactifs pour les Récupérateurs]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 64.66,10.53 Desolace]Aller à l'endroit indiqué
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Druid][OC][L 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F]Theramore[TAR6706-]
-[A Warlock][O][L 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F]Theramore[TAR6706-] \\ Si vous êtes déjà au marais de Dustwallow, cochez cette étape de vol.
-[A Warlock][G 62.51,35.45 The Barrens]Si vous avez capturé l'esprit, volez de Theramore à Cabestan et apporter *Rubis de Felhas* et *Esprit de gangrechien emprisonné* à *Menara Taillevide* dans la tour au-dessus de la ville. Retirez-les d'abord de la banque si besoin. \\ Rendre [QT4962 Un éclat de gangrechien] \\ Si vous avez passé la chasse au chien de gangre, cochez cette étape.
-[A Warlock][G 67.48,51.3 Dustwallow Marsh]Si vous avez visité *Menara*, revenez en vol à Theramore depuis Cabestan avec *Bragok* pour le bateau du port de Menethil. \\ Si vous avez déjà dépassé Theramore et passé ce détour, cochez cette étape.
+[A Warlock][O][L 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F]Theramore[TAR6706-] \\ Si vous êtes déjà au marais de Dustwallow, cocher cette étape de vol.
+[A Warlock][G 62.51,35.45 The Barrens]Si vous avez capturé l'esprit, voler de Theramore à Cabestan et apporter *Rubis de Felhas* et *Esprit de gangrechien emprisonné* à *Menara Taillevide* dans la tour au-dessus de la ville. Les retirer d'abord de la banque si besoin. \\ Rendre [QT4962 Un éclat de gangrechien] \\ Si vous avez passé la chasse au chien de gangre, cocher cette étape.
+[A Warlock][G 67.48,51.3 Dustwallow Marsh]Si vous avez visité *Menara*, revenir en vol à Theramore depuis Cabestan avec *Bragok* pour le bateau du port de Menethil. \\ Si vous avez déjà dépassé Theramore et passé ce détour, cocher cette étape.
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.46,56.3 Dustwallow Marsh]Prendre le bateau vers le port de Menethil
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]

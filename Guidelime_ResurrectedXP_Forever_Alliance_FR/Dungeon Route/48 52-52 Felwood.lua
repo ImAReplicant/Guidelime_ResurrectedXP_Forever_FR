@@ -5,13 +5,13 @@ Guidelime.registerGuide([==[
 [NX 52-53 Feralas/Maraudon]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous êtes déjà à Teldrassil) \\ (ignorer si vous êtes déjà à Sombrivage)
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous êtes déjà à Darnassus : cocher l'étape) \\ (ignorer si vous êtes déjà à Teldrassil : cocher l'étape) \\ (ignorer si vous êtes déjà à Sombrivage : cocher l'étape)[TAR12042-]
-[A Druid][OC][G 44.15,45.22 Moonglade]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Darnassus) (ignorez si vous êtes déjà à Teldrassil) (ignorez si vous êtes déjà à Sombrivage)
+[A Druid][OC][G 44.15,45.22 Moonglade]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Darnassus) (ignorer si vous êtes déjà à Teldrassil) (ignorer si vous êtes déjà à Sombrivage)
 [A Druid][OC][L 44.15,45.22 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers [F]Teldrassil \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous êtes déjà à Sombrivage)[TAR11800-]
 [A Mage][OC]Se téléporter à Forgefer \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous êtes déjà à Teldrassil) \\ (ignorer si vous êtes déjà à Sombrivage)
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous êtes déjà à Darnassus : cocher l'étape) \\ (ignorer si vous êtes déjà à Teldrassil : cocher l'étape) \\ (ignorer si vous êtes déjà à Sombrivage : cocher l'étape)[TAR7312-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 4.61,57.26 Wetlands]Prendre le bateau pour Sombrivage \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous êtes déjà à Teldrassil)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][G 37.04,44.13 Darkshore]Parler à *Shaussiy* \\ Lier votre pierre de foyer à [S Auberdine] \\ (ignorer si votre pierre de foyer est déjà liée à Auberdine : cocher l'étape)[TAR6737-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 36.34,45.57 Darkshore]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Darnassus) (ignorez si vous êtes déjà à Teldrassil)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 36.34,45.57 Darkshore]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Darnassus) (ignorer si vous êtes déjà à Teldrassil)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers [F]Teldrassil \\ (ignorer si vous êtes déjà à Darnassus)[TAR3841-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT3661 Dans les faveurs d'Elune ?]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Ignorer cette étape si vous n'êtes pas au-dessus du niveau 52. Vous le ferez plus tard \\ Accepter [QA978 Les Indomptables lunaires] \\ (à partir du niveau 52)
@@ -25,15 +25,15 @@ Guidelime.registerGuide([==[
 [A Hunter][G 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe[TAR4146-]
 [A Hunter][G 42.2,7.27 Darnassus]Parler à *Dorion* à l'étage \\ Accepter [QA8151 Le charme du chasseur]
 [A Warrior][G 58.72,34.91 Darnassus]Parler à *Arias'ta Chantelame* \\ [T]Apprendre vos sorts de classe[TAR4087-]
-[A Priest][G 37.9,82.74 Darnassus]Parler à *Jandria* \\ [T]Apprendre vos sorts de classe[TAR4091-] \\ Si vous commencez la chaîne du temple englouti d'Ogtinc, vous pouvez acheter un *Ichor de non-mort* à l'hôtel des ventes de Darnassus [L 56.37,51.82 Darnassus] ou gardez-en un des Highborne d'Azshara.
+[A Priest][G 37.9,82.74 Darnassus]Parler à *Jandria* \\ [T]Apprendre vos sorts de classe[TAR4091-] \\ Si vous commencez la chaîne du temple englouti d'Ogtinc, vous pouvez acheter un *Ichor de non-mort* à l'hôtel des ventes de Darnassus [L 56.37,51.82 Darnassus] ou en garder un des Highborne d'Azshara.
 [A Rogue][G 31.21,17.72,8 Darnassus][G 36.99,21.9 Darnassus]Parler à *Syurna* \\ [T]Apprendre vos sorts de classe[TAR4163-]
 [G 39.26,92.84,10 Darnassus][G 41.83,85.62 Darnassus]Parler à *Gracina Forcesprit* \\ Rendre [QT162 L'ascension des silithides] \\ Accepter [QA4493 La marche des silithides]
 [A IT11018>19][G 67.43,15.66 Darnassus]Parler à *Saelienne l'aubergiste* \\ Accepter [QA3763 L'aide à l'archidruide Staghelm]
 [A IT11018>19][O][G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Rendre [QT3763 L'aide à l'archidruide Staghelm]
 [A IT11018>19][G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Accepter [QA3764 La terre d'Un'Goro]
 [A IT11018>19][O][G 31.48,8.24 Darnassus]Parler à *Jenal* \\ Rendre [QT3764 La terre d'Un'Goro]
-[A Priest][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Ichor de non-mort* chez *Commissaire-priseur de Darnassus* s'il vous en faut un pour *L'ichor de non-mort* plus tard. \\ Si vous avez déjà rendu l'Ichor ou voulez passer l'achat, cochez cette étape et continuer. \\ Récupérer [CI7972,1][TAR8669-][TAR8723-]
-[A Warlock][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Gangrétoffe* chez *Commissaire-priseur de Darnassus* s'il vous en faut encore pour *La demande d'un diablotin* ou *Chaud et piquant* à Gangrebois. \\ Si vous avez déjà rendu le tissu gangrené ou voulez passer l'achat, cochez cette étape et continuer. \\ Récupérer [CI14256,1][TAR8669-][TAR8723-]
+[A Priest][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Ichor de non-mort* chez *Commissaire-priseur de Darnassus* s'il vous en faut un pour *L'ichor de non-mort* plus tard. \\ Si vous avez déjà rendu l'Ichor ou voulez passer l'achat, cocher cette étape et continuer. \\ Récupérer [CI7972,1][TAR8669-][TAR8723-]
+[A Warlock][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Gangrétoffe* chez *Commissaire-priseur de Darnassus* s'il vous en faut encore pour *La demande d'un diablotin* ou *Chaud et piquant* à Gangrebois. \\ Si vous avez déjà rendu le tissu gangrené ou voulez passer l'achat, cocher cette étape et continuer. \\ Récupérer [CI14256,1][TAR8669-][TAR8723-]
 [OC][G 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran
 [A Mage][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT3661 Dans les faveurs d'Elune ?]
 [A Mage][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Ignorer cette étape si vous n'êtes pas au-dessus du niveau 52. Vous le ferez plus tard \\ Accepter [QA978 Les Indomptables lunaires] \\ (à partir du niveau 52) \\ (uniquement si vous êtes sur Les Indomptables lunaires)
@@ -42,13 +42,13 @@ Guidelime.registerGuide([==[
 [A Mage,Druid][L 58.39,94.01 Teldrassil][TAR3838-]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore]
 [A Mage,Druid][G 37.04,44.13 Darkshore]Parler à *Shaussiy* \\ Lier votre pierre de foyer à [S Auberdine] \\ (ignorer si votre pierre de foyer est déjà liée à Auberdine : cocher l'étape)[TAR6737-]
 [OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ (uniquement si vous êtes à Teldrassil)[TAR3838-]
-[G 11.37,78.17 Azshara]Parler à *Loh'atu* \\ Accepter [QA5535 Agitation spirituelle] \\ Accepter [QA5536 Un pays plein de haine] \\ Depuis Auberdine, prenez *Caylais Plumelune* pour *Talrendis Point* si vous connaissez son point de vol. Sinon suivez la route au sud par Sombrivage, puis à l'est par Orneval jusqu'à Azshara
+[G 11.37,78.17 Azshara]Parler à *Loh'atu* \\ Accepter [QA5535 Agitation spirituelle] \\ Accepter [QA5536 Un pays plein de haine] \\ Depuis Auberdine, prendre *Caylais Plumelune* pour *Talrendis Point* si vous connaissez son point de vol. Sinon suivre la route au sud par Sombrivage, puis à l'est par Orneval jusqu'à Azshara
 [OC][L 17.12,69 Azshara][L 14.22,72.74 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle]
 [G 20.65,60.89 Azshara]Tuer *Satyres Haldarrs*, *Entourloupeurs Haldarrs* et *Gangreliges Haldarrs* \\ [QC5536,1 Un pays plein de haine] \\ [QC5536,2 Un pays plein de haine] \\ [QC5536,3 Un pays plein de haine]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock,Druid][G 17.12,69,60 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle]
-[A Priest][G 17.12,69,60 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ S'il manque encore *Ichor de non-mort* à Ogtinc, gardez-en un s'il tombe. \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle]
+[A Priest][G 17.12,69,60 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ S'il manque encore *Ichor de non-mort* à Ogtinc, en garder un s'il tombe. \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle]
 [G 11.37,78.17 Azshara]Parler à *Loh'atu* \\ Rendre [QT5535 Agitation spirituelle] \\ Rendre [QT5536 Un pays plein de haine]
-[OC][G 54.14,86.83 Felwood][L 55.97,31.97 Ashenvale]Se rendre à Gangrebois \\ Si vous êtes à Auberdine et avez fini les quêtes de Loh'atu, suivez la route au sud puis à l'est par Orneval, puis prendre la route de Gangrebois au nord
+[OC][G 54.14,86.83 Felwood][L 55.97,31.97 Ashenvale]Se rendre à Gangrebois \\ Si vous êtes à Auberdine et avez fini les quêtes de Loh'atu, suivre la route au sud puis à l'est par Orneval, puis prendre la route de Gangrebois au nord
 [G 54.14,86.83 Felwood]Parler à *Arathandris Argeciel* \\ Accepter [QA4101 Purifie Gangrebois]
 [G 50.93,85 Felwood]Parler à *Grifleur* \\ Accepter [QA8460 Allié des Grumegueules]
 [G 48.22,93.81,70 Felwood]Tuer *Guerriers Mort-bois*, *Guides Mort-bois* et *Jardiniers Mort-bois* \\ [QC8460,1 Allié des Grumegueules] \\ [QC8460,2 Allié des Grumegueules] \\ [QC8460,3 Allié des Grumegueules]
@@ -62,12 +62,12 @@ Guidelime.registerGuide([==[
 [OC]Ouvrir *Package of Empty Ooze Containers* \\ Récupérer [CI11914,6] \\ Récupérer [CI11948,6][UI11912-]
 [G 40.77,66.86 Felwood]Tuer *Caisse de pots de Limon vides* \\ Utiliser *Pot de Limon maudit vide* sur leurs cadavres \\ [QC4512,1 Un grand périple pour une petite gelée][UI11912-][UI11914-]
 [A Warlock][A IT14256][O][L 41.52,44.99 Felwood]Apporter *Gangrétoffe* à *Démonet* pour rendre [QT8419 La demande d'un diablotin].
-[A Warlock][A IT14256][O][L 41.52,44.99 Felwood]Si vous avez pris la quête directement auprès de *Démonet*, apportez-lui *Gangrétoffe* pour rendre [QT8420 Chaud et piquant].
-[A Warlock][O][L 41.52,44.99 Felwood]Après avoir livré le tissu gangrené à *Démonet*, acceptez [QA8421 L'anti-étoffe des héros]. Cocher cette étape si vous ignorez la suite.
-[A Warlock][O][L 40.48,59.07 Felwood][L 39.98,54.76 Felwood]Tant que *L'anti-étoffe des héros* est dans votre journal, fouillez *Essences de Vénéneuse* sur les *Pot de Limon corrompu vide* en traversant Gangrebois \\ [QC8421,2 L'anti-étoffe des héros]
-[A IT11948][OC][L 40.48,59.07 Felwood][L 39.98,54.76 Felwood]Si vous croisez *Pot de Limon corrompu vide* en allant à Jaedenar, remplissez les jarres vides sur leurs cadavres[UI11948-]
+[A Warlock][A IT14256][O][L 41.52,44.99 Felwood]Si vous avez pris la quête directement auprès de *Démonet*, lui apporter *Gangrétoffe* pour rendre [QT8420 Chaud et piquant].
+[A Warlock][O][L 41.52,44.99 Felwood]Après avoir livré le tissu gangrené à *Démonet*, accepter [QA8421 L'anti-étoffe des héros]. Cocher cette étape si vous ignorez la suite.
+[A Warlock][O][L 40.48,59.07 Felwood][L 39.98,54.76 Felwood]Tant que *L'anti-étoffe des héros* est dans votre journal, fouiller *Essences de Vénéneuse* sur les *Pot de Limon corrompu vide* en traversant Gangrebois \\ [QC8421,2 L'anti-étoffe des héros]
+[A IT11948][OC][L 40.48,59.07 Felwood][L 39.98,54.76 Felwood]Si vous croisez *Pot de Limon corrompu vide* en allant à Jaedenar, remplir les jarres vides sur leurs cadavres[UI11948-]
 [G 36.49,61.4,60 Felwood]Tuer *Molosses de Jaedenar*, *Gardiens de Jaedenar*, *Adeptes de Jaedenar* et *Sectateurs de Jaedenar* \\ [QC5155,1 Les forces de Jaedenar] \\ [QC5155,2 Les forces de Jaedenar] \\ [QC5155,3 Les forces de Jaedenar] \\ [QC5155,4 Les forces de Jaedenar]
-[G 40.48,59.07,70 Felwood][L 39.98,54.76 Felwood]Après Jaedenar, complétez les *Pots de Limon corrompus vides* restants sur les cadavres de *Pot de Limon corrompu vide* \\ [QC4512,2 Un grand périple pour une petite gelée][UI11948-]
+[G 40.48,59.07,70 Felwood][L 39.98,54.76 Felwood]Après Jaedenar, compléter les *Pots de Limon corrompus vides* restants sur les cadavres de *Pot de Limon corrompu vide* \\ [QC4512,2 Un grand périple pour une petite gelée][UI11948-]
 [G 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5155 Les forces de Jaedenar] \\ Accepter [QA5157 Recueillir de l'eau souillée]
 [G 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QT4421 La corruption des Jadefeu] \\ Accepter [QA4906 Plus de corruption]
 [G 35.17,59.78 Felwood]Utiliser *Gourde vide* au puits de lune au centre de Jaedenar \\ [QC5157,1 Recueillir de l'eau souillée][UI12922-]
@@ -85,14 +85,14 @@ Guidelime.registerGuide([==[
 [A Hardcore][G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Blizzard a modifié la quête *L'élixir de Videre* : elle ne vous tue plus sur les serveurs Hardcore officiels \\ Accepter [QA3909 L'élixir de Videre]
 [A Softcore][G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Accepter [QA3909 L'élixir de Videre]
 [OC][L 60.6,33.7 Winterspring]Fouiller *Plumes de chouettard lunaires* au sol \\ [QC978,1 Les Indomptables lunaires]
-[A Softcore][OC]Mourir et réapparaissez auprès du Gardien des esprits à Everlook[TAR6491-]
+[A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits à Everlook[TAR6491-]
 [A Hunter][OC][G 60.39,37.92 Winterspring]Aller à l'endroit indiqué
 [A Hunter][OC][L 60.39,37.92 Winterspring]Parler à *Azzleby* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Ravageur Gangrepatte* bientôt[TAR11119-]
 [L 62.33,36.61 Winterspring][TAR11138-]Parler à *Maethrya* \\ Prendre le point de vol de Berceau-de-l'Hiver \\ Prendre le vol vers [F Felwood]
 [A Hunter][OC][G 62.19,17.11 Felwood]Lancer *Apprivoiser une bête* sur un *Ravageur Gangrepatte* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 7)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [A Hunter][OC][G 51.22,29.61,70 Felwood][G 49.66,34.65,70 Felwood][G 39.23,36.84,70 Felwood][G 38.38,41.71,70 Felwood]Suivre les points de passage lime dans l'ordre
 [A Hunter][OC][G 38.56,50.18 Felwood]Abandonner votre *Ravageur Gangrepatte* actuel \\ Lancer *Apprivoiser une bête* sur un *Chasseur Bec-de-fer* ou *Marteleur de la griffe colérique* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 7)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
-[A Warlock][O][L 41.52,44.99 Felwood]Quand vous avez le bois pourrissant et l'essence de venin de sang, retournez voir *Démonet* pour rendre [QT8421 L'anti-étoffe des héros]. Cocher cette étape si vous reportez le retour.
+[A Warlock][O][L 41.52,44.99 Felwood]Quand vous avez le bois pourrissant et l'essence de venin de sang, retourner voir *Démonet* pour rendre [QT8421 L'anti-étoffe des héros]. Cocher cette étape si vous reportez le retour.
 [A Softcore][OC][G 40.84,66.78 Felwood]Aller à l'endroit indiqué
 [A Softcore][OC][L 40.84,66.78 Felwood]Aller au sud vers les mares de gelée et mourir à l'emplacement de la flèche \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [A Softcore][G 54.14,86.83 Felwood]Parler à *Arathandris Argeciel* \\ Rendre [QT4101 Purifie Gangrebois]

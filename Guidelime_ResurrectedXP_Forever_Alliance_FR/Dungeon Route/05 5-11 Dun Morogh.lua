@@ -30,7 +30,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 45.81,53.04 Dun Morogh]Parler à *Grif Cœur-sauvage* \\ [T]Apprendre vos sorts de classe[TAR1231-]
 [OC][L 47.67,52.31 Dun Morogh]Parler à *Gremlock Pilsnor* \\ Rendre [QT96629 Introduction au camping : la cuisine] \\ Apprendre *Cuisine* si vous pouvez y consacrer 1 pièce d'argent et voulez l'apprendre maintenant.
 [A Rogue][G 47.56,52.61 Dun Morogh]Parler à *Hogral Bakkan* à l'intérieur, dans l'arrière-salle \\ [T]Apprendre vos sorts de classe[TAR1234-]
-[A Rogue][G 47.19,52.4 Dun Morogh]Parler à *Kreg Bilmn* \\ Acheter *Dagues de lancer équilibrées* \\ Récupérer [CI2946,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)[TAR1691-]
+[A Rogue][G 47.19,52.4 Dun Morogh]Parler à *Kreg Bilmn* \\ Acheter *Dagues de lancer équilibrées* \\ Récupérer [CI2946,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR1691-]
 [A Rogue][O]Supprimer *Petit couteau de lancer* de vos sacs, ce n'est plus utile [CI2947,0-]
 [A Rogue][A IT2946][OC]Équiper *Dagues de lancer équilibrées* \\ (si c'est une amélioration)[UI2946-]
 [A Warrior][G 47.36,52.65 Dun Morogh]Parler à *Granis Vivehache* à l'intérieur \\ [T]Apprendre vos sorts de classe[TAR1229-]
@@ -47,17 +47,17 @@ Guidelime.registerGuide([==[
 [A Rogue][A IT2494][OC]Équiper *Stylet* \\ (si c'est une amélioration)[UI2494-]
 [A Paladin][OC][L 45.29,52.19 Dun Morogh]Parler à *Grawn Thromwyn* \\ Acheter *Maillet en bois* \\ Récupérer [CI2493,1] \\ (uniquement si vous avez au moins 6 pièces d'argent et 31 de cuivre) \\ (si c'est une amélioration)[TAR1273-]
 [A Paladin][A IT2493][OC]Équiper *Maillet en bois* \\ (si c'est une amélioration)[UI2493-]
-[A Warrior,Rogue][G 45.34,51.94 Dun Morogh]Parler à *Tognus Flammesilex* \\ Cela vous permettra de fabriquer *Pierres à aiguiser grossières* qui augmentent vos dégâts de mêlée de 2 \\ Si vous ne voulez pas faire ceci, ignorez cette étape \\ Apprendre *Forge* [SK Blacksmithing 1 -] (cocher si vous n'apprenez pas Forge)[TAR1241-]
-[A Paladin][G 45.34,51.94 Dun Morogh]Parler à *Tognus Flammesilex* \\ Cela vous permettra de fabriquer *Pierres de lest grossières* qui augmentent vos dégâts de mêlée de 2 \\ Si vous ne voulez pas faire ceci, ignorez cette étape \\ Apprendre *Forge* [SK Blacksmithing 1 -] (cocher si vous n'apprenez pas Forge)[TAR1241-]
+[A Warrior,Rogue][G 45.34,51.94 Dun Morogh]Parler à *Tognus Flammesilex* \\ Cela vous permettra de fabriquer *Pierres à aiguiser grossières* qui augmentent vos dégâts de mêlée de 2 \\ Si vous ne voulez pas faire ceci, ignorer cette étape \\ Apprendre *Forge* [SK Blacksmithing 1 -] (cocher si vous n'apprenez pas Forge)[TAR1241-]
+[A Paladin][G 45.34,51.94 Dun Morogh]Parler à *Tognus Flammesilex* \\ Cela vous permettra de fabriquer *Pierres de lest grossières* qui augmentent vos dégâts de mêlée de 2 \\ Si vous ne voulez pas faire ceci, ignorer cette étape \\ Apprendre *Forge* [SK Blacksmithing 1 -] (cocher si vous n'apprenez pas Forge)[TAR1241-]
 [A Shaman][OC][L 45.29,52.19 Dun Morogh]Parler à *Grawn Thromwyn* \\ Acheter *Bâton de marche* \\ Récupérer [CI2495,1] \\ (uniquement si vous avez au moins 4 pièces d'argent et 79 de cuivre) \\ (si c'est une amélioration)[TAR1273-]
 [A Shaman][A IT2495][OC]Équiper *Bâton de marche* \\ (si c'est une amélioration)[UI2495-]
 [G 45.34,51.94 Dun Morogh]Parler à *Tognus Flammesilex* \\ Accepter [QA98321 Cargaison de Flammesilex]
 [OC]Tuer *Sangliers des rochers*. Les fouiller pour des Morceaux de viande de sanglier et *Côtes de sanglier des rochers* \\ Récupérer [CI769,4] \\ Récupérer [CI2886,6]
-[G 49.43,48.41 Dun Morogh][G 49.62,48.61 Dun Morogh]Parler à *Pilote Claquesoufflet* et *Pilote Engrepierre* \\ Ne tuez aucun *Jeunes ours noirs* en chemin \\ Accepter [QA317 Ravitailler le Crache-vapeur] \\ Accepter [QA313 L'antre Gris]
+[G 49.43,48.41 Dun Morogh][G 49.62,48.61 Dun Morogh]Parler à *Pilote Claquesoufflet* et *Pilote Engrepierre* \\ Ne tuer aucun *Jeunes ours noirs* en chemin \\ Accepter [QA317 Ravitailler le Crache-vapeur] \\ Accepter [QA313 L'antre Gris]
 [G 50.44,49.09 Dun Morogh][G 50.08,49.42 Dun Morogh]Parler à *Beldin Grillacier* et *Loslor Rudge* \\ Rendre [QT400 Des outils pour Steelgrill] \\ Accepter [QA5541 Munitions pour Rumbleshot]
-[A Warrior,Paladin,Rogue][A Blacksmithing1][G 50.08,49.42 Dun Morogh]Parler à *Loslor Rudge* \\ Acheter *Pioche de mineur* \\ Si vous n'en avez pas les moyens, ignorez cette étape \\ Récupérer [CI2901,1][TAR1694-]
+[A Warrior,Paladin,Rogue][A Blacksmithing1][G 50.08,49.42 Dun Morogh]Parler à *Loslor Rudge* \\ Acheter *Pioche de mineur* \\ Si vous n'en avez pas les moyens, ignorer cette étape \\ Récupérer [CI2901,1][TAR1694-]
 [O]Tuer *Jeunes ours noirs*. Les fouiller pour leurs *Fourrure d'ours épaisse* \\ Tuer *Grands sangliers des rochers* et *Sangliers des rochers*. Les fouiller pour leurs Morceaux de viande de sanglier et *Côtes de sanglier des rochers* \\ [QC317,2 Ravitailler le Crache-vapeur] \\ [QC317,1 Ravitailler le Crache-vapeur] \\ Récupérer [CI2886,6]
-[A Warrior,Paladin,Rogue][A Blacksmithing1][OC][G 50.01,50.31 Dun Morogh]Parler à *Yarr Martèlepierre* à l'intérieur, en bas \\ Si vous n'en avez pas les moyens, ignorez cette étape \\ [T]Apprendre *Minage*[TAR5392-]
+[A Warrior,Paladin,Rogue][A Blacksmithing1][OC][G 50.01,50.31 Dun Morogh]Parler à *Yarr Martèlepierre* à l'intérieur, en bas \\ Si vous n'en avez pas les moyens, ignorer cette étape \\ [T]Apprendre *Minage*[TAR5392-]
 [A Warrior,Paladin,Rogue][A Mining1][OC]Lancer *Détection des minéraux*
 [OC]Parler à *Montagnarde Gretchen* \\ Rendre [QT98322 Sécuriser la montagne] \\ Accepter [QA98319 Sécuriser la montagne]
 [G 44.13,56.95 Dun Morogh]Ouvrir *Caisse de munitions*. Le fouiller pour *Munitions de Grondetrait* \\ [QC5541,1 Munitions pour Rumbleshot]
@@ -79,7 +79,7 @@ Guidelime.registerGuide([==[
 [G 44.1,57.06 Dun Morogh]Parler à *Montagnarde Gretchen* \\ Rendre [QT98319 Sécuriser la montagne] \\ Accepter [QA98323 Sécuriser la montagne]
 [OC][G 40.63,62.79,40 Dun Morogh]Passer par ce point de passage
 [OC][G 40.68,65.13,15 Dun Morogh]Se diriger vers *Hegnar Grondetrait*
-[A Hunter][G 40.68,65.13 Dun Morogh]Parler à *Hegnar Grondetrait* \\ Acheter *Tromblon orné* chez lui \\ Si vous n'en avez pas les moyens, ignorez cette étape \\ Rendre [QT5541 Munitions pour Rumbleshot] \\ Récupérer [CI2509,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)
+[A Hunter][G 40.68,65.13 Dun Morogh]Parler à *Hegnar Grondetrait* \\ Acheter *Tromblon orné* chez lui \\ Si vous n'en avez pas les moyens, ignorer cette étape \\ Rendre [QT5541 Munitions pour Rumbleshot] \\ Récupérer [CI2509,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)
 [G 40.68,65.13 Dun Morogh]Parler à *Hegnar Grondetrait* \\ Rendre [QT5541 Munitions pour Rumbleshot]
 [OC][G 36.37,52.35,20 Dun Morogh][G 35.94,52.03,15 Dun Morogh]Suivre les points de passage lime dans l'ordre
 [OC][G 34.58,51.65,20 Dun Morogh]Se diriger vers *Tundra MacGrann*
@@ -115,17 +115,17 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][G 61.36,47.07,40 Dun Morogh]Monter le chemin de terre
 [A Hunter][OC]Kiter *Vagash* jusqu'à *Rudra* \\ Référence vidéo : https://www.youtube.com/watch?v=ZJX6sCkm5JY
 [A Hunter][G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Accepter [QA314 Protection du troupeau]
-[A Hunter][G 62.54,46.2 Dun Morogh]Tuer *Vagash*. Le fouiller pour son *Croc* \\ Kitez-le vers le garde au sud du ranch. S'assurer de lui infliger plus de 51% des dégâts \\ Regarder la vidéo ci-dessous avant d'essayer de tuer *Vagash*. C'est faisable en solo avec n'importe quelle classe \\ Référence vidéo : https://www.youtube.com/watch?v=ZJX6sCkm5JY \\ [QC314,1 Protection du troupeau]
+[A Hunter][G 62.54,46.2 Dun Morogh]Tuer *Vagash*. Le fouiller pour son *Croc* \\ Le kiter vers le garde au sud du ranch. S'assurer de lui infliger plus de 51% des dégâts \\ Regarder la vidéo ci-dessous avant d'essayer de tuer *Vagash*. C'est faisable en solo avec n'importe quelle classe \\ Référence vidéo : https://www.youtube.com/watch?v=ZJX6sCkm5JY \\ [QC314,1 Protection du troupeau]
 [A Hunter][G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Rendre [QT314 Protection du troupeau]
 [A Hunter][G 69.08,56.33 Dun Morogh]Parler à *Contremaître Front-de-pierre* \\ Accepter [QA432 Ces satanés troggs !]
-[A Hunter][G 70.07,57.03,45 Dun Morogh]Tuer 6 *Brises-crâne Mâcherocs* devant la mine. \\ Si vous fouillez *Tonnelet de poudre vide*, utilisez-le pour accepter *Poudre explosive volée* (facultatif). \\ [QC432,1 Ces satanés troggs !][UI268548-]
+[A Hunter][G 70.07,57.03,45 Dun Morogh]Tuer 6 *Brises-crâne Mâcherocs* devant la mine. \\ Si vous fouillez *Tonnelet de poudre vide*, l'utiliser pour accepter *Poudre explosive volée* (facultatif). \\ [QC432,1 Ces satanés troggs !][UI268548-]
 [A Hunter][OC][L 69.2,54.8 Dun Morogh]Parler à *Responsable Thesten* \\ Rendre [QT95213 Poudre explosive volée] \\ Accepter [QA95214 Poudre explosive volée]
 [A Hunter][G 69.08,56.33 Dun Morogh]Parler à *Contremaître Front-de-pierre* \\ Rendre [QT432 Ces satanés troggs !]
 [A Hunter][G 81.2,42.7,45 Dun Morogh][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Accepter [QA419 Le pilote perdu]
 [A Hunter][G 79.67,36.17 Dun Morogh]Cliquer sur *Dwarven Corpse* au sol \\ Rendre [QT419 Le pilote perdu] \\ Accepter [QA417 La revanche du pilote]
 [A Hunter][G 78.97,37.14 Dun Morogh]Tuer *Griffe galeuse*. Le fouiller pour sa *Griffe* \\ [QC417,1 La revanche du pilote]
 [A Hunter][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Rendre [QT417 La revanche du pilote]
-[A Hunter][A Softcore][OC]Mourir sur un des *Sangliers des rochers balafrés* proches et réapparaissez auprès de *Gardien des âmes*[TAR6491-]
+[A Hunter][A Softcore][OC]Mourir sur un des *Sangliers des rochers balafrés* proches et réapparaître auprès de *Gardien des âmes*[TAR6491-]
 [A Hunter][G 46,48.64,10 Dun Morogh][G 45.85,49.36 Dun Morogh]Parler à *Esbrouf Fulgurouage* \\ Accepter [QA412 Opération Recombobulation]
 [OC][L 42.25,45.3 Dun Morogh]Monter la pente jusqu'à Shimmer Ridge
 [G 40.9,45.3,60 Dun Morogh][L 39.5,43 Dun Morogh][L 41.5,36 Dun Morogh]Tuer *Prophètes Crins-de-givre*. Les fouiller pour leurs *Chatoyante* \\ Ouvrir *Paniers à chatoyantes* au sol. Les fouiller pour leurs *Chatoyante* \\ [QC315,1 La bière parfaite]
@@ -154,12 +154,12 @@ Guidelime.registerGuide([==[
 [A Warrior][OC][G 47.58,41.58,40 Dun Morogh][G 50.19,40.79,20 Dun Morogh]Suivre les points de passage lime dans l'ordre
 [A Warrior][OC][G 14.9,87.1,40 Ironforge]Se rendre à Forgefer
 [A Warrior][OC]Farmer jusqu'à avoir 10 pièces d'argent et 30 de cuivre d'objets à vendre \\ (uniquement si vous avez moins de 10 pièces d'argent et 30 de cuivre)
-[A Warrior][G 62.24,89.63 Ironforge]Parler à *Bixi Oscillognon* ou *Buliwyf Main-de-pierre* \\ [T]Si vous êtes en groupe ou avez de l'aide pour tuer *Vagash* maintenant, apprenez Masses à deux mains chez *Buliwyf Main-de-pierre*, sinon apprenez Armes de jet chez *Bixi Oscillognon*. En cas de doute, apprenez Armes de jet[TAR13084-][TAR11865-]
+[A Warrior][G 62.24,89.63 Ironforge]Parler à *Bixi Oscillognon* ou *Buliwyf Main-de-pierre* \\ [T]Si vous êtes en groupe ou avez de l'aide pour tuer *Vagash* maintenant, apprendre Masses à deux mains chez *Buliwyf Main-de-pierre*, sinon apprendre Armes de jet chez *Bixi Oscillognon*. En cas de doute, apprendre Armes de jet[TAR13084-][TAR11865-]
 [A Warrior][OC][L 62.38,88.67 Ironforge]Parler à *Brenwyn Hiémacier* en bas \\ Acheter *Couteaux de lancer aiguisés* chez elle \\ Récupérer [CI3107,1] \\ (si c'est une amélioration) \\ (à partir du niveau 11)[TAR5120-]
 [A Warrior][OC][L 62.38,88.67 Ironforge]Parler à *Brenwyn Hiémacier* en bas \\ Acheter *Dagues de lancer équilibrées* chez elle \\ Récupérer [CI2946,1] \\ (ignorer si vous êtes déjà niveau 11 ou plus) \\ (si c'est une amélioration)[TAR5120-]
 [A Warrior][A IT3107][OC]Équiper *Couteaux de lancer aiguisés* \\ (si c'est une amélioration) \\ (à partir du niveau 11)[UI3107-]
 [A Warrior][A IT2946][OC]Équiper *Dagues de lancer équilibrées* \\ (si c'est une amélioration)[UI2946-]
-[A Warrior][G 53.47,35.02,60 Dun Morogh]Sortir de Forgefer vers Dun Morogh. Si vous avez déjà quitté Forgefer autrement, cochez cette étape.
+[A Warrior][G 53.47,35.02,60 Dun Morogh]Sortir de Forgefer vers Dun Morogh. Si vous avez déjà quitté Forgefer autrement, cocher cette étape.
 [A Cooking<10][O][L 57.94,50.79 Dun Morogh]Tuer *Anciens sangliers des rochers*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Servira à monter votre *Cuisine* plus tard \\ Vous aurez besoin de 10 *Cuisine* pour une quête à Auberdine plus tard \\ Récupérer [CI769,10]
 [A Cooking<50][O][L 57.94,50.79 Dun Morogh]Tuer *Anciens sangliers des rochers*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Servira à monter votre *Cuisine* plus tard \\ Vous aurez besoin de 50 *Cuisine* pour une quête à Comté-de-Duskwood plus tard \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 57.73,44.88 Dun Morogh]Parler à *Père Gavin* \\ Rendre [QT99158 Aube sur les montagnes]
@@ -167,8 +167,8 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC]Kiter *Vagash* jusqu'à *Rudra* \\ Référence vidéo : https://www.youtube.com/watch?v=ZJX6sCkm5JY
 [A Mage][OC]Kiter *Vagash* jusqu'à *Rudra* \\ Cliquer ICI si vous avez du mal : https://youtu.be/70PX093soq4?si=-cIoU8WWdbC0IdHZ&t=3193
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Accepter [QA314 Protection du troupeau]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][G 62.54,46.2 Dun Morogh]Tuer *Vagash*. Le fouiller pour son *Croc* \\ Kitez-le vers le garde au sud du ranch. S'assurer de lui infliger plus de 51% des dégâts \\ Regarder la vidéo ci-dessous avant d'essayer de tuer *Vagash*. C'est faisable en solo avec n'importe quelle classe \\ Référence vidéo : https://www.youtube.com/watch?v=ZJX6sCkm5JY \\ [QC314,1 Protection du troupeau]
-[A Mage][G 62.54,46.2 Dun Morogh]Tuer *Vagash*. Le fouiller pour son *Croc* \\ Kitez-le vers le garde au sud du ranch. S'assurer de lui infliger plus de 51% des dégâts \\ Regarder la vidéo ci-dessous avant d'essayer de tuer *Vagash*. C'est faisable en solo avec n'importe quelle classe \\ Vidéo de référence : https://youtu.be/70PX093soq4?si=-cIoU8WWdbC0IdHZ&t=3193 \\ [QC314,1 Protection du troupeau]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][G 62.54,46.2 Dun Morogh]Tuer *Vagash*. Le fouiller pour son *Croc* \\ Le kiter vers le garde au sud du ranch. S'assurer de lui infliger plus de 51% des dégâts \\ Regarder la vidéo ci-dessous avant d'essayer de tuer *Vagash*. C'est faisable en solo avec n'importe quelle classe \\ Référence vidéo : https://www.youtube.com/watch?v=ZJX6sCkm5JY \\ [QC314,1 Protection du troupeau]
+[A Mage][G 62.54,46.2 Dun Morogh]Tuer *Vagash*. Le fouiller pour son *Croc* \\ Le kiter vers le garde au sud du ranch. S'assurer de lui infliger plus de 51% des dégâts \\ Regarder la vidéo ci-dessous avant d'essayer de tuer *Vagash*. C'est faisable en solo avec n'importe quelle classe \\ Vidéo de référence : https://youtu.be/70PX093soq4?si=-cIoU8WWdbC0IdHZ&t=3193 \\ [QC314,1 Protection du troupeau]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Rendre [QT314 Protection du troupeau]
 [A Cooking<10][O][L 66.36,51.02 Dun Morogh]Tuer *Grands sangliers des rochers*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10] \\ (ignorer si vous êtes déjà à la carrière de Gol'Bolar)
 [A Cooking<50][O][L 66.36,51.02 Dun Morogh]Tuer *Grands sangliers des rochers*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50] \\ (ignorer si vous êtes déjà à la carrière de Gol'Bolar)
@@ -235,14 +235,14 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 79.67,36.17 Dun Morogh]Cliquer sur *Dwarven Corpse* au sol \\ Rendre [QT419 Le pilote perdu] \\ Accepter [QA417 La revanche du pilote]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 78.97,37.14 Dun Morogh]Tuer *Griffe galeuse*. Le fouiller pour sa *Griffe galeuse* \\ [QC417,1 La revanche du pilote]
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Rendre [QT417 La revanche du pilote]
-[A Rogue][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Choisir *Dague d'artisan*. Gardez-le pour plus tard \\ Rendre [QT417 La revanche du pilote] (choisir la récompense 1)
+[A Rogue][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Choisir *Dague d'artisan*. Le garder pour plus tard \\ Rendre [QT417 La revanche du pilote] (choisir la récompense 1)
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Thelsamar] \\ Acheter de la nourriture si nécessaire \\ (uniquement si votre pierre de foyer est prête)
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Thelsamar] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête)
 [A Hunter][A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes* \\ (ignorer si vous êtes déjà à l'auberge Stoutlager) \\ (ignorer si vous êtes déjà à Thelsamar)[TAR6491-]
 [OC][L 34.83,49.28 Loch Modan]Parler à *Vidra Poêlâtre* à l'intérieur \\ Rendre [QT418 Les boudins de Thelsamar]
 [A Dwarf,Gnome][G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Rendre [QT6387 L'honneur des étudiants] \\ Accepter [QA6391 Voyage vers Forgefer]
 [A Human,NightElf,Skyborne][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F]Forgefer[TAR1572-]
-[A Dwarf,Gnome][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Ironforge]. Si vous êtes déjà à Forgefer, cochez cette étape.[TAR1572-]
+[A Dwarf,Gnome][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Ironforge]. Si vous êtes déjà à Forgefer, cocher cette étape.[TAR1572-]
 [A Dwarf,Gnome][OC][G 56.71,41.94,20 Ironforge][G 55.75,38.13,20 Ironforge][G 51.57,29.96,15 Ironforge][G 49.65,28.2,12 Ironforge]Suivre les points de passage lime dans l'ordre
 [A Dwarf,Gnome][OC][G 51.52,26.31,10 Ironforge]Se diriger vers *Golnir Rochorteil* dans le bâtiment
 [A Dwarf,Gnome][G 51.52,26.31 Ironforge]Parler à *Golnir Rochorteil* à l'intérieur \\ Rendre [QT6391 Voyage vers Forgefer] \\ Accepter [QA6388 Gryth Thurden]
@@ -250,7 +250,7 @@ Guidelime.registerGuide([==[
 [OC][G 44.03,50.07,20 Ironforge]Passer par ce point de passage
 [OC][G 39.55,57.49,12 Ironforge]Se diriger vers *Sénateur Barin Rougepierre*
 [G 39.55,57.49 Ironforge]Parler à *Sénateur Barin Rougepierre* \\ Rendre [QT291 Les rapports]
-[G 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Ne prenez AUCUN vol \\ Rendre [QT6388 Gryth Thurden] \\ Accepter [QA6392 Retourner vers Brock]
+[G 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Ne prendre AUCUN vol \\ Rendre [QT6388 Gryth Thurden] \\ Accepter [QA6392 Retourner vers Brock]
 [A Shaman][OC][L 62.55,88.71 Ironforge]Parler à *Kelomir Main-de-fer* \\ Acheter *Bâton de combat* \\ Récupérer [CI854,1] \\ (uniquement si vous avez au moins 28 pièces d'argent et 71 de cuivre) \\ (si c'est une amélioration)[TAR5121-]
 [A Shaman][A IT854][OC]Équiper *Bâton de combat* \\ (si c'est une amélioration)[UI854-]
 [A Shaman][G 61.17,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre* et *Bixi Oscillognon* \\ [T]Apprendre les compétences d'arme que vous voulez avec l'argent restant[TAR11865-]
@@ -264,12 +264,12 @@ Guidelime.registerGuide([==[
 [A Hunter][G 70.86,85.83 Ironforge]Parler à *Belia Tonnegranit* \\ Rendre [QT6086 Entraîner la bête] \\ Apprendre les sorts de votre familier
 [A Hunter][G 69.88,82.91 Ironforge]Parler à *Regnus Tonnegranit* \\ [T]Apprendre vos sorts de classe[TAR5117-]
 [A Dwarf,Priest][G 23.22,7.19 Ironforge]Parler à *Grand prêtre Rohan* \\ [T]Apprendre vos sorts de classe[TAR11406-]
-[A Priest,Mage,Warlock][O][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Acheter ce qui suit si vous en avez les moyens : \\ *Huile de sorcier mineure* et *Saugepoisson fumé* \\ Vérifier aussi les améliorations de *Baguette* à haut DPS utilisables maintenant ou bientôt \\ Cela apporte un gros gain de DPS dans les premiers niveaux. Si vous ne voulez pas ou ne pouvez pas, ignorez cette étape \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20] \\ (hôtel des ventes)[TAR9859-][TAR8720-][TAR8671-]
-[A Cooking<50][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter des Morceaux de viande de sanglier et/ou de la Viande de loup filandreuse pour monter votre *Cuisine* plus tard \\ Vous aurez besoin de 50 *Cuisine* pour une quête à Comté-de-Duskwood plus tard \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorez cette étape \\ Acheter les objets suivants pour rendre une quête plus vite à Loch Modan et monter votre compétence *Cuisine* : \\ *Tripes de sanglier* \\ *Viande d'ours* \\ *Ichor d'araignée* \\ Morceaux de viande de sanglier \\ Viande de loup filandreuse \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Récupérer 50x *Morceau de viande de sanglier* \\ Récupérer 50x *Viande de loup filandreuse* \\ (ignorer si vous avez déjà rendu Les boudins de Thelsamar) \\ (ignorer si vous êtes déjà à Dun Morogh)[TAR9859-][TAR8720-][TAR8671-]
-[A Cooking50][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorez cette étape \\ Acheter les objets suivants pour rendre une quête plus vite à Loch Modan : \\ *Tripes de sanglier* \\ *Viande d'ours* \\ *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ (ignorer si vous avez déjà rendu Les boudins de Thelsamar) \\ (ignorer si vous êtes déjà à Dun Morogh)[TAR9859-][TAR8720-][TAR8671-]
+[A Priest,Mage,Warlock][O][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Acheter ce qui suit si vous en avez les moyens : \\ *Huile de sorcier mineure* et *Saugepoisson fumé* \\ Vérifier aussi les améliorations de *Baguette* à haut DPS utilisables maintenant ou bientôt \\ Cela apporte un gros gain de DPS dans les premiers niveaux. Si vous ne voulez pas ou ne pouvez pas, ignorer cette étape \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20] \\ (hôtel des ventes)[TAR9859-][TAR8720-][TAR8671-]
+[A Cooking<50][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter des Morceaux de viande de sanglier et/ou de la Viande de loup filandreuse pour monter votre *Cuisine* plus tard \\ Vous aurez besoin de 50 *Cuisine* pour une quête à Comté-de-Duskwood plus tard \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Acheter les objets suivants pour rendre une quête plus vite à Loch Modan et monter votre compétence *Cuisine* : \\ *Tripes de sanglier* \\ *Viande d'ours* \\ *Ichor d'araignée* \\ Morceaux de viande de sanglier \\ Viande de loup filandreuse \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Récupérer 50x *Morceau de viande de sanglier* \\ Récupérer 50x *Viande de loup filandreuse* \\ (ignorer si vous avez déjà rendu Les boudins de Thelsamar) \\ (ignorer si vous êtes déjà à Dun Morogh)[TAR9859-][TAR8720-][TAR8671-]
+[A Cooking50][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Acheter les objets suivants pour rendre une quête plus vite à Loch Modan : \\ *Tripes de sanglier* \\ *Viande d'ours* \\ *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ (ignorer si vous avez déjà rendu Les boudins de Thelsamar) \\ (ignorer si vous êtes déjà à Dun Morogh)[TAR9859-][TAR8720-][TAR8671-]
 [A Dwarf,Paladin][G 18.1,51.6 Ironforge]Parler à *Brassefeu l'aubergiste* \\ Lier votre pierre de foyer à [S Ironforge] \\ (ignorer si votre pierre de foyer est déjà liée à Forgefer : cocher l'étape)[TAR5111-]
 [A Hunter][OC]Retourner à l'auberge [H Thelsamar] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête et liée à Thelsamar. Ignorer si vous êtes déjà à Loch Modan.)
-[A Hunter][OC][L 55.5,47.74 Ironforge]Si vous êtes encore à Forgefer et n'avez pas utilisé votre pierre de foyer vers Thelsamar, parlez à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
+[A Hunter][OC][L 55.5,47.74 Ironforge]Si vous êtes encore à Forgefer et n'avez pas utilisé votre pierre de foyer vers Thelsamar, parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 78,51.4 Ironforge]Prendre le tram des profondeurs
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Accepter [QA6661 Chasse au rat dans les profondeurs]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Utiliser *Pipeau du dératiseur* sur *Rats des profondeurs* dans le tram des profondeurs \\ [QC6661,1 Chasse au rat dans les profondeurs][UI17117-]
@@ -297,7 +297,7 @@ Guidelime.registerGuide([==[
 [A Rogue,Mage][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à une main[TAR11867-]
 [A Priest][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Bâtons[TAR11867-]
 [A Warlock][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à une main et Bâtons[TAR11867-]
-[A Rogue][OC][L 64.2,68.6 Stormwind City]Parler à *Gunther Weller* \\ Acheter *Coutelas* chez lui \\ Sinon, regardez à l'hôtel des ventes pour quelque chose de mieux ou moins cher \\ Garder 10 pièces d'argent pour vos sorts plus tard \\ Récupérer [CI851,1] \\ (si c'est une amélioration) \\ (uniquement si vous avez au moins 19 pièces d'argent et 22 de cuivre)[TAR1289-]
+[A Rogue][OC][L 64.2,68.6 Stormwind City]Parler à *Gunther Weller* \\ Acheter *Coutelas* chez lui \\ Sinon, regarder à l'hôtel des ventes pour quelque chose de mieux ou moins cher \\ Garder 10 pièces d'argent pour vos sorts plus tard \\ Récupérer [CI851,1] \\ (si c'est une amélioration) \\ (uniquement si vous avez au moins 19 pièces d'argent et 22 de cuivre)[TAR1289-]
 [A Rogue][A IT851][OC]Équiper *Coutelas* \\ (si c'est une amélioration)[UI851-]
 [A Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Continuer avec [LI 11-12 Elwynn (Nain/Gnome)]
 [A Hunter]Continuer avec [LI 11-13 Loch Modan (Chasseur)]

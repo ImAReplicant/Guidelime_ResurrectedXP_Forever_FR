@@ -164,12 +164,18 @@ dans la clé et la valeur (sinon la traduction est ignorée et signalée par `bu
 
 ### Registre
 
-Le guide parle au joueur en **vouvoiement** (« Cochez cette étape »), mais les instructions commencent par
-un **infinitif** (« Cocher cette étape ») pour rester homogènes. `build_fr.py` ramène donc au début de
-chaque phrase et après `et`/`puis` les verbes vouvoyés connus (`VOUS_TO_INF`, ~110 entrées) à l'infinitif —
-y compris dans vos entrées de glossaire : écrire « Cochez… » y produit « Cocher… ». Pour garder un
-impératif, commencez la phrase par autre chose (un nom, un adverbe) ou ajoutez la forme voulue au
-glossaire avec un verbe absent de `VOUS_TO_INF`.
+Le guide s'écrit à l'**infinitif** (« Cocher cette étape », « Le fouiller pour sa *Griffe* »), y compris
+après `et`/`puis` : c'est la règle, et elle porte sur la **source**, pas sur une transformation.
+
+- Un verbe suivi d'un pronom met le pronom **devant** l'infinitif : « Fouillez-les » → « Les fouiller »,
+  « Utilisez-le » → « L'utiliser », « Parlez-lui » → « Lui parler », « Placez-vous » → « Se placer ».
+- Le vouvoiement reste normal dans une **condition** (« Ignorer cette étape si vous ne pouvez pas »).
+
+`validate.py` vérifie la règle au **début de chaque segment** (après `\\`, `.`, `;`, `:`, `et`, `puis`) :
+un verbe en `-ez` ou un impératif irrégulier (`Faites`, `Dites`, `Soyez`, `Veuillez`) y fait échouer le
+build (`segments encore au vouvoiement`). Il suffit alors de corriger l'entrée de glossaire signalée — il
+n'y a plus de table de conversion à maintenir. Le **milieu de phrase** (après une virgule) n'est pas
+contrôlé : un impératif y passe inaperçu, à corriger à la lecture.
 
 ## Limites connues
 

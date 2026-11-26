@@ -15,7 +15,7 @@ Guidelime.registerGuide([==[
 [A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
 [A Hunter][OC][L 69.87,82.89 Ironforge]Parler à *Regnus Tonnegranit* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous êtes déjà niveau 42 ou plus)[TAR5117-]
 [A Hunter][OC][L 70.86,85.84 Ironforge]Parler à *Belia Tonnegranit* \\ [T]S'assurer que *Résistance au Givre* de votre familier est au maximum \\ (ignorer si vous êtes déjà niveau 42 ou plus)[TAR10090-]
-[A Hunter][A IT11307<1][G 71.6,66.6 Ironforge]Parler à *Skolmin Furidor* à l'intérieur, au niveau supérieur \\ Vérifier si *Skolmin* a *Arc long massif* en stock (objet à stock limité, il n'en a pas toujours). Si oui, achetez-le. C'est une arme TRÈS PUISSANTE niveau 42+ \\ Racheter *Flèches dentelées* si nécessaire \\ Ignorer cette étape s'il n'en a pas \\ Récupérer [CI11307,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)[TAR5122-]
+[A Hunter][A IT11307<1][G 71.6,66.6 Ironforge]Parler à *Skolmin Furidor* à l'intérieur, au niveau supérieur \\ Vérifier si *Skolmin* a *Arc long massif* en stock (objet à stock limité, il n'en a pas toujours). Si oui, l'acheter. C'est une arme TRÈS PUISSANTE niveau 42+ \\ Racheter *Flèches dentelées* si nécessaire \\ Ignorer cette étape s'il n'en a pas \\ Récupérer [CI11307,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR5122-]
 [A Mage][OC]Se téléporter à Hurlevent
 [A Mage][G 48.71,87.62 Stormwind City]Parler à *Grand sorcier Andromath* \\ Accepter [QA1477 Fournitures vitales]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 78,52,5 Ironforge]Prendre le tram des profondeurs. Prendre le tram vers Hurlevent \\ Monter votre *Secourisme* si besoin en attendant le tram
@@ -25,7 +25,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* à l'intérieur \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 42)[TAR5515-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 49.03,88.29,15 Stormwind City]Se diriger vers *Grand sorcier Andromath* dans la tour des mages
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 48.71,87.62 Stormwind City]Parler à *Grand sorcier Andromath* \\ Accepter [QA1477 Fournitures vitales]
-[A Hunter][A IT11307<1][G 58.52,69.01 Stormwind City]Parler à *Frederick Stover* à l'intérieur, au niveau supérieur \\ Vérifier si *Frederick* a *Arc long massif* en stock (objet à stock limité, il n'en a pas toujours). Si oui, achetez-le. C'est une arme TRÈS PUISSANTE niveau 42+ \\ Racheter *Flèches dentelées* si nécessaire \\ Ignorer cette étape s'il n'en a pas \\ Récupérer [CI11307,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)[TAR1298-]
+[A Hunter][A IT11307<1][G 58.52,69.01 Stormwind City]Parler à *Frederick Stover* à l'intérieur, au niveau supérieur \\ Vérifier si *Frederick* a *Arc long massif* en stock (objet à stock limité, il n'en a pas toujours). Si oui, l'acheter. C'est une arme TRÈS PUISSANTE niveau 42+ \\ Racheter *Flèches dentelées* si nécessaire \\ Ignorer cette étape s'il n'en a pas \\ Récupérer [CI11307,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR1298-]
 [OC][G 63.83,80.96 Stormwind City][G 61.16,70.68 Stormwind City]Aller à l'endroit indiqué \\ (hôtel des ventes)
 [L 63.83,80.96 Stormwind City][L 61.16,70.68 Stormwind City]Vérifier votre banque pour les *Collines vertes de Strangleronce - Pages* manquants et acheter ceux qu'il vous faut à l'hôtel des ventes \\ Chapitre 1 : pages 1,4,6,8 \\ Chapitre 2 : pages 10,11,14,16 \\ Chapitre 3 : pages 18,20,21,24 \\ Chapitre 4 : pages 25,26,27 \\ Déposer les pages nouvellement achetées à la banque. Ignorer cette étape si vous ne pouvez pas les obtenir[TAR2456-][TAR15659-]
 [L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Booty Bay]
@@ -65,7 +65,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 49.54,24.17 Stranglethorn Vale]Tuer *Bhag'thera*. Le fouiller pour *Croc de Bhag'thera* \\ *Bhag'thera* peut apparaître au nord ou à l'ouest du tertre des ogres Mosh'Ogg \\ [QC193,1 Maîtrise de la chasse à la panthère]
 [A Hunter][G 49.54,24.17 Stranglethorn Vale]Tuer *Bhag'thera*. Le fouiller pour *Croc de Bhag'thera* \\ *Bhag'thera* peut apparaître au nord ou à l'ouest du tertre des ogres Mosh'Ogg \\ Lancer *Œil d'aigle* pour localiser *Bhag'thera* \\ [QC193,1 Maîtrise de la chasse à la panthère]
 [OC][G 46.3,7.61,30 Stranglethorn Vale]Entrer dans la réserve (grotte de Kurzen)
-Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Kurzen*. Le fouiller pour sa *Tête* \\ Si vous ne pouvez pas tuer *Colonel Kurzen*, ignorez cette étape \\ [QC202,1 Le colonel Kurzen] \\ [QC202,2 Le colonel Kurzen] \\ [QC202,3 Le colonel Kurzen]
+Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Kurzen*. Le fouiller pour sa *Tête* \\ Si vous ne pouvez pas tuer *Colonel Kurzen*, ignorer cette étape \\ [QC202,1 Le colonel Kurzen] \\ [QC202,2 Le colonel Kurzen] \\ [QC202,3 Le colonel Kurzen]
 [G 37.83,3.56 Stranglethorn Vale]Parler à *Frère Nimetz* \\ Rendre [QT205 Sorcellerie troll]
 [OC][G 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Rendre [QT202 Le colonel Kurzen]
 [OC][L 37.74,3.3 Stranglethorn Vale]Parler à *Caporal Kaleb* \\ Rendre [QT622 La cocotte du caporal Kaleb]
@@ -73,19 +73,19 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT196 Contrôler la population des raptors]
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Accepter [QA197 Contrôler la population des raptors]
 [OC][L 21.55,16.57 Stranglethorn Vale]Tuer *Ancien crocilisque marin*. Le fouiller pour sa *Peau d'ancien crocilisque* \\ [QC628,1 L'Excelsior de chez Drizzlik]
-[A Warlock][OC]Buffez-vous avec *Respiration interminable*
-[A Shaman][A IT17057][OC]Buffez-vous avec *Respiration aquatique*
+[A Warlock][OC]Se buffer avec *Respiration interminable*
+[A Shaman][A IT17057][OC]Se buffer avec *Respiration aquatique*
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage][A IT5996][OC]Utiliser *Breuvage de respiration aquatique*[UI5996-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage][OC]Surveiller de près votre jauge de souffle sous l'eau \\ *Gazban* peut lancer *Nova de givre*
 [OC][L 24.96,23.59 Stranglethorn Vale]Utiliser *Lame de Catelyn* sur *Autel des marées* sous l'eau pour invoquer *Gazban*[UI4027-]
-[G 24.96,23.59 Stranglethorn Vale]Tuer *Gazban*. Le fouiller pour *Pierre des Marées* \\ [QC611,1 La malédiction des marées] \\ (uniquement si vous êtes sur La malédiction des marées : sinon cochez l'étape)
+[G 24.96,23.59 Stranglethorn Vale]Tuer *Gazban*. Le fouiller pour *Pierre des Marées* \\ [QC611,1 La malédiction des marées] \\ (uniquement si vous êtes sur La malédiction des marées : sinon cocher l'étape)
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Booty Bay] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Booty Bay] \\ Acheter nourriture/eau si nécessaire
 [O][L 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Rendre [QT600 La mauvaise mine de la KapitalRisk]
 [A Warlock][G 26.92,77.35 Stranglethorn Vale][G 27,77.12 Stranglethorn Vale]Parler à *Deeg* et *Kebok* \\ Accepter [QA587 Faire un tabac] \\ Rendre [QT209 Les défenses Skullsplitter]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 27,77.12 Stranglethorn Vale]Parler à *Kebok* \\ Rendre [QT209 Les défenses Skullsplitter]
 [G 27.17,77.01 Stranglethorn Vale]Parler à *Amiral Corne-de-mer* \\ Accepter [QA604 Les boucaniers de la Voile sanglante]
-[G 27.23,76.87 Stranglethorn Vale]Parler à *Baron Revilgaz* \\ Rendre [QT611 La malédiction des marées] \\ (uniquement si vous êtes sur La malédiction des marées : sinon cochez l'étape)
+[G 27.23,76.87 Stranglethorn Vale]Parler à *Baron Revilgaz* \\ Rendre [QT611 La malédiction des marées] \\ (uniquement si vous êtes sur La malédiction des marées : sinon cocher l'étape)
 [OC][G 26.54,76.57 Stranglethorn Vale]Aller à l'endroit indiqué
 [OC][L 26.54,76.57 Stranglethorn Vale][L 26.52,76.47 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Retirer les objets suivants de votre banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Essais de Khadgar sur la convergence dimensionnelle* (si vous l'avez)[TAR2625-][TAR8123-]
 [OC][G 26.59,76.35 Stranglethorn Vale]Aller à l'endroit indiqué \\ (hôtel des ventes)
@@ -120,7 +120,7 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Accepter [QA208 La chasse au gros gibier]
 [OC][L 35.66,10.53 Stranglethorn Vale]Parler à *Barnil Potepierre* \\ Rendre tous vos *Collines vertes de Strangleronce - Pages* \\ Ignorer cette étape s'il vous manque des *Green Hills of Stranglethorn - Chapters* \\ Accepter [QA338 « Les vertes collines de Strangleronce »] \\ Accepter [QA339 Chapitre I] \\ Accepter [QA340 Chapitre II] \\ Accepter [QA341 Chapitre III] \\ Accepter [QA342 Chapitre IV] \\ Rendre [QT339 Chapitre I] \\ Rendre [QT340 Chapitre II] \\ Rendre [QT341 Chapitre III] \\ Rendre [QT342 Chapitre IV] \\ Rendre [QT338 « Les vertes collines de Strangleronce »]
 [A IT4852][OC]Utiliser *Bombe aveuglante* sur *Roi Bangalash* quand il est à 55%[UI4852-]
-[G 38.2,35.57 Stranglethorn Vale]Tuer *Roi Bangalash*. Le fouiller pour *Tête de Bangalash* \\ *Roi Bangalash* fait apparaître 2 *Panthères* à 50% de vie. Essayer de le contrôler juste avant 50% pour l'empêcher d'en invoquer \\ Si vous avez gardé *Bombe aveuglante* des Terres ingrates, vous pouvez l'utiliser pour le *Peur*. Cette peur NE se rompt PAS aux dégâts, ce qui est très utile pour le descendre sous 50% pendant qu'il est contrôlé \\ [QC208,1 La chasse au gros gibier] \\ (uniquement si vous êtes sur La chasse au gros gibier : sinon cochez l'étape)[UI4852-]
+[G 38.2,35.57 Stranglethorn Vale]Tuer *Roi Bangalash*. Le fouiller pour *Tête de Bangalash* \\ *Roi Bangalash* fait apparaître 2 *Panthères* à 50% de vie. Essayer de le contrôler juste avant 50% pour l'empêcher d'en invoquer \\ Si vous avez gardé *Bombe aveuglante* des Terres ingrates, vous pouvez l'utiliser pour le *Peur*. Cette peur NE se rompt PAS aux dégâts, ce qui est très utile pour le descendre sous 50% pendant qu'il est contrôlé \\ [QC208,1 La chasse au gros gibier] \\ (uniquement si vous êtes sur La chasse au gros gibier : sinon cocher l'étape)[UI4852-]
 [OC][G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT208 La chasse au gros gibier]
 [OC][G 44.6,86.4 Duskwood]Aller au nord dans le bois de la Pénombre et rejoindre Comté-de-Duskwood
 [G 75.78,46.16 Duskwood]Parler à *Maître de guet Sorigal* \\ Rendre [QT1477 Fournitures vitales] \\ Accepter [QA1395 Fournitures pour Rempart-du-Néant]
@@ -131,18 +131,18 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [OC][L 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Accepter [QA1398 Bois flotté] \\ (uniquement si vous êtes sur ... Et des bestioles)
 [OC][L 91.56,70.07 Swamp of Sorrows]Tuer *Clampants des vases* et *Clampants monstrueux*. Les fouiller pour leurs *Pattes de clampant en parfaits états* \\ [QC1258,1 ... Et des bestioles] \\ (uniquement si vous êtes sur Bois flotté)
 [OC][L 79.85,7.98 Swamp of Sorrows][L 89.98,25.91 Swamp of Sorrows][L 94.65,49.99 Swamp of Sorrows][L 82.35,92.29 Swamp of Sorrows]Fouiller *Bois flotté séché au soleil* au sol le long de la côte \\ [QC1398,1 Bois flotté] \\ (uniquement si vous êtes sur ... Et des bestioles)
-[G 14.97,37.31 Swamp of Sorrows]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Khadgar's Essays* \\ Le taux de chute est très faible. Quand il n'y a plus rien à tuer à Misty Valley, ignorez cette étape \\ [QC1364,1 Les ordres de Mazen]
+[G 14.97,37.31 Swamp of Sorrows]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Khadgar's Essays* \\ Le taux de chute est très faible. Quand il n'y a plus rien à tuer à Misty Valley, ignorer cette étape \\ [QC1364,1 Les ordres de Mazen]
 [OC][L 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Rendre [QT1398 Bois flotté]
 [O][G 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Accepter [QA1425 Livrer la première cargaison]
 [OC][G 51.98,7.43 Blasted Lands][L 33.23,67.31 Swamp of Sorrows]Se rendre aux Terres foudroyées
 [OC][G 67.65,19.16 Blasted Lands]Parler à *Gardien Mahar Ba* au sommet de la tour \\ Rendre [QT1364 Les ordres de Mazen]
-[O][L 66.52,21.39 Blasted Lands]Si vous avez la livraison, parlez à *Intendant Lungertz* et rendre [QT1425 Livrer la première cargaison]. Cocher cette étape facultative si vous partez sans la rendre.
+[O][L 66.52,21.39 Blasted Lands]Si vous avez la livraison, parler à *Intendant Lungertz* et rendre [QT1425 Livrer la première cargaison]. Cocher cette étape facultative si vous partez sans la rendre.
 [G 66.52,21.39 Blasted Lands]Parler à *Intendant Lungertz* \\ Rendre [QT1395 Fournitures pour Rempart-du-Néant]
 [OC][L 65.54,24.34 Blasted Lands]Abandonner Les ordres de Mazen
 [L 65.54,24.34 Blasted Lands][TAR8609-]Parler à *Alexandra Constantine* \\ Prendre le point de vol des Terres foudroyées \\ Prendre le vol vers [F Booty Bay]
 [G 26.92,77.35 Stranglethorn Vale][G 26.94,77.21 Stranglethorn Vale]Parler à *Deeg* et *Krazek* \\ Rendre [QT587 Faire un tabac] \\ Accepter [QA2864 Tran'rek]
 [G 27.17,77.01 Stranglethorn Vale]Parler à *Amiral Corne-de-mer* \\ Rendre [QT604 Les boucaniers de la Voile sanglante]
-[G 27.14,77.45 Stranglethorn Vale][G 27.12,77.21 Stranglethorn Vale]Parler à *Whiskey Slim* et *Grincheux Bullévente* \\ Accepter [QA580 La bibine perdue de Whiskey Slim] \\ Rendre [QT621 Le secret de Zanzil] \\ Si vous avez déjà rendu *Retour à Baie-du-Butin* et voulez retarder la suite à durée limitée, maintenez Maj en parlant à Crank pour empêcher Guidelime de l'accepter automatiquement
+[G 27.14,77.45 Stranglethorn Vale][G 27.12,77.21 Stranglethorn Vale]Parler à *Whiskey Slim* et *Grincheux Bullévente* \\ Accepter [QA580 La bibine perdue de Whiskey Slim] \\ Rendre [QT621 Le secret de Zanzil] \\ Si vous avez déjà rendu *Retour à Baie-du-Butin* et voulez retarder la suite à durée limitée, maintenir Maj en parlant à Crank pour empêcher Guidelime de l'accepter automatiquement
 [O][L 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Accepter [QA1119 La bière du sot] uniquement si vous êtes prêt à continuer vers le circuit du Mirage \\ Le minuteur de deux heures continue même hors ligne
 [G 26.76,76.38 Stranglethorn Vale]Parler à *Corsaire Bloads* \\ Rendre [QT617 De derrière les fagots] \\ Accepter [QA623 De derrière les fagots]
 [OC][G 26.52,76.47 Stranglethorn Vale]Aller à l'endroit indiqué

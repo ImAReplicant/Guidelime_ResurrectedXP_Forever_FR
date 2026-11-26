@@ -19,13 +19,13 @@ Guidelime.registerGuide([==[
 [O][L 43.51,33.21 Darkshore]Tuer *Jeunes trotteurs des forêts*. Les fouiller pour leurs *Viande de trotteur* \\ Attention : ils lancent *Fuite* sous 30% de vie \\ Récupérer [CI5469,5]
 [G 36.09,51.5,60 Darkshore]Tuer *Clampants des marées pygmées* et *Jeunes clampants des récifs*. Les fouiller pour leurs *Pattes de clampant* \\ Vous devrez peut-être aller dans l'eau pour eux \\ [QC983,1 Bigobox 827]
 [G 36.37,50.92 Darkshore]Ouvrir *Créature marine échouée*. Le fouiller pour *Os de créature marine* \\ [QC3524,1 Echouage]
-[A Druid][O]Monter votre *Herboristerie* à 15 pour pouvoir cueillir *Terrestrine* pour une quête de classe importante bientôt. Vous pourrez l'oublier ensuite [SK Herbalism 15] \\ Si vous préférez acheter 5 *Terrestrine* à l'hôtel des ventes plus tard, ignorez cette étape \\ Récupérer 5x *Terrestrine*
+[A Druid][O]Monter votre *Herboristerie* à 15 pour pouvoir cueillir *Terrestrine* pour une quête de classe importante bientôt. Vous pourrez l'oublier ensuite [SK Herbalism 15] \\ Si vous préférez acheter 5 *Terrestrine* à l'hôtel des ventes plus tard, ignorer cette étape \\ Récupérer 5x *Terrestrine*
 [A Druid][A Herbalism15][O]Récolter 5 *Terrestrine* via *Herboristerie* et rarement *Coffres endommagés* pour une future quête de classe \\ Récupérer [CI2449,5]
-[OC]Utiliser *Espoir de Tharnariun* sur *Ours des chardons enragé* \\ Vous pouvez gâcher le piège et rendre la quête impossible à terminer ! Si ça vous arrive, retournez voir le donneur de quête pour demander un autre piège \\ [QC2118,1 Terres malades][UI7586-]
+[OC]Utiliser *Espoir de Tharnariun* sur *Ours des chardons enragé* \\ Vous pouvez gâcher le piège et rendre la quête impossible à terminer ! Si ça vous arrive, retourner voir le donneur de quête pour demander un autre piège \\ [QC2118,1 Terres malades][UI7586-]
 [G 38.9,53.59 Darkshore]Courir vers la limite du camp des furbolgs \\ [QC984,1 Quelle est l'ampleur de la menace ?]
-[OC][G 38.23,52.78,50 Darkshore]Utiliser *Espoir de Tharnariun* sur *Ours des chardons enragé* \\ Vous pouvez gâcher le piège et rendre la quête impossible à terminer ! Si ça vous arrive, retournez voir le donneur de quête pour demander un autre piège \\ [QC2118,1 Terres malades][UI7586-]
+[OC][G 38.23,52.78,50 Darkshore]Utiliser *Espoir de Tharnariun* sur *Ours des chardons enragé* \\ Vous pouvez gâcher le piège et rendre la quête impossible à terminer ! Si ça vous arrive, retourner voir le donneur de quête pour demander un autre piège \\ [QC2118,1 Terres malades][UI7586-]
 [G 36.05,44.76,60 Darkshore][XP12-2500 Farmer jusqu'à 6300+/8800 xp]
-[G 38.23,52.78,50 Darkshore]Utiliser *Espoir de Tharnariun* sur *Ours des chardons enragé* \\ Vous pouvez gâcher le piège et rendre la quête impossible à terminer ! Si ça vous arrive, retournez voir le donneur de quête pour demander un autre piège \\ [QC2118,1 Terres malades][UI7586-]
+[G 38.23,52.78,50 Darkshore]Utiliser *Espoir de Tharnariun* sur *Ours des chardons enragé* \\ Vous pouvez gâcher le piège et rendre la quête impossible à terminer ! Si ça vous arrive, retourner voir le donneur de quête pour demander un autre piège \\ [QC2118,1 Terres malades][UI7586-]
 [G 36.63,46.25 Darkshore]Cliquer sur *Bigobox 827* au sol \\ Rendre [QT983 Bigobox 827] \\ Accepter [QA1001 Bigobox 411]
 [G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT3524 Echouage] \\ Accepter [QA4681 Echouage]
 [OC][G 36.81,44.14,8 Darkshore]Passer par ce point de passage
@@ -57,7 +57,7 @@ Guidelime.registerGuide([==[
 [G 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Rendre [QT2118 Terres malades] \\ Accepter [QA2138 Nettoyage de l'infection]
 [G 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT984 Quelle est l'ampleur de la menace ?] \\ Accepter [QA985 Quelle est l'ampleur de la menace ?] \\ Accepter [QA4761 Thundris Windweaver]
 [A Warrior,Rogue][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Accepter [QA982 Océan profond, mer immense] \\ (à partir du niveau 13)
-[A Warrior,Rogue][G 38.25,41.01 Darkshore][G 38.19,40.93 Darkshore]Parler à *Kurdram Martel-de-pierre* et *Delfrum Barbe-de-silex* \\ Apprendre *Minage* [SK Mining 1 -] (cocher si vous n'apprenez pas Minage) \\ Apprendre *Forge* [SK Blacksmithing 1 -] (cocher si vous n'apprenez pas Forge) \\ Cela vous permettra de fabriquer *Pierres à aiguiser grossières* qui augmentent vos dégâts de mêlée de 2 \\ Si vous ne voulez pas faire ceci, ignorez cette étape
+[A Warrior,Rogue][G 38.25,41.01 Darkshore][G 38.19,40.93 Darkshore]Parler à *Kurdram Martel-de-pierre* et *Delfrum Barbe-de-silex* \\ Apprendre *Minage* [SK Mining 1 -] (cocher si vous n'apprenez pas Minage) \\ Apprendre *Forge* [SK Blacksmithing 1 -] (cocher si vous n'apprenez pas Forge) \\ Cela vous permettra de fabriquer *Pierres à aiguiser grossières* qui augmentent vos dégâts de mêlée de 2 \\ Si vous ne voulez pas faire ceci, ignorer cette étape
 [A Warrior,Rogue][A Mining1][G 38.14,41.11 Darkshore]Parler à *Elisa Main-d'acier* \\ Acheter *Pioche de mineur* chez elle \\ Récupérer [CI2901,1][TAR6300-]
 [A Warrior,Rogue][A Mining1][OC]Lancer *Détection des minéraux*
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Accepter [QA982 Océan profond, mer immense] \\ (à partir du niveau 13)
@@ -68,9 +68,9 @@ Guidelime.registerGuide([==[
 [OC][OR][L 37.39,40.13 Darkshore]En visitant *Thundris Tissevent*, accepter [QA958 Les outils des Bien-nés]. [XP16 Ignorer cette récupération au niveau 16 ou plus.]
 [OC][OR][L 37.39,40.13 Darkshore]En visitant *Thundris Tissevent*, accepter [QA954 Bashal'Aran]. [XP18 Ignorer cette récupération au niveau 18 ou plus.]
 [G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4761 Thundris Windweaver] \\ Accepter [QA4762 La Bondissante]
-[OC]Appuyer sur Échap, puis aller dans -> Options -> Commandes \\ Cocher « Activer la touche d'interaction » et assignez l'option « Interagir avec la cible » à une touche \\ (si vous avez pris Océan profond, mer immense)
-[OC][L 38.21,28.75 Darkshore]==ATTENTION À VOTRE JAUGE DE SOUFFLE== \\ Nager sous l'eau vers l'arrière extérieur du navire \\ À l'emplacement de la flèche, appuyez sur votre touche « Interagir avec la cible » pour fouiller *Coffret de l'Aube argentée* depuis l'extérieur du navire \\ Si vous ne voulez pas faire ça, nagez sous l'eau jusqu'au niveau inférieur du navire puis fouiller *Coffret de l'Aube argentée* à l'intérieur \\ [QC982,1 Océan profond, mer immense]
-[OC][L 39.58,27.49 Darkshore]==ATTENTION À VOTRE JAUGE DE SOUFFLE== \\ Nager sous l'eau vers l'arrière extérieur du navire \\ À l'emplacement de la flèche, appuyez sur votre touche « Interagir avec la cible » pour fouiller *Coffret du Voile de brume* depuis l'extérieur du navire \\ Si vous ne voulez pas faire ça, nagez sous l'eau jusqu'au niveau inférieur du navire puis fouiller *Coffret du Voile de brume* à l'intérieur \\ [QC982,2 Océan profond, mer immense]
+[OC]Appuyer sur Échap, puis aller dans -> Options -> Commandes \\ Cocher « Activer la touche d'interaction » et assigner l'option « Interagir avec la cible » à une touche \\ (si vous avez pris Océan profond, mer immense)
+[OC][L 38.21,28.75 Darkshore]==ATTENTION À VOTRE JAUGE DE SOUFFLE== \\ Nager sous l'eau vers l'arrière extérieur du navire \\ À l'emplacement de la flèche, appuyer sur votre touche « Interagir avec la cible » pour fouiller *Coffret de l'Aube argentée* depuis l'extérieur du navire \\ Si vous ne voulez pas faire ça, nager sous l'eau jusqu'au niveau inférieur du navire puis fouiller *Coffret de l'Aube argentée* à l'intérieur \\ [QC982,1 Océan profond, mer immense]
+[OC][L 39.58,27.49 Darkshore]==ATTENTION À VOTRE JAUGE DE SOUFFLE== \\ Nager sous l'eau vers l'arrière extérieur du navire \\ À l'emplacement de la flèche, appuyer sur votre touche « Interagir avec la cible » pour fouiller *Coffret du Voile de brume* depuis l'extérieur du navire \\ Si vous ne voulez pas faire ça, nager sous l'eau jusqu'au niveau inférieur du navire puis fouiller *Coffret du Voile de brume* à l'intérieur \\ [QC982,2 Océan profond, mer immense]
 [G 40.17,28.76,55 Darkshore]Tuer *Batteurs de Sombrivage*. Les fouiller pour leurs *Oeils de batteur* \\ [QC1001,1 Bigobox 411]
 [G 41.9,31.34 Darkshore]Cliquer sur *Créature marine échouée* \\ Accepter [QA4723 La créature marine échouée]
 [G 41.96,28.62 Darkshore]Cliquer sur *Bigobox 411* au sol \\ Rendre [QT1001 Bigobox 411] \\ Accepter [QA1002 Bigobox 323]
@@ -95,7 +95,7 @@ Guidelime.registerGuide([==[
 [A Druid][OC][G 37.7,43.39 Darkshore]Retourner à Auberdine
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade]
 [A Hunter][OC][L 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade] \\ (ignorer si vous êtes déjà niveau 14 ou plus)
-[A Hunter][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)
+[A Hunter][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)
 [A Hunter,Druid][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Accepter [QA4812 Comme l'eau tombe en cascade]
 [G 37.77,44 Darkshore]Utiliser *Tube d'eau vide* au puits de lune d'Auberdine \\ [QC4812,1 Comme l'eau tombe en cascade][UI14338-]
 [A Cooking<10][OC]Tuer *Sélénien*. Les fouiller pour leurs Petits œufs \\ Servira à monter votre *Cuisine* jusqu'au niveau 10 plus tard \\ Récupérer [CI6889,10] \\ (si vous avez déjà rendu Le cristal rouge) \\ (uniquement si vous connaissez Cuisine)
@@ -139,11 +139,11 @@ Guidelime.registerGuide([==[
 [G 39.04,43.56 Darkshore]Parler à *Sentinelle Elissa Brise-stellaire* à l'étage \\ Accepter [QA965 La Tour d'Althalaxx]
 [A Cooking<50][A IT6889][OC][G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ [V]Acheter *Épices douces* chez lui jusqu'à avoir au moins autant de *Épices douces* que de *Petits œufs* actuellement \\ Récupérer 50x *Épices douces* \\ Récupérer 50x *Petit œuf*[TAR6301-]
 [G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Acheter *Verroterie brillante* et trois *Asticots* chez lui. Vous en aurez bientôt besoin pour une quête à Hurlevent \\ Récupérer [CI6529,1] \\ Récupérer [CI6530,3][TAR6301-]
-[O][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Rendre [QT982 Océan profond, mer immense] \\ Ne faites ceci que si la quête est prête avec les deux coffrets ; sinon cochez cette étape de retour.
+[O][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Rendre [QT982 Océan profond, mer immense] \\ Ne faire ceci que si la quête est prête avec les deux coffrets ; sinon cocher cette étape de retour.
 [G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Accepter [QA982 Océan profond, mer immense]
 [OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Rendre [QT982 Océan profond, mer immense]
 [A Cooking<50][A IT6889][OC][G 37.51,41.67 Darkshore]Aller à l'endroit indiqué
-[A Cooking<50][A IT6889][L 37.51,41.67 Darkshore]Se diriger vers *Feu de camp* au sol \\ Commencer *Cuisine* *Œufs cuits aux herbes*. Faites-le jusqu'à ce que votre *Cuisine* atteigne au moins le niveau 10 \\ Continuer à monter votre *Cuisine* jusqu'à épuisement des *Petits œufs* \\ Une quête du bois de la Pénombre exigera 50 ou plus en *Cuisine*. Vous pourrez aussi cuisiner sur le bateau bientôt \\ Cocher cette étape une fois tous les *Œufs cuits aux herbes* fabriqués
+[A Cooking<50][A IT6889][L 37.51,41.67 Darkshore]Se diriger vers *Feu de camp* au sol \\ Commencer *Cuisine* *Œufs cuits aux herbes*. Le faire jusqu'à ce que votre *Cuisine* atteigne au moins le niveau 10 \\ Continuer à monter votre *Cuisine* jusqu'à épuisement des *Petits œufs* \\ Une quête du bois de la Pénombre exigera 50 ou plus en *Cuisine*. Vous pourrez aussi cuisiner sur le bateau bientôt \\ Cocher cette étape une fois tous les *Œufs cuits aux herbes* fabriqués
 [A IT5469>4][A Cooking10][G 37.7,40.7 Darkshore]Parler à *Alanndarian Chantenuit* \\ Accepter [QA2178 Brouet de trotteur] \\ Rendre [QT2178 Brouet de trotteur]
 [OC][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT958 Les outils des Bien-nés]
 [G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Accepter [QA97914 Vers de nouveaux horizons]
@@ -179,7 +179,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
 [A Warrior][G 62.24,89.63 Ironforge]Parler à *Bixi Oscillognon*. \\ Apprendre *Armes de jet*. [LE Thrown 1 -]
 [A Warrior][G 61.18,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre*. \\ Apprendre *Masses à deux mains*. [LE TwoHandedMaces 1 -]
-[A Warrior][G 62.38,88.67 Ironforge]Parler à *Brenwyn Hiémacier* en bas \\ Acheter *Couteaux de lancer aiguisés* chez elle \\ Récupérer [CI3107,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)[TAR5120-]
+[A Warrior][G 62.38,88.67 Ironforge]Parler à *Brenwyn Hiémacier* en bas \\ Acheter *Couteaux de lancer aiguisés* chez elle \\ Récupérer [CI3107,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR5120-]
 [A Warrior][A IT3107][OC]Équiper *Couteaux de lancer aiguisés* \\ (si c'est une amélioration)[UI3107-]
 [G 18.1,51.6 Ironforge]Parler à *Brassefeu l'aubergiste* \\ Lier votre pierre de foyer à [S Ironforge][TAR5111-]
 [OC]Se rendre à Dun Morogh
@@ -204,7 +204,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres*. Les fouiller pour leurs *Trogg Stone Teeth* \\ Attention : *Eclaireurs Brisepierres* lancent *Tir* (sort à distance : 14-20 dégâts) \\ Zone à respawn rapide. Vous ne devriez pas avoir besoin de bouger d'ici \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi] \\ [QC267,1 La menace trogg]
 [G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres* ici. \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi]
 [OC]Se rendre à Thelsamar
-[O][L 36.72,41.97 Loch Modan]Si *Montagnard Kadrell* le propose, acceptez [QA1339 La mission du Montagnard Foudrepique]. Cocher cette étape s'il ne le propose pas.
+[O][L 36.72,41.97 Loch Modan]Si *Montagnard Kadrell* le propose, accepter [QA1339 La mission du Montagnard Foudrepique]. Cocher cette étape s'il ne le propose pas.
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat]
 [G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le [P Thelsamar] point de vol[TAR1572-]
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leurs *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leurs *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan
@@ -219,7 +219,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC][G 37.71,16.84,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
 [OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine de Silver Stream
 [G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs* dans la mine. Les fouiller pour *Equipement de mineur* \\ [QC307,1 Bas les pattes !]
-[A Warrior][OR][G 42.87,9.88 Loch Modan]Parler à *Nillen Andemar* \\ Acheter *Masse lourde à pointes* OU *Maillet en bois de fer* chez lui (s'ils sont dispo) \\ Si vous n'avez pas les moyens, farmez l'argent sur les *Rats des tunnels* proches jusqu'à avoir assez \\ Faire vite, un autre joueur pourrait l'acheter avant vous \\ Si vous ne voulez pas faire ça ou préférez acheter une arme moins chère/meilleure à l'HV bientôt, ignorez cette étape \\ Récupérer [CI4778,1] \\ Récupérer [CI4777,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)[TAR222-]
+[A Warrior][OR][G 42.87,9.88 Loch Modan]Parler à *Nillen Andemar* \\ Acheter *Masse lourde à pointes* OU *Maillet en bois de fer* chez lui (s'ils sont dispo) \\ Si vous n'avez pas les moyens, farmer l'argent sur les *Rats des tunnels* proches jusqu'à avoir assez \\ Faire vite, un autre joueur pourrait l'acheter avant vous \\ Si vous ne voulez pas faire ça ou préférez acheter une arme moins chère/meilleure à l'HV bientôt, ignorer cette étape \\ Récupérer [CI4778,1] \\ Récupérer [CI4777,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR222-]
 [A Warrior][A IT4778][OC]Équiper *Masse lourde à pointes* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI4778-]
 [A Warrior][A IT4777][OC]Équiper *Maillet en bois de fer* \\ (si c'est une amélioration)[UI4777-]
 [G 35.48,16.82,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
@@ -239,7 +239,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [G 65.93,65.62 Loch Modan]Parler à *Prospecteur Baguefer* \\ Accepter [QA298 Compte rendu d'avancement des fouilles]
 [G 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Accepter [QA257 La fanfaronnade d'un chasseur]
 [A Warrior,Hunter,Rogue,Druid][G 82.6,64 Loch Modan]Parler à *Kat Sampson* \\ [V]Acheter *Bottes agiles* chez elle s'il y en a[TAR954-]
-[G 80.09,64.16,60 Loch Modan]Tuer *Busards des montagnes* \\ Vous devez terminer cette quête et revenir vers *Daryl le Jeune* dans les 15 minutes. Si vous échouez, abandonnez-la et reprenez-la \\ [QC257,1 La fanfaronnade d'un chasseur]
+[G 80.09,64.16,60 Loch Modan]Tuer *Busards des montagnes* \\ Vous devez terminer cette quête et revenir vers *Daryl le Jeune* dans les 15 minutes. Si vous échouez, l'abandonner et la reprendre \\ [QC257,1 La fanfaronnade d'un chasseur]
 [OC][G 82.92,59.37,80 Loch Modan]Passer par ce point de passage
 [OC][G 83.28,62.97,25 Loch Modan]Se diriger vers *Daryl le Jeune*
 [G 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Rendre [QT257 La fanfaronnade d'un chasseur]
@@ -251,11 +251,11 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [G 54.72,38.15 Loch Modan]Tuer *Crocilisques du loch*. Les fouiller pour leurs *Viande* et *Peau* \\ [QC385,1 Chasse aux crocilisques] \\ [QC385,2 Chasse aux crocilisques]
 [G 81.76,61.66 Loch Modan]Parler à *Marek Cœur-de-fer* \\ Rendre [QT385 Chasse aux crocilisques] \\ Rendre [QT86758 Remuer le couteau dans la plaie]
 [OC][L 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Accepter [QA258 Le défi d'un chasseur] \\ (ignorer si vous êtes déjà niveau 16 ou plus)
-[OC][L 69.45,39.18 Loch Modan]Tuer *Anciens sangliers des montagnes* \\ Vous devez terminer cette quête et revenir vers *Daryl le Jeune* en 12 minutes. En cas d'échec, abandonnez-la et reprenez-la \\ [QC258,1 Le défi d'un chasseur]
+[OC][L 69.45,39.18 Loch Modan]Tuer *Anciens sangliers des montagnes* \\ Vous devez terminer cette quête et revenir vers *Daryl le Jeune* en 12 minutes. En cas d'échec, l'abandonner et la reprendre \\ [QC258,1 Le défi d'un chasseur]
 [OC][L 83.28,62.97 Loch Modan]Se diriger vers *Daryl le Jeune* \\ (si vous avez pris Le défi d'un chasseur)
 [OC][L 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Rendre [QT258 Le défi d'un chasseur]
 [XP16-2360 Farmer jusqu'à être à 2360 xp du niveau 16 (12.040/14.400)]
-[A Softcore][OC]Sauter hors du pavillon et mourir sur les monstres en dessous \\ Mourir et réapparaissez au cimetière de Thelsamar
+[A Softcore][OC]Sauter hors du pavillon et mourir sur les monstres en dessous \\ Mourir et réapparaître au cimetière de Thelsamar
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Parler à *Jern Casque-à-cornes* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
 [G 40.28,39.28,5 Loch Modan][G 39.62,39.64 Loch Modan]Parler à *Khara Eau-profonde* \\ Rendre [QT86614 L'argent des vagues]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
@@ -268,9 +268,9 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [A Druid][A IT15877][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][G 36.03,41.37 Moonglade]Utiliser *Colifichet du sanctuaire* à l'arbre du sanctuaire de Remulos \\ [QC29,1 L'épreuve du lac][UI15877-]
 [A Druid][G 36.52,40.1 Moonglade]Parler à *Tajarri* \\ Rendre [QT29 L'épreuve du lac] \\ Accepter [QA272 L'épreuve du lion de mer]
-Pierre de foyer vers [H Ironforge]. Si vous venez autrement, cochez cette étape en arrivant.
-[A Priest][O][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Acheter ce qui suit si vous en avez les moyens : \\ *Huile de sorcier mineure* et *Saugepoisson fumé* \\ Vérifier aussi les améliorations de *Baguette* à haut DPS utilisables maintenant ou bientôt \\ Cela apporte un gros gain de DPS dans les premiers niveaux. Si vous ne voulez pas ou ne pouvez pas, ignorez cette étape \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20] \\ (hôtel des ventes)[TAR9859-][TAR8720-][TAR8671-]
-[A Druid][O][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Acheter ce qui suit si vous en avez les moyens : \\ *Huile de sorcier mineure* et *Saugepoisson fumé* \\ Cela apporte un gros gain de DPS dans les premiers niveaux. Si vous ne voulez pas ou ne pouvez pas, ignorez cette étape \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20] \\ (hôtel des ventes)[TAR9859-][TAR8720-][TAR8671-]
+Pierre de foyer vers [H Ironforge]. Si vous venez autrement, cocher cette étape en arrivant.
+[A Priest][O][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Acheter ce qui suit si vous en avez les moyens : \\ *Huile de sorcier mineure* et *Saugepoisson fumé* \\ Vérifier aussi les améliorations de *Baguette* à haut DPS utilisables maintenant ou bientôt \\ Cela apporte un gros gain de DPS dans les premiers niveaux. Si vous ne voulez pas ou ne pouvez pas, ignorer cette étape \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20] \\ (hôtel des ventes)[TAR9859-][TAR8720-][TAR8671-]
+[A Druid][O][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Acheter ce qui suit si vous en avez les moyens : \\ *Huile de sorcier mineure* et *Saugepoisson fumé* \\ Cela apporte un gros gain de DPS dans les premiers niveaux. Si vous ne voulez pas ou ne pouvez pas, ignorer cette étape \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20] \\ (hôtel des ventes)[TAR9859-][TAR8720-][TAR8671-]
 [A Hunter][G 69.88,82.91 Ironforge]Parler à *Regnus Tonnegranit* \\ [T]Apprendre vos sorts de classe[TAR5117-]
 [A Priest][G 23.22,7.19 Ironforge]Parler à *Grand prêtre Rohan* \\ [T]Apprendre vos sorts de classe[TAR11406-]
 [A Rogue][G 51.49,15.33 Ironforge]Parler à *Phenwick* \\ [T]Apprendre vos sorts de classe[TAR5167-]

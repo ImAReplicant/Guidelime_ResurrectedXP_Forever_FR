@@ -36,7 +36,7 @@ Guidelime.registerGuide([==[
 [G 40.63,59.65 The Hinterlands]Fouiller *Tragan pourpre* sous l'eau \\ [QC2641,1 L'ingrédient secret de Sprinkle]
 [OC][G 11.07,46.15 The Hinterlands]Aller à l'endroit indiqué
 [OC][L 11.07,46.15 The Hinterlands]Parler à *Guthrum Tonnepoing* \\ Prendre le vol vers [F]Maleterres de l'Ouest[TAR8018-]
-[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5090 Un appel aux armes : les Maleterres] \\ Accepter [QA5092 Nettoyer le passage] \\ (uniquement si vous êtes sur Un appel aux armes : les Maleterres : sinon cochez l'étape)
+[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5090 Un appel aux armes : les Maleterres] \\ Accepter [QA5092 Nettoyer le passage] \\ (uniquement si vous êtes sur Un appel aux armes : les Maleterres : sinon cocher l'étape)
 [A Paladin][G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT8415 La pointe du Noroît] \\ Accepter [QA8414 La dissipation du mal]
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA5401 Brevet de l'Aube d'argent] \\ Rendre [QA5401-][QT5401 Brevet de l'Aube d'argent]
 [O]Équiper *Brevet de l'Aube d'argent* avant de tuer du Fléau pour qu'ils lâchent *Brevet de l'Aube d'argent*. Cocher cette étape une fois équipé, ou si vous ignorez les pierres du Fléau.[UI12846-]
@@ -53,10 +53,10 @@ Guidelime.registerGuide([==[
 [G 38.4,54.05 Western Plaguelands]Parler à *Janice Gangrepierre* à l'étage \\ Accepter [QA5021 Mieux vaut tard que jamais]
 [OC][G 38.05,54.56,8 Western Plaguelands]Passer par ce point de passage
 [OC][G 38.58,55.33,6 Western Plaguelands]Sortir de la maison \\ Entrer dans la grange
-[G 38.72,55.24 Western Plaguelands]Cliquer sur *Colis de Janice* au sol \\ Sort de 5 secondes d'incantation \\ Vous pouvez le faire depuis derrière le mur pour éviter d'aggro l'intérieur \\ Éviter d'aggro les *Scarlets* devant la grange. Si ça arrive, fuyez \\ Rendre [QT5021 Mieux vaut tard que jamais] \\ Accepter [QA5022 Mieux vaut tard que jamais]
-[A Hunter][XP52-16950 Farmer jusqu'à être à 16950 xp du niveau 52] \\ S'il vous manque encore de l'expérience, faites une quête de chaudron de plus pour arriver au bon niveau
+[G 38.72,55.24 Western Plaguelands]Cliquer sur *Colis de Janice* au sol \\ Sort de 5 secondes d'incantation \\ Vous pouvez le faire depuis derrière le mur pour éviter d'aggro l'intérieur \\ Éviter d'aggro les *Scarlets* devant la grange. Si ça arrive, fuir \\ Rendre [QT5021 Mieux vaut tard que jamais] \\ Accepter [QA5022 Mieux vaut tard que jamais]
+[A Hunter][XP52-16950 Farmer jusqu'à être à 16950 xp du niveau 52] \\ S'il vous manque encore de l'expérience, faire une quête de chaudron de plus pour arriver au bon niveau
 [A Paladin][G 37.19,56.86 Western Plaguelands]Tuer n'importe lequel des *Scourge*. Les fouiller pour leurs *Pierres du Fléau des serviteurs* \\ [QC8414,1 La dissipation du mal]
-[A Softcore][OC]Mourir et réapparaissez auprès du Gardien des esprits du camp du Souffle-glacé[TAR6491-]
+[A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits du camp du Souffle-glacé[TAR6491-]
 [OC]Se rendre au camp du Souffle-glacé
 [G 42.97,84.5 Western Plaguelands]Parler à *Grande prêtresse MacDonnell* \\ Rendre [QT5217 Retour au camp du Noroît]
 [A Paladin][G 51.99,82.85 Western Plaguelands]Parler à *Grand prêtre Thel'danis* \\ Rendre [QT8414 La dissipation du mal] \\ Accepter [QA8416 Pierres du Fléau inertes]

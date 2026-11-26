@@ -40,70 +40,6 @@ GROUPS = {
     "RestedXP Forever Dungeon Route (A)": "RestedXP Forever Donjons (A)",
 }
 
-# Le guide utilise l'infinitif ("Parler à", "Tuer") : on ramene les rares formes
-# en imperatif-vouvoiement a l'infinitif pour garder un registre unique.
-VOUS_TO_INF = {
-    "achetez": "acheter", "abandonnez": "abandonner", "acceptez": "accepter", "allez": "aller",
-    "apprenez": "apprendre", "assurez-vous": "s'assurer", "attendez": "attendre", "cherchez": "chercher",
-    "cliquez": "cliquer", "cochez": "cocher", "continuez": "continuer", "courez": "courir",
-    "déposez": "déposer", "descendez": "descendre", "déplacez-vous": "se déplacer", "détruisez": "détruire",
-    "éloignez-vous": "s'éloigner", "entrez": "entrer", "équipez": "équiper", "escortez": "escorter",
-    "essayez": "essayer", "évitez": "éviter", "faites": "faire", "farmez": "farmer", "fouillez": "fouiller",
-    "gardez": "garder", "guettez": "guetter", "ignorez": "ignorer", "jetez": "jeter", "lancez": "lancer",
-    "mettez": "mettre", "montez": "monter", "mourez": "mourir", "nagez": "nager", "notez": "noter",
-    "accumulez": "accumuler", "appuyez": "appuyer", "choisissez": "choisir", "comptez": "compter",
-    "déséquipez": "déséquiper", "kitez": "kiter", "priorisez": "prioriser", "regardez": "regarder",
-    "reprenez": "reprendre", "sélectionnez": "sélectionner", "validez": "valider",
-    "approchez": "approcher", "apportez": "apporter", "arrêtez": "arrêter", "attaquez": "attaquer",
-    "canalisez": "canaliser", "ciblez": "cibler", "commencez": "commencer", "contournez": "contourner",
-    "créez": "créer", "défendez": "défendre", "donnez": "donner", "envoyez": "envoyer",
-    "escaladez": "escalader", "finissez": "finir", "glissez": "glisser", "maniez": "manier",
-    "mangez": "manger", "minez": "miner", "obtenez": "obtenir", "partez": "partir",
-    "plongez": "plonger", "posez": "poser", "rapportez": "rapporter", "remontez": "remonter",
-    "renvoyez": "renvoyer", "rééquipez": "rééquiper", "ressortez": "ressortir", "tapez": "taper",
-    "trouvez": "trouver", "vainquez": "vaincre", "surveillez": "surveiller",
-    "oubliez": "oublier", "ouvrez": "ouvrir", "ouvrez-vous": "s'ouvrir", "parlez": "parler",
-    "passez": "passer", "pensez": "penser", "placez": "placer", "prenez": "prendre",
-    "préparez-vous": "se préparer", "ramassez": "ramasser", "récoltez": "récolter", "rendez": "rendre",
-    "rendez-vous": "se rendre", "réparez": "réparer", "restez": "rester", "retirez": "retirer",
-    "retournez": "retourner", "rejoignez": "rejoindre", "sautez": "sauter", "sortez": "sortir",
-    "suivez": "suivre", "supprimez": "supprimer", "terminez": "terminer", "traversez": "traverser",
-    "tuez": "tuer", "utilisez": "utiliser", "vendez": "vendre", "vérifiez": "vérifier",
-}
-
-
-def _inf(word):
-    inf = VOUS_TO_INF.get(word.lower())
-    if inf is None:
-        return None
-    return inf[0].upper() + inf[1:] if word[:1].isupper() else inf
-
-
-def normalize_register(text):
-    # le guide utilise l'infinitif partout : chaque verbe vouvoye d'un segment est ramene
-    parts = re.split(r"(\. |; |! |\? |: | et | puis )", text)
-    for i in range(0, len(parts), 2):
-        parts[i] = _normalize_segment(parts[i])
-    return "".join(parts)
-
-
-def _normalize_segment(text):
-    prefix = ""
-    body = text
-    if body.startswith("("):
-        prefix, body = "(", body[1:]
-    m = re.match(r"^(?:Ne|N')\s*(?:vous\s+)?(\S+?)(?:\s+pas\b|')", body)
-    if m:
-        inf = _inf(m.group(1))
-        if inf:
-            rest = body[m.end():].strip()
-            return prefix + "Ne pas " + inf + (" " + rest if rest else "")
-    m = re.match(r"^(\S+?)(?=[\s,.)]|$)", body)
-    if m:
-        inf = _inf(m.group(1))
-        if inf:
-            return prefix + inf + body[m.end():]
-    return text
 PATTERNS = [
     # conditions monetaires et de niveau : traduction mecanique, sans nom propre
     (re.compile(r"^\(Only if you have at least (\d+)s (\d+)c\)$"),
@@ -118,24 +54,24 @@ PATTERNS = [
      r"(uniquement si vous avez moins de \1 pièces d'argent)"),
     (re.compile(r"^\(From level ([\d.]+)\)$"), r"(à partir du niveau \1)"),
     (re.compile(r"^\(Skip if you are already level (\d+) or higher\)$"),
-     r"(ignorez si vous êtes déjà niveau \1 ou plus)"),
+     r"(ignorer si vous êtes déjà niveau \1 ou plus)"),
     (re.compile(r"^\(Skip if you are above level (\d+)\)$"),
-     r"(ignorez si vous êtes au-dessus du niveau \1)"),
+     r"(ignorer si vous êtes au-dessus du niveau \1)"),
     (re.compile(r"^\(Skip if you are above level (\d+): tick it off\)$"),
-     r"(ignorez si vous êtes au-dessus du niveau \1 : cochez l'étape)"),
+     r"(ignorer si vous êtes au-dessus du niveau \1 : cocher l'étape)"),
     (re.compile(r"^\(choose reward (\d+)\)$"), r"(choisir la récompense \1)"),
     (re.compile(r"^\(Tick this off if you do not learn (.+)\)$"),
-     r"(cochez si vous n'apprenez pas \1)"),
+     r"(cocher si vous n'apprenez pas \1)"),
     (re.compile(r"^\(Skip this if you already know (.+?) \(Rank (\d+)\): tick it off\)$"),
-     r"(ignorez si vous connaissez déjà \1 (rang \2) : cochez l'étape)"),
+     r"(ignorer si vous connaissez déjà \1 (rang \2) : cocher l'étape)"),
     (re.compile(r"^\(Skip this if you already know (.+?) \(Rank (\d+)\)\)$"),
-     r"(ignorez si vous connaissez déjà \1 (rang \2))"),
+     r"(ignorer si vous connaissez déjà \1 (rang \2))"),
     (re.compile(r"^\(Skip this if you already know this rank of (.+?)\)$"),
-     r"(ignorez si vous connaissez déjà ce rang de \1)"),
+     r"(ignorer si vous connaissez déjà ce rang de \1)"),
     (re.compile(r"^\(Skip this if you already know (.+?): tick it off\)$"),
-     r"(ignorez si vous connaissez déjà \1 : cochez l'étape)"),
+     r"(ignorer si vous connaissez déjà \1 : cocher l'étape)"),
     (re.compile(r"^\(Skip this if you already know (.+?)\)$"),
-     r"(ignorez si vous connaissez déjà \1)"),
+     r"(ignorer si vous connaissez déjà \1)"),
     (re.compile(r"^Abandon (.+)$"), r"Abandonner \1"),
     # textes des balises [XP ...]
     (re.compile(r"^Grind to level (\d+)$"), r"Farmer jusqu'au niveau \1"),
@@ -343,7 +279,7 @@ class Translator:
                 value = re.sub(r"^(?:Les|Le|La|L')\s*", "", value)
             return "*" + value + "*"
 
-        out = normalize_register(re.sub(r"\{N\}", repl, fr))
+        out = re.sub(r"\{N\}", repl, fr)
         # accord du possessif : « son *Tête* » -> « sa *Tête* » (les noms FR sont un ensemble clos,
         # la liste ci-dessous suffit ; tout le reste reste au masculin comme avant)
         return re.sub(r"\bson \*([^*]+)\*", _possessive, out)
@@ -431,8 +367,6 @@ def selftest():
     assert pluralize_fr("Bottes") == "Bottes"
     assert "Kobold" in singular_candidates("Kobolds")
     assert "Sack of Oats" in singular_candidates("Sacks of Oats")
-    assert normalize_register("Parlez à X et attendez une minute") == "Parler à X et attendre une minute"
-    assert normalize_register("Ignorez cette étape") == "Ignorer cette étape"
     # un objet achete chez un PNJ ne doit pas heriter du nom du PNJ
     assert t.resolve_name("Agile Boots") != "Kat"
     assert t.resolve_name("Corruption") != "Drusilla La Salle"

@@ -7,19 +7,19 @@ Guidelime.registerGuide([==[
 [A Warrior][OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Austrivage[TAR1573-]
 [A Warrior][G 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ Rendre [QT1791 La Vigie des vents] \\ Accepter [QA1712 Cyclonien]
 [A Warrior][G 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ Accepter [QA1712 Cyclonien]
-[A Warrior][A Softcore][OC]Mourir volontairement et réapparaissez à Austrivage \\ (ignorer si vous êtes déjà à Forgefer)[TAR6491-]
+[A Warrior][A Softcore][OC]Mourir volontairement et réapparaître à Austrivage \\ (ignorer si vous êtes déjà à Forgefer)[TAR6491-]
 [A Warrior][A Hardcore][OC][L 42.92,85.06 Western Plaguelands]Parler à *Bibilfaz Siffleplume* \\ Prendre le vol vers [F]Austrivage \\ (ignorer si vous êtes déjà à Forgefer)[TAR12596-]
 [A Warrior][OC][L 50.57,69.7 Hillsbrad Foothills]Se rendre au quai d'Austrivage. Prendre le bateau pour Sombrivage \\ Monter votre *Secourisme* en attendant \\ (ignorer si vous êtes déjà à Forgefer)
 [A Mage][OC]Se téléporter à Darnassus \\ (uniquement si vous connaissez Téléportation : Darnassus)
 [A Mage][OC][L 29.47,41.4 Darnassus]Traverser le portail violet vers le village de Rut'theran
-[A Mage][OC][L 58.39,94.01 Teldrassil]Depuis le village de Rut'theran, parlez à *Vesprystus* \\ Prendre le vol vers [F]Pic des Serres-Rocheuses[TAR3838-]
+[A Mage][OC][L 58.39,94.01 Teldrassil]Depuis le village de Rut'theran, parler à *Vesprystus* \\ Prendre le vol vers [F]Pic des Serres-Rocheuses[TAR3838-]
 [A Mage][OC]Se téléporter à Hurlevent \\ (uniquement si vous êtes à Forgefer)
 [A Warrior][OC]Prendre le tram vers Hurlevent \\ (ignorer si vous êtes déjà à Sombrivage)
 [A Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][G 76.61,51.28,10 Ironforge]Prendre le tram vers Hurlevent \\ (ignorer si vous êtes déjà à Sombrivage)
 [A Warrior][OC]Prendre le bateau pour Sombrivage
 [A Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][G 22.61,56.08 Stormwind City]Prendre le bateau pour Sombrivage \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)
 [A Mage][OC][L 22.61,56.08 Stormwind City]Prendre le bateau pour Sombrivage \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses) \\ (uniquement si vous êtes à Hurlevent)
-[OC][L 36.34,45.57 Darkshore]Depuis Auberdine, parlez à *Caylais Plumelune* \\ Prendre le vol vers le pic des Serres-Rocheuses \\ Si vous avez volé avec *Vesprystus*, continuez aux Serres-Rocheuses.[TAR3841-]
+[OC][L 36.34,45.57 Darkshore]Depuis Auberdine, parler à *Caylais Plumelune* \\ Prendre le vol vers le pic des Serres-Rocheuses \\ Si vous avez volé avec *Vesprystus*, continuer aux Serres-Rocheuses.[TAR3841-]
 [OC][L 50.29,52.94 Stonetalon Mountains]Monter par le chemin de terre au nord de la retraite du Rocher-du-Soleil
 [OC][L 40.75,52.58 Stonetalon Mountains]Cliquer sur *Litière de poche* sur la caisse \\ Rendre [QT79192 Tort-tue] \\ Accepter [QA79980 Décaniller]
 [OC][L 40.19,50.8 Stonetalon Mountains]Suivre le sentier à travers les montagnes
@@ -39,8 +39,8 @@ Guidelime.registerGuide([==[
 [G 36.11,30.45 Desolace]Cliquer sur *Coffre de Karnitol* au sol \\ Rendre [QT1454 L'épave de Karnitol] \\ Accepter [QA1455 L'épave de Karnitol]
 [G 36.07,30.41 Desolace]Cliquer sur *Journal de Rackmore* sur le petit tonnelet \\ Accepter [QA6161 Revendiquer le trésor de Rackmore !]
 [A Warrior,Paladin,Rogue,Priest,Mage,Druid][A IT5996][OC]Utiliser *Breuvage de respiration aquatique*[UI5996-]
-[A Warlock][OC]Buffez-vous avec *Respiration interminable*
-[A Shaman][A IT17057][OC]Buffez-vous avec *Respiration aquatique*
+[A Warlock][OC]Se buffer avec *Respiration interminable*
+[A Shaman][A IT17057][OC]Se buffer avec *Respiration aquatique*
 [G 33.2,31.6 Desolace]Tuer *Pinceurs Claquesecs* et *Rampants Claquesecs*. Les fouiller pour *Clé d'argent de Rackmore* \\ [QC6161,1 Revendiquer le trésor de Rackmore !]
 [G 60.86,61.86 Desolace]Parler à *Smeed Fouillevis* \\ Accepter [QA5561 Le rassemblement des kodos]
 [G 69.4,73.4 Desolace]Tuer *Magram Centaurs*. Les fouiller pour leurs *Oreilles* \\ Continuer à tuer *Magram Centaurs* jusqu'à atteindre la réputation *Friendly* avec les centaures du clan Gelkis \\ [QC1387,1 La prime aux centaures] \\ [QC1382,1 Une étrange alliance]
@@ -64,7 +64,7 @@ Guidelime.registerGuide([==[
 [G 53.01,29.08 Desolace]Tuer *Tyranis Malem*. Le fouiller pour son *Pendentif* \\ [QC1439,1 À la recherche de Tyranis]
 [OC][G 55.31,27.45,25 Desolace]Retourner vers *Dalinda Malem*
 [OC][G 54.86,26.12 Desolace]Parler à *Dalinda Malem* \\ Rendre [QT1439 À la recherche de Tyranis]
-[G 54.86,26.12 Desolace]Parler à *Dalinda Malem* \\ Cela lancera une quête d'escorte \\ Accepter [QA1440 Le retour vers Vahlarriel] \\ (maintenez Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
+[G 54.86,26.12 Desolace]Parler à *Dalinda Malem* \\ Cela lancera une quête d'escorte \\ Accepter [QA1440 Le retour vers Vahlarriel] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 58.26,30.94 Desolace]Sortir de la forteresse de la Hache-tonnerre en sécurité avec *Dalinda Malem* \\ [QC1440,1 Le retour vers Vahlarriel]
 [G 54.2,30.4,50 Desolace]Tuer *Augures de la Lames ardentes*, *Saccageurs de la Lames ardentes*, *Adeptes de la Lames ardentes* et *Gangreliges de la Lames ardentes* \\ [QC97284,1 La vengeance de Vahlarriel] \\ [QC97284,2 La vengeance de Vahlarriel] \\ [QC97284,3 La vengeance de Vahlarriel] \\ [QC97284,4 La vengeance de Vahlarriel]
 [G 38.88,27.16 Desolace]Parler à *Azore Aldamort* \\ Rendre [QT5741 Sceptre de lumière] \\ Accepter [QA6027 Le Livre des Anciens]
@@ -78,16 +78,16 @@ Guidelime.registerGuide([==[
 [G 38.88,27.16 Desolace]Parler à *Azore Aldamort* \\ Rendre [QT6027 Le Livre des Anciens]
 [G 36.23,79.25 Desolace]Parler à *Uthek la Sage* \\ Rendre [QT1384 Raid sur les Kolkar] \\ Accepter [QA1370 Voleur de viande]
 [OC]Fouiller *Os de kodo* autour du cimetière \\ Les fouiller peut faire apparaître *Apparitions de kodo*. Les *Apparitions de kodo* ne lâchent pas *Os de kodo* \\ [QC5501,1 Collectionneur d'os]
-[G 51.67,58.24 Desolace][L 60.86,61.86 Desolace]Utiliser *Kombobulateur kodo* sur *Anciens kodos* et *Kodos mourants*. Ramenez-les à *Smeed* \\ Vous ne pouvez rapporter qu'un *Kodo dompté* à la fois \\ Parler à *Kodo dompté* une fois ramené à *Smeed* \\ [QC5561,1 Le rassemblement des kodos] \\ (ignorer si vous êtes au-dessus du niveau 36 : cocher l'étape)[UI13892-]
+[G 51.67,58.24 Desolace][L 60.86,61.86 Desolace]Utiliser *Kombobulateur kodo* sur *Anciens kodos* et *Kodos mourants*. Les ramener à *Smeed* \\ Vous ne pouvez rapporter qu'un *Kodo dompté* à la fois \\ Parler à *Kodo dompté* une fois ramené à *Smeed* \\ [QC5561,1 Le rassemblement des kodos] \\ (ignorer si vous êtes au-dessus du niveau 36 : cocher l'étape)[UI13892-]
 [G 52.5,58.56 Desolace]Fouiller *Os de kodo* autour du cimetière \\ Les fouiller peut faire apparaître *Apparitions de kodo*. Les *Apparitions de kodo* ne lâchent pas *Os de kodo* \\ [QC5501,1 Collectionneur d'os]
 [OC][G 60.86,61.86 Desolace]Parler à *Smeed Fouillevis* \\ Rendre [QT5561 Le rassemblement des kodos]
-[OC]Si vous êtes au-dessus du niveau 36 et que *Le rassemblement des kodos* est encore inachevée, abandonnez-la \\ (si Guidelime réaffiche la ligne précédente qui accepte *Le rassemblement des kodos* après que vous l'ayez abandonnée : cocher cette ligne)
+[OC]Si vous êtes au-dessus du niveau 36 et que *Le rassemblement des kodos* est encore inachevée, l'abandonner \\ (si Guidelime réaffiche la ligne précédente qui accepte *Le rassemblement des kodos* après que vous l'ayez abandonnée : cocher cette ligne)
 [G 70.9,75.5,50 Desolace]Ouvrir *Sacs de viande*. Les fouiller pour *Viandes grossièrements séchées* \\ [QC1370,1 Voleur de viande]
 [G 52.19,57.5,70 Desolace]Tuer *Vieux kodos*. Les fouiller pour leurs *Peaux de vieux kodos* \\ Vous devez faire cette étape maintenant \\ [QC1459,2 Des réactifs pour les Récupérateurs]
 [OC]Tuer *Scorpashis mordeurs*, *Flagellants scorpashis* et *Empoisonneurs scorpashis*. Les fouiller pour leurs *Venin* \\ [QC1459,1 Des réactifs pour les Récupérateurs]
 [G 62.32,38.98 Desolace]Parler à *Bibbly F'ibulleur* \\ Rendre [QT5501 Collectionneur d'os]
 [G 43.6,75.2 Desolace]Tuer *Scorpashis mordeurs*, *Flagellants scorpashis* et *Empoisonneurs scorpashis*. Les fouiller pour leurs *Venin* \\ Vous devrez peut-être tuer *Basilics Mâchesables* pour forcer l'apparition de *Scorpashis mordeurs* et *Flagellants scorpashis* \\ Vous devez faire cette étape maintenant \\ [QC1459,1 Des réactifs pour les Récupérateurs]
-[A Softcore][OC]Si vous êtes encore près de la chasse aux scorpashi et voulez prendre le raccourci, mourez ici et ressuscitez auprès de *Gardien des âmes*. Si vous marchez ou avez déjà réapparu, continuez vers le point de passage suivant.[TAR6491-]
+[A Softcore][OC]Si vous êtes encore près de la chasse aux scorpashi et voulez prendre le raccourci, mourir ici et ressusciter auprès de *Gardien des âmes*. Si vous marchez ou avez déjà réapparu, continuer vers le point de passage suivant.[TAR6491-]
 [OC][G 36.23,79.25,80 Desolace]Se rendre à *Uthek la Sage*, au sud de la Désolace
 [G 36.23,79.25 Desolace]Parler à *Uthek la Sage* \\ Rendre [QT1370 Voleur de viande] \\ Accepter [QA1373 Ongeku]
 [A Warrior,Rogue]Retourner à l'auberge [H Nijel's Point] \\ Acheter de la nourriture si nécessaire

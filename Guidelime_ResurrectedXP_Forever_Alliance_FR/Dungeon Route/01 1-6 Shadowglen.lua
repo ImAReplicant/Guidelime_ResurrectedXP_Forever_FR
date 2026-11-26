@@ -30,7 +30,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 57.9,45.1 Teldrassil]Parler à *Tarindrella* \\ Rendre [QT458 La Protectrice sylvestre] \\ Accepter [QA459 La Protectrice sylvestre] \\ Accepter [QA97977 L'appel de la nature]
 [A Rogue][G 58.69,44.27 Teldrassil]Parler à *Conservateur Ilthalaine* \\ Rendre [QT456 L'Equilibre de la nature] \\ Accepter [QA457 L'Equilibre de la nature]
 [A Priest][G 58.69,44.27 Teldrassil]Parler à *Conservateur Ilthalaine* \\ Rendre [QT456 L'Equilibre de la nature] \\ Accepter [QA457 L'Equilibre de la nature] \\ Accepter [QA3119 Sceau béni]
-[A Druid][OC]Lancer *Colère* jusqu'à épuisement du mana, repassez en *Melee* jusqu'à être à fond, puis recommencez
+[A Druid][OC]Lancer *Colère* jusqu'à épuisement du mana, repasser en *Melee* jusqu'à être à fond, puis recommencer
 [A Druid][G 54.69,43.95 Teldrassil]Tuer *Grell* et *Grellide*. Les fouiller pour leurs *Gangremousse* \\ Fouiller *Totems pins-tordu* dans les camps de grells \\ [QC459,1 La Protectrice sylvestre] \\ [QC97977,1 L'appel de la nature]
 [A NightElf,Druid][G 54.69,43.95 Teldrassil]Fouiller *Gangremousse* sur les *Grell* et *Grellide* ici. \\ [QC459,1 La Protectrice sylvestre]
 [A Druid][OC]Tuer *Sangliers des chardons* en allant vers Iverron. Pas besoin de terminer maintenant \\ [QC457,2 L'Equilibre de la nature]
@@ -48,7 +48,7 @@ Farmer jusqu'au [XP3]
 [A Hunter,Druid]Farmer jusqu'au [XP4-40]
 [A Druid][G 57.8,40.97,25 Teldrassil][G 58.63,40.29 Teldrassil]Monter dans l'arbre d'Aldrassil \\ Parler à *Mardant Chênefort* \\ Rendre [QT3120 Sceau verdoyant] \\ Apprendre *Éclat lunaire*
 [A Hunter][G 57.8,40.97,25 Teldrassil][G 58.66,40.45 Teldrassil]Monter dans l'arbre d'Aldrassil \\ Parler à *Ayanna Vassanfin* \\ Rendre [QT3117 Sceau gravé] \\ Apprendre Piqûre de serpent
-[A Druid][OC]Arrêter complètement de lancer *Colère* ! N'utilisez plus que *Melee* et *Éclat lunaire* désormais ! \\ Essayer de ne lancer Éclat lunaire qu'après une attaque de mêlée pour ne pas réinitialiser votre cycle de frappe !
+[A Druid][OC]Arrêter complètement de lancer *Colère* ! N'utiliser plus que *Melee* et *Éclat lunaire* désormais ! \\ Essayer de ne lancer Éclat lunaire qu'après une attaque de mêlée pour ne pas réinitialiser votre cycle de frappe !
 [G 57.95,38.2,10 Teldrassil]Fouiller *Lys pétale de lune* au sol \\ [QC3521,2 Antidote d'Iverron]
 [G 56.8,31.7 Teldrassil]Tuer *Araignées Tissebois*. Les fouiller pour leurs *Ichor* et *Venom Sacs* \\ [QC3521,3 Antidote d'Iverron] \\ [QC916,1 Le venin des Tissebois]
 [G 56.8,31.7 Teldrassil]Fouiller *Ichor d'araignée Tissebois* sur les *Araignées Tissebois*. \\ [QC3521,3 Antidote d'Iverron]
@@ -71,7 +71,7 @@ Farmer jusqu'au [XP3]
 [OR][QA97236 -][G 57,26.4 Teldrassil]Tuer *Githyiss la Vile* et fouiller *Crochet de Githyiss*. \\ Récupérer [CI277190,1]
 [G 57,26.4 Teldrassil]Fouiller *Oeuf d'araignée Tissebois* au sol au fond de la grotte. \\ [QC917,1 L'œuf d'araignée Tissebois]
 [A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
-[G 57.81,41.65 Teldrassil]Utiliser *Crochet de Githyiss* pour accepter la quête. S'il vous manque le croc, fouillez *Githyiss la Vile* dans la grotte de Tissombre \\ Parler à *Gilshalan Marche-vent* \\ Accepter [QA97236 Crochet de Githyiss] \\ Rendre [QT97236 Crochet de Githyiss] \\ Rendre [QT917 L'œuf d'araignée Tissebois] \\ Accepter [QA920 Les appels de Tenaron][UI277190-]
+[G 57.81,41.65 Teldrassil]Utiliser *Crochet de Githyiss* pour accepter la quête. S'il vous manque le croc, fouiller *Githyiss la Vile* dans la grotte de Tissombre \\ Parler à *Gilshalan Marche-vent* \\ Accepter [QA97236 Crochet de Githyiss] \\ Rendre [QT97236 Crochet de Githyiss] \\ Rendre [QT917 L'œuf d'araignée Tissebois] \\ Accepter [QA920 Les appels de Tenaron][UI277190-]
 [G 57.8,40.97,25 Teldrassil][G 59.06,39.45 Teldrassil]Monter dans l'arbre d'Aldrassil \\ Parler à *Tenaron Poignorage* \\ Rendre [QT920 Les appels de Tenaron] \\ Accepter [QA921 La couronne de la Terre]
 [A Warrior,Hunter,Priest,Druid][OC][L 59.9,33 Teldrassil]Utiliser *Fiole de cristal* au puits de lune \\ [QC921,1 La couronne de la Terre][UI5185-]
 [A Warrior,Hunter,Priest,Druid][G 59.8,34.1 Teldrassil]Tuer *Sabres-de-nuit galeux* et *Sangliers des chardons* \\ [QC457,1 L'Equilibre de la nature] \\ [QC457,2 L'Equilibre de la nature]

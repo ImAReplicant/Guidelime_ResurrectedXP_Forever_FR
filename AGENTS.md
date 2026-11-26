@@ -95,8 +95,12 @@ modifiés et les restes à traduire ; si l'amont n'a pas bougé, il ne produit r
   `glossaire/trad/{29,30,32}-*.json`, `Guidelime_FR_Dump/`. On édite la source, puis on relance la chaîne.
 - **Toute modification d'un guide sous `upstream/` exige `build_fr.py` + `validate.py` dans le même
   commit** : la CI échoue sinon (« fichiers générés non à jour »).
-- Le français du guide est à l'**infinitif** en début d'instruction (« Parler à », « Cocher ») ; les
-  possessifs suivent le genre du nom (`sa *Tête*`, `son *Collier*`, liste `FEMININE` dans `build_fr.py`).
+- Le français du guide est à l'**infinitif** en début d'instruction (« Parler à », « Cocher »), et le
+  pronom passe **devant** l'infinitif (« Les fouiller », « L'utiliser », « Se placer »). La règle porte sur
+  la **source** (le glossaire), pas sur une transformation : `validate.py` échoue si un segment commence
+  par un verbe en `-ez` ou un impératif irrégulier (`Faites`, `Dites`, `Soyez`, `Veuillez`), hors condition
+  « si vous … ». Le milieu de phrase (après une virgule) n'est pas contrôlé. Les possessifs suivent le genre
+  du nom (`sa *Tête*`, `son *Collier*`, liste `FEMININE` dans `build_fr.py`).
 - Dans le glossaire, une clé et sa valeur doivent avoir **le même nombre de `{N}`** (sinon la traduction
   est ignorée et le build échoue).
 - **Ne jamais traduire** les noms de zones dans `[G …]`/`[L …]`, les classes/races de `[A …]`/`[GA …]`,

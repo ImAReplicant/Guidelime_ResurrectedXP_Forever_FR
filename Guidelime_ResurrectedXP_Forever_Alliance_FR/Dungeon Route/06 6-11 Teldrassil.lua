@@ -7,7 +7,7 @@ Guidelime.registerGuide([==[
 [O]Tuer *Sabres-de-nuit*. Les fouiller pour leurs *Crocs* \\ Tuer *Hibous Strigids*. Les fouiller pour leurs *Plumes* \\ Tuer *Rôdeuses Tissebois*. Les fouiller pour leurs *Soie* \\ Attention : les *Sabres-de-nuit* et *Hibous Strigids* sont très rapides ! *Hibous Strigids* aggro aussi les autres *Owls* si vous passez à côté en combat contre l'un d'eux \\ [QC488,1 Les commandements de Zenn] \\ [QC488,2 Les commandements de Zenn] \\ [QC488,3 Les commandements de Zenn]
 [O]Tuer *Rôdeuses Tissebois* et *Crocs-venin Tissebois*. Les fouiller pour leurs *Petites pattes d'araignée* \\ Vous en aurez besoin pour une quête ultérieure \\ Récupérer [CI5465,7]
 [G 57.64,56.68 Teldrassil]Parler à *Lyreena Lamebrune* \\ Rendre [QT96630 L'aventurière] \\ Accepter [QA96606 Les grands espaces sauvages]
-[G 57.59,56.64 Teldrassil]Utiliser l'émote /sit près du feu de camp et rester assis une minute pour valider l'objectif \\ Si vous ne validez pas la quête en vous asseyant, abandonnez-la et reprenez-la ! \\ [QC96606,1 Les grands espaces sauvages] \\ [QC96606,2 Les grands espaces sauvages]
+[G 57.59,56.64 Teldrassil]Utiliser l'émote /sit près du feu de camp et rester assis une minute pour valider l'objectif \\ Si vous ne validez pas la quête en vous asseyant, l'abandonner et la reprendre ! \\ [QC96606,1 Les grands espaces sauvages] \\ [QC96606,2 Les grands espaces sauvages]
 [G 57.64,56.68 Teldrassil]Parler à *Lyreena Lamebrune* \\ Rendre [QT96606 Les grands espaces sauvages] \\ Accepter [QA96634 Introduction au camping : la cuisine]
 [G 56.08,57.72 Teldrassil]Parler à *Syral Feuillelame* \\ S'assurer d'avoir un emplacement de sac libre avant d'accepter cette quête \\ Accepter [QA997 La terre de Denalan]
 [G 55.95,57.27 Teldrassil]Parler à *Athridas Mantelours* \\ Accepter [QA475 Une brise étrange]
@@ -19,25 +19,25 @@ Guidelime.registerGuide([==[
 [A Hunter][G 55.89,59.21 Teldrassil]Parler à *Jeena Archeplume* \\ [V]Acheter *Flèches grossières* jusqu'à ce que votre carquois soit plein[TAR3610-]
 [A Hunter][A IT2506][OC]Équiper *Arc recourbé en bois de corne* \\ (si c'est une amélioration)[UI2506-]
 [G 56,59.51 Teldrassil]Parler à *Sentinelle Kyra Chantétoile* \\ Accepter [QA99046 La messagère égarée]
-[A Warrior][G 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Glaive* si vous en avez les moyens (5 pièces d'argent et 36 de cuivre), sinon ignorez cette étape \\ Récupérer [CI2488,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)[TAR3609-]
+[A Warrior][G 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Glaive* si vous en avez les moyens (5 pièces d'argent et 36 de cuivre), sinon ignorer cette étape \\ Récupérer [CI2488,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR3609-]
 [A Warrior][A IT2488][OC]Équiper *Glaive* \\ (si c'est une amélioration)[UI2488-]
 [A Warrior][G 56.22,59.2 Teldrassil]Parler à *Kyra Lamevent* \\ [T]Apprendre vos sorts de classe[TAR3598-]
 [A Rogue][G 56.38,60.14 Teldrassil]Parler à *Jannok Chantebrise* \\ [T]Apprendre vos sorts de classe[TAR3599-]
-[A Rogue][OC][L 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Stylet* si vous en avez les moyens (4 pièces d'argent et 1 de cuivre), sinon ignorez cette étape \\ Récupérer [CI2494,1] \\ (si c'est une amélioration)[TAR3609-]
+[A Rogue][OC][L 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Stylet* si vous en avez les moyens (4 pièces d'argent et 1 de cuivre), sinon ignorer cette étape \\ Récupérer [CI2494,1] \\ (si c'est une amélioration)[TAR3609-]
 [A Rogue][A IT2494][OC]Équiper *Stylet* \\ (si c'est une amélioration)[UI2494-]
-[A Druid][G 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Bâton de marche* si vous en avez les moyens (5 pièces d'argent et 4 de cuivre), sinon ignorez cette étape \\ Récupérer [CI2495,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)[TAR3609-]
+[A Druid][G 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Bâton de marche* si vous en avez les moyens (5 pièces d'argent et 4 de cuivre), sinon ignorer cette étape \\ Récupérer [CI2495,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR3609-]
 [A Druid][A IT2495][OC]Équiper *Bâton de marche* \\ (si c'est une amélioration)[UI2495-]
 [A Warrior,Paladin,Rogue,Shaman,Mage,Warlock,Druid][G 55.62,59.79 Teldrassil]Parler à *Keldamyr l'aubergiste* \\ Rendre [QT2159 Livraison à Dolanaar]
 [A Hunter][G 55.62,59.79 Teldrassil]Parler à *Keldamyr l'aubergiste* \\ Rendre [QT2159 Livraison à Dolanaar] (choisir la récompense 2)
 [A Priest][G 55.62,59.79 Teldrassil]Parler à *Keldamyr l'aubergiste* \\ Rendre [QT2159 Livraison à Dolanaar]
-[A Priest][A IT1179<10][O]Chez *Keldamyr l'aubergiste*, achetez 10 *Lait glacé* ou autant que possible. Cocher ce rappel après vos achats si vous en prenez moins de 10. \\ Récupérer [CI1179,10]
-[L 55.62,59.79 Teldrassil]Parler à *Keldamyr l'aubergiste* \\ Lier votre pierre de foyer à [S Dolanaar] \\ (si votre pierre de foyer est déjà liée à Dolanaar, cochez cette étape)[TAR6736-]
+[A Priest][A IT1179<10][O]Chez *Keldamyr l'aubergiste*, acheter 10 *Lait glacé* ou autant que possible. Cocher ce rappel après vos achats si vous en prenez moins de 10. \\ Récupérer [CI1179,10]
+[L 55.62,59.79 Teldrassil]Parler à *Keldamyr l'aubergiste* \\ Lier votre pierre de foyer à [S Dolanaar] \\ (si votre pierre de foyer est déjà liée à Dolanaar, cocher cette étape)[TAR6736-]
 [A Hunter,ARCANESHOT<1][G 56.68,59.49 Teldrassil]Parler à *Dazalar* \\ [T]Apprendre *Tir des Arcanes*.[TAR3601-]
 [A Druid][G 55.95,61.57 Teldrassil]Parler à *Kal* \\ Ne pas apprendre *Colère* si vous n'en avez pas les moyens. Priorité à *Epines* \\ [T]Apprendre vos sorts de classe[TAR3602-]
 [G 56.14,61.71 Teldrassil]Parler à *Corithras Ragelune* \\ Rendre [QT928 La couronne de la Terre] \\ Accepter [QA929 La couronne de la Terre]
 [OC][L 57.12,61.3 Teldrassil]Parler à *Zarrin* \\ Apprendre Cuisine \\ Accepter [QA4161 Une recette kaldorei] \\ Rendre [QT96634 Introduction au camping : la cuisine] \\ (uniquement si vous avez au moins 94 pièces de cuivre)
 [A IT6889][A Cooking1][OC][G 57.2,61.2 Teldrassil]Aller à l'endroit indiqué
-[A IT6889][A Cooking1][L 57.2,61.2 Teldrassil]Parler à *Nyoma* \\ Acheter 5 *Épices douces* chez elle, utilisez *Cuisine* pour cuisiner *Œufs cuits aux herbes* jusqu'à épuisement des *Petits œufs* \\ Récupérer 5x *Épices douces*[TAR4265-]
+[A IT6889][A Cooking1][L 57.2,61.2 Teldrassil]Parler à *Nyoma* \\ Acheter 5 *Épices douces* chez elle, utiliser *Cuisine* pour cuisiner *Œufs cuits aux herbes* jusqu'à épuisement des *Petits œufs* \\ Récupérer 5x *Épices douces*[TAR4265-]
 [A IT6888][OC]Manger *Œufs cuits aux herbes* pendant 10 secondes pour obtenir un buff de +5% d'expérience sur les kills pendant 15 minutes. \\ Penser à réappliquer ce buff de nourriture quand il expire
 [O]Tuer *Sabres-de-nuit*. Les fouiller pour leurs *Crocs* et *Peaux* \\ Tuer *Hibous Strigids*. Les fouiller pour leurs *Plumes* \\ Tuer *Rôdeuses Tissebois*. Les fouiller pour leurs *Soie* \\ Attention : les *Sabres-de-nuit* et *Hibous Strigids* sont très rapides ! *Hibous Strigids* aggro aussi les autres *Owls* si vous passez à côté en combat contre l'un d'eux \\ [QC488,1 Les commandements de Zenn] \\ [QC87288,1 Fourrures soyeuses de sabre-de-nuit] \\ [QC488,2 Les commandements de Zenn] \\ [QC488,3 Les commandements de Zenn]
 [A Druid][A Herbalism15][O]Récolter 5 *Terrestrine* via *Herboristerie* et rarement *Coffres endommagés* pour une future quête de classe \\ Récupérer [CI2449,5]
@@ -58,17 +58,17 @@ Guidelime.registerGuide([==[
 [A Priest][G 55.56,56.75 Teldrassil]Parler à *Laurna Clairematin* \\ Rendre [QT5621 Vêtements de la lune] \\ Apprendre vos sorts de classe
 [OC][L 55.51,57.15 Teldrassil]Parler à *Aldia* à l'étage \\ Rendre [QT87288 Fourrures soyeuses de sabre-de-nuit]
 [G 55.57,56.95 Teldrassil]Parler à *Tallonkai Viveracine* au sommet de l'arbre \\ Rendre [QT2438 Le Capturêve d'émeraude] \\ Accepter [QA2459 Ferocitas le Mangeur de rêves]
-[A Hunter][OC][L 55.89,59.21 Teldrassil]Parler à *Jeena Archeplume* \\ Acheter et équiper *Arc recourbé en bois de corne* si vous en avez les moyens (2 pièces d'argent et 85 de cuivre), sinon ignorez cette étape \\ Récupérer [CI2506,1] \\ (si c'est une amélioration)[TAR3610-]
+[A Hunter][OC][L 55.89,59.21 Teldrassil]Parler à *Jeena Archeplume* \\ Acheter et équiper *Arc recourbé en bois de corne* si vous en avez les moyens (2 pièces d'argent et 85 de cuivre), sinon ignorer cette étape \\ Récupérer [CI2506,1] \\ (si c'est une amélioration)[TAR3610-]
 [A Hunter][G 55.89,59.21 Teldrassil]Parler à *Jeena Archeplume* \\ [V]Acheter jusqu'à 800 *Flèches grossières*[TAR3610-]
 [A Hunter][A IT2506][OC]Équiper *Arc recourbé en bois de corne* \\ (si c'est une amélioration)[UI2506-]
-[A Hunter][OC][L 56.68,59.49 Teldrassil]Parler à *Dazalar* \\ Au niveau 8 ou plus, apprenez les sorts de chasseur qu'il vous manque. Cocher une fois terminé ou si vous ignorez l'apprentissage.[TAR3601-]
+[A Hunter][OC][L 56.68,59.49 Teldrassil]Parler à *Dazalar* \\ Au niveau 8 ou plus, apprendre les sorts de chasseur qu'il vous manque. Cocher une fois terminé ou si vous ignorez l'apprentissage.[TAR3601-]
 [A Rogue][OC][L 56.38,60.14 Teldrassil]Parler à *Jannok Chantebrise* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 8)[TAR3599-]
-[A Warrior][OC][L 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Glaive* si vous en avez les moyens (5 pièces d'argent et 36 de cuivre), sinon ignorez cette étape \\ Récupérer [CI2488,1] \\ (si c'est une amélioration)[TAR3609-]
+[A Warrior][OC][L 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Glaive* si vous en avez les moyens (5 pièces d'argent et 36 de cuivre), sinon ignorer cette étape \\ Récupérer [CI2488,1] \\ (si c'est une amélioration)[TAR3609-]
 [A Warrior][A IT2488][OC]Équiper *Glaive* \\ (si c'est une amélioration)[UI2488-]
 [A Warrior][OC][L 56.22,59.2 Teldrassil]Parler à *Kyra Lamevent* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 8)[TAR3598-]
-[A Rogue][OC][L 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Stylet* si vous en avez les moyens (4 pièces d'argent et 1 de cuivre), sinon ignorez cette étape \\ Récupérer [CI2494,1] \\ (si c'est une amélioration)[TAR3609-]
+[A Rogue][OC][L 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Stylet* si vous en avez les moyens (4 pièces d'argent et 1 de cuivre), sinon ignorer cette étape \\ Récupérer [CI2494,1] \\ (si c'est une amélioration)[TAR3609-]
 [A Rogue][A IT2494][OC]Équiper *Stylet* \\ (si c'est une amélioration)[UI2494-]
-[A Druid][OC][L 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Bâton de marche* si vous en avez les moyens (5 pièces d'argent et 4 de cuivre), sinon ignorez cette étape \\ Récupérer [CI2495,1] \\ (si c'est une amélioration)[TAR3609-]
+[A Druid][OC][L 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Bâton de marche* si vous en avez les moyens (5 pièces d'argent et 4 de cuivre), sinon ignorer cette étape \\ Récupérer [CI2495,1] \\ (si c'est une amélioration)[TAR3609-]
 [A Druid][A IT2495][OC]Équiper *Bâton de marche* \\ (si c'est une amélioration)[UI2495-]
 [A Druid][OC][L 56.14,61.71 Teldrassil]Parler à *Corithras Ragelune* \\ Rendre [QT929 La couronne de la Terre] \\ Accepter [QA933 La couronne de la Terre] \\ (à partir du niveau 8)
 [A Druid][OC][L 55.95,61.57 Teldrassil]Parler à *Kal* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 8)[TAR3602-]
@@ -96,11 +96,11 @@ Guidelime.registerGuide([==[
 [G 42.61,76.18 Teldrassil]Cliquer sur *Plante aux fruits étranges* \\ Accepter [QA930 Le fruit luminescent]
 [A Hardcore][OC][G 56.14,61.71,90 Teldrassil]Se rendre à Dolanaar
 [A Softcore][OC][G 43.5,68.42 Teldrassil]Aller à l'endroit indiqué
-[A Softcore][OC][L 43.5,68.42 Teldrassil]Mourir et réapparaissez au cimetière de Dolanaar
+[A Softcore][OC][L 43.5,68.42 Teldrassil]Mourir et réapparaître au cimetière de Dolanaar
 [G 56.14,61.71 Teldrassil]Parler à *Corithras Ragelune* \\ Rendre [QT933 La couronne de la Terre] \\ Accepter [QA7383 La couronne de la Terre]
 [A Druid][OC][L 55.95,61.57 Teldrassil]Parler à *Kal* \\ Ignorer cette étape si vous avez déjà appris les sorts de niveau 8 \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 8)[TAR3602-]
 [G 57.12,61.3 Teldrassil]Parler à *Zarrin* \\ Apprendre Cuisine \\ Rendre [QT96634 Introduction au camping : la cuisine] \\ Accepter [QA4161 Une recette kaldorei] \\ Rendre [QT4161 Une recette kaldorei]
-[A IT6889][A Cooking1][L 57.2,61.2 Teldrassil]Parler à *Nyoma* \\ Acheter 5 *Épices douces* chez elle, utilisez *Cuisine* pour cuisiner *Œufs cuits aux herbes* jusqu'à épuisement des *Petits œufs* \\ Récupérer 5x *Épices douces*[TAR4265-]
+[A IT6889][A Cooking1][L 57.2,61.2 Teldrassil]Parler à *Nyoma* \\ Acheter 5 *Épices douces* chez elle, utiliser *Cuisine* pour cuisiner *Œufs cuits aux herbes* jusqu'à épuisement des *Petits œufs* \\ Récupérer 5x *Épices douces*[TAR4265-]
 [A IT6888][OC]Manger *Œufs cuits aux herbes* pendant 10 secondes pour obtenir un buff de +5% d'expérience sur les kills pendant 15 minutes. \\ Penser à réappliquer ce buff de nourriture quand il expire
 [A Hunter][OC][L 56.68,59.49 Teldrassil]Parler à *Dazalar* \\ Ignorer cette étape si vous avez déjà appris les sorts de niveau 8 \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 8)[TAR3601-]
 [A Rogue][OC][L 56.38,60.14 Teldrassil]Parler à *Jannok Chantebrise* \\ Ignorer cette étape si vous avez déjà appris les sorts de niveau 8 \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 8)[TAR3599-]
@@ -148,14 +148,14 @@ Guidelime.registerGuide([==[
 [A Hunter][O]Parler à *Sentinelle Arynia Eclairciel* \\ Attention, c'est une quête à durée limitée : vous devez la rendre dans les 10 minutes suivant l'acceptation \\ Rendre [QT938 Brume]
 [A Hunter][O]Parler à *Sentinelle Arynia Eclairciel* \\ Rendre [QT937 La clairière enchantée]
 [A Hunter][OC][G 31.54,31.62 Teldrassil]Parler à *Brume* \\ Cela lancera une quête d'escorte \\ Accepter [QA938 Brume]
-[A Hunter][XP9+800 Farmer jusqu'à 800 xp dans le niveau 9] \\ Une fois ce palier d'expérience atteint, passez la quête de harpies/escorte et aller directement à Darnassus. Vous aurez une autre occasion de les finir plus tard
-[A Priest][A IT11287<1][O][G 58.58,14.71 Darnassus]Parler à *Vaean* \\ Ignorer cette étape si vous préférez acheter *Baguette magique inférieure* à l'hôtel des ventes \\ Vérifier s'il vend *Essence de magie inférieure*. Si oui, achetez-le. Il servira à fabriquer *Baguette* \\ Récupérer [CI10938,1] \\ (si c'est une amélioration)[TAR4228-]
-[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][A Softcore][OC]Mourir et réapparaissez auprès du Gardien des esprits à Darnassus[TAR6491-]
+[A Hunter][XP9+800 Farmer jusqu'à 800 xp dans le niveau 9] \\ Une fois ce palier d'expérience atteint, passer la quête de harpies/escorte et aller directement à Darnassus. Vous aurez une autre occasion de les finir plus tard
+[A Priest][A IT11287<1][O][G 58.58,14.71 Darnassus]Parler à *Vaean* \\ Ignorer cette étape si vous préférez acheter *Baguette magique inférieure* à l'hôtel des ventes \\ Vérifier s'il vend *Essence de magie inférieure*. Si oui, l'acheter. Il servira à fabriquer *Baguette* \\ Récupérer [CI10938,1] \\ (si c'est une amélioration)[TAR4228-]
+[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits à Darnassus[TAR6491-]
 [A Warrior,Paladin,Hunter,Shaman,Mage,Warlock][A Hardcore][OC]Tuer *Harpies Plume-de-sang* en allant à Darnassus. Les fouiller pour leurs *Ceintures*. Pas besoin de valider cet objectif maintenant \\ [QC937,1 La clairière enchantée]
 [A Warrior,Paladin,Hunter,Shaman,Mage,Warlock,Druid][A Hardcore][OC][G 82.01,36.7,100 Darnassus]Se rendre à Darnassus
 [A Priest][A Hardcore][OC][L 82.01,36.7 Darnassus]Se rendre à Darnassus
 [A Hunter][G 58.76,44.48 Darnassus]Parler à *Ariyell Ombreciel* \\ [V]Vendre vos objets inutiles[TAR4203-]
-[A Hunter][G 57.56,46.73 Darnassus]Parler à *Ilyenia Lunéclat* \\ Apprendre Bâtons [SK Staves 1 -]. Si vous n'en avez pas les moyens, cochez cette étape et apprenez-le lors de votre prochaine visite à Darnassus. \\ Si vous avez un bâton dans vos sacs, équipez-le[TAR11866-]
+[A Hunter][G 57.56,46.73 Darnassus]Parler à *Ilyenia Lunéclat* \\ Apprendre Bâtons [SK Staves 1 -]. Si vous n'en avez pas les moyens, cocher cette étape et l'apprendre lors de votre prochaine visite à Darnassus. \\ Si vous avez un bâton dans vos sacs, l'équiper[TAR11866-]
 [A Priest][A IT10938][G 58.82,12.77 Darnassus]Parler à *Lalina Lune-d'été* \\ [T]Apprendre *Enchantement*. Vous en aurez besoin pour fabriquer *Baguette*[TAR11070-]
 [A Priest][A IT10938][A Enchanting<10][G 58.58,14.71 Darnassus]Parler à *Vaean* \\ Acheter les matériaux suivants chez lui : \\ Récupérer [CI6217,1] \\ Récupérer [CI247786,9] \\ Récupérer [CI4470,9][TAR4228-]
 [A Priest][A IT10938][A Enchanting<10]Utiliser *Enchantement* dans votre onglet de métier pour créer *Bâtonnet runique en cuivre* \\ Récupérer [CI6218,1]
@@ -191,8 +191,8 @@ Guidelime.registerGuide([==[
 [OC][L 56.08,57.72 Teldrassil]Parler à *Syral Feuillelame* \\ Accepter [QA489 En quête de rédemption !]
 [OC][L 58.14,55.36 Teldrassil][L 58.77,55.48 Teldrassil][L 59.01,56.13 Teldrassil]À côté d'un petit arbre \\ Sur la petite colline \\ À côté de l'arbre géant \\ Fouiller les 3 *Cônes gangrenés* aux emplacements marqués sur votre carte. \\ [QC489,1 En quête de rédemption !]
 [A IT3418>2][OC][L 60.4,56.4 Teldrassil]Parler à *Zenn Vilsabot* \\ Rendre [QT489 En quête de rédemption !]
-[A Hunter][OC][L 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Bâton de marche* si vous en avez les moyens (5 pièces d'argent et 4 de cuivre), sinon ignorez cette étape \\ Récupérer [CI2495,1] \\ (si c'est une amélioration)[TAR3609-]
-[A Hunter][G 55.89,59.21 Teldrassil]Parler à *Jeena Archeplume* \\ [V]Acheter 4 piles de *Flèches aiguisées*. Équipez-les dès le niveau 10[TAR3610-]
+[A Hunter][OC][L 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Bâton de marche* si vous en avez les moyens (5 pièces d'argent et 4 de cuivre), sinon ignorer cette étape \\ Récupérer [CI2495,1] \\ (si c'est une amélioration)[TAR3609-]
+[A Hunter][G 55.89,59.21 Teldrassil]Parler à *Jeena Archeplume* \\ [V]Acheter 4 piles de *Flèches aiguisées*. Les équiper dès le niveau 10[TAR3610-]
 [A Warrior,Hunter,Rogue][OC][L 51.9,56.4 Teldrassil]Trouver la prêtresse de la Lune Amara, elle patrouille sur la route à l'ouest de Dolanaar \\ Parler à *Prêtresse de la lune Amara* \\ Rendre [QT487 La route de Darnassus] \\ (ignorer si vous êtes niveau 10 ou à au moins 56% du chemin du niveau 9 vers 10)
 [A Hunter][OC][L 56.68,59.49 Teldrassil]Parler à *Dazalar* \\ Accepter [QA6063 Dompter la bête] \\ Apprendre vos sorts de niveau 10 \\ (à partir du niveau 10)
 [A Hunter][OC][L 59.9,58.8 Teldrassil]Utiliser *Bâtonnet de domptage* sur un *Rôdeuse Tissebois* \\ [QC6063,1 Dompter la bête] \\ (à partir du niveau 10)[UI15921-]
@@ -232,7 +232,7 @@ Guidelime.registerGuide([==[
 [A Rogue][A Hardcore][OC][G 82.01,36.7,100 Darnassus]Se rendre à Darnassus
 [OC]Abandonner Fourrures soyeuses de sabre-de-nuit, vous ne retournerez pas à Dolanaar \\ (si Guidelime réaffiche la ligne précédente qui accepte *Fourrures soyeuses de sabre-de-nuit* après que vous l'ayez abandonnée : cocher cette ligne)
 [A Rogue][A Softcore][OC][G 44,54.6 Teldrassil]Aller à l'endroit indiqué
-[A Rogue][A Softcore][OC][L 44,54.6 Teldrassil]Une fois la zone des furbolgs passée, mourez volontairement et réapparaissez au cimetière de Darnassus[TAR6491-]
+[A Rogue][A Softcore][OC][L 44,54.6 Teldrassil]Une fois la zone des furbolgs passée, mourir volontairement et réapparaître au cimetière de Darnassus[TAR6491-]
 [A Rogue][G 38.18,21.64 Darnassus]Parler à *Rellian Vertecime* \\ Rendre [QT922 Rellian Greenspyre] \\ Accepter [QA923 Tumeurs]
 [A Rogue][G 31.21,17.72,8 Darnassus][G 36.99,21.91 Darnassus]Parler à *Syurna* \\ Rendre [QT2241 Pomme d'amour] \\ Accepter [QA2242 L'appel du destin]
 [A Rogue][G 40.6,89.6 Darnassus]Parler à *Sentinelle Dalia Lamesoleil* \\ Accepter [QA98067 Regard des Sentinelles]
@@ -241,11 +241,11 @@ Guidelime.registerGuide([==[
 [A Hunter][O][L 41.2,44.4 Teldrassil][L 44.2,39.8 Teldrassil][L 45.6,31.4 Teldrassil][L 37.6,28.8 Teldrassil]Lancer *Apprivoiser une bête* sur un *Chasseur Strigid* pour l'apprivoiser \\ Faire attaquer le familier et utiliser *Griffe* jusqu'à apprendre *Griffe (rang 2)*. Cocher cette étape une fois appris, ou si vous le connaissez déjà.[TAR1997-]
 [G 41.7,41.8 Teldrassil]Tuer *Piétineurs sylvains*, *Boueux sylvains* et *Anciens sylvains*. Les fouiller pour leurs *Tumeurs* \\ [QC923,1 Tumeurs]
 [G 39,25.53 Teldrassil]Tuer *Dame Sathrah*. La fouiller pour son *Spinnerets* \\ [QC2518,1 Les larmes de la Lune]
-[A Rogue][G 38,25.2 Teldrassil]Lancer *Vol à la tire* sur *Sethir l'Ancien* \\ Vous devez être dans *Camouflage* pour utiliser *Vol à la tire* \\ *Sethir l'Ancien* se promène sur la branche du grand arbre \\ Éviter de combattre *Sethir l'Ancien*. Laissez-le passer, puis *Camouflage* et *Vol à la tire* quand vous êtes derrière lui \\ [QC2242,1 L'appel du destin]
+[A Rogue][G 38,25.2 Teldrassil]Lancer *Vol à la tire* sur *Sethir l'Ancien* \\ Vous devez être dans *Camouflage* pour utiliser *Vol à la tire* \\ *Sethir l'Ancien* se promène sur la branche du grand arbre \\ Éviter de combattre *Sethir l'Ancien*. Le laisser passer, puis *Camouflage* et *Vol à la tire* quand vous êtes derrière lui \\ [QC2242,1 L'appel du destin]
 [A !Priest,!Druid][G 33.62,29.82 Teldrassil]Tuer *Harpies Plume-de-sang*. Les fouiller pour leurs *Ceintures* \\ *Matriarches Plumesangs* lancent *Vague de soins* et *Éclair* qui font très mal. Essayer de les burst rapidement \\ [QC937,1 La clairière enchantée]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 31.54,31.62 Teldrassil]Parler à *Brume* \\ Cela lancera une quête d'escorte \\ Ignorer cette quête si le PNJ n'est pas là \\ Accepter [QA938 Brume]
 [A Warrior,Paladin,Rogue,Shaman,Mage,Warlock][G 38.3,34.4 Teldrassil]Parler à *Sentinelle Arynia Eclairciel* \\ Attention, c'est une quête à durée limitée : vous devez la rendre dans les 10 minutes suivant l'acceptation \\ Rendre [QT938 Brume]
-[A Hunter][G 38.3,34.4 Teldrassil]Parler à *Sentinelle Arynia Eclairciel* \\ Attention, c'est une quête à durée limitée : vous devez la rendre dans les 10 minutes suivant l'acceptation \\ Rendre [QT938 Brume] \\ (si Brume était indisponible ou si l'escorte a échoué, cochez l'étape)
+[A Hunter][G 38.3,34.4 Teldrassil]Parler à *Sentinelle Arynia Eclairciel* \\ Attention, c'est une quête à durée limitée : vous devez la rendre dans les 10 minutes suivant l'acceptation \\ Rendre [QT938 Brume] \\ (si Brume était indisponible ou si l'escorte a échoué, cocher l'étape)
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 38.3,34.4 Teldrassil]Parler à *Sentinelle Arynia Eclairciel* \\ Rendre [QT937 La clairière enchantée] \\ Accepter [QA98392 Les ténèbres dans la clairière]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 37.61,36.78 Teldrassil]Parler à *Sentinelle Eralya Feuillombre* \\ Rendre [QT99073 Soulager le mal]
 [A Hunter][G 37.61,36.78 Teldrassil]Parler à *Sentinelle Eralya Feuillombre* \\ Rendre [QT99073 Soulager le mal]
@@ -254,7 +254,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 34.8,28.6 Teldrassil]Tuer *Mère sorcière Arysa*. La fouiller pour sa *Amulette* \\ [QC98392,3 Les ténèbres dans la clairière]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 38.3,34.4 Teldrassil]Parler à *Sentinelle Arynia Eclairciel* \\ Rendre [QT98392 Les ténèbres dans la clairière] \\ Accepter [QA98398 L'arbre de l'Oracle]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 36.97,34.11 Teldrassil]Aller vers *Écorce d'arbre oracle* \\ Rendre [QT98398 L'arbre de l'Oracle] \\ Accepter [QA940 Teldrassil]
-[A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Softcore][OC]Mourir et réapparaissez au cimetière de Darnassus[TAR6491-]
+[A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Softcore][OC]Mourir et réapparaître au cimetière de Darnassus[TAR6491-]
 [A Warrior][A Hardcore][OC][G 82.01,36.7 Darnassus]Se rendre à Darnassus
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Hardcore][OC][G 82.01,36.7 Darnassus]Se rendre à Darnassus
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 87.8,35.67 Darnassus]Aller aux portes de Darnassus et utiliser *Pendentif lunaire* \\ [QC98067,4 Regard des Sentinelles][UI279378-]
@@ -266,7 +266,7 @@ Guidelime.registerGuide([==[
 [A Warrior][OC][G 48.7,62.2,18 Teldrassil]Se diriger vers *Vorlus Vilsabot*
 [A Warrior][G 47.2,63.7 Teldrassil]Tuer *Vorlus Vilsabot*. Le fouiller pour son *Horn* \\ [QC1683,1 Vorlus Vilehoof]
 [A Warrior][A Softcore][OC][G 43.6,54.3 Teldrassil]Aller à l'endroit indiqué
-[A Warrior][A Softcore][OC][L 43.6,54.3 Teldrassil]Mourir volontairement après la zone des furbolgs et réapparaissez à Darnassus
+[A Warrior][A Softcore][OC][L 43.6,54.3 Teldrassil]Mourir volontairement après la zone des furbolgs et réapparaître à Darnassus
 [A Warrior][A Hardcore][OC][G 82.01,36.7,100 Darnassus]Se rendre à Darnassus
 [A Warrior][G 57.3,34.61 Darnassus]Parler à *Elanaria* \\ Rendre [QT1683 Vorlus Vilehoof]
 [G 65.98,16.62 Darnassus]Aller à l'auberge de Darnassus et utiliser *Pendentif lunaire* \\ [QC98067,3 Regard des Sentinelles][UI279378-]
@@ -288,7 +288,7 @@ Guidelime.registerGuide([==[
 [A Druid][G 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Acheter les objets suivants pour rendre instantanément vos quêtes à Sombrivage plus tard : \\ *Mérou de Sombrivage* \\ *Viande de trotteur* \\ *Huile de sorcier mineure* \\ *Saugepoisson fumé* \\ *Huile de sorcier mineure* et *Saugepoisson fumé* apporteront un gros gain de DPS dans les premiers niveaux \\ Ignorer cette étape si vous ne voulez rien acheter \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6] \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20][TAR8669-][TAR8723-]
 [A Hunter][G 64.2,63 Darnassus]Chercher *Jaeana*, elle patrouille autour de la terrasse des Marchands \\ Acheter une pile de *Tough Jerky* chez elle. \\ Il vous en faudra pour nourrir votre chouette : elles ne mangent que de la viande et il n'y a aucun vendeur de viande à Sombrivage \\ Récupérer [CI117,15][TAR4169-]
 [A Warrior,Priest][G 57.56,46.73 Darnassus]Parler à *Ilyenia Lunéclat* \\ [T]Apprendre Bâtons[TAR11866-]
-[A Hunter][O][L 57.56,46.73 Darnassus]Parler à *Ilyenia Lunéclat* \\ S'il vous manque Bâtons, apprenez-le maintenant. [SK Staves 1 -] \\ Si vous avez un bâton dans vos sacs, équipez-le[TAR11866-]
+[A Hunter][O][L 57.56,46.73 Darnassus]Parler à *Ilyenia Lunéclat* \\ S'il vous manque Bâtons, l'apprendre maintenant. [SK Staves 1 -] \\ Si vous avez un bâton dans vos sacs, l'équiper[TAR11866-]
 [A Hunter][A IT2495][OC]Équiper *Bâton de marche* \\ (si c'est une amélioration)[UI2495-]
 [A Hunter][OC][L 58.76,44.48 Darnassus]Parler à *Ariyell Ombreciel* \\ Acheter et équiper *Arc recourbé stratifié* \\ Récupérer [CI2507,1] \\ (uniquement si vous avez au moins 17 pièces d'argent et 51 de cuivre) \\ (si c'est une amélioration)[TAR4203-]
 [A Hunter][G 58.76,44.48 Darnassus]Parler à *Ariyell Ombreciel* \\ [V]Acheter *Flèches aiguisées*[TAR4203-]
@@ -297,7 +297,7 @@ Guidelime.registerGuide([==[
 [A Warrior][OC][L 58.76,44.48 Darnassus]Parler à *Ariyell Ombreciel* \\ Acheter *Bâton de combat*. \\ Récupérer [CI854,1] \\ (uniquement si vous avez au moins 30 pièces d'argent et 22 de cuivre) \\ (si c'est une amélioration)[TAR4203-]
 [A Warrior][OC][L 58.76,44.48 Darnassus]Parler à *Ariyell Ombreciel* \\ Acheter et équiper *Coutelas* si vous ne pouvez pas vous offrir *Bâton de combat* \\ Récupérer [CI851,1] \\ (uniquement si vous avez au moins 20 pièces d'argent et 23 de cuivre) \\ (si c'est une amélioration)[TAR4203-]
 [A Warrior][A IT851][OC]Équiper *Coutelas* \\ (si c'est une amélioration)[UI851-]
-[A Warrior][A IT854][OC]Au niveau 11 ou plus, équipez *Bâton de combat* \\ (si c'est une amélioration)[UI854-]
+[A Warrior][A IT854][OC]Au niveau 11 ou plus, équiper *Bâton de combat* \\ (si c'est une amélioration)[UI854-]
 [A Rogue][G 62.68,65.58 Darnassus]Parler à *Turian* au deuxième étage \\ Acheter *Dague de lancer équilibrée* \\ Récupérer [CI2946,1][TAR4235-]
 [A Hunter][OC][L 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre *Coupure d'ailes* \\ (à partir du niveau 12) \\ (uniquement si vous avez au moins 6 pièces d'argent)[TAR4146-]
 [OC][G 28.52,39.89 Darnassus]Traverser le portail violet vers le village de Rut'theran \\ (ignorer si vous êtes déjà à Sombrivage)

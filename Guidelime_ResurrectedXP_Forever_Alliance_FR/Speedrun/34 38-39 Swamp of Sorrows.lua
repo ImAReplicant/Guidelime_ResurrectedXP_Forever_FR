@@ -4,9 +4,9 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 39-40 Riverglades]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Druid][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
-[A Warrior,Paladin,Hunter,Rogue,Priest,Druid][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Etoffe de soie* - Assurez-vous d'en avoir 15 pour plus tard \\ *Les nageoires incrustées* \\ *Perles bleues* \\ *Sac de bracelets d'élémentaires d'eau* \\ *Breuvage de respiration aquatique*[TAR2456-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Druid][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard \\ *Les nageoires incrustées* \\ *Perles bleues* \\ *Sac de bracelets d'élémentaires d'eau* \\ *Breuvage de respiration aquatique*[TAR2456-]
 [A Shaman,Warlock][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
-[A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Etoffe de soie* - Assurez-vous d'en avoir 15 pour plus tard \\ *Les nageoires incrustées* \\ *Perles bleues* \\ *Sac de bracelets d'élémentaires d'eau*[TAR2456-]
+[A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard \\ *Les nageoires incrustées* \\ *Perles bleues* \\ *Sac de bracelets d'élémentaires d'eau*[TAR2456-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 60.39,75.27 Stormwind City]Parler à *Aubergiste Allison* \\ Lier votre pierre de foyer à [S Stormwind City] \\ (uniquement si vous n'êtes pas sur De la Poussière de rêve dans les marécages)[TAR6740-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Entrer à L'Agneau massacré et descendre
@@ -24,9 +24,9 @@ Guidelime.registerGuide([==[
 [A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier[TAR2879-]
 [A Mage][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
-[A Mage][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ *Etoffe de soie* - Assurez-vous d'en avoir 15 pour plus tard[TAR2456-]
+[A Mage][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard[TAR2456-]
 [L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Duskwood]
-[G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Comté-de-Duskwood. Dans ce cas, farmez des monstres près de la ville jusqu'à son retour ou changez de layer (si possible) \\ Rendre [QT228 Mor'Ladim] \\ Accepter [QA229 La fille qui survécut]
+[G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Comté-de-Duskwood. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT228 Mor'Ladim] \\ Accepter [QA229 La fille qui survécut]
 [G 74.54,46.08 Duskwood]Parler à *Gardienne Ladimore*, elle patrouille autour de la place principale de Comté-de-Duskwood \\ Rendre [QT229 La fille qui survécut]
 [OC][G 6.59,60.19 Swamp of Sorrows][L 89.75,41.31 Duskwood]Se rendre au marais des Chagrins
 [OC]En quêtant au marais des Chagrins, attention à *Explorateurs de Pierrêche* : on les trouve sur les routes et dans les camps dispersés dans la zone. \\ Bien qu'inoffensifs seuls, toute action hostile envers eux VOUS ACTIVE LE FLAG JcJ[TAR862-]
@@ -63,8 +63,8 @@ Guidelime.registerGuide([==[
 [G 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Accepter [QA1398 Bois flotté]
 [G 67,47 Swamp of Sorrows]Nager jusqu'au milieu de l'étang des Larmes \\ Attention à ne pas trop approcher de Stonard en chemin. Éviter aussi de combattre les draconiens de plus haut niveau \\ [QC1448,1 À la recherche du temple]
 [OC][G 71.6,4.5,20 Swamp of Sorrows]Passer par ce point de passage
-[OC][G 42.85,95.24 Riverglades]Se rendre sur la plage au nord-est et longez la côte vers le nord jusqu'à Riverglades
-[G 60.66,81.49 Riverglades]Parler à *Gretchen Maibaie*. \\ Prendre le [P Farholde Keep] Point de vol \\ Si vous connaissez déjà ce point de vol, cochez cette étape.[TAR257087-]
+[OC][G 42.85,95.24 Riverglades]Se rendre sur la plage au nord-est et longer la côte vers le nord jusqu'à Riverglades
+[G 60.66,81.49 Riverglades]Parler à *Gretchen Maibaie*. \\ Prendre le [P Farholde Keep] Point de vol \\ Si vous connaissez déjà ce point de vol, cocher cette étape.[TAR257087-]
 [OC]Retourner à l'auberge [H Booty Bay] \\ (uniquement si De la Poussière de rêve dans les marécages est terminée)
 [OC][L 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* à l'étage \\ Rendre [QT1116 De la Poussière de rêve dans les marécages]
 [OC][L 26.94,77.21 Stranglethorn Vale]Attendre la fin du roleplay \\ Parler à *Krazek* \\ Accepter [QA1117 Des rumeurs pour Kravel]

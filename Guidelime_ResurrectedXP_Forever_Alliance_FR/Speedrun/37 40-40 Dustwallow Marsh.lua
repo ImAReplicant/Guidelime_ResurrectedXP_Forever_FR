@@ -6,21 +6,21 @@ Guidelime.registerGuide([==[
 [G 10.69,60.95 Wetlands]Parler à *Helbrek l'aubergiste* \\ Lier votre pierre de foyer à [S Wetlands][TAR1464-]
 [A First Aid225][OC][G 7.27,62.53,25 Wetlands]Se rendre au quai du port de Menethil
 [A First Aid225][OC][G 5.08,63.41 Wetlands]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers Theramore
-[A First Aid225][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Supprimer tous les *Flèches rasoir* que vous avez et remplissez votre carquois de *Flèches dentelées* \\ (à partir du niveau 40)[TAR4892-]
-[A First Aid225][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Rachetez *Flèches rasoir* si besoin. Acheter deux piles de *Flèches dentelées* si vous approchez du niveau 40 \\ (ignorer si vous êtes déjà niveau 40 ou plus)[TAR4892-]
+[A First Aid225][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Supprimer tous les *Flèches rasoir* que vous avez et remplir votre carquois de *Flèches dentelées* \\ (à partir du niveau 40)[TAR4892-]
+[A First Aid225][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Racheter *Flèches rasoir* si besoin. Acheter deux piles de *Flèches dentelées* si vous approchez du niveau 40 \\ (ignorer si vous êtes déjà niveau 40 ou plus)[TAR4892-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Parler à *Docteur Gustaf VanHowzen* \\ Accepter [QA6624 Triage]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Canaliser *Bandage de Triage* sur *Alliance Soldiers*. Priorité à *Bandage de Triage* d'abord \\ [QC6624,1 Triage][UI16991-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Parler à *Docteur Gustaf VanHowzen* \\ Rendre [QT6624 Triage]
-[A First Aid225][A IT16991][O]Après avoir pris votre récompense de Triage, jetez les *Bandages de Triage* restants.
+[A First Aid225][A IT16991][O]Après avoir pris votre récompense de Triage, jeter les *Bandages de Triage* restants.
 [A First Aid<225][OC][G 7.27,62.53,25 Wetlands]Se rendre au quai du port de Menethil
 [A First Aid<225][OC][G 5.08,63.41 Wetlands]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers Theramore
-[A First Aid<225][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Supprimer tous les *Flèches rasoir* que vous avez et remplissez votre carquois de *Flèches dentelées* \\ (à partir du niveau 40)[TAR4892-]
-[A First Aid<225][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Rachetez *Flèches rasoir* si besoin. Acheter deux piles de *Flèches dentelées* si vous approchez du niveau 40 \\ (ignorer si vous êtes déjà niveau 40 ou plus)[TAR4892-]
+[A First Aid<225][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Supprimer tous les *Flèches rasoir* que vous avez et remplir votre carquois de *Flèches dentelées* \\ (à partir du niveau 40)[TAR4892-]
+[A First Aid<225][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Racheter *Flèches rasoir* si besoin. Acheter deux piles de *Flèches dentelées* si vous approchez du niveau 40 \\ (ignorer si vous êtes déjà niveau 40 ou plus)[TAR4892-]
 [G 68.21,48.62 Dustwallow Marsh]Parler à *Capitaine Garran Vimaire* \\ Accepter [QA1286 Les déserteurs]
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1260 Morgan Stern]
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Accepter [QA1204 Soupe de Rochefange aux insectes]
 [G 65.54,45.45 Dustwallow Marsh]Parler à *Garde Jameson* \\ Accepter [QA98233 L'épée dans la vase]
-[OC][L 64.89,42.25 Dustwallow Marsh][L 63.14,36.98 Dustwallow Marsh][L 61.02,19.41 Dustwallow Marsh][L 59.67,17.69 Dustwallow Marsh]En allant vers les Mirefins, tuez *Epineuses Rochefanges* et *Tortues Rochefanges*. Les fouiller pour leurs *Tongues* \\ [QC1204,1 Soupe de Rochefange aux insectes]
+[OC][L 64.89,42.25 Dustwallow Marsh][L 63.14,36.98 Dustwallow Marsh][L 61.02,19.41 Dustwallow Marsh][L 59.67,17.69 Dustwallow Marsh]En allant vers les Mirefins, tuer *Epineuses Rochefanges* et *Tortues Rochefanges*. Les fouiller pour leurs *Tongues* \\ [QC1204,1 Soupe de Rochefange aux insectes]
 [G 57.6,21.6,75 Dustwallow Marsh]Tuer *Mirefins*. Les fouiller pour leurs *Têtes* \\ Attention à ne pas nager vers un *Requin du corail* qui patrouille dans les eaux de la zone. Il peut vous *Rosser* pour plus de 1200 dégâts instantanés \\ [QC1177,1 Faim !] \\ (ignorer si vous êtes au-dessus du niveau 41 : cocher l'étape)
 [G 64.6,40,70 Dustwallow Marsh][G 62.6,33.6,70 Dustwallow Marsh][G 61.8,26.4,70 Dustwallow Marsh][G 60.2,17,70 Dustwallow Marsh][G 55.2,16.6,70 Dustwallow Marsh]Tuer *Epineuses Rochefanges* et *Tortues Rochefanges*. Les fouiller pour leurs *Tongues* \\ [QC1204,1 Soupe de Rochefange aux insectes]
 [G 55.44,26.27 Dustwallow Marsh]Parler à *Jarl "Oeil-des-marais"* \\ Accepter [QA1206 Jarl a besoin d'yeux] \\ (ignorer si vous êtes au-dessus du niveau 41 : cocher l'étape)
@@ -30,8 +30,8 @@ Guidelime.registerGuide([==[
 [OC][G 55.44,26.27 Dustwallow Marsh]Parler à *Jarl "Oeil-des-marais"* \\ Rendre [QT1206 Jarl a besoin d'yeux]
 [A IT3853][O][G 55.44,26.27 Dustwallow Marsh]Parler à *Jarl "Oeil-des-marais"* \\ Accepter [QA1203 Jarl a besoin d'une épée] \\ Rendre [QT1203 Jarl a besoin d'une épée]
 [O]Supprimer les *Oeil de Sombrebrume* en trop qu'il vous reste [CI5884,0-]
-[A Softcore][OC][L 45.24,24.65 Dustwallow Marsh]Parler à *Soldat Hendel* \\ Rendre [QT1266 Un diplomate a disparu] \\ Accepter [QA1324 Un diplomate a disparu] \\ (maintenez Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
-[A Hardcore][OC][L 45.24,24.65 Dustwallow Marsh]Parler à *Soldat Hendel* \\ Blizzard a modifié cette quête : elle ne vous active plus le flag JcJ sur les serveurs Hardcore officiels \\ Rendre [QT1266 Un diplomate a disparu] \\ Accepter [QA1324 Un diplomate a disparu] \\ (maintenez Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
+[A Softcore][OC][L 45.24,24.65 Dustwallow Marsh]Parler à *Soldat Hendel* \\ Rendre [QT1266 Un diplomate a disparu] \\ Accepter [QA1324 Un diplomate a disparu] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
+[A Hardcore][OC][L 45.24,24.65 Dustwallow Marsh]Parler à *Soldat Hendel* \\ Blizzard a modifié cette quête : elle ne vous active plus le flag JcJ sur les serveurs Hardcore officiels \\ Rendre [QT1266 Un diplomate a disparu] \\ Accepter [QA1324 Un diplomate a disparu] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [OC][L 45.24,24.65 Dustwallow Marsh]Vaincre *Soldat Hendel*. Il vous attaquera avec 2 *Theramore Sentries* \\ Les deux se réinitialiseront une fois *Soldat Hendel* maîtrisé \\ [QC1324,1 Un diplomate a disparu]
 [OC][L 45.19,24.29 Dustwallow Marsh]Parler à *Archimage Tervosh* \\ Rendre [QT1324 Un diplomate a disparu]
 [OC][L 45.22,24.23 Dustwallow Marsh]Parler à *Dame Jaina Portvaillant* \\ Rendre [QA1267-][QT1267 Un diplomate a disparu]

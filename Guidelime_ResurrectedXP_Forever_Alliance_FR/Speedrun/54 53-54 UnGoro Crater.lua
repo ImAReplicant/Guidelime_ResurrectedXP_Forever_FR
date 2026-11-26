@@ -9,40 +9,40 @@ Guidelime.registerGuide([==[
 [G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3444 Le Cercle de pierres]
 [L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers Un'Goro [F Marshal's Refuge]
 [G 43.95,7.14 Un'Goro Crater][G 43.89,7.24 Un'Goro Crater]Parler à *Williden Marshal* et *Hol'anyee Marshal* \\ Accepter [QA3881 Le sauvetage de l'expédition] \\ Accepter [QA3883 Ecologie étrangère]
-[A IT11186>6][G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ (uniquement si vous avez 7 cristaux de puissance verts : sinon cochez l'étape) \\ (uniquement si vous avez 7 cristaux de puissance bleus : sinon cochez l'étape) \\ (uniquement si vous avez 7 cristaux de puissance jaunes : sinon cochez l'étape)
+[A IT11186>6][G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ (uniquement si vous avez 7 cristaux de puissance verts : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance bleus : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance jaunes : sinon cocher l'étape)
 [O][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4285 Le Pylône nord] \\ Accepter [QA4287 Le Pylône est] \\ Accepter [QA4288 Le Pylône ouest]
 [G 43.5,7.5 Un'Goro Crater]Parler à *Etincelle Minerien* \\ Accepter [QA3882 Faites rouler les os]
 [G 43.53,8.44 Un'Goro Crater]Cliquer sur *Avis de recherche* \\ Accepter [QA4501 Attention aux pterreurdactyles]
 [G 43.61,8.5 Un'Goro Crater]Parler à *Spraggle Frock* \\ Accepter [QA4492 Perdu !]
 [G 44.23,11.58 Un'Goro Crater]Parler à *Shizzle* \\ Accepter [QA4503 La machine volante de Shizzle]
 [OC][L 45.5,24.5 Un'Goro Crater]Fouiller *Powers Crystals* au sol \\ Terminer ceci maintenant si ce n'est pas déjà fait. Ils sont dispersés au sol dans tout Un'Goro \\ Récupérer [CI11186,7] \\ Récupérer [CI11185,7] \\ Récupérer [CI11184,7] \\ Récupérer [CI11188,7] \\ (ignorer si vous avez déjà rendu Cristaux de puissance)
-[A IT11186>6][G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ (uniquement si vous avez 7 cristaux de puissance verts : sinon cochez l'étape) \\ (uniquement si vous avez 7 cristaux de puissance bleus : sinon cochez l'étape) \\ (uniquement si vous avez 7 cristaux de puissance jaunes : sinon cochez l'étape)
+[A IT11186>6][G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ (uniquement si vous avez 7 cristaux de puissance verts : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance bleus : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance jaunes : sinon cocher l'étape)
 [O][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4285 Le Pylône nord] \\ Accepter [QA4287 Le Pylône est] \\ Accepter [QA4288 Le Pylône ouest]
-[OC]En chemin, chassez *Diemetradons and Young Diemetradons* pour *Os de dinosaure* afin d'obtenir *Faites rouler les os* ou des écailles pour *La machine volante de Shizzle*. Chassez *Pterrordaxes and Fledgling Pterrordaxes* pour *Écailles de ptérodactyle membraneuses* du dépliant. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
+[OC]En chemin, chasser *Diemetradons and Young Diemetradons* pour *Os de dinosaure* afin d'obtenir *Faites rouler les os* ou des écailles pour *La machine volante de Shizzle*. Chasser *Pterrordaxes and Fledgling Pterrordaxes* pour *Écailles de ptérodactyle membraneuses* du dépliant. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
 [G 56.5,12.49 Un'Goro Crater]Cliquer sur *Pylône de cristal nord* \\ [QC4285,1 Le Pylône nord]
-[OC]En traversant le cratère à l'est, fouillez *Os de dinosaure* pour *Faites rouler les os* et les écailles de dinosaure pour *La machine volante de Shizzle*. Chassez les diémétradons pour les os et écailles, ou les ptérodactyles pour leurs écailles. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
+[OC]En traversant le cratère à l'est, fouiller *Os de dinosaure* pour *Faites rouler les os* et les écailles de dinosaure pour *La machine volante de Shizzle*. Chasser les diémétradons pour les os et écailles, ou les ptérodactyles pour leurs écailles. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
 [G 65.47,16.48 Un'Goro Crater]Tuer *Gorilles d'Un'Goro*, *Marteleurs d'Un'Goro* et *Foudroyeur d'Un'Goro*. Les fouiller pour leurs *Peaux* \\ [QC4289,1 Les gorilles d'Un'Goro] \\ [QC4289,2 Les gorilles d'Un'Goro] \\ [QC4289,3 Les gorilles d'Un'Goro]
-[OC]En chemin, chassez *Diemetradons and Young Diemetradons* pour *Os de dinosaure* afin d'obtenir *Faites rouler les os* ou des écailles pour *La machine volante de Shizzle*. Chassez *Pterrordaxes and Fledgling Pterrordaxes* pour *Écailles de ptérodactyle membraneuses* du dépliant. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
+[OC]En chemin, chasser *Diemetradons and Young Diemetradons* pour *Os de dinosaure* afin d'obtenir *Faites rouler les os* ou des écailles pour *La machine volante de Shizzle*. Chasser *Pterrordaxes and Fledgling Pterrordaxes* pour *Écailles de ptérodactyle membraneuses* du dépliant. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
 [G 68.54,36.54 Un'Goro Crater]Fouiller *Caisse de nourriture* au sol \\ [QC3881,1 Le sauvetage de l'expédition]
 [G 77.22,49.98 Un'Goro Crater]Cliquer sur *Pylône de cristal est* \\ [QC4287,1 Le Pylône est]
-[OC]En traversant le cratère à l'est, fouillez *Os de dinosaure* pour *Faites rouler les os* et les écailles de dinosaure pour *La machine volante de Shizzle*. Chassez les diémétradons pour les os et écailles, ou les ptérodactyles pour leurs écailles. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
+[OC]En traversant le cratère à l'est, fouiller *Os de dinosaure* pour *Faites rouler les os* et les écailles de dinosaure pour *La machine volante de Shizzle*. Chasser les diémétradons pour les os et écailles, ou les ptérodactyles pour leurs écailles. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
 [A IT11510<1][OR][G 79.93,49.9 Un'Goro Crater]Ouvrir *Sacoche de Torwa* et prendre *Sacoche de Torwa* pour la dalle de pierre. [QC4292,1 -][CI11569,1][UI11568-]
-[OC]Autour de la dalle de pierre, récoltez les os ou écailles manquants sur les diémétradons et ptérodactyles. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
+[OC]Autour de la dalle de pierre, récolter les os ou écailles manquants sur les diémétradons et ptérodactyles. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
 [A IT11510<1][OR][G 79.93,49.9 Un'Goro Crater]Ouvrir *Sacoche de Torwa* et prendre *Sacoche de Torwa* pour la dalle de pierre. [QC4292,1 -][CI11570,1][UI11568-]
 [OR][G 79.93,49.9 Un'Goro Crater]Utiliser *Sacoche de Torwa* sur la dalle de pierre, puis *Sacoche de Torwa* dessus pour invoquer *Lar'korwi* \\ Tuer *Lar'korwi*. Le fouiller pour sa *Tête* \\ [QC4292,1 Un appât pour Lar'korwi][CI11510,1-][UI11568-][UI11569-][UI11570-]
-[OC]En allant vers Torwa, chassez les diémétradons pour les os ou écailles et les ptérodactyles pour les écailles s'il vous en manque. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
+[OC]En allant vers Torwa, chasser les diémétradons pour les os ou écailles et les ptérodactyles pour les écailles s'il vous en manque. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT4289 Les gorilles d'Un'Goro] \\ Accepter [QA4301 Le puissant U'cha] \\ Rendre [QT4292 Un appât pour Lar'korwi]
 [A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristal* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
-[OC]En approchant du camp de Torwa, récoltez les os ou écailles manquants sur les diémétradons et ptérodactyles. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
+[OC]En approchant du camp de Torwa, récolter les os ou écailles manquants sur les diémétradons et ptérodactyles. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Accepter [QA87492 Cristal insolite]
 [G 66.17,75.16 Un'Goro Crater]Fouiller *Cristal bleu abîmé* au sol \\ [QC87492,1 Cristal insolite]
 [OC]Tuer *Dimeurtrodons* et *Jeunes dimeurtrodons*. Les fouiller pour leurs *Os de dinosaure* et *Écailles de diémétradon membraneuses* \\ [QC3882,1 Faites rouler les os] \\ [QC4503,1 La machine volante de Shizzle]
 [G 44.3,90.4,40 Un'Goro Crater]Tuer *Pterreurdactyles*. Les fouiller pour leurs *Écailles de ptérodactyle membraneuses* \\ Inutile de réunir tous les *Écailles de ptérodactyle membraneuses* maintenant \\ [QC4501,1 Attention aux pterreurdactyles] \\ *La machine volante de Shizzle*
 [OC][G 49.93,81.7,70 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante
-[O]Dans la ruche, tuez *Appât de Reine Gorishi* pour leurs *Glande olfactive gorishi* si vous êtes sur *Fiasco dans la jungle*. Si vous êtes sur *Ecologie étrangère*, utilisez *Unused Scraping Vial* dans la salle circulaire. \\ [QC4496,1 Fiasco dans la jungle][QC3883,1-]
+[O]Dans la ruche, tuer *Appât de Reine Gorishi* pour leurs *Glande olfactive gorishi* si vous êtes sur *Fiasco dans la jungle*. Si vous êtes sur *Ecologie étrangère*, utiliser *Unused Scraping Vial* dans la salle circulaire. \\ [QC4496,1 Fiasco dans la jungle][QC3883,1-]
 [G 48.67,85.32 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante \\ Utiliser *Unused Scraping Vial* au centre de la salle circulaire \\ [QC3883,1 Ecologie étrangère]
 [G 48.8,85.3 Un'Goro Crater]Tuer *Appât de Reine Gorishi*. Les fouiller pour leurs *Glande olfactive gorishi* \\ [QC4496,1 Fiasco dans la jungle]
-[OC]En chemin, chassez *Diemetradons and Elder Diemetradons* pour *Os de dinosaure* afin d'obtenir *Faites rouler les os* ou des écailles pour *La machine volante de Shizzle*. Chassez *Pterreurdactyles frénétiques* pour *Écailles de ptérodactyle membraneuses* du dépliant. Tuer aussi les ptérodactyles frénétiques pour *Attention aux pterreurdactyles*. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle][QC4501,2 Attention aux pterreurdactyles]
+[OC]En chemin, chasser *Diemetradons and Elder Diemetradons* pour *Os de dinosaure* afin d'obtenir *Faites rouler les os* ou des écailles pour *La machine volante de Shizzle*. Chasser *Pterreurdactyles frénétiques* pour *Écailles de ptérodactyle membraneuses* du dépliant. Tuer aussi les ptérodactyles frénétiques pour *Attention aux pterreurdactyles*. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle][QC4501,2 Attention aux pterreurdactyles]
 [G 38.46,66.07 Un'Goro Crater]Fouiller *Equipement de recherche* au sol \\ [QC3881,2 Le sauvetage de l'expédition]
 [G 30.93,50.44 Un'Goro Crater]Parler à *Krakle* \\ Accepter [QA974 À la recherche de la source]
 [G 23.83,59.2 Un'Goro Crater]Cliquer sur *Pylône de cristal ouest* \\ [QC4288,1 Le Pylône ouest]
@@ -56,7 +56,7 @@ Guidelime.registerGuide([==[
 [G 49.63,45.69 Un'Goro Crater]Utiliser *Thermomètre de Krakle* au sommet de la crête de la Colonne de feu, au point chaud \\ [QC974,1 À la recherche de la source][UI12472-]
 [G 30.93,50.44 Un'Goro Crater]Parler à *Krakle* \\ Rendre [QT974 À la recherche de la source] \\ Accepter [QA980 Les nouvelles sources]
 [G 49.8,53.4 Un'Goro Crater]Tuer *Elémentaires de brûlure* et *Brasiers vivants*. Les fouiller pour leurs *Ash* \\ [QC4502,1 Activité volcanique]
-[G 51.91,49.87 Un'Goro Crater]Parler à *Ringo* \\ Rendre [QT4492 Perdu !] \\ Accepter [QA4491 Un peu d'aide de mes amis] \\ Cela lancera une quête d'escorte \\ (maintenez Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
+[G 51.91,49.87 Un'Goro Crater]Parler à *Ringo* \\ Rendre [QT4492 Perdu !] \\ Accepter [QA4491 Un peu d'aide de mes amis] \\ Cela lancera une quête d'escorte \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 43.62,8.5 Un'Goro Crater]Escorter *Ringo* jusqu'au refuge de Marshal \\ Utiliser *Gourde de Spraggle* sur lui quand il s'évanouit et cesse de vous suivre \\ [QC4491,1 Un peu d'aide de mes amis][UI11804-]
 [G 43.62,8.5 Un'Goro Crater]Parler à *Spraggle Frock* \\ Rendre [QT4491 Un peu d'aide de mes amis] \\ Rendre [QT4501 Attention aux pterreurdactyles]
 [G 43.5,7.42 Un'Goro Crater]Parler à *Etincelle Minerien* \\ Rendre [QT3882 Faites rouler les os]
@@ -71,7 +71,7 @@ Guidelime.registerGuide([==[
 [A IT10561][G 67.66,16.76 Un'Goro Crater]Parler à *A-mi 01* \\ Ne pas accepter encore la suite \\ Rendre [QT4243 À la poursuite d'A-mi 01]
 [G 68.49,12.18 Un'Goro Crater]Tuer *U'cha*. Le fouiller pour son *Pelt* \\ [QC4301,1 Le puissant U'cha]
 [A IT10561][G 67.66,16.76 Un'Goro Crater]Parler à *A-mi 01* \\ Accepter [QA4244 À la poursuite d'A-mi 01] \\ Rendre [QT4244 À la poursuite d'A-mi 01]
-[O][L 67.66,16.76 Un'Goro Crater]Si vous avez réparé *A-mi 01* et que l'escorte est proposée, acceptez [QA4245 À la poursuite d'A-mi 01] \\ Cocher cette étape si vous reportez l'escorte.
+[O][L 67.66,16.76 Un'Goro Crater]Si vous avez réparé *A-mi 01* et que l'escorte est proposée, accepter [QA4245 À la poursuite d'A-mi 01] \\ Cocher cette étape si vous reportez l'escorte.
 [OC][L 46.38,13.44 Un'Goro Crater]Escorter *A-mi 01* jusqu'à *Karna Songerrance* au refuge de Marshal \\ [QC4245,1 À la poursuite d'A-mi 01]
 [OC]Parler à *Karna Songerrance* \\ Rendre [QT4245 À la poursuite d'A-mi 01]
 [OC][L 45.5,24.5 Un'Goro Crater]Fouiller *Humus d'Un'Goro* au sol \\ Récupérer [CI11018,25] \\ (uniquement si vous n'avez pas fait La terre d'Un'Goro)
@@ -79,7 +79,7 @@ Guidelime.registerGuide([==[
 [OC][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT87492 Cristal insolite]
 [A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristal* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
 [OC]Retourner en courant à Gadgetzan, à Tanaris
-[A Softcore][OC]Mourir et réapparaissez auprès du Gardien des esprits de Gadgetzan une fois à Tanaris[TAR6491-]
+[A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits de Gadgetzan une fois à Tanaris[TAR6491-]
 [G 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Rendre [QT4496 Fiasco dans la jungle]
 [OC][G 52.3,28.92 Tanaris]Aller à l'endroit indiqué
 [OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Retirer les objets suivants de votre banque : \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Eau de puits de lune purifiée* \\ *Plumes de chouettard lunaires* (si vous les avez)[TAR7799-]

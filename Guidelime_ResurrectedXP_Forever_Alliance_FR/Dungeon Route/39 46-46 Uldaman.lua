@@ -27,13 +27,13 @@ Guidelime.registerGuide([==[
 Parler à *Baelog* \\ Rendre [QT2398 Les nains perdus] \\ Accepter [QA2240 La Chambre secrète]
 [OC]Fouiller *Champignons magentas* au sol \\ [QC17,1 Rechercher les composants à Uldaman]
 [OC]Fouiller *Champignons magentas* au sol \\ [QC17,1 Rechercher les composants à Uldaman]
-[A IT7740<1][OC]S'il manque encore *Bâton de la préhistoire* à votre groupe, ouvrez *Coffre de Baelog* et fouiller *Médaillon de Gni'kiv*. [UI7740-]
-[A IT7741<1][OC]S'il manque encore *Bâton de la préhistoire* à votre groupe, tuez *Revelosh* et fouiller *La Hampe de Tsol*. [UI7741-]
+[A IT7740<1][OC]S'il manque encore *Bâton de la préhistoire* à votre groupe, ouvrir *Coffre de Baelog* et fouiller *Médaillon de Gni'kiv*. [UI7740-]
+[A IT7741<1][OC]S'il manque encore *Bâton de la préhistoire* à votre groupe, tuer *Revelosh* et fouiller *La Hampe de Tsol*. [UI7741-]
 Utiliser *Médaillon de Gni'kiv* et *La Hampe de Tsol* pour les combiner en *Bâton de la préhistoire* \\ Utiliser *Bâton de la préhistoire* sur *Clé cruciale* pour invoquer *Ironaya* \\ Tuer *Ironaya*. Courir ensuite dans la chambre cachée d'où elle vient \\ [QC2240,1 La Chambre secrète][UI7740-][UI7741-][UI7733-] Un seul membre du groupe doit assembler et utiliser le bâton.
 Fouiller *Champignons magentas* au sol \\ [QC17,1 Rechercher les composants à Uldaman]
 Tuer *Archaedas* \\ Cliquer sur *Les disques de Norgannon* \\ Accepter [QA2278 Les Disques de platine]
 Parler à *Gardien du savoir de Norgannon* \\ [QC2278,1 Les Disques de platine]
-Cliquer sur *Les disques de Norgannon* \\ Rendre [QT2278 Les Disques de platine] \\ Accepter [QA2279 Les Disques de platine] \\ Après avoir reçu les disques, remerciez votre groupe et quittez-le. La téléportation d'instance d'une minute vous emmène au cimetière des Terres ingrates.
+Cliquer sur *Les disques de Norgannon* \\ Rendre [QT2278 Les Disques de platine] \\ Accepter [QA2279 Les Disques de platine] \\ Après avoir reçu les disques, remercier votre groupe et le quitter. La téléportation d'instance d'une minute vous emmène au cimetière des Terres ingrates.
 [O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT709 La solution à la malédiction]
 [G 53.42,43.39 Badlands]Parler à *Prospecteur Ryedol* \\ Rendre [QT723 Espérance en la foi] \\ Accepter [QA724 Espérance en la foi]
 [OC][G 46.78,78.09 Loch Modan][L 49.52,9.83 Badlands]Se rendre à Loch Modan
@@ -46,13 +46,13 @@ Cliquer sur *Les disques de Norgannon* \\ Rendre [QT2278 Les Disques de platine]
 [O][L 74.18,9.37 Ironforge]Parler à *Krom Rudebras* \\ Rendre [QT1360 Des Trésors à recouvrer]
 [G 77.54,11.83 Ironforge][G 77.34,9.71 Ironforge]Parler à *Historien Karnik* et *Conseiller Belgrum* \\ Rendre [QT724 Espérance en la foi] \\ Accepter [QA725 Avertir de la menace] \\ Rendre [QT725 Avertir de la menace] \\ Accepter [QA726 Avertir de la menace] \\ Rendre [QT726 Avertir de la menace]
 [G 33.87,59.14 Ironforge]Parler à *Dinita Mantepierre* \\ Rendre [QT2439 Les Disques de platine]
-[O][L 36.38,3.61 Ironforge]Parler à *Talvash del Kissel* \\ (Shattered Necklace follow-up 3/3 — activates after accepting *Lore for a Price*) \\ Apporter 5 *Barres d'argent* à *Talvash del Kissel* \\ Si vous ne pouvez pas les obtenir, abandonnez cette quête \\ [QC2199,1 Le Prix de la Connaissance] \\ Rendre [QT2199 Le Prix de la Connaissance] \\ Cocher cette étape si vous reportez cette visite.
+[O][L 36.38,3.61 Ironforge]Parler à *Talvash del Kissel* \\ (Shattered Necklace follow-up 3/3 — activates after accepting *Lore for a Price*) \\ Apporter 5 *Barres d'argent* à *Talvash del Kissel* \\ Si vous ne pouvez pas les obtenir, abandonner cette quête \\ [QC2199,1 Le Prix de la Connaissance] \\ Rendre [QT2199 Le Prix de la Connaissance] \\ Cocher cette étape si vous reportez cette visite.
 [O][L 36.38,3.61 Ironforge]Parler à *Talvash del Kissel* \\ (Shattered Necklace follow-up 2/3 — activates after turning in *The Shattered Necklace*) \\ Accepter [QA2199 Le Prix de la Connaissance] \\ Cocher cette étape si vous reportez cette visite.
 [O][L 36.38,3.61 Ironforge]Parler à *Talvash del Kissel* \\ (Shattered Necklace follow-up 1/3 — activates after using the *Shattered Necklace* below) \\ Rendre [QT2198 Le Collier brisé] \\ Cocher cette étape si vous reportez cette visite.
 [A IT7666]Utiliser *Collier brisé* pour lancer la quête \\ Accepter [QA2198 Le Collier brisé][UI7666-]
 [OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Austrivage[TAR1573-]
 [OC][L 19.45,72.87 Alterac Mountains]Se rendre à Dalaran
-[O][G 15.29,73.94 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Rendre [QT96773 L'œil du Porte-froid] \\ Si cette quête est inachevée ou que vous passez ce rendu, cochez cette étape.
+[O][G 15.29,73.94 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Rendre [QT96773 L'œil du Porte-froid] \\ Si cette quête est inachevée ou que vous passez ce rendu, cocher cette étape.
 [OC][L 17.79,65.95 Alterac Mountains]Parler à *Ranath Foulenuit*. \\ Rendre [QT96771 La vengeance des Bien-nés]
 [OC][L 49.34,52.27 Hillsbrad Foothills][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* ou *Darla Harris* \\ Prendre le vol vers les Paluns[TAR1573-][TAR2432-]
 [OC][G 5.08,63.41 Wetlands]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers Theramore

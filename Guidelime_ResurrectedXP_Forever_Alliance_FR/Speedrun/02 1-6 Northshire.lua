@@ -18,7 +18,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue][OC][L 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 2)
 [A Priest,Shaman,Mage,Warlock,Druid][OC][L 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 1)
 [OC][G 48.18,42.09,10 Elwynn Forest]Passer par ce point de passage
-[OC][G 49.31,40.67,10 Elwynn Forest]Dirigez-vous vers *Frère Paxton* à l'abbaye de Comté-du-Nord. Ne pas chercher à terminer *Vermins* ou *Loups* tout de suite
+[OC][G 49.31,40.67,10 Elwynn Forest]Se diriger vers *Frère Paxton* à l'abbaye de Comté-du-Nord. Ne pas chercher à terminer *Vermins* ou *Loups* tout de suite
 [G 49.6,40.41 Elwynn Forest]Parler à *Frère Paxton* \\ Rendre [QT91741 Un livre grignoté] \\ Accepter [QA92124 Inventaire des livres]
 [G 49.5,40.7 Elwynn Forest]Parler à *Daniel* \\ Rendre [QT92124 Inventaire des livres]
 [G 49.6,40.41 Elwynn Forest]Parler à *Frère Paxton* \\ Accepter [QA91743 Rongeurs retors]
@@ -45,7 +45,7 @@ Guidelime.registerGuide([==[
 [A Human,Warlock][G 49.87,42.65 Elwynn Forest]Parler à *Drusilla La Salle* \\ Rendre [QT3105 Lettre contaminée] \\ Accepter [QA1598 Le Tome dérobé] \\ Apprendre *Immolation*
 [A Human,Warlock][A Hardcore][G 56.7,44 Elwynn Forest]Ouvrir *Livres dérobés*. Le fouiller pour *Puissance du Vide* \\ [QC1598,1 Le Tome dérobé]
 [A Human,Warlock][A Softcore][G 56.7,44 Elwynn Forest]Ouvrir *Livres dérobés*. Le fouiller pour *Puissance du Vide* \\ [QC1598,1 Le Tome dérobé]
-[A Human,Warlock][A Softcore][OC][L 49.53,43.49 Elwynn Forest]Mourir et réapparaître auprès du Gardien des esprits \\ S'il n'y a pas de *Defias* à proximité, revenez en courant[TAR6491-]
+[A Human,Warlock][A Softcore][OC][L 49.53,43.49 Elwynn Forest]Mourir et réapparaître auprès du Gardien des esprits \\ S'il n'y a pas de *Defias* à proximité, revenir en courant[TAR6491-]
 [A Human,Warlock][G 49.87,42.65 Elwynn Forest]Parler à *Drusilla La Salle* \\ Rendre [QT1598 Le Tome dérobé]
 [A Human,Warlock][OC]Lancer *Invocation d'un diablotin*
 [OC]Tuer *Kobolds*. Les fouiller pour leurs *Livres dérobés* \\ [QC91743,1 Rongeurs retors]
@@ -124,7 +124,7 @@ Guidelime.registerGuide([==[
 [A Human][OC]Utiliser *Kit de pistage des kobolds* pour voir les *Traces de kobolds* sur votre minicarte[UI247970-]
 [A Human][OC][L 45.56,47.74 Elwynn Forest]Cliquer sur les *Traces de kobolds* verts au sol en allant vers Comté-de-l'Or \\ (si vous avez pris Chut, on chasse le Kobold)[UI247970-]
 [A Human][G 45.56,47.74 Elwynn Forest]Parler à *Falkhaan Isenrôde* \\ Accepter [QA2158 Repos et détente]
-[A Dwarf,Gnome,NightElf,Skyborne][O][L 44.9,63.3 Elwynn Forest]Si vous avez la quête d'annonce de Comté-du-Nord, rendez-la [QT96627 L'aventurière] à *Sam Sarsaparilla* près de Comté-de-l'Or, ou abandonnez-la avant de changer de guide.
+[A Dwarf,Gnome,NightElf,Skyborne][O][L 44.9,63.3 Elwynn Forest]Si vous avez la quête d'annonce de Comté-du-Nord, la rendre [QT96627 L'aventurière] à *Sam Sarsaparilla* près de Comté-de-l'Or, ou l'abandonner avant de changer de guide.
 [A Dwarf,Gnome]Continuer avec [LI 1-5 Vallée des Frigères] pour vos quêtes de départ à Dun Morogh.
 [A NightElf]Continuer avec [LI 1-6 Sombrevallon] pour vos quêtes de départ à Teldrassil.
 [A Skyborne]Continuer avec [LI 1-9 Skyborne] pour vos quêtes de départ à Zephras Isle.

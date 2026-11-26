@@ -33,7 +33,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer
 [A Mage][A IT17031][OC]Se téléporter à Forgefer
 [G 69.54,50.33 Ironforge]Parler à *Maître-bricoleur Suprétincelle* \\ Rendre [QT2923 Maître-artisan Overspark]
-[A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe. Si vous n'en avez pas les moyens, cochez cette étape et continuer.[TAR258098-]
+[A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe. Si vous n'en avez pas les moyens, cocher cette étape et continuer.[TAR258098-]
 [L 55.51,47.75 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Wetlands]
 [G 10.59,60.59 Wetlands]Parler à *Glorin Front-d'acier* \\ Rendre [QT270 La Flotte perdue]
 [G 10.69,60.95 Wetlands]Parler à *Helbrek l'aubergiste* \\ Lier votre pierre de foyer à [S Wetlands][TAR1464-]
@@ -60,10 +60,10 @@ Guidelime.registerGuide([==[
 [OC][L 17.6,29 Wetlands]Tuer *Crocilisques géants des Paluns*. Les fouiller pour leurs *Peau* \\ [QC471,1 Les devoirs de l'apprenti]
 [OC][L 30.8,31 Wetlands][L 37.8,29.6 Wetlands][L 43,33.2 Wetlands]Tuer *Mosshides*. Les fouiller pour leurs *Silex bruts* \\ [QC277,1 Feu interdit]
 [G 44.25,25.61 Wetlands]Tuer *Limons cramoisis*, *Limons monstrueux* et *Limons noirs*. Les fouiller pour *Sac de Sidonie* \\ [QC470,1 En creusant dans la vase]
-[OC][L 30.8,31 Wetlands][L 37.8,29.6 Wetlands][L 43,33.2 Wetlands]Tuer *Mosshides* en allant au camp des orcs. Les fouiller pour leurs *Silex bruts* \\ Pas besoin de valider cet objectif maintenant, mais essayez d'avancer un peu \\ [QC277,1 Feu interdit]
+[OC][L 30.8,31 Wetlands][L 37.8,29.6 Wetlands][L 43,33.2 Wetlands]Tuer *Mosshides* en allant au camp des orcs. Les fouiller pour leurs *Silex bruts* \\ Pas besoin de valider cet objectif maintenant, mais essayer d'avancer un peu \\ [QC277,1 Feu interdit]
 [OC][G 43.04,41.63,80 Wetlands]Se rendre au campement des orcs Gueule-de-dragon
 [OC]Tuer *Dragonmaw Orcs*. Les fouiller pour leurs *Bannières de guerre* \\ Attention : *Ecumeurs Gueules-de-dragon* vous lanceront *Filet* si nécessaire \\ [QC464,1 Bannières de guerre]
-[G 45.59,42.6 Wetlands][L 45.42,45.72 Wetlands][L 49.46,46.81 Wetlands][L 38.46,46.01 Wetlands]Cliquer sur *Attack Plans* au sol \\ Éloignez les monstres des camps pour réinitialiser ceux qui vous ont aggro en plus \\ [QC98221,1 Tiré des cendres] \\ [QC98221,3 Tiré des cendres] \\ [QC98221,2 Tiré des cendres] \\ [QC98221,4 Tiré des cendres]
+[G 45.59,42.6 Wetlands][L 45.42,45.72 Wetlands][L 49.46,46.81 Wetlands][L 38.46,46.01 Wetlands]Cliquer sur *Attack Plans* au sol \\ Éloigner les monstres des camps pour réinitialiser ceux qui vous ont aggro en plus \\ [QC98221,1 Tiré des cendres] \\ [QC98221,3 Tiré des cendres] \\ [QC98221,2 Tiré des cendres] \\ [QC98221,4 Tiré des cendres]
 [G 45.22,44.25 Wetlands]Tuer *Dragonmaw Orcs*. Les fouiller pour leurs *Bannières de guerre* \\ Attention : *Ecumeurs Gueules-de-dragon* vous lanceront *Filet* \\ [QC464,1 Bannières de guerre]
 [OC][G 38.79,48.99,20 Wetlands]Aller vers le raccourci de la montagne
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 38.17,50.88 Wetlands]Parler à *Ormer Tressefer* \\ Accepter [QA294 La vengeance d'Ormer]
@@ -78,13 +78,13 @@ Guidelime.registerGuide([==[
 [OC][L 41.77,19.03 Loch Modan]Se rendre à Loch Modan par le sentier de Dun Algaz \\ (si vous avez pris Travail humide)
 [OC][L 49.4,12.9 Loch Modan]Monter sur le mur du barrage de Loch Modan et descendre prudemment sur le rebord au centre du barrage. Suivre la flèche
 [OC][G 49.42,12.92 Loch Modan]Cliquer sur *Figurine sculptée* sur le rebord \\ Rendre [QT79974 Travail humide] \\ Accepter [QA79975 Le poing de l'aigle]
-[A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ Si vous venez d'apprendre vos sorts, ignorez cette étape
-[A Druid][G 52.53,40.57 Moonglade]Se rendre à Reflet-de-Lune \\ Parler à *Loganaar* \\ Si vous venez d'apprendre vos sorts, ignorez cette étape \\ [T]Apprendre vos sorts de classe[TAR12042-]
+[A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ Si vous venez d'apprendre vos sorts, ignorer cette étape
+[A Druid][G 52.53,40.57 Moonglade]Se rendre à Reflet-de-Lune \\ Parler à *Loganaar* \\ Si vous venez d'apprendre vos sorts, ignorer cette étape \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Warrior,Rogue]Retourner à l'auberge [H Menethil Harbor] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Menethil Harbor] \\ Acheter nourriture/eau si nécessaire
 [A Hunter]Retourner à l'auberge [H Menethil Harbor] \\ Acheter nourriture/eau si nécessaire \\ Acheter quelques *Côtelettes de mouton* en plus comme nourriture pour familier si besoin
 [A IT5233][OC][L 10.37,61.02 Wetlands]Monter vers *Archéologue Outrepanse* uniquement si vous avez à la fois *Pierre de Relu* et *Fossile d'Outrepanse* et que la quête est prête.
-[A IT5233][OC][L 10.84,60.44 Wetlands]Si la quête est prête avec les deux reliques, parlez à *Archéologue Outrepanse* à l'étage et rendre [QT943 Les absences du Prospecteur]. Sinon continuez vers *Premier officier Fitzsimmons* et utiliser le rendu de Menethil plus tard.
+[A IT5233][OC][L 10.84,60.44 Wetlands]Si la quête est prête avec les deux reliques, parler à *Archéologue Outrepanse* à l'étage et rendre [QT943 Les absences du Prospecteur]. Sinon continuer vers *Premier officier Fitzsimmons* et utiliser le rendu de Menethil plus tard.
 [G 10.89,59.66 Wetlands]Parler à *Premier officier Fitzsimmons* \\ Rendre [QT289 L'équipage maudit] \\ Accepter [QA290 Levée de la malédiction]
 [G 11.8,57.99 Wetlands]Parler à *Sidonie* \\ Rendre [QT470 En creusant dans la vase]
 [A Hunter][G 11,58.6 Wetlands]Parler à *Edwina Monzor* \\ [V]Racheter *Flèches rasoir* si nécessaire[TAR1462-]
@@ -96,7 +96,7 @@ Guidelime.registerGuide([==[
 [OC]Parler à *Capitaine Rudepoing* \\ Rendre [QT98189 Rapporter la statuette]
 [G 11.46,52.16 Wetlands]Parler à *Tarrel Tisseroche* \\ Rendre [QT306 À la recherche de l'équipe de fouilles]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 35.05,44.06 Wetlands]Tuer *Raptors tachetés*, *Hurleurs tachetés*, *Faucheurs tachetés* et *Tranchegueules tachetés*. Les fouiller pour *Pierre de Relu* \\ [QC943,1 Les absences du Prospecteur] \\ (uniquement si vous avez rendu la partie précédente)
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 22.4,50,70 Wetlands]Tuer *Raptors tachetés* et *Hurleurs tachetés* \\ Noter que les *Raptors tachetés* de bas niveau peuvent être gris à ce stade. Terminez-la quand même : elle fait partie d'une chaîne \\ [QC294,1 La vengeance d'Ormer] \\ [QC294,2 La vengeance d'Ormer]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 22.4,50,70 Wetlands]Tuer *Raptors tachetés* et *Hurleurs tachetés* \\ Noter que les *Raptors tachetés* de bas niveau peuvent être gris à ce stade. La terminer quand même : elle fait partie d'une chaîne \\ [QC294,1 La vengeance d'Ormer] \\ [QC294,2 La vengeance d'Ormer]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 37.22,43.89,45 Wetlands][G 38.17,50.88 Wetlands]Parler à *Ormer Tressefer* \\ Rendre [QT294 La vengeance d'Ormer] \\ Accepter [QA295 La vengeance d'Ormer]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Ouvrir *Reliques anciennes* et *Terre meuble*. Les fouiller pour *Fragments* \\ Les *Fragments* ont des points d'apparition aléatoires sur le site de fouilles \\ [QC299,1 Découverte du passé] \\ [QC299,2 Découverte du passé] \\ [QC299,3 Découverte du passé] \\ [QC299,4 Découverte du passé]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 35.05,44.06,60 Wetlands]Tuer *Faucheurs tachetés* et *Tranchegueules tachetés* \\ [QC295,1 La vengeance d'Ormer] \\ [QC295,2 La vengeance d'Ormer]
@@ -149,12 +149,12 @@ Guidelime.registerGuide([==[
 [OC][L 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Passer la suite. C'est difficile et long \\ Rendre [QT98291 Mort aux Gueules-de-Dragon] \\ (quête de groupe : facultative, à ignorer en solo)
 [OC][G 52.64,66,50 Wetlands]Passer par ce point de passage
 [G 47.95,56.55,30 Wetlands]Chercher un groupe pour le donjon du site de fouilles des Paluns. Farmer les *Raptors* proches en attendant. Entrer quand vous êtes prêt
-Tuer *Raptors*. Les fouiller pour leurs *Peaux de raptor* \\ S'il en manque encore à votre groupe après le donjon, courez dans les hautes herbes pour faire apparaître plus de *Raptors* \\ [QC98815,1 Cuir des hautes-terres]
+Tuer *Raptors*. Les fouiller pour leurs *Peaux de raptor* \\ S'il en manque encore à votre groupe après le donjon, courir dans les hautes herbes pour faire apparaître plus de *Raptors* \\ [QC98815,1 Cuir des hautes-terres]
 [OC]Tuer *Horreur des hautes-terres*. Le fouiller pour *Cœur-racine horrible* \\ [QC95646,1 Horreurs dans les hautes-terres]
 Parler à *Dawwyn Songblade* \\ Rendre [QT95772 À la recherche de Lame-chantante] \\ Accepter [QA95795 Chute dans les marais]
 Parler à *Ardin Grassman* \\ Rendre [QT95647 Perdu dans les fourrés] \\ Accepter [QA95809 Cœur tressé]
 Tuer *Gardien des reliques*. Le fouiller pour *Relique des Titans* \\ Utiliser *Relique des Titans* pour lancer la quête \\ Récupérer [CI270865,1] \\ Accepter [QA95810 La relique égarée][UI270865-]
-[OC]Remerciez votre groupe, puis quittez-le pour être téléporté au cimetière des Paluns après 1 minute. C'est plus rapide que de ressortir du donjon
+[OC]Remercier votre groupe, puis le quitter pour être téléporté au cimetière des Paluns après 1 minute. C'est plus rapide que de ressortir du donjon
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT95646 Horreurs dans les hautes-terres]
 [OC]Se rendre au site de fouilles de Whelgar, dans les Paluns
 [A IT270865][G 38.81,52.39 Wetlands]Parler à *Prospecteur Whelgar* \\ Rendre [QT95810 La relique égarée] \\ Accepter [QA98824 Prisme préhistorique]
@@ -169,8 +169,8 @@ Tuer *Gardien des reliques*. Le fouiller pour *Relique des Titans* \\ Utiliser *
 [OC][L 49.8,18.26 Wetlands]Parler à *Tresse-longue le Macabre* \\ Rendre [QT304 Une tâche sinistre] \\ (quête de groupe : facultative, à ignorer en solo)
 [G 51.29,7.95 Wetlands]Cliquer sur *Cadavre d'Ebenezer Bouclerouille* \\ S'assurer d'être à fond de vie avant de descendre l'escalier en spirale. Il y a deux *Saboteurs Sombrefers* élites. Lancer vos contrôles dessus en descendant puis passer en courant \\ Rendre [QT631 Le viaduc de Thandol] \\ Accepter [QA632 Le viaduc de Thandol] \\ Vidéo explicative : https://youtu.be/awe7f-iI-ic
 [G 49.91,18.23 Wetlands]Parler à *Rhag Garmaçon* \\ Rendre [QT632 Le viaduc de Thandol] \\ Accepter [QA633 Le viaduc de Thandol]
-[G 43.24,92.64 Arathi Highlands]Parler à *Foggy MacKreel* \\ Sauter d'abord sur la chaîne invisible, puis sur la poutre cassée du pont. Toutes les classes peuvent faire ce saut. Si vous n'y arrivez pas, ignorez cette étape \\ Accepter [QA647 Le tord-boyaux de MacKreel] \\ Vidéo explicative : https://youtu.be/YZn1Uy47cb8
-[OC]Attention : Le tord-boyaux de MacKreel est une quête à durée limitée. Vous avez 15 minutes pour la livrer, ne faites pas de pause pendant ce segment !
+[G 43.24,92.64 Arathi Highlands]Parler à *Foggy MacKreel* \\ Sauter d'abord sur la chaîne invisible, puis sur la poutre cassée du pont. Toutes les classes peuvent faire ce saut. Si vous n'y arrivez pas, ignorer cette étape \\ Accepter [QA647 Le tord-boyaux de MacKreel] \\ Vidéo explicative : https://youtu.be/YZn1Uy47cb8
+[OC]Attention : Le tord-boyaux de MacKreel est une quête à durée limitée. Vous avez 15 minutes pour la livrer, ne faire pas de pause pendant ce segment !
 [A Softcore][OC]Mourir fait échouer *Tord-boyaux de MacKreel*.
 [G 44.28,92.88 Arathi Highlands]Plonger sous l'eau \\ Ouvrir *Lettre détrempée*. Le fouiller pour *Enveloppe détrempée* \\ Utiliser *Enveloppe détrempée* pour lancer la quête \\ Accepter [QA637 Lettre de Sully Balloo][UI4433-]
 [OC][G 52.5,90.4,30 Arathi Highlands]Nager vers l'est en direction de la rampe
@@ -178,12 +178,12 @@ Tuer *Gardien des reliques*. Le fouiller pour *Relique des Titans* \\ Utiliser *
 [G 49.91,18.23 Wetlands]Parler à *Rhag Garmaçon* \\ Rendre [QT633 Le viaduc de Thandol] \\ Accepter [QA634 L'appel à l'Alliance]
 [OC][G 45.83,47.55,150 Arathi Highlands]Se rendre à Refuge Pointe
 [G 45.83,47.55 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT634 L'appel à l'Alliance]
-[G 45.73,46.09 Arathi Highlands]Parler à *Cedrik Prose* pour obtenir le [P Refuge Pointe] point de vol. Si vous connaissez déjà ce point de vol ou êtes déjà à Austrivage, cochez cette étape.[TAR2835-]
-[OC][L 45.73,46.09 Arathi Highlands]Si *Cedrik Prose* propose la route, prenez le vol vers [F Southshore].
-[G 50.71,58.76,350 Hillsbrad Foothills]Rejoindre Austrivage. Si vous ne pouvez pas y voler, suivez la route à l'ouest depuis Refuge Pointe vers Hillsbrad, puis la route au sud jusqu'à Austrivage.
+[G 45.73,46.09 Arathi Highlands]Parler à *Cedrik Prose* pour obtenir le [P Refuge Pointe] point de vol. Si vous connaissez déjà ce point de vol ou êtes déjà à Austrivage, cocher cette étape.[TAR2835-]
+[OC][L 45.73,46.09 Arathi Highlands]Si *Cedrik Prose* propose la route, prendre le vol vers [F Southshore].
+[G 50.71,58.76,350 Hillsbrad Foothills]Rejoindre Austrivage. Si vous ne pouvez pas y voler, suivre la route à l'ouest depuis Refuge Pointe vers Hillsbrad, puis la route au sud jusqu'à Austrivage.
 [OC]Attention à ne pas croiser *Messagère des Réprouvés* qui patrouille parfois la route de la ferme de Go'Shek à Moulin-de-Tarren \\ (uniquement si vous êtes dans les Hautes-terres Arathies)[TAR2714-][TAR2721-]
-[OC]Attention en entrant à Austrivage ! Des *Camouflé* niveau 37-38 *Assassins ténébreux* tendent régulièrement une embuscade en ville ! \\ Si vous arrivez à en tuer un, vous pourrez fouiller un objet qui lance une quête : *Contrat de l'assassin*. L'événement est rare et les monstres sont difficiles à ce niveau, ne faites pas de détour pour l'obtenir \\ Récupérer [CI3668,1][TAR2434-]
-[OC][G 50.71,58.76,15 Hillsbrad Foothills][G 52.09,58.7 Hillsbrad Foothills]Parler à *Brasseur Sentine* au sous-sol \\ Si vous échouez la quête à durée limitée, abandonnez-la et ignorer cette étape \\ If Guidelime brings back the earlier line that accepts *MacKreel's Moonshine* once you abandon it: tick that line off \\ Rendre [QT647 Le tord-boyaux de MacKreel]
+[OC]Attention en entrant à Austrivage ! Des *Camouflé* niveau 37-38 *Assassins ténébreux* tendent régulièrement une embuscade en ville ! \\ Si vous arrivez à en tuer un, vous pourrez fouiller un objet qui lance une quête : *Contrat de l'assassin*. L'événement est rare et les monstres sont difficiles à ce niveau, ne faire pas de détour pour l'obtenir \\ Récupérer [CI3668,1][TAR2434-]
+[OC][G 50.71,58.76,15 Hillsbrad Foothills][G 52.09,58.7 Hillsbrad Foothills]Parler à *Brasseur Sentine* au sous-sol \\ Si vous échouez la quête à durée limitée, l'abandonner et ignorer cette étape \\ If Guidelime brings back the earlier line that accepts *MacKreel's Moonshine* once you abandon it: tick that line off \\ Rendre [QT647 Le tord-boyaux de MacKreel]
 [A Hunter][OC][G 50.41,58.8 Hillsbrad Foothills]Aller à l'endroit indiqué
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Parler à *Wesley* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Ancienne Rampemousse* bientôt[TAR9978-]
 [G 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le [P Southshore] Point de vol[TAR2432-]
@@ -199,10 +199,10 @@ Tuer *Gardien des reliques*. Le fouiller pour *Relique des Titans* \\ Utiliser *
 [OC][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F]Les Paluns \\ (uniquement si vous êtes dans les contreforts de Hillsbrad)[TAR2432-]
 [G 10.58,60.59 Wetlands]Parler à *Glorin Front-d'acier* \\ Accepter [QA321 Le fer de sancteforge]
 [G 10.58,60.59 Wetlands]Parler à *Glorin Front-d'acier* \\ Rendre [QT292 L'Oeil de Paleth] \\ Accepter [QA293 Purifier l'Oeil]
-[A IT5233][O][L 10.37,61.02 Wetlands][L 10.84,60.43 Wetlands]Si vous avez à la fois *Pierre de Relu* et *Fossile d'Outrepanse* et que la quête est prête, montez et parler à *Archéologue Outrepanse* pour rendre [QT943 Les absences du Prospecteur].
+[A IT5233][O][L 10.37,61.02 Wetlands][L 10.84,60.43 Wetlands]Si vous avez à la fois *Pierre de Relu* et *Fossile d'Outrepanse* et que la quête est prête, monter et parler à *Archéologue Outrepanse* pour rendre [QT943 Les absences du Prospecteur].
 [A Hunter][G 11,58.6 Wetlands]Parler à *Edwina Monzor* \\ [V]Racheter *Flèches rasoir* si nécessaire[TAR1462-]
 [G 11.86,58.84 Wetlands]Parler à *Caitlin Grassman* \\ Rendre [QT95809 Cœur tressé]
-[G 12.1,64.19 Wetlands]Si vous avez rendu *La Flotte perdue*, cliquez sur *Coffre détrempé* pour continuer sa chaîne \\ Rendre [QT321 Le fer de sancteforge] \\ Accepter [QA324 Les lingots perdus]
+[G 12.1,64.19 Wetlands]Si vous avez rendu *La Flotte perdue*, cliquer sur *Coffre détrempé* pour continuer sa chaîne \\ Rendre [QT321 Le fer de sancteforge] \\ Accepter [QA324 Les lingots perdus]
 [G 12.1,64.03 Wetlands]Fouiller *Nord'el* sur l'épave du navire \\ [QC98208,1 Fleur des cieux]
 [G 12.6,65.2 Wetlands]Tuer *Ecumeurs Branchies-bleue*. Les fouiller pour *Ingots* \\ [QC324,1 Les lingots perdus]
 [G 10.58,60.59 Wetlands]Parler à *Glorin Front-d'acier* \\ Rendre [QT324 Les lingots perdus] \\ Accepter [QA322 Béni soit ce bras]

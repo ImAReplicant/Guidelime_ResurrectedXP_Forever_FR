@@ -9,6 +9,7 @@ Controles :
  5. balises [N]/[NX]/[LI] coherentes entre elles (chaque NX/LI pointe vers un guide existant)
  6. structure Lua des fichiers (une seule chaine longue par fichier)
  7. reste d'anglais sur une liste de tournures frequentes
+ 8. registre : aucune instruction au vouvoiement en tete de segment (le glossaire est la source)
 """
 import glob
 import json
@@ -27,6 +28,13 @@ DIRS = ["Speedrun", "Dungeon Route", "Riverglades"]
 EN_DIRS = ["Speedrun", "Dungeon Route", "Dungeon Quests", "Mage AoE", "Riverglades"]
 SEP = "\\" * 2
 TAG = re.compile(r"\[([^\]]*)\]")
+SEGMENT = re.compile(r"(\. |; |! |\? |: | et | puis )")
+VOUVOIEMENT = re.compile(
+    r"^\(?(?:(?:Ne\s+|N')(?:vous\s+)?)?([a-zà-ÿ]{2,}ez|faites|dites|soyez|veuillez)"
+    r"(?:-[a-zà-ÿ]+)?(?=[\s,.)]|$)", re.I)
+# mots en -ez qui ne sont pas des verbes d'instruction : preposition, nom propre, fin de condition
+PAS_UN_VERBE = {"chez", "assez", "marez", "voulez", "avez", "devez", "devrez", "pourrez",
+                "pouvez", "possédez", "connaissez"}
 QUEST_TAG = re.compile(r"^(Q[AATCS])([0-9/?]+)((?:,[0-9]*)?)")
 GUIDE_TAG = re.compile(r"^(NX|LI|N)\s*(\d*\.?\d*)\s*-?\s*(\d*\.?\d*)\s*(.*)$")
 XP_TAG = re.compile(r"^(XP)\s*(\d+)([+\-.]?)(\d*)\s*(.*)$")
@@ -134,7 +142,27 @@ def check_toc(root, toc_name, dirs):
         errors.append("%s : %s absent du .toc (ne sera jamais charge)" % (toc_name, entry))
 
 
+def selftest():
+    """Auto-controle du garde-fou de registre : python3 tools/validate.py --selftest"""
+    assert VOUVOIEMENT.match("Ignorez cette étape").group(1) == "Ignorez"
+    assert VOUVOIEMENT.match("(ignorez si vous êtes déjà niveau 10)").group(1) == "ignorez"
+    assert VOUVOIEMENT.match("Ne vous téléportez pas avant").group(1) == "téléportez"
+    assert VOUVOIEMENT.match("N'oubliez pas la quête").group(1) == "oubliez"
+    for irr in ("Faites-le", "Dites-lui", "Soyez prudent", "Veuillez noter"):
+        assert VOUVOIEMENT.match(irr), irr
+    assert VOUVOIEMENT.match("Tuer les loups") is None
+    assert VOUVOIEMENT.match("Ne pas se soucier des rendus") is None
+    assert VOUVOIEMENT.match("Chez Marez").group(1).lower() in PAS_UN_VERBE
+    assert VOUVOIEMENT.match("Si vous avez fini") is None
+    assert SEGMENT.split("Tuer X et Parlez à Y")[2] == "Parlez à Y"
+    assert SEGMENT.split("Acheter puis Parlez à Y")[2] == "Parlez à Y"
+    print("selftest : OK")
+
+
 def main():
+    if "--selftest" in sys.argv:
+        selftest()
+        return 0
     groups = {}
     group_files = {}
     for d in DIRS:
@@ -205,6 +233,23 @@ def main():
                 errors.append("%s:%d : code WoW non evalue (%s)" % (
                     os.path.relpath(path, OUT), i, line.strip()[:70]))
 
+    # registre : une instruction commence a l'infinitif (« Parler à », « Tuer »), pas au vouvoiement
+    vouvoiement = 0
+    for path in glob.glob(os.path.join(OUT, "*", "*.lua")):
+        for i, line in enumerate(open(path, encoding="utf-8"), 1):
+            if i == 1:
+                continue
+            for chunk in TAG.sub("", line).split(SEP):
+                core = chunk.strip()
+                if not core:
+                    continue
+                for seg in SEGMENT.split(core)[0::2]:
+                    m = VOUVOIEMENT.match(seg.strip())
+                    if m and m.group(1).lower() not in PAS_UN_VERBE:
+                        vouvoiement += 1
+                        errors.append("%s:%d : vouvoiement « %s »" % (
+                            os.path.relpath(path, OUT), i, m.group(1)))
+
     # parsing Guidelime : codes de balises et noms de zones connus
     codes, zones = load_guidelime()
     if not codes:
@@ -231,6 +276,7 @@ def main():
     print("codes de balises Guidelime :", len(codes), "| zones connues :", len(zones))
     print("groupes de guides :", len(groups))
     print("lignes avec reste d'anglais :", english)
+    print("segments encore au vouvoiement :", vouvoiement)
     if errors:
         print("\nERREURS (%d) :" % len(errors))
         for e in errors[:40]:

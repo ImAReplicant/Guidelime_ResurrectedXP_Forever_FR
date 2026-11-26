@@ -15,7 +15,7 @@ Guidelime.registerGuide([==[
 [G 10.84,60.44 Wetlands]Parler à *Archéologue Outrepanse* à l'étage \\ Accepter [QA943 Les absences du Prospecteur]
 [G 10.5,60.2 Wetlands]Parler à *Samor Festivus* à l'étage \\ [V]Acheter autant de *Potions de soins* que possible \\ Objet à stock limité. Ignorer cette étape si *Samor Festivus* n'en a pas[TAR1457-]
 [G 10.89,59.66 Wetlands]Parler à *Premier officier Fitzsimmons* \\ Rendre [QT288 La IIIe flotte]
-[G 11,58.6 Wetlands]Parler à *Edwina Monzor*. [V]Remplissez votre carquois de *Flèches aiguisées* sous le niveau 25. Si vous approchez de 25, vous pouvez acheter *Flèches rasoir* pour plus tard. À partir du niveau 25, remplissez votre carquois de *Flèches rasoir* et faire clic droit pour les équiper. Ignorer cette visite si vous êtes déjà approvisionné.[TAR1462-]
+[G 11,58.6 Wetlands]Parler à *Edwina Monzor*. [V]Remplir votre carquois de *Flèches aiguisées* sous le niveau 25. Si vous approchez de 25, vous pouvez acheter *Flèches rasoir* pour plus tard. À partir du niveau 25, remplir votre carquois de *Flèches rasoir* et faire clic droit pour les équiper. Ignorer cette visite si vous êtes déjà approvisionné.[TAR1462-]
 [G 11.87,58.77 Wetlands]Parler à *Caitlin Grassman* \\ Rendre [QT95737 À la recherche de Caitlin]
 [G 11.87,58.77 Wetlands]Parler à *Caitlin Grassman* \\ Accepter [QA98282 Dangers alchimiques]
 [G 11.8,57.99 Wetlands]Parler à *Sidonie* \\ Accepter [QA470 En creusant dans la vase]
@@ -30,7 +30,7 @@ Guidelime.registerGuide([==[
 [G 38.91,52.34 Wetlands][G 38.81,52.39 Wetlands]Parler à *Merrin Tisseroche* et *Prospecteur Whelgar* \\ Rendre [QT305 À la recherche de l'équipe de fouilles] \\ Accepter [QA299 Découverte du passé]
 [G 38.86,52.21 Wetlands]Fouiller *Fossile d'Outrepanse* au sol \\ [QC943,2 Les absences du Prospecteur]
 [G 36.41,41.72,100 Wetlands]Descendre la rampe et sortir du site de fouilles de Whelgar
-[OC]Guetter *Limons noirs* en tuant les raptors. Tuez-les et fouiller pour *Sac de Sidonie* \\ Cet objet a un faible taux de chute : ne faites pas de détour pour les gelées, vous pourrez valider cet objectif plus tard \\ [QC470,1 En creusant dans la vase]
+[OC]Guetter *Limons noirs* en tuant les raptors. Les tuer et fouiller pour *Sac de Sidonie* \\ Cet objet a un faible taux de chute : ne faire pas de détour pour les gelées, vous pourrez valider cet objectif plus tard \\ [QC470,1 En creusant dans la vase]
 [G 22.8,50.6 Wetlands]Tuer *Raptors tachetés* et *Hurleurs tachetés* \\ [QC294,1 La vengeance d'Ormer] \\ [QC294,2 La vengeance d'Ormer]
 [G 37.22,43.89,45 Wetlands][G 38.17,50.88 Wetlands]Parler à *Ormer Tressefer* \\ Rendre [QT294 La vengeance d'Ormer] \\ Accepter [QA295 La vengeance d'Ormer]
 [OC]Ouvrir *Reliques anciennes* et *Terre meuble*. Les fouiller pour *Fragments* \\ Les *Fragments* ont des points d'apparition aléatoires sur le site de fouilles \\ [QC299,1 Découverte du passé] \\ [QC299,2 Découverte du passé] \\ [QC299,3 Découverte du passé] \\ [QC299,4 Découverte du passé]
@@ -43,7 +43,7 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leurs *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]
 [A IT3493][OC]Équiper *Carnassier* \\ (si c'est une amélioration)[UI3493-]
 [G 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Accepter [QA98245 Travail d'aiguille tranchegueule] \\ Accepter [QA98246 Période de disette]
-[OC]Vous croiserez peut-être deux *Limons noirs* en allant au sud vers les gnolls. Tuez-les et fouiller pour *Sac de Sidonie* \\ Cet objet a un faible taux de chute : ne faites pas de détour pour les gelées, vous pourrez valider cet objectif plus tard \\ [QC470,1 En creusant dans la vase]
+[OC]Vous croiserez peut-être deux *Limons noirs* en allant au sud vers les gnolls. Les tuer et fouiller pour *Sac de Sidonie* \\ Cet objet a un faible taux de chute : ne faire pas de détour pour les gelées, vous pourrez valider cet objectif plus tard \\ [QC470,1 En creusant dans la vase]
 [G 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT463 Le Gouverneur vert] \\ Accepter [QA276 Piétinements de pattes]
 [A IT3397<6][OC][G 61.05,54.98,120 Wetlands]Tuer *Jeunes crocilisques des Paluns* au sud de la ceinture verte s'il vous manque encore *Les peaux de jeune crocilisque*. [QC484,1 Les peaux de jeune crocilisque]
 [OC][G 54.54,64.24,100 Wetlands]Passer par ce point de passage
@@ -62,7 +62,7 @@ Retourner à l'auberge [H Menethil Harbor]
 [L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Ironforge]
 [A IT5352][O]Utiliser *Livre : Les puissances d'en-bas* pour lancer la quête \\ Accepter [QA968 Les puissances d'en-bas][UI5352-]
 [A Human,NightElf,Gnome,Skyborne][A Guns<1][G 61.18,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre* à l'intérieur \\ Apprendre Armes à feu [SK Guns 1 -][TAR11865-]
-[A Alchemy1][OC][L 24.94,73.66 Ironforge]Récolter 4 *Potions de mana mineures* et 2 *Elixir de robustesse mineure* \\ Vous pouvez les acheter à l'hôtel des ventes, les échanger ou utiliser *Alchimie* si vous l'avez pour les fabriquer \\ Si vous ne pouvez pas les obtenir, ignorez cette étape \\ Récupérer [CI2455,4] \\ Récupérer [CI2458,2] \\ (uniquement si vous êtes sur Un vieux collègue)
+[A Alchemy1][OC][L 24.94,73.66 Ironforge]Récolter 4 *Potions de mana mineures* et 2 *Elixir de robustesse mineure* \\ Vous pouvez les acheter à l'hôtel des ventes, les échanger ou utiliser *Alchimie* si vous l'avez pour les fabriquer \\ Si vous ne pouvez pas les obtenir, ignorer cette étape \\ Récupérer [CI2455,4] \\ Récupérer [CI2458,2] \\ (uniquement si vous êtes sur Un vieux collègue)
 [O][L 50.83,5.61 Ironforge]Parler à *Gerrig Poigne-d'os* \\ Rendre [QT968 Les puissances d'en-bas] \\ Cocher cette étape si vous partez sans la récompense facultative.
 [A IT4371<1][C][G 67.84,42.5 Ironforge]Acheter *Tube en bronze* chez *Coupebraquet Tournepignon* pour *Les yeux dans les étoiles*. \\ Cocher cette étape si le vendeur n'a plus de stock. \\ Récupérer [CI4371,1][TAR5175-]
 [A IT4371][O][OR][V]Terminer l'échange avec *Coupebraquet Tournepignon* une fois que vous avez le tube pour *Viktori Prism'Antras*.[QC174-][CI4371,1][TAR5175-]

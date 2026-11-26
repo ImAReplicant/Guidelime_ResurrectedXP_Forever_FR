@@ -30,8 +30,8 @@ Guidelime.registerGuide([==[
 [A Priest][G 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Rendre [QT8256 L'ichor de non-mort]
 [OC][G 62.82,81.84,60 Azshara][G 68.41,83.44,60 Azshara][G 74.02,87.47,40 Azshara]Suivre les points de passage lime dans l'ordre
 [OC][G 77.8,91.33,60 Azshara]Se rendre à la pointe sud d'Azshara. Suivre la flèche
-[A Human,NightElf,Dwarf,Gnome][A IT8529][OC]Une fois au sommet, utilisez les *Elixirs Noggenfoggers* que vous avez pour tenter d'obtenir le buff *Chute lente*. Ce n'est pas obligatoire, vous pouvez descendre en sécurité sans. Si vous obtenez le buff, montez sur votre monture et sauter vers la petite île[UI8529-]
-[A Skyborne][OC]Une fois au sommet de la montagne, lancez *Walk on Air* et sauter vers la petite île
+[A Human,NightElf,Dwarf,Gnome][A IT8529][OC]Une fois au sommet, utiliser les *Elixirs Noggenfoggers* que vous avez pour tenter d'obtenir le buff *Chute lente*. Ce n'est pas obligatoire, vous pouvez descendre en sécurité sans. Si vous obtenez le buff, monter sur votre monture et sauter vers la petite île[UI8529-]
+[A Skyborne][OC]Une fois au sommet de la montagne, lancer *Walk on Air* et sauter vers la petite île
 [OC]Utiliser *Lance-fusée standard* au sommet de la plateforme d'atterrissage et attendre l'arrivée de *Lance-fusée standard*[UI10444-]
 [G 77.8,91.33 Azshara]Parler à *Lance-fusée standard* \\ Attendre patiemment son arrivée ! Cela peut prendre quelques minutes \\ Rendre [QT3449 Les runes des arcanes] \\ Accepter [QA3461 Le retour vers Tymor]
 [O]Détruire *Lance-fusée standard* [CI10444,0-]
@@ -41,7 +41,7 @@ Guidelime.registerGuide([==[
 [A Druid][G 52.53,40.57 Moonglade]Se rendre à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Warrior,Rogue]Retourner à l'auberge [H Ratchet] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Ratchet] \\ Acheter nourriture/eau si nécessaire
-[G 65.83,43.78 The Barrens]Parler à *Islen Oeil-des-rivières* \\ Rendre [QT5158 À la recherche de soutien spirituel] \\ Si vous venez de la rendre, attendez environ 48 secondes pour le roleplay \\ Accepter [QA5159 L'eau purifiée retourne à Gangrebois]
+[G 65.83,43.78 The Barrens]Parler à *Islen Oeil-des-rivières* \\ Rendre [QT5158 À la recherche de soutien spirituel] \\ Si vous venez de la rendre, attendre environ 48 secondes pour le roleplay \\ Accepter [QA5159 L'eau purifiée retourne à Gangrebois]
 [G 62.45,38.73 The Barrens]Parler à *Liv Rafistolier* \\ Accepter [QA4502 Activité volcanique]
 [G 62.5,38.55 The Barrens]Ouvrir *Coffre de Marvon*. Le fouiller pour *Cercle de pierres* \\ [QC3444,1 Le Cercle de pierres]
 [OC][G 62.64,37.42 The Barrens]Aller à l'endroit indiqué

@@ -8,8 +8,8 @@ Guidelime.registerGuide([==[
 [G 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Rendre [QT1033 Larme d'Elune] \\ Attendre la fin du dialogue (environ 17 secondes), puis accepter [QA1034 Les ruines de Chimétoile]
 [G 33.3,67.79 Ashenvale]Fouiller *Buissons couverts de poussière d'étoile* pour *Poignée de poussière d'étoile* \\ Leurs points d'apparition sont dispersés sur toute l'île \\ [QC1034,1 Les ruines de Chimétoile]
 [A Softcore][OC][L 31.67,64.24 Ashenvale][L 31.21,61.6 Ashenvale]Se rendre au pied de la montagne \\ Courir droit au nord en montant la montagne
-[A Softcore][OC][G 27.5,60.76,8 Ashenvale]Monter la colline à côté du grand arbre, à droite de l'entrée du sanctuaire de la Cicatrice de feu \\ Sauter par-dessus la racine et longez la droite pour éviter d'aggro les monstres
-[A Softcore][G 25.27,60.68 Ashenvale]Tuer *Ilkrud Magthrull*. Le fouiller pour son *Tome* \\ *Ilkrud Magthrull* lance *Gardiens d'Ilkrud*, un sort de 5 secondes qui invoque 2 marcheurs du Vide. Interrompez-le si possible \\ S'ouvrir une sortie si besoin pour tout réinitialiser avec *Succube*. Vous pouvez passer si c'est trop difficile et le faire dans la section d'Orneval plus tard \\ [QC973,1 La Tour d'Althalaxx]
+[A Softcore][OC][G 27.5,60.76,8 Ashenvale]Monter la colline à côté du grand arbre, à droite de l'entrée du sanctuaire de la Cicatrice de feu \\ Sauter par-dessus la racine et longer la droite pour éviter d'aggro les monstres
+[A Softcore][G 25.27,60.68 Ashenvale]Tuer *Ilkrud Magthrull*. Le fouiller pour son *Tome* \\ *Ilkrud Magthrull* lance *Gardiens d'Ilkrud*, un sort de 5 secondes qui invoque 2 marcheurs du Vide. L'interrompre si possible \\ S'ouvrir une sortie si besoin pour tout réinitialiser avec *Succube*. Vous pouvez passer si c'est trop difficile et le faire dans la section d'Orneval plus tard \\ [QC973,1 La Tour d'Althalaxx]
 [O][L 22.64,51.91 Ashenvale]Parler à *Therysil* \\ Rendre [QT945 L'évasion de Therylune]
 [O][L 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT973 La Tour d'Althalaxx]
 [G 14.79,31.29 Ashenvale]Parler à *Talen* \\ Accepter [QA1007 L'ancienne statuette]
@@ -24,7 +24,7 @@ Guidelime.registerGuide([==[
 [G 14.79,31.29 Ashenvale]Parler à *Talen* \\ Rendre [QT1009 Ruuzel]
 [G 20.31,42.33 Ashenvale]Parler à *Cadavre de Teronis* \\ Rendre [QT991 Le nettoyage selon Raene] \\ Accepter [QA1023 Le nettoyage selon Raene]
 [G 20.31,42.33 Ashenvale]Tuer *Saltspittle Murlocs*. Les fouiller pour *Gemme luminescente* \\ [QC1023,1 Le nettoyage selon Raene]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][A Softcore][OC]Mourir à l'est du lac et réapparaissez auprès du Gardien des esprits[TAR6491-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][A Softcore][OC]Mourir à l'est du lac et réapparaître auprès du Gardien des esprits[TAR6491-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][A Hardcore][OC][G 34.67,48.83 Ashenvale]Se rendre à Astranaar
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Rendre [QT1034 Les ruines de Chimétoile]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 36.99,49.22 Ashenvale]Parler à *Kimlya l'aubergiste* \\ Lier votre pierre de foyer à [S Astranaar][TAR6738-]
@@ -39,7 +39,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][G 37.44,41.83 Darkshore]Parler à *Archéologue Hollee* \\ Accepter [QA741 Les absences du Prospecteur]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][L 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* si vous avez vaincu Murkdeep. \\ Rendre [QT4740 On recherche : Fondeboue !]
 [A !Warlock][O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT98042 Rira bien qui rira le dernier]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][L 23.7,64.51 Teldrassil]À Darnassus, parlez à *Chef archéologue Grisemoustache* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][L 23.7,64.51 Teldrassil]À Darnassus, parler à *Chef archéologue Grisemoustache* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
 [A NightElf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers Teldrassil[TAR3841-]
 [A NightElf,Warlock][OC][G 36.34,45.57 Darkshore]Aller à l'endroit indiqué
 [A NightElf,Warlock][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers [F]Teldrassil[TAR3841-]
@@ -89,10 +89,10 @@ Guidelime.registerGuide([==[
 [A Warlock][A Hardcore][OC][G 40.36,24.78,150 The Barrens]Suivre LA FLÈCHE POUR ÉVITER *Gardes des Tarides* !
 [A Warlock][A Softcore][OC][G 35.1,27.8 The Barrens]Courir vers le sud-est jusqu'aux Tarides
 [A Warlock][A Softcore][OC]S'assurer d'avoir au moins 4 *Fragments d'âme* avant de mourir volontairement : vous allez ressusciter 4 fois au total \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
-[A Warlock][A Softcore][OC][L 50.5,32.5 The Barrens]Une fois aux Tarides, mourez et réapparaissez au cimetière de la Croisée[TAR6491-]
+[A Warlock][A Softcore][OC][L 50.5,32.5 The Barrens]Une fois aux Tarides, mourir et réapparaître au cimetière de la Croisée[TAR6491-]
 [A Warlock][G 49.31,57.09 The Barrens]Parler à *Takar le Prophète* \\ Rendre [QT1716 La dévoreuse d'âmes] \\ Accepter [QA1738 Le cœur du bois] \\ Accepter [QA65602 Qu'est-ce que l'amour ?]
 [A Warlock][A Softcore][OC][G 56.6,51.6 The Barrens]Aller à l'endroit indiqué
-[A Warlock][A Softcore][OC][L 56.6,51.6 The Barrens]Courir vers le nord-est. Quand le nom de zone passe à « terrain des raptors », mourez et réapparaissez à Cabestan \\ Faire tout votre possible pour éviter les *Quilboars*
+[A Warlock][A Softcore][OC][L 56.6,51.6 The Barrens]Courir vers le nord-est. Quand le nom de zone passe à « terrain des raptors », mourir et réapparaître à Cabestan \\ Faire tout votre possible pour éviter les *Quilboars*
 [A Warlock][OC][G 62.98,37.21,100 The Barrens]Se rendre à Cabestan
 [A Warlock][G 62.98,37.22 The Barrens]Parler à *Krachevalve* \\ Rendre [QT1094 D'autres instructions]
 [A Warlock][G 63.08,37.16 The Barrens]Parler à *Bragok* \\ Prendre le [P Ratchet] Point de vol[TAR16227-]
@@ -136,28 +136,28 @@ Guidelime.registerGuide([==[
 [OR][QC65602,1-][A Warlock][G 26.78,22.42 Ashenvale]Créer un feu de camp, puis utiliser la torche éteinte dessus \\ Récupérer [CI190308,1][UI190307-][CI190309,1-]
 [OR][A Warlock][G 26.61,22.01 Ashenvale]Utiliser la torche ardente sur la charrette dehors, à côté de l'endroit où vous avez trouvé la torche, puis monter et fouiller la statue \\ [QC65602,1 Qu'est-ce que l'amour ?][CI190309,1-]
 [A Warlock][A Softcore][OC][G 24.5,39.1 Ashenvale]Aller à l'endroit indiqué
-[A Warlock][A Softcore][OC][L 24.5,39.1 Ashenvale]Courir au pied de la montagne au sud-ouest de la grande tour, mourez puis réapparaissez à Astranaar[TAR6491-]
+[A Warlock][A Softcore][OC][L 24.5,39.1 Ashenvale]Courir au pied de la montagne au sud-ouest de la grande tour, mourir puis réapparaître à Astranaar[TAR6491-]
 [A Warlock][A Hardcore][OC][G 34.41,47.98,50 Ashenvale]Se rendre à Astranaar
 [G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1025 Une défense agressive] \\ Rendre [QT1054 Diminution de la menace]
 [OC][L 36.62,49.98 Ashenvale]Parler à *Maliynn* \\ Rendre [QT98027 Le collier de lune resplendissante]
-[O][L 34.98,48.47 Ashenvale]Parler à *Llana* \\ Accepter [QA95737 À la recherche de Caitlin] \\ (niveau 24 ou plus. Prenez-la avant le vol vers Sombrivage ou cochez cette étape.)
+[O][L 34.98,48.47 Ashenvale]Parler à *Llana* \\ Accepter [QA95737 À la recherche de Caitlin] \\ (niveau 24 ou plus. La prendre avant le vol vers Sombrivage ou cocher cette étape.)
 [L 34.41,47.98 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Darkshore]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][G 32.44,43.71 Darkshore]Monter votre *Secourisme* et *Cuisine* en attendant le bateau du port de Menethil \\ Prendre le bateau vers le port de Menethil
 [A Warlock][OC][G 30.73,40.99 Darkshore]Prendre le bateau vers Hurlevent \\ Monter votre *Secourisme* et *Cuisine* en attendant le bateau pour Hurlevent
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Entrer à L'Agneau massacré. Descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
-[A Warlock][G 39.54,84.52 Stormwind City]Parler à *Crépi Roncebaie* \\ [V]Acheter *Grimoires* pour votre *Succube* que vous aurez dans un instant. Si vous avez de l'or en plus, achetez-en aussi pour votre *Marcheur du Vide*[TAR5520-]
+[A Warlock][G 39.54,84.52 Stormwind City]Parler à *Crépi Roncebaie* \\ [V]Acheter *Grimoires* pour votre *Succube* que vous aurez dans un instant. Si vous avez de l'or en plus, en acheter aussi pour votre *Marcheur du Vide*[TAR5520-]
 [A Warlock][O][L 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Si c'est prêt, rendre [QT65602 Qu'est-ce que l'amour ?] \\ Puis accepter [QA65603 Le lien] si c'est proposé
 [A Warlock][G 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1738 Le cœur du bois] \\ Pour *Succube*, accepter [QA1739 Le lien]
 [A Warlock][OC][G 39.18,86.88,18 Stormwind City][G 37.63,85.95,18 Stormwind City][G 40.03,85.95,18 Stormwind City]Suivre les points de passage lime dans l'ordre
 [A Warlock][OC][G 39.14,84.33 Stormwind City]Aller à l'endroit indiqué
 [A Warlock][OC][L 39.14,84.33 Stormwind City]Se rendre au niveau inférieur de L'Agneau massacré \\ Utiliser *Noyau du cœur du bois* pour faire apparaître *Summoned Succubus*[UI6913-]
 [A Warlock][G 39.14,84.33 Stormwind City]Tuer *Summoned Succubus* \\ [QC1739,1 Le lien][UI6913-]
-[A Warlock][A IT190186][O][L 39.14,84.33 Stormwind City]Au fond de L'Agneau massacré, utilisez *Figurine en bois* pour invoquer et vaincre *Figurine en bois* \\ [QC65603,1 Le lien][UI190186-]
-[A Warlock][O][L 39.22,85.22 Stormwind City]Après avoir vaincu *Figurine en bois*, parlez à *Gakin le Tisse-noir* \\ Rendre la reliure de *Incube* [QT65603 Le lien]
+[A Warlock][A IT190186][O][L 39.14,84.33 Stormwind City]Au fond de L'Agneau massacré, utiliser *Figurine en bois* pour invoquer et vaincre *Figurine en bois* \\ [QC65603,1 Le lien][UI190186-]
+[A Warlock][O][L 39.22,85.22 Stormwind City]Après avoir vaincu *Figurine en bois*, parler à *Gakin le Tisse-noir* \\ Rendre la reliure de *Incube* [QT65603 Le lien]
 [A Warlock][G 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre la reliure de *Succube* [QT1739 Le lien] \\ Vous pouvez maintenant utiliser *Succube* ou *Marcheur du Vide* comme familier \\ *Succube* inflige de gros dégâts, tandis que *Marcheur du Vide* apporte plus de survie
 [A Warlock][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer
-[A Warlock][G 9.49,59.69,30 Wetlands]Quittez Forgefer et traverser Dun Morogh et Loch Modan jusqu'au port de Menethil, dans les Paluns
+[A Warlock][G 9.49,59.69,30 Wetlands]Quitter Forgefer et traverser Dun Morogh et Loch Modan jusqu'au port de Menethil, dans les Paluns
 ]==], "RestedXP Forever Speedrun (A) FR")

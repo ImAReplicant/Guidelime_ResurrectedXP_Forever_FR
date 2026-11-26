@@ -26,6 +26,9 @@ jobs:
       - name: Auto-controle de la publication
         run: python3 tools/release.py --selftest
 
+      - name: Auto-controle du garde-fou de registre
+        run: python3 tools/validate.py --selftest
+
       - name: Generation de l'addon FR
         run: python3 tools/build_fr.py
 

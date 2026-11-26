@@ -12,10 +12,10 @@ Guidelime.registerGuide([==[
 [OC]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat] \\ Accepter [QA1339 La mission du Montagnard Foudrepique]
 [G 36.6,48.3 Loch Modan]Parler à *Grenhild Sombreserre* \\ Accepter [QA86667 Enneigement]
 [G 34.83,49.28 Loch Modan]Parler à *Vidra Poêlâtre* \\ Accepter [QA418 Les boudins de Thelsamar]
-[OC][L 34.83,49.28 Loch Modan]Si *Les boudins de Thelsamar* est prête, rendez-la à *Vidra Poêlâtre* dans *Stoutlager Inn*. Si la quête est inachevée, continuez et utiliser le rendu plus tard, après avoir réuni les composants.
+[OC][L 34.83,49.28 Loch Modan]Si *Les boudins de Thelsamar* est prête, la rendre à *Vidra Poêlâtre* dans *Stoutlager Inn*. Si la quête est inachevée, continuer et utiliser le rendu plus tard, après avoir réuni les composants.
 [OC]Abandonner La mission de Foudrepique. Cela débloque La mission du Montagnard Foudrepique, qui donne 550 xp gratuits au rendu
 [OC][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ [V]Acheter jusqu'à 2 *Petites bourses brunes* chez elle si besoin[TAR1682-]
-[A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][L 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Lait glacé*. Visez environ 20[TAR6734-]
+[A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][L 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Lait glacé*. Viser environ 20[TAR6734-]
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat] \\ Accepter [QA1339 La mission du Montagnard Foudrepique]
 [G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le [P Thelsamar] point de vol[TAR1572-]
 [OC][G 24.78,70.17,10 Loch Modan]Passer par ce point de passage
@@ -26,9 +26,9 @@ Guidelime.registerGuide([==[
 [G 19.6,63.1 Loch Modan]Utiliser *Bocal en céramique* en vous tenant sur la plaque de neige pour récupérer *Bocal en céramique* \\ [QC86667,1 Enneigement][UI279380-]
 [O]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles de Rat des tunnels* \\ [QC416,1 Chasse au rat]
 [G 41.8,19 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT86667 Enneigement]
-[OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine de Silver Stream, tuez *Kobolds* pour *Oreilles* en chemin
+[OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine de Silver Stream, tuer *Kobolds* pour *Oreilles* en chemin
 [G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs*. Les fouiller pour *Equipement de mineur* \\ Les *Caisses de la Ligue des mineurs* se trouvent partout dans la mine \\ Vous pourrez faire cette quête à un niveau supérieur si vous préférez l'ignorer pour l'instant \\ [QC307,1 Bas les pattes !]
-[A Warrior,Paladin][OR][G 42.87,9.88 Loch Modan]Parler à *Nillen Andemar* \\ Acheter *Masse lourde à pointes* OU *Maillet en bois de fer* chez lui (s'ils sont dispo) \\ Si vous n'avez pas les moyens, farmez l'argent sur les *Rats des tunnels* proches jusqu'à avoir assez \\ Faire vite, un autre joueur pourrait l'acheter avant vous \\ Si vous ne voulez pas faire ceci, ignorez cette étape \\ Récupérer [CI4778,1] \\ Récupérer [CI4777,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)[TAR222-]
+[A Warrior,Paladin][OR][G 42.87,9.88 Loch Modan]Parler à *Nillen Andemar* \\ Acheter *Masse lourde à pointes* OU *Maillet en bois de fer* chez lui (s'ils sont dispo) \\ Si vous n'avez pas les moyens, farmer l'argent sur les *Rats des tunnels* proches jusqu'à avoir assez \\ Faire vite, un autre joueur pourrait l'acheter avant vous \\ Si vous ne voulez pas faire ceci, ignorer cette étape \\ Récupérer [CI4778,1] \\ Récupérer [CI4777,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR222-]
 [A Warrior,Paladin][A IT4778][OC]Équiper *Masse lourde à pointes* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI4778-]
 [A Warrior,Paladin][A IT4777][OC]Équiper *Maillet en bois de fer* \\ (si c'est une amélioration) \\ (à partir du niveau 13)[UI4777-]
 [A Warrior,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 35.48,16.82,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
@@ -56,25 +56,25 @@ Guidelime.registerGuide([==[
 [A Cooking<50][A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 27.33,56.7 Loch Modan]Continuer à farmer *Troggs* jusqu'à ce que *Pierre de foyer* soit prêt \\ (uniquement si votre pierre de foyer est en recharge)
 [A Cooking<50][A Human,Warrior][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F]Forgefer[TAR1572-]
 [A Cooking<50][A Human,Warrior][OC][G 62,89.6 Ironforge]Parler à *Bixi Oscillognon* \\ [T]Apprendre Armes de jet[TAR13084-]
-[A Cooking<50][A Human,Warrior][OC][L 65.9,88.41 Ironforge]À Forgefer, parlez à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
-[A Cooking<50][OC]Depuis Loch Modan ou Forgefer, retournez à l'auberge vers [H Stormwind City]
-[A Hunter][A Cooking<1][OC][G 61.16,70.68,180 Stormwind City]Se rendre au quartier des marchands pour vos courses à Hurlevent. Si vous êtes déjà à la marche de l'Ouest ou à Sombrivage, cochez cette étape.
+[A Cooking<50][A Human,Warrior][OC][L 65.9,88.41 Ironforge]À Forgefer, parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
+[A Cooking<50][OC]Depuis Loch Modan ou Forgefer, retourner à l'auberge vers [H Stormwind City]
+[A Hunter][A Cooking<1][OC][G 61.16,70.68,180 Stormwind City]Se rendre au quartier des marchands pour vos courses à Hurlevent. Si vous êtes déjà à la marche de l'Ouest ou à Sombrivage, cocher cette étape.
 [A Hunter][A Cooking1][A Cooking<50][G 64.84,72.16 Stormwind City]Parler à *Thurman Mullby* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez lui \\ Sert à fabriquer *Feux de camp basiques* sur les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1285-]
-[A Hunter][A Cooking<50][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter des Morceaux de viande de sanglier et/ou de la Viande de loup filandreuse pour monter votre *Cuisine* plus tard \\ Vous aurez besoin de 50 *Cuisine* pour une quête à Comté-de-Duskwood plus tard \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorez cette étape \\ Acheter les objets suivants pour rendre plus vite vos quêtes à la marche de l'Ouest et à Sombrivage : \\ *Viande de trotteur* \\ *Mérou de Sombrivage* \\ Morceaux de viande de sanglier \\ Viande de loup filandreuse \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6] \\ Récupérer 50x *Morceau de viande de sanglier* \\ Récupérer 50x *Viande de loup filandreuse*[TAR15659-]
+[A Hunter][A Cooking<50][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter des Morceaux de viande de sanglier et/ou de la Viande de loup filandreuse pour monter votre *Cuisine* plus tard \\ Vous aurez besoin de 50 *Cuisine* pour une quête à Comté-de-Duskwood plus tard \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Acheter les objets suivants pour rendre plus vite vos quêtes à la marche de l'Ouest et à Sombrivage : \\ *Viande de trotteur* \\ *Mérou de Sombrivage* \\ Morceaux de viande de sanglier \\ Viande de loup filandreuse \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6] \\ Récupérer 50x *Morceau de viande de sanglier* \\ Récupérer 50x *Viande de loup filandreuse*[TAR15659-]
 [A Cooking50][A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 27.33,56.7 Loch Modan]Continuer à farmer *Troggs* jusqu'à ce que *Pierre de foyer* soit prêt \\ (uniquement si votre pierre de foyer est en recharge)
 [A Cooking50][A Human,Warrior][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F]Forgefer[TAR1572-]
 [A Cooking50][A Human,Warrior][OC][G 62,89.6 Ironforge]Parler à *Bixi Oscillognon* \\ [T]Apprendre Armes de jet[TAR13084-]
-[A Cooking50][A Human,Warrior][OC][L 65.9,88.41 Ironforge]À Forgefer, parlez à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
-[A Cooking50][OC]Depuis Loch Modan ou Forgefer, retournez à l'auberge vers [H Stormwind City]
-[A Hunter][A Cooking50][O][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorez cette étape \\ Acheter les objets suivants pour rendre plus vite vos quêtes à la marche de l'Ouest et à Sombrivage : \\ *Viande de trotteur* \\ *Mérou de Sombrivage* \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6][TAR15659-]
+[A Cooking50][A Human,Warrior][OC][L 65.9,88.41 Ironforge]À Forgefer, parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
+[A Cooking50][OC]Depuis Loch Modan ou Forgefer, retourner à l'auberge vers [H Stormwind City]
+[A Hunter][A Cooking50][O][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Acheter les objets suivants pour rendre plus vite vos quêtes à la marche de l'Ouest et à Sombrivage : \\ *Viande de trotteur* \\ *Mérou de Sombrivage* \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6][TAR15659-]
 [A Warrior,Paladin][OC][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à deux mains[TAR11867-]
 [A Rogue][OC][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à une main[TAR11867-]
 [A Priest][OC][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Bâtons[TAR11867-]
 [A Mage,Warlock][OC][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à une main \\ Apprendre Bâtons[TAR11867-]
 [OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Rendre [QT6261 Dungar Longdrink] \\ (à partir du niveau 15)
-[OR][A Priest,Warlock][G 52.86,74.82 Stormwind City]Parler à *Ardwyn Cailen* \\ Acheter *Baguette de fonte* chez elle ou cherchez *Grande baguette magique* à l'hôtel des ventes \\ Récupérer [CI5208,1] ou [CI11288,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)[TAR1312-]
-[A Priest,Warlock][A IT11288][O]Au niveau 13 ou plus, équipez *Grande baguette magique* si c'est l'amélioration choisie. Cocher ce rappel si vous l'avez déjà équipée ou choisi une autre baguette.[UI11288-]
-[A Priest,Warlock][A IT5208][OC]Au niveau 15 ou plus, équipez *Baguette de fonte* si c'est une amélioration.[UI5208-]
+[OR][A Priest,Warlock][G 52.86,74.82 Stormwind City]Parler à *Ardwyn Cailen* \\ Acheter *Baguette de fonte* chez elle ou chercher *Grande baguette magique* à l'hôtel des ventes \\ Récupérer [CI5208,1] ou [CI11288,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR1312-]
+[A Priest,Warlock][A IT11288][O]Au niveau 13 ou plus, équiper *Grande baguette magique* si c'est l'amélioration choisie. Cocher ce rappel si vous l'avez déjà équipée ou choisi une autre baguette.[UI11288-]
+[A Priest,Warlock][A IT5208][OC]Au niveau 15 ou plus, équiper *Baguette de fonte* si c'est une amélioration.[UI5208-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau massacré et descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]

@@ -10,7 +10,7 @@ Guidelime.registerGuide([==[
 [OC][G 47.83,61.82,90 Desolace]Se rendre à *Hornizz*, au cimetière des kodos
 [G 47.83,61.82 Desolace]Parler à *Hornizz Razzkankan* \\ Accepter [QA6134 Chasse à l'ectoplasme]
 [G 36.23,79.25 Desolace]Parler à *Uthek la Sage* \\ Rendre [QT1373 Ongeku] \\ Accepter [QA1374 Khan Jehn]
-[A Warlock][OC]Pour *Fragments de l'Orbe d'Orahil*, fouillez un *Orbe infernal* sur *Invocateurs de la Lames ardentes*. Pour *Un éclat de gangrechien*, canalisez *Rubis de Felhas* sur un *Chasseur tellurique*, *Mange-mana* ou *Chasseur de mages* juste avant qu'il meure. [QC1799 Fragments de l'Orbe d'Orahil][QC4962 Un éclat de gangrechien][UI12647-]
+[A Warlock][OC]Pour *Fragments de l'Orbe d'Orahil*, fouiller un *Orbe infernal* sur *Invocateurs de la Lames ardentes*. Pour *Un éclat de gangrechien*, canaliser *Rubis de Felhas* sur un *Chasseur tellurique*, *Mange-mana* ou *Chasseur de mages* juste avant qu'il meure. [QC1799 Fragments de l'Orbe d'Orahil][QC4962 Un éclat de gangrechien][UI12647-]
 [G 53.6,77.6,70 Desolace][G 48.8,77.6,70 Desolace][G 51.72,83.92 Desolace]Tuer *Chasseurs telluriques*, *Manges-mana* et *Chasseurs de mages*. Les fouiller pour leurs *Cerveaux* \\ Tuer *Soeurs du Néant*, *Vierges du Néant* et *Ensorceleuses du Néant*. Les fouiller pour leurs *Wings* \\ Tuer *Capitaines de la Gardes funestes*. Les fouiller pour leurs *Blood* \\ Prioriser *Capitaines de la Gardes funestes*, leur respawn peut être long. Les *Gardes funestes* normaux ne lâchent pas *Blood*. Vous pouvez aussi demander à quelqu'un de vous inviter pour changer de layer \\ [QC1466,1 Des réactifs pour les Récupérateurs] \\ [QC1466,2 Des réactifs pour les Récupérateurs] \\ [QC1466,3 Des réactifs pour les Récupérateurs]
 [A Warlock][OC]Tuer *Invocateurs de la Lames ardentes*. Les fouiller pour leurs *Orbe infernal* \\ [QC1799,1 Fragments de l'Orbe d'Orahil]
 [A Warlock][G 53.6,77.6,70 Desolace]Canaliser *Rubis de Felhas* sur un *Chasseur tellurique*, *Mange-mana* ou *Chasseur de mages* juste avant qu'il meure \\ [QC4962,1 Un éclat de gangrechien][UI12647-]
@@ -25,11 +25,11 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 41.13,91.72 Desolace]Se rendre à Feralas
 [OC]Abandonner Chasse à l'ectoplasme si vous ne l'avez pas terminée \\ (si Guidelime réaffiche la ligne précédente qui accepte *Chasse à l'ectoplasme* après que vous l'ayez abandonnée : cocher cette ligne)
 [A Softcore][OC][G 40.6,8.6 Feralas]Aller à l'endroit indiqué
-[A Softcore][OC][L 40.6,8.6 Feralas]Arrivé à Feralas, longez les montagnes à l'ouest pour éviter d'aggro les monstres, puis mourir près des obélisques de pierre \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
+[A Softcore][OC][L 40.6,8.6 Feralas]Arrivé à Feralas, longer les montagnes à l'ouest pour éviter d'aggro les monstres, puis mourir près des obélisques de pierre \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [A Softcore][G 30.24,43.25 Feralas]Parler à *Fyldren Plumelune* \\ Prendre le [P Feathermoon] Point de vol[TAR8019-]
 [A Softcore][L 30.24,43.25 Feralas]Parler à *Fyldren Plumelune* \\ Prendre le vol vers [F]Tanaris[TAR8019-]
 [A Hardcore][OC]Se rendre au comptoir de Nijel
-[A Hardcore][L 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Ne vous souciez pas encore des rendus, vous retournerez bientôt à la Désolace par la pierre de foyer \\ Prendre le vol vers [F]Tanaris[TAR6706-]
+[A Hardcore][L 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Ne pas se soucier encore des rendus, vous retournerez bientôt à la Désolace par la pierre de foyer \\ Prendre le vol vers [F]Tanaris[TAR6706-]
 [OC][G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes
 [G 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Accepter [QA1106 Martek l'Exilé]
 [G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Rendre [QT1117 Des rumeurs pour Kravel] \\ Accepter [QA1118 Retour à Baie-du-Butin]
@@ -40,9 +40,9 @@ Guidelime.registerGuide([==[
 [G 66.52,7.91 Desolace]Parler à *Frère Anton* \\ Rendre [QT261 Sur le chemin écarlate]
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1466 Des réactifs pour les Récupérateurs] \\ Accepter [QA1467 Des réactifs pour les Récupérateurs]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][L 64.66,10.53 Desolace][TAR6706-]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F Theramore]
-[A Warlock][G 62.51,35.45 The Barrens]Depuis Theramore, volez vers Cabestan et aller à la tour au-dessus de la ville \\ Apporter *Rubis de Felhas* et *Esprit de gangrechien emprisonné* ; retirez-les de la banque si besoin \\ Parler à *Menara Taillevide* \\ Rendre [QT4962 Un éclat de gangrechien] \\ Ensuite, retournez en vol à Theramore avec Bragok.
-[A Warlock][G 67.48,51.3 Dustwallow Marsh]Terminer votre arrivée à Theramore avant de continuer \\ Si vous avez visité Menara, revenez en vol avec Bragok \\ Si vous avez déjà dépassé Theramore et ne faites pas ce retour, cochez cette étape.
-[A Warlock][G 46.02,57.1 Dustwallow Marsh]Aller à la ferme de Tabetha avec votre *Orbe infernal* ; retirez-le de la banque si besoin \\ Parler à *Tabetha* \\ Rendre [QT1799 Fragments de l'Orbe d'Orahil] \\ Ensuite, retournez à Theramore pour le bateau.
+[A Warlock][G 62.51,35.45 The Barrens]Depuis Theramore, voler vers Cabestan et aller à la tour au-dessus de la ville \\ Apporter *Rubis de Felhas* et *Esprit de gangrechien emprisonné* ; les retirer de la banque si besoin \\ Parler à *Menara Taillevide* \\ Rendre [QT4962 Un éclat de gangrechien] \\ Ensuite, retourner en vol à Theramore avec Bragok.
+[A Warlock][G 67.48,51.3 Dustwallow Marsh]Terminer votre arrivée à Theramore avant de continuer \\ Si vous avez visité Menara, revenir en vol avec Bragok \\ Si vous avez déjà dépassé Theramore et ne faire pas ce retour, cocher cette étape.
+[A Warlock][G 46.02,57.1 Dustwallow Marsh]Aller à la ferme de Tabetha avec votre *Orbe infernal* ; le retirer de la banque si besoin \\ Parler à *Tabetha* \\ Rendre [QT1799 Fragments de l'Orbe d'Orahil] \\ Ensuite, retourner à Theramore pour le bateau.
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.46,56.3 Dustwallow Marsh]Prendre le bateau vers le port de Menethil
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]

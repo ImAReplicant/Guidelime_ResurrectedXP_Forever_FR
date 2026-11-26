@@ -21,10 +21,10 @@ Guidelime.registerGuide([==[
 [OC][G 36.83,37.56,30 Ashenvale]Se rendre au village de Thistlefur. Suivre la flèche pour un raccourci
 [G 39.59,36.31 Ashenvale]Tuer *Dal Griffe-de-sang*. Le fouiller pour son *Crâne* \\ *Dal Griffe-de-sang* patrouille au village de Thistlefur \\ [QC1054,1 Diminution de la menace]
 [G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Accepter [QA973 La Tour d'Althalaxx]
-[G 25.27,60.68 Ashenvale]Tuer *Ilkrud Magthrull*. Le fouiller pour son *Tome* \\ *Ilkrud Magthrull* lance *Gardiens d'Ilkrud*, un sort de 5 secondes qui invoque 2 marcheurs du Vide. Interrompez-le si possible \\ S'ouvrir une sortie si besoin pour pouvoir tout réinitialiser avec *Succube* \\ [QC973,1 La Tour d'Althalaxx]
+[G 25.27,60.68 Ashenvale]Tuer *Ilkrud Magthrull*. Le fouiller pour son *Tome* \\ *Ilkrud Magthrull* lance *Gardiens d'Ilkrud*, un sort de 5 secondes qui invoque 2 marcheurs du Vide. L'interrompre si possible \\ S'ouvrir une sortie si besoin pour pouvoir tout réinitialiser avec *Succube* \\ [QC973,1 La Tour d'Althalaxx]
 [G 22.23,52.98 Ashenvale]Parler à *Sentinelle Melyria Ombregivre* \\ Accepter [QA1022 Le Val hurlant]
 [G 21.73,53.34 Ashenvale]Parler à *Illiyana* \\ Accepter [QA1021 Vil satyre ! dryades en danger !]
-[O][L 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT973 La Tour d'Althalaxx] \\ Accepter [QA1140 La Tour d'Althalaxx] \\ Si vous passez la partie des cercles d'emprisonnement, cochez ses étapes facultatives restantes.
+[O][L 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT973 La Tour d'Althalaxx] \\ Accepter [QA1140 La Tour d'Althalaxx] \\ Si vous passez la partie des cercles d'emprisonnement, cocher ses étapes facultatives restantes.
 [G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1054 Diminution de la menace] \\ Accepter [QA1024 Le nettoyage selon Raene] \\ Accepter [QA1025 Une défense agressive]
 [G 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Accepter [QA1035 Le lac Tombeciel]
 [G 53.53,46.21 Ashenvale]Parler à *Shael'dryn* \\ Rendre [QT1024 Le nettoyage selon Raene] \\ Accepter [QA1026 Le nettoyage selon Raene]
@@ -56,7 +56,7 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [G 85.23,44.71 Ashenvale]Parler à *Kayneth Mortebrise* \\ Rendre [QT1011 Les maladies des Réprouvés]
 [O]Tuer *Satyrs*. Les fouiller pour leurs *Cornes* \\ [QC1032,1 Mort aux satyres !]
 [O][L 81.59,48.57 Ashenvale]Cliquer sur *Cercle d'emprisonnement* à Satyrnaar \\ [QC1140,2 La Tour d'Althalaxx]
-[O][L 66.62,56.99 Ashenvale]Cliquer sur *Cercle d'emprisonnement* à Night Run \\ Méfiez-vous de *Traqueurs des ombres Gangremuscs* à *Camouflage* \\ [QC1140,1 La Tour d'Althalaxx]
+[O][L 66.62,56.99 Ashenvale]Cliquer sur *Cercle d'emprisonnement* à Night Run \\ Se méfier de *Traqueurs des ombres Gangremuscs* à *Camouflage* \\ [QC1140,1 La Tour d'Althalaxx]
 [G 81.42,49.87 Ashenvale]Tuer *Satyrs*. Les fouiller pour leurs *Cornes* \\ [QC1032,1 Mort aux satyres !]
 [G 53.53,46.21 Ashenvale]Parler à *Shael'dryn* \\ Rendre [QT1027 Le nettoyage selon Raene] \\ Accepter [QA1028 Le nettoyage selon Raene]
 [OC][G 56.99,51.98,20 Ashenvale]Passer par ce point de passage
@@ -73,7 +73,7 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [OC][L 51.44,75 Ashenvale]Se diriger vers *Krolg* \\ (uniquement si vous êtes sur Le nettoyage selon Raene)
 [OC]Utiliser *Bâtonnet de transformation de Dartol* pour vous transformer en furbolg \\ (uniquement si vous êtes sur Le nettoyage selon Raene)[UI5462-]
 [G 50.84,75.07 Ashenvale]Parler à *Krolg* \\ Vous devez utiliser *Bâtonnet de transformation de Dartol* pour vous transformer en furbolg avant de parler à *Krolg* \\ Rendre [QT1045 Le nettoyage selon Raene] \\ Accepter [QA1046 Le nettoyage selon Raene][UI5462-]
-[G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1046 Le nettoyage selon Raene] \\ Ce rendu donne 3050 xp et consomme *Bâtonnet de transformation de Dartol*. Si vous gardez la baguette, abandonnez cette dernière partie puis cocher la récupération de *Krolg* réapparue pour Le nettoyage selon Raene. Continuer vers *Illiyana*.
+[G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1046 Le nettoyage selon Raene] \\ Ce rendu donne 3050 xp et consomme *Bâtonnet de transformation de Dartol*. Si vous gardez la baguette, abandonner cette dernière partie puis cocher la récupération de *Krolg* réapparue pour Le nettoyage selon Raene. Continuer vers *Illiyana*.
 [G 21.73,53.34 Ashenvale]Parler à *Illiyana* \\ Rendre [QT1032 Mort aux satyres !]
 [O][L 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT1140 La Tour d'Althalaxx]
 [L 34.41,47.98 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Teldrassil]

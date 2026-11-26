@@ -22,15 +22,15 @@ Guidelime.registerGuide([==[
 [G 50.21,27.48 Tanaris]Parler à *Grand Géomètre Radiésthéflop* \\ Rendre [QT992 Étude des eaux de Gadgetzan] \\ Accepter [QA82 Enquête au Repaire nuisible]
 [G 35.68,39.78,70 Tanaris]Tuer *Saccageurs des sables Centipaars*, *Traînards Centipaars*, *Dards Centipaars*, *Tunnelières centipaars* et *Guêpes Centipaars*. Les fouiller pour *Morceaux d'insecte Centipaar* \\ Attention : tous les *Centipaar* lancent *Rosser* (ajoute 2 attaques toutes les 10 secondes), *Saccageurs des sables Centipaars* lancent *Frappe en arc de cercle* (attaque de mêlée supplémentaire), *Traînards Centipaars* lancent *Essaim silithide* (invoque toutes les 10 secondes un monstre à 1 pv infligeant des dégâts de votre niveau, tué instantanément par l'AoE), *Dards Centipaars* lancent *Dard venimeux* (11-12 dégâts toutes les 5 secondes pendant 45 secondes), *Tunnelières centipaars* lancent *Perce-armure* (réduit l'armure de 50% pendant 20 secondes) et *Guêpes Centipaars* lancent *Poisons* (33-34 dégâts toutes les 3 secondes pendant 30 secondes) \\ [QC82,1 Enquête au Repaire nuisible]
 [G 49.48,35.85 Tanaris][L 44.6,39.6 Tanaris]Tuer *Rocs* et *Rocs de feu*. Les fouiller pour leurs *Gésiers* \\ Les *Rocs* partagent leurs apparitions avec *Brûlepattes affamées*. Vous devrez peut-être tuer *Brûlepattes affamées* pour forcer l'apparition de *Rocs* \\ [QC1452,1 Le Kocktail Kalimdor de Rhapsody]
-[A Softcore][OC]Mourir et réapparaissez auprès du Gardien des esprits à Gadgetzan[TAR6491-]
+[A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits à Gadgetzan[TAR6491-]
 [G 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Rendre [QT82 Enquête au Repaire nuisible]
 [L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers [F Theramore]
-[A IT9234][O][G 46.02,57.1 Dustwallow Marsh]Parler à *Tabetha* \\ Rendre [QT2846 La tiare des abysses] \\ Pour passer ce rendu et faire avancer la flèche, cochez cette étape.
+[A IT9234][O][G 46.02,57.1 Dustwallow Marsh]Parler à *Tabetha* \\ Rendre [QT2846 La tiare des abysses] \\ Pour passer ce rendu et faire avancer la flèche, cocher cette étape.
 [OC][G 71.4,56.1 Dustwallow Marsh]Prendre le bateau vers le port de Menethil \\ (ignorer si vous êtes déjà aux Hinterlands)
 [OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers les Hinterlands [F]Pic des Aigles[TAR1571-]
 [G 9.75,44.47 The Hinterlands]Parler à *Maître des griffons Hachegriffe* \\ Accepter [QA2988 Les cages Witherbark]
 [O]Fouiller *Plumes d'Indomptable* au sol \\ Ils sont dispersés au sol dans toutes les Hinterlands \\ [QC3661,1 Dans les faveurs d'Elune ?]
-[G 26.94,48.59 The Hinterlands]Parler à *Rhapsody Croquejarret* \\ Rendre [QT1452 Le Kocktail Kalimdor de Rhapsody] \\ Laissez environ 35 secondes à Rhapsody pour finir son histoire. \\ Accepter [QA1469 L'histoire de Rhapsody]
+[G 26.94,48.59 The Hinterlands]Parler à *Rhapsody Croquejarret* \\ Rendre [QT1452 Le Kocktail Kalimdor de Rhapsody] \\ Laisser environ 35 secondes à Rhapsody pour finir son histoire. \\ Accepter [QA1469 L'histoire de Rhapsody]
 [O]Tuer *Trolls Fânécorces*. Les fouiller pour leurs *Tribal Necklaces* \\ Récupérer [CI9259,5]
 [G 31.98,57.31 The Hinterlands]Cliquer sur *Troisième cage Fânécorce* \\ [QC2988,3 Les cages Witherbark]
 [G 23.28,58.81 The Hinterlands][G 23.12,58.82 The Hinterlands]Cliquer sur *Première cage Fânécorce* et *Deuxième cage Fânécorce* \\ [QC2988,1 Les cages Witherbark] \\ [QC2988,2 Les cages Witherbark]
@@ -40,9 +40,9 @@ Guidelime.registerGuide([==[
 [G 48.81,68.39 The Hinterlands]S'ouvrir un chemin jusqu'au sommet de l'autel de Zul. S'assurer d'être à fond de vie avant d'y arriver ! \\ Courir jusqu'au point d'exploration, puis sauter sur le côté pour éviter les élites en haut. Attendre sur le rebord d'être sorti du combat. Regarder la vidéo ci-dessous \\ [QC2989,1 L'autel de Zul] \\ Vidéo de référence : https://youtu.be/Z4gDpWTXaFY
 [G 57.65,42.83 The Hinterlands]Tuer *Limaces vertes* et *Limons de jade* \\ [QC2877,1 Nettoyer le rocher de l'Affût] \\ [QC2877,2 Nettoyer le rocher de l'Affût]
 [G 28.1,58.1 The Hinterlands]Fouiller *Plumes d'Indomptable* au sol \\ Ils sont dispersés au sol dans toutes les Hinterlands \\ [QC3661,1 Dans les faveurs d'Elune ?]
-[A IT8704]Utiliser *Balise de détresse OOX-09/HL* pour lancer la quête \\ Si vous n'avez pas de chance et ne l'avez pas encore trouvé, ignorez cette étape \\ Récupérer 1x *Balise de détresse OOX-09/HL* \\ Accepter [QA485 Trouver OOX-09/HL !][UI8704-]
+[A IT8704]Utiliser *Balise de détresse OOX-09/HL* pour lancer la quête \\ Si vous n'avez pas de chance et ne l'avez pas encore trouvé, ignorer cette étape \\ Récupérer 1x *Balise de détresse OOX-09/HL* \\ Accepter [QA485 Trouver OOX-09/HL !][UI8704-]
 [OC][L 49.35,37.66 The Hinterlands]Parler à *Robot guidé OOX-09/HL* \\ Rendre [QT485 Trouver OOX-09/HL !]
-[OC][L 49.35,37.66 The Hinterlands]Parler à *Robot guidé OOX-09/HL* \\ Accepter [QA836 À la rescousse de OOX-09/HL !] \\ (maintenez Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
+[OC][L 49.35,37.66 The Hinterlands]Parler à *Robot guidé OOX-09/HL* \\ Accepter [QA836 À la rescousse de OOX-09/HL !] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [OC][L 79.33,61.26 The Hinterlands]Escorter *Robot guidé OOX-09/HL* en lieu sûr \\ Cette quête peut être difficile. Vous devrez affronter des vagues de 3/4 monstres. Ignorer cette étape si c'est trop dur \\ [QC836,1 À la rescousse de OOX-09/HL !]
 [OC]Farmer jusqu'à ce que la recharge de votre pierre de foyer passe sous 6 min \\ (cocher une fois la recharge de votre pierre de foyer sous 6 min)
 [OC]Fouiller *Portos Pupellyverbos* au sol \\ [QC580,1 La bibine perdue de Whiskey Slim]

@@ -13,14 +13,14 @@ Guidelime.registerGuide([==[
 [A Mage][G 27.18,8.6 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantin* \\ [T]Apprendre vos sorts de classe[TAR5172-]
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoires* pour vos familiers[TAR6382-]
-[A Hunter][A IT11307<1][G 71.6,66.6 Ironforge]Parler à *Skolmin Furidor* à l'intérieur, au niveau supérieur \\ Vérifier si *Skolmin* a *Arc long massif* en stock (objet à stock limité, il n'en a pas toujours). Si oui, achetez-le. C'est une arme TRÈS PUISSANTE niveau 42+ \\ Racheter *Flèches dentelées* si nécessaire \\ Ignorer cette étape s'il n'en a pas \\ Récupérer [CI11307,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)[TAR5122-]
+[A Hunter][A IT11307<1][G 71.6,66.6 Ironforge]Parler à *Skolmin Furidor* à l'intérieur, au niveau supérieur \\ Vérifier si *Skolmin* a *Arc long massif* en stock (objet à stock limité, il n'en a pas toujours). Si oui, l'acheter. C'est une arme TRÈS PUISSANTE niveau 42+ \\ Racheter *Flèches dentelées* si nécessaire \\ Ignorer cette étape s'il n'en a pas \\ Récupérer [CI11307,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR5122-]
 [A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
 [A Hunter][G 69.87,82.89 Ironforge]Parler à *Regnus Tonnegranit* \\ [T]Apprendre vos sorts de classe[TAR5117-]
 [A Hunter][G 70.86,85.84 Ironforge]Parler à *Belia Tonnegranit* \\ [T]Apprendre *Grondement (rang 5)*[TAR10090-]
 [OC][G 35.9,60.17 Ironforge]Aller à l'endroit indiqué
 [OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Déposer les objets suivants à la banque : \\ *Lance-hydroglycérine* \\ *Plan de Kravel* \\ *Echantillon de gemme elfique* \\ *Tiare de Perenolde* \\ *Tomes d'Alterac*[TAR2461-]
 [OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer les objets suivants de votre banque : \\ 9 *Perles bleues* (si vous les avez) \\ *Ailes de busard* (si vous en avez) \\ *Lettre de Féplouf Zéboulon*[TAR2461-]
-[OC][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter ce qui suit à l'hôtel des ventes. Cette étape est facultative et vous permettra de faire quelques quêtes en plus si vous avez les objets \\ *Perle bleue* \\ *Huile glaciale* \\ *Gyrochronatome* (ne l'achetez pas sans *Huile glaciale*) \\ *Brassards guillochés en bronze* (ne l'achetez pas sans *Gyrochronatome* et *Huile glaciale*) \\ *Potion de soins* et *Potion d'invisibilité inférieure* (ne les achetez pas sans *Gyrochronatome* et *Huile glaciale*) \\ Récupérer [CI4611,9] \\ Récupérer [CI3829,1] \\ Récupérer [CI4389,1] \\ Récupérer [CI2868,1] \\ Récupérer [CI929,1] \\ Récupérer [CI3823,1][TAR9859-][TAR8720-][TAR8671-]
+[OC][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter ce qui suit à l'hôtel des ventes. Cette étape est facultative et vous permettra de faire quelques quêtes en plus si vous avez les objets \\ *Perle bleue* \\ *Huile glaciale* \\ *Gyrochronatome* (ne l'acheter pas sans *Huile glaciale*) \\ *Brassards guillochés en bronze* (ne l'acheter pas sans *Gyrochronatome* et *Huile glaciale*) \\ *Potion de soins* et *Potion d'invisibilité inférieure* (ne les acheter pas sans *Gyrochronatome* et *Huile glaciale*) \\ Récupérer [CI4611,9] \\ Récupérer [CI3829,1] \\ Récupérer [CI4389,1] \\ Récupérer [CI2868,1] \\ Récupérer [CI929,1] \\ Récupérer [CI3823,1][TAR9859-][TAR8720-][TAR8671-]
 [A Human,NightElf,Dwarf,Gnome][OC][G 55.5,47.74 Ironforge]Aller à l'endroit indiqué
 [A Human,NightElf,Dwarf,Gnome][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
 [A Skyborne][OC][G 53.5,34.9 Dun Morogh]Sortir de Forgefer
@@ -45,18 +45,18 @@ Guidelime.registerGuide([==[
 [A IT4611>8][G 42.39,52.93 Badlands]Parler à *Rigglefuzz* \\ Garder la récompense *Bombe aveuglante* de cette quête pour tuer *Roi Bangalash* à Strangleronce plus tard \\ Accepter [QA705 Pêche aux perles] \\ Rendre [QT705 Pêche aux perles]
 [A IT4852][OC]Garder *Bombe aveuglante* obtenu par cette quête. Il permet de *Peur* toutes les bêtes dans le rayon cible pendant 10 secondes. Cette peur ne se rompt pas aux dégâts
 [G 42.39,52.93 Badlands]Parler à *Rigglefuzz* \\ Accepter [QA703 Ailes de busard grillées]
-[A IT3404>3][OC][L 42.39,52.93 Badlands]Si vous avez déjà quatre *Ailes de busard*, parlez à *Rigglefuzz* \\ Rendre [QT703 Ailes de busard grillées]
+[A IT3404>3][OC][L 42.39,52.93 Badlands]Si vous avez déjà quatre *Ailes de busard*, parler à *Rigglefuzz* \\ Rendre [QT703 Ailes de busard grillées]
 [G 61.94,54.26 Badlands]Parler à *Garek* \\ Accepter [QA732 Tremblement de terre]
 [O]Tuer *Boss Tho'grun*. Le fouiller pour son *Signe de la Terre* \\ *Boss Tho'grun* patrouille dans toutes les Terres ingrates \\ [QC732,1 Tremblement de terre]
 [G 50.89,62.4 Badlands]Cliquer sur *Squelette de nain décrépi* \\ Rendre [QT738 Trouver Agmond] \\ Accepter [QA739 Murdaloc]
 [OC]Tuer *Troggs Cavepierres*. Les fouiller pour leurs *Indurium* \\ Ne pas faire de détour pour réunir tous les *Indurium* maintenant. Vous terminerez bientôt \\ [QC1108,1 Indurium]
 [G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres* \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc]
 [OC][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT687 Theldurin l'Egaré] \\ Accepter [QA692 Les fragments perdus] \\ Accepter [QA709 La solution à la malédiction]
-[OC][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragés*. Les fouiller pour leurs *Scroll Fragments* \\ Si vous êtes aussi sur *Indurium*, tuez *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour leurs *Indurium*. \\ Faire cette étape en allant de *Elémentaires de roche* à *Troggs* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus]
+[OC][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragés*. Les fouiller pour leurs *Scroll Fragments* \\ Si vous êtes aussi sur *Indurium*, tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour leurs *Indurium*. \\ Faire cette étape en allant de *Elémentaires de roche* à *Troggs* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus]
 [OC][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT692 Les fragments perdus]
 [G 53,72.2,50 Badlands]Tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres*. Les fouiller pour leurs *Indurium* \\ [QC1108,1 Indurium]
 [G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Rendre [QT1108 Indurium] \\ Accepter [QA1137 Des nouvelles pour Fizzle] \\ Vous devrez peut-être attendre la fin du roleplay avant d'accepter *Des nouvelles pour Fizzle*.
-[O][L 39.32,18.82 Badlands]Si vous avez pris *La solution à la malédiction*, ouvrez *Coffre ancien* devant l'instance d'Uldaman et fouiller *Tablette de Ryun'eh*. \\ [QC709,1 La solution à la malédiction]
+[O][L 39.32,18.82 Badlands]Si vous avez pris *La solution à la malédiction*, ouvrir *Coffre ancien* devant l'instance d'Uldaman et fouiller *Tablette de Ryun'eh*. \\ [QC709,1 La solution à la malédiction]
 [O][L 51.39,76.87 Badlands]Apporter *Tablette de Ryun'eh* à *Theldurin l'Egaré*. \\ Rendre [QT709 La solution à la malédiction]
 [A IT3829][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA713 La tête froide l'emporte toujours] \\ Rendre [QT713 La tête froide l'emporte toujours]
 [A IT4389][O][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA714 Un Gyro... quoi ?] \\ Rendre [QT714 Un Gyro... quoi ?]
@@ -76,7 +76,7 @@ Guidelime.registerGuide([==[
 [O][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA734 Grandes difficultés]
 [OC][L 25.82,44.24 Badlands]Parler à *Lucien Torsaclef* \\ Rendre [QT734 Grandes difficultés] \\ Accepter [QA777 Grandes difficultés]
 [A IT2868][OC]Parler à *Lucien Torsaclef* \\ Accepter [QA716 Mieux est la pierre que le tissu] \\ Rendre [QT716 Mieux est la pierre que le tissu]
-[O][L 25.82,44.24 Badlands]Si vous avez rendu *Un Gyro... quoi ?* et possédez à la fois *Potion de soins* et *Potion d'invisibilité inférieure*, acceptez *Pierre liquide* auprès de *Lucien Torsaclef*. Cocher ce rappel si vous avez déjà la quête ou voulez la passer.
+[O][L 25.82,44.24 Badlands]Si vous avez rendu *Un Gyro... quoi ?* et possédez à la fois *Potion de soins* et *Potion d'invisibilité inférieure*, accepter *Pierre liquide* auprès de *Lucien Torsaclef*. Cocher ce rappel si vous avez déjà la quête ou voulez la passer.
 [O][L 25.82,44.24 Badlands]Donner les deux potions à *Lucien Torsaclef*. \\ Rendre [QT715 Pierre liquide]
 [OC][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT777 Grandes difficultés] \\ Accepter [QA778 Grandes difficultés]
 [OC][L 26.07,46.69 Badlands]Tuer *Gardien Fam'retor*. Le fouiller pour son *Shackles* \\ [QC778,1 Grandes difficultés]
@@ -88,7 +88,7 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 3.62,61.88,50 Badlands]Passer par ce point de passage
 [A Softcore][OC][G 72.34,55.47 Searing Gorge]Aller aux Gorges des Sillons de feu
 [A Softcore][OC][G 63.4,60.83 Searing Gorge]Aller à l'endroit indiqué
-[A Softcore][OC][L 63.4,60.83 Searing Gorge]Une fois aux Gorges des Sillons de feu, mourez et réapparaissez au point de Thorium[TAR6491-]
+[A Softcore][OC][L 63.4,60.83 Searing Gorge]Une fois aux Gorges des Sillons de feu, mourir et réapparaître au point de Thorium[TAR6491-]
 [A Softcore][G 37.93,30.86 Searing Gorge]Parler à *Lanie Roseau* \\ Prendre le [P Thorium Point] point de vol[TAR2941-]
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Warrior,Rogue]Retourner à l'auberge [H Loch Modan] \\ Acheter de la nourriture si nécessaire
@@ -97,7 +97,7 @@ Guidelime.registerGuide([==[
 [O]Supprimer les *Crocs de coyote des rochers* en trop qu'il vous reste [CI7846,0-]
 [G 65.93,65.62 Loch Modan]Parler à *Prospecteur Baguefer* \\ Rendre [QT739 Murdaloc]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC][G 68.47,62.82 Loch Modan]Aller à l'endroit indiqué
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC][L 68.47,62.82 Loch Modan]Mourir volontairement et réapparaissez auprès du Gardien des esprits de Thelsamar[TAR6491-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC][L 68.47,62.82 Loch Modan]Mourir volontairement et réapparaître auprès du Gardien des esprits de Thelsamar[TAR6491-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 33.94,50.95 Loch Modan][TAR1572-]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Ironforge]
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]

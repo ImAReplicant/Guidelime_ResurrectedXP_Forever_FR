@@ -28,7 +28,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Accepter [QA969 Que la chance soit avec vous]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Accepter [QA969 Que la chance soit avec vous] \\ (quête de groupe : facultative, à ignorer en solo)
 [G 60.88,37.62 Winterspring]Parler à *Umi Sarcafroisse* \\ Accepter [QA3783 Yéti ? Y es-tu ?]
-[G 66.3,42.6 Winterspring]Tuer *Yétis Chardons de glace* et *Chardons de glace insoumis*. Les fouiller pour leurs *Fourrure épaisse de yéti* \\ [QC3783,1 Yéti ? Y es-tu ?] \\ Si vous collectez *Cornes de Noroît*, fouillez les chillwinds et chimères proches pour *Cornes intactes de Noroît* en chemin. Rester sur la route des yétis.
+[G 66.3,42.6 Winterspring]Tuer *Yétis Chardons de glace* et *Chardons de glace insoumis*. Les fouiller pour leurs *Fourrure épaisse de yéti* \\ [QC3783,1 Yéti ? Y es-tu ?] \\ Si vous collectez *Cornes de Noroît*, fouiller les chillwinds et chimères proches pour *Cornes intactes de Noroît* en chemin. Rester sur la route des yétis.
 [G 60.88,37.62 Winterspring]Parler à *Umi Sarcafroisse* \\ Rendre [QT3783 Yéti ? Y es-tu ?] \\ Accepter [QA977 Yéti ? Y es-tu ?]
 [OC][G 68,37.71 Winterspring]Tuer *Chamans Tombes-hiver*, *Protecteurs Tombes-hiver* et *Ursas Tombes-hiver* \\ Abandonner cette quête si le village est trop bondé \\ [QC8464,1 Les Tombe-hiver s'agitent] \\ [QC8464,2 Les Tombe-hiver s'agitent] \\ [QC8464,3 Les Tombe-hiver s'agitent]
 [G 69.75,38.24 Winterspring]Tuer *Grand chef Tombe-hiver*. Le fouiller pour son *Journal mal écrit* \\ Utiliser *Journal mal écrit* pour lancer la quête \\ [QC5121,1 Le grand chef Tombe-hiver] \\ Accepter [QA5123 Le dernier morceau][UI12842-]
@@ -37,10 +37,10 @@ Guidelime.registerGuide([==[
 [OC][G 67.97,41.44,30 Winterspring]Entrer dans la grotte des yétis
 [G 69.9,41.67 Winterspring]Tuer *Matriarches Chardons de glace* et *Patriarches Chardons de glace*. Les fouiller pour leurs *Cornes de yéti en parfaits états* \\ [QC977,1 Yéti ? Y es-tu ?]
 [OC]Tuer *Petites Noroîts*, *Chimères Noroîts* et *Ravageurs Noroîts*. Les fouiller pour leurs *Cornes intactes de Noroît* \\ Ne pas faire de détour pour terminer ça maintenant \\ [QC4809,1 Cornes de Noroît]
-[G 63.07,59.48 Winterspring]Parler à *Ranshalla* \\ Rendre [QT979 Trouver Ranshalla] \\ Accepter [QA4901 Les gardiens de l'autel] \\ Les gardiens de l'autel lancent une quête d'escorte. Si vous êtes en groupe, assurez-vous que tout le monde a rendu Trouver Ranshalla d'abord. \\ (maintenez Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
+[G 63.07,59.48 Winterspring]Parler à *Ranshalla* \\ Rendre [QT979 Trouver Ranshalla] \\ Accepter [QA4901 Les gardiens de l'autel] \\ Les gardiens de l'autel lancent une quête d'escorte. Si vous êtes en groupe, s'assurer que tout le monde a rendu Trouver Ranshalla d'abord. \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 64.8,63.78 Winterspring]Escorter *Ranshalla* à travers le bosquet d'Owl Wing \\ Cliquer sur les *Feu d'Elune* torches dans les grottes quand *Ranshalla* commence à canaliser son sort dessus, puis sur *Autel d'Elune* à la fin \\ [QC4901,1 Les gardiens de l'autel]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 59.06,68.33 Winterspring]Fouiller *Eclats cognegivre* au sol, dispersés autour de la gorge de Froide-Haleine \\ Cette quête peut être difficile. Chercher un groupe si besoin ou ignorez cette étape \\ [QC969,1 Que la chance soit avec vous]
-[A Hunter][G 59.06,68.33 Winterspring]Fouiller *Eclats cognegivre* au sol, dispersés autour de la gorge de Froide-Haleine \\ Cette quête peut être difficile. Chercher un groupe si besoin ou ignorez cette étape \\ [QC969,1 Que la chance soit avec vous] \\ (uniquement si vous êtes sur Que la chance soit avec vous : sinon cochez l'étape)
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 59.06,68.33 Winterspring]Fouiller *Eclats cognegivre* au sol, dispersés autour de la gorge de Froide-Haleine \\ Cette quête peut être difficile. Chercher un groupe si besoin ou ignorer cette étape \\ [QC969,1 Que la chance soit avec vous]
+[A Hunter][G 59.06,68.33 Winterspring]Fouiller *Eclats cognegivre* au sol, dispersés autour de la gorge de Froide-Haleine \\ Cette quête peut être difficile. Chercher un groupe si besoin ou ignorer cette étape \\ [QC969,1 Que la chance soit avec vous] \\ (uniquement si vous êtes sur Que la chance soit avec vous : sinon cocher l'étape)
 [A Warrior,Rogue]Retourner à l'auberge [H Everlook] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Everlook] \\ Acheter nourriture/eau si nécessaire
 [G 60.88,37.62 Winterspring]Parler à *Umi Sarcafroisse* \\ Rendre [QT977 Yéti ? Y es-tu ?] \\ Accepter [QA5163 Yéti ? Y es-tu ?]
@@ -60,7 +60,7 @@ Guidelime.registerGuide([==[
 [G 51.68,45.1 Moonglade]Parler à *Rabine Saturna* \\ Rendre [QT6762 Rabine Saturna] \\ Accepter [QA1124 La dévastation]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][G 48.1,67.35 Moonglade]Parler à *Sindrayl* \\ Prendre le [P Moonglade] Point de vol[TAR10897-]
 [A Hardcore][L 48.1,67.35 Moonglade][TAR10897-]Parler à *Sindrayl* \\ Prendre le vol vers Gangrebois [F Talonbranch Glade]
-[A Softcore][OC][L 49.4,31 Felwood]Retourner dans la grotte *Furbolg* \\ Ouvrir votre panneau de réputation et cocher « *At War* » avec le fort des Timbermaw \\ Dès que le canal Général passe à Gangrebois, mourez volontairement sur les *Furbolgs* \\ Mourir et réapparaissez auprès du Gardien des esprits à Gangrebois[TAR6491-]
+[A Softcore][OC][L 49.4,31 Felwood]Retourner dans la grotte *Furbolg* \\ Ouvrir votre panneau de réputation et cocher « *At War* » avec le fort des Timbermaw \\ Dès que le canal Général passe à Gangrebois, mourir volontairement sur les *Furbolgs* \\ Mourir et réapparaître auprès du Gardien des esprits à Gangrebois[TAR6491-]
 [A Softcore][OC][G 40.84,66.78 Felwood]Aller à l'endroit indiqué
 [A Softcore][OC][L 40.84,66.78 Felwood]Continuer vers le sud jusqu'à la mare de gelée. S'assurer d'être à l'emplacement de la flèche \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [OC][L 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5242 Un coup final]
@@ -71,8 +71,8 @@ Guidelime.registerGuide([==[
 [A IT11516>1][OC][G 52.89,87.82,25 Felwood][G 45.94,85.22,25 Felwood][G 48.26,75.65,25 Felwood][G 40.14,56.52,25 Felwood][G 40.14,44.35,25 Felwood][G 50.58,13.92,25 Felwood][G 55.81,10.44,25 Felwood]Suivre les points de passage lime dans l'ordre
 [A IT11516>1][OC][G 63.34,22.61,25 Felwood]Aller à l'endroit indiqué
 [A IT11516>1][OC][L 63.34,22.61 Felwood][L 55.81,10.44 Felwood][L 50.58,13.92 Felwood][L 40.14,44.35 Felwood][L 40.14,56.52 Felwood][L 48.26,75.65 Felwood][L 45.94,85.22 Felwood][L 52.89,87.82 Felwood]Chercher un *Fleur-de-chant corrompue*. Cliquer dessus pour le purifier. Cliquer sur *Fleur-de-chant purifiée* pour recevoir le buff *Songflower Serenade* d'une heure \\ Leurs emplacements sont marqués sur votre carte. Ne pas faire un gros détour pour en trouver un
-[A Softcore][OC]Aggro un monstre à Gangrebois et emmenez-le en Orneval pour deathskip jusqu'à Astranaar \\ Mourir et réapparaître auprès du Gardien des esprits \\ Ignorer cette étape si vous avez le buff *Songflower Serenade*[TAR6491-]
-[OC][G 34.41,47.99,30 Ashenvale]Depuis le sud de Gangrebois, suivez la route au sud en Orneval, puis à l'ouest jusqu'à Astranaar. Retrouvez *Daelyshia* au maître de vol.
+[A Softcore][OC]Aggro un monstre à Gangrebois et l'emmener en Orneval pour deathskip jusqu'à Astranaar \\ Mourir et réapparaître auprès du Gardien des esprits \\ Ignorer cette étape si vous avez le buff *Songflower Serenade*[TAR6491-]
+[OC][G 34.41,47.99,30 Ashenvale]Depuis le sud de Gangrebois, suivre la route au sud en Orneval, puis à l'ouest jusqu'à Astranaar. Retrouver *Daelyshia* au maître de vol.
 [L 34.41,47.99 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Tanaris]
 [OC][G 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Accepter [QA4507 Le pion prend la reine]
 [G 51.06,26.87 Tanaris]Utiliser *Yéti mécanique d'Umi* sur *Saupoudr* \\ [QC5163,2 Yéti ? Y es-tu ?][UI12928-]
@@ -85,7 +85,7 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][L 68.98,41.63 Tanaris]Se rendre à la crique des Rigger perdus \\ (uniquement si vous avez rendu Coeur d'argent)
 [A Hardcore][OC][L 70.43,49.9 Tanaris]Utiliser *Livre d'Aquor* pour invoquer *Aquementas* au cercle d'invocation de pierre de la crique des Rigger perdus \\ (uniquement si vous avez rendu Coeur d'argent)[UI11617-][UI11169-]
 [A Hardcore][OC][L 70.43,49.9 Tanaris]Tuer *Aquementas* \\ [QC4005,1 Aquementas][UI11617-][UI11169-]
-[OC][G 51.01,29.34,30 Tanaris]Retrouvez *Bera Martel-de-pierre* à Gadgetzan. Si vous êtes allé à la crique des Rigger perdus, revenez au nord-ouest vers la ville.
+[OC][G 51.01,29.34,30 Tanaris]Retrouver *Bera Martel-de-pierre* à Gadgetzan. Si vous êtes allé à la crique des Rigger perdus, revenir au nord-ouest vers la ville.
 [L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers le cratère d'Un'Goro [F Marshal's Refuge]
 [A Softcore][OC][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Rendre [QT4005 Aquementas] \\ Accepter [QA3961 L'aventure de Linken]
 [A Hardcore][OC][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Rendre [QT4005 Aquementas] \\ Accepter [QA3961 L'aventure de Linken]
@@ -137,7 +137,7 @@ Guidelime.registerGuide([==[
 [G 51.15,38.29 Silithus]Parler à *Imploratrice céleste Corne-fière* \\ Rendre [QT8280 Sécuriser les lignes d'approvisionnement] \\ Accepter [QA8281 Améliorer la sécurité]
 [G 51.7,38.5 Silithus]Parler à *Beetix Kalefragile* à l'étage \\ Rendre [QT8277 Venin mortel du désert] \\ Accepter [QA8278 Le dernier espoir de Noggle]
 [O]Tuer *Ecorcheurs Cinglepierres* et *Pinceurs Cinglepierres*. Les fouiller pour leurs *Stingers* \\ Tuer *Traqueuses des rochers*. Les fouiller pour leurs *Crocs* \\ [QC8278,1 Le dernier espoir de Noggle] \\ [QC8278,2 Le dernier espoir de Noggle] \\ [QC8278,3 Le dernier espoir de Noggle]
-[A Cooking285][O]En chassant *Ecraseurs térébrants*, récoltez *Viande de ver des sables* pour *Un coup de main à la cuisine* si besoin. \\ Récupérer [CI20424,10]
+[A Cooking285][O]En chassant *Ecraseurs térébrants*, récolter *Viande de ver des sables* pour *Un coup de main à la cuisine* si besoin. \\ Récupérer [CI20424,10]
 [L 48,54.8 Silithus]Tuer 20 *Ecraseurs térébrants*. \\ [QC8281,1 Améliorer la sécurité]
 [A IT20461][G 41.28,88.46 Silithus]Parler à *Rutgar Formeglyphe* \\ Accepter [QA8308 La lettre perdue de Brann Bronzebeard] \\ Rendre [QA8308-][QT8308 La lettre perdue de Brann Bronzebeard][UI20461-]
 [G 41.28,88.46 Silithus]Parler à *Rutgar Formeglyphe* \\ [QC8304,2 Chère Natalia]
@@ -149,7 +149,7 @@ Guidelime.registerGuide([==[
 [G 51.15,38.29 Silithus]Parler à *Imploratrice céleste Corne-fière* \\ Rendre [QT8281 Améliorer la sécurité]
 [A IT20452>9][A Cooking285][O][G 51.89,39.16 Silithus]Parler à *Calandrath* \\ Rendre [QT8317 Un coup de main à la cuisine]
 [A Cooking285][OC][L 49.88,36.33 Silithus]Parler à *Mishta* \\ Acheter 10 *Epices apaisantes* chez elle \\ Récupérer [CI3713,10][TAR15179-]
-[A Cooking285][OC][L 50.87,38.41 Silithus]Avec votre métier *Cuisine*, cuisinez 10 *Boulettes fumées du désert* au brasero de cuisine du poste du Cercle cenarien \\ Récupérer [CI20452,10]
+[A Cooking285][OC][L 50.87,38.41 Silithus]Avec votre métier *Cuisine*, cuisiner 10 *Boulettes fumées du désert* au brasero de cuisine du poste du Cercle cenarien \\ Récupérer [CI20452,10]
 [G 51.7,38.5 Silithus][G 51.61,38.52 Silithus]Parler à *Beetix Kalefragile* et *Noggle Kalefragile* à l'étage \\ Rendre [QT8278 Le dernier espoir de Noggle] \\ Accepter [QA8282 La sacoche perdue de Noggle]
 [G 49.2,34.18 Silithus]Parler à *Commandant Mar'alith* \\ Rendre [QT8304 Chère Natalia]
 [O]Tuer n'importe lequel des *Twilight's Hammer*. Les fouiller pour leurs *Textes du crépuscule cryptés* \\ Récupérer [CI20404,20]
@@ -168,7 +168,7 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][L 50.58,34.45 Silithus]Parler à *Nébul Danseciel* \\ Prendre le vol vers le cratère d'Un'Goro [F]Refuge de Marshal \\ (uniquement si C'est dangereux d'y aller seul est terminée)[TAR15177-]
 [A Softcore][OC][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
 [OC]Abandonner C'est dangereux d'y aller seul
-[OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus]Parler à *Nébul Danseciel* ou *Gryfe* \\ Prendre le vol vers [F]Tanaris \\ Si vous êtes déjà à Tanaris, cochez ce rappel de trajet.[TAR15177-][TAR10583-]
+[OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus]Parler à *Nébul Danseciel* ou *Gryfe* \\ Prendre le vol vers [F]Tanaris \\ Si vous êtes déjà à Tanaris, cocher ce rappel de trajet.[TAR15177-][TAR10583-]
 [O][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* si *Le pion prend la reine* est prête ou s'il vous manque sa suite \\ Rendre [QT4507 Le pion prend la reine] \\ Accepter [QA4508 Le calme avant la tempête]
 [OC]Abandonner *Le pion prend la reine* uniquement si elle est incomplète et que vous l'ignorez.
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Rendre [QT4504 Ultra collant]

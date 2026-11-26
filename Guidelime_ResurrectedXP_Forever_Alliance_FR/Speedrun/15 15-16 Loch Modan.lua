@@ -31,7 +31,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
 [A Warrior][G 62.24,89.63 Ironforge]Parler à *Bixi Oscillognon*. \\ Apprendre *Armes de jet*. [LE Thrown 1 -]
 [A Warrior][G 61.18,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre*. \\ Apprendre *Masses à deux mains*. [LE TwoHandedMaces 1 -]
-[A Warrior][G 62.38,88.67 Ironforge]Parler à *Brenwyn Hiémacier* en bas \\ Acheter *Couteaux de lancer aiguisés* chez elle \\ Récupérer [CI3107,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)[TAR5120-]
+[A Warrior][G 62.38,88.67 Ironforge]Parler à *Brenwyn Hiémacier* en bas \\ Acheter *Couteaux de lancer aiguisés* chez elle \\ Récupérer [CI3107,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR5120-]
 [A Warrior][A IT3107][OC]Équiper *Couteaux de lancer aiguisés* \\ (si c'est une amélioration)[UI3107-]
 [OC]Se rendre à Dun Morogh
 [OC][G 59.9,49.5,30 Dun Morogh][G 61.2,47.2,15 Dun Morogh]Suivre les points de passage lime dans l'ordre
@@ -64,7 +64,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC][G 37.71,16.84,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
 [OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine de Silver Stream
 [G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs* dans la mine. Les fouiller pour *Equipement de mineur* \\ [QC307,1 Bas les pattes !]
-[A Warrior][OR][G 42.87,9.88 Loch Modan]Parler à *Nillen Andemar* \\ Acheter *Masse lourde à pointes* OU *Maillet en bois de fer* chez lui (s'ils sont dispo) \\ Si vous n'avez pas les moyens, farmez l'argent sur les *Rats des tunnels* proches jusqu'à avoir assez \\ Faire vite, un autre joueur pourrait l'acheter avant vous \\ Si vous ne voulez pas faire ça ou préférez acheter une arme moins chère/meilleure à l'HV bientôt, ignorez cette étape \\ Récupérer [CI4778,1] \\ Récupérer [CI4777,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cochez l'étape)[TAR222-]
+[A Warrior][OR][G 42.87,9.88 Loch Modan]Parler à *Nillen Andemar* \\ Acheter *Masse lourde à pointes* OU *Maillet en bois de fer* chez lui (s'ils sont dispo) \\ Si vous n'avez pas les moyens, farmer l'argent sur les *Rats des tunnels* proches jusqu'à avoir assez \\ Faire vite, un autre joueur pourrait l'acheter avant vous \\ Si vous ne voulez pas faire ça ou préférez acheter une arme moins chère/meilleure à l'HV bientôt, ignorer cette étape \\ Récupérer [CI4778,1] \\ Récupérer [CI4777,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR222-]
 [A Warrior][A IT4778][OC]Équiper *Masse lourde à pointes* \\ (si c'est une amélioration)[UI4778-]
 [A Warrior][A IT4777][OC]Équiper *Maillet en bois de fer* \\ (si c'est une amélioration)[UI4777-]
 [G 35.48,16.82,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
@@ -85,7 +85,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [G 65.93,65.62 Loch Modan]Parler à *Prospecteur Baguefer* \\ Accepter [QA298 Compte rendu d'avancement des fouilles]
 [G 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Accepter [QA257 La fanfaronnade d'un chasseur]
 [A Warrior,Hunter,Rogue,Druid][G 82.6,64 Loch Modan]Parler à *Kat Sampson* \\ [V]Acheter *Bottes agiles* chez elle s'il y en a[TAR954-]
-[G 80.09,64.16,60 Loch Modan]Tuer *Busards des montagnes* \\ Vous devez terminer cette quête et revenir vers *Daryl le Jeune* dans les 15 minutes. Si vous échouez, abandonnez-la et reprenez-la \\ [QC257,1 La fanfaronnade d'un chasseur]
+[G 80.09,64.16,60 Loch Modan]Tuer *Busards des montagnes* \\ Vous devez terminer cette quête et revenir vers *Daryl le Jeune* dans les 15 minutes. Si vous échouez, l'abandonner et la reprendre \\ [QC257,1 La fanfaronnade d'un chasseur]
 [OC][G 82.92,59.37,80 Loch Modan]Passer par ce point de passage
 [OC][G 83.28,62.97,25 Loch Modan]Se diriger vers *Daryl le Jeune*
 [G 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Rendre [QT257 La fanfaronnade d'un chasseur]
@@ -97,11 +97,11 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [G 54.72,38.15 Loch Modan]Tuer *Crocilisques du loch*. Les fouiller pour leurs *Viande* et *Peau* \\ [QC385,1 Chasse aux crocilisques] \\ [QC385,2 Chasse aux crocilisques]
 [G 81.76,61.66 Loch Modan]Parler à *Marek Cœur-de-fer* \\ Rendre [QT385 Chasse aux crocilisques] \\ Rendre [QT86758 Remuer le couteau dans la plaie]
 [OC][L 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Accepter [QA258 Le défi d'un chasseur] \\ (ignorer si vous êtes déjà niveau 16 ou plus)
-[OC][L 69.45,39.18 Loch Modan]Tuer *Anciens sangliers des montagnes* \\ Vous devez terminer cette quête et revenir vers *Daryl le Jeune* en 12 minutes. En cas d'échec, abandonnez-la et reprenez-la \\ [QC258,1 Le défi d'un chasseur]
+[OC][L 69.45,39.18 Loch Modan]Tuer *Anciens sangliers des montagnes* \\ Vous devez terminer cette quête et revenir vers *Daryl le Jeune* en 12 minutes. En cas d'échec, l'abandonner et la reprendre \\ [QC258,1 Le défi d'un chasseur]
 [OC][L 83.28,62.97 Loch Modan]Se diriger vers *Daryl le Jeune* \\ (si vous avez pris Le défi d'un chasseur)
 [XP16-2360 Farmer jusqu'à être à 2360 xp du niveau 16 (12.040/14.400)]
 [OC][L 83.49,65.4 Loch Modan]If you took *A Hunter's Challenge*, return to *Daryl the Youngling* within 12 minutes. If the timer expired, abandon the failed quest and continue to Thelsamar. \\ Rendre [QT258 Le défi d'un chasseur]
-[A Softcore][OC]Sauter hors du pavillon et mourir sur les monstres en dessous \\ Mourir et réapparaissez au cimetière de Thelsamar
+[A Softcore][OC]Sauter hors du pavillon et mourir sur les monstres en dessous \\ Mourir et réapparaître au cimetière de Thelsamar
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Parler à *Jern Casque-à-cornes* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
 [G 40.28,39.28,5 Loch Modan][G 39.62,39.64 Loch Modan]Parler à *Khara Eau-profonde* \\ Rendre [QT86614 L'argent des vagues]
 [OC][G 33.94,50.95 Loch Modan]Aller à l'endroit indiqué
@@ -109,12 +109,12 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Rendre [QT301 Rapport à Forgefer]
 [A Hunter][G 69.88,82.91 Ironforge]Parler à *Regnus Tonnegranit* \\ [T]Apprendre vos sorts de classe[TAR5117-]
 [A Priest][G 23.22,7.19 Ironforge]Parler à *Grand prêtre Rohan* \\ [T]Apprendre vos sorts de classe[TAR11406-]
-[A Priest][O][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Acheter ce qui suit si vous en avez les moyens : \\ *Huile de sorcier mineure* et *Saugepoisson fumé* \\ Vérifier aussi les améliorations de *Baguette* à haut DPS utilisables maintenant ou bientôt \\ Cela apporte un gros gain de DPS dans les premiers niveaux. Si vous ne voulez pas ou ne pouvez pas, ignorez cette étape \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20] \\ (hôtel des ventes)[TAR9859-][TAR8720-][TAR8671-]
-[A Druid][O][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Acheter ce qui suit si vous en avez les moyens : \\ *Huile de sorcier mineure* et *Saugepoisson fumé* \\ Cela apporte un gros gain de DPS dans les premiers niveaux. Si vous ne voulez pas ou ne pouvez pas, ignorez cette étape \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20] \\ (hôtel des ventes)[TAR9859-][TAR8720-][TAR8671-]
+[A Priest][O][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Acheter ce qui suit si vous en avez les moyens : \\ *Huile de sorcier mineure* et *Saugepoisson fumé* \\ Vérifier aussi les améliorations de *Baguette* à haut DPS utilisables maintenant ou bientôt \\ Cela apporte un gros gain de DPS dans les premiers niveaux. Si vous ne voulez pas ou ne pouvez pas, ignorer cette étape \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20] \\ (hôtel des ventes)[TAR9859-][TAR8720-][TAR8671-]
+[A Druid][O][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Acheter ce qui suit si vous en avez les moyens : \\ *Huile de sorcier mineure* et *Saugepoisson fumé* \\ Cela apporte un gros gain de DPS dans les premiers niveaux. Si vous ne voulez pas ou ne pouvez pas, ignorer cette étape \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20] \\ (hôtel des ventes)[TAR9859-][TAR8720-][TAR8671-]
 [A Rogue][G 51.49,15.33 Ironforge]Parler à *Phenwick* \\ [T]Apprendre vos sorts de classe[TAR5167-]
 [A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][G 52.53,40.57 Moonglade]Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
-[O]Terminer l'apprentissage en cours à Forgefer et retourner à Auberdine par la pierre de foyer, puis sélectionner manuellement *16-19 Darkshore* dans *RestedXP Forever Speedrun (A)*. \\ Thundris, près du début, reçoit *Faire avec les moyens du bord*. \\ Pour une *La mission de Foudrepique* nouvellement acceptée que vous portez encore, livrez *Requête de Foudrepique* à *Furen Barbe-longue* aux coordonnées 64.62,37.24 à Hurlevent lors de votre prochaine visite. \\ Ses instructions de retour figurent aussi dans *11-13 Loch Modan* et *11-13 Loch Modan (Hunter)* ; n'utilisez que l'étape de livraison correspondante, sans refaire leurs quêtes antérieures. \\ Garder la demande plus récente même si vous avez abandonné une ancienne copie plus tôt dans ce guide. Cocher ce rappel une fois terminé.
-[OC]Depuis Forgefer ou Reflet-de-Lune, retournez à l'auberge vers [H Auberdine]
+[O]Terminer l'apprentissage en cours à Forgefer et retourner à Auberdine par la pierre de foyer, puis sélectionner manuellement *16-19 Darkshore* dans *RestedXP Forever Speedrun (A)*. \\ Thundris, près du début, reçoit *Faire avec les moyens du bord*. \\ Pour une *La mission de Foudrepique* nouvellement acceptée que vous portez encore, livrer *Requête de Foudrepique* à *Furen Barbe-longue* aux coordonnées 64.62,37.24 à Hurlevent lors de votre prochaine visite. \\ Ses instructions de retour figurent aussi dans *11-13 Loch Modan* et *11-13 Loch Modan (Hunter)* ; n'utiliser que l'étape de livraison correspondante, sans refaire leurs quêtes antérieures. \\ Garder la demande plus récente même si vous avez abandonné une ancienne copie plus tôt dans ce guide. Cocher ce rappel une fois terminé.
+[OC]Depuis Forgefer ou Reflet-de-Lune, retourner à l'auberge vers [H Auberdine]
 ]==], "RestedXP Forever Speedrun (A) FR")
