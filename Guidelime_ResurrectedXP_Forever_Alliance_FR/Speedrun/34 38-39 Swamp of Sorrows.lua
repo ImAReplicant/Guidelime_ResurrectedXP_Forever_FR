@@ -42,7 +42,7 @@ Guidelime.registerGuide([==[
 [G 26.6,52.4,70 Swamp of Sorrows][G 26.6,47,70 Swamp of Sorrows][G 44,41.6 Swamp of Sorrows]Tuer *Jeunes crocilisques Dents-de-scie*, *Tisseuses des pleurs* et *Jaguars du marécage* \\ [QC1396,1 Des créatures sauvages rôdent] \\ [QC1396,2 Des créatures sauvages rôdent] \\ [QC1396,3 Des créatures sauvages rôdent]
 [G 14.2,58.8 Swamp of Sorrows][L 61.8,54.6 Swamp of Sorrows]Tuer tous les respawns de *Jeunes dragonnets* et *Dragonnets rêveurs*. Les fouiller pour leurs *Grains de poussière de rêve* \\ [QC1116,1 De la Poussière de rêve dans les marécages]
 [G 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Rendre [QT1396 Des créatures sauvages rôdent] \\ Accepter [QA1421 Le chariot perdu]
-[OC][L 63.26,22.35 Swamp of Sorrows]Tuer *Perdus* \\ Tuer *Lost One Fishermen*. Les fouiller pour leurs *Appât porte-bonheur* \\ [QC93429,1 Le sang de mon sang] \\ [QC93430,1 Récupération de l'appât]
+[OC][L 63.26,22.35 Swamp of Sorrows]Tuer *Perdus* \\ Tuer *Lost One Fishermen*. Les fouiller pour leur *Appât porte-bonheur* \\ [QC93429,1 Le sang de mon sang] \\ [QC93430,1 Récupération de l'appât]
 [OC][L 63.26,22.35 Swamp of Sorrows]Fouiller *Cristaux de draenéthyste* au sol \\ [QC1389,1 Les cristaux de draenéthyste]
 [OC][L 65.04,21.98 Swamp of Sorrows][L 60.54,23.18 Swamp of Sorrows]Tuer *Ongeku*. Le fouiller pour son *Shard* \\ *Ongeku* peut être à un emplacement aléatoire dans le sanctuaire en friche \\ [QC1373,1 Ongeku]
 [OC][G 57.29,30.73,200 Swamp of Sorrows]Se rendre au sanctuaire en friche
@@ -51,7 +51,7 @@ Guidelime.registerGuide([==[
 [G 53.05,29.64 Swamp of Sorrows]Escorter *Galen* à travers le sanctuaire en friche en lieu sûr \\ [QC1393,1 L'évasion de Galen]
 [G 60.54,23.18 Swamp of Sorrows]Tuer *Ongeku*. Le fouiller pour son *Shard* \\ *Ongeku* peut être à un emplacement aléatoire dans le sanctuaire en friche \\ [QC1373,1 Ongeku]
 [G 57.43,26.08,70 Swamp of Sorrows]Fouiller *Cristaux de draenéthyste* au sol \\ [QC1389,1 Les cristaux de draenéthyste]
-[G 57.43,26.08,70 Swamp of Sorrows]Tuer *Perdus* \\ Tuer *Lost One Fishermen*. Les fouiller pour leurs *Appât porte-bonheur* \\ [QC93429,1 Le sang de mon sang] \\ [QC93430,1 Récupération de l'appât]
+[G 57.43,26.08,70 Swamp of Sorrows]Tuer *Perdus* \\ Tuer *Lost One Fishermen*. Les fouiller pour leur *Appât porte-bonheur* \\ [QC93429,1 Le sang de mon sang] \\ [QC93430,1 Récupération de l'appât]
 [G 57.43,26.08,70 Swamp of Sorrows]Tuer *Perdus* dans le sanctuaire en friche. [QC93429,1 Le sang de mon sang]
 [OC]Tuer *Noboru le Gourdin*. Le fouiller pour *Casse-tête de Noboru* \\ Utiliser *Casse-tête de Noboru* pour lancer la quête \\ *Noboru le Gourdin* patrouille sur une grande partie du marais des Chagrins. Son parcours est marqué sur votre carte. Il apparaît là où commence la patrouille, à l'est \\ Accepter [QA1392 Noboru le Gourdin][UI6196-]
 [G 47.81,39.76 Swamp of Sorrows]Cliquer sur *Coffre de Galen* au sol \\ Rendre [QT1393 L'évasion de Galen]

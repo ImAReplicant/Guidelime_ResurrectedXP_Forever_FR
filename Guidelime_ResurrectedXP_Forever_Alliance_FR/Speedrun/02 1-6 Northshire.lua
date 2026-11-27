@@ -13,7 +13,7 @@ Guidelime.registerGuide([==[
 [G 48.17,42.94 Elwynn Forest]Parler à *Adjoint Willem* \\ Accepter [QA5261 Eagan le tanneur]
 [G 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT5261 Eagan le tanneur] \\ Accepter [QA33 Les loups derrière la frontière]
 [A Priest,Mage,Warlock][OC][G 47.49,41.57 Elwynn Forest]Une fois que vous avez 50 pièces de cuivre d'objets à vendre : \\ Parler à *Frère Danil* \\ Vendre les objets inutiles \\ Acheter 10 *Eau de source* chez lui \\ Récupérer [CI159,10][TAR152-]
-[O][G 49.05,38.27,45 Elwynn Forest]Tuer *Young Wolves* et *Timber Wolves*. Les fouiller pour leurs *Viande de loup coriace* \\ [QC33,1 Les loups derrière la frontière]
+[O][G 49.05,38.27,45 Elwynn Forest]Tuer *Young Wolves* et *Timber Wolves*. Les fouiller pour leur *Viande de loup coriace* \\ [QC33,1 Les loups derrière la frontière]
 [G 47.6,36.72,45 Elwynn Forest]Tuer *Vermines kobolds*. Les fouiller pour *Un livre grignoté* \\ Utiliser *Un livre grignoté* pour lancer la quête \\ Il est important de rendre cette quête dès que *Un livre grignoté* tombe \\ Accepter [QA91741 Un livre grignoté] \\ *Nettoyer le camp des kobolds* (facultatif)[UI247834-]
 [A Warrior,Paladin,Hunter,Rogue][OC][L 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 2)
 [A Priest,Shaman,Mage,Warlock,Druid][OC][L 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 1)

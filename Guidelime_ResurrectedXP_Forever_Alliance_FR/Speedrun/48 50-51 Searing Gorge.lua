@@ -44,7 +44,7 @@ Guidelime.registerGuide([==[
 [G 33.3,54.48 Searing Gorge][L 35.67,60.68 Searing Gorge][L 44.03,60.91 Searing Gorge][L 50.07,54.74 Searing Gorge]Cliquer sur *Braseros de sentinelle* au sommet des tours \\ Vous devez avoir *Torche de vindicte* équipé \\ [QC3463,4 Allumer le feu !] \\ [QC3463,1 Allumer le feu !] \\ [QC3463,2 Allumer le feu !] \\ [QC3463,3 Allumer le feu !][UI10515-]
 [A IT11818][G 65.59,62.17 Searing Gorge]Cliquer sur *Toilettes en bois* \\ Accepter [QA4451 La Clé de la liberté] \\ Rendre [QT4451 La Clé de la liberté][UI11818-]
 [G 65.59,62.17 Searing Gorge]Cliquer sur *Toilettes en bois* \\ Accepter [QA4449 Piégé !]
-[O][G 63.1,60.9 Searing Gorge]Tuer *Géologues Sombrefers*. Les fouiller pour leurs *Etoffe de soie* s'il vous en faut plus \\ Vous devrez probablement revenir chercher plus de *Géologues Sombrefers* plus tard \\ [QC4449,1 Piégé !] \\ Récupérer [CI4306,15]
+[O][G 63.1,60.9 Searing Gorge]Tuer *Géologues Sombrefers*. Les fouiller pour leur *Etoffe de soie* s'il vous en faut plus \\ Vous devrez probablement revenir chercher plus de *Géologues Sombrefers* plus tard \\ [QC4449,1 Piégé !] \\ Récupérer [CI4306,15]
 [G 72.64,79.74 Searing Gorge]Tuer *Margol l'Enragée*. Le fouiller pour *Corne de Margol* \\ Ne pas accepter encore la quête associée \\ Récupérer [CI10000,1]
 [G 63.1,60.9 Searing Gorge]Terminer ceci avant de continuer \\ Tuer *Géologues Sombrefers* \\ [QC4449,1 Piégé !]
 [G 65.59,62.17 Searing Gorge]Cliquer sur *Toilettes en bois* \\ Rendre [QT4449 Piégé !]

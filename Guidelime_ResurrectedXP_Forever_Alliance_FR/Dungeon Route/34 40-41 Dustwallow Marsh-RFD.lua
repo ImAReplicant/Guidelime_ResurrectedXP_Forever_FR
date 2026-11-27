@@ -38,7 +38,7 @@ Fouiller *L'Œil du Porte-froid* à côté du feu de camp \\ [QC96773,1 L'œil d
 [A First Aid<225][OC]Sortir des Souilles de Tranchebauge \\ (ignorer si vous êtes déjà aux Mille Pointes) \\ (ignorer si vous êtes déjà au marais de Dustwallow)
 [A First Aid<225][OC][L 89.5,45.85 Feralas][L 8.46,17.95 Thousand Needles]Se rendre à Thalanaar en passant par les Mille Pointes \\ (ignorer si vous êtes déjà au marais de Dustwallow)
 [A First Aid<225][OC][L 89.5,45.85 Feralas]Parler à *Thyssiana* \\ Prendre le vol vers [F]Theramore \\ (ignorer si vous êtes déjà au marais de Dustwallow)[TAR4319-]
-[A First Aid<225][A Hunter][O][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ Au niveau 40 ou plus, acheter *Flèches dentelées* pour remplacer votre *Flèches rasoir*. Sous le niveau 40, racheter *Flèches rasoir* si besoin et prendre deux piles de *Flèches dentelées* si vous approchez de 40. Cocher cette étape une fois terminé ou si vous passez l'achat.[TAR4892-]
+[A First Aid<225][A Hunter][O][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ Au niveau 40 ou plus, acheter *Flèches dentelées* pour remplacer vos *Flèches rasoir*. Sous le niveau 40, racheter *Flèches rasoir* si besoin et prendre deux piles de *Flèches dentelées* si vous approchez de 40. Cocher cette étape une fois terminé ou si vous passez l'achat.[TAR4892-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Canaliser *Bandage de Triage* sur *Alliance Soldiers*. Priorité à *Bandage de Triage* d'abord \\ [QC6624,1 Triage][UI16991-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Parler à *Docteur Gustaf VanHowzen* \\ Rendre [QT6624 Triage]
 [A First Aid225][A IT16991][O]Après avoir pris votre récompense de Triage, jeter les *Bandages de Triage* restants.

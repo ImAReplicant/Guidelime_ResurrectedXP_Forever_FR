@@ -19,7 +19,7 @@ Guidelime.registerGuide([==[
 [A Shaman][G 28.8,66.19 Dun Morogh]Parler à *Teo Martel-tempête* à l'intérieur \\ [T]Apprendre *Arme Croque-roc*
 [A Warrior][OC]Retourner à l'auberge [H Coldridge Valley]
 [A Warlock][A Softcore][OC]Retourner à l'auberge [H Coldridge Valley]
-[G 29.53,73.29,60 Dun Morogh][G 28.56,75.78,60 Dun Morogh][G 27.56,74.33,60 Dun Morogh][G 28.56,72.49,60 Dun Morogh]Tuer *Jeunes loups dépenaillés*. Les fouiller pour leurs *Viande de loup coriace* \\ [QC179,1 Tailleur chez les nains]
+[G 29.53,73.29,60 Dun Morogh][G 28.56,75.78,60 Dun Morogh][G 27.56,74.33,60 Dun Morogh][G 28.56,72.49,60 Dun Morogh]Tuer *Jeunes loups dépenaillés*. Les fouiller pour leur *Viande de loup coriace* \\ [QC179,1 Tailleur chez les nains]
 [A Warlock][A Softcore][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
 [A Warrior][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
 [G 29.53,73.29,60 Dun Morogh][G 28.56,75.78,60 Dun Morogh][G 27.56,74.33,60 Dun Morogh][G 28.56,72.49,60 Dun Morogh][XP2 Farmer jusqu'au niveau 2]
@@ -78,7 +78,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Hunter,Warlock][G 27.5,62.89 Dun Morogh][G 27.28,62.85 Dun Morogh]Tuer *Léopard des neiges rôdeur* \\ Fouiller *Journal de mécano de Gozwin* au sol \\ [QC97277,2 Grund et Gozwin] \\ [QC97277,1 Grund et Gozwin]
 [A Paladin,Hunter,Shaman,Warlock][G 24.98,75.96 Dun Morogh]Parler à *Nori Fièroblique* \\ Rendre [QT3365 Rapporter la Tasse]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock,Druid][G 25.86,78.2,45 Dun Morogh]Tuer *Jeunes trolls Crins-de-givre* \\ [QC182,1 La caverne des trolls]
-[A Shaman][G 25.86,78.2,45 Dun Morogh]Tuer *Jeunes trolls Crins-de-givre*. Les fouiller pour leurs *Pendentif d'ours griffeglace* \\ [QC182,1 La caverne des trolls] \\ [QC94373,1 L'appel de la terre]
+[A Shaman][G 25.86,78.2,45 Dun Morogh]Tuer *Jeunes trolls Crins-de-givre*. Les fouiller pour leur *Pendentif d'ours griffeglace* \\ [QC182,1 La caverne des trolls] \\ [QC94373,1 L'appel de la terre]
 [A Shaman][G 25.86,78.2,45 Dun Morogh]Tuer *Jeunes trolls Crins-de-givre* ici. \\ [QC182,1 La caverne des trolls]
 [G 25.08,75.71 Dun Morogh]Parler à *Grelin Blanchebarbe* \\ Rendre [QT182 La caverne des trolls] \\ Accepter [QA218 Le journal volé]
 [A Warrior,Rogue,Priest,Mage,Druid][A Softcore][G 24.98,75.96 Dun Morogh]Parler à *Nori Fièroblique* \\ Cela lance un minuteur de 5 minutes pour la quête. Ne PAS passer en AFK et ne pas se déconnecter pendant les 5 prochaines minutes \\ Accepter [QA3364 Une livraison de thé brûlant]

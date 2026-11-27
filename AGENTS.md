@@ -99,8 +99,9 @@ modifiés et les restes à traduire ; si l'amont n'a pas bougé, il ne produit r
   pronom passe **devant** l'infinitif (« Les fouiller », « L'utiliser », « Se placer »). La règle porte sur
   la **source** (le glossaire), pas sur une transformation : `validate.py` échoue si un segment commence
   par un verbe en `-ez` ou un impératif irrégulier (`Faites`, `Dites`, `Soyez`, `Veuillez`), hors condition
-  « si vous … ». Le milieu de phrase (après une virgule) n'est pas contrôlé. Les possessifs suivent le genre
-  du nom (`sa *Tête*`, `son *Collier*`, liste `FEMININE` dans `build_fr.py`).
+  « si vous … ». Le milieu de phrase (après une virgule) n'est pas contrôlé. Les possessifs suivent le
+  genre **et le nombre** du nom (`sa *Tête*`, `ses *Documents scellés*`, `votre *Viande d'ours*` ; listes
+  `FEMININE`, `INVARIABLES`, `PLURIEL`/`SINGULIER` dans `build_fr.py`).
 - Dans le glossaire, une clé et sa valeur doivent avoir **le même nombre de `{N}`** (sinon la traduction
   est ignorée et le build échoue).
 - **Ne jamais traduire** les noms de zones dans `[G …]`/`[L …]`, les classes/races de `[A …]`/`[GA …]`,

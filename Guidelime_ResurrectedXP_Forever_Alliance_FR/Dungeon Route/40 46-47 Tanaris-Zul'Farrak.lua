@@ -71,14 +71,14 @@ Guidelime.registerGuide([==[
 [OC][G 73.37,47.14 Tanaris][G 38.73,19.84 Tanaris]Vous allez faire Zul'Farrak. Farmer les *Pirates* en cherchant un groupe
 [OC][G 38.91,20.78,40 Tanaris]Passer par ce point de passage
 [OC][G 38.73,19.84 Tanaris]Entrer à Zul'Farrak
-Tuer *Scarabées*. Les fouiller pour leurs *Carapace de scarabée intacte* \\ [QC2865,1 Les carapaces de Scarabées]
+Tuer *Scarabées*. Les fouiller pour leur *Carapace de scarabée intacte* \\ [QC2865,1 Les carapaces de Scarabées]
 [OC]Fouiller *Agent durcissant troll* sur les trolls au fil de votre progression. [QC3042,1 Agent durcissant troll]
 [OC]Monter la pyramide \\ Tuer *Bourreau Furie-des-sables*. Le fouiller pour *Clé du bourreau* \\ N'importe qui dans le groupe peut fouiller *Clé de Cozzle* \\ Utiliser *Clé du bourreau* sur un des *Troll Cages* pour libérer *Sergent Bly* et sa troupe \\ Récupérer 1x *Clé du bourreau*
 Défendre *Sergent Bly* et sa troupe, puis descendre avec eux après un court moment \\ Tuer *Nekrum Mâchetripes*. Manger et boire, puis parler à *Sergent Bly* pour le combattre \\ Tuer *Sergent Bly*. Le fouiller pour *Bâtonnet divino-matic* \\ [QC2768,1 Le bâtonnet divino-matic]
 [OC]Fouiller *Agent durcissant troll* sur les trolls au fil de votre progression. [QC3042,1 Agent durcissant troll]
 Tuer *Hydromancienne Velratha*. La fouiller pour *Tiare des abysses* \\ [QC2846,1 La tiare des abysses]
 [O]Utiliser *Marteau de Zul'Farrak* sur *Gong de Zul'Farrak* pour invoquer *Gahz'rilla* \\ Tuer *Gahz'rilla*. Le fouiller pour *Ecaille électrique de Gahz'rilla* \\ Si personne dans votre groupe n'a *Marteau de Zul'Farrak*, passer à l'étape suivante \\ [QC2770,1 Gahz'rilla]
-Tuer *Trolls*. Les fouiller pour leurs *Agent durcissant troll* \\ [QC3042,1 Agent durcissant troll]
+Tuer *Trolls*. Les fouiller pour leur *Agent durcissant troll* \\ [QC3042,1 Agent durcissant troll]
 [OC]Remercier votre groupe, puis le quitter pour être téléporté au cimetière de Tanaris après 1 minute. C'est plus rapide que de ressortir du donjon
 [OC]Se rendre à Gadgetzan
 [G 51.41,28.75 Tanaris]Parler à *Trenton Martelume* \\ Rendre [QT3042 Agent durcissant troll]

@@ -55,7 +55,7 @@ Guidelime.registerGuide([==[
 [OC]Tuer tous les *Grizzlis malades* croisés en allant aux Maleterres de l'Est \\ Il est important de tuer tous ceux que vous croisez en chemin, mais pas besoin de terminer maintenant \\ [QC4985,1 La faune et la flore souffrent aussi]
 [OC][G 6.96,55.83 Eastern Plaguelands]Se rendre aux Maleterres de l'Est
 [G 5.18,35.45 Eastern Plaguelands]Parler à *Tirion Fordring* \\ Accepter [QA5542 Chiens-démons] \\ Accepter [QA5543 Ciel couleur de sang] \\ Accepter [QA5544 Larve putride]
-[O]Tuer *Chauve-souris pestiférées* \\ Tuer *Chiens pestiférés chétifs* \\ Tuer *Larves putrides*. Les fouiller pour leurs *Worm Meat* \\ [QC5543,1 Ciel couleur de sang] \\ [QC5542,1 Chiens-démons] \\ [QC5544,1 Larve putride]
+[O]Tuer *Chauve-souris pestiférées* \\ Tuer *Chiens pestiférés chétifs* \\ Tuer *Larves putrides*. Les fouiller pour leur *Worm Meat* \\ [QC5543,1 Ciel couleur de sang] \\ [QC5542,1 Chiens-démons] \\ [QC5544,1 Larve putride]
 [OC][L 22.89,63.71 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Fredo)* \\ [QC6185,2 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
 [OC][L 24.27,63.65 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Turyen)* \\ [QC6185,3 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
 [OC][L 24.27,68.12 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Rutger)* \\ [QC6185,1 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
@@ -63,7 +63,7 @@ Guidelime.registerGuide([==[
 [A IT12885<1][C][G 34,77.33 Eastern Plaguelands]Fouiller *Tête de la poupée de Pamela*, *Flanc gauche de la poupée de Pamela* et *Flanc droit de la poupée de Pamela* dans les bâtiments \\ Ils apparaissent aléatoirement dans l'un des 3 bâtiments de Darrowshire \\ Récupérer [CI12886,1] \\ Récupérer [CI12887,1] \\ Récupérer [CI12888,1]
 [A IT12885<1]Utiliser *Tête de la poupée de Pamela*, *Flanc gauche de la poupée de Pamela* ou *Flanc droit de la poupée de Pamela* pour les combiner en *Poupée de Pamela* \\ [QC5149,1 Poupée de Pamela][UI12886-][UI12887-][UI12888-]
 [G 31.18,77.91 Eastern Plaguelands]Parler à *Pamela Senterouge* \\ Rendre [QT5149 Poupée de Pamela] \\ Accepter [QA5152 Tante Marlene] \\ Accepter [QA5241 Oncle Carlin]
-[O]Tuer *Larves putrides* et *Dévoreurs putrides*. Les fouiller pour leurs *Worm Meat* \\ [QC5544,1 Larve putride]
+[O]Tuer *Larves putrides* et *Dévoreurs putrides*. Les fouiller pour leur *Worm Meat* \\ [QC5544,1 Larve putride]
 [G 26.79,60.69 Eastern Plaguelands][G 47.48,49.35 Eastern Plaguelands]Tuer *Chauve-souris pestiférées* \\ Tuer *Chiens pestiférés chétifs* et *Chiens pestiférés* \\ [QC5543,1 Ciel couleur de sang] \\ [QC5542,1 Chiens-démons] \\ [QC5542,2 Chiens-démons]
 [G 26.79,60.69 Eastern Plaguelands]Tuer *Chauve-souris pestiférées*. [QC5543,1 Ciel couleur de sang]
 [G 71.63,50.08 Eastern Plaguelands]Parler à *Duc Nicholas Zverenhoff* \\ Rendre [QT6030 Le duc Nicholas Zverenhoff]

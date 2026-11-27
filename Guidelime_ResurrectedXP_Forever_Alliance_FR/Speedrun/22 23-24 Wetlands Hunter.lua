@@ -22,7 +22,7 @@ Guidelime.registerGuide([==[
 [A IT4371<1][C][G 10.4,56,25 Wetlands][G 10.1,56.9,25 Wetlands][G 10.6,57.2,25 Wetlands][G 10.76,56.74 Wetlands]Acheter *Tube en bronze* chez *Neal Allen* pour *Les yeux dans les étoiles*. \\ Cocher cette étape si le vendeur n'a plus de stock. \\ Récupérer [CI4371,1][TAR1448-]
 [A IT4371][O][OR][V]Terminer l'échange avec *Neal Allen* une fois que vous avez le tube pour *Viktori Prism'Antras*.[QC174-][CI4371,1][TAR1448-]
 [G 11.46,52.16 Wetlands]Parler à *Tarrel Tisseroche* \\ Accepter [QA305 À la recherche de l'équipe de fouilles]
-[OC]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leurs *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]
+[OC]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leur *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]
 [A Human,Dwarf,Gnome,Skyborne][G 16.26,39.41 Wetlands]Tuer *Murlocs Branchies-bleue* \\ Tuer *Enfourneur*. Le fouiller pour sa *Tête* \\ *Enfourneur* patrouille un peu dans les marais \\ [QC279,1 Griffes des profondeurs] \\ [QC279,2 Griffes des profondeurs]
 [A NightElf][G 16.26,39.41 Wetlands]Tuer *Murlocs Branchies-bleue* \\ Tuer *Enfourneur*. Le fouiller pour sa *Tête* \\ Garder les *Ailerons de murloc* que vous obtenez. Il vous en faudra 8 pour une quête plus tard \\ *Enfourneur* patrouille un peu dans les marais \\ [QC279,1 Griffes des profondeurs] \\ [QC279,2 Griffes des profondeurs] \\ Récupérer 8x *Aileron de murloc*
 [O]Tuer *Raptors* dans tous les Paluns. Les fouiller pour *Pierre de Relu* \\ Ne pas faire de détour pour terminer ça maintenant. Vous tuerez d'autres *Raptors* plus tard \\ [QC943,1 Les absences du Prospecteur]
@@ -40,7 +40,7 @@ Guidelime.registerGuide([==[
 [G 36.62,42.16 Wetlands][L 34.32,51.79 Wetlands][L 35.73,49.06 Wetlands][L 33.86,46.85 Wetlands][L 34.91,44.22 Wetlands]Ouvrir *Reliques anciennes* et *Terre meuble*. Les fouiller pour *Fragments* \\ Les *Fragments* ont des points d'apparition aléatoires sur le site de fouilles \\ [QC299,1 Découverte du passé] \\ [QC299,2 Découverte du passé] \\ [QC299,3 Découverte du passé] \\ [QC299,4 Découverte du passé]
 [G 38.17,50.88 Wetlands]Parler à *Ormer Tressefer* \\ Rendre [QT296 La vengeance d'Ormer] (choisir la récompense 1)
 [G 38.81,52.39 Wetlands]Parler à *Prospecteur Whelgar* \\ Rendre [QT299 Découverte du passé]
-[OC]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leurs *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]
+[OC]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leur *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]
 [A IT3493][OC]Équiper *Carnassier* \\ (si c'est une amélioration)[UI3493-]
 [G 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Accepter [QA98245 Travail d'aiguille tranchegueule] \\ Accepter [QA98246 Période de disette]
 [OC]Vous croiserez peut-être deux *Limons noirs* en allant au sud vers les gnolls. Les tuer et fouiller pour *Sac de Sidonie* \\ Cet objet a un faible taux de chute : ne faire pas de détour pour les gelées, vous pourrez valider cet objectif plus tard \\ [QC470,1 En creusant dans la vase]
@@ -53,7 +53,7 @@ Guidelime.registerGuide([==[
 [XP24 Farmer jusqu'au niveau 24]
 [OC]Continuer à farmer *Gnolls* jusqu'à ce que votre pierre de foyer ait moins de 2 minutes de recharge
 [G 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT276 Piétinements de pattes] \\ Accepter [QA277 Feu interdit]
-[G 64,72.2 Wetlands]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leurs *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]
+[G 64,72.2 Wetlands]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leur *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]
 Retourner à l'auberge [H Menethil Harbor]
 [G 11.89,58.83 Wetlands]Parler à *Caitlin Grassman* \\ Rendre [QT98282 Dangers alchimiques]
 [OC][L 11.8,57.99 Wetlands]Parler à *Sidonie* \\ Rendre [QT470 En creusant dans la vase]

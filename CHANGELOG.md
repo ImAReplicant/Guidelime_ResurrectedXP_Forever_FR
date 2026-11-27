@@ -17,6 +17,8 @@ Registre homogène dans tous les guides : plus de mélange entre « Tuer X » et
 - Le pronom passe devant le verbe : « Le fouiller », « L'utiliser », « Lui parler », « Se placer »,
   « En récolter », « Les ramener ».
 - Les défenses s'écrivent « Ne pas se téléporter… », « Ne pas vendre… », « Ne pas passer en AFK… ».
+- Accords des possessifs corrigés : « ses *Documents scellés* », « leur *Viande d'ours* »,
+  « votre *Etoffe de lin* », « vos *Flèches rasoir* ».
 - Aucun changement de progression : quêtes, objectifs, coordonnées et enchaînements sont identiques.
 
 ## [1.8.0-fr.1] — 2026-11-24

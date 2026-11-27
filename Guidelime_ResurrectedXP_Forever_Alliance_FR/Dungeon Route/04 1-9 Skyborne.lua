@@ -190,8 +190,8 @@ Cliquer sur *Cristaux* \\ Compter environ 10 pierres cassées, mais il peut en f
 [O][L 41.67,44.79 Zephras Isle]Parler à *Raan Aile-sauvage* pour rendre [QT96638 L'aventurière] si vous avez pris la quête.
 [G 41.67,44.79 Zephras Isle]Parler à *Raan Aile-sauvage*. \\ Accepter [QA96101 Les grands espaces sauvages]
 [G 41.67,44.79 Zephras Isle]S'asseoir (/sit). \\ [QC96101,1 Les grands espaces sauvages]
-[A First Aid1][A IT2589][OC]Assis près du feu, transformer vos *Etoffe de lin* en *Bandages en lins* pour plus tard.
-[A Cooking1][A IT2672][OC]Assis près du feu, cuisiner vos *Viande de loup filandreuse* en *Viande de loup grillée* pour plus tard.
+[A First Aid1][A IT2589][OC]Assis près du feu, transformer votre *Etoffe de lin* en *Bandages en lins* pour plus tard.
+[A Cooking1][A IT2672][OC]Assis près du feu, cuisiner votre *Viande de loup filandreuse* en *Viande de loup grillée* pour plus tard.
 Rester assis jusqu'à validation. Si bouger ou sauter interrompt votre repos, s'asseoir (/sit) à nouveau. \\ Vous pouvez fabriquer et reprendre des buffs sans perdre le crédit de quête. Vous pouvez aussi manger de la nourriture à buff ici pour +5% d'expérience sur les kills. \\ [QC96101,2 Les grands espaces sauvages]
 [G 41.67,44.79 Zephras Isle]Parler à *Raan Aile-sauvage*. \\ Rendre [QT96101 Les grands espaces sauvages]
 [A Mining1][OC][L 41.66,44.78 Zephras Isle]Parler à *Raan Aile-sauvage* \\ Accepter [QA97970 Introduction au camping : le minage]

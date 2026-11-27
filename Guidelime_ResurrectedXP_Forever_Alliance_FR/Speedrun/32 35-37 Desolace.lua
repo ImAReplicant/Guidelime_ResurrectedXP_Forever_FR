@@ -33,7 +33,7 @@ Guidelime.registerGuide([==[
 [G 66.44,11.81 Desolace]Parler à *Vahlarriel Tueur-de-démons* \\ Accepter [QA1437 La recherche de Vahlarriel]
 [G 72.51,17.93 Desolace]Tuer *Hatefury Satyrs*. Les fouiller pour leurs *Griffes* et *Cornes* \\ [QC1458,1 Des réactifs pour les Récupérateurs] \\ [QC1458,2 Des réactifs pour les Récupérateurs]
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1458 Des réactifs pour les Récupérateurs] \\ Accepter [QA1459 Des réactifs pour les Récupérateurs]
-[OC]Tuer *Scorpashis mordeurs* et *Flagellants scorpashis*. Les fouiller pour leurs *Venin* \\ Tuer *Vieux kodos*. Les fouiller pour leurs *Peaux* \\ Vous devrez peut-être tuer *Basilics Mâchesables* pour forcer l'apparition de *Scorpashis mordeurs* et *Flagellants scorpashis* \\ [QC1459,1 Des réactifs pour les Récupérateurs] \\ [QC1459,2 Des réactifs pour les Récupérateurs]
+[OC]Tuer *Scorpashis mordeurs* et *Flagellants scorpashis*. Les fouiller pour leur *Venin* \\ Tuer *Vieux kodos*. Les fouiller pour leurs *Peaux* \\ Vous devrez peut-être tuer *Basilics Mâchesables* pour forcer l'apparition de *Scorpashis mordeurs* et *Flagellants scorpashis* \\ [QC1459,1 Des réactifs pour les Récupérateurs] \\ [QC1459,2 Des réactifs pour les Récupérateurs]
 [G 56.52,17.84 Desolace]Cliquer sur *Coffre de Malem* au sol \\ Rendre [QT1437 La recherche de Vahlarriel] \\ Accepter [QA1465 La recherche de Vahlarriel]
 [G 38.88,27.16 Desolace]Parler à *Azore Aldamort* \\ Accepter [QA5741 Sceptre de lumière]
 [G 36.11,30.45 Desolace]Cliquer sur *Coffre de Karnitol* au sol \\ Rendre [QT1454 L'épave de Karnitol] \\ Accepter [QA1455 L'épave de Karnitol]
@@ -84,9 +84,9 @@ Guidelime.registerGuide([==[
 [OC]Si vous êtes au-dessus du niveau 36 et que *Le rassemblement des kodos* est encore inachevée, l'abandonner \\ (si Guidelime réaffiche la ligne précédente qui accepte *Le rassemblement des kodos* après que vous l'ayez abandonnée : cocher cette ligne)
 [G 70.9,75.5,50 Desolace]Ouvrir *Sacs de viande*. Les fouiller pour *Viandes grossièrements séchées* \\ [QC1370,1 Voleur de viande]
 [G 52.19,57.5,70 Desolace]Tuer *Vieux kodos*. Les fouiller pour leurs *Peaux de vieux kodos* \\ Vous devez faire cette étape maintenant \\ [QC1459,2 Des réactifs pour les Récupérateurs]
-[OC]Tuer *Scorpashis mordeurs*, *Flagellants scorpashis* et *Empoisonneurs scorpashis*. Les fouiller pour leurs *Venin* \\ [QC1459,1 Des réactifs pour les Récupérateurs]
+[OC]Tuer *Scorpashis mordeurs*, *Flagellants scorpashis* et *Empoisonneurs scorpashis*. Les fouiller pour leur *Venin* \\ [QC1459,1 Des réactifs pour les Récupérateurs]
 [G 62.32,38.98 Desolace]Parler à *Bibbly F'ibulleur* \\ Rendre [QT5501 Collectionneur d'os]
-[G 43.6,75.2 Desolace]Tuer *Scorpashis mordeurs*, *Flagellants scorpashis* et *Empoisonneurs scorpashis*. Les fouiller pour leurs *Venin* \\ Vous devrez peut-être tuer *Basilics Mâchesables* pour forcer l'apparition de *Scorpashis mordeurs* et *Flagellants scorpashis* \\ Vous devez faire cette étape maintenant \\ [QC1459,1 Des réactifs pour les Récupérateurs]
+[G 43.6,75.2 Desolace]Tuer *Scorpashis mordeurs*, *Flagellants scorpashis* et *Empoisonneurs scorpashis*. Les fouiller pour leur *Venin* \\ Vous devrez peut-être tuer *Basilics Mâchesables* pour forcer l'apparition de *Scorpashis mordeurs* et *Flagellants scorpashis* \\ Vous devez faire cette étape maintenant \\ [QC1459,1 Des réactifs pour les Récupérateurs]
 [A Softcore][OC]Si vous êtes encore près de la chasse aux scorpashi et voulez prendre le raccourci, mourir ici et ressusciter auprès de *Gardien des âmes*. Si vous marchez ou avez déjà réapparu, continuer vers le point de passage suivant.[TAR6491-]
 [OC][G 36.23,79.25,80 Desolace]Se rendre à *Uthek la Sage*, au sud de la Désolace
 [G 36.23,79.25 Desolace]Parler à *Uthek la Sage* \\ Rendre [QT1370 Voleur de viande] \\ Accepter [QA1373 Ongeku]

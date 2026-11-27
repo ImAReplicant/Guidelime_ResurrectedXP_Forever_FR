@@ -72,7 +72,7 @@ Tuer *Winterfall Furbolgs*. Les fouiller pour *Flacon d'eau-de-feu vide* \\ Util
 [OC][G 54.14,86.83 Felwood][L 55.97,31.97 Ashenvale]Se rendre à Gangrebois
 [G 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5165 En calmant les flammes de protection] \\ Accepter [QA5242 Un coup final]
 Jeter *Flûte des anciens* [CI11445,0-]
-[A IT11243>0][O]Garder vos *Elixir de Videre* pour le cimetière de Tanaris jusqu'à avoir rendu *Une situation grave*. Après ce rendu, vous pouvez jeter les élixirs restants.
+[A IT11243>0][O]Garder votre *Elixir de Videre* pour le cimetière de Tanaris jusqu'à avoir rendu *Une situation grave*. Après ce rendu, vous pouvez jeter les élixirs restants.
 [G 51.35,82.01 Felwood]Parler à *Jessir Arquelune* \\ Rendre [QT5203 Sauvetage à Jaedenar] \\ Accepter [QA5204 Le châtiment de la Lumière]
 [A Softcore][O][L 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QT3942 Les souvenirs de Linken] \\ Accepter [QA4084 Coeur d'argent] \\ (uniquement si vous avez rendu Un gnome dans le besoin)
 [A Hardcore][OC][L 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QT3942 Les souvenirs de Linken] \\ Accepter [QA4084 Coeur d'argent] \\ (uniquement si vous avez rendu Un gnome dans le besoin)
@@ -87,14 +87,14 @@ Jeter *Flûte des anciens* [CI11445,0-]
 [A Warrior,Rogue][OC][G 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5242 Un coup final]
 [A Warrior,Rogue][G 51.35,82.01 Felwood]Parler à *Jessir Arquelune* \\ Rendre [QT5385 Les restes de Trey Lightforge]
 [G 49.6,26.6,70 Felwood]Tuer *Horreurs toxiques*. Les fouiller pour leurs *Gouttelettes d'horreur toxiques* \\ [QC5086,1 Horreurs toxiques]
-[A Softcore][O][G 51.8,25.5 Felwood]Tuer *Arbrefers marteleurs* ou *Arbrefers errants*. Les fouiller pour leurs *Coeur d'arbrefer* \\ [QC4084,2 Coeur d'argent]
-[A Hardcore][OC][L 51.8,25.5 Felwood]Tuer *Arbrefers marteleurs* ou *Arbrefers errants*. Les fouiller pour leurs *Coeur d'arbrefer* \\ [QC4084,2 Coeur d'argent]
+[A Softcore][O][G 51.8,25.5 Felwood]Tuer *Arbrefers marteleurs* ou *Arbrefers errants*. Les fouiller pour leur *Coeur d'arbrefer* \\ [QC4084,2 Coeur d'argent]
+[A Hardcore][OC][L 51.8,25.5 Felwood]Tuer *Arbrefers marteleurs* ou *Arbrefers errants*. Les fouiller pour leur *Coeur d'arbrefer* \\ [QC4084,2 Coeur d'argent]
 [A Softcore][OC][L 55.6,23.4 Felwood]Tuer *Ours* et *Loups* à Gangrebois. Les fouiller pour leurs *Griffes argentées* \\ [QC4084,1 Coeur d'argent]
 [A Hardcore][OC][L 55.6,23.4 Felwood]Tuer *Ours* et *Loups* à Gangrebois. Les fouiller pour leurs *Griffes argentées* \\ [QC4084,1 Coeur d'argent]
 [OC][G 65.28,7.51,20 Felwood]Passer par ce point de passage
 [OC][G 27.76,34.59 Winterspring]Se rendre à Berceau-de-l'Hiver en passant par le fort des Timbermaw
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT5086 Horreurs toxiques] \\ Accepter [QA5087 Les messagers des Tombe-hiver]
-[O]Tuer *Les messagers des Tombe-hiver*. Les fouiller pour leurs *Caisse des Tombe-hiver* \\ Leur point d'apparition est à l'ouest du Berceau-de-l'Hiver, près du tunnel des Timbermaw \\ Vous pourrez terminer plus tard si vous ne les trouvez pas maintenant \\ [QC5087,1 Les messagers des Tombe-hiver]
+[O]Tuer *Les messagers des Tombe-hiver*. Les fouiller pour leur *Caisse des Tombe-hiver* \\ Leur point d'apparition est à l'ouest du Berceau-de-l'Hiver, près du tunnel des Timbermaw \\ Vous pourrez terminer plus tard si vous ne les trouvez pas maintenant \\ [QC5087,1 Les messagers des Tombe-hiver]
 [O][OR][L 51.97,30.39 Winterspring]Parler à *Wynd Pistenuit* pour rendre [QT5250 Pluie-d'Etoiles] ou [QT5249 Au Berceau-de-l'Hiver]. Si vous partez sans la rendre, cocher cette étape.
 [G 51.97,30.39 Winterspring]Parler à *Wynd Pistenuit* pour accepter [QA5244 Les ruines de Kel'Theril].
 [G 52.14,30.43 Winterspring]Parler à *Jaron Sculptepierre*. \\ Rendre [QT5244 Les ruines de Kel'Theril]. \\ Accepter [QA5245 Les Esprits troublés de Kel'Theril] et [QA4861 Les Indomptables enragés].

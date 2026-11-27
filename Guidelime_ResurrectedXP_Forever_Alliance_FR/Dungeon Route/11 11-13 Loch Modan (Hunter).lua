@@ -22,7 +22,7 @@ Guidelime.registerGuide([==[
 [OC][G 55.5,47.74 Ironforge][G 33.94,50.95,100 Loch Modan]Si vous êtes à Forgefer, parler à *Gryth Thurden* \\ Prendre le vol vers [F Loch Modan][TAR1573-]
 [G 37.02,47.81,150 Loch Modan]Retrouver *Brock Cherchepierre* à Thelsamar.
 [G 37.02,47.81 Loch Modan]Parler à *Brock Cherchepierre* \\ Rendre [QT6392 Retourner vers Brock]
-[OC]Tuer *Anciens ours noirs*. Les fouiller pour leurs *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leurs *Ichor* \\ En récolter trois de chaque pour [QC418 Les boudins de Thelsamar].
+[OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ En récolter trois de chaque pour [QC418 Les boudins de Thelsamar].
 [A IT2511<1][OC][L 35.83,43.46 Loch Modan]Parler à *Vrok Tromblexplose* \\ Acheter *Espingole de chasseur* si vous avez au moins 13 pièces d'argent et que c'est une amélioration d'arme.[TAR1469-]
 [A IT2511][OC]Équiper *Espingole de chasseur*[UI2511-]
 [OC][G 23.85,17.92,100 Loch Modan]Aller au nord jusqu'au poste d'Algaz
@@ -30,11 +30,11 @@ Guidelime.registerGuide([==[
 [OC]En allant à la mine de Silver Stream, chasser *Anciens ours noirs*, *Sangliers des montagnes* et *Rôdeuses des forêts* pour les ingrédients de saucisse qu'il vous manque. [QC418 Les boudins de Thelsamar]
 [OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine de Silver Stream
 [G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs*. Les fouiller pour *Equipement de mineur* \\ Les *Caisses de la Ligue des mineurs* se trouvent partout dans la mine \\ Vous pourrez faire cette quête à un niveau supérieur si vous préférez l'ignorer pour l'instant \\ [QC307,1 Bas les pattes !]
-[OC]Tuer *Anciens ours noirs*. Les fouiller pour leurs *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leurs *Ichor* \\ En récolter trois de chaque pour [QC418 Les boudins de Thelsamar].
+[OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ En récolter trois de chaque pour [QC418 Les boudins de Thelsamar].
 [G 24.77,18.4 Loch Modan]Parler à *Montagnard Foudrepique* \\ Rendre [QT307 Bas les pattes !]
 [OC]En chassant les rats des tunnels, récolter les ingrédients de saucisse manquants sur les *Anciens ours noirs*, *Sangliers des montagnes* et *Rôdeuses des forêts* proches. [QC418 Les boudins de Thelsamar]
 [G 35.48,16.82,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ *Rats des tunnels* peut apparaître partout à Loch Modan. Vérifier la carte du monde pour leurs emplacements \\ [QC416,1 Chasse au rat]
-[G 26.9,10.7,90 Loch Modan][G 38,34.9,90 Loch Modan][G 31.9,16.4,90 Loch Modan]Tuer *Anciens ours noirs*. Les fouiller pour leurs *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leurs *Ichor* \\ Récupérer 3x *Viande d'ours* \\ Récupérer 3x *Tripes de sanglier* \\ Récupérer 3x *Ichor d'araignée* \\ [QC418 Les boudins de Thelsamar]
+[G 26.9,10.7,90 Loch Modan][G 38,34.9,90 Loch Modan][G 31.9,16.4,90 Loch Modan]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ Récupérer 3x *Viande d'ours* \\ Récupérer 3x *Tripes de sanglier* \\ Récupérer 3x *Ichor d'araignée* \\ [QC418 Les boudins de Thelsamar]
 [OC][G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT416 Chasse au rat]
 [G 34.83,49.28 Loch Modan]Parler à *Vidra Poêlâtre* \\ Rendre [QT418 Les boudins de Thelsamar]
 [O][L 36.77,46.2 Loch Modan]Si vous êtes passé devant lui plus tôt, parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT416 Chasse au rat]

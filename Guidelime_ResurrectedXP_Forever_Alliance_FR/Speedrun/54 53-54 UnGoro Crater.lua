@@ -39,9 +39,9 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Dimeurtrodons* et *Jeunes dimeurtrodons*. Les fouiller pour leurs *Os de dinosaure* et *Écailles de diémétradon membraneuses* \\ [QC3882,1 Faites rouler les os] \\ [QC4503,1 La machine volante de Shizzle]
 [G 44.3,90.4,40 Un'Goro Crater]Tuer *Pterreurdactyles*. Les fouiller pour leurs *Écailles de ptérodactyle membraneuses* \\ Inutile de réunir tous les *Écailles de ptérodactyle membraneuses* maintenant \\ [QC4501,1 Attention aux pterreurdactyles] \\ *La machine volante de Shizzle*
 [OC][G 49.93,81.7,70 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante
-[O]Dans la ruche, tuer *Appât de Reine Gorishi* pour leurs *Glande olfactive gorishi* si vous êtes sur *Fiasco dans la jungle*. Si vous êtes sur *Ecologie étrangère*, utiliser *Unused Scraping Vial* dans la salle circulaire. \\ [QC4496,1 Fiasco dans la jungle][QC3883,1-]
+[O]Dans la ruche, tuer *Appât de Reine Gorishi* pour leur *Glande olfactive gorishi* si vous êtes sur *Fiasco dans la jungle*. Si vous êtes sur *Ecologie étrangère*, utiliser *Unused Scraping Vial* dans la salle circulaire. \\ [QC4496,1 Fiasco dans la jungle][QC3883,1-]
 [G 48.67,85.32 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante \\ Utiliser *Unused Scraping Vial* au centre de la salle circulaire \\ [QC3883,1 Ecologie étrangère]
-[G 48.8,85.3 Un'Goro Crater]Tuer *Appât de Reine Gorishi*. Les fouiller pour leurs *Glande olfactive gorishi* \\ [QC4496,1 Fiasco dans la jungle]
+[G 48.8,85.3 Un'Goro Crater]Tuer *Appât de Reine Gorishi*. Les fouiller pour leur *Glande olfactive gorishi* \\ [QC4496,1 Fiasco dans la jungle]
 [OC]En chemin, chasser *Diemetradons and Elder Diemetradons* pour *Os de dinosaure* afin d'obtenir *Faites rouler les os* ou des écailles pour *La machine volante de Shizzle*. Chasser *Pterreurdactyles frénétiques* pour *Écailles de ptérodactyle membraneuses* du dépliant. Tuer aussi les ptérodactyles frénétiques pour *Attention aux pterreurdactyles*. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle][QC4501,2 Attention aux pterreurdactyles]
 [G 38.46,66.07 Un'Goro Crater]Fouiller *Equipement de recherche* au sol \\ [QC3881,2 Le sauvetage de l'expédition]
 [G 30.93,50.44 Un'Goro Crater]Parler à *Krakle* \\ Accepter [QA974 À la recherche de la source]
@@ -55,7 +55,7 @@ Guidelime.registerGuide([==[
 [OC][G 48.81,45.94,10 Un'Goro Crater]Monter le sentier de lave de la crête de la Colonne de feu pour un raccourci vers le sommet. Suivre la flèche précisément
 [G 49.63,45.69 Un'Goro Crater]Utiliser *Thermomètre de Krakle* au sommet de la crête de la Colonne de feu, au point chaud \\ [QC974,1 À la recherche de la source][UI12472-]
 [G 30.93,50.44 Un'Goro Crater]Parler à *Krakle* \\ Rendre [QT974 À la recherche de la source] \\ Accepter [QA980 Les nouvelles sources]
-[G 49.8,53.4 Un'Goro Crater]Tuer *Elémentaires de brûlure* et *Brasiers vivants*. Les fouiller pour leurs *Ash* \\ [QC4502,1 Activité volcanique]
+[G 49.8,53.4 Un'Goro Crater]Tuer *Elémentaires de brûlure* et *Brasiers vivants*. Les fouiller pour leur *Ash* \\ [QC4502,1 Activité volcanique]
 [G 51.91,49.87 Un'Goro Crater]Parler à *Ringo* \\ Rendre [QT4492 Perdu !] \\ Accepter [QA4491 Un peu d'aide de mes amis] \\ Cela lancera une quête d'escorte \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 43.62,8.5 Un'Goro Crater]Escorter *Ringo* jusqu'au refuge de Marshal \\ Utiliser *Gourde de Spraggle* sur lui quand il s'évanouit et cesse de vous suivre \\ [QC4491,1 Un peu d'aide de mes amis][UI11804-]
 [G 43.62,8.5 Un'Goro Crater]Parler à *Spraggle Frock* \\ Rendre [QT4491 Un peu d'aide de mes amis] \\ Rendre [QT4501 Attention aux pterreurdactyles]

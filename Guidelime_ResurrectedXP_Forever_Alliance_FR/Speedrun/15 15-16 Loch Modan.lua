@@ -52,12 +52,12 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC]Abandonner La mission de Foudrepique. Cela débloque La mission du Montagnard Foudrepique, qui donne 550 xp gratuits au rendu
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat] \\ Accepter [QA1339 La mission du Montagnard Foudrepique]
 [G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le [P Thelsamar] point de vol[TAR1572-]
-[OC]Tuer *Anciens ours noirs*. Les fouiller pour leurs *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leurs *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan
+[OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan
 [OC][G 24.78,70.17,10 Loch Modan]Passer par ce point de passage
 [OC][G 23.73,75.52,15 Loch Modan]Monter le chemin de terre puis sauter dans le bunker
 [G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Rendre [QT267 La menace trogg]
 [G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Rendre [QT224 À la défense des terres du roi]
-[OC]Tuer *Anciens ours noirs*. Les fouiller pour leurs *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leurs *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan
+[OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan
 [OC][G 23.49,18.01,15 Loch Modan]Se rendre au poste d'Algaz
 [OC][G 24.28,17.96,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
 [G 24.76,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Rendre [QT1339 La mission du Montagnard Foudrepique] \\ Accepter [QA307 Bas les pattes !]
@@ -68,12 +68,12 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [A Warrior][A IT4778][OC]Équiper *Masse lourde à pointes* \\ (si c'est une amélioration)[UI4778-]
 [A Warrior][A IT4777][OC]Équiper *Maillet en bois de fer* \\ (si c'est une amélioration)[UI4777-]
 [G 35.48,16.82,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
-[OC]Tuer *Anciens ours noirs*. Les fouiller pour leurs *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leurs *Ichor* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3]
+[OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3]
 [OC][G 23.49,18.01,15 Loch Modan]Passer par ce point de passage
 [OC][G 24.28,17.96,15 Loch Modan]Entrer dans le bunker
 [OC][G 24.13,18.21 Loch Modan]Parler à *Gothor Brumn* \\ [V]Vendre et réparer si nécessaire[TAR1362-]
 [G 24.77,18.4 Loch Modan]Parler à *Montagnard Foudrepique* \\ Rendre [QT307 Bas les pattes !] \\ Accepter [QA1338 La mission de Foudrepique]
-[G 26.9,10.7,90 Loch Modan][G 38,34.9,90 Loch Modan][G 31.9,16.4,90 Loch Modan]Tuer *Anciens ours noirs*. Les fouiller pour leurs *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leurs *Ichor* \\ Récupérer [CI3173,3] \\ Récupérer [CI3172,3] \\ Récupérer [CI3174,3]
+[G 26.9,10.7,90 Loch Modan][G 38,34.9,90 Loch Modan][G 31.9,16.4,90 Loch Modan]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ Récupérer [CI3173,3] \\ Récupérer [CI3172,3] \\ Récupérer [CI3174,3]
 [OC]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT416 Chasse au rat]
 [OC][G 35.27,47.75,10 Loch Modan]Passer par ce point de passage
 [OC][G 35.43,48.24,12 Loch Modan]Entrer à l'auberge Stoutlager
@@ -90,11 +90,11 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC][G 83.28,62.97,25 Loch Modan]Se diriger vers *Daryl le Jeune*
 [G 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Rendre [QT257 La fanfaronnade d'un chasseur]
 [G 81.76,61.66 Loch Modan]Parler à *Marek Cœur-de-fer* \\ Accepter [QA385 Chasse aux crocilisques] \\ Accepter [QA86758 Remuer le couteau dans la plaie]
-[OC]Tuer *Crocilisques du loch*. Les fouiller pour leurs *Viande* et *Peau* \\ [QC385,1 Chasse aux crocilisques] \\ [QC385,2 Chasse aux crocilisques]
+[OC]Tuer *Crocilisques du loch*. Les fouiller pour leur *Viande* et *Peau* \\ [QC385,1 Chasse aux crocilisques] \\ [QC385,2 Chasse aux crocilisques]
 [G 62,44 Loch Modan]Tuer *Daguecroc*, il patrouille peut-être le long de la rive. Le fouiller pour *Couteau de chasse-croc de Marek* \\ [QC86758,1 Remuer le couteau dans la plaie]
 [G 63.56,47.92 Loch Modan]Parler à *Bingles Explonheimer* \\ Rendre [QT2039 Trouvez Bingles]
 [OC][G 54.7,38.3,200 Loch Modan]Se rendre sur l'île au milieu du loch
-[G 54.72,38.15 Loch Modan]Tuer *Crocilisques du loch*. Les fouiller pour leurs *Viande* et *Peau* \\ [QC385,1 Chasse aux crocilisques] \\ [QC385,2 Chasse aux crocilisques]
+[G 54.72,38.15 Loch Modan]Tuer *Crocilisques du loch*. Les fouiller pour leur *Viande* et *Peau* \\ [QC385,1 Chasse aux crocilisques] \\ [QC385,2 Chasse aux crocilisques]
 [G 81.76,61.66 Loch Modan]Parler à *Marek Cœur-de-fer* \\ Rendre [QT385 Chasse aux crocilisques] \\ Rendre [QT86758 Remuer le couteau dans la plaie]
 [OC][L 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Accepter [QA258 Le défi d'un chasseur] \\ (ignorer si vous êtes déjà niveau 16 ou plus)
 [OC][L 69.45,39.18 Loch Modan]Tuer *Anciens sangliers des montagnes* \\ Vous devez terminer cette quête et revenir vers *Daryl le Jeune* en 12 minutes. En cas d'échec, l'abandonner et la reprendre \\ [QC258,1 Le défi d'un chasseur]

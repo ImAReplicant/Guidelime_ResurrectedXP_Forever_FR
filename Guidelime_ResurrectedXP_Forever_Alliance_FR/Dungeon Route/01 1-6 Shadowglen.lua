@@ -31,7 +31,7 @@ Guidelime.registerGuide([==[
 [A Rogue][G 58.69,44.27 Teldrassil]Parler à *Conservateur Ilthalaine* \\ Rendre [QT456 L'Equilibre de la nature] \\ Accepter [QA457 L'Equilibre de la nature]
 [A Priest][G 58.69,44.27 Teldrassil]Parler à *Conservateur Ilthalaine* \\ Rendre [QT456 L'Equilibre de la nature] \\ Accepter [QA457 L'Equilibre de la nature] \\ Accepter [QA3119 Sceau béni]
 [A Druid][OC]Lancer *Colère* jusqu'à épuisement du mana, repasser en *Melee* jusqu'à être à fond, puis recommencer
-[A Druid][G 54.69,43.95 Teldrassil]Tuer *Grell* et *Grellide*. Les fouiller pour leurs *Gangremousse* \\ Fouiller *Totems pins-tordu* dans les camps de grells \\ [QC459,1 La Protectrice sylvestre] \\ [QC97977,1 L'appel de la nature]
+[A Druid][G 54.69,43.95 Teldrassil]Tuer *Grell* et *Grellide*. Les fouiller pour leur *Gangremousse* \\ Fouiller *Totems pins-tordu* dans les camps de grells \\ [QC459,1 La Protectrice sylvestre] \\ [QC97977,1 L'appel de la nature]
 [A NightElf,Druid][G 54.69,43.95 Teldrassil]Fouiller *Gangremousse* sur les *Grell* et *Grellide* ici. \\ [QC459,1 La Protectrice sylvestre]
 [A Druid][OC]Tuer *Sangliers des chardons* en allant vers Iverron. Pas besoin de terminer maintenant \\ [QC457,2 L'Equilibre de la nature]
 [A Druid][G 54.59,32.99 Teldrassil]Parler à *Iverron* \\ Rendre [QT4495 Un bon ami] \\ Accepter [QA3519 Un ami dans le besoin]
@@ -50,7 +50,7 @@ Farmer jusqu'au [XP3]
 [A Hunter][G 57.8,40.97,25 Teldrassil][G 58.66,40.45 Teldrassil]Monter dans l'arbre d'Aldrassil \\ Parler à *Ayanna Vassanfin* \\ Rendre [QT3117 Sceau gravé] \\ Apprendre Piqûre de serpent
 [A Druid][OC]Arrêter complètement de lancer *Colère* ! N'utiliser plus que *Melee* et *Éclat lunaire* désormais ! \\ Essayer de ne lancer Éclat lunaire qu'après une attaque de mêlée pour ne pas réinitialiser votre cycle de frappe !
 [G 57.95,38.2,10 Teldrassil]Fouiller *Lys pétale de lune* au sol \\ [QC3521,2 Antidote d'Iverron]
-[G 56.8,31.7 Teldrassil]Tuer *Araignées Tissebois*. Les fouiller pour leurs *Ichor* et *Venom Sacs* \\ [QC3521,3 Antidote d'Iverron] \\ [QC916,1 Le venin des Tissebois]
+[G 56.8,31.7 Teldrassil]Tuer *Araignées Tissebois*. Les fouiller pour leur *Ichor* et *Venom Sacs* \\ [QC3521,3 Antidote d'Iverron] \\ [QC916,1 Le venin des Tissebois]
 [G 56.8,31.7 Teldrassil]Fouiller *Ichor d'araignée Tissebois* sur les *Araignées Tissebois*. \\ [QC3521,3 Antidote d'Iverron]
 [OC]Tuer *Sangliers des chardons* en allant vers les grells. Pas besoin de terminer maintenant \\ [QC457,2 L'Equilibre de la nature]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 55,43.7 Teldrassil]Tuer *Grell* et *Grellide*. Les fouiller pour leurs *Mushrooms* et *Gangremousse* \\ Fouiller *Totems pins-tordu* dans les camps de grells \\ [QC3521,1 Antidote d'Iverron] \\ [QC459,1 La Protectrice sylvestre] \\ [QC97977,1 L'appel de la nature]

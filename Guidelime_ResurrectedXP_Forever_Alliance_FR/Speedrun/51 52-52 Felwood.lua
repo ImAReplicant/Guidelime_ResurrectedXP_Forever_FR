@@ -74,7 +74,7 @@ Guidelime.registerGuide([==[
 [G 38.98,22.31 Felwood]Tuer *Xavaric*. Le fouiller pour *Flûte de Xavaric* \\ Utiliser *Flûte de Xavaric* pour lancer la quête \\ [QC4906,4 Plus de corruption] \\ Accepter [QA939 Flûte de Xavaric][UI11668-]
 [G 38.98,22.31,70 Felwood]Tuer *Implorateurs de l'enfer Jadefeus*, *Traîtres Jadefeus* et *Entourloupeur Jadefeu*. Les fouiller pour leurs *Liens maudits jadefeus* \\ [QC4906,1 Plus de corruption] \\ [QC4906,2 Plus de corruption] \\ [QC4906,3 Plus de corruption] \\ [QC939,1 Flûte de Xavaric]
 [G 38.98,22.31,70 Felwood]Tuer *Implorateurs de l'enfer Jadefeus*, *Traîtres Jadefeus* et *Entourloupeurs Jadefeus*. [QC4906,1 Plus de corruption] \\ [QC4906,2 Plus de corruption] \\ [QC4906,3 Plus de corruption]
-[A Warlock][OC][L 46.4,24.6 Felwood]Tuer *Arbrefers marteleurs*, *Arbrefers errants* et *Protecteurs flétris*. Les fouiller pour leurs *Bois pourri* \\ [QC8421,1 L'anti-étoffe des héros]
+[A Warlock][OC][L 46.4,24.6 Felwood]Tuer *Arbrefers marteleurs*, *Arbrefers errants* et *Protecteurs flétris*. Les fouiller pour leur *Bois pourri* \\ [QC8421,1 L'anti-étoffe des héros]
 [G 57.3,17.79 Felwood]Tuer *Ecorcheurs Crochebois* et *Déchireurs Crochebois*. Les fouiller pour leurs *Ambres de sang* \\ [QC4101,1 Purifie Gangrebois]
 [G 62.49,24.24 Felwood]Parler à *Mishellena* \\ Prendre le [P Felwood] Point de vol[TAR12578-]
 [G 64.77,8.13 Felwood]Parler à *Nafien* \\ Rendre [QT8462 Parler à Nafien]

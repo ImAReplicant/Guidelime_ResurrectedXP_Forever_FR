@@ -272,17 +272,24 @@ class Translator:
         it = iter(names)
         possessive = re.compile(r"\b(?:leurs?|vos|votre|les|des|ces|ses|son|sa|du|de la|la|le|l')$", re.I)
 
+        seen = {}
+
         def repl(m):
-            value = self.name(next(it))
+            en = next(it)
+            value = self.name(en)
             # "leurs *Les masques en cuir rouge*" -> "leurs *masques en cuir rouge*"
             if possessive.search(fr[:m.start()].rstrip()):
                 value = re.sub(r"^(?:Les|Le|La|L')\s*", "", value)
+            seen[value] = en
             return "*" + value + "*"
 
         out = re.sub(r"\{N\}", repl, fr)
-        # accord du possessif : « son *Tête* » -> « sa *Tête* » (les noms FR sont un ensemble clos,
-        # la liste ci-dessous suffit ; tout le reste reste au masculin comme avant)
-        return re.sub(r"\bson \*([^*]+)\*", _possessive, out)
+
+        # le nom FR est connu ici, son original EN sert d'arbitre quand le nom n'est pas traduit
+        def fix(m):
+            return _possessive(m.group(1), m.group(2), seen.get(m.group(2)))
+
+        return POSSESSIVE.sub(fix, out)
 
     def text(self, s):
         parts = []
@@ -337,12 +344,49 @@ def toc_field(name):
 
 
 FEMININE = {"tête", "patte", "serre", "griffe", "amulette", "clé", "peau", "main", "dent", "épaule"}
+POSSESSIVE = re.compile(r"\b(son|sa|ses|leurs?|votre|vos|notre|nos) \*([^*]+)\*")
+# possessif au pluriel : le nom commande le nombre, le possessif suit
+PLURIEL = {"son": "ses", "sa": "ses", "ses": "ses", "leur": "leurs", "leurs": "leurs",
+           "votre": "vos", "vos": "vos", "notre": "nos", "nos": "nos"}
+# retour au singulier ; None = le genre du nom decide (ses -> son/sa)
+SINGULIER = {"ses": None, "leurs": "leur", "vos": "votre", "nos": "notre"}
+# mots FR identiques au singulier et au pluriel : le nombre est ambigu, l'anglais d'origine tranche
+INVARIABLES = {"avis", "bois", "bras", "brebis", "choix", "colis", "corps", "cours", "croix", "fils",
+               "gaz", "héros", "mois", "nez", "noix", "os", "paix", "palais", "pays", "permis",
+               "poids", "pouls", "prix", "repas", "riz", "secours", "souris", "tapis", "tas",
+               "temps", "toux", "voix"}
+IRREGULAR = {"teeth", "feet", "geese", "mice", "men", "women", "children", "lice", "oxen"}
 
 
-def _possessive(m):
-    """« son *Tête* » -> « sa *Tête* » : le possessif s'accorde avec le nom mis en avant."""
-    head = m.group(1).split(" ")[0].strip("*«»\"'").lower()
-    return "sa *%s*" % m.group(1) if head in FEMININE else m.group(0)
+def en_plural(en):
+    """Nombre d'un nom anglais : le dernier mot le porte (« Rotting Wood » singulier,
+    « Dinosaur Bones » pluriel), avec les pluriels irreguliers courants des guides."""
+    last = en.split()[-1].strip("*«»\"'").lower()
+    return last in IRREGULAR or (last.endswith("s") and not last.endswith(("ss", "us", "ous")))
+
+
+def _plural(name, head, en):
+    """Nombre du nom mis en avant : l'anglais tranche quand le FR est ambigu (invariable) ou
+    non traduit ; sinon la terminaison FR fait foi (ensemble clos, comme FEMININE)."""
+    if en is None:
+        return head.endswith(("s", "x")) and head not in INVARIABLES
+    if en == name or head in INVARIABLES:
+        return en_plural(en)
+    return head.endswith(("s", "x"))
+
+
+def _possessive(poss, name, en):
+    """« son *Tête* » -> « sa *Tête* » (genre) ; « son *Documents scellés* » -> « ses … »,
+    « leurs *Viande d'ours* » -> « leur … », « vos *Elixir* » -> « votre … » (nombre, sans
+    pluraliser le nom lui-meme)."""
+    head = name.split()[0].strip("*«»\"'").lower()
+    if _plural(name, head, en):
+        return PLURIEL[poss] + " *%s*" % name
+    if poss in SINGULIER:
+        return (SINGULIER[poss] or ("sa" if head in FEMININE else "son")) + " *%s*" % name
+    if poss in ("son", "sa"):
+        return ("sa" if head in FEMININE else "son") + " *%s*" % name
+    return poss + " *%s*" % name
 
 
 def strip_wow_codes(text):
@@ -378,15 +422,34 @@ def selftest():
     assert strip_wow_codes("|cffff0000rouge|r") == "rouge"
     assert "|" not in strip_wow_codes("|Hitem:1|h[x]|h")
     assert strip_wow_codes("Tuer les ours") == "Tuer les ours"
-    # accord du possessif : « son *Tête* » -> « sa *Tête* », le masculin reste inchange
-    class _M:
-        def __init__(self, word):
-            self.word = word
-
-        def group(self, i):
-            return self.word if i == 1 else "son *%s*" % self.word
-    assert _possessive(_M("Tête")) == "sa *Tête*"
-    assert _possessive(_M("Collier")) == "son *Collier*"
+    # accord du possessif : genre (« son *Tête* » -> « sa *Tête* ») et nombre, y compris quand le
+    # nom n'est pas traduit (« Teeth », « Snuffbox ») ou quand le FR et l'EN divergent de nombre
+    # (« Sealed Folder » -> « Documents scellés »)
+    assert POSSESSIVE.findall("pour leurs *Teeth*") == [("leurs", "Teeth")]
+    assert _possessive("son", "Tête", "Head") == "sa *Tête*"
+    assert _possessive("son", "Collier", "Collar") == "son *Collier*"
+    assert _possessive("son", "Documents scellés", "Sealed Folder") == "ses *Documents scellés*"
+    assert _possessive("leurs", "Viande d'ours", "Bear Meat") == "leur *Viande d'ours*"
+    assert _possessive("leurs", "Crocs", "Fangs") == "leurs *Crocs*"
+    assert _possessive("son", "Snuffbox", "Snuffbox") == "son *Snuffbox*"
+    assert _possessive("leurs", "Teeth", "Teeth") == "leurs *Teeth*"
+    assert _possessive("leurs", "Skitterer Fangs", "Skitterer Fangs") == "leurs *Skitterer Fangs*"
+    assert _possessive("son", "Bras", "Arm") == "son *Bras*"
+    # nom FR invariable : le nombre est ambigu, c'est l'anglais qui tranche
+    assert not _plural("Bois pourri", "bois", "Rotting Wood")
+    assert _plural("Os de dinosaure", "os", "Dinosaur Bones")
+    assert not _plural("Bras", "bras", "Arm")
+    assert _plural("Crocs", "crocs", "Fangs")
+    assert _plural("Teeth", "teeth", "Teeth")
+    assert _possessive("leurs", "Bois pourri", "Rotting Wood") == "leur *Bois pourri*"
+    # votre / vos : meme regle de nombre
+    assert _possessive("vos", "Viande de loup filandreuse", "Stringy Wolf Meat") == "votre *Viande de loup filandreuse*"
+    assert _possessive("votre", "Flèches rasoir", "Razor Arrows") == "vos *Flèches rasoir*"
+    assert _possessive("vos", "Crocs", "Fangs") == "vos *Crocs*"
+    assert _possessive("nos", "Bras", "Arm") == "notre *Bras*"
+    # origine inconnue (pas un {N}) : on ne devine pas l'anglais, le FR seul decide
+    assert _possessive("son", "Bras", None) == "son *Bras*"
+    assert _possessive("ses", "Collier", None) == "son *Collier*"
     print("selftest : OK")
 
 

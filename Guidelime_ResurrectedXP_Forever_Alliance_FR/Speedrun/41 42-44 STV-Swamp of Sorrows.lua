@@ -100,11 +100,11 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [G 25.99,62.45 Stranglethorn Vale]Tuer *Explorateurs nagas* sur l'île. Les fouiller pour leurs *Roseaux akiris* \\ [QC617,1 De derrière les fagots]
 [G 32.9,74.1,100 Stranglethorn Vale]Se rendre sur la plage à l'est de la baie du Butin
 [O]Ouvrir *Bouteilles à moitiés ensevelies* le long de la côte. Les fouiller pour *Une note soigneusement pliée* \\ Ne pas lancer encore la quête associée \\ Récupérer [CI4098,1]
-[OC]Tuer *Bloodsail*. Les fouiller pour leurs *Tabac à priser* et *Oeil de Dizzy* \\ [QC587,1 Faire un tabac] \\ [QC576,1 Gardez un œil dehors]
+[OC]Tuer *Bloodsail*. Les fouiller pour leur *Tabac à priser* et *Oeil de Dizzy* \\ [QC587,1 Faire un tabac] \\ [QC576,1 Gardez un œil dehors]
 [G 26.99,83.2,70 Stranglethorn Vale]Tuer *Bretteurs de la Voiles sanglantes* \\ Fouiller *Cartes de la Voile sanglante* et *Ordres de la Voile sanglante*. Ils apparaissent aléatoirement dans un des camps ou dans la petite barque \\ [QC604,1 Les boucaniers de la Voile sanglante] \\ [QC604,2 Les boucaniers de la Voile sanglante] \\ [QC604,3 Les boucaniers de la Voile sanglante]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 30.7,88.6 Stranglethorn Vale][L 29.27,88.32 Stranglethorn Vale][L 30.58,90.63 Stranglethorn Vale][L 32.89,88.23 Stranglethorn Vale]Chercher *Devinette de Cortello* sur les navires de la Voile sanglante. Il peut apparaître sur n'importe lequel des 3 navires \\ Utiliser *Devinette de Cortello* pour lancer la quête \\ Accepter [QA624 Devinette de Cortello][UI4056-]
 [A Hunter][G 30.7,88.6 Stranglethorn Vale][L 29.27,88.32 Stranglethorn Vale][L 30.58,90.63 Stranglethorn Vale][L 32.89,88.23 Stranglethorn Vale]Chercher *Devinette de Cortello* sur les navires de la Voile sanglante. Il peut apparaître sur n'importe lequel des 3 navires \\ Utiliser *Devinette de Cortello* pour lancer la quête \\ Lancer *Œil d'aigle* pour déterminer à quel emplacement il se trouve \\ Accepter [QA624 Devinette de Cortello][UI4056-]
-[G 26.99,83.2,70 Stranglethorn Vale]Tuer *Bloodsail*. Les fouiller pour leurs *Tabac à priser* et *Oeil de Dizzy* \\ [QC587,1 Faire un tabac] \\ [QC576,1 Gardez un œil dehors]
+[G 26.99,83.2,70 Stranglethorn Vale]Tuer *Bloodsail*. Les fouiller pour leur *Tabac à priser* et *Oeil de Dizzy* \\ [QC587,1 Faire un tabac] \\ [QC576,1 Gardez un œil dehors]
 [G 26.99,83.2,70 Stranglethorn Vale]Fouiller *Tabac à priser* sur la Voile sanglante. [QC587,1 Faire un tabac]
 [OC][G 39.99,58.24 Stranglethorn Vale]Se rendre aux ruines d'Aboraz
 [OC][L 39.99,58.24 Stranglethorn Vale][L 34.92,51.84 Stranglethorn Vale]Tuer *Zanzils*. Les fouiller pour leurs *Mixtures* \\ [QC621,1 Le secret de Zanzil]

@@ -50,7 +50,7 @@ Guidelime.registerGuide([==[
 [G 38.01,3.42 Stranglethorn Vale]Parler à *Soldat Thorsen* \\ Rendre [QT198 Les marchandises du soldat Thorsen]
 [OC][L 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Rendre [QT215 Les secrets de la jungle]
 [G 35.66,10.81 Stranglethorn Vale][G 35.62,10.62 Stranglethorn Vale][G 35.56,10.55 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.*, *Ajeck Rouack* et *Sire S. J. Erlgadin* \\ Accepter [QA194 Contrôler la population des raptors] \\ Rendre [QT186 Maîtrise de la chasse au tigre] \\ Accepter [QA187 Maîtrise de la chasse au tigre] \\ Rendre [QT190 Maîtrise de la chasse à la panthère] \\ Accepter [QA191 Maîtrise de la chasse à la panthère]
-[G 36.8,10.6,60 Stranglethorn Vale]Tuer *Crocilisques des rivières*. Les fouiller pour leurs *Peau* \\ [QC575,1 L'offre et la demande]
+[G 36.8,10.6,60 Stranglethorn Vale]Tuer *Crocilisques des rivières*. Les fouiller pour leur *Peau* \\ [QC575,1 L'offre et la demande]
 [G 31.48,12.89 Stranglethorn Vale]Cliquer sur *Fournitures soigneusement récupérées* au sol \\ Accepter [QA97328 Tout ce qui vaut cher]
 [OC]Tuer *Panthères* \\ [QC191,1 Maîtrise de la chasse à la panthère]
 [G 31.91,19.93,60 Stranglethorn Vale]Tuer *Anciens tigres de Strangleronce* \\ [QC187,1 Maîtrise de la chasse au tigre]

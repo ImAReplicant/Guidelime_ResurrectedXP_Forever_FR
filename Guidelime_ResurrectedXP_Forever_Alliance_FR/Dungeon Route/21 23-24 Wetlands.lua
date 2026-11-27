@@ -32,8 +32,8 @@ Guidelime.registerGuide([==[
 [A IT4371<1][C][G 10.4,56,25 Wetlands][G 10.1,56.9,25 Wetlands][G 10.6,57.2,25 Wetlands][G 10.76,56.74 Wetlands]Acheter *Tube en bronze* chez *Neal Allen* pour *Les yeux dans les étoiles*. \\ Cocher cette étape si le vendeur n'a plus de stock. \\ Récupérer [CI4371,1][TAR1448-]
 [A IT4371][O][OR][V]Terminer l'échange avec *Neal Allen* une fois que vous avez le tube pour *Viktori Prism'Antras*.[QC174-][CI4371,1][TAR1448-]
 [A Hunter][G 11.46,52.16 Wetlands]Parler à *Tarrel Tisseroche* \\ Accepter [QA305 À la recherche de l'équipe de fouilles]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leurs *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]
-[A Hunter][OC]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leurs *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leur *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]
+[A Hunter][OC]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leur *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]
 [G 16.26,39.41 Wetlands]Tuer *Murlocs Branchies-bleue* \\ Tuer *Enfourneur*. Le fouiller pour sa *Tête* \\ *Enfourneur* patrouille un peu dans les marais \\ [QC279,1 Griffes des profondeurs] \\ [QC279,2 Griffes des profondeurs]
 [A IT4371<1][C][G 26.4,25.76 Wetlands]Acheter *Tube en bronze* chez *Fradd Vifembraye* pour *Les yeux dans les étoiles*. \\ Cocher cette étape si le vendeur n'a plus de stock. \\ Récupérer [CI4371,1][TAR2682-]
 [A IT4371][O][OR][V]Terminer l'échange avec *Fradd Vifembraye* une fois que vous avez le tube pour *Viktori Prism'Antras*.[QC174-][CI4371,1][TAR2682-]
@@ -63,7 +63,7 @@ Guidelime.registerGuide([==[
 [G 48.69,62.35,40 Wetlands]Tuer *Traqueuses sanguines* et *Traqueuses des grottes*. Les fouiller pour *Glande de traqueur intacte* \\ [QC98282,1 Dangers alchimiques]
 [G 62.34,69.34,60 Wetlands]Tuer *Gnolls Poils-moussu* et *Bâtards Poils-moussu* \\ C'est un excellent endroit pour farmer *Etoffe de laine* et monter votre *Secourisme* ou un autre métier qui en a besoin \\ [QC276,1 Piétinements de pattes] \\ [QC276,2 Piétinements de pattes]
 [G 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT276 Piétinements de pattes] \\ Accepter [QA277 Feu interdit]
-[G 64,72.2 Wetlands]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leurs *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]
+[G 64,72.2 Wetlands]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leur *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]
 [A Shaman][OC][G 53.48,70.35,15 Wetlands][G 48.95,70.41,20 Wetlands][G 48.27,67.47,20 Wetlands][G 50.41,70.48,20 Wetlands][G 50.17,78.78,20 Wetlands][G 50.78,82.63,20 Wetlands][G 55.33,83.58,20 Wetlands][G 25.27,1.27,20 Loch Modan][G 25.6,10.85,30 Loch Modan]Suivre les points de passage lime dans l'ordre
 [A Shaman][OC][G 41.77,19.03,40 Loch Modan]Se rendre à *Norric Lochthane*, à Loch Modan, par le sentier de Dun Algaz
 [A Shaman][G 41.77,19.03 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT94494 L'appel de l'eau] \\ Accepter [QA94495 L'appel de l'eau]
