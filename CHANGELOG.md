@@ -7,6 +7,15 @@ où la version amont est celle de l'addon anglais (`## Version` de son `.toc`).
 La section d'une version est lue par les joueurs : les détails d'outillage (`glossaire/`, `tools/`, `CI`,
 `RAPPORT-`) vont dans le corps du commit, pas ici.
 
+## [1.8.0-fr.7] — 2026-11-28
+
+### Corrigé
+- Les sorts portent leur nom français, ceux des monstres comme ceux du prêtre : les *Disciples du
+  Crépuscule* lancent *Rénovation* et *Soins* (le guide écrivait « Renouvellement » et « Soigner »),
+  et les *Nervis du crépuscule* *Désarmement* au lieu de « vous Désarmement ».
+- L'événement de *Fondeboue*, à Darkshore, porte son nom français : le guide écrivait « lancer
+  l'encounter ».
+
 ## [1.8.0-fr.6] — 2026-11-28
 
 ### Corrigé
