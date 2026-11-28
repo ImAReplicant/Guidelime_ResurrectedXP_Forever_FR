@@ -7,6 +7,14 @@ où la version amont est celle de l'addon anglais (`## Version` de son `.toc`).
 La section d'une version est lue par les joueurs : les détails d'outillage (`glossaire/`, `tools/`, `CI`,
 `RAPPORT-`) vont dans le corps du commit, pas ici.
 
+## [1.8.0-fr.6] — 2026-11-28
+
+### Corrigé
+- Les murlocs de Darkshore retrouvent leur nom de famille : *Oracles Grisebrumes*, comme les
+  *Chasses-marée Grisebrumes* juste à côté (le guide écrivait « Oracles de Brume-grise »).
+- Les objets au sol de la barricade rochenoire s'écrivent enfin en français : *Sacs de grain* et
+  *Cuissots de viande* (au lieu de « Grain Sacks » et « Meats Haunchs »).
+
 ## [1.8.0-fr.5] — 2026-11-28
 
 ### Corrigé

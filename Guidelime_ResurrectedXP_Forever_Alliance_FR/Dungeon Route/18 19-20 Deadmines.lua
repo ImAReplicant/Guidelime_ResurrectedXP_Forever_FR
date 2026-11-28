@@ -92,7 +92,7 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* et *Une lettre qui n'a pas é
 [G 10.71,63.24,50 Redridge Mountains]Tuer *Bâtards des Carmines* et *Braconniers des Carmines* ici. \\ [QC246,1 L'appréciation du danger] \\ [QC246,2 L'appréciation du danger]
 [OC][L 72.79,86.31 Redridge Mountains]Tuer *Incinérateur Gar'im* dans la grotte. Le fouiller pour *Bâton brisé de l'incinérateur Gar'im* \\ [QC95999,1 AVIS DE RECHERCHE : incinérateur Gar'im] \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)
 [G 68.91,79,60 Redridge Mountains]Tuer *Grunts Rochenoires* et *Estafettes Rochenoires*. Les fouiller pour leurs *Axes* \\ Attention : *Estafettes Rochenoires* vous lanceront *Filet* \\ [QC20,1 La menace des Rochenoires]
-[G 68.91,79,60 Redridge Mountains]Fouiller *Grain Sacks* et *Meats Haunchs* au sol pour *Fournitures volées* \\ Fouiller *Râteliers d'armes* et *Armes volées* au sol \\ [QC98387,1 Barricade rochenoire] \\ [QC98387,2 Barricade rochenoire]
+[G 68.91,79,60 Redridge Mountains]Fouiller *Sacs de grain* et *Cuissots de viande* au sol pour *Fournitures volées* \\ Fouiller *Râteliers d'armes* et *Armes volées* au sol \\ [QC98387,1 Barricade rochenoire] \\ [QC98387,2 Barricade rochenoire]
 [G 25.64,59.99 Redridge Mountains]Parler à *Adjoint Feldon* \\ Rendre [QT246 L'appréciation du danger] \\ Rendre [QT98407 Démonstration de force]
 [G 28.41,48.97 Redridge Mountains]Parler à *Maréchal Marris* \\ Rendre [QT20 La menace des Rochenoires] \\ Rendre [QT98387 Barricade rochenoire]
 [OC][L 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT95999 AVIS DE RECHERCHE : incinérateur Gar'im]

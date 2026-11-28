@@ -9,7 +9,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | Element | Distincts | Traduits | Reste | Occurrences restantes |
 |---|---|---|---|---|
 | Clauses | 4123 | 4102 | 21 | 42 / 37983 (0.1%) |
-| Noms | 3851 | 3650 | 201 | 637 / 24045 (2.6%) |
+| Noms | 3851 | 3651 | 200 | 632 / 24045 (2.6%) |
 | Titres de quetes | 1373 | 1373 | 0 | 0 / 13633 (0.0%) |
 | Titres de quetes cites dans la prose | 221 | 221 | 0 | 0 / 762 (0.0%) |
 | Descriptions de guides | 4 | 4 | 0 | 0 / 121 (0.0%) |
@@ -41,7 +41,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Go down the spiral stairs beneath the Thandol Span and click {N}. Ensure you are on full HP and avoid or crowd-control the two elite {N} (skip this step if you do not want to continue the Thandol Span chain)` (1)
 - `If you took {N}, return to {N} within 12 minutes. If the timer expired, abandon the failed quest and continue to Thelsamar.` (1)
 
-## Noms restes en anglais (201)
+## Noms restes en anglais (200)
 
 - `Read Ley Line` (26)
 - `Rudra` (10)
@@ -69,7 +69,6 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Wings` (6)
 - `Wrathtail Nagas` (6)
 - `Alliance Soldiers` (5)
-- `Grain Sacks` (5)
 - `Grimoire of Sacrifice (Rank 1)` (5)
 - `Lost One Fishermen` (5)
 - `Scalps` (5)
