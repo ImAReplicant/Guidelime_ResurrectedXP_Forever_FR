@@ -119,7 +119,7 @@ def zip_version(path):
         text = zf.read(EN_ADDON + "/" + EN_ADDON + ".toc").decode("utf-8", "replace")
     version = toc_version(text)
     if not version:
-        raise SystemExit("## Version introuvable dans %s/%s.toc" % (EN_ADDON, EN_ADDON))
+        raise SystemExit("## Version introuvable dans le .toc de %s" % path)
     return version
 
 
@@ -174,18 +174,39 @@ def download(f, key=None):
         raise SystemExit("CDN injoignable (%s) : %s (repli edge)" % (exc, edge))
 
 
-def install_zip(path):
-    """Remplace upstream/<addon>/ par le contenu du zip (le seul dossier qui bouge)."""
+def install_zip(path, target=None):
+    """Remplace upstream/<addon>/ par le contenu du zip ; renvoie la version installee."""
     if not os.path.exists(path):
         raise SystemExit("archive introuvable : %s" % path)
-    with open_addon_zip(path) as zf:
-        tmp = tempfile.mkdtemp(prefix="upstream-")
-        zf.extractall(tmp)
-    src = os.path.join(tmp, EN_ADDON)
-    shutil.rmtree(UPSTREAM, ignore_errors=True)
-    shutil.move(src, UPSTREAM)
-    shutil.rmtree(tmp, ignore_errors=True)
-    print("upstream mis a jour : version %s" % local_version())
+    # version lue avant tout : une archive sans ## Version: ne doit pas remplacer l'arbre
+    zip_version(path)
+    target = target or UPSTREAM
+    # temporaire sur le meme systeme de fichiers que la cible : le remplacement se fait par
+    # renommage, qui echoue d'un disque a l'autre
+    parent = os.path.dirname(target)
+    old = target + ".old"
+    try:
+        os.makedirs(parent, exist_ok=True)
+        tmp = tempfile.mkdtemp(prefix="upstream-", dir=parent)
+    except OSError as exc:
+        raise SystemExit("remplacement impossible : %s" % exc)
+    try:
+        with open_addon_zip(path) as zf:
+            zf.extractall(tmp)
+        shutil.rmtree(old, ignore_errors=True)
+        existed = os.path.isdir(target)
+        try:
+            if existed:
+                os.rename(target, old)
+            os.rename(os.path.join(tmp, EN_ADDON), target)
+        except OSError as exc:
+            if existed and os.path.isdir(old) and not os.path.isdir(target):
+                os.rename(old, target)
+            raise SystemExit("remplacement impossible : %s" % exc)
+        shutil.rmtree(old, ignore_errors=True)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    return local_version(os.path.join(target, EN_ADDON + ".toc"))
 
 
 def selftest():
@@ -251,6 +272,51 @@ def selftest():
         assert parse_version(local_version(tmp.name)) > parse_version("1.7.6")
     finally:
         os.unlink(tmp.name)
+
+    # install_zip : archive invalide = cible intacte, archive valide = remplacement par renommage
+    base = tempfile.mkdtemp(prefix="inst-")
+    try:
+        cible = os.path.join(base, EN_ADDON)
+        os.makedirs(cible)
+        with open(os.path.join(cible, "garde.txt"), "w") as fh:
+            fh.write("intact")
+
+        mauvais = os.path.join(base, "mauvais.zip")
+        with zipfile.ZipFile(mauvais, "w") as zf:
+            zf.writestr(EN_ADDON + "/autre.lua", "-- x")
+        try:
+            install_zip(mauvais, cible)
+        except SystemExit:
+            pass
+        else:
+            raise AssertionError("zip sans .toc : SystemExit attendu")
+        assert os.path.exists(os.path.join(cible, "garde.txt")), "cible alteree par une archive invalide"
+
+        sans_version = os.path.join(base, "sans_version.zip")
+        with zipfile.ZipFile(sans_version, "w") as zf:
+            zf.writestr(EN_ADDON + "/" + EN_ADDON + ".toc", "## Interface: 16001\n")
+        try:
+            install_zip(sans_version, cible)
+        except SystemExit:
+            pass
+        else:
+            raise AssertionError("toc sans ## Version: SystemExit attendu")
+        assert os.path.exists(os.path.join(cible, "garde.txt")), "cible alteree par une archive sans version"
+
+        bon = os.path.join(base, "bon.zip")
+        with zipfile.ZipFile(bon, "w") as zf:
+            zf.writestr(EN_ADDON + "/" + EN_ADDON + ".toc", "## Interface: 16001\n## Version: 1.9.0\n")
+        assert install_zip(bon, cible) == "1.9.0", "version installee inattendue"
+        assert local_version(os.path.join(cible, EN_ADDON + ".toc")) == "1.9.0", "toc installe illisible"
+        assert not os.path.exists(cible + ".old"), "sauvegarde .old laissee derriere"
+        assert not os.path.exists(os.path.join(cible, "garde.txt")), "ancien contenu non remplace"
+
+        # premier install : cible inexistante, donc aucun arbre a renommer en .old
+        cible2 = os.path.join(base, "neuve")
+        assert install_zip(bon, cible2) == "1.9.0", "premier install rate"
+        assert os.path.isfile(os.path.join(cible2, EN_ADDON + ".toc")), "toc absent apres premier install"
+    finally:
+        shutil.rmtree(base, ignore_errors=True)
     print("selftest : OK")
 
 
@@ -260,7 +326,7 @@ def main():
         selftest()
         return 0
     if "--from-zip" in args:
-        install_zip(args[args.index("--from-zip") + 1])
+        print("upstream mis a jour : version %s" % install_zip(args[args.index("--from-zip") + 1]))
         return 0
     key = os.environ.get("CF_API_KEY")
     latest = latest_release(fetch_json(CFWIDGET % SLUG))
@@ -276,7 +342,7 @@ def main():
         if tmpdir is None:
             tmpdir = tempfile.mkdtemp(prefix="cf-")
             save(latest, download(latest, key), tmpdir)
-        install_zip(os.path.join(tmpdir, latest["name"]))
+        print("upstream mis a jour : version %s" % install_zip(os.path.join(tmpdir, latest["name"])))
         return 0
     finally:
         if tmpdir:
