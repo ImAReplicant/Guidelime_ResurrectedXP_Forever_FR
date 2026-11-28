@@ -299,7 +299,7 @@
 "Be careful as nearby {N} may aggro once you click {N}": "Attention : les {N} proches peuvent aggro dès que vous cliquez sur {N}",
 "Be careful as the {N} can cast {N}, a melee instant attack which stuns you for 2 seconds": "Attention : les {N} peuvent lancer {N}, une attaque de mêlée instantanée qui vous étourdit 2 secondes",
 "Be careful as the {N} will reset when you defeat Dashel but then become hostile again after returning to their original locations": "Attention : les {N} se réinitialisent quand vous vainquez Dashel, mais redeviennent hostiles après être revenus à leur emplacement d'origine",
-"Be careful as the{N} can {N} you for 10 seconds and have an {N} which they can cast when you're below 20% health": "Attention : les {N} peuvent vous {N} pendant 10 secondes et disposent d'un {N} qu'ils lancent sous 20% de vie",
+"Be careful as the{N} can {N} you for 10 seconds and have an {N} which they can cast when you're below 20% health": "Attention : les {N} peuvent lancer {N} sur vous pendant 10 secondes et disposent d'un {N} qu'ils lancent sous 20% de vie",
 "Be careful he can cast {N} making him {N} for 6 seconds": "Attention : il peut lancer {N}, le rendant {N} pendant 6 secondes",
 "Be careful if you go straight through the field; you can easily die.": "Attention si vous traversez le champ tout droit : vous pouvez mourir facilement.",
 "Be careful near the waypoint; two Gryphons patrol the area.": "Attention près du point de passage : deux gryphons patrouillent la zone.",
