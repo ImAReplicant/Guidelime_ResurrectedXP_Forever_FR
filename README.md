@@ -16,8 +16,10 @@ Aucun renommage n'est nécessaire — WoW charge `<dossier>/<dossier>.toc`, et c
 nom. Un « Download ZIP » de GitHub donne un dossier `<dépôt>-main` qui **contient** l'addon : ouvrez-le et
 copiez le dossier `Guidelime_ResurrectedXP_Forever_Alliance_FR/`, pas `<dépôt>-main` lui-même.
 
-Dépendances : **Guidelime** et **Questie**. L'addon français peut être installé seul ; il peut aussi
-cohabiter avec l'addon anglais (groupes de guides distincts, suffixés « FR »).
+Dépendances : **Guidelime**, **Questie** et **QuestieDB** (compagnon obligatoire de Questie depuis sa
+version 12 : l'application CurseForge l'installe avec Questie ; en installation manuelle, copier aussi le
+dossier `QuestieDB`, sinon l'addon ne se charge pas). L'addon français peut être installé seul ; il peut
+aussi cohabiter avec l'addon anglais (groupes de guides distincts, suffixés « FR »).
 
 ## Contenu
 

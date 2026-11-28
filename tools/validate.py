@@ -20,12 +20,12 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from addon import OUT, TOC  # noqa: E402
+from addon import OUT, TOC, DIRS  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "upstream", "Guidelime_ResurrectedXP_Forever_Alliance")
-DIRS = ["Speedrun", "Dungeon Route", "Riverglades"]
-EN_DIRS = ["Speedrun", "Dungeon Route", "Dungeon Quests", "Mage AoE", "Riverglades"]
+# dossiers de l'amont : ceux qu'on construit + ceux qui restent en anglais
+EN_DIRS = DIRS + ["Dungeon Quests", "Mage AoE"]
 SEP = "\\" * 2
 TAG = re.compile(r"\[([^\]]*)\]")
 SEGMENT = re.compile(r"(\. |; |! |\? |: | et | puis )")
@@ -88,6 +88,11 @@ def check_file(src_path, out_path):
         if na != nb:
             errors.append("%s:%d : balises differentes\n  EN %s\n  FR %s" % (rel, i, na, nb))
             continue
+        # une description [D …] identique a l'anglaise n'a pas ete traduite
+        for t in tb:
+            if t.startswith("D ") and t in ta:
+                errors.append("%s:%d : description de guide non traduite" % (rel, i))
+                break
         for t in tb:
             m = GUIDE_TAG.match(t)
             if m and m.group(1) == "N":

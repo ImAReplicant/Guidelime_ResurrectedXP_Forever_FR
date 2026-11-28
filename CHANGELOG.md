@@ -7,6 +7,17 @@ où la version amont est celle de l'addon anglais (`## Version` de son `.toc`).
 La section d'une version est lue par les joueurs : les détails d'outillage (`glossaire/`, `tools/`, `CI`,
 `RAPPORT-`) vont dans le corps du commit, pas ici.
 
+## [1.8.0-fr.3] — 2026-11-27
+
+Dépendances déclarées comme dans la version anglaise.
+
+### Modifié
+- Les guides déclarent désormais **Guidelime**, **Questie** et **QuestieDB** (au lieu de Guidelime et
+  Questie). QuestieDB est le compagnon obligatoire de Questie depuis sa version 12 : l'application
+  CurseForge l'installe avec Questie. **En installation manuelle, vérifier que le dossier `QuestieDB` est
+  présent** — sans lui, l'addon ne se charge pas et les guides n'apparaissent plus dans `/lime`.
+- Aucun changement de contenu : les guides sont identiques à la 1.8.0-fr.2.
+
 ## [1.8.0-fr.2] — 2026-11-26
 
 Registre homogène dans tous les guides : plus de mélange entre « Tuer X » et « Fouillez-le ».

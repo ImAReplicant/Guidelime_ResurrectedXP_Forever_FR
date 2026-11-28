@@ -13,10 +13,9 @@ import sys
 import zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from addon import ADDON as FR, OUT as SRC_DIR, TOC  # noqa: E402
+from addon import ADDON as FR, OUT as SRC_DIR, TOC, DIRS  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DIRS = ["Speedrun", "Dungeon Route", "Riverglades"]
 
 
 def main():

@@ -11,21 +11,20 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from addon import ADDON, OUT, TOC  # noqa: E402
+from addon import ADDON, OUT, TOC, DIRS  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GL = os.path.join(ROOT, "glossaire")
 DUMP = "30-client.json"
 WOWHEAD = "29-wowhead.json"
 EN = os.path.join(ROOT, "upstream", "Guidelime_ResurrectedXP_Forever_Alliance")
-DIRS = ["Speedrun", "Dungeon Route", "Riverglades"]
 SEP = "\\" * 2
 TAG = re.compile(r"\[([^\]]*)\]")
 NAME = re.compile(r"\*([^*]+)\*")
 QUEST_TAG = re.compile(r"^(Q[AATCS])([0-9/?]+)((?:,[0-9]*)?)(\s*)(.*)$")
 XP_TAG = re.compile(r"^(XP)\s*(\d+)([+\-.]?)(\d*)\s*(.*)$")
 GUIDE_TAG = re.compile(r"^(NX|LI|N)(\s*)(.*)$")
-FR_SUFFIX = "-fr.2"  # suffixe de la version FR, a bumper avec le guide
+FR_SUFFIX = "-fr.3"  # suffixe de la version FR, a bumper avec le guide
 # projets : CurseForge https://www.curseforge.com/wow/addons/guidelime-resurrectedxp-forever-alliance-fr
 #            Wago      https://addons.wago.io/addons/guidelime-resurrectedxp-forever-alliance-fr
 WEBSITE = "https://github.com/ImAReplicant/Guidelime_ResurrectedXP_Forever_FR"
@@ -164,8 +163,10 @@ class Translator:
         self.quetes = trad["quetes"]
         self.guides = trad["guides"]
         self.details = trad.get("details", {})
+        self.details_occ = 0  # occurrences de [D …] rencontrees, traduites ou non
+        self.details_seen = set()  # descriptions distinctes effectivement utilisees
         self.cles = cles
-        self.missing = {"clauses": {}, "noms": {}, "quetes": {}, "guides": {}}
+        self.missing = {"clauses": {}, "noms": {}, "quetes": {}, "guides": {}, "details": {}}
         self.prose_quetes = {}  # titres de quetes cites dans la prose (Abandonner …)
         # titres de quetes laisses en anglais dans une clause traduite (glossaire manuel) :
         # bases Guidelime + dictionnaires importes du client (meme ordre que resolve_quest)
@@ -308,7 +309,14 @@ class Translator:
         if m and m.group(5) and m.group(5) != "-":
             return m.group(1) + m.group(2) + m.group(3) + m.group(4) + self.quest(m.group(5).strip())
         if content.startswith("D ") and len(content) > 2:
-            return "D " + self.details.get(content[2:].strip(), content[2:].strip())
+            src = content[2:].strip()
+            self.details_occ += 1
+            self.details_seen.add(src)
+            fr = self.details.get(src)
+            if fr is None:
+                self.missing["details"][src] = self.missing["details"].get(src, 0) + 1
+                return "D " + src
+            return "D " + fr
         m = XP_TAG.match(content)
         if m and m.group(5).strip():
             return "XP" + m.group(2) + m.group(3) + m.group(4) + " " + self.clause(m.group(5))
@@ -484,6 +492,9 @@ def main():
             open(os.path.join(outdir, name), "w", encoding="utf-8").write(strip_wow_codes(text))
             written.add(name)
             files_written.append(d + "\\" + name)
+        # dossier vide = source renommee ou deplacee : sortir plutot que d'amputer le .toc
+        if not written:
+            raise SystemExit("%s : aucun guide produit (dossier source absent ou vide)" % d)
         for stale in glob.glob(os.path.join(outdir, "*.lua")):
             if os.path.basename(stale) not in written:
                 os.remove(stale)
@@ -493,7 +504,7 @@ def main():
         "## Title: Guidelime |cff2a9df4ResurrectedXP Forever FR|r (Alliance)",
         "## Author: RestedXP (route), converted for Guidelime, traduction FR non officielle",
         "## Version: " + toc_field("Version") + FR_SUFFIX,
-        "## RequiredDeps: Guidelime, Questie",
+        "## Dependencies: " + toc_field("Dependencies"),
         "## Notes: Traduction francaise du guide RestedXP Forever (Alliance) pour Guidelime.",
         "## IconTexture: Interface\\AddOns\\" + ADDON + "\\Media\\Icon.tga",
         "## X-Website: " + WEBSITE,
@@ -536,11 +547,16 @@ def main():
                len(t.prose_quetes), len(t.prose_quetes) - len(miss_prose),
                len(miss_prose), miss_prose_occ, prose_occ,
                100.0 * miss_prose_occ / prose_occ if prose_occ else 0.0),
+           "| Descriptions de guides | %d | %d | %d | %d / %d (%.1f%%) |" % (
+               len(t.details_seen), len(t.details_seen) - len(t.missing["details"]),
+               len(t.missing["details"]), sum(t.missing["details"].values()), t.details_occ,
+               100.0 * sum(t.missing["details"].values()) / t.details_occ if t.details_occ else 0.0),
            ""]
     t.missing["noms"] = miss_names
     t.missing["quetes"] = dict(miss_quests, **miss_prose)
     for key, label in (("guides", "Titres de guides"), ("clauses", "Clauses restees en anglais"),
-                       ("noms", "Noms restes en anglais"), ("quetes", "Titres de quetes restes en anglais")):
+                       ("noms", "Noms restes en anglais"), ("quetes", "Titres de quetes restes en anglais"),
+                       ("details", "Descriptions de guides restees en anglais")):
         items = sorted(t.missing[key].items(), key=lambda kv: (-kv[1], kv[0]))
         rep.append("## %s (%d)" % (label, len(items)))
         rep.append("")

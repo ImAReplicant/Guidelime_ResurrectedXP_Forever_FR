@@ -12,6 +12,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | Noms | 3851 | 3572 | 279 | 948 / 24045 (3.9%) |
 | Titres de quetes | 1373 | 1373 | 0 | 0 / 13633 (0.0%) |
 | Titres de quetes cites dans la prose | 221 | 221 | 0 | 0 / 762 (0.0%) |
+| Descriptions de guides | 4 | 4 | 0 | 0 / 121 (0.0%) |
 
 ## Titres de guides (0)
 
@@ -323,4 +324,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Worgen` (1)
 
 ## Titres de quetes restes en anglais (0)
+
+
+## Descriptions de guides restees en anglais (0)
 

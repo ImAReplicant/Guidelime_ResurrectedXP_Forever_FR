@@ -11,12 +11,15 @@ import glob
 import json
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from addon import DIRS  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GL = os.path.join(ROOT, "glossaire")
 EN = os.path.join(ROOT, "upstream", "Guidelime_ResurrectedXP_Forever_Alliance")
 GUIDELIME = os.environ.get("GUIDELIME_DIR", "/tmp/gl/Guidelime")
-DIRS = ["Speedrun", "Dungeon Route", "Riverglades"]
 
 TAG = re.compile(r"\[([^\]]*)\]")
 NAME = re.compile(r"\*([^*]+)\*")

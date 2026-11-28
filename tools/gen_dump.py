@@ -11,11 +11,14 @@ Sortie : Guidelime_FR_Dump/ (dossier addon) — puis `python3 tools/import_dump.
 import glob
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from addon import DIRS  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EN = os.path.join(ROOT, "upstream", "Guidelime_ResurrectedXP_Forever_Alliance")
 OUT = os.path.join(ROOT, "Guidelime_FR_Dump")
-DIRS = ["Speedrun", "Dungeon Route", "Riverglades"]
 
 TOC = """## Interface: %s
 ## Title: Guidelime FR Dump
