@@ -60,14 +60,14 @@ Guidelime.registerGuide([==[
 [G 37.34,66.91,60 Felwood][G 32.23,67.1,60 Felwood]Tuer *Gangreliges Jadefeus*, *Traqueurs des ombres Jadefeus*, *Voleurs Jadefeus* et *Xavathras* \\ [QC4421,1 La corruption des Jadefeu] \\ [QC4421,2 La corruption des Jadefeu] \\ [QC4421,3 La corruption des Jadefeu] \\ [QC4421,4 La corruption des Jadefeu]
 [A Warlock][OR][O][L 39.45,84.55 Felwood]Tuer *Satyres Jadefeus* et *Gangreliges Jadefeus*. Les fouiller pour du tissu gangrené \\ Récupérer [QC8419-][QC8420-][CI14256,1] Cocher ce rappel si vous quittez Gangrebois sans la quête de classe.
 [OC]Ouvrir *Package of Empty Ooze Containers* \\ Récupérer [CI11914,6] \\ Récupérer [CI11948,6][UI11912-]
-[G 40.77,66.86 Felwood]Tuer *Caisse de pots de Limon vides* \\ Utiliser *Pot de Limon maudit vide* sur leurs cadavres \\ [QC4512,1 Un grand périple pour une petite gelée][UI11912-][UI11914-]
+[G 40.77,66.86 Felwood]Tuer *Limons maudits* \\ Utiliser *Pot de Limon maudit vide* sur leurs cadavres \\ [QC4512,1 Un grand périple pour une petite gelée][UI11912-][UI11914-]
 [A Warlock][A IT14256][O][L 41.52,44.99 Felwood]Apporter *Gangrétoffe* à *Démonet* pour rendre [QT8419 La demande d'un diablotin].
 [A Warlock][A IT14256][O][L 41.52,44.99 Felwood]Si vous avez pris la quête directement auprès de *Démonet*, lui apporter *Gangrétoffe* pour rendre [QT8420 Chaud et piquant].
 [A Warlock][O][L 41.52,44.99 Felwood]Après avoir livré le tissu gangrené à *Démonet*, accepter [QA8421 L'anti-étoffe des héros]. Cocher cette étape si vous ignorez la suite.
-[A Warlock][O][L 40.48,59.07 Felwood][L 39.98,54.76 Felwood]Tant que *L'anti-étoffe des héros* est dans votre journal, fouiller *Essences de Vénéneuse* sur les *Pot de Limon corrompu vide* en traversant Gangrebois \\ [QC8421,2 L'anti-étoffe des héros]
-[A IT11948][OC][L 40.48,59.07 Felwood][L 39.98,54.76 Felwood]Si vous croisez *Pot de Limon corrompu vide* en allant à Jaedenar, remplir les jarres vides sur leurs cadavres[UI11948-]
+[A Warlock][O][L 40.48,59.07 Felwood][L 39.98,54.76 Felwood]Tant que *L'anti-étoffe des héros* est dans votre journal, fouiller *Essences de Vénéneuse* sur les *Limons corrompus* en traversant Gangrebois \\ [QC8421,2 L'anti-étoffe des héros]
+[A IT11948][OC][L 40.48,59.07 Felwood][L 39.98,54.76 Felwood]Si vous croisez *Limons corrompus* en allant à Jaedenar, remplir les jarres vides sur leurs cadavres[UI11948-]
 [G 36.49,61.4,60 Felwood]Tuer *Molosses de Jaedenar*, *Gardiens de Jaedenar*, *Adeptes de Jaedenar* et *Sectateurs de Jaedenar* \\ [QC5155,1 Les forces de Jaedenar] \\ [QC5155,2 Les forces de Jaedenar] \\ [QC5155,3 Les forces de Jaedenar] \\ [QC5155,4 Les forces de Jaedenar]
-[G 40.48,59.07,70 Felwood][L 39.98,54.76 Felwood]Après Jaedenar, compléter les *Pots de Limon corrompus vides* restants sur les cadavres de *Pot de Limon corrompu vide* \\ [QC4512,2 Un grand périple pour une petite gelée][UI11948-]
+[G 40.48,59.07,70 Felwood][L 39.98,54.76 Felwood]Après Jaedenar, compléter les *Pots de Limon corrompus vides* restants sur les cadavres de *Limons corrompus* \\ [QC4512,2 Un grand périple pour une petite gelée][UI11948-]
 [G 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5155 Les forces de Jaedenar] \\ Accepter [QA5157 Recueillir de l'eau souillée]
 [G 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QT4421 La corruption des Jadefeu] \\ Accepter [QA4906 Plus de corruption]
 [G 35.17,59.78 Felwood]Utiliser *Gourde vide* au puits de lune au centre de Jaedenar \\ [QC5157,1 Recueillir de l'eau souillée][UI12922-]

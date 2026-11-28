@@ -28,7 +28,6 @@ CHANGELOG = os.path.join(ROOT, "CHANGELOG.md")
 INTERNES = ("glossaire/", "tools/", "CI ", "RAPPORT-")
 CURSE_URL = "https://wow.curseforge.com/api/projects/%s/upload-file"
 WAGO_URL = "https://addons.wago.io/api/projects/%s/version"
-WAGO_URL = "https://addons.wago.io/api/projects/%s/version"
 CURSE_PUBLIC = "https://www.curseforge.com/api/v1/mods/%s/files"
 WAGO_PUBLIC = "https://addons.wago.io/addons/%s/versions?stability=%s"
 
@@ -57,7 +56,6 @@ def wago_status(want):
     Wago rend ses pages en Inertia : les releases sont dans l'attribut data-page, pas dans le HTML.
     """
     import html as html_mod
-    import re
 
     slug = os.environ.get("WAGO_SLUG", ADDON.lower().replace("_", "-"))
     seen = []

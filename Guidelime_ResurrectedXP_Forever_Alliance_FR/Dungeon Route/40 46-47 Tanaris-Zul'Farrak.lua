@@ -73,7 +73,7 @@ Guidelime.registerGuide([==[
 [OC][G 38.73,19.84 Tanaris]Entrer à Zul'Farrak
 Tuer *Scarabées*. Les fouiller pour leur *Carapace de scarabée intacte* \\ [QC2865,1 Les carapaces de Scarabées]
 [OC]Fouiller *Agent durcissant troll* sur les trolls au fil de votre progression. [QC3042,1 Agent durcissant troll]
-[OC]Monter la pyramide \\ Tuer *Bourreau Furie-des-sables*. Le fouiller pour *Clé du bourreau* \\ N'importe qui dans le groupe peut fouiller *Clé de Cozzle* \\ Utiliser *Clé du bourreau* sur un des *Troll Cages* pour libérer *Sergent Bly* et sa troupe \\ Récupérer 1x *Clé du bourreau*
+[OC]Monter la pyramide \\ Tuer *Bourreau Furie-des-sables*. Le fouiller pour *Clé du bourreau* \\ N'importe qui dans le groupe peut fouiller *Clé de Cozzle* \\ Utiliser *Clé du bourreau* sur un des *Cages trolles* pour libérer *Sergent Bly* et sa troupe \\ Récupérer 1x *Clé du bourreau*
 Défendre *Sergent Bly* et sa troupe, puis descendre avec eux après un court moment \\ Tuer *Nekrum Mâchetripes*. Manger et boire, puis parler à *Sergent Bly* pour le combattre \\ Tuer *Sergent Bly*. Le fouiller pour *Bâtonnet divino-matic* \\ [QC2768,1 Le bâtonnet divino-matic]
 [OC]Fouiller *Agent durcissant troll* sur les trolls au fil de votre progression. [QC3042,1 Agent durcissant troll]
 Tuer *Hydromancienne Velratha*. La fouiller pour *Tiare des abysses* \\ [QC2846,1 La tiare des abysses]

@@ -30,7 +30,7 @@ Guidelime.registerGuide([==[
 [L 48.76,24.49 Dustwallow Marsh]Suivre *Ignatz "Puant"* à travers les marais \\ [QC1222,1 Sauvetage du Puant]
 [OC][G 55.44,26.27 Dustwallow Marsh]Parler à *Jarl "Oeil-des-marais"* \\ Rendre [QT1206 Jarl a besoin d'yeux]
 [A IT3853][O][G 55.44,26.27 Dustwallow Marsh]Parler à *Jarl "Oeil-des-marais"* \\ Accepter [QA1203 Jarl a besoin d'une épée] \\ Rendre [QT1203 Jarl a besoin d'une épée]
-[O]Supprimer les *Oeil de Sombrebrume* en trop qu'il vous reste [CI5884,0-]
+[O]Supprimer les *Yeux de Sombrebrume* en trop qu'il vous reste [CI5884,0-]
 [A Softcore][OC][L 45.24,24.65 Dustwallow Marsh]Parler à *Soldat Hendel* \\ Rendre [QT1266 Un diplomate a disparu] \\ Accepter [QA1324 Un diplomate a disparu] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [A Hardcore][OC][L 45.24,24.65 Dustwallow Marsh]Parler à *Soldat Hendel* \\ Blizzard a modifié cette quête : elle ne vous active plus le flag JcJ sur les serveurs Hardcore officiels \\ Rendre [QT1266 Un diplomate a disparu] \\ Accepter [QA1324 Un diplomate a disparu] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [OC][L 45.24,24.65 Dustwallow Marsh]Vaincre *Soldat Hendel*. Il vous attaquera avec 2 *Theramore Sentries* \\ Les deux se réinitialiseront une fois *Soldat Hendel* maîtrisé \\ [QC1324,1 Un diplomate a disparu]

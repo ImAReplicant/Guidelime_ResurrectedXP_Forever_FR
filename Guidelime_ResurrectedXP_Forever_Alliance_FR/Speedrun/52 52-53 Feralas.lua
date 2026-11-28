@@ -9,9 +9,9 @@ Guidelime.registerGuide([==[
 [G 31.78,45.5 Feralas]Parler à *Troyas Lunebise* \\ Rendre [QT2943 Troyas] \\ Accepter [QA2879 Le Bâton d'Equinex]
 [OC][G 44.81,43.42,60 Feralas]Nager jusqu'à *Zorbin Poudrozieu*
 [G 44.81,43.42 Feralas]Parler à *Zorbin Poudrozieu* \\ Accepter [QA7003 Géants rétrécis] \\ Accepter [QA7721 Du carburant pour la zappette]
-[OC]Récolter *Noyau d'élémentaire d'eau* sur les élémentaires proches en chassant les géants \\ [QC7721,1 Du carburant pour la zappette]
+[OC]Récolter *Noyaux d'élémentaire d'eau* sur les élémentaires proches en chassant les géants \\ [QC7721,1 Du carburant pour la zappette]
 [G 44.6,50.8,70 Feralas]Tuer *Marcheurs des vagues*, *Marcheurs des profondeurs* et *Marcheurs des rivages*. Les fouiller pour leurs *Résidus de miniaturisation* \\ Utiliser *Ultra-réducteur de Zorbin* pour les affaiblir \\ [QC7003,1 Géants rétrécis][UI18904-]
-[G 44.6,50.8,70 Feralas]Tuer *Elémentaires marins* et *Embruns*. Les fouiller pour leur *Noyau d'élémentaire d'eau* \\ [QC7721,1 Du carburant pour la zappette]
+[G 44.6,50.8,70 Feralas]Tuer *Elémentaires marins* et *Embruns*. Les fouiller pour leurs *Noyaux d'élémentaire d'eau* \\ [QC7721,1 Du carburant pour la zappette]
 [G 44.81,43.42 Feralas]Parler à *Zorbin Poudrozieu* \\ Rendre [QT7003 Géants rétrécis] \\ Rendre [QT7721 Du carburant pour la zappette]
 [O]Détruire *Ultra-réducteur de Zorbin* [CI18904,0-]
 [O][L 54.84,32.84 Feralas]Tuer *Yétis Griffes féroces*, *Anciens Griffes féroces* et *Griffes féroces enragés*. Les fouiller pour leur *Peau de yéti griffe féroce* et *Peau de yéti en parfait état* \\ Utiliser *Peau de yéti en parfait état* pour lancer la quête \\ Si vous ne trouvez pas *Peau de yéti en parfait état*, passer \\ Si vous avez passé Qualité améliorée ou êtes niveau 53 ou plus, cocher cette étape. \\ [QC7733,1 Qualité améliorée][UI18969-]

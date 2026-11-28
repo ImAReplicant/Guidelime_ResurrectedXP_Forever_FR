@@ -9,7 +9,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | Element | Distincts | Traduits | Reste | Occurrences restantes |
 |---|---|---|---|---|
 | Clauses | 4123 | 4102 | 21 | 42 / 37983 (0.1%) |
-| Noms | 3851 | 3572 | 279 | 948 / 24045 (3.9%) |
+| Noms | 3851 | 3574 | 277 | 943 / 24045 (3.9%) |
 | Titres de quetes | 1373 | 1373 | 0 | 0 / 13633 (0.0%) |
 | Titres de quetes cites dans la prose | 221 | 221 | 0 | 0 / 762 (0.0%) |
 | Descriptions de guides | 4 | 4 | 0 | 0 / 121 (0.0%) |
@@ -41,7 +41,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Go down the spiral stairs beneath the Thandol Span and click {N}. Ensure you are on full HP and avoid or crowd-control the two elite {N} (skip this step if you do not want to continue the Thandol Span chain)` (1)
 - `If you took {N}, return to {N} within 12 minutes. If the timer expired, abandon the failed quest and continue to Thelsamar.` (1)
 
-## Noms restes en anglais (279)
+## Noms restes en anglais (277)
 
 - `Walk on Air` (62)
 - `Read Ley Line` (26)
@@ -128,7 +128,6 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Private Thorsen's` (4)
 - `Relic Fragments` (4)
 - `Ribs` (4)
-- `Saltwater Murloc Eyes` (4)
 - `Satyrs` (4)
 - `Scales` (4)
 - `Scimitars` (4)
@@ -320,7 +319,6 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Sunfish` (1)
 - `Targorr` (1)
 - `Thistleshrub` (1)
-- `Troll Cages` (1)
 - `Worgen` (1)
 
 ## Titres de quetes restes en anglais (0)

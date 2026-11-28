@@ -44,8 +44,8 @@ Guidelime.registerGuide([==[
 [A Warlock][G 25.08,75.71 Dun Morogh]Parler à *Grelin Blanchebarbe* \\ Accepter [QA182 La caverne des trolls]
 [A Warlock][OC][G 26.85,79.83,20 Dun Morogh]Entrer dans la grotte Frostmane
 [A Warlock][OC][G 27.1,80.7,20 Dun Morogh][G 27.86,81.07,20 Dun Morogh]Suivre les points de passage lime dans l'ordre
-[A Warlock][OC][G 28.7,83.15,50 Dun Morogh]Se diriger vers *Novices Frostmanes* à l'intérieur
-[A Warlock][G 28.7,83.15,40 Dun Morogh][G 29.3,81.58,15 Dun Morogh][G 29.04,81.17,40 Dun Morogh][G 30.06,82.39,40 Dun Morogh][G 30.38,80.77,40 Dun Morogh][G 30.22,80.25,40 Dun Morogh]Tuer *Novices Frostmanes* à l'intérieur. Les fouiller pour leurs *Charmes de plume* \\ [QC1599,1 Les débuts]
+[A Warlock][OC][G 28.7,83.15,50 Dun Morogh]Se diriger vers *Novices Crins-de-givre* à l'intérieur
+[A Warlock][G 28.7,83.15,40 Dun Morogh][G 29.3,81.58,15 Dun Morogh][G 29.04,81.17,40 Dun Morogh][G 30.06,82.39,40 Dun Morogh][G 30.38,80.77,40 Dun Morogh][G 30.22,80.25,40 Dun Morogh]Tuer *Novices Crins-de-givre* à l'intérieur. Les fouiller pour leurs *Charmes de plume* \\ [QC1599,1 Les débuts]
 [A Warlock][A Hardcore][OC]Si votre pierre de foyer est prête et liée à la vallée de Coldridge, retourner à l'auberge vers [H Coldridge Valley] de la grotte. Sinon, retourner à pied à Anvilmar.
 [A Warlock][OC][G 28.79,68.8,12 Dun Morogh]Passer par ce point de passage
 [A Warlock][OC][G 28.94,68.39,12 Dun Morogh]Entrer à Anvilmar

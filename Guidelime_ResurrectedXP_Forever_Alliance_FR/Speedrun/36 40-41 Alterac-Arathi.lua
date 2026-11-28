@@ -98,7 +98,7 @@ Guidelime.registerGuide([==[
 [OC][L 62.3,40.6 Alterac Mountains][L 47.8,17.4 Alterac Mountains][L 53.3,20.7 Alterac Mountains][L 56.1,27.3 Alterac Mountains][L 58.7,30.5 Alterac Mountains]Tuer *Mages de l'ombre d'Argus* : on en trouve dans chacun des petits camps du Syndicat en allant vers le sud-est, ainsi qu'à Strahnbrad \\ Ils n'aggro pas les monstres du Syndicat : vous pouvez les sortir des camps sans devoir tout combattre \\ [QC537,1 Le conseil noir]
 [OC][G 62.3,40.6,50 Alterac Mountains][L 47.8,17.4 Alterac Mountains][L 53.3,20.7 Alterac Mountains][L 56.1,27.3 Alterac Mountains][L 58.7,30.5 Alterac Mountains]Tuer *Syndicate*. Les fouiller pour leurs *Signet Rings* \\ *Syndicat d'assassins* et *Syndicate Spies* seront à *Camouflage* \\ [QC512,1 Nobles morts]
 [G 48.54,40.72 Alterac Mountains][L 47.48,58.94 Alterac Mountains]Tuer *Ogres Cassecrêtes* et *Brutes Cassecrêtes*. Les fouiller pour leurs *Tomes* et *Knucklebones* \\ [QC540,1 L'entretien des connaissances] \\ [QC500,1 La prime Cassecrête]
-[G 48.54,40.72 Alterac Mountains]Fouiller *Tome retrouvé* sur les ogres Crushridge. [QC540,1 L'entretien des connaissances]
+[G 48.54,40.72 Alterac Mountains]Fouiller *Tomes retrouvés* sur les ogres Crushridge. [QC540,1 L'entretien des connaissances]
 Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe sous 6 min \\ (cocher une fois la recharge de votre pierre de foyer sous 6 min)
 [OC][G 59.52,62.68,65 Alterac Mountains][G 71.43,21.04,35 Hillsbrad Foothills][G 84.23,31.99,45 Hillsbrad Foothills]Suivre les points de passage lime dans l'ordre
 [OC][G 6.23,61.87 The Hinterlands]Attention à ne pas croiser *Nécrogardes de Moulin-de-Tarren* en chemin \\ Se rendre aux Hinterlands[TAR2405-]

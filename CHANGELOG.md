@@ -7,6 +7,23 @@ où la version amont est celle de l'addon anglais (`## Version` de son `.toc`).
 La section d'une version est lue par les joueurs : les détails d'outillage (`glossaire/`, `tools/`, `CI`,
 `RAPPORT-`) vont dans le corps du commit, pas ici.
 
+## [1.8.0-fr.4] — 2026-11-28
+
+Quelques noms s'affichaient au singulier, ou désignaient le mauvais objet.
+
+### Corrigé
+- Les pluriels en « -es » ne perdent plus leur « e » : « Fagots de bois », « Peaux de wendigo »,
+  « Noyaux d'élémentaire d'eau », « Tomes retrouvés », « Elixirs de robustesse mineures ».
+- Trois créatures retrouvent leur nom : les « Limons maudits », « Limons corrompus » et « Limons gluants »
+  s'affichaient jusqu'ici comme des pots d'échantillon vides.
+- « Œil » et « Oeils » donnent « Yeux » : « Yeux de Murloc d'eau de mer », « Yeux de Sombrebrume »,
+  « Yeux de murloc », « Yeux de batteur ».
+- Les compléments restent au singulier après « en » : « Clous en fer », « Rivets en fer », « Masques rouges
+  en lin », « Dagues plaquées en thorium », « Cornes de yéti en parfait état », « Bandages en lin ».
+- Des noms gardaient un mauvais pluriel depuis une version antérieure : « Plumes de criailleuse en parfait
+  état », « Novices Crins-de-givre », « Pirates des mers du Sud », « Peaux de yéti griffes féroces ».
+- Deux objets qui restaient en anglais (yeux de murloc, cages trolles) sont désormais traduits.
+
 ## [1.8.0-fr.3] — 2026-11-27
 
 Dépendances déclarées comme dans la version anglaise.

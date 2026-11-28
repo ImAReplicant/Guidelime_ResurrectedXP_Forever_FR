@@ -24,7 +24,7 @@ NAME = re.compile(r"\*([^*]+)\*")
 QUEST_TAG = re.compile(r"^(Q[AATCS])([0-9/?]+)((?:,[0-9]*)?)(\s*)(.*)$")
 XP_TAG = re.compile(r"^(XP)\s*(\d+)([+\-.]?)(\d*)\s*(.*)$")
 GUIDE_TAG = re.compile(r"^(NX|LI|N)(\s*)(.*)$")
-FR_SUFFIX = "-fr.3"  # suffixe de la version FR, a bumper avec le guide
+FR_SUFFIX = "-fr.4"  # suffixe de la version FR, a bumper avec le guide
 # projets : CurseForge https://www.curseforge.com/wow/addons/guidelime-resurrectedxp-forever-alliance-fr
 #            Wago      https://addons.wago.io/addons/guidelime-resurrectedxp-forever-alliance-fr
 WEBSITE = "https://github.com/ImAReplicant/Guidelime_ResurrectedXP_Forever_FR"
@@ -32,7 +32,8 @@ CURSE_ID = "1829310"
 WAGO_ID = "mKOalZNx"
 FOOTER = re.compile(r'^\]==\], "([^"]*)"\)(\.title = "([^"]*)")?$')
 HEADER = "Guidelime.registerGuide([==["
-FR_STOP = {"de", "du", "des", "d'", "la", "le", "les", "l'", "en", "et", "à", "au", "aux", "the"}
+FR_STOP = {"de", "du", "des", "d'", "la", "le", "les", "l'", "en", "et", "à", "au", "aux", "the",
+           "santé", "état"}
 RANK = re.compile(r"^(.*) \(Rank (\d+)\)$")
 ABANDON = re.compile(r"^Abandon (.+)$")
 GROUPS = {
@@ -123,7 +124,10 @@ def pluralize_fr(name):
     prev = None
     for w in name.split(" "):
         low = w.lower()
-        if low in FR_STOP or "'" in w or (prev is not None and prev.lower() in ("de", "du", "des", "d'")) \
+        if low in ("œil", "oeil", "œils", "oeils"):
+            out.append("Yeux" if w[:1].isupper() else "yeux")
+        elif low in FR_STOP or "'" in w or "\u2019" in w \
+                or (prev is not None and prev.lower() in ("de", "du", "des", "d'", "en")) \
                 or low.endswith(("s", "x")):
             out.append(w)
         elif "-" in w:
@@ -138,14 +142,14 @@ def pluralize_fr(name):
 
 
 def singular_candidates(name):
-    """Formes singulieres plausibles d'un nom anglais pluriel (tete ou queue de groupe)."""
+    """Formes singulieres plausibles d'un nom anglais pluriel (tete ou queue de groupe) : les deux
+    coupes sont proposees, « -s » d'abord (la plus frequente), puis « -es » (« Boxes » -> Boxe, Box)."""
     words = name.split(" ")
     out = []
     for i, w in enumerate(words):
-        for cut in ("es", "s"):
+        for cut in ("s", "es"):
             if w.lower().endswith(cut) and len(w) > len(cut) + 1:
                 out.append(" ".join(words[:i] + [w[:-len(cut)]] + words[i + 1:]))
-                break
     return out
 
 
@@ -417,8 +421,16 @@ def selftest():
     t = Translator()
     assert pluralize_fr("Peau de vieux kodo") == "Peaux de vieux kodos"
     assert pluralize_fr("Bottes") == "Bottes"
+    # pluriel irregulier, apostrophe typographique, complement apres « en »
+    assert pluralize_fr("Œil de Murloc d\u2019eau de mer") == "Yeux de Murloc d\u2019eau de mer"
+    assert pluralize_fr("Oeils de Sombrebrume") == "Yeux de Sombrebrume"
+    assert pluralize_fr("Clou en fer") == "Clous en fer"
+    assert pluralize_fr("Glande de coursier en bonne santé") == "Glandes de coursier en bonne santé"
     assert "Kobold" in singular_candidates("Kobolds")
     assert "Sack of Oats" in singular_candidates("Sacks of Oats")
+    # les deux coupes sont proposees, « -s » d'abord car c'est la plus frequente
+    assert singular_candidates("Hides")[0] == "Hide"
+    assert "Box" in singular_candidates("Boxes")
     # un objet achete chez un PNJ ne doit pas heriter du nom du PNJ
     assert t.resolve_name("Agile Boots") != "Kat"
     assert t.resolve_name("Corruption") != "Drusilla La Salle"

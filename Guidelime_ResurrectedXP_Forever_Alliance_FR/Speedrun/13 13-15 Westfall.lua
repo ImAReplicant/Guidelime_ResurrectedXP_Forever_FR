@@ -59,7 +59,7 @@ Guidelime.registerGuide([==[
 [A Human,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Parler à *Fermier Froncebouille* et *Verna Froncebouille* \\ Rendre [QT64 Le cadeau oublié] \\ Rendre [QT151 Pauvre Vieille Blanchy !]
 [A Dwarf,Gnome,Skyborne][G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Parler à *Fermier Froncebouille* et *Verna Froncebouille* \\ Rendre [QT64 Le cadeau oublié] \\ Rendre [QT151 Pauvre Vieille Blanchy !]
 [A Human,Warlock][G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Parler à *Fermier Froncebouille* et *Verna Froncebouille* \\ Rendre [QT64 Le cadeau oublié] \\ Rendre [QT151 Pauvre Vieille Blanchy !]
-[OC][G 56.04,31.23 Westfall]Parler à *Saldean le fermier* \\ [V]Vendre les objets inutiles \\ Ne PAS vendre *Oeils de murloc*, *Groins de broche-tripes*, *Foies de broche-tripes* ni *Viande filandreuse de vautour*[TAR233-]
+[OC][G 56.04,31.23 Westfall]Parler à *Saldean le fermier* \\ [V]Vendre les objets inutiles \\ Ne PAS vendre *Yeux de murloc*, *Groins de broche-tripes*, *Foies de broche-tripes* ni *Viande filandreuse de vautour*[TAR233-]
 [OC][L 56.4,30.5 Westfall]Parler à *Salma Saldean* \\ Rendre [QT22 La tourte au foie de Broche-tripes] \\ Rendre [QT38 Le ragoût de la marche de l'Ouest]
 [A IT732<3][OC][L 50.8,21.76 Westfall]Récolter trois *Okra* dans les champs s'il vous en faut encore pour *Le ragoût de la marche de l'Ouest*.
 [G 50.8,21.76 Westfall]Tuer *Gardiens des moissons*. Les fouiller pour leurs *Flasques d'huile* \\ [QC9,1 Les champs de mort] \\ Récupérer 5x *Flasque d'huile*

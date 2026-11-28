@@ -190,7 +190,7 @@ Cliquer sur *Cristaux* \\ Compter environ 10 pierres cassées, mais il peut en f
 [O][L 41.67,44.79 Zephras Isle]Parler à *Raan Aile-sauvage* pour rendre [QT96638 L'aventurière] si vous avez pris la quête.
 [G 41.67,44.79 Zephras Isle]Parler à *Raan Aile-sauvage*. \\ Accepter [QA96101 Les grands espaces sauvages]
 [G 41.67,44.79 Zephras Isle]S'asseoir (/sit). \\ [QC96101,1 Les grands espaces sauvages]
-[A First Aid1][A IT2589][OC]Assis près du feu, transformer votre *Etoffe de lin* en *Bandages en lins* pour plus tard.
+[A First Aid1][A IT2589][OC]Assis près du feu, transformer votre *Etoffe de lin* en *Bandages en lin* pour plus tard.
 [A Cooking1][A IT2672][OC]Assis près du feu, cuisiner votre *Viande de loup filandreuse* en *Viande de loup grillée* pour plus tard.
 Rester assis jusqu'à validation. Si bouger ou sauter interrompt votre repos, s'asseoir (/sit) à nouveau. \\ Vous pouvez fabriquer et reprendre des buffs sans perdre le crédit de quête. Vous pouvez aussi manger de la nourriture à buff ici pour +5% d'expérience sur les kills. \\ [QC96101,2 Les grands espaces sauvages]
 [G 41.67,44.79 Zephras Isle]Parler à *Raan Aile-sauvage*. \\ Rendre [QT96101 Les grands espaces sauvages]
@@ -215,7 +215,7 @@ Rester assis jusqu'à validation. Si bouger ou sauter interrompt votre repos, s'
 Cliquer sur *Duvet d'hippogriffe*. \\ [QC93951,1 Sa plus belle plume]
 Tuer *Jeunes hippogriffes*, *Protecteurs hippogriffes* et *Matriarche hippogriffe*. \\ Les fouiller pour des objets à vendre qui paieront vos armes et vos sorts. \\ Priorité à *Matriarch* \\ Les hippogriffes sont extrêmement rapides. Ne pas compter les semer si ça tourne mal. \\ [QC92516,1 Harceleurs hippogriffes] \\ [QC92516,2 Harceleurs hippogriffes] \\ [QC92516,3 Harceleurs hippogriffes]
 [O][L 42.75,52.68 Zephras Isle]Tuer *Vulgara* (élite niveau 8) sur la montagne. Le fouiller pour *Tête de Vulgara*. \\ Chercher un groupe pour le tuer, ou cocher ce rappel si vous passez l'élite ; son respawn est long. \\ [QC93318,1 AVIS DE RECHERCHE : Vulgara l'Insatiable]
-[A IT2589][OC][L 43.08,46.31 Zephras Isle]Ouvrir Secourisme et fabriquer *Bandages en lins*. \\ Ignorer si vous ne pouvez pas atteindre 20 en compétence \\ Terminer Introduction au camping : les premiers soins [QC97965,1 Introduction au camping : les premiers soins] \\ (uniquement si vous connaissez Secourisme)
+[A IT2589][OC][L 43.08,46.31 Zephras Isle]Ouvrir Secourisme et fabriquer *Bandages en lin*. \\ Ignorer si vous ne pouvez pas atteindre 20 en compétence \\ Terminer Introduction au camping : les premiers soins [QC97965,1 Introduction au camping : les premiers soins] \\ (uniquement si vous connaissez Secourisme)
 [A First Aid1][OC][L 43.08,46.31 Zephras Isle]Parler à *Naleeia Racommode* dans la tour \\ Rendre [QT97965 Introduction au camping : les premiers soins]
 [A Herbalism1][O][L 43,43.6 Zephras Isle]Si *Harceleurs hippogriffes* et *Introduction au camping : l'herboristerie* sont prêtes à rendre, parler à *Halasse Fougebrise* \\ Rendre [QT97968 Introduction au camping : l'herboristerie][TAR257021-]
 [A Enchanting1][OC][L 43.25,43.16 Zephras Isle]Parler à *Nasalanna Chantelevent* \\ Rendre [QT98286 Introduction au camping : l'enchantement]
@@ -296,7 +296,7 @@ Tuer *Trotteurs des trombes*. Les fouiller pour *Viande de trotteur* et *Petits 
 [A Skinning1][OC][L 43.3,43.37 Zephras Isle]Parler à *Mendalass Racommode* \\ Rendre [QT97971 Introduction au camping : le dépeçage]
 [A Enchanting1][OC][L 43.25,43.16 Zephras Isle]Parler à *Nasalanna Chantelevent* \\ Rendre [QT98286 Introduction au camping : l'enchantement]
 [A Herbalism1][O][L 43,43.6 Zephras Isle]Si *Malheur dans les hautes-terres* et *Introduction au camping : l'herboristerie* sont prêtes à rendre, parler à *Halasse Fougebrise* \\ Rendre [QT97968 Introduction au camping : l'herboristerie][TAR257021-]
-[A IT2589][OC][L 43.08,46.31 Zephras Isle]Ouvrir Secourisme et fabriquer *Bandages en lins*. \\ Ignorer si vous ne pouvez pas atteindre 20 en compétence \\ Terminer Introduction au camping : les premiers soins [QC97965,1 Introduction au camping : les premiers soins] \\ (uniquement si vous connaissez Secourisme)
+[A IT2589][OC][L 43.08,46.31 Zephras Isle]Ouvrir Secourisme et fabriquer *Bandages en lin*. \\ Ignorer si vous ne pouvez pas atteindre 20 en compétence \\ Terminer Introduction au camping : les premiers soins [QC97965,1 Introduction au camping : les premiers soins] \\ (uniquement si vous connaissez Secourisme)
 [A First Aid1][OC][L 43.08,46.31 Zephras Isle]Parler à *Naleeia Racommode* \\ Rendre [QT97965 Introduction au camping : les premiers soins]
 [A Alchemy1][OC][L 43.7,43.43 Zephras Isle]Parler à *Nyassa Prestepotion* \\ Rendre [QT97963 Introduction au camping : l'alchimie]
 [A Tailoring1][OC][L 44.88,44.19 Zephras Isle]Parler à *Taleen Fil-Luisant* \\ Rendre [QT97973 Introduction au camping : la couture]

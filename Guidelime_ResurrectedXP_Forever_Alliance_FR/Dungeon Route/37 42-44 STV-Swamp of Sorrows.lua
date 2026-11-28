@@ -132,7 +132,7 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [O]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Khadgar's Essays* \\ [QC1364,1 Les ordres de Mazen]
 [G 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Accepter [QA1398 Bois flotté]
 [OC][L 79.81,6.9 Swamp of Sorrows][L 90.41,23.85 Swamp of Sorrows][L 94.83,48.68 Swamp of Sorrows][L 82.18,91.74 Swamp of Sorrows]Fouiller *Bois flotté séché au soleil* au sol le long de la côte \\ [QC1398,1 Bois flotté]
-[G 91.56,70.07,70 Swamp of Sorrows]Tuer *Clampants des vases* et *Clampants monstrueux*. Les fouiller pour leurs *Pattes de clampant en parfaits états* \\ [QC1258,1 ... Et des bestioles]
+[G 91.56,70.07,70 Swamp of Sorrows]Tuer *Clampants des vases* et *Clampants monstrueux*. Les fouiller pour leurs *Pattes de clampant en parfait état* \\ [QC1258,1 ... Et des bestioles]
 [G 91.56,70.07,70 Swamp of Sorrows][L 79.85,7.98 Swamp of Sorrows][L 89.98,25.91 Swamp of Sorrows][L 94.65,49.99 Swamp of Sorrows][L 82.35,92.29 Swamp of Sorrows]Fouiller *Bois flotté séché au soleil* au sol le long de la côte \\ [QC1398,1 Bois flotté]
 [G 14.97,37.31 Swamp of Sorrows]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Khadgar's Essays* \\ Le taux de chute est très faible. Quand il n'y a plus rien à tuer à Misty Valley, ignorer cette étape \\ [QC1364,1 Les ordres de Mazen]
 [OC][L 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Rendre [QT1398 Bois flotté]

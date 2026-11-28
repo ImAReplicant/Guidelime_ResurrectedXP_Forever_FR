@@ -69,7 +69,7 @@ Guidelime.registerGuide([==[
 [A IT3397>3][G 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Rendre [QT484 Les peaux de jeune crocilisque]
 [A Mage][A IT17031][OC]Se téléporter à Forgefer
 [OC][L 9.49,59.69 Wetlands][L 33.94,50.95 Loch Modan]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Forgefer[TAR1571-][TAR1572-]
-[OC][L 24.94,73.66 Ironforge]Récolter 4 *Potions de mana mineures* et 2 *Elixir de robustesse mineure* \\ Vous pouvez les acheter à l'hôtel des ventes ou les échanger avec d'autres joueurs \\ Si vous ne pouvez pas les obtenir, ignorer cette étape \\ Récupérer [CI2455,4] \\ Récupérer [CI2458,2]
+[OC][L 24.94,73.66 Ironforge]Récolter 4 *Potions de mana mineures* et 2 *Elixirs de robustesse mineures* \\ Vous pouvez les acheter à l'hôtel des ventes ou les échanger avec d'autres joueurs \\ Si vous ne pouvez pas les obtenir, ignorer cette étape \\ Récupérer [CI2455,4] \\ Récupérer [CI2458,2]
 [A Human,Dwarf,Gnome,Skyborne,Warrior][G 61.18,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre* à l'intérieur \\ [T]Apprendre Haches à deux mains[TAR11865-]
 [A NightElf,Warrior][G 61.18,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre* à l'intérieur \\ [T]Apprendre Haches à deux mains \\ Apprendre Masses à deux mains[TAR11865-]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]

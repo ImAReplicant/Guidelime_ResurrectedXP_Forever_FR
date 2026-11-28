@@ -35,7 +35,7 @@ Guidelime.registerGuide([==[
 [G 68,37.71 Winterspring]Tuer *Chamans Tombes-hiver*, *Protecteurs Tombes-hiver* et *Ursas Tombes-hiver* \\ Abandonner cette quête si le village est trop bondé \\ [QC8464,1 Les Tombe-hiver s'agitent] \\ [QC8464,2 Les Tombe-hiver s'agitent] \\ [QC8464,3 Les Tombe-hiver s'agitent]
 [OC][G 67.59,42.96,35 Winterspring]Passer par ce point de passage
 [OC][G 67.97,41.44,30 Winterspring]Entrer dans la grotte des yétis
-[G 69.9,41.67 Winterspring]Tuer *Matriarches Chardons de glace* et *Patriarches Chardons de glace*. Les fouiller pour leurs *Cornes de yéti en parfaits états* \\ [QC977,1 Yéti ? Y es-tu ?]
+[G 69.9,41.67 Winterspring]Tuer *Matriarches Chardons de glace* et *Patriarches Chardons de glace*. Les fouiller pour leurs *Cornes de yéti en parfait état* \\ [QC977,1 Yéti ? Y es-tu ?]
 [OC]Tuer *Petites Noroîts*, *Chimères Noroîts* et *Ravageurs Noroîts*. Les fouiller pour leurs *Cornes intactes de Noroît* \\ Ne pas faire de détour pour terminer ça maintenant \\ [QC4809,1 Cornes de Noroît]
 [G 63.07,59.48 Winterspring]Parler à *Ranshalla* \\ Rendre [QT979 Trouver Ranshalla] \\ Accepter [QA4901 Les gardiens de l'autel] \\ Les gardiens de l'autel lancent une quête d'escorte. Si vous êtes en groupe, s'assurer que tout le monde a rendu Trouver Ranshalla d'abord. \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 64.8,63.78 Winterspring]Escorter *Ranshalla* à travers le bosquet d'Owl Wing \\ Cliquer sur les *Feu d'Elune* torches dans les grottes quand *Ranshalla* commence à canaliser son sort dessus, puis sur *Autel d'Elune* à la fin \\ [QC4901,1 Les gardiens de l'autel]
@@ -103,7 +103,7 @@ Guidelime.registerGuide([==[
 [OC][L 49.93,81.7 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante
 [OC]Utiliser *Appât de Reine Gorishi* à *Cristal de silithide Gorishi* dans la Cicatrice glissante. Vous devrez vaincre 3 vagues de *Appât de Reine Gorishi* attaquants. Si vous tuez le dernier monstre de chaque vague À L'EXTÉRIEUR de la salle principale, vous pourrez boire/manger entre les vagues[UI11833-]
 [OC][L 43.52,81.08 Un'Goro Crater]Vaincre les 3 vagues de *Appât de Reine Gorishi* attaquants. Utiliser la salle extérieure comme point de repli pour manger/boire entre les vagues si besoin \\ Tuer *Reine Gorishi*. La fouiller pour son *Appât de Reine Gorishi* \\ [QC4507,1 Le pion prend la reine][UI11833-]
-[A Mage][G 28.4,60.8 Un'Goro Crater]Tuer *Limons de mucus* et *Pot d'échantillon pur vide* \\ Utiliser *Sacoche de pots à Limon vides* sur leurs cadavres \\ [QC4513,1 Un grand périple pour une petite gelée][UI11953-][UI11955-]
+[A Mage][G 28.4,60.8 Un'Goro Crater]Tuer *Limons de mucus* et *Limons gluants* \\ Utiliser *Sacoche de pots à Limon vides* sur leurs cadavres \\ [QC4513,1 Un grand périple pour une petite gelée][UI11953-][UI11955-]
 [OC][G 28.71,21.43,40 Un'Goro Crater][G 29.78,10.25,40 Un'Goro Crater]Suivre les points de passage lime dans l'ordre
 [OC][G 88.4,23.81,60 Silithus]Se rendre à Silithus
 [G 81.87,18.93 Silithus]Parler à *Layo Heurtétoile* \\ Rendre [QT1124 La dévastation] \\ Accepter [QA1125 Les esprits de Sudevent]

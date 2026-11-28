@@ -28,8 +28,6 @@ def main():
     by_id = {}
     items = {}
     for f in sorted(glob.glob(os.path.join(base, "*.lua"))):
-        if f.endswith(".bak"):
-            continue
         src = open(f, encoding="utf-8", errors="replace").read()
         for ident, title in re.findall(
                 r'\[(\d+)\] = \{[^{}]*?\["title"\] = "((?:[^"\\]|\\.)*)"', src, re.S):

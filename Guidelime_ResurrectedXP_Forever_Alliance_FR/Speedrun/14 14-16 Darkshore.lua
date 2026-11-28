@@ -38,7 +38,7 @@ Guidelime.registerGuide([==[
 [OC][G 36.81,44.14,8 Darkshore]Passer par ce point de passage
 [OC][G 35.74,43.71,12 Darkshore]Se diriger vers *Cerellean Blanchegriffe* sur le quai
 [G 35.74,43.71 Darkshore]Parler à *Cerellean Blanchegriffe* \\ Accepter [QA963 Un amour éternel]
-[O][L 33.59,40.36 Darkshore][L 30.94,45.79 Darkshore][L 33.03,48.13 Darkshore]Tuer *Batteurs de Sombrivage*. Les fouiller pour leurs *Oeils de batteur* \\ [QC1001,1 Bigobox 411]
+[O][L 33.59,40.36 Darkshore][L 30.94,45.79 Darkshore][L 33.03,48.13 Darkshore]Tuer *Batteurs de Sombrivage*. Les fouiller pour leurs *Yeux de batteur* \\ [QC1001,1 Bigobox 411]
 [OC][G 32.43,43.74,15 Darkshore]Aller au bout du quai, puis sauter dans l'eau
 [G 31.84,46.3 Darkshore]Ouvrir *Squelette de tortue de mer*. Le fouiller pour *Restes de tortue de mer* \\ [QC4681,1 Echouage]
 [OC][L 36.1,44.93 Darkshore]Parler à *Gubber Blump* \\ Accepter [QA1138 Fruit de la mer] \\ (à partir du niveau 15)
@@ -78,11 +78,11 @@ Guidelime.registerGuide([==[
 [OC][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4761 Thundris Windweaver] \\ Accepter [QA4762 La Bondissante] \\ Accepter [QA954 Bashal'Aran] \\ Accepter [QA958 Les outils des Bien-nés] \\ (ignorer si vous êtes déjà niveau 16 ou plus)
 [OC][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4761 Thundris Windweaver] \\ Accepter [QA4762 La Bondissante] \\ Accepter [QA954 Bashal'Aran] \\ (ignorer si vous êtes déjà niveau 18 ou plus)
 [G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4761 Thundris Windweaver] \\ Accepter [QA4762 La Bondissante]
-[OC][L 36.7,30 Darkshore][L 38.73,28.25 Darkshore][L 40.17,28.76 Darkshore]Tuer *Batteurs de Sombrivage*. Les fouiller pour leurs *Oeils de batteur* \\ [QC1001,1 Bigobox 411] \\ (si vous avez pris Océan profond, mer immense)
+[OC][L 36.7,30 Darkshore][L 38.73,28.25 Darkshore][L 40.17,28.76 Darkshore]Tuer *Batteurs de Sombrivage*. Les fouiller pour leurs *Yeux de batteur* \\ [QC1001,1 Bigobox 411] \\ (si vous avez pris Océan profond, mer immense)
 [OC]Appuyer sur Échap, puis aller dans -> Options -> Commandes \\ Cocher « Activer la touche d'interaction » et assigner l'option « Interagir avec la cible » à une touche \\ (si vous avez pris Océan profond, mer immense)
 [OC][L 38.21,28.75 Darkshore]==ATTENTION À VOTRE JAUGE DE SOUFFLE== \\ Nager sous l'eau vers l'arrière extérieur du navire \\ À l'emplacement de la flèche, appuyer sur votre touche « Interagir avec la cible » pour fouiller *Coffret de l'Aube argentée* depuis l'extérieur du navire \\ Si vous ne voulez pas faire ça, nager sous l'eau jusqu'au niveau inférieur du navire puis fouiller *Coffret de l'Aube argentée* à l'intérieur \\ [QC982,1 Océan profond, mer immense]
 [OC][L 39.58,27.49 Darkshore]==ATTENTION À VOTRE JAUGE DE SOUFFLE== \\ Nager sous l'eau vers l'arrière extérieur du navire \\ À l'emplacement de la flèche, appuyer sur votre touche « Interagir avec la cible » pour fouiller *Coffret du Voile de brume* depuis l'extérieur du navire \\ Si vous ne voulez pas faire ça, nager sous l'eau jusqu'au niveau inférieur du navire puis fouiller *Coffret du Voile de brume* à l'intérieur \\ [QC982,2 Océan profond, mer immense]
-[G 40.17,28.76,55 Darkshore]Tuer *Batteurs de Sombrivage*. Les fouiller pour leurs *Oeils de batteur* \\ [QC1001,1 Bigobox 411]
+[G 40.17,28.76,55 Darkshore]Tuer *Batteurs de Sombrivage*. Les fouiller pour leurs *Yeux de batteur* \\ [QC1001,1 Bigobox 411]
 [G 41.9,31.34 Darkshore]Cliquer sur *Créature marine échouée* \\ Accepter [QA4723 La créature marine échouée]
 [G 41.96,28.62 Darkshore]Cliquer sur *Bigobox 411* au sol \\ Rendre [QT1001 Bigobox 411] \\ Accepter [QA1002 Bigobox 323]
 [O][L 44.19,33.7 Darkshore]Tuer *Traquelunes chétifs* et *Traquelunes*. Les fouiller pour leurs *Crocs de traquelune*. Vous pourrez finir d'en récolter près de la rivière Cliffspring \\ [QC1002,1 Bigobox 323]

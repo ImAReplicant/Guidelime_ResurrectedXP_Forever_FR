@@ -91,7 +91,7 @@ Tuer *Pillards de la mer de l'Est* et *Bombardiers de la mer de l'Est* autour de
 [G 77.24,72.77 Riverglades]Tuer *Vieil Appât-Pourri*. Le fouiller pour *Harpon couvert de pourriture*. \\ *Vieil Appât-Pourri* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. \\ [QC95120,1 AVIS DE RECHERCHE : Vieil Appât-Pourri]
 [G 74.35,72.72 Riverglades]Cliquer sur *Wreckage*. \\ Tuer *Battrodon monstrueux*. Le fouiller pour *Large amas d'appâts*. \\ [QC95267,1 Le monstre émerge][UI268647-]
 [G 74.25,67.69,40 Riverglades]Tuer *Guerriers murlocs* et *Oracles murlocs*. Les fouiller pour *Œil de Murloc d'eau de mer*. \\ [QC95121,1 Saveurs maritimes] \\ [QC95118,1 Sauvagerie en haute mer] \\ [QC95118,2 Sauvagerie en haute mer]
-[G 74.25,67.69,40 Riverglades]Fouiller *Saltwater Murloc Eyes* sur les murlocs. [QC95121,1 Saveurs maritimes]
+[G 74.25,67.69,40 Riverglades]Fouiller *Yeux de Murloc d'eau de mer* sur les murlocs. [QC95121,1 Saveurs maritimes]
 [G 79.02,54.2 Riverglades]Parler à *Fimbo Lubrimitz* dans l'auberge. \\ Rendre [QT95121 Saveurs maritimes] \\ Rendre [QT95254 AVIS DE RECHERCHE : Traquepince]
 [G 79.45,52.7 Riverglades]Parler à *Maître de quai Whizzbuzz*. \\ Rendre [QT95118 Sauvagerie en haute mer]
 [OC][G 79.45,52.7 Riverglades]Parler à *Maître de quai Whizzbuzz*. \\ Rendre [QT95120 AVIS DE RECHERCHE : Vieil Appât-Pourri]

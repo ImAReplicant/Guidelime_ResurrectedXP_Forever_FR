@@ -20,7 +20,7 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build_fr import Translator, pluralize_fr  # noqa: E402
+from build_fr import Translator, pluralize_fr, singular_candidates  # noqa: E402
 
 GL = os.path.join(ROOT, "glossaire")
 OUT = os.path.join(GL, "trad", "29-wowhead.json")
@@ -89,17 +89,6 @@ def same_name(found, wanted):
     return a == b or a == b.rstrip("s") or b == a.rstrip("s")
 
 
-def variants(name):
-    """Formes interrogeables d'un nom anglais pluriel (`-s` puis `-es`), 3 au plus."""
-    out = [name]
-    words = name.split(" ")
-    for i, w in enumerate(words):
-        for cut in ("s", "es"):
-            if w.lower().endswith(cut) and len(w) > len(cut) + 1:
-                out.append(" ".join(words[:i] + [w[:-len(cut)]] + words[i + 1:]))
-    return out[:3]
-
-
 def resolve(name, known, keys, en_ids):
     """Nom FR d'un nom anglais, ou None. `known` = identifiant deja apparie (name_ids.json)."""
     # "Fireball (Rank 2)" : Wowhead ne connait que le sort de base, le client ajoute le rang
@@ -115,7 +104,8 @@ def resolve(name, known, keys, en_ids):
             fr = tooltip(tkind, ident, "frFR")
             if fr:
                 return fr
-    for cand in variants(name):
+    # 3 candidats au plus : chaque essai est une requete reseau
+    for cand in ([name] + singular_candidates(name))[:3]:
         hits = [c for c in suggest(cand) if same_name(c[2], cand)]
         for kind, ident, _ in hits[:3]:
             fr = tooltip(kind, ident, "frFR")

@@ -4,6 +4,9 @@ import json
 import os
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build_fr import singular_candidates  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GL = os.path.join(ROOT, "glossaire")
 
@@ -36,17 +39,9 @@ def main():
         items = ordered(d["clauses"])
     elif what == "noms":
         auto = load("auto_noms.json")
-
-        def variants(n):
-            v = [n]
-            if n.endswith("es"):
-                v.append(n[:-2])
-            if n.endswith("s"):
-                v.append(n[:-1])
-            return v
-
+        # meme regle que build_fr : le nom lui-meme, puis ses singuliers plausibles
         items = ordered({k: v for k, v in d["noms"].items()
-                         if not any(x.lower() in auto for x in variants(k))})
+                         if not any(x.lower() in auto for x in [k] + singular_candidates(k))})
     elif what == "quetes":
         auto = load("auto_quetes.json")
         items = ordered({k: v for k, v in d["quetes"].items() if k not in auto})

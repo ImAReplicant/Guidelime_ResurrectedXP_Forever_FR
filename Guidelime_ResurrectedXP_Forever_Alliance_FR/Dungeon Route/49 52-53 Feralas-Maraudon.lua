@@ -9,12 +9,12 @@ Guidelime.registerGuide([==[
 [G 31.78,45.5 Feralas]Parler à *Troyas Lunebise* \\ Rendre [QT2943 Troyas] \\ Accepter [QA2879 Le Bâton d'Equinex]
 [OC][G 44.81,43.42,60 Feralas]Nager jusqu'à *Zorbin Poudrozieu*
 [G 44.81,43.42 Feralas]Parler à *Zorbin Poudrozieu* \\ Accepter [QA7003 Géants rétrécis] \\ Accepter [QA7721 Du carburant pour la zappette]
-[OC]Récolter *Noyau d'élémentaire d'eau* sur les élémentaires proches en chassant les géants \\ [QC7721,1 Du carburant pour la zappette]
+[OC]Récolter *Noyaux d'élémentaire d'eau* sur les élémentaires proches en chassant les géants \\ [QC7721,1 Du carburant pour la zappette]
 [G 44.6,50.8,70 Feralas]Tuer *Marcheurs des vagues*, *Marcheurs des profondeurs* et *Marcheurs des rivages*. Les fouiller pour leurs *Résidus de miniaturisation* \\ Utiliser *Ultra-réducteur de Zorbin* pour les affaiblir \\ [QC7003,1 Géants rétrécis][UI18904-]
-[G 44.6,50.8,70 Feralas]Tuer *Elémentaires marins* et *Embruns*. Les fouiller pour leur *Noyau d'élémentaire d'eau* \\ [QC7721,1 Du carburant pour la zappette]
+[G 44.6,50.8,70 Feralas]Tuer *Elémentaires marins* et *Embruns*. Les fouiller pour leurs *Noyaux d'élémentaire d'eau* \\ [QC7721,1 Du carburant pour la zappette]
 [G 44.81,43.42 Feralas]Parler à *Zorbin Poudrozieu* \\ Rendre [QT7003 Géants rétrécis] \\ Rendre [QT7721 Du carburant pour la zappette]
 [O]Détruire *Ultra-réducteur de Zorbin* [CI18904,0-]
-[G 54.84,32.84 Feralas]Tuer *Yétis Griffes féroces*, *Anciens Griffes féroces* et *Griffes féroces enragés* pour dix *Peaux de yéti Griffes féroces*. [QC7733,1 Qualité améliorée] Si un *Peau de yéti en parfait état* tombe, le garder pour Pratt. Vous pouvez partir dès que vous avez les dix peaux ordinaires.
+[G 54.84,32.84 Feralas]Tuer *Yétis Griffes féroces*, *Anciens Griffes féroces* et *Griffes féroces enragés* pour dix *Peaux de yéti griffes féroces*. [QC7733,1 Qualité améliorée] Si un *Peau de yéti en parfait état* tombe, le garder pour Pratt. Vous pouvez partir dès que vous avez les dix peaux ordinaires.
 [A Hunter,Priest,Shaman,Mage,Warlock][G 45.12,25.57 Feralas]Parler à *Gregan Gerbebière* \\ Rendre [QT4142 Visite à Gregan]
 [A IT11242<1][O][OR][QC3909,1-][G 45.12,25.57 Feralas]S'il vous faut encore de la racine d'Evor pour *L'élixir de Videre*, parler à *Gregan Gerbebière*. \\ Acheter *Appât*. Cocher cette étape facultative si vous ignorez l'élixir. Récupérer [CI11141,1][TAR7775-]
 [G 42.39,22 Feralas]Parler à *Croque-roc* \\ Accepter [QA2844 Le garde géant]

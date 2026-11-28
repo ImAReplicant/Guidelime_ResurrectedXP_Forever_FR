@@ -33,7 +33,7 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Rôdeurs* et *Jeunes ours des forêts* \\ Priorité : tuer tous les *Jeunes ours des forêts* que vous croisez \\ [QC52,1 Protéger la frontière] \\ [QC52,2 Protéger la frontière]
 [G 79.8,55.5 Elwynn Forest]Cliquer sur *Cadavre de Rolf* au sol \\ Attention : les *Murlocs* proches peuvent aggro dès que vous cliquez sur *Cadavre de Rolf* \\ *Fourrageurs murlocs* lance *Boire une potion mineure* qui les soigne de 61-68 points de vie \\ Rendre [QT45 La destinée de Rolf] \\ Accepter [QA71 Faire son rapport au garde Thomas]
 [OC]Tuer *Rôdeurs* et *Jeunes ours des forêts* \\ Priorité : tuer tous les *Jeunes ours des forêts* que vous croisez \\ [QC52,1 Protéger la frontière] \\ [QC52,2 Protéger la frontière]
-[G 80.48,55.18,40 Elwynn Forest]Fouiller *Fagot de bois* au sol, au pied des arbres \\ [QC5545,1 Un sac d'embrouilles]
+[G 80.48,55.18,40 Elwynn Forest]Fouiller *Fagots de bois* au sol, au pied des arbres \\ [QC5545,1 Un sac d'embrouilles]
 [G 81.38,66.11 Elwynn Forest]Parler à *Superviseur Raelen* \\ Rendre [QT5545 Un sac d'embrouilles]
 [OC]Tuer *Rôdeurs* et *Jeunes ours des forêts* \\ [QC52,1 Protéger la frontière] \\ [QC52,2 Protéger la frontière]
 [G 76.5,71.9 Elwynn Forest]Parler à *Ormin Pelford* \\ Accepter [QA91733 En aval]
