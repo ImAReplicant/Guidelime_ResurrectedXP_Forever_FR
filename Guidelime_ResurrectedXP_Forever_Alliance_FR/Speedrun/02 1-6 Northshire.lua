@@ -8,12 +8,12 @@ Guidelime.registerGuide([==[
 [A NightElf,Dwarf,Gnome,Skyborne][OC]Vous avez choisi un guide prévu pour les humains. Choisir la même zone de départ que celle où vous commencez
 [A Mage][OC]Noter que vous avez choisi le guide mage mono-cible. Le mono-cible est bien plus sûr que le mage AoE, mais BEAUCOUP plus lent
 [G 48.17,42.94 Elwynn Forest]Parler à *Adjoint Willem* \\ Accepter [QA783 Menace intérieure]
-[A Warrior][G 46.4,40.3,35 Elwynn Forest][G 47.49,41.57 Elwynn Forest][G 50.24,42.29 Elwynn Forest]Tuer *Young Wolves* jusqu'à avoir au moins 10 pièces de cuivre d'objets à vendre \\ Vous apprendrez *Cri de guerre*, ce qui accélère le leveling initial \\ Parler à *Frère Danil* \\ Vendre les objets inutiles \\ Parler à *Llane Beshere* à l'intérieur, en bas \\ [T]Apprendre *Cri de guerre*
+[A Warrior][G 46.4,40.3,35 Elwynn Forest][G 47.49,41.57 Elwynn Forest][G 50.24,42.29 Elwynn Forest]Tuer *Jeunes loups* jusqu'à avoir au moins 10 pièces de cuivre d'objets à vendre \\ Vous apprendrez *Cri de guerre*, ce qui accélère le leveling initial \\ Parler à *Frère Danil* \\ Vendre les objets inutiles \\ Parler à *Llane Beshere* à l'intérieur, en bas \\ [T]Apprendre *Cri de guerre*
 [G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* \\ Rendre [QT783 Menace intérieure] \\ Accepter [QA7 Nettoyer le camp des kobolds]
 [G 48.17,42.94 Elwynn Forest]Parler à *Adjoint Willem* \\ Accepter [QA5261 Eagan le tanneur]
 [G 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT5261 Eagan le tanneur] \\ Accepter [QA33 Les loups derrière la frontière]
 [A Priest,Mage,Warlock][OC][G 47.49,41.57 Elwynn Forest]Une fois que vous avez 50 pièces de cuivre d'objets à vendre : \\ Parler à *Frère Danil* \\ Vendre les objets inutiles \\ Acheter 10 *Eau de source* chez lui \\ Récupérer [CI159,10][TAR152-]
-[O][G 49.05,38.27,45 Elwynn Forest]Tuer *Young Wolves* et *Timber Wolves*. Les fouiller pour leur *Viande de loup coriace* \\ [QC33,1 Les loups derrière la frontière]
+[O][G 49.05,38.27,45 Elwynn Forest]Tuer *Jeunes loups* et *Loups des bois*. Les fouiller pour leur *Viande de loup coriace* \\ [QC33,1 Les loups derrière la frontière]
 [G 47.6,36.72,45 Elwynn Forest]Tuer *Vermines kobolds*. Les fouiller pour *Un livre grignoté* \\ Utiliser *Un livre grignoté* pour lancer la quête \\ Il est important de rendre cette quête dès que *Un livre grignoté* tombe \\ Accepter [QA91741 Un livre grignoté] \\ *Nettoyer le camp des kobolds* (facultatif)[UI247834-]
 [A Warrior,Paladin,Hunter,Rogue][OC][L 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 2)
 [A Priest,Shaman,Mage,Warlock,Druid][OC][L 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 1)

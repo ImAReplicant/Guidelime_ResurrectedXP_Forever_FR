@@ -19,7 +19,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Hunter][G 54.59,32.99 Teldrassil]Parler à *Iverron* \\ Rendre [QT4495 Un bon ami] \\ Accepter [QA3519 Un ami dans le besoin]
 [A Warrior,Hunter][OC]Retourner à l'auberge [H Shadowglen]
 [A Warrior,Hunter][G 57.9,45.1 Teldrassil]Parler à *Tarindrella* \\ Rendre [QT458 La Protectrice sylvestre] \\ Accepter [QA459 La Protectrice sylvestre] \\ Accepter [QA97977 L'appel de la nature]
-[A Druid][G 58.8,39.6 Teldrassil]Parler à *Khardan Fièrelame* \\ Vendre tout votre équipement et votre bâton ! Acheter *Short Staff* chez lui \\ Récupérer [CI2132,1] \\ équiper le Bâton court[TAR3588-][UI2132-]
+[A Druid][G 58.8,39.6 Teldrassil]Parler à *Khardan Fièrelame* \\ Vendre tout votre équipement et votre bâton ! Acheter *Bâton court* chez lui \\ Récupérer [CI2132,1] \\ équiper le Bâton court[TAR3588-][UI2132-]
 [A Warrior][G 58.69,44.27 Teldrassil]Parler à *Conservateur Ilthalaine* \\ Rendre [QT456 L'Equilibre de la nature] \\ Accepter [QA457 L'Equilibre de la nature] \\ Accepter [QA3116 Sceau simple]
 [A Paladin,Shaman,Mage,Warlock][G 58.69,44.27 Teldrassil]Parler à *Conservateur Ilthalaine* \\ Rendre [QT456 L'Equilibre de la nature] \\ Accepter [QA457 L'Equilibre de la nature]
 [A Hunter][G 58.69,44.27 Teldrassil]Parler à *Conservateur Ilthalaine* \\ Rendre [QT456 L'Equilibre de la nature] (choisir la récompense 1) \\ Accepter [QA457 L'Equilibre de la nature] \\ Accepter [QA3117 Sceau gravé]

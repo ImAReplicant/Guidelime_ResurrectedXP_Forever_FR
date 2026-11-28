@@ -32,7 +32,7 @@ Guidelime.registerGuide([==[
 [A Human][G 54,53 Westfall]Parler à *Eclaireur Galiaan* \\ Accepter [QA153 Les masques en cuir rouge]
 [A Dwarf,Gnome,Skyborne][G 54,53 Westfall]Parler à *Eclaireur Galiaan* \\ Accepter [QA153 Les masques en cuir rouge]
 [G 52.86,53.71 Westfall]Parler à *Aubergiste Heather* \\ [V]Acheter nourriture/eau si nécessaire[TAR8931-]
-[OC]Tuer *Jeunes Broche-tripes* et *Jeunes déchireurs*. Les fouiller pour leur *Vulture Meat*, *Snouts* et *Foies* \\ Récupérer [CI729,3] \\ Récupérer [CI731,3] \\ Récupérer [CI723,8] \\ S'il vous manque encore *Le ragoût de la marche de l'Ouest*, fouiller la viande et les groins. S'il vous manque encore *La tourte au foie de Broche-tripes*, fouiller les foies.
+[OC]Tuer *Jeunes Broche-tripes* et *Jeunes déchireurs*. Les fouiller pour leur *Viande filandreuse de vautour*, *Snouts* et *Foies* \\ Récupérer [CI729,3] \\ Récupérer [CI731,3] \\ Récupérer [CI723,8] \\ S'il vous manque encore *Le ragoût de la marche de l'Ouest*, fouiller la viande et les groins. S'il vous manque encore *La tourte au foie de Broche-tripes*, fouiller les foies.
 [G 52.48,52.95 Westfall]Parler à *Alba Lunepâle* \\ Accepter [QA92742 Tester les puits] \\ Accepter [QA92744 Des branchies de Murloc]
 [OC]Tuer *Trappeurs défias* et *Contrebandiers défias*. Les fouiller pour leurs *masques en cuir rouge* \\ [QC12,1 La milice du peuple] \\ [QC12,2 La milice du peuple] \\ [QC153,1 Les masques en cuir rouge]
 [OC][L 40.4,52.7 Westfall]Se rendre à la ferme d'Alexston \\ Avancer les autres objectifs de quête en vous déplaçant \\ (uniquement si vous êtes sur Débuts modestes)
@@ -45,9 +45,9 @@ Guidelime.registerGuide([==[
 [G 36.24,54.52 Westfall]Ouvrir *Coffre d'Alexston*. Le fouiller pour *Une simple boussole* \\ Éviter les monstres devant le bâtiment brûlé. Fouiller par derrière, près de la cheminée. Utiliser la cheminée pour LoS les sorts de *Pillagers* si besoin \\ [QC399,1 Débuts modestes]
 [G 46.07,38.18 Westfall]Utiliser *Échantillon d'eau du puits* au puits de la ferme Molsen \\ [QC92742,2 Tester les puits][UI254545-]
 [OC]Tuer *Trappeurs défias* et *Contrebandiers défias*. Les fouiller pour leurs *masques en cuir rouge* \\ [QC12,1 La milice du peuple] \\ [QC12,2 La milice du peuple] \\ [QC153,1 Les masques en cuir rouge]
-[OC]Tuer *Jeunes Broche-tripes* et *Jeunes déchireurs*. Les fouiller pour leur *Vulture Meat*, *Snouts* et *Foies* \\ Récupérer [CI729,3] \\ Récupérer [CI731,3] \\ Récupérer [CI723,8] \\ S'il vous manque encore *Le ragoût de la marche de l'Ouest*, fouiller la viande et les groins. S'il vous manque encore *La tourte au foie de Broche-tripes*, fouiller les foies.
+[OC]Tuer *Jeunes Broche-tripes* et *Jeunes déchireurs*. Les fouiller pour leur *Viande filandreuse de vautour*, *Snouts* et *Foies* \\ Récupérer [CI729,3] \\ Récupérer [CI731,3] \\ Récupérer [CI723,8] \\ S'il vous manque encore *Le ragoût de la marche de l'Ouest*, fouiller la viande et les groins. S'il vous manque encore *La tourte au foie de Broche-tripes*, fouiller les foies.
 [G 50,22.6,75 Westfall]Se rendre à la ferme Jansen, avancer les autres objectifs de quête en chemin
-[OC]Tuer *Jeunes Broche-tripes* et *Jeunes déchireurs*. Les fouiller pour leur *Vulture Meat*, *Snouts* et *Foies* \\ Récupérer [CI729,3] \\ Récupérer [CI731,3] \\ Récupérer [CI723,8] \\ S'il vous manque encore *Le ragoût de la marche de l'Ouest*, fouiller la viande et les groins. S'il vous manque encore *La tourte au foie de Broche-tripes*, fouiller les foies.
+[OC]Tuer *Jeunes Broche-tripes* et *Jeunes déchireurs*. Les fouiller pour leur *Viande filandreuse de vautour*, *Snouts* et *Foies* \\ Récupérer [CI729,3] \\ Récupérer [CI731,3] \\ Récupérer [CI723,8] \\ S'il vous manque encore *Le ragoût de la marche de l'Ouest*, fouiller la viande et les groins. S'il vous manque encore *La tourte au foie de Broche-tripes*, fouiller les foies.
 [G 49.34,19.27 Westfall]Ouvrir *Penderie de Froncebouille*. Le fouiller pour *Montre de Froncebouille* \\ Vous pouvez fouiller *Penderie de Froncebouille* depuis l'extérieur en orientant bien la caméra \\ Attention à *Benny Blanco*. Il frappe fort \\ [QC64,1 Le cadeau oublié]
 [A Human,Skyborne][G 52.13,10.36,60 Westfall]Tuer *Ecumeurs murlocs* et *Cours-la-côte murlocs*. Les fouiller pour leurs *Yeux* et *Branchies* \\ Récupérer [CI730,3] \\ [QC92744,1 Des branchies de Murloc]
 [A Dwarf,Gnome,Hunter][G 52.13,10.36,60 Westfall]Tuer *Ecumeurs murlocs* et *Cours-la-côte murlocs*. Les fouiller pour leurs *Yeux* et *Branchies* \\ Récupérer [CI730,3] \\ [QC92744,1 Des branchies de Murloc]
@@ -76,7 +76,7 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Gnome][OC][L 56.55,52.64 Westfall]Si vous êtes encore à la colline des Sentinelles, parler à *Thor* \\ Prendre le vol vers [F]Hurlevent[TAR523-]
 [A Skyborne][OC][G 56.55,52.64 Westfall]Si vous êtes à la colline des Sentinelles, aller au maître de vol indiqué
 [A Skyborne][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F]Hurlevent[TAR523-]
-[A Human,Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ [V]Acheter *Scimitar* chez elle, ou mieux à l'hôtel des ventes, et l'équiper en main gauche \\ (uniquement si vous avez au moins 38 pièces d'argent et 15 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
+[A Human,Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ [V]Acheter *Cimeterre* chez elle, ou mieux à l'hôtel des ventes, et l'équiper en main gauche \\ (uniquement si vous avez au moins 38 pièces d'argent et 15 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
 [A Skyborne][OC][L 60.39,75.27 Stormwind City]Parler à *Aubergiste Allison* \\ Lier votre pierre de foyer à [S Stormwind City] \\ (ignorer si votre pierre de foyer est déjà liée à Hurlevent)[TAR6740-]
 [A Skyborne][OC][G 66.8,33.62,20 Stormwind City]Passer par ce point de passage
 [A Skyborne][OC][G 69.12,30.76 Stormwind City]Prendre le tram des profondeurs

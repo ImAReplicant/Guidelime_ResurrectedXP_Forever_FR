@@ -43,7 +43,7 @@ Guidelime.registerGuide([==[
 [A Shaman][A IT17057][OC]Se buffer avec *Respiration aquatique*
 [G 33.2,31.6 Desolace]Tuer *Pinceurs Claquesecs* et *Rampants Claquesecs*. Les fouiller pour *Clé d'argent de Rackmore* \\ [QC6161,1 Revendiquer le trésor de Rackmore !]
 [G 60.86,61.86 Desolace]Parler à *Smeed Fouillevis* \\ Accepter [QA5561 Le rassemblement des kodos]
-[G 69.4,73.4 Desolace]Tuer *Magram Centaurs*. Les fouiller pour leurs *Oreilles* \\ Continuer à tuer *Magram Centaurs* jusqu'à atteindre la réputation *Friendly* avec les centaures du clan Gelkis \\ [QC1387,1 La prime aux centaures] \\ [QC1382,1 Une étrange alliance]
+[G 69.4,73.4 Desolace]Tuer *Magram Centaurs*. Les fouiller pour leurs *Oreilles* \\ Continuer à tuer *Magram Centaurs* jusqu'à atteindre la réputation *amicale* avec les centaures du clan Gelkis \\ [QC1387,1 La prime aux centaures] \\ [QC1382,1 Une étrange alliance]
 [G 69.4,73.4 Desolace]Fouiller *Oreilles de centaure* sur les centaures Magram. [QC1387,1 La prime aux centaures]
 [G 64,91.7,70 Desolace]Tuer *Ravageurs morts-vivant* \\ [QC261,1 Sur le chemin écarlate]
 [G 36.23,79.25 Desolace]Parler à *Uthek la Sage* \\ Rendre [QT1382 Une étrange alliance] \\ Accepter [QA1384 Raid sur les Kolkar]
@@ -68,12 +68,12 @@ Guidelime.registerGuide([==[
 [G 58.26,30.94 Desolace]Sortir de la forteresse de la Hache-tonnerre en sécurité avec *Dalinda Malem* \\ [QC1440,1 Le retour vers Vahlarriel]
 [G 54.2,30.4,50 Desolace]Tuer *Augures de la Lames ardentes*, *Saccageurs de la Lames ardentes*, *Adeptes de la Lames ardentes* et *Gangreliges de la Lames ardentes* \\ [QC97284,1 La vengeance de Vahlarriel] \\ [QC97284,2 La vengeance de Vahlarriel] \\ [QC97284,3 La vengeance de Vahlarriel] \\ [QC97284,4 La vengeance de Vahlarriel]
 [G 38.88,27.16 Desolace]Parler à *Azore Aldamort* \\ Rendre [QT5741 Sceptre de lumière] \\ Accepter [QA6027 Le Livre des Anciens]
-[OC]Tuer *Slitherblades*. Les fouiller pour *Clé d'or de Rackmore* \\ [QC6161,2 Revendiquer le trésor de Rackmore !]
+[OC]Tuer *Ondulames maudits*. Les fouiller pour *Clé d'or de Rackmore* \\ [QC6161,2 Revendiquer le trésor de Rackmore !]
 [OC]Tuer *Chasses-marée Ondulames* et *Sorcières des mers Ondulames*. Les fouiller pour *Sacoche de Karnitol* \\ [QC1456,1 L'épave de Karnitol]
 [OC][G 30.12,10.42,225 Desolace]Nager jusqu'à l'île de Ranazjar
 [G 28.25,6.67 Desolace]Cliquer sur *Statue de serpent* pour invoquer *Seigneur Kragaru* \\ Tuer *Seigneur Kragaru*. Le fouiller pour *Livre des Anciens* \\ [QC6027,1 Le Livre des Anciens]
 [G 30.8,8 Desolace]Tuer *Chasses-marée Ondulames* et *Sorcières des mers Ondulames*. Les fouiller pour *Sacoche de Karnitol* \\ Vous pouvez aussi trouver *Chasses-marée Ondulames* et *Sorcières des mers Ondulames* dans l'eau \\ [QC1456,1 L'épave de Karnitol]
-[G 30.8,8 Desolace]Tuer *Slitherblades*. Les fouiller pour *Clé d'or de Rackmore* \\ [QC6161,2 Revendiquer le trésor de Rackmore !]
+[G 30.8,8 Desolace]Tuer *Ondulames maudits*. Les fouiller pour *Clé d'or de Rackmore* \\ [QC6161,2 Revendiquer le trésor de Rackmore !]
 [G 30,8.71 Desolace]Cliquer sur *Coffre de Rackmore* au sol \\ Rendre [QT6161 Revendiquer le trésor de Rackmore !]
 [G 38.88,27.16 Desolace]Parler à *Azore Aldamort* \\ Rendre [QT6027 Le Livre des Anciens]
 [G 36.23,79.25 Desolace]Parler à *Uthek la Sage* \\ Rendre [QT1384 Raid sur les Kolkar] \\ Accepter [QA1370 Voleur de viande]

@@ -127,8 +127,8 @@ Guidelime.registerGuide([==[
 [A Priest,Shaman,Mage,Warlock,Druid][OC]Prendre le tram des profondeurs vers Hurlevent
 [OC][G 62.4,29.88 Stormwind City]Parler à *Billibub Tournepignon* \\ [V]Acheter *Tube en bronze* chez lui si c'est disponible[TAR5519-]
 [OC][L 57.74,47.87 Stormwind City]Parler à *Baros Alexston* \\ Accepter [QA399 Débuts modestes] \\ (à partir du niveau 15)
-[A Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ Acheter jusqu'à 2 *Scimitars* chez elle si vous en avez les moyens, ou mieux à l'hôtel des ventes \\ Récupérer [CI2027,1] \\ (uniquement si vous avez au moins 38 pièces d'argent et 15 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
-[A Rogue][A IT2027][OC]Équiper *Scimitar* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI2027-]
+[A Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ Acheter jusqu'à 2 *Cimeterres* chez elle si vous en avez les moyens, ou mieux à l'hôtel des ventes \\ Récupérer [CI2027,1] \\ (uniquement si vous avez au moins 38 pièces d'argent et 15 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
+[A Rogue][A IT2027][OC]Équiper *Cimeterre* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI2027-]
 [A Priest,Mage,Warlock][O][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter *Grande baguette magique* si vous en avez les moyens \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Récupérer [CI11288,1] \\ (si c'est une amélioration)[TAR15659-]
 [A Priest,Mage,Warlock][A IT11288][OC]Équiper *Grande baguette magique* \\ (si c'est une amélioration)[UI11288-]
 [A Priest,Mage,Warlock][A IT11288<1][OC][L 52.86,74.82 Stormwind City]Parler à *Ardwyn Cailen* \\ Acheter *Baguette de fonte* chez elle \\ Récupérer [CI5208,1] \\ (uniquement si vous avez au moins 33 pièces d'argent et 40 de cuivre) \\ (si c'est une amélioration)[TAR1312-]

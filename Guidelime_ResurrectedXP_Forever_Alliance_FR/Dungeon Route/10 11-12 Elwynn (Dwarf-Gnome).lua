@@ -60,7 +60,7 @@ Guidelime.registerGuide([==[
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1688 Surena Caledon] \\ Accepter [QA1689 Le lien]
 [A Warlock][OC][G 39.18,86.88,18 Stormwind City][G 37.63,85.95,18 Stormwind City][G 40.03,85.95,18 Stormwind City]Suivre les points de passage lime dans l'ordre
-[A Warlock][G 39.14,84.33 Stormwind City]Au fond de L'Agneau massacré, utiliser *Echarpe de pierre de sang* pour invoquer et tuer *Summoned Voidwalker* \\ [QC1689,1 Le lien][UI6928-]
+[A Warlock][G 39.14,84.33 Stormwind City]Au fond de L'Agneau massacré, utiliser *Echarpe de pierre de sang* pour invoquer et tuer *Marcheur du Vide invoqué* \\ [QC1689,1 Le lien][UI6928-]
 [A Warlock][A Softcore][OC]Commencer à lancer *Connexion vitale* en remontant vers *Gakin le Tisse-noir*, un deathskip arrive
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1689 Le lien]
 [A Warlock][A Softcore][OC]Raccourci facultatif de Comté-de-l'Or : mourir et réapparaître auprès du Gardien des esprits en utilisant *Connexion vitale* et en vous tenant sur le feu de camp à côté[TAR6491-]

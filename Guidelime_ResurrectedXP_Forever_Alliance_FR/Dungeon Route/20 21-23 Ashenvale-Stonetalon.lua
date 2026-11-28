@@ -117,8 +117,8 @@ Guidelime.registerGuide([==[
 [A Warlock][G 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1738 Le cœur du bois] \\ Pour *Succube*, accepter [QA1739 Le lien]
 [A Warlock][OC][G 39.18,86.88,18 Stormwind City][G 37.63,85.95,18 Stormwind City][G 40.03,85.95,18 Stormwind City]Suivre les points de passage lime dans l'ordre
 [A Warlock][OC][G 39.14,84.33 Stormwind City]Aller à l'endroit indiqué
-[A Warlock][OC][L 39.14,84.33 Stormwind City]Se rendre au niveau inférieur de L'Agneau massacré \\ Utiliser *Noyau du cœur du bois* pour faire apparaître *Summoned Succubus*[UI6913-]
-[A Warlock][G 39.14,84.33 Stormwind City]Tuer *Summoned Succubus* \\ [QC1739,1 Le lien][UI6913-]
+[A Warlock][OC][L 39.14,84.33 Stormwind City]Se rendre au niveau inférieur de L'Agneau massacré \\ Utiliser *Noyau du cœur du bois* pour faire apparaître *Succube invoquée*[UI6913-]
+[A Warlock][G 39.14,84.33 Stormwind City]Tuer *Succube invoquée* \\ [QC1739,1 Le lien][UI6913-]
 [A Warlock][O][L 39.14,84.33 Stormwind City]Se rendre au niveau inférieur de L'Agneau massacré \\ Utiliser *Figurine en bois* pour faire apparaître *Figurine en bois* \\ [QC65603,1 Le lien][UI190186-]
 [A Warlock][O][L 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre la reliure de *Incube* [QT65603 Le lien]
 [A Warlock][G 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre la reliure de *Succube* [QT1739 Le lien] \\ Après ce rendu, utiliser *Succube* pour les dégâts ou *Marcheur du Vide* pour la survie.

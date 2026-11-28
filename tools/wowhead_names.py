@@ -9,9 +9,11 @@ Le nom anglais du tooltip sert de verification (search renvoie aussi des homonym
 Usage : python3 tools/wowhead_names.py [--limit N] [--delay S] [--check [--limit N]]
 Sortie : glossaire/trad/29-wowhead.json (section "noms"), fusionne par build_fr.py.
 """
+import argparse
+import contextlib
+import io
 import json
 import os
-import re
 import sys
 import time
 import urllib.error
@@ -20,7 +22,7 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build_fr import Translator, pluralize_fr, singular_candidates  # noqa: E402
+from build_fr import RANK, Translator, meme_nom, pluralize_fr, singular_candidates  # noqa: E402
 
 GL = os.path.join(ROOT, "glossaire")
 OUT = os.path.join(GL, "trad", "29-wowhead.json")
@@ -30,7 +32,6 @@ AGENT = "Mozilla/5.0 (X11; Linux x86_64)"
 KINDS = {"NPC": "npc", "Item": "item", "Quest": "quest", "Spell": "spell", "Object": "object"}
 DELAY = 0.3
 PAUSE = 90
-RANK = re.compile(r"^(.*) \(Rank (\d+)\)$")
 
 
 class Blocked(Exception):
@@ -83,12 +84,6 @@ def tooltip(kind, ident, locale):
     return name.strip("[]").strip() if name else None
 
 
-def same_name(found, wanted):
-    """Vrai si le nom anglais renvoye correspond (pluriel tolere)."""
-    a, b = found.strip().lower(), wanted.strip().lower()
-    return a == b or a == b.rstrip("s") or b == a.rstrip("s")
-
-
 def resolve(name, known, keys, en_ids):
     """Nom FR d'un nom anglais, ou None. `known` = identifiant deja apparie (name_ids.json)."""
     # "Fireball (Rank 2)" : Wowhead ne connait que le sort de base, le client ajoute le rang
@@ -100,13 +95,13 @@ def resolve(name, known, keys, en_ids):
         kind, ident = known.split(":")
         tkind = {"creature": "npc", "item": "item"}.get(kind)
         # le nom anglais de la base Guidelime (en_ids.json) suffit a verifier, sans requete
-        if tkind and same_name(en_ids.get(known, ""), name):
+        if tkind and meme_nom(en_ids.get(known, ""), name):
             fr = tooltip(tkind, ident, "frFR")
             if fr:
                 return fr
     # 3 candidats au plus : chaque essai est une requete reseau
     for cand in ([name] + singular_candidates(name))[:3]:
-        hits = [c for c in suggest(cand) if same_name(c[2], cand)]
+        hits = [c for c in suggest(cand) if meme_nom(c[2], cand)]
         for kind, ident, _ in hits[:3]:
             fr = tooltip(kind, ident, "frFR")
             if fr:
@@ -147,15 +142,45 @@ def check(keys, en_ids, limit):
     print("identiques : %d | differents : %d | non resolus : %d" % (same, diff, miss))
 
 
+def parser():
+    """Arguments de la ligne de commande ; argparse refuse un argument inconnu ou sans valeur."""
+    p = argparse.ArgumentParser(
+        description="Complete les noms restants via la base Wowhead Forever (locale frFR).")
+    p.add_argument("--delay", type=float, default=DELAY, help="pause entre deux requetes (s)")
+    p.add_argument("--limit", type=int, default=0, help="nombre de noms a interroger")
+    p.add_argument("--check", action="store_true", help="comparer Wowhead au dump client")
+    p.add_argument("--selftest", action="store_true", help="auto-controle hors reseau")
+    return p
+
+
+def selftest():
+    """Auto-controle hors reseau : python3 tools/wowhead_names.py --selftest"""
+    p = parser()
+    assert p.parse_args(["--limit", "5", "--delay", "0.1"]).limit == 5
+    assert p.parse_args(["--check"]).check
+    # argparse ecrit son usage sur stderr : on le fait taire, la CI n'a pas a le lire
+    with contextlib.redirect_stderr(io.StringIO()):
+        for mauvais in (["--bidon"], ["--delay"]):
+            try:
+                p.parse_args(mauvais)
+            except SystemExit:
+                pass
+            else:
+                raise AssertionError("%s : refus attendu" % mauvais)
+    print("selftest : OK")
+
+
 def main():
     global DELAY
-    args = sys.argv[1:]
-    if "--delay" in args:
-        DELAY = float(args[args.index("--delay") + 1])
-    limit = int(args[args.index("--limit") + 1]) if "--limit" in args else 0
+    args = parser().parse_args()
+    if args.selftest:
+        selftest()
+        return 0
+    DELAY = args.delay
+    limit = args.limit
     keys = json.load(open(os.path.join(GL, "name_ids.json"), encoding="utf-8"))
     en_ids = json.load(open(os.path.join(GL, "en_ids.json"), encoding="utf-8"))
-    if "--check" in args:
+    if args.check:
         check(keys, en_ids, limit or 100)
         return
     t = Translator()
@@ -164,10 +189,18 @@ def main():
         done = json.load(open(OUT, encoding="utf-8")).get("noms", {})
         # une traduction contenant un crochet casserait les balises du guide
         done = {k: v for k, v in done.items() if "[" not in v and "]" not in v}
-    todo = [n for n in sorted(t.cles["noms"]) if t.resolve_name(n) is None and n not in done]
+    # les noms les plus cites d'abord : un PNJ vu 40 fois compte plus qu'un fragment vu une fois,
+    # et un --limit sert alors les noms qui pesent vraiment dans les guides
+    todo = [n for n in sorted(t.cles["noms"], key=lambda n: -t.cles["noms"][n])
+            if t.resolve_name(n) is None and n not in done]
     if limit:
         todo = todo[:limit]
     print("noms a interroger :", len(todo), "| deja resolus par Wowhead :", len(done))
+
+    def save():
+        json.dump({"noms": done}, open(OUT, "w", encoding="utf-8"),
+                  ensure_ascii=False, indent=0, sort_keys=True)
+
     found = 0
     for i, name in enumerate(todo, 1):
         for attempt in range(4):
@@ -176,6 +209,8 @@ def main():
                 break
             except Blocked:
                 print("  403 de Wowhead : pause de %d s" % PAUSE)
+                # sauver avant la pause : une interruption pendant l'attente ne doit rien perdre
+                save()
                 time.sleep(PAUSE)
         else:
             print("  403 persistant apres %d noms : arret, relancer plus tard" % i)
@@ -185,9 +220,8 @@ def main():
             found += 1
         if i % 25 == 0 or i == len(todo):
             print("  %d/%d | resolus %d | echecs %d" % (i, len(todo), found, i - found))
-            json.dump({"noms": done}, open(OUT, "w", encoding="utf-8"),
-                      ensure_ascii=False, indent=0, sort_keys=True)
-    json.dump({"noms": done}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
+            save()
+    save()
     print("noms resolus via Wowhead :", len(done), "->", OUT)
 
 

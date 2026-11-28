@@ -6,8 +6,8 @@ ici ; les deux addons peuvent être installés en même temps (groupes de guides
 
 **Périmètre traduit : `Speedrun/` (60 guides), `Dungeon Route/` (57) et `Riverglades/` (4), soit 121 guides.
 `Dungeon Quests/` (24) et `Mage AoE/` (20) ne sont pas traduits** — ils restent disponibles en anglais
-dans l'addon d'origine. Pour les ajouter : ajouter les deux dossiers à `DIRS` dans les quatre scripts de
-`tools/` (`extract.py`, `build_fr.py`, `gen_dump.py`, `validate.py`), relancer la chaîne, puis traduire les
+dans l'addon d'origine. Pour les ajouter : ajouter les deux dossiers à `DIRS` dans `tools/addon.py` (seul
+endroit à éditer : build, extraction, dump et validation le lisent là), relancer la chaîne, puis traduire les
 nouvelles chaînes listées dans `RAPPORT-traduction.md`.
 
 ## Installation
@@ -56,8 +56,9 @@ python3 tools/wowhead_names.py  # 1b. complète les noms restants via la base Wo
 python3 tools/build_fr.py       # 2. génère l'addon FR + RAPPORT-traduction.md
 python3 tools/build_fr.py --selftest   #    auto-contrôle des heuristiques (pluriel, registre, rangs)
 python3 tools/validate.py       # 3. vérifie l'intégrité (code de sortie 1 si erreur)
-python3 tools/show.py clauses 0 200 --reste   # aide : affiche les unités non traduites
 ```
+
+Les unités restant à traduire sont listées par `RAPPORT-traduction.md`, régénéré à chaque build.
 
 ### Résolution automatique des noms
 
@@ -68,7 +69,12 @@ python3 tools/show.py clauses 0 200 --reste   # aide : affiche les unités non t
 3. **via l'identifiant de la balise** : le nom est apparié aux `[CI…]`/`[UI…]`/`[TAR…]` de la même ligne
    (`*Vulture Meat*` + `[CI729,3]` → item 729 → « Viande filandreuse de vautour »). Les appariements
    ambigus (votes contradictoires) sont ignorés ;
-4. **titres de quêtes** cités dans la prose, via `questsDB_frFR` puis les dictionnaires de quêtes
+4. **titre abrégé** (`Sunfish` pour `Spotted Sunfish`, `Fins` pour `Murloc Fins`) : si une seule
+   entrée des bases se termine par ce nom, elle fait foi ; un pluriel du guide rapproche aussi les
+   bases au singulier (`Wings` / `Buzzard Wing`), et plusieurs candidats valent l'anglais. Chaque
+   résolution par cette règle est publiée en tableau dans `RAPPORT-traduction.md`, section « Noms
+   abrégés résolus par suffixe », parce que c'est la règle la plus heuristique de la chaîne ;
+5. **titres de quêtes** cités dans la prose, via `questsDB_frFR` puis les dictionnaires de quêtes
    importés (`30-client.json`, `32-sv.json`, `31-quetes-manuelles.json`).
 
 Le résultat est écrit dans `glossaire/auto_noms_ids.json` (nom → nom FR), `glossaire/name_ids.json`
@@ -78,6 +84,11 @@ Le résultat est écrit dans `glossaire/auto_noms_ids.json` (nom → nom FR), `g
 Les noms importés du client (`30-client.json`) sont appariés par identifiant et ne remplacent jamais un nom
 des bases Guidelime frFR : `build_fr.py` écarte les entrées en conflit, elles ne servent que pour le contenu
 absent de ces bases. `29-wowhead.json` reçoit le même traitement.
+
+Une correction manuelle de nom va dans un fichier **numéroté après 32** (`33-noms-verifies.json`) : elle
+gagne sur ces sources. Le build échoue si deux fichiers **dont aucun n'est une source appariée** donnent
+deux valeurs pour la même clé, et se contente d'un avertissement quand une source appariée écrase une
+correction manuelle placée trop tôt.
 
 ### Compléter les noms restants via Wowhead (sans lancer WoW)
 
@@ -122,6 +133,13 @@ python3 tools/build_fr.py && python3 tools/validate.py
 `import_dump.py` écrit `glossaire/trad/30-client.json` (sections `noms` et `quetes`) et `import_sv.py`
 `glossaire/trad/32-sv.json`, fusionnés comme les autres fichiers de glossaire. À relancer après chaque
 ajout de guide.
+
+`import_dump.py` écarte trois familles de paires et compte chaque cause dans sa sortie
+(`ecartes : N identifiant, N partage, N nom vole`) : un identifiant dont la base Guidelime donne un
+autre nom anglais, un identifiant revendiqué par plusieurs noms différents que les bases ne départagent
+pas, et un nom français déjà porté par une autre entrée des bases (une bête qui prendrait le nom de
+l'objet qu'elle lâche, `murlocs` → « Aileron de murloc »). Un nom manquant après un import vient souvent
+de là ; son garde-fou se contrôle avec `python3 tools/import_dump.py --selftest`.
 
 `tools/extract.py` lit les bases de Guidelime ; par défaut dans `/tmp/gl/Guidelime`, sinon :
 `GUIDELIME_DIR=/chemin/vers/Guidelime python3 tools/extract.py`.

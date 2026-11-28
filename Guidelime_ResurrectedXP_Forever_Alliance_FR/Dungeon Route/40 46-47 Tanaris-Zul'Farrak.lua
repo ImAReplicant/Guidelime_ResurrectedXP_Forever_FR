@@ -51,7 +51,7 @@ Guidelime.registerGuide([==[
 [G 80.18,75.88 Thousand Needles]Parler à *Pozzik* \\ Rendre [QT1194 Les schémas de Rizzle]
 [O]Supprimer *Echantillon de minerai d'Indurium*, vous n'en avez pas besoin [CI5866,0-]
 [O]Tuer *Rocs*. Les fouiller pour leurs *Gésiers* \\ Ne pas faire de détour pour terminer ceci \\ [QC1452,1 Le Kocktail Kalimdor de Rhapsody]
-[O][L 60.4,24.6 Tanaris][L 63.6,31 Tanaris]Tuer *Bandits Bats-le-désert* et *Wastewander Thieves*. Les fouiller pour leurs *Outres de Bat-le-désert* \\ Les tuer en allant au port de Steamwheedle. Ne pas terminer ça tout de suite \\ [QC1690,1 Châtier les Bat-le-désert] \\ [QC1690,2 Châtier les Bat-le-désert] \\ [QC1707,1 Prime de la poche à eau]
+[O][L 60.4,24.6 Tanaris][L 63.6,31 Tanaris]Tuer *Bandits Bats-le-désert* et *Larrons Bats-le-désert*. Les fouiller pour leurs *Outres de Bat-le-désert* \\ Les tuer en allant au port de Steamwheedle. Ne pas terminer ça tout de suite \\ [QC1690,1 Châtier les Bat-le-désert] \\ [QC1690,2 Châtier les Bat-le-désert] \\ [QC1707,1 Prime de la poche à eau]
 [OC][G 50.5,18.52 Tanaris]Retourner à Tanaris
 [A Hunter][OC][G 52.25,28 Tanaris]Aller à l'endroit indiqué
 [A Hunter][OC][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Reprendre votre familier principal si vous l'avez mis à l'écurie ici plus tôt[TAR9985-]
@@ -59,8 +59,8 @@ Guidelime.registerGuide([==[
 [G 66.99,22.35 Tanaris]Parler à *Yeh'kinya* \\ Accepter [QA3520 Esprits de Hurleurs]
 [O][L 67.59,23.15 Tanaris]Parler à *Maître des quais Pétivape* au port de Steamwheedle \\ Rendre [QT95296 Transport et manutention] \\ Pour reporter cette visite facultative, cocher cette étape.
 [G 67.06,23.89 Tanaris][G 67.11,23.98 Tanaris]Parler à *Chef de la sécurité Vizisanie* et *Stoley* \\ Accepter [QA8366 Le racket des Mers du sud] \\ Rendre [QT2872 Les dettes de Stoley] \\ Accepter [QA2873 Chargement de Stoley]
-[G 63.93,31.6 Tanaris][L 60.14,23.42 Tanaris]Tuer *Bandits Bats-le-désert* et *Wastewander Thieves*. Les fouiller pour leurs *Outres de Bat-le-désert* \\ [QC1690,1 Châtier les Bat-le-désert] \\ [QC1690,2 Châtier les Bat-le-désert] \\ [QC1707,1 Prime de la poche à eau]
-[G 63.93,31.6 Tanaris]Tuer *Bandits Bats-le-désert* et *Wastewander Thieves*. [QC1690,1 Châtier les Bat-le-désert] \\ [QC1690,2 Châtier les Bat-le-désert]
+[G 63.93,31.6 Tanaris][L 60.14,23.42 Tanaris]Tuer *Bandits Bats-le-désert* et *Larrons Bats-le-désert*. Les fouiller pour leurs *Outres de Bat-le-désert* \\ [QC1690,1 Châtier les Bat-le-désert] \\ [QC1690,2 Châtier les Bat-le-désert] \\ [QC1707,1 Prime de la poche à eau]
+[G 63.93,31.6 Tanaris]Tuer *Bandits Bats-le-désert* et *Larrons Bats-le-désert*. [QC1690,1 Châtier les Bat-le-désert] \\ [QC1690,2 Châtier les Bat-le-désert]
 [OC][G 52.3,28.92 Tanaris]Aller à l'endroit indiqué
 [OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Déposer les objets suivants à la banque : \\ *Rapport sur la bière brune du Sot* \\ *Gésier de roc* (si vous en avez)[TAR7799-]
 [G 52.46,28.51 Tanaris][G 52.49,28.45 Tanaris]Parler à *Ingénieur en chef Vizisanie* et *Opérateur du robinet Trimballot* \\ Rendre [QT1690 Châtier les Bat-le-désert] \\ Rendre [QT1707 Prime de la poche à eau]

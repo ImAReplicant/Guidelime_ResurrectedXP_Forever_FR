@@ -75,7 +75,7 @@ Guidelime.registerGuide([==[
 [OC][G 28.1,31.4,100 Duskwood]Se diriger vers *Abercrombie* dans le bois de la Pénombre
 [OC]Tuer *Jeunes veuves noires* en allant vers *Abercrombie*. Les fouiller pour *Fioles de venin d'araignée* \\ Ne pas faire de détour pour valider cet objectif maintenant, vous le ferez plus tard \\ [QC101,2 Le Totem d'affliction]
 [G 28.11,31.47 Duskwood]Parler à *Abercrombie* \\ Rendre [QT159 Livrer le Suc] \\ Accepter [QA133 L'épouvantail à goules]
-[G 24.26,32.9 Duskwood]Tuer *Répandeurs de peste*. Les fouiller pour leurs *Ribs* et *Crocs* \\ D'autres *Goules pourries* peuvent aussi lâcher *Ribs* et *Crocs*, mais se concentrer sur *Répandeurs de peste* \\ [QC58,1 Les Veilleurs] \\ [QC133,1 L'épouvantail à goules] \\ [QC101,1 Le Totem d'affliction]
+[G 24.26,32.9 Duskwood]Tuer *Répandeurs de peste*. Les fouiller pour leurs *Côtes de goule* et *Crocs* \\ D'autres *Goules pourries* peuvent aussi lâcher *Côtes de goule* et *Crocs*, mais se concentrer sur *Répandeurs de peste* \\ [QC58,1 Les Veilleurs] \\ [QC133,1 L'épouvantail à goules] \\ [QC101,1 Le Totem d'affliction]
 [G 24.26,32.9 Duskwood]Tuer *Répandeurs de peste*. [QC58,1 Les Veilleurs]
 [G 24.26,32.9 Duskwood]Fouiller *Côtes de goule* sur les goules ici. [QC133,1 L'épouvantail à goules]
 [G 28.11,31.47 Duskwood]Parler à *Abercrombie* \\ Rendre [QT133 L'épouvantail à goules] \\ Accepter [QA134 Les ogres voleurs]
@@ -91,11 +91,11 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Guerriers Brisepoings* et *Sous-chef Brisepoings* \\ [QC96138,1 Arc de Merrick] \\ [QC96138,2 Arc de Merrick]
 [G 33.42,76.36 Duskwood]Fouiller *Caisse d'Abercrombie* au sol \\ [QC134,1 Les ogres voleurs]
 [OC][L 34.63,77.87 Duskwood]Entrer dans la grotte des ogres Vul'Gol \\ (si vous avez pris Les yeux dans les étoiles)
-[O][L 37.98,79.9 Duskwood][L 36.81,83.78 Duskwood]Tuer *Zzarc' Vul*. Le fouiller pour son *Monocle* \\ *Zzarc' Vul* a 2 points d'apparition dans la grotte \\ [QC181,1 Les yeux dans les étoiles]
+[O][L 37.98,79.9 Duskwood][L 36.81,83.78 Duskwood]Tuer *Zzarc' Vul*. Le fouiller pour son *Monocle d'ogre* \\ *Zzarc' Vul* a 2 points d'apparition dans la grotte \\ [QC181,1 Les yeux dans les étoiles]
 [OC][L 33.63,72.35 Duskwood]Tuer *Guerriers Brisepoings* et *Sous-chef Brisepoings* \\ [QC96138,1 Arc de Merrick] \\ [QC96138,2 Arc de Merrick]
 [OC][L 31.6,59.4 Duskwood][L 34.4,54.6 Duskwood][L 28.6,49.4 Duskwood][L 32.8,35.2 Duskwood][L 23.6,36.6 Duskwood]Tuer *Jeunes veuves noires* et *Solitaires putrides*. Les fouiller pour leur *Venin d'araignée* \\ [QC101,2 Le Totem d'affliction]
 [A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][QC79362,1 Bouclier de Grant] \\ Tuer *Démons squelettes* et *Squelettes infernals*. Les fouiller pour *Masse de Grant*
-[G 21.21,47.07 Duskwood]Tuer *Démons squelettes* et *Squelettes infernals*. Les fouiller pour leurs *Fingers* \\ [QC101,3 Le Totem d'affliction]
+[G 21.21,47.07 Duskwood]Tuer *Démons squelettes* et *Squelettes infernals*. Les fouiller pour leurs *Doigts de squelette* \\ [QC101,3 Le Totem d'affliction]
 [G 23.6,36.6 Duskwood]Tuer *Jeunes veuves noires* et *Solitaires putrides*. Terminer de les fouiller pour leur *Venin d'araignée* \\ [QC101,2 Le Totem d'affliction]
 [G 28.11,31.47 Duskwood]Parler à *Abercrombie* \\ Rendre [QT134 Les ogres voleurs] \\ Accepter [QA160 Une lettre pour le Maire]
 [G 17.72,29.07 Duskwood]Cliquer sur *Un tombeau dégradé par les intempéries* \\ Accepter [QA225 La tombe effritée]
@@ -116,11 +116,11 @@ Guidelime.registerGuide([==[
 [G 71.93,46.41 Duskwood]Parler à *Seigneur Ello Bouclenoire* \\ Rendre [QT252 La traduction pour Ello]
 [G 71.93,46.41 Duskwood]Parler à *Seigneur Ello Bouclenoire* \\ Accepter [QA253 La fiancée de l'Embaumeur]
 [G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Comté-de-Duskwood. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT97 La légende de Stalvan] \\ Accepter [QA98 La légende de Stalvan] \\ Rendre [QT227 Morgan Ladimore] \\ Accepter [QA228 Mor'Ladim]
-[O]Jeter *The Story of Morgan Ladimore* [CI2154,0-]
+[O]Jeter *L'histoire de Morgan Ladimore* [CI2154,0-]
 [G 75.3,48.05 Duskwood]Parler à *Calor* \\ Rendre [QT221 Worgens dans les bois] \\ Accepter [QA222 Worgens dans les bois]
 [G 72.55,33.54 Duskwood]Parler à *Gardien Backus*. Il patrouille sur la route au nord de Comté-de-Duskwood \\ Rendre [QT1244 Un diplomate a disparu] \\ Accepter [QA1245 Un diplomate a disparu]
 [O][G 78.35,35.95 Duskwood]Fouiller *Larme de Tilloa* au sol \\ [QC335,1 Un noble brassage]
-[G 77.3,36.2 Duskwood]Tuer *Stalvan Mantebrume*. Le fouiller pour son *Family Ring* \\ *Stalvan Mantebrume* frappe assez fort. Le kiter jusqu'en ville et demander l'aide des *Watchers* si besoin \\ [QC98,1 La légende de Stalvan]
+[G 77.3,36.2 Duskwood]Tuer *Stalvan Mantebrume*. Le fouiller pour son *Chevalière des Mantebrume* \\ *Stalvan Mantebrume* frappe assez fort. Le kiter jusqu'en ville et demander l'aide des *Watchers* si besoin \\ [QC98,1 La légende de Stalvan]
 [L 78.35,35.95 Duskwood]Terminer ceci avant de continuer \\ Fouiller *Larme de Tilloa* au sol \\ [QC335,1 Un noble brassage]
 [G 75.81,45.29 Duskwood]Parler à *Madame Eva* à l'intérieur \\ Rendre [QT98 La légende de Stalvan] \\ Rendre [QT101 Le Totem d'affliction]
 [O][L 79.8,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Rendre [QT181 Les yeux dans les étoiles] \\ (uniquement si vous avez rendu la partie précédente)
@@ -131,7 +131,7 @@ Guidelime.registerGuide([==[
 [A Druid][L 62.33,81.77 Duskwood][L 61.3,74.36 Duskwood][L 65.1,73.91 Duskwood][L 64.14,68.49 Duskwood][XP31+43180 Farmer jusqu'à 43180/50800 xp dans le niveau 31] \\ Tuer *Worgens Plaies-de-nuit* jusqu'à ce que la recharge de votre pierre de foyer passe sous 25 minutes \\ Si vous comptez tout faire d'une traite ou n'aurez pas beaucoup d'expérience reposée jusqu'au niveau 38, envisager de farmer jusqu'au niveau 32 : cela vous aidera à atteindre un palier d'expérience au niveau 38 requis plus tard
 [OC][L 62.33,81.77 Duskwood][L 61.3,74.36 Duskwood][L 65.1,73.91 Duskwood][L 64.14,68.49 Duskwood]Continuer à tuer *Worgens Plaies-de-nuit* jusqu'à fouiller *Un vieux livre d'histoire* \\ Ne pas lancer encore la quête associée \\ Récupérer [CI2794,1] \\ (ignorer si vous avez déjà rendu Un vieux livre d'histoire)
 [L 62.33,81.77 Duskwood][L 61.3,74.36 Duskwood][L 65.1,73.91 Duskwood][L 64.14,68.49 Duskwood]Continuer à tuer *Worgens Plaies-de-nuit* jusqu'à ce que la recharge de votre pierre de foyer passe sous 25 minutes \\ (cocher une fois la recharge de votre pierre de foyer sous 25 min)
-[G 28.86,30.77 Duskwood]Cliquer sur *Boue du tombeau d'Eliza* pour invoquer *Eliza* \\ Tuer *Eliza*. La fouiller pour *Embalmer's Heart* \\ *Eliza* lance *Éclair de givre* et *Nova de givre* en plus d'invoquer plusieurs *Guards* \\ Cette quête est difficile. Ignorer cette étape si vous ne pouvez pas la faire en solo \\ [QC253,1 La fiancée de l'Embaumeur]
+[G 28.86,30.77 Duskwood]Cliquer sur *Boue du tombeau d'Eliza* pour invoquer *Eliza* \\ Tuer *Eliza*. La fouiller pour *Coeur de l'Embaumeur* \\ *Eliza* lance *Éclair de givre* et *Nova de givre* en plus d'invoquer plusieurs *Guards* \\ Cette quête est difficile. Ignorer cette étape si vous ne pouvez pas la faire en solo \\ [QC253,1 La fiancée de l'Embaumeur]
 [OC]S'ouvrir un chemin jusqu'au 2e étage de la maison \\ Équiper *Fléau de Morbent* en main gauche \\ Utiliser *Fléau de Morbent* sur *Morbent Lagangrène* pour l'affaiblir \\ Penser à rééquiper votre arme et votre main gauche après l'avoir affaibli \\ (si vous avez pris Morbent Fel)[UI7297-]
 [O][L 16.9,33.4 Duskwood]Tuer *Morbent Lagangrène* \\ Cette quête peut être difficile. Vous pouvez ignorer cette étape et revenir à un niveau supérieur si vous voulez \\ [QC55,1 Morbent Fel][UI7297-]
 [OC][G 19.59,37.28 Duskwood]Approcher de la patrouille de Mor'Ladim dans le cimetière. [QC228,1-]

@@ -25,7 +25,7 @@ Guidelime.registerGuide([==[
 [OR][QT968 -][A Priest,Mage,Warlock,Druid][O]Vérifier les corps des *Disciples du Crépuscule* et des *Nervis du crépuscule* pour *Livre : Les puissances d'en-bas* facultatif \\ Attention : *Disciples du Crépuscule* lancent *Renouvellement* et un *Soigner* de 3 secondes \\ Récupérer [CI5352,1] \\ Cocher ce rappel en quittant le camp si vous ignorez le livre.
 [G 38.95,86.81 Darkshore]Découvrir Le Glaive du Maître \\ [QC944,1 Le Glaive du Maître]
 [OC]Utiliser *Fiole de divination* et le poser au sol
-[G 38.54,86.05 Darkshore]Cliquer sur *Fiole de divination* au sol \\ Rendre [QT944 Le Glaive du Maître] \\ Accepter [QA949 Le camp du Marteau du crépuscule][UI5251-]
+[G 38.54,86.05 Darkshore]Cliquer sur *Coupe de divination* au sol \\ Rendre [QT944 Le Glaive du Maître] \\ Accepter [QA949 Le camp du Marteau du crépuscule][UI5251-]
 [G 38.54,86.05 Darkshore]Cliquer sur *Tome du crépuscule* sur le socle nord \\ Rendre [QT949 Le camp du Marteau du crépuscule] \\ Accepter [QA950 La page qui rend fou] \\ Accepter [QA98042 Rira bien qui rira le dernier]
 [A Warrior,Paladin,Rogue,Shaman][OC]Tuer *Disciples du Crépuscule* et *Nervis du crépuscule*. Les fouiller pour *Œil sans égal* \\ Attention : *Nervis du crépuscule* peuvent vous *Désarmement* pendant 6 secondes \\ Attention : *Disciples du Crépuscule* lancent *Renouvellement* et un *Soigner* de 3 secondes \\ [QC98042,1 Rira bien qui rira le dernier]
 [A Priest,Mage,Warlock,Druid][OC]Tuer *Disciples du Crépuscule* et *Nervis du crépuscule*. Les fouiller pour *Œil sans égal* \\ Attention : *Disciples du Crépuscule* lancent *Renouvellement* et un *Soigner* de 3 secondes \\ [QC98042,1 Rira bien qui rira le dernier]

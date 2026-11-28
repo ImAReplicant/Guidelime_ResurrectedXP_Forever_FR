@@ -93,8 +93,8 @@ Guidelime.registerGuide([==[
 [A Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe[TAR918-]
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe[TAR5479-][TAR5480-]
 [A Human,Paladin][G 63.84,72.21 Stormwind City]Parler à *Stephanie Turner* \\ Rendre [QT1643 Le Tome de divinité] \\ Accepter [QA1644 Le Tome de divinité] \\ Rendre [QA1644-][QT1644 Le Tome de divinité] \\ Accepter [QA1780 Le Tome de divinité]
-[A Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ Acheter jusqu'à 2 *Scimitars* chez elle si vous en avez les moyens, ou quelque chose de mieux ou moins cher à l'hôtel des ventes \\ Équiper les deux au niveau 14 \\ Récupérer [CI2027,2] \\ (uniquement si vous avez au moins 38 pièces d'argent et 15 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
-[A Rogue][A IT2027][OC]Équiper *Scimitar* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI2027-]
+[A Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ Acheter jusqu'à 2 *Cimeterres* chez elle si vous en avez les moyens, ou quelque chose de mieux ou moins cher à l'hôtel des ventes \\ Équiper les deux au niveau 14 \\ Récupérer [CI2027,2] \\ (uniquement si vous avez au moins 38 pièces d'argent et 15 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
+[A Rogue][A IT2027][OC]Équiper *Cimeterre* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI2027-]
 [A Hunter][G 55.09,69.77 Stormwind City]Parler à *Catherine Leland* \\ Acheter un *Verroterie brillante* et trois *Asticots* chez elle. C'est pour une quête à 900 xp \\ Récupérer [CI6529,1] \\ Récupérer [CI6530,3][TAR5494-]
 [A Hunter][G 26.12,47.03 Stormwind City]Parler à *Gilbert Gray* \\ Accepter [QA95065 L'heure de la pêche] \\ Rendre [QT95065 L'heure de la pêche]
 [A Hunter][A First Aid1][OC][G 22.61,56.08 Stormwind City]Monter votre *Secourisme* en attendant le bateau pour Sombrivage si besoin \\ Prendre le bateau pour Sombrivage

@@ -122,7 +122,7 @@ Guidelime.registerGuide([==[
 [A Mage][G 43.25,66.19 Elwynn Forest]Parler à *Zaldimar Wefhellt* \\ [T]Apprendre vos sorts de classe[TAR328-]
 [A Priest][G 43.28,65.72 Elwynn Forest]Parler à *Prêtresse Josetta* \\ Rendre [QT5624 Vêtements de la Lumière] \\ Apprendre vos sorts de classe
 [A Rogue][G 43.87,65.94 Elwynn Forest]Parler à *Keryn Sylvius* \\ [T]Apprendre vos sorts de classe[TAR917-]
-[A Cooking<50][O][L 52.24,62.92 Elwynn Forest][L 53.84,60.95 Elwynn Forest][L 56.79,60.34 Elwynn Forest][L 59.03,60.67 Elwynn Forest]Tuer *Mangy Wolves*. Les fouiller pour leur Viande de loup filandreuse \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les loups que vous croisez \\ Récupérer [CI2672,50] \\ (ignorer si vous êtes déjà dans la mine de Jasperlode)
+[A Cooking<50][O][L 52.24,62.92 Elwynn Forest][L 53.84,60.95 Elwynn Forest][L 56.79,60.34 Elwynn Forest][L 59.03,60.67 Elwynn Forest]Tuer *Loups galeux*. Les fouiller pour leur Viande de loup filandreuse \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les loups que vous croisez \\ Récupérer [CI2672,50] \\ (ignorer si vous êtes déjà dans la mine de Jasperlode)
 [A Warrior,Paladin,Rogue][OC][L 43.39,65.55 Elwynn Forest]Parler à *Michelle Belle* \\ [T]Apprendre *Secourisme* \\ (uniquement si vous avez au moins 1 pièce d'argent)[TAR2329-]
 [OC][L 43.96,65.92 Elwynn Forest]Parler à *Brog Lacouenne* \\ Acheter *Petite bourse brune* si nécessaire \\ (uniquement si vous avez au moins 12 pièces d'argent et 50 de cuivre)[TAR151-] Cocher cette étape une fois terminé.
 [A Warrior,Rogue][OC][L 43.77,65.8 Elwynn Forest]Parler à *Aubergiste Farley* \\ Acheter jusqu'à 20 *Dalaran piquant* chez lui si vous en avez les moyens[TAR295-] Cocher cette étape une fois terminé.
@@ -147,7 +147,7 @@ Guidelime.registerGuide([==[
 [A Paladin][A IT3239][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI3239-]
 [OC][G 61.65,53.61,15 Elwynn Forest]Entrer dans la mine de Jasperlode
 [G 60.39,50.16 Elwynn Forest]Suivre le sentier central pour explorer la mine de Jasperlode \\ [QC76,1 La mine Veine-de-jaspe]
-[A Cooking<50][O][L 69.35,67.45 Elwynn Forest][L 67.24,63.88 Elwynn Forest][L 63.75,64.71 Elwynn Forest]Tuer *Gray Forest Wolves*. Les fouiller pour leur Viande de loup filandreuse \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les loups que vous croisez \\ Récupérer [CI2672,50]
+[A Cooking<50][O][L 69.35,67.45 Elwynn Forest][L 67.24,63.88 Elwynn Forest][L 63.75,64.71 Elwynn Forest]Tuer *Loups forestiers gris*. Les fouiller pour leur Viande de loup filandreuse \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les loups que vous croisez \\ Récupérer [CI2672,50]
 [OC][L 61.38,48.93 Elwynn Forest]Tuer *Géosculpteur Yip*. Le fouiller pour *La Géomancie pour les jeunes sorciers curieux* \\ Il invoque trois *Grondeurs*. Ignorer cette étape si vous ne pouvez pas le tuer \\ [QC91777,1 Des livres rares]
 [OC][L 62.11,48.01 Elwynn Forest]Tuer *Mère Croc*. La fouiller pour *Petit manuel des arcanes : La Magie en toute simplicité* \\ Elle lance Filet et Poison. Ignorer cette étape si vous ne pouvez pas la tuer \\ [QC91777,2 Des livres rares]
 [OC][L 58.44,52.61 Elwynn Forest]Utiliser le passage marqué dans les collines pour retourner à l'abbaye de Comté-du-Nord et récupérer votre arme \\ (uniquement si Des livres rares est terminée)
@@ -163,7 +163,7 @@ Guidelime.registerGuide([==[
 [OC]Kiter *Jeune ours des forêts* vers *Garde Thomas* \\ Accepter *Protéger la frontière* auprès de *Garde Thomas* avant que les gardes ne tuent *Jeune ours des forêts* proche pour valider. S'il meurt avant, tuer les ours normalement plus tard.
 [G 73.97,72.18 Elwynn Forest]Parler à *Garde Thomas* \\ Rendre [QT35 Inquiétudes supplémentaires] \\ Accepter [QA37 Trouver les gardes disparus] \\ Accepter [QA52 Protéger la frontière]
 [O]Tuer *Rôdeurs* et *Jeunes ours des forêts* \\ Priorité : tuer tous les *Jeunes ours des forêts* que vous croisez \\ [QC52,1 Protéger la frontière] \\ [QC52,2 Protéger la frontière]
-[A Cooking<50][O][L 73.68,67.98 Elwynn Forest][L 72.28,65.28 Elwynn Forest][L 71.6,61.29 Elwynn Forest]Tuer *Gray Forest Wolves* et *Rôdeurs*. Les fouiller pour leur Viande de loup filandreuse \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les loups que vous croisez \\ Récupérer [CI2672,50]
+[A Cooking<50][O][L 73.68,67.98 Elwynn Forest][L 72.28,65.28 Elwynn Forest][L 71.6,61.29 Elwynn Forest]Tuer *Loups forestiers gris* et *Rôdeurs*. Les fouiller pour leur Viande de loup filandreuse \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les loups que vous croisez \\ Récupérer [CI2672,50]
 [G 72.66,60.33 Elwynn Forest]Cliquer sur *Un corps à moitié dévoré* au sol \\ Rendre [QT37 Trouver les gardes disparus] \\ Accepter [QA45 La destinée de Rolf]
 [G 81.38,66.11 Elwynn Forest]Parler à *Superviseur Raelen* \\ Accepter [QA5545 Un sac d'embrouilles]
 [A Cooking<10][OC][L 83.28,66.09 Elwynn Forest]Parler à *Rallic Finn* \\ Vendre les objets inutiles[TAR1198-] Cocher cette étape une fois terminé.
@@ -328,7 +328,7 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][L 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 12)[TAR5495-]
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1688 Surena Caledon] \\ Accepter [QA1689 Le lien]
 [A Warlock][OC][G 39.18,86.88,18 Stormwind City][G 37.63,85.95,18 Stormwind City][G 40.03,85.95,18 Stormwind City]Suivre les points de passage lime dans l'ordre
-[A Warlock][G 39.14,84.33 Stormwind City]Au fond de L'Agneau massacré, utiliser *Echarpe de pierre de sang* pour invoquer et tuer *Summoned Voidwalker* \\ [QC1689,1 Le lien][UI6928-]
+[A Warlock][G 39.14,84.33 Stormwind City]Au fond de L'Agneau massacré, utiliser *Echarpe de pierre de sang* pour invoquer et tuer *Marcheur du Vide invoqué* \\ [QC1689,1 Le lien][UI6928-]
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1689 Le lien]
 [A Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ N'apprendre que *Double maniement* et *Sprint* \\ [T]Apprendre *Double maniement* \\ Apprendre *Sprint*[TAR918-]
 [A Rogue][A IT2494][OC]Équiper *Stylet* en main gauche \\ (si c'est une amélioration)[UI2494-]
@@ -412,7 +412,7 @@ Parler à *Monty* dans le tram des profondeurs \\ Rendre [QT6661 Chasse au rat d
 [OC][L 74.8,56.6 Dun Morogh]Tuer *Embusqués Mâcherocs*. Les fouiller pour leur *Poudre explosive volée* \\ [QC95214,1 Poudre explosive volée]
 [OC][L 69.2,54.8 Dun Morogh]Parler à *Responsable Thesten* \\ Rendre [QT95214 Poudre explosive volée]
 [G 81.2,42.7,45 Dun Morogh][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Accepter [QA419 Le pilote perdu]
-[G 79.67,36.17 Dun Morogh]Cliquer sur *Dwarven Corpse* au sol \\ Rendre [QT419 Le pilote perdu] \\ Accepter [QA417 La revanche du pilote]
+[G 79.67,36.17 Dun Morogh]Cliquer sur *Un cadavre de nain* au sol \\ Rendre [QT419 Le pilote perdu] \\ Accepter [QA417 La revanche du pilote]
 [G 78.97,37.14 Dun Morogh]Tuer *Griffe galeuse*. Le fouiller pour sa *Griffe* \\ [QC417,1 La revanche du pilote]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Rendre [QT417 La revanche du pilote]
 [A Rogue][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Rendre [QT417 La revanche du pilote] (choisir la récompense 1)

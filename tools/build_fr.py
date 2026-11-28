@@ -4,11 +4,15 @@
 Usage : python3 tools/build_fr.py
 Sortie : Guidelime_ResurrectedXP_Forever_Alliance_FR/ + RAPPORT-traduction.md
 """
+import contextlib
 import glob
+import io
 import json
 import os
 import re
+import shutil
 import sys
+import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from addon import ADDON, OUT, TOC, DIRS  # noqa: E402
@@ -17,6 +21,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GL = os.path.join(ROOT, "glossaire")
 DUMP = "30-client.json"
 WOWHEAD = "29-wowhead.json"
+SV = "32-sv.json"
+# sources ecrites par un outil, pas une decision humaine : la base Guidelime fait foi sur leurs noms,
+# et un desaccord avec un fichier manuel n'est pas une erreur (le fichier tardif corrige)
+APPARIEES = (DUMP, WOWHEAD, SV)
 EN = os.path.join(ROOT, "upstream", "Guidelime_ResurrectedXP_Forever_Alliance")
 SEP = "\\" * 2
 TAG = re.compile(r"\[([^\]]*)\]")
@@ -24,7 +32,7 @@ NAME = re.compile(r"\*([^*]+)\*")
 QUEST_TAG = re.compile(r"^(Q[AATCS])([0-9/?]+)((?:,[0-9]*)?)(\s*)(.*)$")
 XP_TAG = re.compile(r"^(XP)\s*(\d+)([+\-.]?)(\d*)\s*(.*)$")
 GUIDE_TAG = re.compile(r"^(NX|LI|N)(\s*)(.*)$")
-FR_SUFFIX = "-fr.4"  # suffixe de la version FR, a bumper avec le guide
+FR_SUFFIX = "-fr.5"  # suffixe de la version FR, a bumper avec le guide
 # projets : CurseForge https://www.curseforge.com/wow/addons/guidelime-resurrectedxp-forever-alliance-fr
 #            Wago      https://addons.wago.io/addons/guidelime-resurrectedxp-forever-alliance-fr
 WEBSITE = "https://github.com/ImAReplicant/Guidelime_ResurrectedXP_Forever_FR"
@@ -96,27 +104,106 @@ def load(name):
     return json.load(open(os.path.join(GL, name), encoding="utf-8"))
 
 
-def merge_trad():
+def merge_trad(directory=None, auto=None):
+    """Fusionne glossaire/trad/*.json par ordre alphabetique. Deux fichiers dont aucun n'est une
+    source appariee (APPARIEES) qui donnent des valeurs differentes pour la meme cle font echouer le
+    build ; une source appariee peut, elle, etre corrigee a la main dans un fichier tardif — c'est le
+    chemin documente pour un nom faux (33-noms-verifies.json). `auto` : noms deja couverts par les
+    bases Guidelime (par defaut auto_noms.json ; le test en fournit un)."""
     merged = {"clauses": {}, "noms": {}, "quetes": {}, "guides": {}, "details": {}}
-    auto = load("auto_noms.json")
-    d = os.path.join(GL, "trad")
-    shadowed = []
+    auto = load("auto_noms.json") if auto is None else auto
+    d = directory or os.path.join(GL, "trad")
+    origin = {}
+    messages = []  # (texte, fatal) : un seul point d'impression, un seul format a retoucher
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
         if not f.endswith(".json"):
             continue
         data = json.load(open(os.path.join(d, f), encoding="utf-8"))
         for key in merged:
             items = data.get(key, {})
-            if key == "noms" and f in (DUMP, WOWHEAD):
+            if key == "noms" and f in APPARIEES:
                 # sources appariees par identifiant : les bases Guidelime font foi
                 items = {k: v for k, v in items.items() if k.lower() not in auto}
             for k, v in items.items():
                 if k in merged[key] and merged[key][k] != v:
-                    shadowed.append((key, k, f))
+                    src = origin[(key, k)]
+                    if f in APPARIEES:
+                        if src in APPARIEES:
+                            # deux sources appariees divergent : la derniere gagne, le dire
+                            messages.append(("glossaire : %s de %s ecrase la source appariee %s : %r"
+                                             % (key, f, src, k), False))
+                        else:
+                            # une source appariee ecrase une correction manuelle : avertir, pas echouer
+                            messages.append(("glossaire : %s de %s ecrase une correction manuelle"
+                                             " de %s : %r" % (key, f, src, k), False))
+                    elif src not in APPARIEES:
+                        # deux decisions humaines qui se contredisent : c'est une erreur
+                        messages.append(("glossaire : %s de %s contredit %s : %r"
+                                         % (key, f, src, k), True))
                 merged[key][k] = v
-    for key, k, f in shadowed:
-        print("glossaire : %s de %s ecrase une entree precedente : %r" % (key, f, k))
+                origin[(key, k)] = f
+    fatales = 0
+    for text, fatal in messages:
+        print(text)
+        fatales += fatal
+    if fatales:
+        # un message par cle : trois fichiers en desaccord sur une cle comptent deux conflits
+        raise SystemExit("glossaire : %d conflit(s) de valeurs entre fichiers de glossaire/trad/"
+                         " (aucun des deux n'est une source appariee)" % fatales)
     return merged
+
+
+def sans_article(n):
+    n = n.lower().strip()
+    for art in ("the ", "a ", "an "):
+        if n.startswith(art):
+            n = n[len(art):]
+    return n
+
+
+def suffixe_unique(forme, fin_de):
+    """Nom des bases dont `forme` est la fin, quand il n'y en a qu'un (« sunfish » ->
+    « spotted sunfish »). Un pluriel du guide peut designer une base au singulier (« Wings » /
+    « buzzard wing ») : ces variantes comptent comme des rivaux, sinon un candidat unique faux
+    passe. Les titres (livres, quetes) sont ecartes : les bases en sont pleines."""
+    mots = forme.split()
+    if not mots:
+        return None
+    avant = " ".join(mots[:-1])
+    rivaux = []
+    for b in fin_de.get(racine(mots[-1]), ()):
+        bm = b.split()
+        if " - " in b or b.startswith("the ") or len(bm) <= len(mots):
+            continue
+        if avant and not " ".join(bm[:-1]).endswith(avant):
+            continue
+        rivaux.append(b)
+    exacts = [b for b in rivaux if b.endswith(" " + forme)]
+    return exacts[0] if len(exacts) == 1 and len(rivaux) == 1 else None
+
+
+def racine(n):
+    """Forme de comparaison d'un nom anglais : singulier et pluriel se rejoignent, y compris les
+    pluriels en « -ves » (knives/knife, wolves/wolf, leaves/leaf)."""
+    if n.endswith("ves"):
+        return n[:-3] + "f"
+    if n.endswith("fe"):
+        return n[:-2] + "f"
+    if n.endswith(("ses", "xes", "zes", "ches", "shes")):
+        return n[:-2]
+    if n.endswith("s") and not n.endswith(("ss", "us", "is")):
+        return n[:-1]
+    return n
+
+
+def meme_nom(a, b):
+    """Deux noms anglais designent-ils la meme chose (article, casse, pluriel) ? Une seule regle pour
+    l'import du dump et la recherche Wowhead, qui doivent trancher la meme question."""
+    a, b = sans_article(a), sans_article(b)
+    if racine(a) == racine(b):
+        return True
+    return b in [x.lower() for x in singular_candidates(a)] \
+        or a in [x.lower() for x in singular_candidates(b)]
 
 
 def pluralize_fr(name):
@@ -143,13 +230,17 @@ def pluralize_fr(name):
 
 def singular_candidates(name):
     """Formes singulieres plausibles d'un nom anglais pluriel (tete ou queue de groupe) : les deux
-    coupes sont proposees, « -s » d'abord (la plus frequente), puis « -es » (« Boxes » -> Boxe, Box)."""
+    coupes sont proposees, « -s » d'abord (la plus frequente), puis « -es » (« Boxes » -> Boxe, Box),
+    et les deux formes en « -ves » (« Wolves » -> Wolf, « Thieves » -> Thief), comme racine()."""
     words = name.split(" ")
     out = []
     for i, w in enumerate(words):
         for cut in ("s", "es"):
             if w.lower().endswith(cut) and len(w) > len(cut) + 1:
                 out.append(" ".join(words[:i] + [w[:-len(cut)]] + words[i + 1:]))
+        if w.lower().endswith("ves") and len(w) > 4:
+            for fin in ("f", "fe"):
+                out.append(" ".join(words[:i] + [w[:-3] + fin] + words[i + 1:]))
     return out
 
 
@@ -180,6 +271,12 @@ class Translator:
         self.quest_rx = re.compile(r"(?<![\w*])(%s)(?![\w*])" % "|".join(
             re.escape(t) for t in sorted(titles, key=len, reverse=True))) if titles else None
         self.bad = []
+        self.suffixe = {}  # nom du guide -> (nom des bases, traduction) : publie dans le rapport
+        # racine du dernier mot -> noms des bases : index pour suffixe_unique(), sans rescanner
+        # 12 000 cles ; la racine rapproche « wings » de « buzzard wing » pour voir les rivaux
+        self.fin_de = {}
+        for base in self.auto_noms:
+            self.fin_de.setdefault(racine(base.split()[-1]), []).append(base)
 
     def resolve_name(self, n):
         fr = self._resolve_name(n)
@@ -210,10 +307,28 @@ class Translator:
             fr = self.noms_lower.get(cand.lower()) or self.auto_ids.get(cand.lower())
             if fr is not None:
                 return pluralize_fr(fr)
+        # nom court dont les bases ne connaissent que la forme longue : « Sunfish » pour
+        # « Spotted Sunfish », « Fins » pour « Murloc Fins »
+        fr = self._resolve_suffixe(n)
+        if fr is not None:
+            return fr
         # noms de quetes cites dans le texte libre (memes bases frFR)
         fr = self.auto_quetes.get(n) or self.quetes.get(n)
         if fr is not None:
             return fr
+        return None
+
+    def _resolve_suffixe(self, n):
+        """Traduction d'un nom que le guide abrège : la seule entree des bases qui se termine par
+        lui fait foi. Le singulier est essaye aussi (« Fins » -> « fin » -> « murloc fin »)."""
+        for forme in [n.lower()] + [c.lower() for c in singular_candidates(n)]:
+            base = suffixe_unique(forme, self.fin_de)
+            if base is not None:
+                fr = self.auto_noms[base]
+                if forme != n.lower():
+                    fr = pluralize_fr(fr)
+                self.suffixe[n] = (base, fr)  # la valeur publiee, pas celle des bases
+                return fr
         return None
 
     def name(self, n):
@@ -416,8 +531,8 @@ def strip_wow_codes(text):
     return text.replace("|", "")
 
 
-def selftest():
-    """Auto-controle des heuristiques : python3 tools/build_fr.py --selftest"""
+def selftest_heuristiques():
+    """Pluriels, possessifs et comparaison des noms anglais."""
     t = Translator()
     assert pluralize_fr("Peau de vieux kodo") == "Peaux de vieux kodos"
     assert pluralize_fr("Bottes") == "Bottes"
@@ -428,6 +543,10 @@ def selftest():
     assert pluralize_fr("Glande de coursier en bonne santé") == "Glandes de coursier en bonne santé"
     assert "Kobold" in singular_candidates("Kobolds")
     assert "Sack of Oats" in singular_candidates("Sacks of Oats")
+    # pluriels en -ves : sans eux « Timber Wolves » restait en anglais
+    assert "Wolf" in singular_candidates("Wolves")
+    assert "Timber Wolf" in singular_candidates("Timber Wolves")
+    assert "Thief" in singular_candidates("Thieves")
     # les deux coupes sont proposees, « -s » d'abord car c'est la plus frequente
     assert singular_candidates("Hides")[0] == "Hide"
     assert "Box" in singular_candidates("Boxes")
@@ -470,19 +589,128 @@ def selftest():
     # origine inconnue (pas un {N}) : on ne devine pas l'anglais, le FR seul decide
     assert _possessive("son", "Bras", None) == "son *Bras*"
     assert _possessive("ses", "Collier", None) == "son *Collier*"
+    # comparaison de noms anglais (import du dump, recherche Wowhead) : article, casse, pluriel
+    assert meme_nom("The Barrens", "barrens"), "article non ignore"
+    assert meme_nom("Knives", "Knife") and meme_nom("Wolves", "Wolf"), "pluriel en -ves non reconnu"
+    assert meme_nom("Murloc Fins", "Murloc Fin"), "pluriel en -s non reconnu"
+    assert not meme_nom("Walking Stick", "Tephri Thriceforged"), "homonyme accepte"
+    # nom court : une seule entree des bases se termine par lui, sinon on ne devine pas
+    bases = {"spotted sunfish": "Poisson-lune", "volcanic ash": "Cendre volcanique",
+             "un'goro ash": "Cendre d'Un'Goro", "buzzard wing": "Aile de busard",
+             "nether wing": "Aile du Néant"}
+    index = {}
+    for b in bases:
+        index.setdefault(racine(b.split()[-1]), []).append(b)
+    assert suffixe_unique("sunfish", index) == "spotted sunfish", "suffixe unique non reconnu"
+    assert suffixe_unique("ash", index) is None, "suffixe ambigu accepte"
+    # un pluriel du guide ne doit pas masquer les bases au singulier
+    assert suffixe_unique("wings", index) is None, "singulier/pluriel non rapproches"
+
+
+def selftest_merge_trad():
+    """Fusion du glossaire : conflits entre fichiers et priorite des sources appariees."""
+    # une cle definie deux fois dans glossaire/trad/ doit faire echouer le build
+    tmp = tempfile.mkdtemp(prefix="trad-")
+    # base Guidelime simulee : le test ne depend d'aucune donnee du depot (et une cle absente de
+    # la vraie base le prouve — si le parametre disparait, la cle survit et le test echoue)
+    auto = {"zzz test name": "Nom de base"}
+
+    def fusionne():
+        """merge_trad sur le dossier de test : (resultat, sortie). Un SystemExit est renvoye, pas leve."""
+        out = io.StringIO()
+        try:
+            with contextlib.redirect_stdout(out):
+                return merge_trad(tmp, auto), out.getvalue()
+        except SystemExit as exc:
+            return exc, out.getvalue()
+
+    try:
+        for name, value in (("01.json", "Aller à {N}"), ("02.json", "Voir {N}")):
+            json.dump({"clauses": {"Talk to {N}": value}},
+                      open(os.path.join(tmp, name), "w", encoding="utf-8"))
+        resultat, sortie = fusionne()
+        assert isinstance(resultat, SystemExit), "cle en conflit : SystemExit attendu"
+        # le message doit nommer le fichier qui gagnait avant, sinon il faut fouiller 35 fichiers
+        assert "de 02.json contredit 01.json" in sortie, sortie
+        # une source appariee par identifiant ne remplace pas la base Guidelime ; un fichier
+        # manuel, si (meme cle : la source appariee est ecartee avant la fusion, sans conflit)
+        json.dump({"noms": {"Zzz Test Name": "Faux"}},
+                  open(os.path.join(tmp, "29-wowhead.json"), "w", encoding="utf-8"))
+        os.unlink(os.path.join(tmp, "02.json"))
+        os.unlink(os.path.join(tmp, "01.json"))
+        assert "Zzz Test Name" not in fusionne()[0]["noms"], "29-wowhead.json ecrase la base"
+        json.dump({"noms": {"Zzz Test Name": "Nom verifie"}},
+                  open(os.path.join(tmp, "33-noms-verifies.json"), "w", encoding="utf-8"))
+        assert fusionne()[0]["noms"]["Zzz Test Name"] == "Nom verifie", "le glossaire manuel perd"
+        # corriger a la main un nom venu du dump client est le chemin documente : pas un conflit
+        json.dump({"noms": {"Bogus Name": "Nom faux"}},
+                  open(os.path.join(tmp, "30-client.json"), "w", encoding="utf-8"))
+        json.dump({"noms": {"Bogus Name": "Nom corrigé"}},
+                  open(os.path.join(tmp, "33-noms-verifies.json"), "w", encoding="utf-8"))
+        assert fusionne()[0]["noms"]["Bogus Name"] == "Nom corrigé", "correction manuelle refusee"
+        # une source appariee qui ecrase une correction manuelle doit le dire, sans echouer
+        json.dump({"noms": {"Manual Name": "Manuel"}},
+                  open(os.path.join(tmp, "05.json"), "w", encoding="utf-8"))
+        json.dump({"noms": {"Manual Name": "Wowhead"}},
+                  open(os.path.join(tmp, "29-wowhead.json"), "w", encoding="utf-8"))
+        fusion, sortie = fusionne()
+        assert fusion["noms"]["Manual Name"] == "Wowhead"
+        assert "ecrase une correction manuelle" in sortie, sortie
+        # deux sources appariees qui divergent : la derniere gagne, mais pas en silence
+        json.dump({"noms": {"Zzz Src Name": "Wowhead"}},
+                  open(os.path.join(tmp, "29-wowhead.json"), "w", encoding="utf-8"))
+        json.dump({"noms": {"Zzz Src Name": "Dump client"}},
+                  open(os.path.join(tmp, "30-client.json"), "w", encoding="utf-8"))
+        fusion, sortie = fusionne()
+        assert fusion["noms"]["Zzz Src Name"] == "Dump client"
+        assert "ecrase la source appariee 29-wowhead.json" in sortie, sortie
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def selftest_aucune_ecriture():
+    """Un build en echec ne doit rien ecrire : la traduction et le controle des {N} precedent."""
+    base = tempfile.mkdtemp(prefix="build-")
+    garde = {k: globals()[k] for k in ("GL", "EN", "OUT", "ROOT")}
+    try:
+        gl = os.path.join(base, "gl")
+        os.makedirs(os.path.join(gl, "trad"))
+        json.dump({"clauses": {"Talk to {N}": 1}, "noms": {}, "quetes": {}, "guides": {}},
+                  open(os.path.join(gl, "cles.json"), "w", encoding="utf-8"))
+        json.dump({}, open(os.path.join(gl, "auto_noms.json"), "w", encoding="utf-8"))
+        json.dump({}, open(os.path.join(gl, "auto_quetes.json"), "w", encoding="utf-8"))
+        # traduction volontairement sans {N} pour un original qui en porte un
+        json.dump({"clauses": {"Talk to {N}": "Parler sans placeholder"}},
+                  open(os.path.join(gl, "trad", "00.json"), "w", encoding="utf-8"))
+        for d in DIRS:
+            os.makedirs(os.path.join(base, "en", d))
+            open(os.path.join(base, "en", d, "01.lua"), "w", encoding="utf-8").write(
+                'Guidelime.registerGuide([==[\n[N 1-2 Test]\nTalk to *Murloc*[TAR1-]\n]==], "G")\n')
+        globals().update(GL=gl, EN=os.path.join(base, "en"), OUT=os.path.join(base, "out"),
+                         ROOT=base)
+        with contextlib.redirect_stdout(io.StringIO()):
+            assert main() == 1, "un {N} faux doit faire echouer le build"
+        assert not os.path.exists(os.path.join(base, "out")), "le build en echec a ecrit des guides"
+        assert not os.path.exists(os.path.join(base, "RAPPORT-traduction.md")), "rapport ecrit"
+    finally:
+        globals().update(garde)
+        shutil.rmtree(base, ignore_errors=True)
+
+
+def selftest():
+    """Auto-controle des heuristiques : python3 tools/build_fr.py --selftest"""
+    selftest_heuristiques()
+    selftest_merge_trad()
+    selftest_aucune_ecriture()
     print("selftest : OK")
 
 
 def main():
-    if "--selftest" in sys.argv:
-        selftest()
-        return
     t = Translator()
     files_written = []
+    plan = {}  # dossier -> [(nom, texte)] : rien n'est ecrit avant le controle des {N}
     for d in DIRS:
-        outdir = os.path.join(OUT, d)
-        os.makedirs(outdir, exist_ok=True)
-        written = set()
+        entries = []
         for path in sorted(glob.glob(os.path.join(EN, d, "*.lua"))):
             lines = open(path, encoding="utf-8").read().split("\n")
             res = []
@@ -501,12 +729,27 @@ def main():
             # apostrophe typographique des bases frFR -> apostrophe ASCII, comme le reste du guide ;
             # pas d'espace de bord dans un nom (« *Nom * » s'affichait avec un blanc parasite)
             text = re.sub(r"\*\s*([^*]*?)\s*\*", r"*\1*", "\n".join(res).replace("\u2019", "'"))
-            open(os.path.join(outdir, name), "w", encoding="utf-8").write(strip_wow_codes(text))
-            written.add(name)
-            files_written.append(d + "\\" + name)
+            entries.append((name, strip_wow_codes(text)))
         # dossier vide = source renommee ou deplacee : sortir plutot que d'amputer le .toc
-        if not written:
+        if not entries:
             raise SystemExit("%s : aucun guide produit (dossier source absent ou vide)" % d)
+        plan[d] = entries
+        files_written.extend(d + "\\" + name for name, _ in entries)
+
+    # un {N} mal place est detecte avant toute ecriture : un build en echec ne touche a rien.
+    # invariant : aucun open(..., "w") ne doit passer au-dessus de cette ligne
+    if t.bad:
+        print("traductions au nombre de {N} incorrect (ignorees) :", len(t.bad))
+        for b in t.bad[:20]:
+            print("   ", b)
+        return 1
+
+    for d, entries in plan.items():
+        outdir = os.path.join(OUT, d)
+        os.makedirs(outdir, exist_ok=True)
+        for name, text in entries:
+            open(os.path.join(outdir, name), "w", encoding="utf-8").write(text)
+        written = {name for name, _ in entries}
         for stale in glob.glob(os.path.join(outdir, "*.lua")):
             if os.path.basename(stale) not in written:
                 os.remove(stale)
@@ -575,24 +818,31 @@ def main():
         for k, v in items:
             rep.append("- `%s` (%d)" % (k, v))
         rep.append("")
+    # noms abreges resolus par la seule entree des bases qui se termine par eux : a relire,
+    # c'est la regle la plus heuristique de la chaine (une base unique mais mal choisie passe)
+    rep.append("## Noms abreges resolus par suffixe (%d)" % len(t.suffixe))
+    rep.append("")
+    rep.append("| Nom du guide | Nom des bases | Traduction retenue |")
+    rep.append("|---|---|---|")
+    for k, (base, fr) in sorted(t.suffixe.items()):
+        rep.append("| `%s` | `%s` | %s |" % (k, base, fr))
+    rep.append("")
     open(os.path.join(ROOT, "RAPPORT-traduction.md"), "w", encoding="utf-8").write("\n".join(rep))
 
     print("fichiers ecrits :", len(files_written))
     print("clauses : %d/%d distinctes traduites, reste %.1f%% des occurrences" % (
-        len(t.clauses), len(t.cles["clauses"]), 100.0 * miss_occ / total_occ))
+        len(t.cles["clauses"]) - len(t.missing["clauses"]), len(t.cles["clauses"]),
+        100.0 * miss_occ / total_occ))
     print("noms restants : %d distincts (%.1f%% des occurrences)" % (
         len(t.missing["noms"]), 100.0 * miss_name / name_occ))
     print("quetes restantes : %d distinctes (%.1f%% des occurrences)" % (
         len(t.missing["quetes"]), 100.0 * miss_quest / quest_occ))
     print("guides non traduits :", len(t.missing["guides"]))
-    if t.bad:
-        print("traductions au nombre de {N} incorrect (ignorees) :", len(t.bad))
-        for b in t.bad[:20]:
-            print("   ", b)
-        # une clause non traduite pour cette raison doit faire echouer le build
-        return 1
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    if "--selftest" in sys.argv:
+        selftest()
+    else:
+        sys.exit(main())

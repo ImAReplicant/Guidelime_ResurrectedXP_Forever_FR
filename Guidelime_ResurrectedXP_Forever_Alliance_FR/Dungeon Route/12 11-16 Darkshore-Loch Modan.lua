@@ -9,7 +9,7 @@ Guidelime.registerGuide([==[
 [OC][G 36.83,44.15,5 Darkshore]Passer par ce point de passage
 [OC][G 36.69,43.95,8 Darkshore]Monter les rampes vers *Crackboum Tournelevier*
 [G 36.98,44.14 Darkshore]Parler à *Crackboum Tournelevier* à l'étage \\ Accepter [QA983 Bigobox 827]
-[G 37.04,44.13 Darkshore]Parler à *Shaussiy* en bas \\ Lier votre pierre de foyer à [S Auberdine] \\ (ignorer si votre pierre de foyer est déjà liée à Auberdine : cocher l'étape)[TAR6737-]
+[G 37.04,44.13 Darkshore]Parler à *Shaussiy l'aubergiste* en bas \\ Lier votre pierre de foyer à [S Auberdine] \\ (ignorer si votre pierre de foyer est déjà liée à Auberdine : cocher l'étape)[TAR6737-]
 [OC][L 37.32,43.64 Darkshore]Parler à *Barithras Lunombrage* \\ Accepter [QA947 La caverne aux champignons] \\ (à partir du niveau 12)
 [OC][L 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Accepter [QA4811 Le cristal rouge] \\ (à partir du niveau 12)
 [G 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Accepter [QA2118 Terres malades]

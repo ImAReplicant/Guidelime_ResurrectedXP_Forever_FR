@@ -122,7 +122,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 69.2,54.8 Dun Morogh]Parler à *Responsable Thesten* \\ Rendre [QT95213 Poudre explosive volée] \\ Accepter [QA95214 Poudre explosive volée]
 [A Hunter][G 69.08,56.33 Dun Morogh]Parler à *Contremaître Front-de-pierre* \\ Rendre [QT432 Ces satanés troggs !]
 [A Hunter][G 81.2,42.7,45 Dun Morogh][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Accepter [QA419 Le pilote perdu]
-[A Hunter][G 79.67,36.17 Dun Morogh]Cliquer sur *Dwarven Corpse* au sol \\ Rendre [QT419 Le pilote perdu] \\ Accepter [QA417 La revanche du pilote]
+[A Hunter][G 79.67,36.17 Dun Morogh]Cliquer sur *Un cadavre de nain* au sol \\ Rendre [QT419 Le pilote perdu] \\ Accepter [QA417 La revanche du pilote]
 [A Hunter][G 78.97,37.14 Dun Morogh]Tuer *Griffe galeuse*. Le fouiller pour sa *Griffe* \\ [QC417,1 La revanche du pilote]
 [A Hunter][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Rendre [QT417 La revanche du pilote]
 [A Hunter][A Softcore][OC]Mourir sur un des *Sangliers des rochers balafrés* proches et réapparaître auprès de *Gardien des âmes*[TAR6491-]
@@ -134,7 +134,7 @@ Guidelime.registerGuide([==[
 [A Warlock][G 38.52,53.93 Dun Morogh]Lancer *Peur* sur *Vieux Barbeglace* \\ Ouvrir *Placard à viande de MacGrann*. Le fouiller pour *Viande séchée de MacGrann* \\ [QC312,1 La réserve volée de Tundra MacGrann]
 [G 34.58,51.65 Dun Morogh]Parler à *Tundra MacGrann* \\ Rendre [QT312 La réserve volée de Tundra MacGrann]
 [G 30.19,45.73 Dun Morogh][G 30.19,45.53 Dun Morogh]Parler à *Rejold Brasselorge* et *Marleth Brasselorge* \\ Rendre [QT315 La bière parfaite] \\ Accepter [QA413 La bière Shimmer] \\ Rendre [QT311 Retour chez Marleth]
-[A Hunter][G 27.2,43,60 Dun Morogh]Tuer *Gnomes lépreux*. Les fouiller pour leurs *Rouages* et *Cogs* \\ [QC412,2 Opération Recombobulation] \\ [QC412,1 Opération Recombobulation]
+[A Hunter][G 27.2,43,60 Dun Morogh]Tuer *Gnomes lépreux*. Les fouiller pour leurs *Rouages* et *Rouages de rééquilibrage* \\ [QC412,2 Opération Recombobulation] \\ [QC412,1 Opération Recombobulation]
 [A Hunter][OC][XP10-1720 Farmer jusqu'à être à 1720 xp du niveau 10]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 31.21,39.19 Dun Morogh][XP8+4525 Farmer jusqu'à 4525+/5400 xp]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 31.21,39.19,60 Dun Morogh][XP9 Farmer jusqu'au niveau 9]
@@ -232,7 +232,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 18.48,17.82,15 Loch Modan]Passer par ce point de passage
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 84.37,31.07,15 Dun Morogh]Passer par le col de la porte nord vers *Pilote Martèlepied*
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Accepter [QA419 Le pilote perdu]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 79.67,36.17 Dun Morogh]Cliquer sur *Dwarven Corpse* au sol \\ Rendre [QT419 Le pilote perdu] \\ Accepter [QA417 La revanche du pilote]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 79.67,36.17 Dun Morogh]Cliquer sur *Un cadavre de nain* au sol \\ Rendre [QT419 Le pilote perdu] \\ Accepter [QA417 La revanche du pilote]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 78.97,37.14 Dun Morogh]Tuer *Griffe galeuse*. Le fouiller pour sa *Griffe galeuse* \\ [QC417,1 La revanche du pilote]
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Rendre [QT417 La revanche du pilote]
 [A Rogue][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Choisir *Dague d'artisan*. Le garder pour plus tard \\ Rendre [QT417 La revanche du pilote] (choisir la récompense 1)

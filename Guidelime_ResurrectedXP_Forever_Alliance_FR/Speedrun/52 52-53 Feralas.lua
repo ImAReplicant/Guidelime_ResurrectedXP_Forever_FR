@@ -23,10 +23,10 @@ Guidelime.registerGuide([==[
 [G 38.22,10.3 Feralas]Parler à *Shay Coursefeuille* \\ Cela lancera une quête d'escorte \\ Rendre [QT2844 Le garde géant] \\ Accepter [QA2845 Shay l'égarée] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 38.25,10.29 Feralas]Ouvrir *Coffre de Shay*. Le fouiller pour *Cloche de Shay* \\ [QC2845,1 Shay l'égarée]
 [OC][L 40.54,12.66 Feralas][L 38.51,15.79 Feralas][L 37.75,12.18 Feralas][L 39.93,9.44 Feralas]Fouiller *Four Flames* pour *Essences* \\ Récupérer [CI9257,1] \\ Récupérer [CI9258,1] \\ Récupérer [CI9255,1] \\ Récupérer [CI9256,1]
-[OC]Escorter *Shay Coursefeuille* en lieu sûr \\ Utiliser *Cloche de Shay* dès que *Shay* s'éloigne de vous \\ Si vous vous éloignez trop d'elle, la quête échouera \\ [QC2845,2 Shay l'égarée][UI9189-]
+[OC]Escorter *Shay Coursefeuille* en lieu sûr \\ Utiliser *Cloche de Shay* dès que *Shay Coursefeuille* s'éloigne de vous \\ Si vous vous éloignez trop d'elle, la quête échouera \\ [QC2845,2 Shay l'égarée][UI9189-]
 [G 38.88,13.13 Feralas]Utiliser *Bâton de Troyas* à *Monolithe d'Equinex* \\ [QC2879,1 Le Bâton d'Equinex][UI9263-]
 [G 38.82,13.17 Feralas]Cliquer sur *Monolithe d'Equinex* \\ Rendre [QT2879 Le Bâton d'Equinex] \\ Accepter [QA2942 La Pierre du matin]
-[G 42.38,22 Feralas]Escorter *Shay Coursefeuille* en lieu sûr \\ Utiliser *Cloche de Shay* dès que *Shay* s'éloigne de vous \\ Si vous vous éloignez trop d'elle, la quête échouera \\ [QC2845,2 Shay l'égarée][UI9189-]
+[G 42.38,22 Feralas]Escorter *Shay Coursefeuille* en lieu sûr \\ Utiliser *Cloche de Shay* dès que *Shay Coursefeuille* s'éloigne de vous \\ Si vous vous éloignez trop d'elle, la quête échouera \\ [QC2845,2 Shay l'égarée][UI9189-]
 [G 42.39,22 Feralas]Parler à *Croque-roc* \\ Rendre [QT2845 Shay l'égarée]
 [A Hardcore][A IT11242][O][G 45.12,25.56 Feralas][QC3909,1-]Rapporter *Evoracine* à *Gregan Gerbebière* pour *L'élixir de Videre*. Cocher ce point de passage et le rendu si vous ignorez l'élixir.
 [A Hardcore][A IT11242][O]Si *L'élixir de Videre* est encore inachevée dans votre journal, parler à *Gregan Gerbebière* \\ Blizzard a modifié la quête *L'élixir de Videre* : elle ne vous tue plus sur les serveurs Hardcore officiels \\ Accepter [QA4041 L'élixir de Videre] \\ Rendre [QT4041 L'élixir de Videre] \\ [QC3909,1 L'élixir de Videre] \\ Cocher cette étape facultative si vous ignorez l'élixir.

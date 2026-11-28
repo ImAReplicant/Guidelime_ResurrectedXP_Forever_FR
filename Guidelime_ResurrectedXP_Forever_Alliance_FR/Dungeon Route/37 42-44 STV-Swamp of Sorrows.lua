@@ -110,10 +110,10 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [G 26.99,83.2,70 Stranglethorn Vale]Fouiller *Tabac à priser* sur la Voile sanglante. [QC587,1 Faire un tabac]
 [OC][G 39.99,58.24 Stranglethorn Vale]Se rendre aux ruines d'Aboraz
 [OC][L 39.99,58.24 Stranglethorn Vale][L 34.92,51.84 Stranglethorn Vale]Tuer *Zanzils*. Les fouiller pour leurs *Mixtures* \\ [QC621,1 Le secret de Zanzil]
-[G 39.99,58.24 Stranglethorn Vale]Tuer *Chucky "Dix pouces"*. Le fouiller pour son *Huge Ring* \\ [QC609,3 Gages vaudou]
+[G 39.99,58.24 Stranglethorn Vale]Tuer *Chucky "Dix pouces"*. Le fouiller pour son *Grand anneau de Chucky* \\ [QC609,3 Gages vaudou]
 [OC][G 34.92,51.84 Stranglethorn Vale]Se rendre aux ruines de Jubuwal
-[G 35.26,51.28 Stranglethorn Vale]Tuer *Maury "Pied bot" Wilkins*. Le fouiller pour son *Clubbed Foot* \\ [QC609,1 Gages vaudou]
-[G 34.92,51.84 Stranglethorn Vale]Tuer *Jon-Jon le Corbeau*. Le fouiller pour son *Golden Spyglass* \\ [QC609,2 Gages vaudou]
+[G 35.26,51.28 Stranglethorn Vale]Tuer *Maury "Pied bot" Wilkins*. Le fouiller pour son *Pied bot de Maury* \\ [QC609,1 Gages vaudou]
+[G 34.92,51.84 Stranglethorn Vale]Tuer *Jon-Jon le Corbeau*. Le fouiller pour son *Longue-vue dorée de Jon-Jon* \\ [QC609,2 Gages vaudou]
 [G 34.92,51.84,70 Stranglethorn Vale]Tuer *Zanzils*. Les fouiller pour leurs *Mixtures* \\ [QC621,1 Le secret de Zanzil]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 31.12,43.17,55 Stranglethorn Vale][L 27.6,39.4 Stranglethorn Vale][L 28.6,42.4 Stranglethorn Vale][L 33.4,39.4 Stranglethorn Vale][L 31.6,40.4 Stranglethorn Vale]Tuer *Téthis*. Le fouiller pour sa *Serre* \\ *Téthis* peut apparaître sur n'importe quel point marqué sur votre carte \\ [QC197,1 Contrôler la population des raptors]
 [A Hunter][G 31.12,43.17,55 Stranglethorn Vale][L 27.6,39.4 Stranglethorn Vale][L 28.6,42.4 Stranglethorn Vale][L 33.4,39.4 Stranglethorn Vale][L 31.6,40.4 Stranglethorn Vale]Tuer *Téthis*. Le fouiller pour sa *Serre* \\ *Téthis* peut apparaître sur n'importe quel point marqué sur votre carte \\ Vous pouvez utiliser *Œil d'aigle* pour le trouver \\ [QC197,1 Contrôler la population des raptors]

@@ -31,9 +31,9 @@ Guidelime.registerGuide([==[
 [OC][G 62.82,81.84,60 Azshara][G 68.41,83.44,60 Azshara][G 74.02,87.47,40 Azshara]Suivre les points de passage lime dans l'ordre
 [OC][G 77.8,91.33,60 Azshara]Se rendre à la pointe sud d'Azshara. Suivre la flèche
 [A Human,NightElf,Dwarf,Gnome][A IT8529][OC]Une fois au sommet, utiliser les *Elixirs Noggenfoggers* que vous avez pour tenter d'obtenir le buff *Chute lente*. Ce n'est pas obligatoire, vous pouvez descendre en sécurité sans. Si vous obtenez le buff, monter sur votre monture et sauter vers la petite île[UI8529-]
-[A Skyborne][OC]Une fois au sommet de la montagne, lancer *Walk on Air* et sauter vers la petite île
-[OC]Utiliser *Lance-fusée standard* au sommet de la plateforme d'atterrissage et attendre l'arrivée de *Lance-fusée standard*[UI10444-]
-[G 77.8,91.33 Azshara]Parler à *Lance-fusée standard* \\ Attendre patiemment son arrivée ! Cela peut prendre quelques minutes \\ Rendre [QT3449 Les runes des arcanes] \\ Accepter [QA3461 Le retour vers Tymor]
+[A Skyborne][OC]Une fois au sommet de la montagne, lancer *Marche sur l'air* et sauter vers la petite île
+[OC]Utiliser *Lance-fusée standard* au sommet de la plateforme d'atterrissage et attendre l'arrivée de *Pilote Xiggs Fuselighter*[UI10444-]
+[G 77.8,91.33 Azshara]Parler à *Pilote Xiggs Fuselighter* \\ Attendre patiemment son arrivée ! Cela peut prendre quelques minutes \\ Rendre [QT3449 Les runes des arcanes] \\ Accepter [QA3461 Le retour vers Tymor]
 [O]Détruire *Lance-fusée standard* [CI10444,0-]
 [A Mage][OC]Se téléporter à Forgefer \\ (à partir du niveau 54)
 [A Mage][OC][L 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 54)[TAR7312-]

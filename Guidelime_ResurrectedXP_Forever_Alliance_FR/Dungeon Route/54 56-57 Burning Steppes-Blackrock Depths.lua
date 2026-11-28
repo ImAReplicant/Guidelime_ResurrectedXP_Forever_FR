@@ -88,7 +88,7 @@ Guidelime.registerGuide([==[
 [G 18.1,51.6 Ironforge]Parler à *Brassefeu l'aubergiste* \\ Si vous avez un mage dans le groupe, lier plutôt votre pierre de foyer à Comté-du-Lac \\ Lier votre pierre de foyer à [S Ironforge][TAR5111-]
 [G 39.09,56.19 Ironforge]Parler à *Historienne royale Archesonus* \\ Rendre [QT3701 Les ruines fumantes de Thaurissan] \\ Parler à *Roi Magni Barbe-de-bronze* \\ Accepter [QA4341 Kharan Mighthammer]
 [OC][L 75.77,23.39 Ironforge]Parler à *Laris Bringuefourbi* \\ Rendre [QT4513 Un grand périple pour une petite gelée]
-[O][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Votre groupe a besoin de 12 *Relic Coffer Keys* au total pour *Le Coeur de la montagne*. Acheter les clés manquantes si besoin, ou ignorer cette étape si votre groupe en a assez[TAR9859-][TAR8720-][TAR8671-]
+[O][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Votre groupe a besoin de 12 *Clés du coffret à reliques* au total pour *Le Coeur de la montagne*. Acheter les clés manquantes si besoin, ou ignorer cette étape si votre groupe en a assez[TAR9859-][TAR8720-][TAR8671-]
 [OC]Se rendre à Kharanos
 [G 46.83,52.36 Dun Morogh]Parler à *Ragnar Tonnebière* \\ Accepter [QA4126 Hurley Blackbreath]
 [OC][L 21.71,44.8 Redridge Mountains]Si votre groupe des Profondeurs de Blackrock a un mage, voler vers Comté-du-Lac et lier votre pierre de foyer à [S Lakeshire] à *Brianna l'aubergiste*. Sinon, garder votre lien de Forgefer.[TAR6727-]
@@ -97,7 +97,7 @@ Guidelime.registerGuide([==[
 [G 84.74,69.02 Burning Steppes]Parler à *Maréchal Maxwell* \\ Si vous ne pouvez pas accepter cette quête, terminer la chaîne de quêtes La menace des draconiens \\ Accepter [QA4241 Maréchal Windsor]
 [G 85.41,70.06 Burning Steppes]Parler à *Jalinda Brindille* \\ Accepter [QA4262 Grand seigneur Pyron]
 [A IT10575][G 95.06,31.56 Burning Steppes]Parler à *Cyrus Lerepenti* \\ Sélectionner l'option : « Je vous présente la preuve de mes actes, Cyrus. » \\ Accepter [QA4022 Un goût de flammes] \\ Rendre [QT4022 Un goût de flammes]
-[OC][L 95.06,31.56 Burning Steppes]Parler à *Cyrus Lerepenti* \\ S'il vous manque *Cuir de dragon noir* et que la quête est impossible, parler à *Cyrus* et choisir l'option : « Je ne possède aucune preuve, Cyrus. » \\ Cela fera apparaître un dragon élite niveau 54 à l'entrée de la petite grotte. S'assurer d'avoir des membres de groupe pour l'aider à le tuer, puis le fouiller pour *Cuir de dragon noir* \\ Sélectionner ensuite l'option : « Je vous présente la preuve de mes actes, Cyrus. » \\ Récupérer 1x *Cuir de dragon noir* \\ Accepter [QA4023 Un goût de flammes] \\ Rendre [QT4023 Un goût de flammes]
+[OC][L 95.06,31.56 Burning Steppes]Parler à *Cyrus Lerepenti* \\ S'il vous manque *Cuir de dragon noir* et que la quête est impossible, parler à *Cyrus Lerepenti* et choisir l'option : « Je ne possède aucune preuve, Cyrus. » \\ Cela fera apparaître un dragon élite niveau 54 à l'entrée de la petite grotte. S'assurer d'avoir des membres de groupe pour l'aider à le tuer, puis le fouiller pour *Cuir de dragon noir* \\ Sélectionner ensuite l'option : « Je vous présente la preuve de mes actes, Cyrus. » \\ Récupérer 1x *Cuir de dragon noir* \\ Accepter [QA4023 Un goût de flammes] \\ Rendre [QT4023 Un goût de flammes]
 [OC][L 95.06,31.56 Burning Steppes]Parler à *Cyrus Lerepenti* \\ Accepter [QA4024 Un goût de flammes] \\ (uniquement si vous avez rendu la partie précédente)
 [G 65.15,23.91 Burning Steppes]Parler à *Maxwort Uberbrille* \\ Accepter [QA4123 Le Coeur de la montagne]
 [G 66.06,21.95 Burning Steppes]Parler à *Yuka Fermevanne* \\ Accepter [QA4136 Ribbly Screwspigot]
@@ -106,7 +106,7 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][L 29.37,28.29 Burning Steppes]Cliquer sur *Brazier of Embersight* pour recevoir le malus *Vision de Braiseluise*
 [A Hardcore][G 28.98,28.91 Burning Steppes]Parler à *Franclorn Le Forgebusier* \\ Vous devez avoir le malus *Vision de Braiseluise* pour le voir \\ Accepter [QA3801 Héritage Sombrefer] \\ Rendre [QT3801 Héritage Sombrefer] \\ Accepter [QA3802 Héritage Sombrefer]
 Tuer *Grand seigneur Pyron* \\ *Grand seigneur Pyron* patrouille devant le portail de l'instance BRD \\ [QC4262,1 Grand seigneur Pyron]
-[O]Tuer *Dwarves* dans les BRD. Les fouiller pour leurs *Sacoches sombrefers* \\ [QC4286,1 Du beau matériel]
+[O]Tuer *Nains* dans les BRD. Les fouiller pour leurs *Sacoches sombrefers* \\ [QC4286,1 Du beau matériel]
 [OC]Entrer dans les Profondeurs de Blackrock
 Parler à *Kharan Force-martel* \\ Si votre groupe n'a pas de voleur, vous devrez peut-être tuer *Grande Interrogatrice Gerstahn* pour obtenir *Clé de la prison* et ouvrir les portes \\ Rendre [QT4341 Kharan Mighthammer] \\ Accepter [QA4342 Légende de Kharan]
 Parler à *Kharan Force-martel* \\ [QC4342,1 Légende de Kharan]
@@ -121,12 +121,12 @@ Parler à *Maréchal Windsor* \\ Accepter [QA4242 Espoir abandonné]
 [G 85.41,70.06 Burning Steppes]Parler à *Jalinda Brindille* \\ Rendre [QT4262 Grand seigneur Pyron] \\ Accepter [QA4263 Incendius !]
 [OC]Entrer dans les Profondeurs de Blackrock
 [OC]Terminer l'événement de boss de l'anneau de la Loi, puis prendre la sortie en haut du tunnel et tourner immédiatement à droite, en passant par-dessus l'anneau de la Loi pour rejoindre la chambre forte
-Ouvrir *Portes de coffre reliques* avec *Relic Coffer Keys*. Votre groupe peut aussi le faire \\ Tuer *Sentinelle Doomgrip* et les quatre *Assemblages porteguerres* pour l'ouvrir \\ [QC4123,1 Le Coeur de la montagne]
+Ouvrir *Portes de coffre reliques* avec *Clés du coffret à reliques*. Votre groupe peut aussi le faire \\ Tuer *Sentinelle Doomgrip* et les quatre *Assemblages porteguerres* pour l'ouvrir \\ [QC4123,1 Le Coeur de la montagne]
 [OC]Tuer *Fineous Sombrevire*. Le fouiller pour *Souillefer* \\ [QC3802,1 Héritage Sombrefer]
 Tuer *Seigneur Incendius* \\ [QC4263,1 Incendius !]
 [OC]Revenir en courant près de l'endroit au-dessus de l'anneau de la Loi \\ Cliquer sur *Monument de Franclorn Le Forgebusier* \\ Rendre [QT3802 Héritage Sombrefer]
 [OC]Se rendre aux portes de Shadowforge, au début de l'entrée \\ Tuer *Bael'Gar* \\ Utiliser *Cuir de dragon noir altéré* sur son cadavre \\ [QC4024,1 Un goût de flammes][UI11231-]
-Tuer *Dwarves* dans les Profondeurs de Blackrock. Les fouiller pour *Une note chiffonnée* \\ Utiliser *Une note chiffonnée* pour lancer la quête \\ Il est important de faire ceci avant de tuer les boss *Général Forgehargne* et *Seigneur golem Argelmach* \\ Si vous ne l'avez toujours pas trouvé, nettoyer les abords du bloc de détention jusqu'à ce que ça tombe \\ Accepter [QA4264 Une Note chiffonnée][UI11446-]
+Tuer *Nains* dans les Profondeurs de Blackrock. Les fouiller pour *Une note chiffonnée* \\ Utiliser *Une note chiffonnée* pour lancer la quête \\ Il est important de faire ceci avant de tuer les boss *Général Forgehargne* et *Seigneur golem Argelmach* \\ Si vous ne l'avez toujours pas trouvé, nettoyer les abords du bloc de détention jusqu'à ce que ça tombe \\ Accepter [QA4264 Une Note chiffonnée][UI11446-]
 Parler à *Maréchal Windsor* \\ Rendre [QT4264 Une Note chiffonnée] \\ Accepter [QA4282 Un espoir en lambeaux]
 Parler à *Maréchal Windsor* \\ Accepter [QA4282 Un espoir en lambeaux]
 Tuer *Général Forgehargne* et *Seigneur golem Argelmach*. Les fouiller tous les deux pour *Informations égarées du maréchal Windsor* \\ [QC4282,1 Un espoir en lambeaux] \\ [QC4282,2 Un espoir en lambeaux]

@@ -23,10 +23,10 @@ Guidelime.registerGuide([==[
 [G 38.22,10.3 Feralas]Parler à *Shay Coursefeuille* \\ Cela lancera une quête d'escorte \\ Rendre [QT2844 Le garde géant] \\ Accepter [QA2845 Shay l'égarée] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 38.25,10.29 Feralas]Ouvrir *Coffre de Shay*. Le fouiller pour *Cloche de Shay* \\ [QC2845,1 Shay l'égarée]
 [A IT9263][O][L 40.54,12.66 Feralas][L 38.51,15.79 Feralas][L 37.75,12.18 Feralas][L 39.93,9.44 Feralas]Fouiller *Four Flames* pour *Essences* \\ Récupérer [CI9257,1] \\ Récupérer [CI9258,1] \\ Récupérer [CI9255,1] \\ Récupérer [CI9256,1]
-[OC]Escorter *Shay Coursefeuille* en lieu sûr \\ Utiliser *Cloche de Shay* dès que *Shay* s'éloigne de vous \\ Si vous vous éloignez trop d'elle, la quête échouera \\ [QC2845,2 Shay l'égarée][UI9189-]
+[OC]Escorter *Shay Coursefeuille* en lieu sûr \\ Utiliser *Cloche de Shay* dès que *Shay Coursefeuille* s'éloigne de vous \\ Si vous vous éloignez trop d'elle, la quête échouera \\ [QC2845,2 Shay l'égarée][UI9189-]
 [G 38.88,13.13 Feralas]Utiliser *Bâton de Troyas* à *Monolithe d'Equinex* \\ [QC2879,1 Le Bâton d'Equinex][UI9263-]
 [G 38.82,13.17 Feralas]Cliquer sur *Monolithe d'Equinex* \\ Rendre [QT2879 Le Bâton d'Equinex] \\ Accepter [QA2942 La Pierre du matin]
-[G 42.38,22 Feralas]Escorter *Shay Coursefeuille* en lieu sûr \\ Utiliser *Cloche de Shay* dès que *Shay* s'éloigne de vous \\ Si vous vous éloignez trop d'elle, la quête échouera \\ [QC2845,2 Shay l'égarée][UI9189-]
+[G 42.38,22 Feralas]Escorter *Shay Coursefeuille* en lieu sûr \\ Utiliser *Cloche de Shay* dès que *Shay Coursefeuille* s'éloigne de vous \\ Si vous vous éloignez trop d'elle, la quête échouera \\ [QC2845,2 Shay l'égarée][UI9189-]
 [G 42.39,22 Feralas]Parler à *Croque-roc* \\ Rendre [QT2845 Shay l'égarée]
 [A Hardcore][A IT11242][O][G 45.12,25.56 Feralas][QC3909,1-]Rapporter *Evoracine* à *Gregan Gerbebière* pour *L'élixir de Videre*. Cocher ce point de passage et le rendu si vous ignorez l'élixir.
 [A Hardcore][A IT11242][O]Si *L'élixir de Videre* est encore inachevée dans votre journal, parler à *Gregan Gerbebière* \\ Blizzard a modifié la quête *L'élixir de Videre* : elle ne vous tue plus sur les serveurs Hardcore officiels \\ Accepter [QA4041 L'élixir de Videre] \\ Rendre [QT4041 L'élixir de Videre] \\ [QC3909,1 L'élixir de Videre] \\ Cocher cette étape facultative si vous ignorez l'élixir.
@@ -37,18 +37,18 @@ Guidelime.registerGuide([==[
 [OC]Tuer tous les *Monsters* dans Maraudon. Les fouiller pour leurs *Gravures de cristal théradriques* \\ Peut être validée À L'EXTÉRIEUR et À L'INTÉRIEUR de l'instance. Ne pas essayer de la terminer maintenant \\ [QC7028,1 Forces maléfiques retorses]
 [OC][G 29.11,62.51 Desolace]Se rendre à Maraudon
 [A IT17758<1][OR][QC7067,1 -]Tuer *Le Prophète sans nom*. Le fouiller pour *Amulette des esprits* \\ Se valide À L'EXTÉRIEUR de l'instance. *Le Prophètes sans noms* patrouille peut-être \\ Récupérer [CI17757,1]
-[A IT17758<1][OR][QC7067,1 -][G 29.43,56.92,20 Desolace]Utiliser *Amulette des esprits* sur *Esprit de Gelk* \\ Tuer *Gemme du deuxième khan*. Le fouiller pour *Amulette des esprits* \\ Se valide À L'EXTÉRIEUR de l'instance \\ Récupérer [CI17762,1][UI17757-]
-[A IT17758<1][OR][QC7067,1 -][G 29.66,60.48 Desolace]Utiliser *Amulette des esprits* sur *Esprit de Kolk* \\ Tuer *Gemme du premier khan*. Le fouiller pour *Amulette des esprits* \\ Se valide À L'EXTÉRIEUR de l'instance \\ Récupérer [CI17761,1][UI17757-]
+[A IT17758<1][OR][QC7067,1 -][G 29.43,56.92,20 Desolace]Utiliser *Amulette des esprits* sur *Esprit de Gelk* \\ Tuer *Gelk*. Le fouiller pour *Gemme du deuxième khan* \\ Se valide À L'EXTÉRIEUR de l'instance \\ Récupérer [CI17762,1][UI17757-]
+[A IT17758<1][OR][QC7067,1 -][G 29.66,60.48 Desolace]Utiliser *Amulette des esprits* sur *Esprit de Kolk* \\ Tuer *Kolk*. Le fouiller pour *Gemme du premier khan* \\ Se valide À L'EXTÉRIEUR de l'instance \\ Récupérer [CI17761,1][UI17757-]
 [G 31.9,63.74 Desolace]Parler à *Cavindra* \\ Accepter [QA7044 Légendes de Maraudon]
 [G 33.19,65.66 Desolace]Utiliser *Fiole céruléenne renforcée* dans le bassin orange \\ [QC7041,2 La corruption de Vylelangue][UI17693-]
-[A IT17758<1][OR][QC7067,1 -][G 34.84,60.14,60 Desolace]Utiliser *Amulette des esprits* sur *Esprit de Magra* \\ Tuer *Gemme du troisième khan*. Le fouiller pour *Amulette des esprits* \\ Se valide À L'EXTÉRIEUR de l'instance \\ Récupérer [CI17763,1][UI17757-]
+[A IT17758<1][OR][QC7067,1 -][G 34.84,60.14,60 Desolace]Utiliser *Amulette des esprits* sur *Esprit de Magra* \\ Tuer *Magra*. Le fouiller pour *Gemme du troisième khan* \\ Se valide À L'EXTÉRIEUR de l'instance \\ Récupérer [CI17763,1][UI17757-]
 [OC][G 35.96,64.44 Desolace]Entrer dans l'instance Maraudon par le côté orange
 [OC]Tuer tous les *Monster* dans Maraudon. Les fouiller pour leurs *Gravures de cristal théradriques* \\ [QC7028,1 Forces maléfiques retorses]
 [OC]En approchant de Veng, utiliser *Fiole céruléenne remplie* sur les fleurs de l'aile orange \\ Tuer les *Engeances de Noxxious* invoqués \\ [QC7041,1 La corruption de Vylelangue][UI17696-]
-[A IT17758<1][OR][QC7067,1 -]Utiliser *Amulette des esprits* sur *Esprit de Veng* \\ Tuer *Amulette des esprits*. Le fouiller pour *Gemme du cinquième khan* \\ *Amulette des esprits* patrouille À L'INTÉRIEUR de l'instance orange de Maraudon \\ Récupérer [CI17765,1][UI17757-]
+[A IT17758<1][OR][QC7067,1 -]Utiliser *Amulette des esprits* sur *Esprit de Veng* \\ Tuer *Veng*. Le fouiller pour *Gemme du cinquième khan* \\ *Veng* patrouille À L'INTÉRIEUR de l'instance orange de Maraudon \\ Récupérer [CI17765,1][UI17757-]
 Utiliser *Fiole céruléenne remplie* sur les petites fleurs/plantes dans l'Orange \\ Tuer les *Engeances de Noxxious* invoqués \\ [QC7041,1 La corruption de Vylelangue][UI17696-]
 Tuer *Noxcion*. Le fouiller pour *Bâtonnet de Celebras* \\ Tuer *Seigneur Vylelangue*. Le fouiller pour *Diamant de Celebras* \\ *Noxcion* est dans la section orange et *Seigneur Vylelangue* dans la violette \\ [QC7044,2 Légendes de Maraudon] \\ [QC7044,1 Légendes de Maraudon]
-[A IT17758<1][OR][QC7067,1 -]Utiliser *Amulette des esprits* sur *Esprit de Maraudos* \\ Tuer *Amulette des esprits*. Le fouiller pour *Gemme du quatrième khan* \\ *Amulette des esprits* patrouille À L'INTÉRIEUR de l'instance violette de Maraudon \\ Récupérer [CI17764,1][UI17757-]
+[A IT17758<1][OR][QC7067,1 -]Utiliser *Amulette des esprits* sur *Esprit de Maraudos* \\ Tuer *Maraudos*. Le fouiller pour *Gemme du quatrième khan* \\ *Maraudos* patrouille À L'INTÉRIEUR de l'instance violette de Maraudon \\ Récupérer [CI17764,1][UI17757-]
 [A IT17761]Canaliser n'importe lequel des *Gems of the Khans* pour créer *Amulette d'union* \\ [QC7067,1 Les instructions du paria] \\ (uniquement si vous avez les cinq gemmes des khans : sinon cocher l'étape)[UI17761-][UI17762-][UI17763-][UI17764-][UI17765-]
 [OC]Tuer *Celebras le Maudit* puis parler à *Celebras le Racheté* \\ Rendre [QT7044 Légendes de Maraudon]
 [OC]Parler à *Celebras le Racheté* \\ Accepter [QA7046 Le sceptre de Celebras]

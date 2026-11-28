@@ -31,10 +31,10 @@ Guidelime.registerGuide([==[
 [G 9.75,44.47 The Hinterlands]Parler à *Maître des griffons Hachegriffe* \\ Accepter [QA2988 Les cages Witherbark]
 [O]Fouiller *Plumes d'Indomptable* au sol \\ Ils sont dispersés au sol dans toutes les Hinterlands \\ [QC3661,1 Dans les faveurs d'Elune ?]
 [G 26.94,48.59 The Hinterlands]Parler à *Rhapsody Croquejarret* \\ Rendre [QT1452 Le Kocktail Kalimdor de Rhapsody] \\ Laisser environ 35 secondes à Rhapsody pour finir son histoire. \\ Accepter [QA1469 L'histoire de Rhapsody]
-[O]Tuer *Trolls Fânécorces*. Les fouiller pour leurs *Tribal Necklaces* \\ Récupérer [CI9259,5]
+[O]Tuer *Trolls Fânécorces*. Les fouiller pour leurs *Colliers tribals trolls* \\ Récupérer [CI9259,5]
 [G 31.98,57.31 The Hinterlands]Cliquer sur *Troisième cage Fânécorce* \\ [QC2988,3 Les cages Witherbark]
 [G 23.28,58.81 The Hinterlands][G 23.12,58.82 The Hinterlands]Cliquer sur *Première cage Fânécorce* et *Deuxième cage Fânécorce* \\ [QC2988,1 Les cages Witherbark] \\ [QC2988,2 Les cages Witherbark]
-[G 32.23,58.21 The Hinterlands]Tuer *Trolls Fânécorces*. Les fouiller pour leurs *Tribal Necklaces* \\ Récupérer [CI9259,5]
+[G 32.23,58.21 The Hinterlands]Tuer *Trolls Fânécorces*. Les fouiller pour leurs *Colliers tribals trolls* \\ Récupérer [CI9259,5]
 [G 14.17,45.33,25 The Hinterlands][G 14.83,44.57 The Hinterlands]Parler à *Fraggar Tonnemante* \\ Accepter [QA2880 Chasse au collier troll] \\ Rendre [QT2880 Chasse au collier troll] \\ Accepter [QA2877 Nettoyer le rocher de l'Affût]
 [G 9.75,44.47 The Hinterlands]Parler à *Maître des griffons Hachegriffe* \\ Rendre [QT2988 Les cages Witherbark] \\ Accepter [QA2989 L'autel de Zul]
 [G 48.81,68.39 The Hinterlands]S'ouvrir un chemin jusqu'au sommet de l'autel de Zul. S'assurer d'être à fond de vie avant d'y arriver ! \\ Courir jusqu'au point d'exploration, puis sauter sur le côté pour éviter les élites en haut. Attendre sur le rebord d'être sorti du combat. Regarder la vidéo ci-dessous \\ [QC2989,1 L'autel de Zul] \\ Vidéo de référence : https://youtu.be/Z4gDpWTXaFY

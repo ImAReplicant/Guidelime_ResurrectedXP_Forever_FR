@@ -144,6 +144,16 @@ def post(url, headers, body, content_type):
         return resp.status, resp.read().decode("utf-8", "replace")
 
 
+def file_id(text):
+    """Identifiant du fichier CurseForge dans la reponse : sans lui, un 200 ne prouve pas que
+    l'envoi a abouti. Le corps renvoye par Wago n'est pas documente : ne pas l'exiger."""
+    try:
+        body = json.loads(text)
+    except ValueError:
+        return None
+    return body.get("id") if isinstance(body, dict) else None
+
+
 def notes_file():
     """--notes <fichier> : ecrit la section du CHANGELOG de la version courante (notes de release)."""
     if "--notes" not in sys.argv:
@@ -216,6 +226,11 @@ def selftest():
 
     names = [t[0] for t in _targets("x", "x", "beta", "beta", "1.60.1")]
     assert names == ["CurseForge", "Wago Addons"], names
+    # un 200 sans id n'est pas un envoi confirme
+    assert file_id('{"id": 9801543}') == 9801543
+    assert file_id('{"error": "invalid game version"}') is None
+    assert file_id("") is None
+    assert file_id("[1, 2]") is None
     print("selftest : OK")
 
 
@@ -255,6 +270,7 @@ def main():
     wago_patch = os.environ.get("WAGO_PATCH", "1.60.1")
     targets = _targets(ver, notes, release_type, wago_stability, wago_patch)
     missing = []
+    envoyes = []  # plateformes qui ont accepte le fichier : relancer y creerait un doublon
     for name, id_var, token_var, url, fields, detail in selected_targets(targets):
         pid = os.environ.get(id_var)
         token = os.environ.get(token_var)
@@ -271,11 +287,22 @@ def main():
         try:
             status, text = post(url % pid, header, body, ctype)
             print("  -> HTTP %s %s" % (status, text[:120]))
+            envoyes.append(name)
+            # corps de reponse verifie pour CurseForge seulement ({"id": …} documente) : celui de
+            # Wago n'est pas documente, un envoi reussi ne doit pas etre rapporte en echec
+            if name == "CurseForge" and file_id(text) is None:
+                # un 200 sans corps arrive (proxy, coupure) alors que le fichier est accepte :
+                # relancer creerait un doublon sur le projet
+                missing.append("%s : envoi non confirme (reponse sans id), verifier la page du"
+                               " projet avant de relancer (%s)" % (name, text[:120]))
         except Exception as exc:  # noqa: BLE001 - on remonte le message brut de l'API
             missing.append("%s : %s" % (name, exc))
     if missing:
         for msg in missing:
             print("ERREUR :", msg, file=sys.stderr)
+        if envoyes:
+            print("ATTENTION : fichier recu par %s ; relancer renverrait la meme version"
+                  % ", ".join(envoyes), file=sys.stderr)
         return 1
     print("ok" if not dry else "dry-run : rien n'a ete envoye")
     return 0

@@ -51,7 +51,7 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Scorpashis mordeurs* et *Flagellants scorpashis*. Les fouiller pour leur *Venin* \\ Tuer *Vieux kodos*. Les fouiller pour leurs *Peaux* \\ Vous devrez peut-être tuer *Basilics Mâchesables* pour forcer l'apparition de *Scorpashis mordeurs* et *Flagellants scorpashis* \\ [QC1459,1 Des réactifs pour les Récupérateurs] \\ [QC1459,2 Des réactifs pour les Récupérateurs]
 [G 62.31,38.96 Desolace]Parler à *Bibbly F'ibulleur* \\ Accepter [QA5501 Collectionneur d'os]
 [G 60.86,61.86 Desolace]Parler à *Smeed Fouillevis* \\ Accepter [QA5561 Le rassemblement des kodos] \\ (ignorer si vous êtes au-dessus du niveau 36 : cocher l'étape)
-[G 69.4,73.4 Desolace]Tuer *Magram Centaurs*. Les fouiller pour leurs *Oreilles* \\ Continuer à tuer *Magram Centaurs* jusqu'à atteindre la réputation *Friendly* avec les centaures du clan Gelkis \\ [QC1387,1 La prime aux centaures] \\ [QC1382,1 Une étrange alliance]
+[G 69.4,73.4 Desolace]Tuer *Magram Centaurs*. Les fouiller pour leurs *Oreilles* \\ Continuer à tuer *Magram Centaurs* jusqu'à atteindre la réputation *amicale* avec les centaures du clan Gelkis \\ [QC1387,1 La prime aux centaures] \\ [QC1382,1 Une étrange alliance]
 [G 69.4,73.4 Desolace]Fouiller *Oreilles de centaure* sur les centaures Magram. [QC1387,1 La prime aux centaures]
 [G 64,91.7,70 Desolace]Tuer *Ravageurs morts-vivant* \\ [QC261,1 Sur le chemin écarlate]
 [OC][G 51.67,58.24 Desolace][L 60.86,61.86 Desolace]Utiliser *Kombobulateur kodo* sur *Anciens kodos* et *Kodos mourants*. Les ramener à *Smeed* \\ Vous ne pouvez rapporter qu'un *Kodo dompté* à la fois \\ On ne peut avoir qu'un kodo apprivoisé à la fois, mais il est possible d'utiliser l'objet en combat tant que vous ne subissez pas de dégâts. Vous pouvez kiter plusieurs kodos et laisser votre familier tenir l'aggro pendant que vous les apprivoisez près du donneur de quête \\ Parler à *Kodo dompté* une fois ramené à *Smeed* \\ [QC5561,1 Le rassemblement des kodos] \\ (ignorer si vous êtes au-dessus du niveau 36)[UI13892-]
@@ -64,12 +64,12 @@ Guidelime.registerGuide([==[
 [G 43.6,75.2 Desolace][G 52.19,57.5,70 Desolace]Tuer *Scorpashis mordeurs*, *Flagellants scorpashis* et *Empoisonneurs scorpashis*. Les fouiller pour leur *Venin* \\ Tuer *Vieux kodos*. Les fouiller pour leurs *Peaux de vieux kodos* \\ Vous devrez peut-être tuer *Basilics Mâchesables* pour forcer l'apparition de *Scorpashis mordeurs* et *Flagellants scorpashis* \\ Vous devez faire cette étape maintenant \\ [QC1459,1 Des réactifs pour les Récupérateurs] \\ [QC1459,2 Des réactifs pour les Récupérateurs]
 [G 38.88,27.16 Desolace]Parler à *Azore Aldamort* \\ Rendre [QT5741 Sceptre de lumière]
 [G 38.88,27.16 Desolace]Parler à *Azore Aldamort* \\ Accepter [QA6027 Le Livre des Anciens] \\ (ignorer si vous êtes au-dessus du niveau 37 : cocher l'étape)
-[OC]Tuer *Slitherblades*. Les fouiller pour *Clé d'or de Rackmore* \\ [QC6161,2 Revendiquer le trésor de Rackmore !]
+[OC]Tuer *Ondulames maudits*. Les fouiller pour *Clé d'or de Rackmore* \\ [QC6161,2 Revendiquer le trésor de Rackmore !]
 [OC]Tuer *Chasses-marée Ondulames* et *Sorcières des mers Ondulames*. Les fouiller pour *Sacoche de Karnitol* \\ [QC1456,1 L'épave de Karnitol]
 [G 28.25,6.67 Desolace]Cliquer sur *Statue de serpent* pour invoquer *Seigneur Kragaru* \\ Tuer *Seigneur Kragaru*. Le fouiller pour *Livre des Anciens* \\ [QC6027,1 Le Livre des Anciens] \\ (ignorer si vous êtes au-dessus du niveau 38 : cocher l'étape)
-[OC]Tuer *Slitherblades*. Les fouiller pour *Clé d'or de Rackmore* \\ [QC6161,2 Revendiquer le trésor de Rackmore !]
+[OC]Tuer *Ondulames maudits*. Les fouiller pour *Clé d'or de Rackmore* \\ [QC6161,2 Revendiquer le trésor de Rackmore !]
 [G 30.8,8 Desolace]Tuer *Chasses-marée Ondulames* et *Sorcières des mers Ondulames*. Les fouiller pour *Sacoche de Karnitol* \\ Vous pouvez aussi trouver *Chasses-marée Ondulames* et *Sorcières des mers Ondulames* dans l'eau \\ [QC1456,1 L'épave de Karnitol] \\ (ignorer si vous êtes au-dessus du niveau 38 : cocher l'étape)
-[G 30.8,8 Desolace]Tuer *Slitherblades*. Les fouiller pour *Clé d'or de Rackmore* \\ [QC6161,2 Revendiquer le trésor de Rackmore !] \\ (ignorer si vous êtes au-dessus du niveau 38 : cocher l'étape)
+[G 30.8,8 Desolace]Tuer *Ondulames maudits*. Les fouiller pour *Clé d'or de Rackmore* \\ [QC6161,2 Revendiquer le trésor de Rackmore !] \\ (ignorer si vous êtes au-dessus du niveau 38 : cocher l'étape)
 [OC][G 30,8.71 Desolace]Cliquer sur *Coffre de Rackmore* au sol \\ Rendre [QT6161 Revendiquer le trésor de Rackmore !]
 [OC][G 38.88,27.16 Desolace]Parler à *Azore Aldamort* \\ Rendre [QT6027 Le Livre des Anciens]
 [OC]Retourner à l'auberge [H Nijel's Point] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête)

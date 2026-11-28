@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Gnome,Skyborne][OC][L 35.74,43.71 Darkshore]Parler à *Cerellean Blanchegriffe* \\ Accepter [QA963 Un amour éternel] \\ (à partir du niveau 11)
 [A Human,Dwarf,Gnome,Skyborne][OC][G 36.88,43.94,8 Darkshore]Monter la rampe vers *Crackboum Tournelevier*
 [G 36.98,44.14 Darkshore]Parler à *Crackboum Tournelevier* à l'étage \\ Accepter [QA983 Bigobox 827]
-[G 37.04,44.13 Darkshore]Parler à *Shaussiy* en bas \\ Lier votre pierre de foyer à [S Auberdine] \\ (ignorer si votre pierre de foyer est déjà liée à Auberdine : cocher l'étape)[TAR6737-]
+[G 37.04,44.13 Darkshore]Parler à *Shaussiy l'aubergiste* en bas \\ Lier votre pierre de foyer à [S Auberdine] \\ (ignorer si votre pierre de foyer est déjà liée à Auberdine : cocher l'étape)[TAR6737-]
 [A Human,Dwarf,Gnome,Skyborne][OC][L 37.32,43.64 Darkshore]Parler à *Barithras Lunombrage* \\ Accepter [QA947 La caverne aux champignons] \\ (à partir du niveau 12)
 [A NightElf][OC][L 37.32,43.64 Darkshore]Parler à *Barithras Lunombrage* \\ Accepter [QA947 La caverne aux champignons] \\ (à partir du niveau 12)
 [A Human,Dwarf,Gnome,Skyborne][OC][L 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Accepter [QA4811 Le cristal rouge] \\ (à partir du niveau 12)
@@ -353,7 +353,7 @@ Guidelime.registerGuide([==[
 [O][L 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Rendre [QT2138 Nettoyage de l'infection] \\ Accepter [QA2139 Espoir de Tharnariun]
 [A Human,Dwarf,Gnome,Skyborne,Paladin,Hunter,Priest,Shaman,Mage,Warlock][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4813 Les fragments à l'intérieur]
 [A Human,Dwarf,Gnome,Skyborne,Rogue][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Choisir *Dague de Curvewood*, vous devriez garder *Dague* pour votre quête *Poisons* plus tard \\ Rendre [QT4813 Les fragments à l'intérieur]
-[A IT12355<1][OR][QC4763,1-][G 37.78,44.06 Darkshore]Utiliser *Bol de purification rempli* au puits de lune d'Auberdine. Récupérer [CI12347,1][UI12346-]
+[A IT12355<1][OR][QC4763,1-][G 37.78,44.06 Darkshore]Utiliser *Bol de purification vide* au puits de lune d'Auberdine. Récupérer [CI12347,1][UI12346-]
 [G 37.32,43.64 Darkshore]Parler à *Barithras Lunombrage* \\ Rendre [QT947 La caverne aux champignons] \\ Accepter [QA948 Onu]
 [G 37.21,44.22 Darkshore]Cliquer sur *Avis de recherche* \\ Accepter [QA4740 On recherche : Fondeboue !]
 [OC][L 36.1,44.93 Darkshore]Parler à *Gubber Blump* \\ Rendre [QT1138 Fruit de la mer]

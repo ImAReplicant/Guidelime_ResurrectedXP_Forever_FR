@@ -95,6 +95,6 @@ Guidelime.registerGuide([==[
 [A Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe[TAR918-]
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe[TAR5479-][TAR5480-]
 [A Human,Paladin][G 63.84,72.21 Stormwind City]Parler à *Stephanie Turner* \\ Rendre [QT1643 Le Tome de divinité] \\ Accepter [QA1644 Le Tome de divinité] \\ Rendre [QA1644-][QT1644 Le Tome de divinité] \\ Accepter [QA1780 Le Tome de divinité]
-[A Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ Acheter jusqu'à 2 *Scimitars* chez elle si vous en avez les moyens, ou quelque chose de mieux ou moins cher à l'hôtel des ventes \\ Équiper les deux au niveau 14 \\ Récupérer [CI2027,2] \\ (uniquement si vous avez au moins 38 pièces d'argent et 15 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
+[A Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ Acheter jusqu'à 2 *Cimeterres* chez elle si vous en avez les moyens, ou quelque chose de mieux ou moins cher à l'hôtel des ventes \\ Équiper les deux au niveau 14 \\ Récupérer [CI2027,2] \\ (uniquement si vous avez au moins 38 pièces d'argent et 15 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
 [A Rogue]Continuer avec [LI 13-15 Marche de l'Ouest]
 ]==], "RestedXP Forever Donjons (A) FR")

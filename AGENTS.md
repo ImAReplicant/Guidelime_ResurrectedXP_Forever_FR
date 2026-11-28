@@ -40,7 +40,12 @@ retirée sur demande de l'auteur.
 
 ```bash
 python3 tools/extract.py          # unités à traduire + noms FR des bases Guidelime
+python3 tools/extract.py --selftest    # auto-contrôle de l'appariement nom → identifiant
 python3 tools/wowhead_names.py    # complète les noms restants via Wowhead /forever/ (réseau)
+python3 tools/wowhead_names.py --selftest  # auto-contrôle hors réseau
+python3 tools/import_dump.py --selftest   # auto-contrôle du garde-fou de l'import du dump client
+python3 tools/bump_version.py <version>   # version FR -fr.1 + section CHANGELOG (fait par la CI)
+python3 tools/bump_version.py --selftest  # auto-contrôle de la remontée de version
 python3 tools/build_fr.py         # génère l'addon FR + RAPPORT-traduction.md
 python3 tools/build_fr.py --selftest   # auto-contrôle des heuristiques
 python3 tools/validate.py         # porte de sortie (code 1 si erreur)
@@ -86,7 +91,10 @@ python3 tools/extract.py && python3 tools/build_fr.py && python3 tools/validate.
 La version FR suit l'amont automatiquement (`1.7.6` → `1.8.0-fr.1`) : `FR_SUFFIX` ne se bump que pour un
 changement **de traduction** à version amont identique. Le workflow `upstream.yml` fait cette vérification
 chaque lundi (sans aucun secret) et ouvre une pull request intitulée `Upstream <version>` avec les guides
-modifiés et les restes à traduire ; si l'amont n'a pas bougé, il ne produit rien.
+modifiés et les restes à traduire ; si l'amont n'a pas bougé, il ne produit rien. Il remet lui-même
+`FR_SUFFIX` à `-fr.1` et ouvre la section `CHANGELOG.md` de la nouvelle version, sans quoi la PR serait
+rouge (`release.py --selftest` exige cette section). La section créée est un **gabarit** : la compléter
+(ce que la nouvelle version amont apporte aux joueurs) avant de publier.
 
 ## Règles dures
 
@@ -108,7 +116,16 @@ modifiés et les restes à traduire ; si l'amont n'a pas bougé, il ne produit r
   ni `[F …]`/`[P …]` (clés de recherche de Guidelime). `[S …]`/`[H …]` restent en anglais par choix.
 - Pas de commentaire dans le code Python/Lua produit ; les commentaires existants expliquent un « pourquoi ».
 - `glossaire/trad/` est fusionné par ordre alphabétique (le dernier fichier gagne) : `merge_trad()`
-  affiche un avertissement à chaque clé écrasée, à garder à zéro.
+  **fait échouer le build** dès que deux fichiers **dont aucun n'est une source appariée** donnent des
+  valeurs différentes pour la même clé. Une clé recopiée à l'identique passe, et une source appariée par
+  identifiant (`29-wowhead.json`, `30-client.json`) peut toujours être corrigée à la main dans un
+  fichier tardif comme `33-noms-verifies.json` : c'est le chemin documenté pour un nom faux. Dans
+  l'autre sens — une correction placée dans un fichier précoce, écrasée par une source appariée — le
+  build l'annonce sans échouer. `32-sv.json` est **écrit par `import_sv.py`** : il est du côté machine
+  pour le conflit de valeurs (le filtre qui écarte les noms déjà couverts par les bases ne vise que la
+  section `noms`, que `32-sv.json` ne contient plus). Une correction manuelle doit donc aller dans un
+  fichier **numéroté après 32** (`33-…`), sinon c'est la valeur du client qui l'emporte (avec un
+  avertissement).
 - La section de `CHANGELOG.md` d'une version est **lue par les joueurs** : les détails d'outillage
   (`glossaire/`, `tools/`, `CI`, `RAPPORT-`) vont dans le corps du commit, pas dans le journal.
   `release.py` échoue si la section de la version courante manque et avertit si elle cite de l'outillage.
@@ -174,6 +191,9 @@ courante.
   `import_dump.py`) ; sinon on le corrige à la main et `validate.py` signale les entrées douteuses.
 - `wowhead_names.py` est limité par le débit de Wowhead : lancer par lots (`--limit`, `--delay`), il
   reprend là où il s'est arrêté et patiente sur un 403.
+- Le contrôle de syntaxe Lua de `validate.py` n'a lieu **qu'en CI** (le workflow installe `lua5.1`) ou
+  avec `luac` dans le `PATH` ; sinon il affiche « controle ignore » et sort en 0. Un « RESULTAT : OK »
+  en local ne dit donc rien des fichiers Lua.
 - Les icônes ne sont pas vérifiées par la CI (elle ne lance pas ImageMagick) : après un changement de
   `Media/icon-source.png`, relancer `bash tools/make_icon.sh` et committer les deux sorties. Le script
   échoue si le format n'est plus celui attendu par WoW (TGA 64×64, 32 bits, alpha).

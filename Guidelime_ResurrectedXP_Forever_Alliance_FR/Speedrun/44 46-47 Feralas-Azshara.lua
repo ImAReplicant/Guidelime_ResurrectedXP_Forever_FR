@@ -42,7 +42,7 @@ Guidelime.registerGuide([==[
 [G 32.14,45.46,10 Feralas][G 31.86,45.13 Feralas]Parler à *Ginro Attisâtre* à l'étage \\ Rendre [QT4130 La lecture psychométrique] \\ Accepter [QA4131 Les gnolls Griffebois]
 [G 30.38,46.17 Feralas]Parler à *Latronicus Lancelune* \\ Rendre [QT2870 Contre le Seigneur Shalzaru] \\ Accepter [QA2871 Livraison de la relique]
 [G 30.08,45.06 Feralas]Parler à *Vestia Lancelune* \\ Rendre [QT2871 Livraison de la relique]
-[OC][L 52.05,48.88 Feralas][L 46.6,39.4 Feralas][L 57.8,50.8 Feralas]Tuer *Hurleurs des vallées* et *Hurleurs des vallées insoumis* \\ Utiliser *Ronce de Yeh'kinya* sur leurs cadavres pour invoquer *Screecher Spirit* \\ Parler à *Screecher Spirit* \\ [QC3520,1 Esprits de Hurleurs][UI10699-]
+[OC][L 52.05,48.88 Feralas][L 46.6,39.4 Feralas][L 57.8,50.8 Feralas]Tuer *Hurleurs des vallées* et *Hurleurs des vallées insoumis* \\ Utiliser *Ronce de Yeh'kinya* sur leurs cadavres pour invoquer *Esprit d'Hurleur* \\ Parler à *Esprit d'Hurleur* \\ [QC3520,1 Esprits de Hurleurs][UI10699-]
 [OC][L 58.8,59 Feralas]Tuer *Ours Ferpoils*, *Vieils ours Ferpoils* et *Singes Groddocs*. Les fouiller pour leurs *Foies* \\ [QC1452,2 Le Kocktail Kalimdor de Rhapsody] \\ [QC1452,3 Le Kocktail Kalimdor de Rhapsody]
 [OC][G 45.07,44.89,150 Feralas]Nager jusqu'au continent
 [G 53.5,55.47 Feralas]Tuer *Yétis Griffes farouches*, *Enragés Griffes farouches* et *Griffes farouches massifs*. Les fouiller pour leurs *Peaux de yéti épaisses* \\ [QC2821,1 La marque de la qualité]
@@ -53,7 +53,7 @@ Guidelime.registerGuide([==[
 [G 53.66,74.36,10 Feralas][L 55.91,76.03 Feralas]Fouiller *Oeuf d'hippogriffe* dans un nid \\ Récupérer [CI8564,1]
 [G 59.54,63.13,60 Feralas][G 59.48,66.77 Feralas][G 61.02,56.1,60 Feralas][L 61.7,73.09 Feralas][L 59.11,69.93 Feralas]Tuer *Chamans Gordunnis*, *Démonistes Gordunnis* et *Brutes Gordunnis* \\ Priorité : tuer *Chamans Gordunnis*. Vous devrez peut-être tuer d'autres *Ogres Gordunnis* pour forcer l'apparition de *Chamans Gordunnis* \\ [QC2982,2 Les Plateaux sauvages] \\ [QC2982,1 Les Plateaux sauvages] \\ [QC2982,3 Les Plateaux sauvages]
 [OC][L 58.4,55.57 Feralas][L 57.29,54.1 Feralas][L 55.4,53.49 Feralas][L 56.94,60.64 Feralas][L 59.28,60.55 Feralas]Tuer *Ours Ferpoils*, *Vieils ours Ferpoils* et *Singes Groddocs*. Les fouiller pour leurs *Foies* \\ [QC1452,2 Le Kocktail Kalimdor de Rhapsody] \\ [QC1452,3 Le Kocktail Kalimdor de Rhapsody]
-[G 60.6,62.2 Feralas]Tuer *Hurleurs des vallées* et *Hurleurs des vallées insoumis* \\ Utiliser *Ronce de Yeh'kinya* sur leurs cadavres pour invoquer *Screecher Spirit* \\ Parler à *Screecher Spirit* \\ [QC3520,1 Esprits de Hurleurs][UI10699-]
+[G 60.6,62.2 Feralas]Tuer *Hurleurs des vallées* et *Hurleurs des vallées insoumis* \\ Utiliser *Ronce de Yeh'kinya* sur leurs cadavres pour invoquer *Esprit d'Hurleur* \\ Parler à *Esprit d'Hurleur* \\ [QC3520,1 Esprits de Hurleurs][UI10699-]
 [G 59.28,60.55 Feralas]Tuer *Ours Ferpoils*, *Vieils ours Ferpoils* et *Singes Groddocs*. Les fouiller pour leurs *Foies* \\ [QC1452,2 Le Kocktail Kalimdor de Rhapsody] \\ [QC1452,3 Le Kocktail Kalimdor de Rhapsody]
 [G 66.56,46.87,30 Feralas][G 65.94,45.65 Feralas]Tuer quelques *Grimtotem* autour de la cage géante contenant *Fées fléchetteuses capturées* avant d'accepter cette quête d'escorte \\ *Ecumeurs du Totem-sinistre* lancent *Filet* qui immobilise 10 secondes \\ Parler à *Kindal Tisselune* \\ Accepter [QA2969 Liberté pour toutes les créatures]
 [G 66.67,46.75 Feralas]Cliquer sur *Porte de la cage* pour libérer *Fées fléchetteuses capturées* \\ Tuer tous les *Grimtotem* qui attaquent *Fées fléchetteuses capturées* \\ *Ecumeurs du Totem-sinistre* lancent *Filet* qui immobilise 10 secondes \\ [QC2969,1 Liberté pour toutes les créatures]
@@ -80,8 +80,8 @@ Guidelime.registerGuide([==[
 [G 12.58,77.33 Azshara]Parler à *Berdun Brasse-Falaise* \\ Accepter [QA89001 Foyer en chantier]
 [O][L 17.12,69 Azshara][L 14.22,72.74 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle] \\ (ignorer si vous êtes déjà au campement de Haldarr)
 [G 20.4,61.8 Azshara]Tuer *Satyres Haldarrs*, *Entourloupeurs Haldarrs* et *Gangreliges Haldarrs* \\ [QC5536,1 Un pays plein de haine] \\ [QC5536,2 Un pays plein de haine] \\ [QC5536,3 Un pays plein de haine]
-[O][L 20.6,61.8 Azshara]Parler à *Keldara Sunblade* \\ C'est une quête d'escorte : nettoyer la zone avant de commencer \\ Accepter [QA88857 Sauvetage d'une sentinelle] \\ Si l'escorte a échoué, abandonner la quête échouée et revenir ici pour réessayer. Cocher cette étape si vous la passez.
-[O][L 20.6,61.8 Azshara]Tant que *Sauvetage d'une sentinelle* est dans votre journal, protéger *Keldara Sunblade* contre trois vagues d'attaquants. \\ [QC88857,1 Sauvetage d'une sentinelle]
+[O][L 20.6,61.8 Azshara]Parler à *Sentinelle Keldara Lamesoleil* \\ C'est une quête d'escorte : nettoyer la zone avant de commencer \\ Accepter [QA88857 Sauvetage d'une sentinelle] \\ Si l'escorte a échoué, abandonner la quête échouée et revenir ici pour réessayer. Cocher cette étape si vous la passez.
+[O][L 20.6,61.8 Azshara]Tant que *Sauvetage d'une sentinelle* est dans votre journal, protéger *Sentinelle Keldara Lamesoleil* contre trois vagues d'attaquants. \\ [QC88857,1 Sauvetage d'une sentinelle]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock,Druid][G 17.12,69,60 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle]
 [A Priest][G 17.12,69,60 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ Garder un *Ichor de non-mort* pour votre quête de classe du temple englouti si l'un d'eux en lâche un, sinon vous en obtiendrez un plus tard \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle]
 [G 11.37,78.17 Azshara]Parler à *Loh'atu* \\ Rendre [QT5535 Agitation spirituelle] \\ Rendre [QT5536 Un pays plein de haine]
@@ -89,7 +89,7 @@ Guidelime.registerGuide([==[
 [G 25.4,60,60 Azshara][L 30.7,55.9 Azshara]Tuer *Hurleuse Fouette-bile* et *Guerrier Fouette-bile* \\ [QC88807,1 Tuer les Nagas fouette-bile] \\ [QC88807,2 Tuer les Nagas fouette-bile]
 [G 21.9,47.6,60 Azshara][L 19.9,58.1 Azshara]Tuer et fouiller *Coureurs Sabots-de-mousse* \\ [QC89001,1 Foyer en chantier]
 [G 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89001 Foyer en chantier] \\ Accepter [QA89013 En faire son miel]
-[O][L 11.8,78.31 Azshara]Une fois l'escorte terminée, parler à *Commandante Chantevrai* \\ Rendre [QT88857 Sauvetage d'une sentinelle] \\ Si elle est inachevée, retenter l'escorte à *Keldara Sunblade* ou continuer avec *Tuer les Nagas fouette-bile*.
+[O][L 11.8,78.31 Azshara]Une fois l'escorte terminée, parler à *Commandante Chantevrai* \\ Rendre [QT88857 Sauvetage d'une sentinelle] \\ Si elle est inachevée, retenter l'escorte à *Sentinelle Keldara Lamesoleil* ou continuer avec *Tuer les Nagas fouette-bile*.
 [G 11.8,78.31 Azshara]Parler à *Commandante Chantevrai* \\ Rendre [QT88807 Tuer les Nagas fouette-bile]
 [G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Chercher un nid de guêpes violet/brun accroché aux troncs, clic droit dessus pour invoquer un *Guêpe à miel*. Le tuer et le fouiller pour son *Miel sauvage* \\ [QC89013,1 En faire son miel]
 [G 12.63,77.3 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89013 En faire son miel]

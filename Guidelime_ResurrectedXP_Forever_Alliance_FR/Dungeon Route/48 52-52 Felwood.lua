@@ -10,7 +10,7 @@ Guidelime.registerGuide([==[
 [A Mage][OC]Se téléporter à Forgefer \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous êtes déjà à Teldrassil) \\ (ignorer si vous êtes déjà à Sombrivage)
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous êtes déjà à Darnassus : cocher l'étape) \\ (ignorer si vous êtes déjà à Teldrassil : cocher l'étape) \\ (ignorer si vous êtes déjà à Sombrivage : cocher l'étape)[TAR7312-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 4.61,57.26 Wetlands]Prendre le bateau pour Sombrivage \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous êtes déjà à Teldrassil)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][G 37.04,44.13 Darkshore]Parler à *Shaussiy* \\ Lier votre pierre de foyer à [S Auberdine] \\ (ignorer si votre pierre de foyer est déjà liée à Auberdine : cocher l'étape)[TAR6737-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][G 37.04,44.13 Darkshore]Parler à *Shaussiy l'aubergiste* \\ Lier votre pierre de foyer à [S Auberdine] \\ (ignorer si votre pierre de foyer est déjà liée à Auberdine : cocher l'étape)[TAR6737-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 36.34,45.57 Darkshore]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Darnassus) (ignorer si vous êtes déjà à Teldrassil)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers [F]Teldrassil \\ (ignorer si vous êtes déjà à Darnassus)[TAR3841-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT3661 Dans les faveurs d'Elune ?]
@@ -21,7 +21,7 @@ Guidelime.registerGuide([==[
 [A Mage][OC]Se téléporter à Darnassus
 [OC][G 39.7,42.1 Darnassus]Aller à l'endroit indiqué
 [OC][L 39.7,42.1 Darnassus]Parler à *Idriana*, *Garryeth* ou *Lairn* \\ Déposer les objets suivants : \\ *Colis de Janice* \\ *Lance-fusée standard* \\ *Trousse de dessin*[TAR4155-][TAR4209-][TAR4208-]
-[OC][L 39.7,42.1 Darnassus]Parler à *Idriana*, *Garryeth* ou *Lairn* \\ Retirer les objets suivants : \\ *Chevalière de Jer'kai* \\ *Rapport de Raschal* \\ *Rapport d'analyse d'insecte* \\ *Epée d'entraînement de Linken* \\ *Package of Empty Ooze Containers* \\ *Humus d'Un'Goro* (si vous en avez 20)[TAR4155-][TAR4209-][TAR4208-]
+[OC][L 39.7,42.1 Darnassus]Parler à *Idriana*, *Garryeth* ou *Lairn* \\ Retirer les objets suivants : \\ *Chevalière de Jer'kai* \\ *Rapport de Raschal* \\ *Rapport d'analyse d'insecte* \\ *Epée d'entraînement de Linken* \\ *Caisse de pots de Limon vides* \\ *Humus d'Un'Goro* (si vous en avez 20)[TAR4155-][TAR4209-][TAR4208-]
 [A Hunter][G 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe[TAR4146-]
 [A Hunter][G 42.2,7.27 Darnassus]Parler à *Dorion* à l'étage \\ Accepter [QA8151 Le charme du chasseur]
 [A Warrior][G 58.72,34.91 Darnassus]Parler à *Arias'ta Chantelame* \\ [T]Apprendre vos sorts de classe[TAR4087-]
@@ -40,7 +40,7 @@ Guidelime.registerGuide([==[
 [A Mage][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Calmevent* à l'étage \\ Rendre [QT2944 Le Preneur d'images FX] \\ Accepter [QA2943 Troyas]
 [A Mage][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Calmevent* à l'étage \\ Accepter [QA2943 Troyas]
 [A Mage,Druid][L 58.39,94.01 Teldrassil][TAR3838-]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore]
-[A Mage,Druid][G 37.04,44.13 Darkshore]Parler à *Shaussiy* \\ Lier votre pierre de foyer à [S Auberdine] \\ (ignorer si votre pierre de foyer est déjà liée à Auberdine : cocher l'étape)[TAR6737-]
+[A Mage,Druid][G 37.04,44.13 Darkshore]Parler à *Shaussiy l'aubergiste* \\ Lier votre pierre de foyer à [S Auberdine] \\ (ignorer si votre pierre de foyer est déjà liée à Auberdine : cocher l'étape)[TAR6737-]
 [OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ (uniquement si vous êtes à Teldrassil)[TAR3838-]
 [G 11.37,78.17 Azshara]Parler à *Loh'atu* \\ Accepter [QA5535 Agitation spirituelle] \\ Accepter [QA5536 Un pays plein de haine] \\ Depuis Auberdine, prendre *Caylais Plumelune* pour *Talrendis Point* si vous connaissez son point de vol. Sinon suivre la route au sud par Sombrivage, puis à l'est par Orneval jusqu'à Azshara
 [OC][L 17.12,69 Azshara][L 14.22,72.74 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle]
@@ -59,7 +59,7 @@ Guidelime.registerGuide([==[
 [G 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Accepter [QA4421 La corruption des Jadefeu]
 [G 37.34,66.91,60 Felwood][G 32.23,67.1,60 Felwood]Tuer *Gangreliges Jadefeus*, *Traqueurs des ombres Jadefeus*, *Voleurs Jadefeus* et *Xavathras* \\ [QC4421,1 La corruption des Jadefeu] \\ [QC4421,2 La corruption des Jadefeu] \\ [QC4421,3 La corruption des Jadefeu] \\ [QC4421,4 La corruption des Jadefeu]
 [A Warlock][OR][O][L 39.45,84.55 Felwood]Tuer *Satyres Jadefeus* et *Gangreliges Jadefeus*. Les fouiller pour du tissu gangrené \\ Récupérer [QC8419-][QC8420-][CI14256,1] Cocher ce rappel si vous quittez Gangrebois sans la quête de classe.
-[OC]Ouvrir *Package of Empty Ooze Containers* \\ Récupérer [CI11914,6] \\ Récupérer [CI11948,6][UI11912-]
+[OC]Ouvrir *Caisse de pots de Limon vides* \\ Récupérer [CI11914,6] \\ Récupérer [CI11948,6][UI11912-]
 [G 40.77,66.86 Felwood]Tuer *Limons maudits* \\ Utiliser *Pot de Limon maudit vide* sur leurs cadavres \\ [QC4512,1 Un grand périple pour une petite gelée][UI11912-][UI11914-]
 [A Warlock][A IT14256][O][L 41.52,44.99 Felwood]Apporter *Gangrétoffe* à *Démonet* pour rendre [QT8419 La demande d'un diablotin].
 [A Warlock][A IT14256][O][L 41.52,44.99 Felwood]Si vous avez pris la quête directement auprès de *Démonet*, lui apporter *Gangrétoffe* pour rendre [QT8420 Chaud et piquant].

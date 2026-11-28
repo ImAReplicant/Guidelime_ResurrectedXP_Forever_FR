@@ -7,6 +7,20 @@ où la version amont est celle de l'addon anglais (`## Version` de son `.toc`).
 La section d'une version est lue par les joueurs : les détails d'outillage (`glossaire/`, `tools/`, `CI`,
 `RAPPORT-`) vont dans le corps du commit, pas ici.
 
+## [1.8.0-fr.5] — 2026-11-28
+
+### Corrigé
+- Plusieurs PNJ et bêtes portaient le nom d'un objet, à cause d'un identifiant commun : « Parler à
+  *Bâton de marche* » (Tephri Thriceforged), « Parler à *Ruban des heures* » (Valennia Stormfist),
+  « Tuer *Gemme du premier khan* » (Kolk), « *Gemme du deuxième khan* » (Gelk),
+  « *Gemme du troisième khan* » (Magra), « Tuer *Aileron de murloc* » (murlocs). Ils reprennent
+  leur nom — Tephri Triple-Forgé, Valennia Poing-Tempête, Kolk, Gelk, Magra,
+  Cerveau de reine gorishi, Tragan pourpre — ou leur nom anglais quand la traduction manque.
+- Deux loups portaient le nom de leur variante malade : *Loups des bois* et *Jeunes loups*
+  (et non « Loups des bois malades »).
+- 76 noms restés en anglais passent en français : *Toucher de Zanzil*, *Clampants chantevents*,
+  *Vuldrène*, *Coupe de divination*, *Ailerons*, *Poisson-lune*, *Tabatière de Snellig*…
+
 ## [1.8.0-fr.4] — 2026-11-28
 
 Quelques noms s'affichaient au singulier, ou désignaient le mauvais objet.
