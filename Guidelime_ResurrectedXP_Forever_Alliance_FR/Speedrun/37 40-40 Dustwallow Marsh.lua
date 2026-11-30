@@ -54,7 +54,7 @@ Guidelime.registerGuide([==[
 [L 67.48,51.3 Dustwallow Marsh][TAR4321-]Parler à *Baldruc* \\ Prendre le vol vers Tanaris [F Gadgetzan]
 [OC][G 54.07,32.21 Tanaris]Optional (only if you do not yet know *Claw (Rank 6)*): cast *Tame Beast* on a *Scorpid Hunter* to tame a temporary pet \\ Attaquer des monstres avec pour apprendre *Griffe (rang 6)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [OC][G 52.25,28 Tanaris]Aller à l'endroit indiqué
-[O]If you tamed a temporary *Scorpid Hunter* for *Claw (Rank 6)* and have learned it, talk to *Laziphus* to abandon only that temporary pet and withdraw your stabled regular pet (do not abandon a permanent *Scorpid Hunter*; skip this step if you skipped the detour or already have your regular pet active).[TAR9985-]
+[O]Si vous avez apprivoisé un *Scorpide chasseur* temporaire pour *Griffe (rang 6)* et que vous l'avez appris, parler à *Laziphus* pour abandonner uniquement ce familier temporaire et reprendre votre familier habituel en écurie (ne pas abandonner *Scorpide chasseur* permanent ; passer cette étape si vous avez ignoré le détour ou si votre familier habituel est déjà actif).[TAR9985-]
 [OC][G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes
 [G 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Accepter [QA1106 Martek l'Exilé]
 [OC][L 78.14,77.12 Thousand Needles]Parler à *Lachnouf Zéboulon* \\ Rendre [QT1107 Les nageoires incrustées]

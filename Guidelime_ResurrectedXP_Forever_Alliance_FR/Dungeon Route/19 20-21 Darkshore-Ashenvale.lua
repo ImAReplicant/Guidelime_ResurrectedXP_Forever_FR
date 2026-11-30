@@ -78,7 +78,7 @@ Guidelime.registerGuide([==[
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ Cela vous évitera de revenir en courant
 [A Druid][G 56.21,30.64 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT272 L'épreuve du lion de mer] \\ Accepter [QA5061 Forme aquatique]
 [OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est liée à Auberdine) \\ (uniquement si votre pierre de foyer est prête)
-[A Druid][OC][L 48.11,67.35 Moonglade]If your Hearthstone is unavailable, talk to *Sindrayl* and fly to [F Auberdine] in Darkshore. If that flight is unavailable, take the Druid flight with *Silva Fil'naveth* [L 44.15,45.23 Moonglade] to Rut'theran Village and fly or take the boat to Auberdine.[TAR10897-]
+[A Druid][OC][L 48.11,67.35 Moonglade]Si votre pierre de foyer n'est pas disponible, parler à *Sindrayl* et prendre le vol vers [F Auberdine] in Darkshore. If that flight is unavailable, take the Druid flight with *Silva Fil'naveth* [L 44.15,45.23 Moonglade] to Rut'theran Village and fly or take the boat to Auberdine.[TAR10897-]
 [A !Druid][OC]Retourner à Auberdine
 [G 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Rendre [QT2139 Espoir de Tharnariun]
 [O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4763 La corruption des Noirbois]
@@ -87,7 +87,7 @@ Guidelime.registerGuide([==[
 [G 37.21,44.22 Darkshore]Cliquer sur *Avis de recherche* \\ Accepter [QA4740 On recherche : Fondeboue !] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [OC][L 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4727 La tortue de mer échouée]
 [G 35.97,70.81 Darkshore]Cliquer sur *Créature marine échouée* \\ Accepter [QA4728 La créature marine échouée]
-[OC]If you still have *The Blackwood Corrupted* incomplete in your log, abandon it \\ (si Guidelime réaffiche la ligne d'acceptation antérieure pour *La corruption des Noirbois*, cocher cette ligne)
+[OC]Si *La corruption des Noirbois* est encore incomplète dans votre journal, l'abandonner \\ (si Guidelime réaffiche la ligne d'acceptation antérieure pour *La corruption des Noirbois*, cocher cette ligne)
 [G 36.64,76.53 Darkshore]Vérifier si *Fondeboue* n'est pas déjà présent dans l'eau (si quelqu'un a raté l'événement ou a laissé *Chasseur Grisebrume* vivant dans sa vague) \\ Tuer *Guerriers Grisebrumes* et *Chasseurs Grisebrumes* dans le camp \\ Aller au feu de camp au centre du campement pour déclencher l'événement *Fondeboue* : \\ 3 vagues apparaîtront depuis l'eau, chacune après avoir tué la précédente : la vague 1 a 3 *Cours-la-côte Grisebrumes* niveau 12-13, la vague 2 a 2 *Guerriers Grisebrumes* niveau 15-16, et la vague 3 a un *Fondeboue* niveau 19 et un *Chasseur Grisebrume* niveau 16-17. Vous pouvez vous éloigner du feu de camp pour éviter d'aggro la vague suivante \\ [QC4740,1 On recherche : Fondeboue !] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT952 Bosquet des Anciens]
 [G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT948 Onu]

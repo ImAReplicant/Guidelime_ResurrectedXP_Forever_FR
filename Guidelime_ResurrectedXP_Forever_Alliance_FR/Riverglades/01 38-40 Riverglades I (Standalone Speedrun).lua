@@ -86,7 +86,7 @@ Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Cr
 [OC]Obtenir 8 *Pierre à aiguiser solide* via la Forge, l'échange ou l'hôtel des ventes. \\ [QC95184,1 Des lames des plus affûtées]
 [O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Accepter [QA96081 Panser les plaies]
 [OC]Obtain 20 *Mageweave Cloth* by trading, or using the Auction House. \\ [QC96081,1 Panser les plaies]
-[O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ If you don't want to use Mageweave cloth skip this step \\ Rendre [QT96081 Panser les plaies]
+[O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Si vous ne voulez pas utiliser de tissu de tisse-mage, passer cette étape \\ Rendre [QT96081 Panser les plaies]
 [O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Accepter [QA96082 Ordres du docteur] \\ Commencer ceci après avoir apporté les 20 *Etoffe de tisse-mage* à frère Lowley pour *Panser les plaies*.
 [O][L 65.54,78.98 Riverglades]Cibler *Bandage de fortune* et utiliser l'objet dans la fenêtre des objets actifs. Pas besoin de bouger. \\ Les bandages ont un temps de recharge de 5 secondes. Attendre la fin avant de les réutiliser. \\ [QC96082,1 Ordres du docteur][UI272126-]
 [O][L 65.55,78.97 Riverglades]Parler à *Frère Lowley*. \\ Rendre [QT96082 Ordres du docteur] \\ Accepter [QA96083 Quarantaine ecclésiastique]

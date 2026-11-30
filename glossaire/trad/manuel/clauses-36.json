@@ -66,7 +66,7 @@
 "Go to the Deeprun Tram entrance in Ironforge": "Aller à l'entrée du tram des profondeurs à Forgefer",
 "Go to the Deeprun Tram entrance in Stormwind": "Aller à l'entrée du tram des profondeurs à Hurlevent",
 "Go to the Menethil Harbor dock": "Aller au quai du port de Menethil",
-"Go to the Ratchet dock": "Aller au quai de Ratchet",
+"Go to the Ratchet dock": "Aller au quai de Cabestan",
 "Go to the Stormwind dock and take the boat to Darkshore": "Aller au quai de Hurlevent et prendre le bateau vers Sombrivage",
 "Go to the Theramore dock": "Aller au quai de Theramore",
 "Go to the {N} and {N} area": "Aller dans la zone de {N} et {N}",
@@ -76,8 +76,8 @@
 "Group quests: tick this step if you are solo.": "Quêtes de groupe : cocher cette étape si vous êtes seul.",
 "He will spawn after you kill {N}": "Il apparaîtra après que vous aurez tué {N}",
 "If Kadrell will not offer {N} and you took {N} early, abandon {N} if it is still in your log, then accept the Task. You can pick up the Order again after turning in the Task.": "Si Kadrell ne propose pas {N} et que vous avez pris {N} trop tôt, abandonner {N} si elle est encore dans votre journal, puis accepter la Task. Vous pourrez reprendre l'Order après avoir rendu la Task.",
-"If entering from Northwatch in The Barrens: ride north through The Barrens and west into Stonetalon Mountains to the dirt path north of Sun Rock Retreat (50.29,52.94), then continue west to {N} (40.75,52.58)": "Si vous arrivez de Northwatch aux Tarides : monter au nord à travers les Tarides et à l'ouest jusqu'aux Serres-Rocheuses, vers le chemin de terre au nord de Sun Rock Retreat (50.29,52.94), puis continuer à l'ouest jusqu'à {N} (40.75,52.58)",
-"If it is not complete and you are not planning on running City of Dalaran again, abandon the quest. Otherwise continue to Alterac.": "Si elle n'est pas terminée et que vous ne comptez pas refaire City of Dalaran, abandonner la quête. Sinon, continuer vers Alterac.",
+"If entering from Northwatch in The Barrens: ride north through The Barrens and west into Stonetalon Mountains to the dirt path north of Sun Rock Retreat (50.29,52.94), then continue west to {N} (40.75,52.58)": "Si vous arrivez de Northwatch aux Tarides : monter au nord à travers les Tarides et à l'ouest jusqu'aux Serres-Rocheuses, vers le chemin de terre au nord de la retraite du Rocher-du-Soleil (50.29,52.94), puis continuer à l'ouest jusqu'à {N} (40.75,52.58)",
+"If it is not complete and you are not planning on running City of Dalaran again, abandon the quest. Otherwise continue to Alterac.": "Si elle n'est pas terminée et que vous ne comptez pas refaire City of Dalaran, abandonner la quête. Sinon, continuer vers les monts Alterac.",
 "If the 5-minute timer expired, abandon the failed quest and return to Nori Pridedrift to re-accept it, or tick off both this step and Bring Back the Mug to skip": "Si le minuteur de 5 minutes a expiré, abandonner la quête échouée et retourner voir Nori Pridedrift pour la réaccepter, ou cocher cette étape et Bring Back the Mug pour passer",
 "If the 5-minute timer expires, abandon the failed Scalding Mornbrew Delivery quest and re-accept it from Nori Pridedrift, or tick off both Scalding Mornbrew Delivery and Bring Back the Mug to skip this timed chain": "Si le minuteur de 5 minutes expire, abandonner la quête échouée Scalding Mornbrew Delivery et la réaccepter auprès de Nori Pridedrift, ou cocher Scalding Mornbrew Delivery et Bring Back the Mug pour passer cette chaîne chronométrée"
 }

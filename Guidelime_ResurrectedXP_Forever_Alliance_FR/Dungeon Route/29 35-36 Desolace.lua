@@ -22,7 +22,7 @@ Guidelime.registerGuide([==[
 [OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Si vous n'avez pas pris le point de vol de la Désolace plus tôt, prendre le vol vers les Serres-Rocheuses à la place \\ Prendre le vol vers la Désolace \\ (uniquement si vous n'êtes pas sur Tort-tue) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)[TAR3841-]
 [OC]Abandonner les quêtes de Dalaran suivantes que vous n'avez pas terminées \\ Abandonner Arcanes affamées \\ Abandonner Un échantillon vert \\ Abandonner Cœur de la perturbation \\ Abandonner Puissance accablante
 [O]Cocher cette étape en arrivant aux Serres-Rocheuses ou en Désolace.
-[O][L 50.29,52.94 Stonetalon Mountains]Si vous arrivez de Northwatch aux Tarides : monter au nord à travers les Tarides et à l'ouest jusqu'aux Serres-Rocheuses, vers le chemin de terre au nord de Sun Rock Retreat (50.29,52.94), puis continuer à l'ouest jusqu'à *Litière de poche* (40.75,52.58) \\ Stay well north of and avoid the Horde town of Sun Rock Retreat (especially on Hardcore)
+[O][L 50.29,52.94 Stonetalon Mountains]Si vous arrivez de Northwatch aux Tarides : monter au nord à travers les Tarides et à l'ouest jusqu'aux Serres-Rocheuses, vers le chemin de terre au nord de la retraite du Rocher-du-Soleil (50.29,52.94), puis continuer à l'ouest jusqu'à *Litière de poche* (40.75,52.58) \\ Stay well north of and avoid the Horde town of Sun Rock Retreat (especially on Hardcore)
 [OC][L 50.29,52.94 Stonetalon Mountains]Monter par le chemin de terre au nord de la retraite du Rocher-du-Soleil
 [OC][L 40.75,52.58 Stonetalon Mountains]Cliquer sur *Litière de poche* sur la caisse \\ Rendre [QT79192 Tort-tue] \\ Accepter [QA79980 Décaniller]
 [OC][L 40.19,50.8 Stonetalon Mountains]Suivre le sentier à travers les montagnes
@@ -124,7 +124,7 @@ Tick this step when you arrive at the Shimmering Flats (or tick to skip if alrea
 [O][L 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Accepter [QA1115 Le marchand de rumeurs] \\ (ignorer et cocher si vous n'avez pas rendu *Une livraison pour les gnomes*)
 [OC][G 51.01,29.34 Tanaris]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà aux Tarides) (ignorer si vous êtes déjà dans la vallée de Strangleronce)
 [OC][L 51.01,29.34 Tanaris]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers [F]Cabestan \\ (ignorer si vous êtes déjà aux Tarides) \\ (ignorer si vous êtes déjà dans la vallée de Strangleronce)[TAR7823-]
-[OC][G 63.74,38.66 The Barrens]Aller au quai de Ratchet
+[OC][G 63.74,38.66 The Barrens]Aller au quai de Cabestan
 [L 63.74,38.66 The Barrens]Prendre le bateau vers la baie du Butin \\ (cocher l'étape une fois arrivé à la baie du Butin)
 [O][L 27.53,77.79 Stranglethorn Vale][TAR2859-]Après être arrivé à la baie du Butin, si vous avez encore les quêtes du Bois de la Pénombre (*En armes et prêt* / *Morbent Lagangrène*) au début de *36-37 Stranglethorn Vale II*, parler à *Gyll* et prendre le vol vers [F Westfall] (si connu) pour rejoindre *Sven Yorgen* dans l'ouest du Bois de la Pénombre, ou prendre la route au nord par la vallée de Strangleronce jusqu'au Bois de la Pénombre. Si vous avez ignoré ces quêtes du Bois de la Pénombre, aller plutôt au nord vers le camp des Rebelles (ou la première étape *36-37 Stranglethorn Vale II* applicable).
 ]==], "RestedXP Forever Donjons (A) FR")

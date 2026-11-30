@@ -47,7 +47,7 @@ Guidelime.registerGuide([==[
 [G 77.5,74.52,55 Elwynn Forest]Tuer *Rôdeurs* et *Jeunes ours des forêts* \\ [QC52,1 Protéger la frontière] \\ [QC52,2 Protéger la frontière]
 [G 73.97,72.18 Elwynn Forest]Parler à *Garde Thomas* \\ Rendre [QT52 Protéger la frontière] \\ Rendre [QT71 Faire son rapport au garde Thomas] \\ Accepter [QA39 Remettre le rapport de Thomas] \\ Accepter [QA109 Aller voir Gryan Stoutmantle]
 [G 76.5,71.9 Elwynn Forest]Parler à *Ormin Pelford* \\ Rendre [QT91733 En aval]
-[O]If you looted *Croaky's Head*, travel to Ridgepoint Tower
+[O]Si vous avez fouillé *Tête de Croaky*, se rendre à la tour de Ridgepoint
 [O][L 84.75,79.32 Elwynn Forest]Parler à *Merell Ross* \\ Rendre [QT91740 La tête de Coassie]
 [OC][G 12.31,69.6 Redridge Mountains]Se rendre aux Carmines
 [G 10.37,71.26 Redridge Mountains]Parler à *Garde Parker* \\ Accepter [QA244 Des gnolls encombrants]

@@ -62,7 +62,7 @@ Guidelime.registerGuide([==[
 [OC]Ouvrir *Caisse de pots de Limon vides* \\ Récupérer [CI11914,6] \\ Récupérer [CI11948,6][UI11912-]
 [G 40.77,66.86 Felwood]Tuer *Limons maudits* \\ Utiliser *Pot de Limon maudit vide* sur leurs cadavres \\ [QC4512,1 Un grand périple pour une petite gelée][UI11912-][UI11914-]
 [A Warlock][A IT14256][O][L 41.52,44.99 Felwood]Apporter *Gangrétoffe* à *Démonet* pour rendre [QT8419 La demande d'un diablotin].
-[A Warlock][O][L 41.52,44.99 Felwood]If you did not accept *An Imp's Request* from a Warlock trainer, talk to *Impsy* \\ Accepter [QA8420 Chaud et piquant]
+[A Warlock][O][L 41.52,44.99 Felwood]Si vous n'avez pas accepté *La demande d'un diablotin* auprès d'un maître démoniste, parler à *Démonet* \\ Accepter [QA8420 Chaud et piquant]
 [A Warlock][A IT14256][O][L 41.52,44.99 Felwood]Si vous avez pris la quête directement auprès de *Démonet*, lui apporter *Gangrétoffe* pour rendre [QT8420 Chaud et piquant].
 [A Warlock][O][L 41.52,44.99 Felwood]Après avoir livré le tissu gangrené à *Démonet*, accepter [QA8421 L'anti-étoffe des héros]. Cocher cette étape si vous ignorez la suite.
 [A Warlock][O][L 40.48,59.07 Felwood][L 39.98,54.76 Felwood]Tant que *L'anti-étoffe des héros* est dans votre journal, fouiller *Essences de Vénéneuse* sur les *Limons corrompus* en traversant Gangrebois \\ [QC8421,2 L'anti-étoffe des héros]
@@ -83,7 +83,7 @@ Guidelime.registerGuide([==[
 [G 61.93,24.54 Felwood]Parler à *Golhine l'Encapuchonné* \\ Rendre [QT86611 Stag Lord's Bauble]
 [G 64.77,8.13 Felwood]Parler à *Nafien* \\ Rendre [QT8462 Parler à Nafien]
 [OC][G 65.28,7.51,20 Felwood]Passer par ce point de passage
-[OC][G 27.76,34.59 Winterspring]Se rendre à Berceau-de-l'Hiver en passant par le fort des Timbermaw \\ If your Timbermaw Hold reputation is below Unfriendly (Hostile or Hated), *Furbolgs* will attack you
+[OC][G 27.76,34.59 Winterspring]Se rendre à Berceau-de-l'Hiver en passant par le fort des Timbermaw \\ Si votre réputation auprès du fort des Timbermaw est inférieure à peu amical (hostile ou honni), *Furbolgs* vous attaquera
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT3908 C'est un Secret pour tout le monde]
 [A Hardcore][G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Blizzard a modifié la quête *L'élixir de Videre* : elle ne vous tue plus sur les serveurs Hardcore officiels \\ Accepter [QA3909 L'élixir de Videre]
 [A Softcore][G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Accepter [QA3909 L'élixir de Videre]
@@ -96,7 +96,7 @@ Guidelime.registerGuide([==[
 [A Hunter][O][L 62.19,17.11 Felwood]Lancer *Apprivoiser une bête* sur un *Ravageur Gangrepatte* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 7)* \\ Tick this step off once learned or if you are skipping the detour \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [A Hunter][OC][G 51.22,29.61,70 Felwood][G 49.66,34.65,70 Felwood][G 39.23,36.84,70 Felwood][G 38.38,41.71,70 Felwood]Suivre les points de passage lime dans l'ordre
 [A Hunter][OC][G 38.56,50.18 Felwood]Aller dans la zone de *Chasseur Bec-de-fer* et *Marteleur de la griffe colérique*
-[A Hunter][O][L 38.56,50.18 Felwood]If you tamed the temporary *Felpaw Ravager* above, abandon it (do not abandon a permanent pet) \\ Lancer *Apprivoiser une bête* sur *Chasseur Bec-de-fer* ou *Marteleur de la griffe colérique* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 7)* \\ Tick this step off once learned or if you are skipping the detour \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
+[A Hunter][O][L 38.56,50.18 Felwood]Si vous avez apprivoisé le *Ravageur Gangrepatte* temporaire ci-dessus, l'abandonner (ne pas abandonner un familier permanent) \\ Lancer *Apprivoiser une bête* sur *Chasseur Bec-de-fer* ou *Marteleur de la griffe colérique* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 7)* \\ Tick this step off once learned or if you are skipping the detour \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [A Warlock][O][L 41.52,44.99 Felwood]Quand vous avez le bois pourrissant et l'essence de venin de sang, retourner voir *Démonet* pour rendre [QT8421 L'anti-étoffe des héros]. Cocher cette étape si vous reportez le retour.
 [A Softcore][OC]Once you land in Felwood, die and respawn at the Spirit Healer[TAR6491-]
 [A Softcore][OC][G 40.84,66.78 Felwood]Aller à l'endroit indiqué

@@ -42,7 +42,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Trolls Scalp-rouge*. Les fouiller pour leurs *Oreilles* \\ Garder 15 *Etoffe de soie* pour une quête plus tard aux Gorges des Sillons de feu. Inutile de réunir les 15 maintenant \\ [QC189,1 Oreilles de Bloodscalp] \\ Récupérer 15x *Etoffe de soie*
 [OC][G 29.47,19.12,70 Stranglethorn Vale]Se rendre aux ruines de Bal'lal
 [G 29.47,19.12 Stranglethorn Vale]Ouvrir *La Lune la Vallée*. Le fouiller pour *La première légende des trolls* \\ [QC207,1 Le mystère de Kurzen]
-[O][L 31.48,12.89 Stranglethorn Vale]If you came from *35-36 Desolace* without *Anything of Value*, click the *Thoroughly Scavenged Supplies* on the ground \\ Accepter [QA97328 Tout ce qui vaut cher]
+[O][L 31.48,12.89 Stranglethorn Vale]Si vous venez de *35-36 Desolace* sans *Tout ce qui vaut cher*, cliquer sur *Fournitures soigneusement récupérées* au sol \\ Accepter [QA97328 Tout ce qui vaut cher]
 [OC][G 24.66,8.94,70 Stranglethorn Vale]Fouiller *Cargaison volée* au sol \\ [QC97328,1 Tout ce qui vaut cher]
 [OC]Se rendre aux ruines de Zul'Kunda
 [G 23.46,12.8 Stranglethorn Vale]Parler à *Zimmix Krachétincelle* \\ Accepter [QA97329 Où est la clé ?]

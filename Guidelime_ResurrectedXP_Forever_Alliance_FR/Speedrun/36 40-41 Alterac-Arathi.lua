@@ -204,14 +204,14 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [A Softcore][O][L 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Rendre [QT694 Les défenses de Trelane]
 [A Softcore][O][L 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Accepter [QA695 Enchantement d'Apprenti]
 [A Softcore][O][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Rendre [QT695 Enchantement d'Apprenti]
-[A Softcore][O]KEEP the *Enchanted Agate* if you plan to continue *Attack on the Tower* (696). Delete the *Enchanted Agate* from your bags ONLY if you are deliberately declining *Attack on the Tower* (696), or tick this step off to keep it. [CI4529,0-]
+[A Softcore][O]GARDER *Agate enchantée* si vous comptez poursuivre *Attaque sur la tour* (696). Supprimer *Agate enchantée* de vos sacs UNIQUEMENT si vous refusez délibérément *Attaque sur la tour* (696), sinon cocher cette étape pour le garder. [CI4529,0-]
 [A Paladin,Warlock][A Softcore][XP40 Farmer jusqu'au niveau 40]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ (à partir du niveau 40)
 [A Druid][OC][L 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 40)[TAR12042-]
 [A Warrior,Rogue][A Hardcore][L 45.73,46.09 Arathi Highlands]Retourner à l'auberge [H Southshore] if ready; otherwise walk back out of Faldir's Cove to Refuge Pointe, talk to *Cedrik Prose* and fly to [F]Southshore (or wait safely for your Hearthstone cooldown if you do not know Southshore) \\ Acheter de la nourriture si nécessaire \\ (ignorer si vous êtes déjà à Austrivage : cocher l'étape)[TAR2835-]
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][A Hardcore][L 45.73,46.09 Arathi Highlands]Retourner à l'auberge [H Southshore] if ready; otherwise walk back out of Faldir's Cove to Refuge Pointe, talk to *Cedrik Prose* and fly to [F]Southshore (or wait safely for your Hearthstone cooldown if you do not know Southshore) \\ Acheter nourriture/eau si nécessaire \\ (ignorer si vous êtes déjà à Austrivage : cocher l'étape)[TAR2835-]
-[A Warrior,Rogue][A Softcore][L 45.73,46.09 Arathi Highlands]Retourner à l'auberge [H Southshore] \\ If your Hearthstone is on cooldown, talk to *Cedrik Prose* and fly to [F]Southshore instead \\ Acheter de la nourriture si nécessaire \\ Tick this step if you are already in Southshore.[TAR2835-]
-[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][A Softcore][L 45.73,46.09 Arathi Highlands]Retourner à l'auberge [H Southshore] \\ If your Hearthstone is on cooldown, talk to *Cedrik Prose* and fly to [F]Southshore instead \\ Acheter nourriture/eau si nécessaire \\ Tick this step if you are already in Southshore.[TAR2835-]
+[A Warrior,Rogue][A Softcore][L 45.73,46.09 Arathi Highlands]Retourner à l'auberge [H Southshore] \\ Si votre pierre de foyer est en recharge, parler à *Cedrik Prose* et prendre le vol vers [F]Southshore instead \\ Acheter de la nourriture si nécessaire \\ Tick this step if you are already in Southshore.[TAR2835-]
+[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][A Softcore][L 45.73,46.09 Arathi Highlands]Retourner à l'auberge [H Southshore] \\ Si votre pierre de foyer est en recharge, parler à *Cedrik Prose* et prendre le vol vers [F]Southshore instead \\ Acheter nourriture/eau si nécessaire \\ Tick this step if you are already in Southshore.[TAR2835-]
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock][A Softcore][OC]Abandonner On recherche : Marez Capuche
 [A Hunter,Rogue,Druid][A Softcore][OC]Abandonner On recherche : Marez Capuche \\ (si Guidelime réaffiche la ligne précédente qui accepte *On recherche : Marez Capuche* après que vous l'ayez abandonnée : cocher cette ligne)
 [A Softcore][OC]Abandonner Les défenses de Trelane
@@ -225,7 +225,7 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [A Hardcore][OC][L 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Rendre [QT694 Les défenses de Trelane]
 [A Hardcore][OC][L 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Accepter [QA695 Enchantement d'Apprenti]
 [A Hardcore][OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Rendre [QT695 Enchantement d'Apprenti]
-[A Hardcore][O]KEEP the *Enchanted Agate* if you plan to continue *Attack on the Tower* (696). Delete the *Enchanted Agate* from your bags ONLY if you are deliberately declining *Attack on the Tower* (696), or tick this step off to keep it. [CI4529,0-]
+[A Hardcore][O]GARDER *Agate enchantée* si vous comptez poursuivre *Attaque sur la tour* (696). Supprimer *Agate enchantée* de vos sacs UNIQUEMENT si vous refusez délibérément *Attaque sur la tour* (696), sinon cocher cette étape pour le garder. [CI4529,0-]
 [A Paladin,Warlock][A Hardcore][L 45.6,46 Arathi Highlands][TAR2835-]Parler à *Cedrik Prose* \\ Prendre le vol vers [F Ironforge] \\ Si vous êtes déjà à Forgefer, cocher ce vol.
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock][A Hardcore][OC]Abandonner On recherche : Marez Capuche
 [A Hunter,Rogue,Druid][A Hardcore][OC]Abandonner On recherche : Marez Capuche \\ (si Guidelime réaffiche la ligne précédente qui accepte *On recherche : Marez Capuche* après que vous l'ayez abandonnée : cocher cette ligne)
