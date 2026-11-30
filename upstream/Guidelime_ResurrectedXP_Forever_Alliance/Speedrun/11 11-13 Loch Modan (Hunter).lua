@@ -55,7 +55,7 @@ Guidelime.registerGuide([==[
 [G 80.09,64.16,60 Loch Modan]Kill *Mountain Buzzards* \\ You must complete this quest and return to *Daryl the Youngling* within 15 minutes. If you fail the quest, abandon it and pick it up again \\ [QC257,1 A Hunter's Boast]
 [G 83.49,65.4 Loch Modan]Talk to *Daryl the Youngling* \\ Turn in [QT257 A Hunter's Boast]
 [A Cooking<50][G 82.5,63.37 Loch Modan]Talk to *Xandar Goodbeard* \\ Buy a *Simple Wood* and a *Flint and Tinder* from him \\ This is used to make *Basic Campfires* on Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR1685-]
-[A Hardcore]Hearth to [H Thelsamar]
+[A Hardcore][OC]Hearth to [H Thelsamar] \\ (Only if your Hearthstone is ready and bound to Thelsamar; otherwise walk back to Thelsamar to *Jern Hornhelm* and tick this step)
 [A Softcore][OC]Die and respawn at the *Spirit Healer*[TAR6491-]
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Talk to *Jern Hornhelm* \\ Turn in [QT298 Excavation Progress Report] \\ Accept [QA301 Report to Ironforge]
 [L 33.94,50.95 Loch Modan][TAR1572-]Talk to *Thorgrum* \\ Fly to [F Ironforge]

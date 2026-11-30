@@ -63,7 +63,7 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][G 42.5,71.7 Ashenvale]Travel to Stonetalon Mountains
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][G 42.5,71.7 Ashenvale]Travel to Stonetalon Mountains
 [O]Kill *Young Pridewings*. Loot them for their *Pridewing Venom Sacs* \\ [QC1134,1 Pridewings of Stonetalon]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 59.9,66.84 Stonetalon Mountains]Talk to *Kaela Shadowspear* \\ Turn in [QT1070 On Guard in Stonetalon] \\ Accept [QA1085 On Guard in Stonetalon]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 59.9,66.84 Stonetalon Mountains]Talk to *Kaela Shadowspear* \\ Turn in [QT1070 On Guard in Stonetalon] \\ Accept [QA1085 On Guard in Stonetalon] \\ Tick this step if Kaela does not offer it.
 [A Warlock][G 59.52,67.15 Stonetalon Mountains]Talk to *Gaxim Rustfizzle* \\ Turn in [QT1085 On Guard in Stonetalon] \\ Accept [QA1071 A Gnome's Respite]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 59.52,67.15 Stonetalon Mountains]Talk to *Gaxim Rustfizzle* \\ Turn in [QT1085 On Guard in Stonetalon] \\ Accept [QA1071 A Gnome's Respite]
 [A Warlock][G 58.99,62.6 Stonetalon Mountains]Talk to *Ziz Fizziks* \\ Accept [QA1093 Super Reaper 6000]

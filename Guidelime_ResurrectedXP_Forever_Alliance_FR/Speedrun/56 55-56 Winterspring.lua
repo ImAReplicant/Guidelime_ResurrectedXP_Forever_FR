@@ -23,13 +23,13 @@ Guidelime.registerGuide([==[
 [A Hunter][G 64.8,63.78 Winterspring]Escorter *Ranshalla* à travers le bosquet d'Owl Wing \\ Cliquer sur les *Feu d'Elune* torches dans les grottes quand *Ranshalla* commence à canaliser son sort dessus, puis sur *Autel d'Elune* à la fin \\ [QC4901,1 Les gardiens de l'autel]
 [G 65.52,60.29,70 Winterspring]Tuer *Chouettards affolés*, *Chouettards lunaires* et *Chouettards berserks*. Les fouiller pour *Amulette de la plume bleue* \\ [QC4864,2 Les Indomptables enragés]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 59.06,68.33 Winterspring]Fouiller *Eclats cognegivre* au sol, dispersés autour de la gorge de Froide-Haleine \\ Cette quête peut être difficile. Chercher un groupe si besoin ou ignorer cette étape \\ [QC969,1 Que la chance soit avec vous]
-[A Hunter][G 59.06,68.33 Winterspring]Fouiller *Eclats cognegivre* au sol, dispersés autour de la gorge de Froide-Haleine \\ Cette quête peut être difficile. Chercher un groupe si besoin ou ignorer cette étape \\ [QC969,1 Que la chance soit avec vous]
+[A Hunter][O][L 59.06,68.33 Winterspring]Fouiller *Eclats cognegivre* au sol, dispersés autour de la gorge de Froide-Haleine \\ This quest can be difficult. Look for a party if required or skip/tick this step \\ [QC969,1 Que la chance soit avec vous]
 [A Warrior,Rogue][A Hardcore][OC]Retourner à l'auberge [H Everlook] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][A Hardcore][OC]Retourner à l'auberge [H Everlook] \\ Acheter nourriture/eau si nécessaire
 [A Warrior,Rogue][A Softcore][OC]Retourner à l'auberge [H Everlook] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][A Softcore][OC]Retourner à l'auberge [H Everlook] \\ Acheter nourriture/eau si nécessaire
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Rendre [QT969 Que la chance soit avec vous]
-[A Hunter][OC][G 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Rendre [QT969 Que la chance soit avec vous]
+[A Hunter][OC][L 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Rendre [QT969 Que la chance soit avec vous]
 [G 52.14,30.43 Winterspring]Se rendre au village de Pluie-d'Etoiles et parler à *Jaron Sculptepierre* \\ Rendre [QT4864 Les Indomptables enragés]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Tuer *Les messagers des Tombe-hiver*. Les fouiller pour leur *Caisse des Tombe-hiver* \\ Leur point d'apparition est à l'ouest de Berceau-de-l'Hiver, près du tunnel des Timbermaw. \\ [QC5087,1 Les messagers des Tombe-hiver]
 [A Hunter]Tuer *Les messagers des Tombe-hiver*. Les fouiller pour leur *Caisse des Tombe-hiver* \\ Leur point d'apparition est à l'ouest de Berceau-de-l'Hiver, près du tunnel des Timbermaw. \\ Utiliser *Œil d'aigle* pour essayer de les trouver \\ [QC5087,1 Les messagers des Tombe-hiver]
@@ -58,6 +58,6 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers Sombrivage[TAR3838-]
 [A Druid][OC][G 58.4,94.02 Teldrassil]Aller à l'endroit indiqué
 [A Druid][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers Sombrivage[TAR3838-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 32.4,43.8 Darkshore]Prendre le bateau vers les Paluns
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Forgefer
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 32.4,43.8,20 Darkshore]Prendre le bateau vers les Paluns
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Ironforge]
 ]==], "RestedXP Forever Speedrun (A) FR")

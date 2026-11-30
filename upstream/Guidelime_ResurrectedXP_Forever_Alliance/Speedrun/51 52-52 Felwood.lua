@@ -61,15 +61,17 @@ Guidelime.registerGuide([==[
 [OC]Open the *Package of Empty Ooze Containers* \\ Collect [CI11914,6] \\ Collect [CI11948,6][UI11912-]
 [G 40.77,66.86 Felwood]Kill *Cursed Oozes* \\ Use the *Empty Cursed Ooze Jars* on their corpses \\ [QC4512,1 A Little Slime Goes a Long Way][UI11912-][UI11914-]
 [A Warlock][A IT14256][O][L 41.52,44.99 Felwood]Bring the *Felcloth* to *Impsy* to turn in [QT8419 An Imp's Request].
+[A Warlock][O][L 41.52,44.99 Felwood]If you did not accept *An Imp's Request* from a Warlock trainer, talk to *Impsy* \\ Accept [QA8420 Hot and Itchy]
 [A Warlock][A IT14256][O][L 41.52,44.99 Felwood]If you took the quest directly from *Impsy*, bring him the *Felcloth* to turn in [QT8420 Hot and Itchy].
 [A Warlock][O][L 41.52,44.99 Felwood]After delivering the Felcloth to *Impsy*, accept [QA8421 The Wrong Stuff]. Tick this step if you are skipping the follow-up.
 [A Warlock][O][L 40.48,59.07 Felwood][L 39.98,54.76 Felwood]While *The Wrong Stuff* is in your log, loot *Bloodvenom Essences* from *Tainted Oozes* as you travel through Felwood \\ [QC8421,2 The Wrong Stuff]
 [A IT11948][OC][L 40.48,59.07 Felwood][L 39.98,54.76 Felwood]If you pass *Tainted Oozes* on the way to Jaedenar, fill empty jars on their corpses[UI11948-]
 [G 36.49,61.4,60 Felwood]Kill *Jaedenar Hounds*, *Jaedenar Guardians*, *Jaedenar Adepts* and *Jaedenar Cultists* \\ [QC5155,1 Forces of Jaedenar] \\ [QC5155,2 Forces of Jaedenar] \\ [QC5155,3 Forces of Jaedenar] \\ [QC5155,4 Forces of Jaedenar]
-[G 40.48,59.07,70 Felwood][L 39.98,54.76 Felwood]After Jaedenar, fill any remaining *Empty Tainted Ooze Jars* on the corpses of *Tainted Oozes* \\ [QC4512,2 A Little Slime Goes a Long Way][UI11948-]
+[G 40.48,59.07,70 Felwood]After Jaedenar, fill any remaining *Empty Tainted Ooze Jars* on the corpses of *Tainted Oozes* \\ [QC4512,2 A Little Slime Goes a Long Way][UI11948-]
 [G 51.21,82.1 Felwood]Talk to *Greta Mosshoof* \\ Turn in [QT5155 Forces of Jaedenar] \\ Accept [QA5157 Collection of the Corrupt Water]
 [G 51.35,81.51 Felwood]Talk to *Eridan Bluewind* \\ Turn in [QT4421 The Corruption of the Jadefire] \\ Accept [QA4906 Further Corruption]
 [G 35.17,59.78 Felwood]Use the *Empty Canteen* at the Moon Well in the center of Jaedenar \\ [QC5157,1 Collection of the Corrupt Water][UI12922-]
+[G 42.08,47.29 Felwood]Click the *Statue of Malorn* in the pool \\ Accept [QA86611 Stag Lord's Bauble]
 [G 41.54,43.01,50 Felwood][G 41.1,41.06 Felwood]Kill *Entropic Beasts* and *Entropic Horrors* \\ [QC5156,1 Verifying the Corruption] \\ [QC5156,2 Verifying the Corruption] \\ [QC5156,3 Verifying the Corruption]
 [G 38.98,22.31 Felwood]Kill *Xavaric*. Loot him for the *Flute of Xavaric* \\ Use the *Flute of Xavaric* to start the quest \\ [QC4906,4 Further Corruption] \\ Accept [QA939 Flute of Xavaric][UI11668-]
 [G 38.98,22.31,70 Felwood]Kill *Jadefire Hellcallers*, *Jadefire Betrayers* and *Jadefire Trickster*. Loot them for their *Jadefire Felbinds* \\ [QC4906,1 Further Corruption] \\ [QC4906,2 Further Corruption] \\ [QC4906,3 Further Corruption] \\ [QC939,1 Flute of Xavaric]
@@ -77,9 +79,10 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][L 46.4,24.6 Felwood]Kill *Irontree Stompers*, *Irontree Wanderers* and *Withered Protectors*. Loot them for their *Rotting Wood* \\ [QC8421,1 The Wrong Stuff]
 [G 57.3,17.79 Felwood]Kill *Warpwood Moss Flayers* and *Warpwood Shredders*. Loot them for their *Blood Ambers* \\ [QC4101,1 Cleansing Felwood]
 [G 62.49,24.24 Felwood]Talk to *Mishellena* \\ Get the [P Felwood] Flight Path[TAR12578-]
+[G 61.93,24.54 Felwood]Talk to *Golhine the Hooded* \\ Turn in [QT86611 Stag Lord's Bauble]
 [G 64.77,8.13 Felwood]Talk to *Nafien* \\ Turn in [QT8462 Speak to Nafien]
 [OC][G 65.28,7.51,20 Felwood]Go via this waypoint
-[OC][G 27.76,34.59 Winterspring]Travel to Winterspring via Timbermaw Hold \\ If you are not Unfriendly with Timbermaw Hold, *Furbolgs* will attack you
+[OC][G 27.76,34.59 Winterspring]Travel to Winterspring via Timbermaw Hold \\ If your Timbermaw Hold reputation is below Unfriendly (Hostile or Hated), *Furbolgs* will attack you
 [G 31.27,45.16 Winterspring]Talk to *Donova Snowden* \\ Turn in [QT3908 It's a Secret to Everybody]
 [A Hardcore][G 31.27,45.16 Winterspring]Talk to *Donova Snowden* \\ Blizzard has adjusted the quest *The Videre Elixir* so it will no longer kill you on Official Hardcore Servers \\ Accept [QA3909 The Videre Elixir]
 [A Softcore][G 31.27,45.16 Winterspring]Talk to *Donova Snowden* \\ Accept [QA3909 The Videre Elixir]
@@ -88,9 +91,11 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][G 60.39,37.92 Winterspring]Go to the marked location
 [A Hunter][OC][L 60.39,37.92 Winterspring]Talk to *Azzleby* \\ Stable your pet. You will tame a *Felpaw Ravager* shortly[TAR11119-]
 [L 62.33,36.61 Winterspring][TAR11138-]Talk to *Maethrya* \\ Get the Winterspring Flight Path \\ Fly to [F Felwood]
-[A Hunter][OC][G 62.19,17.11 Felwood]Cast *Tame Beast* on a *Felpaw Ravager* to tame it \\ Attack mobs with it to learn *Bite (Rank 7)* \\ More info about pet training: https://www.wow-petopia.com/classic/training.php
+[A Hunter][OC][G 62.19,17.11 Felwood]Go to the *Felpaw Ravager* area
+[A Hunter][O][L 62.19,17.11 Felwood]Cast *Tame Beast* on a *Felpaw Ravager* to tame it \\ Attack mobs with it to learn *Bite (Rank 7)* \\ Tick this step off once learned or if you are skipping the detour \\ More info about pet training: https://www.wow-petopia.com/classic/training.php
 [A Hunter][OC][G 51.22,29.61,70 Felwood][G 49.66,34.65,70 Felwood][G 39.23,36.84,70 Felwood][G 38.38,41.71,70 Felwood]Follow the lime waypoints in order
-[A Hunter][OC][G 38.56,50.18 Felwood]Abandon your current *Felpaw Ravager* \\ Cast *Tame Beast* on a *Ironbeak Hunter* or *Angerclaw Mauler* to tame it \\ Attack mobs with it to learn *Claw (Rank 7)* \\ More info about pet training: https://www.wow-petopia.com/classic/training.php
+[A Hunter][OC][G 38.56,50.18 Felwood]Go to the *Ironbeak Hunter* and *Angerclaw Mauler* area
+[A Hunter][O][L 38.56,50.18 Felwood]If you tamed the temporary *Felpaw Ravager* above, abandon it (do not abandon a permanent pet) \\ Cast *Tame Beast* on an *Ironbeak Hunter* or *Angerclaw Mauler* to tame it \\ Attack mobs with it to learn *Claw (Rank 7)* \\ Tick this step off once learned or if you are skipping the detour \\ More info about pet training: https://www.wow-petopia.com/classic/training.php
 [A Warlock][O][L 41.52,44.99 Felwood]When you have the Rotting Wood and Bloodvenom Essence, return to *Impsy* to turn in [QT8421 The Wrong Stuff]. Tick this step if you are postponing the return.
 [A Softcore][OC][G 40.84,66.78 Felwood]Go to the marked location
 [A Softcore][OC][L 40.84,66.78 Felwood]Head south to the slime pools and die at the arrow location \\ Die and respawn at the Spirit Healer[TAR6491-]

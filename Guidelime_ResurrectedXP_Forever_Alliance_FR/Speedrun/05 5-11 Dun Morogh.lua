@@ -31,8 +31,8 @@ Guidelime.registerGuide([==[
 [OC][L 47.67,52.31 Dun Morogh]Parler à *Gremlock Pilsnor* \\ Rendre [QT96629 Introduction au camping : la cuisine] \\ Apprendre *Cuisine* si vous pouvez y consacrer 1 pièce d'argent et voulez l'apprendre maintenant.
 [A Rogue][G 47.56,52.61 Dun Morogh]Parler à *Hogral Bakkan* à l'intérieur, dans l'arrière-salle \\ [T]Apprendre vos sorts de classe[TAR1234-]
 [A Rogue][G 47.19,52.4 Dun Morogh]Parler à *Kreg Bilmn* \\ Acheter *Dagues de lancer équilibrées* \\ Récupérer [CI2946,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR1691-]
-[A Rogue][O]Supprimer *Petit couteau de lancer* de vos sacs, ce n'est plus utile [CI2947,0-]
 [A Rogue][A IT2946][OC]Équiper *Dagues de lancer équilibrées* \\ (si c'est une amélioration)[UI2946-]
+[A Rogue][A IT2946][O]Only after equipping the *Balanced Throwing Daggers*, delete the *Small Throwing Knives* from your bags (keep them if you skipped the purchase) [CI2947,0-]
 [A Warrior][G 47.36,52.65 Dun Morogh]Parler à *Granis Vivehache* à l'intérieur \\ [T]Apprendre vos sorts de classe[TAR1229-]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Druid][G 47.38,52.52 Dun Morogh]Parler à *Belm l'aubergiste* à l'intérieur \\ Lier votre pierre de foyer à [S Thunderbrew Distillery] \\ (ignorer si votre pierre de foyer est déjà liée à la distillerie La Tonnebière : cocher l'étape)[TAR1247-]
 [A Priest,Mage,Warlock][OC][L 47.38,52.52 Dun Morogh]Parler à *Belm l'aubergiste* à l'intérieur \\ [V]Acheter autant de *Lait glacé* que possible[TAR1247-]
@@ -242,7 +242,7 @@ Guidelime.registerGuide([==[
 [A Hunter][A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes*[TAR6491-]
 [OC][L 34.83,49.28 Loch Modan]Parler à *Vidra Poêlâtre* à l'intérieur \\ Rendre [QT418 Les boudins de Thelsamar]
 [A Dwarf,Gnome][G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Rendre [QT6387 L'honneur des étudiants] \\ Accepter [QA6391 Voyage vers Forgefer]
-[A Human,NightElf,Skyborne][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F]Forgefer[TAR1572-]
+[A Human,NightElf,Skyborne][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Ironforge][TAR1572-]
 [A Dwarf,Gnome][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Ironforge][TAR1572-]
 [A Dwarf,Gnome][OC][G 56.71,41.94,20 Ironforge][G 55.75,38.13,20 Ironforge][G 51.57,29.96,15 Ironforge][G 49.65,28.2,12 Ironforge]Suivre les points de passage lime dans l'ordre
 [A Dwarf,Gnome][OC][G 51.52,26.31,10 Ironforge]Se diriger vers *Golnir Rochorteil* dans le bâtiment
@@ -270,7 +270,7 @@ Guidelime.registerGuide([==[
 [A Cooking50][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Acheter les objets suivants pour rendre une quête plus vite à Loch Modan : \\ *Tripes de sanglier* \\ *Viande d'ours* \\ *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ (ignorer si vous avez déjà rendu Les boudins de Thelsamar)[TAR9859-][TAR8720-][TAR8671-]
 [A Dwarf,Paladin][G 18.1,51.6 Ironforge]Parler à *Brassefeu l'aubergiste* \\ Lier votre pierre de foyer à [S Ironforge] \\ (ignorer si votre pierre de foyer est déjà liée à Forgefer : cocher l'étape)[TAR5111-]
 [A Hunter][OC]Retourner à l'auberge [H Thelsamar] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête et liée à Thelsamar. Ignorer si vous êtes déjà à Loch Modan.)
-[A Hunter][OC][L 55.5,47.74 Ironforge]Si vous êtes encore à Forgefer et n'avez pas utilisé votre pierre de foyer vers Thelsamar, parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
+[A Hunter][OC][L 55.5,47.74 Ironforge]Si vous êtes encore à Forgefer et n'avez pas utilisé votre pierre de foyer vers Thelsamar, parler à *Gryth Thurden* \\ Prendre le vol vers [F Loch Modan][TAR1573-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 78,51.4 Ironforge]Prendre le tram des profondeurs
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Accepter [QA6661 Chasse au rat dans les profondeurs]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Utiliser *Pipeau du dératiseur* sur *Rats des profondeurs* dans le tram des profondeurs \\ [QC6661,1 Chasse au rat dans les profondeurs][UI17117-]

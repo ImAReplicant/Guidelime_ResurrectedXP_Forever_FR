@@ -49,7 +49,7 @@ Tuer *Enigme arcanique* \\ [QC92489,1 Puissance accablante]
 Tuer *Ancien gangrené*. Cliquer ensuite sur *Plante gangrenée* au sol \\ [QC92456,1 Un échantillon vert]
 [OC]Sortir de l'instance de Dalaran
 [G 68.62,45.13 Silverpine Forest]Parler à *Image de l'archimage Modera* \\ Rendre [QT92458 Cœur de la perturbation]
-[OC][L 68.62,45.13 Silverpine Forest]Si *Arcanes affamées* est prête, parler à *Image de l'archimage Modera* au même arrêt \\ Rendre [QT92457 Arcanes affamées] \\ Sinon continuer vers Alterac.
+[OC][L 68.62,45.13 Silverpine Forest]Si *Arcanes affamées* est prête, parler à *Image de l'archimage Modera* au même arrêt \\ Rendre [QT92457 Arcanes affamées] \\ If it is not complete and you are not planning on running City of Dalaran again, abandon the quest. Otherwise continue to Alterac.
 [OC][G 26.54,81.26,20 Alterac Mountains]Passer par ce point de passage
 [OC][G 29.26,79.73,50 Alterac Mountains]Se rendre sur la colline la plus à l'ouest des monts Alterac
 [OC]Tuer *Larrons du Syndicat* et *Détrousseurs du Syndicat* \\ Tuer tous les *Syndicate* du camp sur la colline à l'ouest de la route. Cet objectif peut être difficile si vous passez des monstres et devrez revenir en arrière \\ [QC505,1 Syndicat d'assassins] \\ [QC505,2 Syndicat d'assassins]
@@ -68,10 +68,10 @@ Tuer *Ancien gangrené*. Cliquer ensuite sur *Plante gangrenée* au sol \\ [QC92
 [A IT3712>9][G 51.88,58.68 Hillsbrad Foothills]Parler à *Chef Jessen* \\ Accepter [QA555 Bisque de tortue apaisante] \\ Rendre [QT555 Bisque de tortue apaisante]
 [G 48.14,59.12 Hillsbrad Foothills]Parler à *Magistrat Henry Maleb* \\ Rendre [QT505 Syndicat d'assassins] \\ Rendre [QT510 Documents d'annonce d'attaque]
 [G 52.42,55.96 Hillsbrad Foothills]Parler à *Darren Malvew* \\ Rendre [QT564 Un problème très coûteux]
-[OC][L 49.34,52.27 Hillsbrad Foothills]À Austrivage, parler à *Darla Harris* pour prendre le vol vers [F Refuge Pointe] si vous connaissez le point de vol. Sinon prendre la route à l'est par le mur de Thoradin.
+[OC][L 49.34,52.27 Hillsbrad Foothills]À Austrivage, parler à *Darla Harris* pour prendre le vol vers [F Refuge Pointe] si vous connaissez le point de vol. Sinon prendre la route à l'est par le mur de Thoradin. \\ Watch for the *Forsaken Courier* while flying over or traveling along the road between Go'shek Farm and Tarren Mill—knowing where it is will help for a quest soon.
 [G 45.73,46.09,40 Arathi Highlands]Se rendre à *Cedrik Prose* à Refuge Pointe. Si vous venez par la route, tourner au nord au panneau de Refuge Pointe.
 [G 45.73,46.09 Arathi Highlands]Parler à *Cedrik Prose* et prendre le [P Refuge Pointe] point de vol. Si vous le connaissez déjà, ouvrir sa carte de vol ou cocher cette étape.[TAR2835-]
-[G 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Pendant le vol, essayer de repérer *Messagère des Réprouvés*. Il parcourt la route de la ferme de Go'Shek à Moulin-de-Tarren. Savoir où il est sera utile pour une quête bientôt \\ Accepter [QA681 Le manoir de Nordclos]
+[G 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Accepter [QA681 Le manoir de Nordclos]
 [G 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Rendre [QT690 La demande de Malin]
 [G 60.19,53.85 Arathi Highlands]Parler à *Quae* \\ Rendre [QT659 Les indices d'une Peste nouvelle ?] \\ Accepter [QA658 Les indices d'une Peste nouvelle ?]
 [A First Aid<151][O][G 26.97,58.83 Arathi Highlands]Se rendre au donjon de Stromgarde pour continuer à monter votre *Secourisme* \\ Suivre la flèche de très près une fois à l'intérieur : il y a beaucoup d'élites dans le donjon \\ Parler à *Deneb Walker* \\ Acheter *Expert en premiers soins - Sous les pansements*, *Manuel : Bandage épais en soie* et *Expert en premiers soins - Sous les pansements* chez lui \\ *Deneb Walker* a aussi des objets à stock limité comme *Manuel : Bandage épais en soie* et *Manuel : Bandage en tisse-mage*, que vous devriez acheter \\ Récupérer [CI16084,1] \\ Récupérer [CI16112,1] \\ Récupérer [CI16113,1][TAR2805-]

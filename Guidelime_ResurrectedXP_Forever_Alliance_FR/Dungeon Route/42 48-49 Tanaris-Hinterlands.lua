@@ -27,7 +27,12 @@ Guidelime.registerGuide([==[
 [L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers [F Theramore]
 [A IT9234][O][G 46.02,57.1 Dustwallow Marsh]Parler à *Tabetha* \\ Rendre [QT2846 La tiare des abysses] \\ Pour passer ce rendu et faire avancer la flèche, cocher cette étape.
 [OC][G 71.4,56.1 Dustwallow Marsh]Prendre le bateau vers le port de Menethil \\ (ignorer si vous êtes déjà aux Hinterlands)
-[OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers les Hinterlands [F]Pic des Aigles[TAR1571-]
+[L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Southshore]
+[OC][G 21.19,81.87,20 Alterac Mountains]Passer par ce point de passage
+[OC][G 19.45,72.87,25 Alterac Mountains]Se rendre à Dalaran
+[O][G 15.29,73.94 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Rendre [QT96770 The Witch Doctor's Head] \\ Si cette quête est inachevée ou que vous passez ce rendu, cocher cette étape.
+[G 18.51,65.66 Alterac Mountains]Parler à *Arille Azuregaze* \\ Accepter [QA96609 A Taste of Home]
+[L 49.34,52.27 Hillsbrad Foothills][TAR2432-]Parler à *Darla Harris* \\ Prendre le vol vers les Hinterlands [F Aerie Peak]
 [G 9.75,44.47 The Hinterlands]Parler à *Maître des griffons Hachegriffe* \\ Accepter [QA2988 Les cages Witherbark]
 [O]Fouiller *Plumes d'Indomptable* au sol \\ Ils sont dispersés au sol dans toutes les Hinterlands \\ [QC3661,1 Dans les faveurs d'Elune ?]
 [G 26.94,48.59 The Hinterlands]Parler à *Rhapsody Croquejarret* \\ Rendre [QT1452 Le Kocktail Kalimdor de Rhapsody] \\ Laisser environ 35 secondes à Rhapsody pour finir son histoire. \\ Accepter [QA1469 L'histoire de Rhapsody]

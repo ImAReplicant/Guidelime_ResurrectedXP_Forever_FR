@@ -58,6 +58,7 @@ Guidelime.registerGuide([==[
 [G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Rendre [QT1108 Indurium] \\ Accepter [QA1137 Des nouvelles pour Fizzle] \\ Vous devrez peut-être attendre la fin du roleplay avant d'accepter *Des nouvelles pour Fizzle*.
 [O][L 39.32,18.82 Badlands]Si vous avez pris *La solution à la malédiction*, ouvrir *Coffre ancien* devant l'instance d'Uldaman et fouiller *Tablette de Ryun'eh*. \\ [QC709,1 La solution à la malédiction]
 [O][L 51.39,76.87 Badlands]Apporter *Tablette de Ryun'eh* à *Theldurin l'Egaré*. \\ Rendre [QT709 La solution à la malédiction]
+[O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Accepter [QA727 L'Abrégé de Yagyin à Forgefer]
 [A IT3829][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA713 La tête froide l'emporte toujours] \\ Rendre [QT713 La tête froide l'emporte toujours]
 [A IT4389][O][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA714 Un Gyro... quoi ?] \\ Rendre [QT714 Un Gyro... quoi ?]
 [G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA710 Étude des éléments : la roche]
@@ -100,5 +101,6 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC][L 68.47,62.82 Loch Modan]Mourir volontairement et réapparaître auprès du Gardien des esprits de Thelsamar[TAR6491-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 33.94,50.95 Loch Modan][TAR1572-]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Ironforge]
 [A Mage][OC]Se téléporter à Forgefer
+[O][L 50.83,5.62 Ironforge]Once in Ironforge, visit the Forlorn Cavern and talk to *Gerrig Bonegrip* \\ Rendre [QT727 L'Abrégé de Yagyin à Forgefer]
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 ]==], "RestedXP Forever Speedrun (A) FR")

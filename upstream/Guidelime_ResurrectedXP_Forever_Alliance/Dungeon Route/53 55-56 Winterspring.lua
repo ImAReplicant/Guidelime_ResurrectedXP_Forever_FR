@@ -39,7 +39,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC]Abandon Luck Be With You if you didn't complete it earlier \\ (If Guidelime brings back the earlier line that accepts *Luck Be With You* once you abandon it: tick that line off)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC]Die and respawn at the Spirit Healer[TAR6491-]
 [A Mage][OC]Teleport to Darnassus
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 62.33,36.61 Winterspring]Talk to *Maethrya* \\ Fly to Teldrassil \\ (Only if you are in Winterspring)[TAR11138-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 62.33,36.61 Winterspring]Talk to *Maethrya* \\ Fly to [F]Teldrassil \\ (Only if you are in Winterspring)[TAR11138-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][L 55.5,92.05 Teldrassil]Talk to *Erelas Ambersky* \\ Turn in [QT978 Moontouched Wildkin]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][L 55.5,92.05 Teldrassil]Talk to *Erelas Ambersky* \\ Accept [QA979 Find Ranshalla]
 [A Hunter][OC][G 55.5,92.05 Teldrassil]Talk to *Erelas Ambersky* \\ Turn in [QT4901 Guardians of the Altar]
@@ -58,6 +58,6 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 58.4,94.02 Teldrassil]Talk to *Vesprystus* \\ Fly to Darkshore[TAR3838-]
 [A Druid][OC][G 58.4,94.02 Teldrassil]Go to the marked location \\ (Skip if you are already in Darkshore)
 [A Druid][OC][L 58.4,94.02 Teldrassil]Talk to *Vesprystus* \\ Fly to Darkshore[TAR3838-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 32.4,43.8 Darkshore]Take the boat to Wetlands
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][TAR1571-]Talk to *Shellei* \\ Fly to [F]Ironforge
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 32.4,43.8,20 Darkshore]Take the boat to Wetlands
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][TAR1571-]Talk to *Shellei* \\ Fly to [F Ironforge]
 ]==], "RestedXP Forever Dungeon Route (A)")

@@ -4,14 +4,14 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 40-41 Alterac/Arathi]
 [OC][G 62.71,84.21 Riverglades]Enter Farholde Keep
-[G 62.71,84.21,30 Riverglades][G 61.57,83.57,20 Riverglades][G 61.82,83.2 Riverglades]Talk to *Sister Rowland*. \\ Accept [QA95603 Bats in the Belfry]
+[G 62.98,82.65,30 Riverglades][G 62.71,84.21,30 Riverglades][G 61.57,83.57,20 Riverglades][G 61.82,83.2 Riverglades]Talk to *Sister Rowland*. \\ Accept [QA95603 Bats in the Belfry]
 [OC][G 61.28,84.83,10 Riverglades]Kill *Roosting Duskbat*. \\ [QC95603,1 Bats in the Belfry]
 [OC][G 60.63,84.98,40 Riverglades]Enter the keep
 [G 60.44,84.56,10 Riverglades]Kill *Roosting Duskbat*. \\ [QC95603,1 Bats in the Belfry]
 [G 61.57,83.57,20 Riverglades][G 61.82,83.08 Riverglades]Enter the chapel and talk to *Sister Rowland*. \\ Turn in [QT95603 Bats in the Belfry] \\ Accept [QA95613 Keeping the Light On]
 [OR][G 62.23,86.01 Riverglades]Buy 5 *Holy Candle* for 35 silver. You receive 30 silver back when you complete the quest. \\ Collect [QC95613-][CI17028,5][TAR272437-]
 [G 61.57,83.57,20 Riverglades][G 61.82,83.08 Riverglades]Enter the chapel and talk to *Sister Rowland*. \\ Turn in [QT95613 Keeping the Light On] \\ Accept [QA95615 In Memoriam]
-[G 62.11,83.57 Riverglades]Click on the *Candles* and place them. \\ [QC95615,1 In Memoriam]
+[G 62.11,83.57 Riverglades]Place 3 *Memorial Candles* on graves in the Farholde Keep chapel graveyard. \\ [QC95615,1 In Memoriam]
 [G 61.8,83.25 Riverglades]Talk to *Sister Rowland*. \\ Turn in [QT95615 In Memoriam]
 [G 64.62,83.58,10 Riverglades][G 64.64,84.15 Riverglades]Talk to *Barracks Master Harlan*. \\ Set your Hearthstone to [S Farholde Keep] \\ (Skip this if your Hearthstone is already set to Farholde Keep: tick it off)[TAR257595-]
 [G 64.62,82.94 Riverglades]Talk to *Cassandra Wheeler*. \\ Accept [QA95330 Love Thy Neighbor]
@@ -36,8 +36,7 @@ Guidelime.registerGuide([==[
 [OC]Kill *Twilight Neophytes*, *Twilight Shadowmancers* and *Twilight Raiders*. Loot *Twilight Charms* from the Neophytes and Shadowmancers. \\ [QC94877,1 Saving Sunnyglade] \\ [QC94877,2 Saving Sunnyglade] \\ [QC94877,3 Saving Sunnyglade] \\ [QC94881,1 Curious Trinkets] \\ Keep the *Field Marshal's Log* if it drops.
 [G 52.77,42.36 Riverglades]Talk to *Farmer Elbrim*. \\ Accept [QA94829 What We Lost]
 [OC][L 46.79,47.34 Riverglades]Kill *Twilight Raiders*. Loot them for *Farmers' Mementos*. \\ Collect [CI266148,5] \\ (Fewer if some already count for What We Lost)
-[OC]Kill *Twilight Neophytes*, *Twilight Shadowmancers* and *Twilight Raiders*. Loot *Twilight Charms* from the Neophytes and Shadowmancers. \\ [QC94877,1 Saving Sunnyglade] \\ [QC94877,2 Saving Sunnyglade] \\ [QC94877,3 Saving Sunnyglade] \\ [QC94881,1 Curious Trinkets] \\ Keep the *Field Marshal's Log* if it drops.
-Click on the *Graves* \\ [QC94829,1 What We Lost]
+Place the *Farmers' Mementos* on the *Graves* west of Elbrim's Farm \\ [QC94829,1 What We Lost]
 [G 52.78,42.34 Riverglades]Talk to *Farmer Elbrim*. \\ Turn in [QT94829 What We Lost] \\ Accept [QA94858 All That's Left]
 [G 53.61,44.89 Riverglades]Kill *Converted Farmers* inside the hut. Loot them for *Damaged Locket*. \\ [QC94858,2 All That's Left]
 [G 53.73,44.81 Riverglades]Click on the *Doll* \\ [QC94858,1 All That's Left]
@@ -56,7 +55,7 @@ Click on the *Graves* \\ [QC94829,1 What We Lost]
 [O][L 45.77,51.03 Riverglades]If you took *Biting the Hand*, collect *Twilight Finger Bones* in this area. \\ [QC94961,1 Biting the Hand]
 [OC][G 47.31,51.35 Riverglades]Talk to *Fuzzle* inside the cage. \\ Turn in [QT94961 Biting the Hand] \\ Accept [QA94963 Biting the Hand 2]
 [OC][L 45.77,51.03 Riverglades]Loop through this area \\ (Only if you are not on Biting the Hand) \\ (Only if you have not done Biting the Hand)
-[G 47.31,51.31 Riverglades]Talk to *Fuzzle*. \\ This is your final chance to accept the quest from *Fuzzle* along this route. If he is still away, wait for him to return. \\ Accept [QA94961 Biting the Hand]
+[G 47.31,51.31 Riverglades]Talk to *Fuzzle*. \\ This is your final chance to accept the quest from *Fuzzle* along this route. If he is still away, wait for him to return, or tick this step off to skip the *Biting the Hand* chain and continue. \\ Accept [QA94961 Biting the Hand]
 [O][L 45.77,51.03 Riverglades]Kill *Twilight Neophytes*, *Twilight Shadowmancers* and *Twilight Raiders*. Loot them for *Twilight Finger Bone*. \\ [QC94961,1 Biting the Hand] \\ If you skipped Biting the Hand, tick off the remaining Fuzzle steps.
 [O][L 47.31,51.35 Riverglades]Talk to *Fuzzle* inside the cage. \\ If *Fuzzle* is not here, wait for him to return. \\ Turn in [QT94961 Biting the Hand] \\ Accept [QA94963 Biting the Hand 2]
 [O]Escort *Fuzzle* to the treasure. Let him take the first hit. \\ At the end, kill *Fuzzle* when he turns hostile, then move out of range of the two *Redridge Thugs* he summons. \\ Complete Twilight objectives along the way, keeping *Fuzzle* in sight. \\ [QC94963,1 Biting the Hand 2]
@@ -84,7 +83,8 @@ Kill *Twilight Neophytes*, *Twilight Shadowmancers* and *Twilight Raiders*. Loot
 [A IT7964>7][G 66.15,79.6 Riverglades]Talk to *Ember Bladewhisper*. \\ Turn in [QT95184 The Sharpest of Blades]
 [OC]Obtain 8 *Solid Sharpening Stone* through Blacksmithing, trading, or the Auction House. \\ [QC95184,1 The Sharpest of Blades]
 [O][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ Accept [QA96081 Wound Dressings]
-[O][A IT4338>19][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ Turn in [QT96081 Wound Dressings]
+[OC]Obtain 20 *Mageweave Cloth* by trading, or using the Auction House. \\ [QC96081,1 Wound Dressings]
+[O][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ If you don't want to use Mageweave cloth skip this step \\ Turn in [QT96081 Wound Dressings]
 [O][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ Accept [QA96082 Doctor's Orderly] \\ Start this after bringing Brother Lowley the 20 *Mageweave Cloth* for *Wound Dressings*.
 [O][L 65.54,78.98 Riverglades]Target *Wounded Soldier* and use the item in the Active Items window. You do not need to move. \\ The bandages have a 5-second cooldown. Wait for it to expire before using them again. \\ [QC96082,1 Doctor's Orderly][UI272126-]
 [O][L 65.55,78.97 Riverglades]Talk to *Brother Lowley*. \\ Turn in [QT96082 Doctor's Orderly] \\ Accept [QA96083 Clerical Quarantine]
@@ -163,7 +163,8 @@ Kill *Redridge Mystics*, *Redridge Trappers* and *Redridge Brutes*. \\ [QC94678,
 [O][L 39.57,74.65 Riverglades]If you obtained *Snargl's Snout*, talk to *Cedric Dalton*. \\ Turn in [QT94679 Snargl's Snout]
 [OC][L 37.73,76.02 Riverglades]Talk to *Goren Grayfellow*. \\ [V]Sell junk and repair your gear.[TAR272435-]
 [G 41.17,62.93 Riverglades]Talk to *Halligan Turner*. \\ Turn in [QT94931 Stolen Saws] \\ Turn in [QT94843 From Seed to Sprout]
-[A Softcore][OC]Die south of the lumber mill and respawn at Farholde Keep \\ (Only if you are on Wet Job) \\ (Skip if you are already level 43 or higher)
+[A Softcore][OC][L 43.93,58.31 Riverglades]Die to the murlocs and respawn at the graveyard. \\ Sit down (/sit) in combat to die faster.
+[A Softcore][OC][L 62.05,83.56 Riverglades]Talk to the *Spirit Healer* in Farholde Keep to resurrect there[TAR6491-]
 [O][L 61.82,83.08 Riverglades]Talk to *Sister Rowland* inside the chapel. \\ Turn in [QT96084 Something's in the Water] \\ Accept [QA96085 Upstream Contamination]
 [G 63.84,82.23 Riverglades]Talk to *Tessa Dawnbright*. \\ Turn in [QT95913 Fit for a Princess] \\ Accept [QA95961 Stepped Out]
 [G 63.39,80.61 Riverglades]Talk to *Bertrand Ironbrow*. \\ Turn in [QT96009 High Stakes]

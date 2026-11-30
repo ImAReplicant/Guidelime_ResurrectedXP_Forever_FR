@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 36-37 Stranglethorn Vale II]
-[G 67.91,17.5,25 Ironforge][G 69.93,21.25 Ironforge]Talk to *Roetten Stonehammer* \\ *Roetten Stonehammer* patrols the Hall of Explorers \\ Accept [QA1453 Reclaimers' Business in Desolace]
+[O][L 67.91,17.5 Ironforge][L 69.93,21.25 Ironforge]Talk to *Roetten Stonehammer* in Ironforge (*Roetten Stonehammer* patrols the Hall of Explorers) \\ Accept [QA1453 Reclaimers' Business in Desolace] \\ (If entering from Northwatch in The Barrens without this quest, you may skip/tick it off, but skipping *Reclaimers' Business in Desolace* forfeits both *Reagents for Reclaimers Inc.* and *The Karnitol Shipwreck* at *Kreldig Ungor*.)
 [A Warrior][OC][L 55.51,47.75 Ironforge]Talk to *Gryth* \\ Fly to [F]Southshore \\ (Only if you are on The Windwatcher)[TAR1573-]
 [A Warrior][G 80.5,66.92 Alterac Mountains]Talk to *Bath'rah the Windwatcher* \\ Turn in [QT1791 The Windwatcher] \\ Accept [QA1712 Cyclonian]
 [A Warrior][G 80.5,66.92 Alterac Mountains]Talk to *Bath'rah the Windwatcher* \\ Accept [QA1712 Cyclonian]
@@ -15,13 +15,14 @@ Guidelime.registerGuide([==[
 [A Mage][OC][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Fly to [F]Desolace \\ (Only if you know Teleport: Darnassus) \\ (Only if you are not on Stepping Stones) \\ (Skip if you are already in Stonetalon Mountains)[TAR3838-]
 [A Mage][OC][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Fly to Stonetalon Peak \\ (Only if you know Teleport: Darnassus) \\ (Only if you are on Stepping Stones) \\ (Skip if you are already in Desolace) \\ (Skip if you are already in Stonetalon Mountains)[TAR3838-]
 [A Mage][OC]Teleport to Stormwind City \\ (Only if you are in Ironforge)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 76.61,51.28,10 Ironforge]Take the tram to Stormwind \\ (Skip if you are already in Darkshore) \\ (Skip if you are already in Desolace) \\ (Skip if you are already in Stonetalon Mountains)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 22.61,56.08 Stormwind City]Take the boat to Darkshore \\ (Skip if you are already in Desolace) \\ (Skip if you are already in Stonetalon Mountains)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 76.61,51.28 Ironforge]Go to the Deeprun Tram entrance and take the tram to Stormwind \\ (Skip if you are entering from The Barrens) \\ (Skip if you are already in Darkshore) \\ (Skip if you are already in Desolace) \\ (Skip if you are already in Stonetalon Mountains)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 22.61,56.08 Stormwind City]Go to the Stormwind dock and take the boat to Darkshore \\ (Skip if you are entering from The Barrens) \\ (Skip if you are already in Desolace) \\ (Skip if you are already in Stonetalon Mountains)
 [A Mage][OC][L 22.61,56.08 Stormwind City]Take the boat to Darkshore \\ (Skip if you are already in Desolace) \\ (Skip if you are already in Stonetalon Mountains) \\ (Only if you are in Stormwind City)
-[OC][L 36.34,45.57 Darkshore]Talk to *Caylais Moonfeather* \\ Fly to Stonetalon Peak \\ (Only if you are on Stepping Stones) \\ (Skip if you are already in Desolace) \\ (Skip if you are already in Stonetalon Mountains)[TAR3841-]
+[OC][L 36.34,45.57 Darkshore]Talk to *Caylais Moonfeather* \\ Fly to Stonetalon Peak \\ (Only if you are on Stepping Stones) \\ (Skip if you are entering from The Barrens) \\ (Skip if you are already in Desolace) \\ (Skip if you are already in Stonetalon Mountains)[TAR3841-]
 [OC][L 36.34,45.57 Darkshore]Talk to *Caylais Moonfeather* \\ If you did not get the Desolace flight path in an earlier segment, fly to Stonetalon Mountains instead \\ Fly to Desolace \\ (Only if you are not on Stepping Stones) \\ (Skip if you are already in Stonetalon Mountains)[TAR3841-]
 [OC]Abandon the following City of Dalaran quests that you did not complete \\ Abandon Starving Arcane \\ Abandon A Green Sample \\ Abandon Heart of Disruption \\ Abandon Power Overwhelming
 [O]Tick this step when you arrive in Stonetalon Mountains or Desolace.
+[O][L 50.29,52.94 Stonetalon Mountains]If entering from Northwatch in The Barrens: ride north through The Barrens and west into Stonetalon Mountains to the dirt path north of Sun Rock Retreat (50.29,52.94), then continue west to *Pocket Litter* (40.75,52.58) \\ Stay well north of and avoid the Horde town of Sun Rock Retreat (especially on Hardcore)
 [OC][L 50.29,52.94 Stonetalon Mountains]Travel up and along the dirt path north of Sun Rock Retreat
 [OC][L 40.75,52.58 Stonetalon Mountains]Click the *Pocket Litter* on the box \\ Turn in [QT79192 Stepping Stones] \\ Accept [QA79980 Scramble]
 [OC][L 40.19,50.8 Stonetalon Mountains]Follow the path through the mountains
@@ -113,15 +114,17 @@ Guidelime.registerGuide([==[
 [OC][G 64.66,10.54 Desolace]Go to the marked location \\ (Skip if you are already in Tanaris) (Skip if you are already in Thousand Needles)
 [OC][L 64.66,10.54 Desolace]Talk to *Baritanas Skyriver* \\ Fly to [F]Tanaris \\ (Skip if you are already in Thousand Needles)[TAR6706-]
 [OC][G 77.78,77.26,100 Thousand Needles]Travel to The Shimmering Flats
-[O]Tick this step when you arrive at the Shimmering Flats.
-[G 77.78,77.26 Thousand Needles]Talk to *Kravel Koalbeard* \\ Turn in [QT1112 Parts for Kravel]
-[G 80.18,75.88 Thousand Needles]Talk to *Pozzik* \\ Turn in [QT1183 Goblin Sponsorship] \\ Accept [QA1186 The Eighteenth Pilot]
-[G 80.33,76.1 Thousand Needles]Talk to *Razzeric* \\ Turn in [QT1186 The Eighteenth Pilot] \\ Accept [QA1187 Razzeric's Tweaking]
-[G 77.78,77.26 Thousand Needles]Talk to *Kravel Koalbeard* \\ Accept [QA1114 Delivery to the Gnomes]
-[G 78.06,77.13 Thousand Needles]Talk to *Fizzle Brassbolts* \\ Turn in [QT1114 Delivery to the Gnomes]
-[G 78.06,77.13 Thousand Needles]Talk to *Fizzle Brassbolts* \\ Accept [QA1106 Martek the Exiled]
-[G 77.78,77.26 Thousand Needles]Talk to *Kravel Koalbeard* \\ Accept [QA1115 The Rumormonger]
+Tick this step when you arrive at the Shimmering Flats (or tick to skip if already in Tanaris).
+[O][L 77.78,77.26 Thousand Needles]Talk to *Kravel Koalbeard* \\ Turn in [QT1112 Parts for Kravel] \\ (Skip/tick if you entered early at Northwatch without *Parts for Kravel*)
+[O][L 80.18,75.88 Thousand Needles]Talk to *Pozzik* \\ Turn in [QT1183 Goblin Sponsorship] \\ Accept [QA1186 The Eighteenth Pilot] \\ (Skip/tick if you did not complete *Goblin Sponsorship* in Booty Bay)
+[O][L 80.33,76.1 Thousand Needles]Talk to *Razzeric* \\ Turn in [QT1186 The Eighteenth Pilot] \\ Accept [QA1187 Razzeric's Tweaking] \\ (Skip/tick if you did not have *Goblin Sponsorship*)
+[O][L 77.78,77.26 Thousand Needles]Talk to *Kravel Koalbeard* \\ Accept [QA1114 Delivery to the Gnomes] \\ (Skip/tick if you did not turn in *Parts for Kravel*)
+[O][L 78.06,77.13 Thousand Needles]Talk to *Fizzle Brassbolts* \\ Turn in [QT1114 Delivery to the Gnomes] \\ (Skip/tick if you did not have *Delivery to the Gnomes*)
+[O][L 78.06,77.13 Thousand Needles]Talk to *Fizzle Brassbolts* \\ Accept [QA1106 Martek the Exiled] \\ (Skip/tick if you entered early at Northwatch without *Salt Flat Venom* and *Hardened Shells*, or already accepted 1106)
+[O][L 77.78,77.26 Thousand Needles]Talk to *Kravel Koalbeard* \\ Accept [QA1115 The Rumormonger] \\ (Skip/tick if you did not turn in *Delivery to the Gnomes*)
 [OC][G 51.01,29.34 Tanaris]Go to the marked location \\ (Skip if you are already in The Barrens) (Skip if you are already in Stranglethorn Vale)
 [OC][L 51.01,29.34 Tanaris]Talk to *Bera Stonehammer* \\ Fly to [F]Ratchet \\ (Skip if you are already in The Barrens) \\ (Skip if you are already in Stranglethorn Vale)[TAR7823-]
-[OC][G 63.74,38.66 The Barrens]Take the Boat to Booty Bay
+[OC][G 63.74,38.66 The Barrens]Go to the Ratchet dock
+[L 63.74,38.66 The Barrens]Take the Boat to Booty Bay \\ (Tick this off once you arrive in Booty Bay)
+[O][L 27.53,77.79 Stranglethorn Vale][TAR2859-]After arriving in Booty Bay, if you still have the Duskwood quests (*Armed and Ready* / *Morbent Fel*) at the start of *36-37 Stranglethorn Vale II*, talk to *Gyll* and fly to [F Westfall] (if known) to reach *Sven Yorgen* in western Duskwood, or take the road north through Stranglethorn Vale into Duskwood. If you skipped those Duskwood quests, head north to the Rebel Camp (or the first applicable *36-37 Stranglethorn Vale II* step) instead.
 ]==], "RestedXP Forever Dungeon Route (A)")

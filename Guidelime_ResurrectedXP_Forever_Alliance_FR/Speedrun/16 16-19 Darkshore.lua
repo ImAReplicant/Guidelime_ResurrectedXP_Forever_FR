@@ -8,6 +8,7 @@ Guidelime.registerGuide([==[
 [A NightElf][G 37.44,41.84 Darkshore]Parler à *Archéologue Hollee* \\ Rendre [QT730 Des problèmes à Sombrivage ?] \\ Accepter [QA729 Les absences du Prospecteur]
 [A NightElf][G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4762 La Bondissante] \\ Rendre [QT97926 Faire avec les moyens du bord] \\ Accepter [QA4763 La corruption des Noirbois]
 [A !NightElf][G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4762 La Bondissante] \\ Accepter [QA4763 La corruption des Noirbois]
+[A !NightElf][O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT97926 Faire avec les moyens du bord]
 [OC][L 37.78,44.06 Darkshore]Utiliser *Bol de purification vide* sur *Puits de lune d'Auberdine* \\ Récupérer [CI12347,1][UI12346-]
 [OC][G 42.02,58.87,50 Darkshore][G 43.22,59.69,50 Darkshore][G 43.07,62.45,50 Darkshore][G 42.49,60.68,50 Darkshore]Suivre les points de passage jusqu'à la zone où patrouille Anaya.
 [L 42.49,60.68 Darkshore]Tuer *Anaya Coursaurore*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
@@ -73,10 +74,10 @@ Guidelime.registerGuide([==[
 [A Hunter][O][G 37.44,41.84 Darkshore]Parler à *Archéologue Hollee* \\ Rendre [QT731 Les absences du Prospecteur] \\ Accepter [QA741 Les absences du Prospecteur]
 [A Hunter][G 37.4,40.6 Darkshore]Parler à *Dalmond* \\ [V]Racheter des munitions[TAR4182-]
 [A IT12355<1][A Druid][OC][G 37.7,40.7 Darkshore]Parler à *Alanndarian Chantenuit* \\ Rendre [QT6123 Rassembler les ingrédients du remède]
-[A IT12355<1][A Druid][OC]Abandonner Rassembler les ingrédients du remède
+[A IT12355<1][A Druid][OC]If *Gathering the Cure* is complete, turn it in to *Alanndarian Nightsong* above; only abandon it if it is still unfinished and you are choosing to leave it behind
 [A IT12355<1][O][G 50.66,34.94 Darkshore][L 52.38,33.39 Darkshore]Ouvrir *Réserves de céréales des Noirbois*. Le fouiller pour l'échantillon de céréale de Blackwood \\ Fouiller ceci fera apparaître 2 *Blackwood Furbolgs* qui vous aggro et courent vers vous. Se préparer à les combattre ou à les réinitialiser \\ Si vous voyez *Xabraxxis* crier dans le chat ou quelqu'un se battre contre lui, l'aider. Ouvrir *Sac des démons de Xabraxxis* qu'il laisse au sol. Le fouiller pour *Talisman de corruption* \\ Récupérer [CI12342,1]
 [A IT12355>0][A Druid][OC][G 37.7,40.7 Darkshore]Parler à *Alanndarian Chantenuit* \\ Rendre [QT6123 Rassembler les ingrédients du remède]
-[A IT12355>0][A Druid][OC]Abandonner Rassembler les ingrédients du remède
+[A IT12355>0][A Druid][OC]If *Gathering the Cure* is complete, turn it in to *Alanndarian Nightsong* above; only abandon it if it is still unfinished and you are choosing to leave it behind
 [G 51.48,38.26 Darkshore]Tuer *Mère de la tanière* \\ Attention : les *Jeunes chardons* peuvent lancer *Ravage*, une attaque de mêlée instantanée qui vous étourdit 2 secondes \\ [QC2139,1 Espoir de Tharnariun]
 [A IT12355<1][O][G 51.83,33.5 Darkshore][L 52.38,33.39 Darkshore]Ouvrir *Réserves de noix des Noirbois*. Le fouiller pour l'échantillon de noix de Blackwood \\ Fouiller ceci fera apparaître 2 *Blackwood Furbolgs* qui vous aggro et courent vers vous. Se préparer à les combattre ou à les réinitialiser \\ Si vous voyez *Xabraxxis* crier dans le chat ou quelqu'un se battre contre lui, l'aider. Ouvrir *Sac des démons de Xabraxxis* qu'il laisse au sol. Le fouiller pour *Talisman de corruption* \\ Récupérer [CI12343,1]
 [A IT12355<1][O][G 52.86,33.41 Darkshore][L 52.38,33.39 Darkshore]Ouvrir *Réserves de fruits des Noirbois*. Le fouiller pour l'échantillon de fruit de Blackwood \\ Fouiller ceci fera apparaître 2 *Blackwood Furbolgs* qui vous aggro et courent vers vous. Se préparer à les combattre ou à les réinitialiser \\ Si vous voyez *Xabraxxis* crier dans le chat ou quelqu'un se battre contre lui, l'aider. Ouvrir *Sac des démons de Xabraxxis* qu'il laisse au sol. Le fouiller pour *Talisman de corruption* \\ Récupérer [CI12341,1]

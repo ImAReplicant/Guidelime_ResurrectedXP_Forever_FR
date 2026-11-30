@@ -8,10 +8,10 @@ Guidelime.registerGuide([==[
 [G 66.27,6.55 Desolace]Parler à *Aubergiste Lyshaerya* \\ Lier votre pierre de foyer à [S Desolace][TAR11103-]
 [G 66.52,7.91 Desolace]Parler à *Frère Anton* \\ Accepter [QA261 Sur le chemin écarlate]
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1453 Les affaires de Récupérateurs SA en Désolace]
-[G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Accepter [QA1458 Des réactifs pour les Récupérateurs] \\ (ignorer si vous êtes au-dessus du niveau 40 : cocher l'étape)
+[G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Accepter [QA1458 Des réactifs pour les Récupérateurs] \\ (Warning: *Reagents for Reclaimers Inc.* (1458 -> 1459) is required to unlock the level-40 continuations 1466 and 1467 later in this guide; skipping above level 40 forfeits the entire Reclaimers chain — complete 1458 and 1459 first if you want 1466/1467, or tick off to skip the whole chain)
 [G 72.51,17.93 Desolace]Tuer *Hatefury Satyrs*. Les fouiller pour leurs *Griffes* et *Cornes* \\ [QC1458,1 Des réactifs pour les Récupérateurs] \\ [QC1458,2 Des réactifs pour les Récupérateurs]
 [OC][G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1458 Des réactifs pour les Récupérateurs]
-[G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Accepter [QA1459 Des réactifs pour les Récupérateurs] \\ (ignorer si vous êtes au-dessus du niveau 40 : cocher l'étape)
+[G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Accepter [QA1459 Des réactifs pour les Récupérateurs] \\ (Warning: completing 1459 is required to unlock the level-40 continuations 1466 and 1467 later in this guide; skipping above level 40 forfeits 1466/1467 — complete 1459 first if you want them, or tick off to skip the rest of the chain)
 [G 43.6,75.2 Desolace][G 52.19,57.5,70 Desolace]Tuer *Scorpashis mordeurs*, *Flagellants scorpashis* et *Empoisonneurs scorpashis*. Les fouiller pour leur *Venin* \\ Tuer *Vieux kodos*. Les fouiller pour leurs *Peaux de vieux kodos* \\ Vous devrez peut-être tuer *Basilics Mâchesables* pour forcer l'apparition de *Scorpashis mordeurs* et *Flagellants scorpashis* \\ Vous devez faire cette étape maintenant \\ [QC1459,1 Des réactifs pour les Récupérateurs] \\ [QC1459,2 Des réactifs pour les Récupérateurs]
 [OC][G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1459 Des réactifs pour les Récupérateurs]
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Accepter [QA1466 Des réactifs pour les Récupérateurs]
@@ -57,7 +57,8 @@ Guidelime.registerGuide([==[
 [A Warlock][O][L 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F]Theramore[TAR6706-] \\ Si vous êtes déjà au marais de Dustwallow, cocher cette étape de vol.
 [A Warlock][G 62.51,35.45 The Barrens]Si vous avez capturé l'esprit, voler de Theramore à Cabestan et apporter *Rubis de Felhas* et *Esprit de gangrechien emprisonné* à *Menara Taillevide* dans la tour au-dessus de la ville. Les retirer d'abord de la banque si besoin. \\ Rendre [QT4962 Un éclat de gangrechien] \\ Si vous avez passé la chasse au chien de gangre, cocher cette étape.
 [A Warlock][G 67.48,51.3 Dustwallow Marsh]Si vous avez visité *Menara*, revenir en vol à Theramore depuis Cabestan avec *Bragok* pour le bateau du port de Menethil. \\ Si vous avez déjà dépassé Theramore et passé ce détour, cocher cette étape.
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.46,56.3 Dustwallow Marsh]Prendre le bateau vers le port de Menethil
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.46,56.3 Dustwallow Marsh]Go to the Theramore dock
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 71.46,56.3 Dustwallow Marsh]Prendre le bateau vers le port de Menethil
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 [A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter *Rune de téléportation* si nécessaire \\ Récupérer [CI17031,10][TAR5151-]

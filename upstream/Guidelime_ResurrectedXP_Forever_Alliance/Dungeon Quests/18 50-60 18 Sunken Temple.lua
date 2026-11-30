@@ -1,5 +1,5 @@
 Guidelime.registerGuide([==[
-[N 50-60 16 Sunken Temple][GL OFF]
+[N 50-60 18 Sunken Temple][GL OFF]
 [D RestedXP Forever dungeon quest guides: pick up and complete all quests for one dungeon. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [A Paladin][OC]Travel to Western Plaguelands \\ (From level 50)

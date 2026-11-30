@@ -49,7 +49,7 @@ Guidelime.registerGuide([==[
 [A Druid][G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ Turn in [QT6001 Body and Heart] \\ Train your class spells
 [A Druid][OC][G 28.52,39.89 Darnassus]Travel through the purple portal to Rut'theran Village
 [A Druid][OC][G 58.4,94.02 Teldrassil]Go to the marked location
-[A Druid][OC][L 58.4,94.02 Teldrassil]Talk to *Vesprystus* \\ Fly to [F]Darkshore[TAR3838-]
+[A Druid][OC][L 58.4,94.02 Teldrassil]Talk to *Vesprystus* \\ Fly to [F Darkshore][TAR3838-]
 [A Druid][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4811 The Red Crystal] \\ Accept [QA4812 As Water Cascades]
 [A Druid][G 37.77,44 Darkshore]Use the *Empty Water Tube* at the Auberdine moonwell \\ [QC4812,1 As Water Cascades][UI14338-]
 [G 37.32,43.64 Darkshore]Talk to *Barithras Moonshade* \\ Accept [QA947 Cave Mushrooms]
@@ -167,6 +167,7 @@ Guidelime.registerGuide([==[
 [A Rogue][G 77.44,65.31 Stormwind City]Talk to *Osborne* \\ [T]Train your class spells[TAR918-]
 [A Hunter][G 67.35,36.25 Stormwind City]Talk to *Einris Brightspear* \\ [T]Train your class spells[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* \\ [T]Train your pet spells[TAR2879-]
+[G 59.72,33.79 Stormwind City]Talk to *Grimand Elmore* \\ Accept [QA353 Stormpike's Delivery]
 [OC][G 66.8,33.62,20 Stormwind City]Go via this waypoint
 [OC][G 69.12,30.76 Stormwind City]Enter the Deeprun Tram
 [OC]Take the tram to Ironforge
@@ -215,7 +216,7 @@ Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 De
 [OC]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ Save any Chunks of Boar Meat to use for leveling *Cooking* later \\ Don't go out of your way to complete this right now. You'll come back to Loch Modan soon \\ (Skip if you are already in Algaz Station)
 [OC][G 23.49,18.01,15 Loch Modan]Travel to Algaz Station
 [OC][G 24.28,17.96,12 Loch Modan]Enter the Bunker. Go to the top floor
-[G 24.76,18.4 Loch Modan]Talk to *Mountaineer Stormpike* inside the bunker \\ Turn in [QT1339 Mountaineer Stormpike's Task] \\ Accept [QA307 Filthy Paws]
+[G 24.76,18.4 Loch Modan]Talk to *Mountaineer Stormpike* inside the bunker \\ Turn in [QT1339 Mountaineer Stormpike's Task] \\ Turn in [QT353 Stormpike's Delivery] \\ Accept [QA307 Filthy Paws]
 [OC][G 37.71,16.84,50 Loch Modan]Kill *Tunnel Rats*. Loot them for their *Ears* \\ [QC416,1 Rat Catching]
 [OC][G 35.5,18.9,20 Loch Modan]Enter the Silver Stream Mine
 [G 35.93,22.55 Loch Modan]Open the *Miners' League Crates* inside the mine. Loot them for the *Miners' Gear* \\ [QC307,1 Filthy Paws]

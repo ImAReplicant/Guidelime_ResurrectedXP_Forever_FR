@@ -59,8 +59,6 @@ Guidelime.registerGuide([==[
 [G 40.3,59.7 Darkshore]Talk to *Tysha* \\ Turn in [QT953 The Fall of Ameth'Aran]
 [G 41.76,57.96,50 Darkshore]Kill *Cursed Highbornes* and *Writhing Highbornes* \\ Kill *Wailing Highbornes* only if they're in your way \\ [QC958,1 Tools of the Highborne]
 [G 42.45,60.66 Darkshore]Kill *Anaya Dawnrunner*. Loot her for *Anaya's Pendant* \\ [QC963,1 For Love Eternal]
-[OC][L 45.25,53.44 Darkshore]Enter the cave for the Moonkin Oracle while *Tools of the Highborne* is in your log. If the quest is absent or finished, skip the cave and Oracle. \\ Avoid *Thistle Bears*, *Moonkins*, and *Raging Moonkins* en route (if possible)
-[OC][L 45.75,53.08 Darkshore]Kill the *Moonkin Oracle* inside the cave \\ Be careful as it casts *Wrath* (Ranged Cast: Deals 30-45 Nature damage), *Moonfire* (Ranged Instant: Deals 20-30 Nature damage, then 44 Nature damage over 12 seconds), and *Regrowth* (Self Cast: Heals for about 150 damage. Rare, but run if this happens) \\ You can LoS his *Wrath* behind the rocks inside the mouth of the cave
 [G 44.18,36.29 Darkshore]Talk to *Asterion* \\ Turn in [QT957 Bashal'Aran] (choose reward 3)
 [OC][L 37.45,40.5 Darkshore]Talk to *Dalmond* \\ [V]Vendor Trash[TAR4182-]
 [G 37.4,40.1 Darkshore]Talk to *Thundris* \\ Turn in [QT958 Tools of the Highborne]

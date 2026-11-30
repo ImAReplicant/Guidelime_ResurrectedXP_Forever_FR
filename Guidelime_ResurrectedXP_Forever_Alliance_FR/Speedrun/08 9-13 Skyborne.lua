@@ -127,9 +127,9 @@ Tuer *Fouette-vents hargneux*. Les fouiller pour *Filets de trotteur des trombes
 [A Hunter][OC]Renvoyer *Clampant chantevent* par clic droit sur son cadre et « renvoyer », sinon vous ne pourrez pas apprivoiser un *Fouette-vent hargneux* \\ Attention : il vous attaquera quand vous le renverrez.
 [A Hunter][G 60.91,69.41,35 Zephras Isle]Utiliser *Bâtonnet de domptage* sur *Fouette-vent hargneux* à portée maximale. \\ [QC94979,1 Dompter la bête][UI267298-]
 [A Hunter][G 59.57,72.64 Zephras Isle]Parler à *Quel'ana Vent-Vif*. \\ Rendre [QT94979 Dompter la bête] \\ Accepter [QA94013 Dompter la bête]
-[A Hunter][OC]Renvoyer *Fouette-vent hargneux* par clic droit sur son cadre et « renvoyer », sinon vous ne pourrez pas apprivoiser un *Vuldrène* \\ Attention : il vous attaquera quand vous le renverrez.
+[A Hunter][OC]Dismiss your *Ornery Galestrider* by right clicking its unit frame and clicking dismiss, otherwise you'll be unable to tame a *Vuldren Alpha* \\ Attention : il vous attaquera quand vous le renverrez.
 [A Hunter][OC][L 57.11,74.49 Zephras Isle]Entrer dans les basses-terres de Gustberry
-[A Hunter][G 54.23,75,40 Zephras Isle]Utiliser *Bâtonnet de domptage* sur *Vuldrène* à portée maximale. \\ [QC94013,1 Dompter la bête][UI264163-]
+[A Hunter][G 54.23,75,40 Zephras Isle]Utiliser *Bâtonnet de domptage* sur *Vuldren Alpha* à portée maximale. \\ [QC94013,1 Dompter la bête][UI264163-]
 [A Hunter][OC]Tuer *Saute-ciels*. \\ Si vous trouvez une Tornade, la toucher pour obtenir son buff de vitesse. \\ Tant que le buff de vitesse Tornade est actif, éviter de les tuer. \\ [QC93949,1 Les insectes ont des oreilles]
 [A Hunter][G 59.57,72.64 Zephras Isle]Parler à *Quel'ana Vent-Vif*. \\ Rendre [QT94013 Dompter la bête] \\ Accepter [QA94050 Entraîner la bête]
 [A Hunter][G 59.6,72.53 Zephras Isle]Parler à *Quel'dora Vent-Vif*. \\ Rendre [QT94050 Entraîner la bête]
@@ -264,7 +264,7 @@ Tuer *Hurleurs de la rafale d'ombre*. Les fouiller pour *Serres de hurleur* et *
 [OC]Retourner à l'auberge [H Valanaar] \\ (uniquement si votre pierre de foyer est prête)
 [G 62.18,72.62,160 Zephras Isle]Rejoindre Valanaar. Si vous entrez en ville loin de l'auberge ou passer cette visite, cocher cette étape.
 [A Warrior,Hunter,Rogue][OC][L 62.18,72.62 Zephras Isle]Parler à *Donaal Bassebrise*. \\ [V]Vendre les objets inutiles \\ Ne pas vendre *Viande filandreuse*, *Petits œufs* ni *Viande de trotteur*. \\ Nous en aurons besoin pour la Cuisine plus tard.[TAR255940-]
-[A Paladin,Priest,Shaman,Mage,Warlock,Druid][G 62.18,72.62 Zephras Isle]Parler à *Donaal Bassebrise*. \\ Vendre les objets inutiles \\ Récupérer [CI1179,20] \\ Ne pas vendre *Viande filandreuse*, *Petits œufs* ni *Viande de trotteur*. \\ Nous en aurons besoin pour la Cuisine plus tard.[TAR255940-]
+[A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][L 62.18,72.62 Zephras Isle]Parler à *Donaal Bassebrise*. \\ Vendre les objets inutiles \\ Buy up to 20 total *Ice Cold Milk* as desired, or skip if declining \\ Récupérer [CI1179,20] \\ Ne pas vendre *Viande filandreuse*, *Petits œufs* ni *Viande de trotteur*. \\ Nous en aurons besoin pour la Cuisine plus tard.[TAR255940-]
 [A Warrior][G 59.89,72.86 Zephras Isle]Parler à *Seena Briseciel*. \\ Rendre [QT94003 Le Rempart de Briseciel]
 [A Rogue][OC][L 59.91,72.48 Zephras Isle]Parler à *Eltheen Noctebrise*. \\ [T]Apprendre *Coup de pied* \\ Apprendre *Parade* \\ (uniquement si vous avez au moins 16 pièces d'argent) \\ (à partir du niveau 12)[TAR252379-]
 [A Hunter][OC][L 59.57,72.64 Zephras Isle]Parler à *Quel'ana Vent-Vif*. \\ [T]Apprendre *Tir des Arcanes (rang 2)* \\ (uniquement si vous avez au moins 8 pièces d'argent) \\ (à partir du niveau 12)[TAR252389-]
@@ -310,7 +310,7 @@ Tuer *Hurleurs de la rafale d'ombre*. Les fouiller pour *Serres de hurleur* et *
 [OC]Parler à *Denaaris Trombétoile*. \\ Accepter [QA94947 Bienvenue sur Azeroth]
 [OC][G 65.81,83.44 Zephras Isle]Prendre le zeppelin vers Dalaran \\ (ignorer si vous êtes déjà dans les monts Alterac)
 [G 12.3,56.31 Alterac Mountains]Ne pas sauter du zeppelin trop tôt, vous pourriez être poussé hors de la plateforme. \\ Parler à *Denaaris Trombétoile*. \\ Accepter [QA94947 Bienvenue sur Azeroth]
-[A Druid][G 14.2,59.71 Alterac Mountains]Parler à *Archimage Ansirem Tisserune*. \\ Accepter [QA94912 Enfant de la nature]
+[A Druid][G 11.71,56.53 Alterac Mountains]Parler à *Alfina Nightgaze*. \\ Accepter [QA94912 Enfant de la nature]
 [G 12.05,56.25 Alterac Mountains]Cliquer sur *Portail* \\ [QC94947,1 Bienvenue sur Azeroth]
 [A Druid][G 35.84,67.39 Stormwind City]Parler à *Sheldras Arbrelune* \\ Rendre [QT94912 Enfant de la nature] \\ Accepter [QA94914 Reflet-de-Lune]
 [A Hunter][G 55.09,69.77 Stormwind City]Parler à *Catherine Leland* \\ Acheter un *Verroterie brillante* et trois *Asticots* chez elle. C'est pour une quête à 900 xp \\ Récupérer [CI6529,1] \\ Récupérer [CI6530,3][TAR5494-]

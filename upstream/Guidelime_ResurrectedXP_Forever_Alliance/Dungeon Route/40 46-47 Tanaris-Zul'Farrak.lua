@@ -20,7 +20,7 @@ Guidelime.registerGuide([==[
 [A Druid][G 52.53,40.56 Moonglade]Teleport to Moonglade \\ Talk to *Loganaar* \\ [T]Train your class spells[TAR12042-]
 [A Mage][OC]Teleport to Ironforge
 [A Mage][G 27.17,8.58 Ironforge]Talk to *Dink* \\ [T]Train your class spells[TAR7312-]
-[A Mage][G 31.33,27.8 Ironforge]Talk to *Ginny Longberry* \\ Buy *Rune of Teleportations* if needed \\ Collect [CI17031,10][TAR5151-]
+[A Mage][OC][L 31.33,27.8 Ironforge]Talk to *Ginny Longberry* \\ Buy *Runes of Teleportation* if needed (10 suggested) \\ Collect [CI17031,10][TAR5151-]
 [A Warrior,Rogue][OC]Hearth to [H Theramore] if your Hearthstone is ready and bound there \\ Buy food if needed
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Hearth to [H Theramore] if your Hearthstone is ready and bound there \\ Buy food/water if needed
 [OC]Return to Theramore
@@ -67,23 +67,23 @@ Guidelime.registerGuide([==[
 [G 51.41,28.75 Tanaris]Talk to *Trenton Lighthammer* \\ Accept [QA3042 Troll Temper]
 [G 52.46,28.51 Tanaris]Talk to *Chief Engineer Bilgewhizzle* \\ Accept [QA2768 Divino-matic Rod]
 [G 51.57,26.76 Tanaris]Talk to *Tran'rek* \\ Accept [QA2865 Scarab Shells]
-[OC]Loot *Troll Temper* from trolls as your group progresses. [QC3042,1 Troll Temper]
+[OC]Loot *Troll Temper* from trolls and *Uncracked Scarab Shells* from scarabs as your group progresses. [QC3042,1 Troll Temper] [QC2865,1 Scarab Shells]
 [OC][G 73.37,47.14 Tanaris][G 38.73,19.84 Tanaris]You will now run Zul'Farrak. Grind on *Pirates* while looking for a ZF group
 [OC][G 38.91,20.78,40 Tanaris]Go via this waypoint
-[OC][G 38.73,19.84 Tanaris]Enter Zul'Farrak
-Kill *Scarabs*. Loot them for their *Uncracked Scarab Shell* \\ [QC2865,1 Scarab Shells]
-[OC]Loot *Troll Temper* from trolls as your group progresses. [QC3042,1 Troll Temper]
+[G 38.73,19.84,15 Tanaris]Enter Zul'Farrak
+Kill *Witch Doctor Zum'rah*. Loot him for *Zum'rah's Head* \\ [QC96770,1 The Witch Doctor's Head]
+[OC]Loot *Troll Temper* from trolls and *Uncracked Scarab Shells* from scarabs as your group progresses. [QC3042,1 Troll Temper] [QC2865,1 Scarab Shells]
 [OC]Ascend the Pyramid \\ Kill the *Sandfury Executioner*. Loot him for the *Executioner's Key* \\ Anyone in the party may loot the *Key* \\ Use the *Executioner's Key* on one of the *Troll Cages* to free *Sergeant Bly* and his band \\ Collect 1x *Executioner's Key*
 Defend *Sergeant Bly* and his band, then move down with them after a short period of time \\ Kill *Nekrum Gutchewer*. Eat and drink then talk to *Sergeant Bly* to fight him \\ Kill *Sergeant Bly*. Loot him for the *Divino-matic Rod* \\ [QC2768,1 Divino-matic Rod]
-[OC]Loot *Troll Temper* from trolls as your group progresses. [QC3042,1 Troll Temper]
+[OC]Loot *Troll Temper* from trolls and *Uncracked Scarab Shells* from scarabs as your group progresses. [QC3042,1 Troll Temper] [QC2865,1 Scarab Shells]
 Kill *Hydromancer Velratha*. Loot her for the *Tiara of the Deep* \\ [QC2846,1 Tiara of the Deep]
 [O]Use the *Mallet of Zul'Farrak* on the *Gong of Zul'Farrak* to summon *Gahz'rilla* \\ Kill *Gahz'rilla*. Loot him for *Gahz'rilla's Electrified Scale* \\ If nobody in your group has the *Mallet of Zul'Farrak*, continue to the next step \\ [QC2770,1 Gahz'rilla]
-Kill *Trolls*. Loot them for their *Troll Temper* \\ [QC3042,1 Troll Temper]
+Finish this before you go on \\ Kill *Trolls*. Loot them for their *Troll Temper* \\ Kill *Scarabs*. Loot them for their *Uncracked Scarab Shell* \\ Skip this step and abandon the quest or complete the dungeon again if you aren't able to collect all of them \\ [QC3042,1 Troll Temper] \\ [QC2865,1 Scarab Shells]
 [OC]Thank your party for the run, then leave the group be teleported to the graveyard in Tanaris after 1 minute. This is faster than running out of the dungeon
 [OC]Travel to Gadgetzan
-[G 51.41,28.75 Tanaris]Talk to *Trenton Lighthammer* \\ Turn in [QT3042 Troll Temper]
+[O][G 51.41,28.75 Tanaris]Talk to *Trenton Lighthammer* \\ Turn in [QT3042 Troll Temper]
 [G 52.46,28.51 Tanaris]Talk to *Chief Engineer Bilgewhizzle* \\ Turn in [QT2768 Divino-matic Rod]
-[OC][G 51.57,26.76 Tanaris]Talk to *Tran'rek* \\ Turn in [QT2865 Scarab Shells]
+[O][G 51.57,26.76 Tanaris]Talk to *Tran'rek* \\ Turn in [QT2865 Scarab Shells]
 [OC][G 77.78,77.26 Thousand Needles]Travel to the Mirage Raceway
 [OC][G 78.14,77.12 Thousand Needles]Talk to *Wizzle Brassbolts* \\ Turn in [QT2770 Gahz'rilla]
 [OC]Abandon Gahz'rilla \\ (If Guidelime brings back the earlier line that accepts *Gahz'rilla* once you abandon it: tick that line off)

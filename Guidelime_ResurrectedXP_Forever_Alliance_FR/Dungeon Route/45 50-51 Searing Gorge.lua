@@ -47,7 +47,7 @@ Guidelime.registerGuide([==[
 [G 65.59,62.17 Searing Gorge]Cliquer sur *Toilettes en bois* \\ Accepter [QA4449 Piégé !]
 [O][G 63.1,60.9 Searing Gorge]Tuer *Géologues Sombrefers*. Les fouiller pour leur *Etoffe de soie* s'il vous en faut plus \\ Vous devrez probablement revenir chercher plus de *Géologues Sombrefers* plus tard \\ [QC4449,1 Piégé !] \\ Récupérer [CI4306,15]
 [G 72.64,79.74 Searing Gorge]Tuer *Margol l'Enragée*. Le fouiller pour *Corne de Margol* \\ Ne pas accepter encore la quête associée \\ Récupérer [CI10000,1]
-[G 63.1,60.9 Searing Gorge]Terminer ceci avant de continuer \\ Tuer *Géologues Sombrefers* \\ [QC4449,1 Piégé !]
+[G 63.1,60.9 Searing Gorge]Terminer ceci avant de continuer \\ Kill *Dark Iron Geologists* (keep looting them or other humanoids if you are still short on *Silk Cloth* before heading to the *Wooden Outhouse*) \\ [QC4449,1 Piégé !] \\ Récupérer [CI4306,15]
 [G 65.59,62.17 Searing Gorge]Cliquer sur *Toilettes en bois* \\ Rendre [QT4449 Piégé !]
 [G 63.88,60.98 Searing Gorge]Parler à *Dorius Soignepierre* \\ Cela lance une escorte. Nettoyer les abords de la fosse avant d'accepter cette quête \\ Accepter [QA3367 Les pierres de Suntara]
 [A IT10000][O]Utiliser *Corne de Margol* pour accepter La corne de la bête [QA3181 La corne de la bête][UI10000-]
@@ -70,18 +70,18 @@ Guidelime.registerGuide([==[
 [L 39.15,50.18 Searing Gorge][L 43.33,51.12 Searing Gorge][L 35.73,60.4 Searing Gorge][L 33.71,53.75 Searing Gorge][L 44.03,60.9 Searing Gorge][L 50.06,54.73 Searing Gorge]Tuer *Forges-vapeur Sombrefers*. Les fouiller pour *Tuyère de forge* \\ Tuer *Guetteurs Sombrefers*. Les fouiller pour *Longue-vue de guetteur* \\ [QC7728,1 OBJETS VOLES : Tuyère et longue-vue] \\ [QC7728,2 OBJETS VOLES : Tuyère et longue-vue]
 [OC][G 38.97,27.51 Searing Gorge]Parler à *Sous-chef Scrange* \\ Rendre [QT7728 OBJETS VOLES : Tuyère et longue-vue]
 [OC]Utiliser *Corne de Margol* pour lancer la quête \\ Récupérer 1x *Corne de Margol* \\ Accepter [QA3181 La corne de la bête][UI10000-]
-[OC][L 37.93,30.86 Searing Gorge]Parler à *Lanie Roseau* \\ Prendre le vol vers [F]Loch Modan \\ (uniquement si vous êtes sur La corne de la bête)[TAR2941-]
+[OC][L 37.93,30.86 Searing Gorge]Parler à *Lanie Roseau* \\ Prendre le vol vers Loch Modan \\ (uniquement si vous êtes sur La corne de la bête)[TAR2941-]
 [A Warrior,Hunter,Priest,Shaman,Mage][OC]Abandonner ON RECHERCHE : Surveillant Maltorius \\ Abandonner Le Flux embrasé \\ Abandonner L'enveloppe de la flamme \\ (si Guidelime réaffiche une ligne antérieure qui accepte *Le Flux embrasé* ou *L'enveloppe de la flamme* après abandon : cocher cette ligne)
 [A Paladin,Rogue,Druid][OC]Abandonner ON RECHERCHE : Surveillant Maltorius \\ Abandonner Le Flux embrasé \\ Abandonner L'enveloppe de la flamme \\ (si Guidelime réaffiche la ligne précédente qui accepte *L'enveloppe de la flamme* après que vous l'ayez abandonnée : cocher cette ligne)
 [A Warlock][OC]Abandonner ON RECHERCHE : Surveillant Maltorius \\ Abandonner Le Flux embrasé \\ Abandonner L'enveloppe de la flamme \\ (si Guidelime réaffiche une ligne antérieure qui accepte *ON RECHERCHE : Surveillant Maltorius*, *Le Flux embrasé* ou *L'enveloppe de la flamme* après abandon : cocher cette ligne)
 [OC][L 18.19,84.03 Loch Modan]Parler à *Montagnarde Minigravillon* \\ Rendre [QT3181 La corne de la bête]
 [OC][L 18.19,84.03 Loch Modan]Parler à *Montagnarde Minigravillon* \\ Accepter [QA3182 Titre de propriété]
-[A Mage][OC]Se téléporter à Forgefer
-[A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
-[A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter 10 *Rune de téléportation* chez elle \\ Récupérer [CI17031,10][TAR5151-]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ (à partir du niveau 52)
 [A Druid][OC][L 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 52)[TAR12042-]
+[A Mage][OC]Se téléporter à Hurlevent
+[A Mage][G 48.21,87.22 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe[TAR5498-]
+[A Mage][O][L 63.11,74.9 Stormwind City]Parler à *Kyra Boucher* \\ If you are low on *Rune of Teleportation*, buy enough for the teleports ahead \\ Récupérer [CI17031,10][TAR1275-]
 [A Warrior,Rogue]Retourner à l'auberge [H Stormwind] \\ Acheter de la nourriture si nécessaire
-[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Stormwind] \\ Acheter nourriture/eau si nécessaire
+[A Paladin,Hunter,Priest,Shaman,Warlock,Druid]Retourner à l'auberge [H Stormwind] \\ Acheter nourriture/eau si nécessaire
 [O][G 53.93,81.68 Stormwind City]Parler à *Clavicus Knavingham* à l'étage \\ Faire les quêtes de tissu à Hurlevent. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7791-][QT7791 Un don de laine] \\ Rendre [QA7793-][QT7793 Un don de soie] \\ Rendre [QA7794-][QT7794 Un don de tisse-mage] \\ Rendre [QA7795-][QT7795 Un don d'étoffe runique]
 ]==], "RestedXP Forever Donjons (A) FR")

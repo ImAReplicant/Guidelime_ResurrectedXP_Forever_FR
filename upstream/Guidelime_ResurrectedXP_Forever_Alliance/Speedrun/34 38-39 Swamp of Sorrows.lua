@@ -40,7 +40,7 @@ Guidelime.registerGuide([==[
 [G 26.51,30.38 Swamp of Sorrows]Talk to *Pelluk* \\ Accept [QA93430 Taking the Bait Back]
 [OC]Kill *Noboru the Cudgel*. Loot him for *Noboru's Cudgel* \\ Use *Noboru's Cudgel* to start the quest \\ *Noboru the Cudgel* patrols a large section of Swamp of Sorrows. He spawns where the patrol route starts on the eastern point \\ Accept [QA1392 Noboru the Cudgel][UI6196-]
 [G 26.6,52.4,70 Swamp of Sorrows][G 26.6,47,70 Swamp of Sorrows][G 44,41.6 Swamp of Sorrows]Kill *Young Sawtooth Crocolisks*, *Sorrow Spinners* and *Swamp Jaguars* \\ [QC1396,1 Encroaching Wildlife] \\ [QC1396,2 Encroaching Wildlife] \\ [QC1396,3 Encroaching Wildlife]
-[G 14.2,58.8 Swamp of Sorrows][L 61.8,54.6 Swamp of Sorrows]Kill all the *Adolescent Whelps* and *Dreaming Whelps* respawns. Loot them for their *Specks of Dream Dust* \\ [QC1116,1 Dream Dust in the Swamp]
+[G 14.2,58.8 Swamp of Sorrows][L 61.8,54.6 Swamp of Sorrows]Kill *Adolescent Whelps* and *Dreaming Whelps* at the western waypoint (14.2,58.8), or kill *Green Wyrmkin* and *Green Scalebanes* at the eastern map pin (61.8,54.6) as an alternative source. Loot them for their *Specks of Dream Dust* \\ [QC1116,1 Dream Dust in the Swamp]
 [G 26.74,59.82 Swamp of Sorrows]Talk to *Watcher Biggs* \\ Turn in [QT1396 Encroaching Wildlife] \\ Accept [QA1421 The Lost Caravan]
 [OC][L 63.26,22.35 Swamp of Sorrows]Kill *Lost Ones* \\ Kill *Lost One Fishermen*. Loot them for their *Lucky Lure* \\ [QC93429,1 Blood of My Blood] \\ [QC93430,1 Taking the Bait Back]
 [OC][L 63.26,22.35 Swamp of Sorrows]Loot the *Draenethyst Crystals* on the ground \\ [QC1389,1 Draenethyst Crystals]
@@ -65,7 +65,7 @@ Guidelime.registerGuide([==[
 [OC][G 71.6,4.5,20 Swamp of Sorrows]Go via this waypoint
 [OC][G 42.85,95.24 Riverglades]Travel to the beach northeast and follow along the coast north to the Riverglades
 [G 60.66,81.49 Riverglades]Talk to *Gretchen Mayberry*. \\ Get the [P Farholde Keep] Flight Path \\ If you already know this flight path, tick this step off.[TAR257087-]
-[OC]Hearth to [H Booty Bay] \\ (Only if Dream Dust in the Swamp is complete)
+[OC]Hearth to [H Booty Bay] \\ (Only if Dream Dust in the Swamp is complete AND your Hearthstone is bound to Booty Bay and ready; otherwise stay in Riverglades and save Krazek for a later Booty Bay visit, or fly to Booty Bay if desired and fly back to Farholde Keep via Gyll)
 [OC][L 26.94,77.21 Stranglethorn Vale]Talk to *Krazek* up stairs \\ Turn in [QT1116 Dream Dust in the Swamp]
 [OC][L 26.94,77.21 Stranglethorn Vale]Wait out the RP \\ Talk to *Krazek* \\ Accept [QA1117 Rumors for Kravel]
 [OC][L 27.53,77.79 Stranglethorn Vale]Talk to *Gyll* \\ Fly to Riverglades [F]Farholde Keep \\ (Skip if you are already in Riverglades)[TAR2859-]

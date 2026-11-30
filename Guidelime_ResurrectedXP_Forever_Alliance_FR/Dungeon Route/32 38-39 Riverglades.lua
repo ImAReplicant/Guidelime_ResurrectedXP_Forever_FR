@@ -4,14 +4,14 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 39-40 Alterac/Arathi]
 [OC][G 62.71,84.21 Riverglades]Entrer au donjon de Farholde
-[G 62.71,84.21,30 Riverglades][G 61.57,83.57,20 Riverglades][G 61.82,83.2 Riverglades]Parler à *Sœur Rowland*. \\ Accepter [QA95603 Des chauves-souris dans le beffroi]
+[G 62.98,82.65,30 Riverglades][G 62.71,84.21,30 Riverglades][G 61.57,83.57,20 Riverglades][G 61.82,83.2 Riverglades]Parler à *Sœur Rowland*. \\ Accepter [QA95603 Des chauves-souris dans le beffroi]
 [OC][G 61.28,84.83,10 Riverglades]Tuer *Chauve-souris de la pénombre nichée*. \\ [QC95603,1 Des chauves-souris dans le beffroi]
 [OC][G 60.63,84.98,40 Riverglades]Entrer dans le donjon
 [G 60.44,84.56,10 Riverglades]Tuer *Chauve-souris de la pénombre nichée*. \\ [QC95603,1 Des chauves-souris dans le beffroi]
 [G 61.57,83.57,20 Riverglades][G 61.82,83.08 Riverglades]Entrer dans la chapelle et parler à *Sœur Rowland*. \\ Rendre [QT95603 Des chauves-souris dans le beffroi] \\ Accepter [QA95613 Lumière perpétuelle]
 [OR][G 62.23,86.01 Riverglades]Acheter 5 *Bougie sanctifiée* pour 35 pièces d'argent. Vous en récupérez 30 en terminant la quête. \\ Récupérer [QC95613-][CI17028,5][TAR272437-]
 [G 61.57,83.57,20 Riverglades][G 61.82,83.08 Riverglades]Entrer dans la chapelle et parler à *Sœur Rowland*. \\ Rendre [QT95613 Lumière perpétuelle] \\ Accepter [QA95615 In Memoriam]
-[G 62.11,83.57 Riverglades]Cliquer sur *Bougies remplacées* et les poser. \\ [QC95615,1 In Memoriam]
+[G 62.11,83.57 Riverglades]Place 3 *Memorial Candles* on graves in the Farholde Keep chapel graveyard. \\ [QC95615,1 In Memoriam]
 [G 61.8,83.25 Riverglades]Parler à *Sœur Rowland*. \\ Rendre [QT95615 In Memoriam]
 [G 64.62,83.58,10 Riverglades][G 64.64,84.15 Riverglades]Parler à *Maître de caserne Harlan*. \\ Lier votre pierre de foyer à [S Farholde Keep] \\ (ignorer si votre pierre de foyer est déjà liée au donjon de Farholde : cocher l'étape)[TAR257595-]
 [G 64.62,82.94 Riverglades]Parler à *Cassandra Charron*. \\ Accepter [QA95330 Âme bienveillante]
@@ -36,8 +36,7 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. Récupérer *Charmes du Crépuscule* sur les néophytes et les ombremages. \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ Garder *Journal du maréchal de camp* s'il tombe.
 [G 52.77,42.36 Riverglades]Parler à *Fermier Elbrim*. \\ Accepter [QA94829 Nos pertes]
 [OC][L 46.79,47.34 Riverglades]Tuer *Pillards du Crépuscule*. Les fouiller pour *Souvenirs des fermiers*. \\ Récupérer [CI266148,5] \\ (moins si certains comptent déjà pour Nos pertes)
-[OC]Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. Récupérer *Charmes du Crépuscule* sur les néophytes et les ombremages. \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ Garder *Journal du maréchal de camp* s'il tombe.
-Cliquer sur *Souvenirs enfouis* \\ [QC94829,1 Nos pertes]
+Place the *Farmers' Mementos* on the *Graves* west of Elbrim's Farm \\ [QC94829,1 Nos pertes]
 [G 52.78,42.34 Riverglades]Parler à *Fermier Elbrim*. \\ Rendre [QT94829 Nos pertes] \\ Accepter [QA94858 Tout ce qu'il reste]
 [G 53.61,44.89 Riverglades]Tuer *Fermières converties* dans la hutte. Les fouiller pour *Médaillon endommagé*. \\ [QC94858,2 Tout ce qu'il reste]
 [G 53.73,44.81 Riverglades]Cliquer sur *Poupée abandonnée* \\ [QC94858,1 Tout ce qu'il reste]
@@ -45,8 +44,8 @@ Cliquer sur *Souvenirs enfouis* \\ [QC94829,1 Nos pertes]
 [OC][L 49.88,46.15 Riverglades]Entrer dans les cryptes et progresser
 [G 49.65,47.53,15 Riverglades][G 48.68,47.06,20 Riverglades][G 47.57,49.63,20 Riverglades][G 47.7,47.37 Riverglades]Descendre par le trou. \\ Parler à *Apprentie Claire*. \\ Ne pas attaquer *Frappe-orteils*. L'attaquer vous active le flag JcJ. \\ Accepter [QA95643 Purge indifférenciée] \\ Accepter [QA95642 Abominables magies]
 [OC][G 47.22,51.41,40 Riverglades]Aller vers les ritualistes du Crépuscule et les brutes imprégnées.
-[L 47.22,51.41 Riverglades]Tuer *Ritualistes du Crépuscule* et *Brutes imprégnées*. Si vous avez *Catalyseur de cristal*, l'utiliser comme décrit à l'étape suivante pendant ces kills. \\ [QC95643,2 Purge indifférenciée] \\ [QC95643,1 Purge indifférenciée]
-[L 47.22,51.41 Riverglades]Utiliser *Catalyseur de cristal* sur *Ritualistes du Crépuscule*, *Brutes imprégnées* et *Catalyseur de cristal* pour absorber leur magie. \\ Utiliser le catalyseur de cristal vous met en combat. Prioriser *Catalyseur de cristal* plutôt que les ennemis, ils donnent plus de progression de quête. \\ [QC95642,1 Abominables magies][UI269990-]
+[L 47.22,51.41 Riverglades]Kill *Twilight Ritualists* and *Empowered Brutes*, and use the *Crystal Catalyst* on *Twilight Ritualists*, *Empowered Brutes*, and *Ritual Circles* while fighting (using it puts you in combat; prioritize *Ritual Circles* for more progress). \\ [QC95643,2 Purge indifférenciée] \\ [QC95643,1 Purge indifférenciée][UI269990-]
+[L 47.22,51.41 Riverglades]Finish using the *Crystal Catalyst* on *Twilight Ritualists*, *Empowered Brutes*, and *Ritual Circles* to absorb their magic (puts you in combat; prioritize *Ritual Circles*). \\ [QC95642,1 Abominables magies][UI269990-]
 [G 47.53,49.74,20 Riverglades][G 47.7,47.36 Riverglades]Descendre par le trou. \\ Parler à *Apprentie Claire* dans la cage. \\ Rendre [QT95643 Purge indifférenciée] \\ Rendre [QT95642 Abominables magies] \\ Accepter [QA95562 Des têtes à couper]
 [O][L 44.64,51.07 Riverglades]Tuer *Chogg'Zac* et *Zac*. \\ *Chogg'Zac* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. L'ignorer annule aussi *Une troublante découverte*. \\ Les fouiller pour *Tête de Chogg* et *Tête de Zac*. \\ Aggro soigneusement les *Ogres* devant lui pour les combattre séparément. \\ [QC95562,1 Des têtes à couper] \\ [QC95562,2 Des têtes à couper]
 [O][L 47.64,47.29 Riverglades]Si vous avez obtenu les deux têtes, retourner dans les cryptes et descendre par le trou. \\ Parler à *Apprentie Claire*. \\ Rendre [QT95562 Des têtes à couper] \\ Accepter [QA94884 Une troublante découverte]
@@ -56,7 +55,7 @@ Cliquer sur *Souvenirs enfouis* \\ [QC94829,1 Nos pertes]
 [O][L 45.77,51.03 Riverglades]Si vous avez pris *Mordre la main*, récupérer *Os de doigts du Crépuscule* dans cette zone. \\ [QC94961,1 Mordre la main]
 [OC][G 47.31,51.35 Riverglades]Parler à *Fuzzle* dans la cage. \\ Rendre [QT94961 Mordre la main] \\ Accepter [QA94963 Mordre la main]
 [OC][L 45.77,51.03 Riverglades]Faire le tour de cette zone \\ (uniquement si vous n'êtes pas sur Mordre la main) \\ (uniquement si vous n'avez pas fait Mordre la main)
-[G 47.31,51.31 Riverglades]Parler à *Fuzzle*. \\ C'est votre dernière chance d'accepter la quête de *Fuzzle* sur cette route. S'il est absent, attendre son retour. \\ Accepter [QA94961 Mordre la main]
+[G 47.31,51.31 Riverglades]Parler à *Fuzzle*. \\ This is your final chance to accept the quest from *Fuzzle* along this route. If he is still away, wait for him to return, or tick this step off to skip the *Biting the Hand* chain and continue. \\ Accepter [QA94961 Mordre la main]
 [O][L 45.77,51.03 Riverglades]Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. Les fouiller pour *Os de doigt du Crépuscule*. \\ [QC94961,1 Mordre la main] \\ Si vous avez ignoré Mordre la main, cocher les étapes restantes de Fuzzle.
 [O][L 47.31,51.35 Riverglades]Parler à *Fuzzle* dans la cage. \\ Si *Fuzzle* n'est pas là, attendre son retour. \\ Rendre [QT94961 Mordre la main] \\ Accepter [QA94963 Mordre la main]
 [O]Escorter *Fuzzle* jusqu'au trésor. Le laisser prendre le premier coup. \\ À la fin, tuer *Fuzzle* quand il devient hostile, puis s'éloigner des deux *Nervis des Carmines* qu'il invoque. \\ Valider les objectifs du Crépuscule en chemin, en gardant *Fuzzle* en vue. \\ [QC94963,1 Mordre la main]
@@ -84,7 +83,8 @@ Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Cr
 [A IT7964>7][G 66.15,79.6 Riverglades]Parler à *Amber Murmelame*. \\ Rendre [QT95184 Des lames des plus affûtées]
 [OC]Obtenir 8 *Pierre à aiguiser solide* via la Forge, l'échange ou l'hôtel des ventes. \\ [QC95184,1 Des lames des plus affûtées]
 [O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Accepter [QA96081 Panser les plaies]
-[O][A IT4338>19][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Rendre [QT96081 Panser les plaies]
+[OC]Obtain 20 *Mageweave Cloth* by trading, or using the Auction House. \\ [QC96081,1 Panser les plaies]
+[O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ If you don't want to use Mageweave cloth skip this step \\ Rendre [QT96081 Panser les plaies]
 [O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Accepter [QA96082 Ordres du docteur] \\ Commencer ceci après avoir apporté les 20 *Etoffe de tisse-mage* à frère Lowley pour *Panser les plaies*.
 [O][L 65.54,78.98 Riverglades]Cibler *Bandage de fortune* et utiliser l'objet dans la fenêtre des objets actifs. Pas besoin de bouger. \\ Les bandages ont un temps de recharge de 5 secondes. Attendre la fin avant de les réutiliser. \\ [QC96082,1 Ordres du docteur][UI272126-]
 [O][L 65.55,78.97 Riverglades]Parler à *Frère Lowley*. \\ Rendre [QT96082 Ordres du docteur] \\ Accepter [QA96083 Quarantaine ecclésiastique]
@@ -163,7 +163,8 @@ Tuer *Mystiques des Carmines*, *Trappeurs des Carmines* et *Brutes des Carmines*
 [O][L 39.57,74.65 Riverglades]Si vous avez obtenu *Le groin de Snargl*, parler à *Cédric Dalton*. \\ Rendre [QT94679 Le groin de Snargl]
 [OC][L 37.73,76.02 Riverglades]Parler à *Goren Grislhomme*. \\ [V]Vendre les objets inutiles et réparer votre équipement.[TAR272435-]
 [G 41.17,62.93 Riverglades]Parler à *Halligan Turner*. \\ Rendre [QT94931 Scies volées] \\ Rendre [QT94843 De la graine à la pousse]
-[A Softcore][OC]Mourir au sud de la scierie et réapparaître au donjon de Farholde \\ (uniquement si vous êtes sur Travail humide)
+[A Softcore][OC][L 43.93,58.31 Riverglades]Die to the murlocs and respawn at the graveyard. \\ S'asseoir (/sit) en combat pour mourir plus vite.
+[A Softcore][OC][L 62.05,83.56 Riverglades]Talk to the *Spirit Healer* in Farholde Keep to resurrect there[TAR6491-]
 [O][L 61.82,83.08 Riverglades]Parler à *Sœur Rowland* dans la chapelle. \\ Rendre [QT96084 Quelque chose dans l'eau] \\ Accepter [QA96085 Contamination en amont]
 [G 63.84,82.23 Riverglades]Parler à *Tessa Aube-Radieuse*. \\ Rendre [QT95913 Digne d'une princesse] \\ Accepter [QA95961 Peur parentale]
 [G 63.39,80.61 Riverglades]Parler à *Bertrand Front-de-fer*. \\ Rendre [QT96009 Enjeux de taille]
@@ -186,8 +187,9 @@ Tuer *Mystiques des Carmines*, *Trappeurs des Carmines* et *Brutes des Carmines*
 [A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier[TAR2879-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer \\ Monter votre *Secourisme* si besoin en attendant le tram
-[A Mage][OC][G 68.99,30.96,30 Stormwind City]Se téléporter à Forgefer
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Go to the Deeprun Tram entrance in Stormwind
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer \\ Monter votre *Secourisme* si besoin en attendant le tram
+[A Mage][OC]Se téléporter à Forgefer
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Accepter [QA525 D'autres mystères]
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoires* pour vos familiers[TAR6382-]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]

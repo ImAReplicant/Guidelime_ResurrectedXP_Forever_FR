@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D RestedXP Forever speedrun route (no dungeons), 1-60. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 52-52 Felwood]
-[O]Talk to *Courier Hammerfall* \\ *Courier Hammerfall* patrols through all of Ironforge \\ Accept [QA5090 A Call to Arms: The Plaguelands!]
+[O]Talk to *Courier Hammerfall* \\ *Courier Hammerfall* patrols through all of Ironforge \\ Accept [QA5090 A Call to Arms: The Plaguelands!] \\ (Skip if you already accepted or turned in the exclusive Stormwind or Darnassus *A Call to Arms: The Plaguelands!* breadcrumb)
 [OC]Head to Ironforge
 [G 75.77,23.39 Ironforge]Talk to *Laris Geardawdle* \\ Accept [QA4512 A Little Slime Goes a Long Way]
 [OC][L 71.83,16.12 Ironforge]Talk to *Curator Thorius* \\ *Curator Thorius* patrols through the Hall of Explorers \\ Turn in [QT3182 Proof of Deed] \\ Accept [QA3201 At Last!] \\ (Only if you turned in The Horn of the Beast)
@@ -26,7 +26,8 @@ Guidelime.registerGuide([==[
 [A Hunter][G 70.89,83.62 Ironforge]Talk to *Olmin Burningbeard* \\ [T]Train your class spells[TAR5116-]
 [A Hunter][G 70.9,83.6 Ironforge]Talk to *Olmin Burningbeard* \\ Accept [QA8151 The Hunter's Charm]
 [G 70.86,94.57 Ironforge]Talk to *Xiggs Fuselighter* \\ Turn in [QT3450 An Easy Pickup] \\ Accept [QA3451 Signal for Pickup] \\ Turn in [QA3451-][QT3451 Signal for Pickup]
-[G 33.4,20,70 Ironforge][G 25.6,61.6,70 Ironforge][G 64.8,77.8,70 Ironforge][G 70.6,48,70 Ironforge][G 65,22.6,70 Ironforge][G 50.4,10.4,70 Ironforge][G 40.8,39.4,70 Ironforge][G 51.2,56.6,70 Ironforge][G 55.8,35.2,70 Ironforge][G 33,22.4 Ironforge]Talk to *Courier Hammerfall* \\ *Courier Hammerfall* patrols through all of Ironforge \\ Accept [QA5090 A Call to Arms: The Plaguelands!]
+[OC][G 33.4,20,70 Ironforge][G 25.6,61.6,70 Ironforge][G 64.8,77.8,70 Ironforge][G 70.6,48,70 Ironforge][G 65,22.6,70 Ironforge][G 50.4,10.4,70 Ironforge][G 40.8,39.4,70 Ironforge][G 51.2,56.6,70 Ironforge][G 55.8,35.2,70 Ironforge][G 33,22.4 Ironforge]Patrol Ironforge to find *Courier Hammerfall* (skip if you already accepted or turned in the Stormwind or Darnassus Call to Arms breadcrumb)
+[OR][L 33,22.4 Ironforge]Talk to *Courier Hammerfall* \\ *Courier Hammerfall* patrols through all of Ironforge \\ Accept [QA5090 A Call to Arms: The Plaguelands!][QA5066-][QA5091-] \\ (Auto-completes if you already hold or turned in the exclusive Stormwind or Darnassus breadcrumb)
 [OC][L 55.49,47.75 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan \\ (If you took At Last!)[TAR1573-]
 [OC][L 18.19,84.03 Loch Modan]Talk to *Mountaineer Pebblebitty* \\ Turn in [QT3201 At Last!]
 [OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum* \\ Fly to The Hinterlands Aerie Peak \\ (Only if you are in Loch Modan)[TAR1572-]
@@ -36,7 +37,10 @@ Guidelime.registerGuide([==[
 [G 40.63,59.65 The Hinterlands]Loot the *Violet Tragan* underwater \\ [QC2641,1 Sprinkle's Secret Ingredient]
 [OC][G 11.07,46.15 The Hinterlands]Go to the marked location
 [OC][L 11.07,46.15 The Hinterlands]Talk to *Guthrum Thunderfist* \\ Fly to [F]Western Plaguelands[TAR8018-]
-[G 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Turn in [QT5090 A Call to Arms: The Plaguelands!] \\ Accept [QA5092 Clear the Way] \\ (Only if you are on A Call to Arms: The Plaguelands!: otherwise tick it off)
+[O][L 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Turn in [QT5066 A Call to Arms: The Plaguelands!]
+[O][L 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Turn in [QT5091 A Call to Arms: The Plaguelands!]
+[O][L 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Turn in [QT5090 A Call to Arms: The Plaguelands!]
+[G 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Accept [QA5092 Clear the Way] \\ (Requires turning in one of the three capital *A Call to Arms: The Plaguelands!* breadcrumbs — Stormwind, Ironforge, or Darnassus — first)
 [A Paladin][G 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Turn in [QT8415 Chillwind Point] \\ Accept [QA8414 Dispelling Evil]
 [G 42.97,83.55 Western Plaguelands]Talk to *Argent Officer Pureheart* \\ Accept [QA5401 Argent Dawn Commission] \\ Turn in [QA5401-][QT5401 Argent Dawn Commission]
 [O]Equip the *Argent Dawn Commission* before killing Scourge, so they can drop *Scourgestones*. Tick this step once it is equipped or if you are skipping Scourgestones.[UI12846-]

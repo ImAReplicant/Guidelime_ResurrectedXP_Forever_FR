@@ -8,10 +8,10 @@ Guidelime.registerGuide([==[
 [G 66.27,6.55 Desolace]Talk to *Innkeeper Lyshaerya* \\ Set your Hearthstone to [S Desolace][TAR11103-]
 [G 66.52,7.91 Desolace]Talk to *Brother Anton* \\ Accept [QA261 Down the Scarlet Path]
 [G 66.2,9.63 Desolace]Talk to *Kreldig Ungor* \\ Turn in [QT1453 Reclaimers' Business in Desolace]
-[G 66.2,9.63 Desolace]Talk to *Kreldig Ungor* \\ Accept [QA1458 Reagents for Reclaimers Inc.] \\ (Skip if you are above level 40: tick it off)
+[G 66.2,9.63 Desolace]Talk to *Kreldig Ungor* \\ Accept [QA1458 Reagents for Reclaimers Inc.] \\ (Warning: *Reagents for Reclaimers Inc.* (1458 -> 1459) is required to unlock the level-40 continuations 1466 and 1467 later in this guide; skipping above level 40 forfeits the entire Reclaimers chain — complete 1458 and 1459 first if you want 1466/1467, or tick off to skip the whole chain)
 [G 72.51,17.93 Desolace]Kill *Hatefury Satyrs*. Loot them for their *Claws* and *Horns* \\ [QC1458,1 Reagents for Reclaimers Inc.] \\ [QC1458,2 Reagents for Reclaimers Inc.]
 [OC][G 66.2,9.63 Desolace]Talk to *Kreldig Ungor* \\ Turn in [QT1458 Reagents for Reclaimers Inc.]
-[G 66.2,9.63 Desolace]Talk to *Kreldig Ungor* \\ Accept [QA1459 Reagents for Reclaimers Inc.] \\ (Skip if you are above level 40: tick it off)
+[G 66.2,9.63 Desolace]Talk to *Kreldig Ungor* \\ Accept [QA1459 Reagents for Reclaimers Inc.] \\ (Warning: completing 1459 is required to unlock the level-40 continuations 1466 and 1467 later in this guide; skipping above level 40 forfeits 1466/1467 — complete 1459 first if you want them, or tick off to skip the rest of the chain)
 [G 43.6,75.2 Desolace][G 52.19,57.5,70 Desolace]Kill *Scorpashi Snappers*, *Scorpashi Lashers* and *Scorpashi Venomlashs*. Loot them for their *Venom* \\ Kill *Aged Kodos*. Loot them for their *Aged Kodo Hides* \\ You may need to kill *Gritjaw Basilisks* to force *Scorpashi Snappers* and *Scorpashi Lashers* to spawn \\ You must complete this step now \\ [QC1459,1 Reagents for Reclaimers Inc.] \\ [QC1459,2 Reagents for Reclaimers Inc.]
 [OC][G 66.2,9.63 Desolace]Talk to *Kreldig Ungor* \\ Turn in [QT1459 Reagents for Reclaimers Inc.]
 [G 66.2,9.63 Desolace]Talk to *Kreldig Ungor* \\ Accept [QA1466 Reagents for Reclaimers Inc.]
@@ -57,7 +57,8 @@ Guidelime.registerGuide([==[
 [A Warlock][O][L 64.66,10.53 Desolace]Talk to *Baritanas Skyriver* \\ Fly to [F]Theramore[TAR6706-] \\ If you are already in Dustwallow Marsh, tick this flight step off.
 [A Warlock][G 62.51,35.45 The Barrens]If you captured the spirit, fly from Theramore to Ratchet and bring the *Felhas Ruby* and *Imprisoned Felhound Spirit* to *Menara Voidrender* in the tower above town. Withdraw both first if banked. \\ Turn in [QT4962 Shard of a Felhound] \\ If you skipped the felhound hunt, tick this step off.
 [A Warlock][G 67.48,51.3 Dustwallow Marsh]If you visited *Menara*, fly back to Theramore from Ratchet with *Bragok* for the Menethil Harbor boat. \\ If you are already beyond Theramore and skipped this detour, tick this step off.
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.46,56.3 Dustwallow Marsh]Take the boat to Menethil Harbor
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.46,56.3 Dustwallow Marsh]Go to the Theramore dock
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 71.46,56.3 Dustwallow Marsh]Take the boat to Menethil Harbor
 [A Mage][OC]Teleport to Ironforge
 [A Mage][G 27.17,8.58 Ironforge]Talk to *Dink* \\ [T]Train your class spells[TAR7312-]
 [A Mage][G 31.33,27.8 Ironforge]Talk to *Ginny Longberry* \\ Buy *Rune of Teleportations* if needed \\ Collect [CI17031,10][TAR5151-]

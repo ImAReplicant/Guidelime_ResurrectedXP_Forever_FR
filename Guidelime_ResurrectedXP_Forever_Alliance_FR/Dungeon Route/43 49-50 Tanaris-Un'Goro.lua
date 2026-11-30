@@ -9,7 +9,7 @@ Guidelime.registerGuide([==[
 [G 52.82,27.4 Tanaris]Parler à *Andi Lynn* \\ Accepter [QA5863 La base des Cognedunes]
 [G 51.83,27.04 Tanaris]Cliquer sur *Avis de recherche* \\ Accepter [QA2781 ON RECHERCHE : Caliph Dard-de-scorpide] \\ Accepter [QA2875 ON RECHERCHE : André Barbe-en-feu]
 [G 50.21,27.48 Tanaris]Parler à *Grand Géomètre Radiésthéflop* \\ Accepter [QA10 La rédemption de Scrimshank]
-[G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3445 Le Temple englouti] \\ Accepter [QA3444 Le Cercle de pierres] \\ Accepter [QA3161 Gahz'ridian]
+[G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3445 Le Temple englouti] \\ Accepter [QA3444 Le Cercle de pierres]
 [OC][L 58.75,39.34 Tanaris][L 58.72,36.54 Tanaris][L 60.07,37.31 Tanaris][L 60.76,32.67 Tanaris][L 63.57,37.8 Tanaris][L 63.89,39.86 Tanaris][L 65.03,39.49 Tanaris][L 65.41,36.62 Tanaris]Tuer *Voleurs Bats-le-désert*, *Assassins Bats-le-désert* et *Mages de l'ombre Bats-le-désert* \\ *Voleurs Bats-le-désert* sont à *Camouflage* \\ [QC1691,1 Continuer à châtier les Bat-le-désert] \\ [QC1691,2 Continuer à châtier les Bat-le-désert] \\ [QC1691,3 Continuer à châtier les Bat-le-désert]
 [G 60.85,37.82 Tanaris]Tuer *Caliph Dard-de-scorpide*. Le fouiller pour sa *Tête* \\ *Caliph Dard-de-scorpide* patrouille dans le champ de Waterspring, accompagné de 2 *Voleurs Bats-le-désert* \\ [QC2781,1 ON RECHERCHE : Caliph Dard-de-scorpide]
 [G 65.41,36.62 Tanaris]Tuer *Voleurs Bats-le-désert*, *Assassins Bats-le-désert* et *Mages de l'ombre Bats-le-désert* \\ [QC1691,1 Continuer à châtier les Bat-le-désert] \\ [QC1691,2 Continuer à châtier les Bat-le-désert] \\ [QC1691,3 Continuer à châtier les Bat-le-désert]
@@ -22,21 +22,18 @@ Guidelime.registerGuide([==[
 [G 71.9,44.92,70 Tanaris][G 74.62,47.73,50 Tanaris][G 75.17,45.84,60 Tanaris][G 72.15,46.76 Tanaris]Tuer *Pirates des mers du Sud*, *Flibustiers des mers du Sud*, *Portefaix des mers du Sud* et *Bretteurs des mers du Sud*. Les fouiller pour leurs *Chapeaux de pirate des mers du Sud* et *Coffre de pirate* \\ Ouvrir *Coffre de pirate* jusqu'à trouver *Horaires des bateaux* \\ Ne pas lancer encore la quête pour *Horaires des bateaux* \\ [QC8366,1 Le racket des Mers du sud] \\ [QC8366,2 Le racket des Mers du sud] \\ [QC8366,3 Le racket des Mers du sud] \\ [QC8366,4 Le racket des Mers du sud] \\ [QC8365,1 Ohé, des chapeaux de pirate !] \\ Récupérer [CI9250,1][UI9276-]
 [G 71.9,44.92,70 Tanaris]Tuer *Pirates des mers du Sud*, *Flibustiers des mers du Sud*, *Portefaix des mers du Sud* et *Swashbucklers*. [QC8366,1 Le racket des Mers du sud] \\ [QC8366,2 Le racket des Mers du sud] \\ [QC8366,3 Le racket des Mers du sud] \\ [QC8366,4 Le racket des Mers du sud]
 [G 72.15,46.76 Tanaris][XP48 Farmer jusqu'au niveau 48] \\ Tuer n'importe quel type de *Pirate des mers du Sud*. Les fouiller pour *Balise de détresse OOX-17/TN* \\ Ne pas accepter encore la quête associée \\ Si vous ne le trouvez pas avant le niveau 49, passer \\ Récupérer 1x *Balise de détresse OOX-17/TN*
-[XP49 Farmer jusqu'au niveau 49]
-[OC]Équiper *Détecteur de gahz'ridienne*[UI9978-]
+[G 72.15,46.76 Tanaris][XP49 Farmer jusqu'au niveau 49] \\ Kill *Southsea Pirates*, *Freebooters*, *Dock Workers*, and *Swashbucklers*. Loot them for the *OOX-17/TN Distress Beacon* \\ Ne pas accepter encore la quête associée \\ If you don't find it by level 49, skip it
 [OC]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes* \\ Vous terminerez plus tard, pas besoin de finir maintenant \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes]
-[G 47.81,64.83,70 Tanaris]Fouiller *Gahz'ridienne* au sol autour des ruines \\ *Gahz'ridienne* apparaîtra sur votre minicarte avec *Détecteur de gahz'ridienne* équipé \\ [QC3161,1 Gahz'ridian][UI9978-]
 [OC][G 54.63,70.75,20 Tanaris]Entrer dans la ruche du gouffre béant
-[OC]Rééquiper votre *Helmet* habituel
 [G 55.96,71.16 Tanaris]Fouiller *Equipement d'analyse de Scrimshank* au sol \\ *Equipement d'analyse de Scrimshank* est à l'intérieur de la ruche \\ [QC10,1 La rédemption de Scrimshank]
 [A IT8623][G 60.23,64.71 Tanaris]Utiliser *Balise de détresse OOX-17/TN* pour lancer la quête \\ Ignorer cette étape si vous ne l'avez pas \\ Récupérer 1x *Balise de détresse OOX-17/TN* \\ Accepter [QA351 Trouver OOX-17/TN !][UI8623-]
 [OC][L 60.23,64.71 Tanaris]Parler à *Robot guidé OOX-17/TN* \\ Rendre [QT351 Trouver OOX-17/TN !]
 [OC][L 60.23,64.71 Tanaris]Parler à *Robot guidé OOX-17/TN* \\ Accepter [QA648 À la rescousse de OOX-17/TN !] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [OC][L 66.99,23.14 Tanaris]Escorter *Robot guidé OOX-17/TN* en lieu sûr \\ Cette quête peut être difficile. Vous devrez affronter des vagues de 3/4 monstres. Ignorer cette étape si c'est trop dur \\ [QC648,1 À la rescousse de OOX-17/TN !]
-[A IT9250][O]Utiliser *Horaires des bateaux* pour lancer la quête \\ Vous devrez peut-être l'accepter après avoir rendu chez *Chef de la sécurité Vizisanie* et *Stoley* \\ Accepter [QA2876 Horaires des bateaux][UI9250-]
-[O][L 67.06,23.89 Tanaris]Si vous avez commencé *Horaires des bateaux*, la rendre à *Chef de la sécurité Vizisanie* \\ [QT2876 Horaires des bateaux]
 [G 67.06,23.89 Tanaris]Parler à *Chef de la sécurité Vizisanie* \\ Rendre [QT8366 Le racket des Mers du sud] \\ Rendre [QT2875 ON RECHERCHE : André Barbe-en-feu]
 [O][G 67.11,23.98 Tanaris]Parler à *Stoley* \\ Rendre [QT2873 Chargement de Stoley] \\ Accepter [QA2874 Livraison à MacKinley]
+[A IT9250][O]Utiliser *Horaires des bateaux* pour lancer la quête \\ Accepter [QA2876 Horaires des bateaux][UI9250-]
+[O][L 67.06,23.89 Tanaris]Si vous avez commencé *Horaires des bateaux*, la rendre à *Chef de la sécurité Vizisanie* \\ Rendre [QT2876 Horaires des bateaux]
 [G 66.56,22.26 Tanaris]Parler à *Hautaine Lamodiste* \\ Rendre [QT8365 Ohé, des chapeaux de pirate !]
 [G 66.99,22.35 Tanaris]Parler à *Yeh'kinya* \\ Rendre [QT3520 Esprits de Hurleurs]
 [A Hunter][G 67.01,21.98 Tanaris]Parler à *Jabbey* \\ [V]Acheter *Flèches dentelées* avant de quitter le port[TAR8139-]
@@ -52,7 +49,7 @@ Guidelime.registerGuide([==[
 [G 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Rendre [QT110 Analyse des morceaux d'insectes] \\ Accepter [QA113 Analyse des morceaux d'insectes]
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Accepter [QA3362 La vallée des Chardonniers]
 [G 50.21,27.48 Tanaris]Parler à *Grand Géomètre Radiésthéflop* \\ Rendre [QT113 Analyse des morceaux d'insectes]
-[G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3161 Gahz'ridian]
+[G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Accepter [QA3444 Le Cercle de pierres]
 [OC][G 41.5,57.8 Tanaris]Se rendre au complexe des Dunemaul
 [OC]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes* \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes]
 [G 41.5,57.8 Tanaris]Tuer *Gor'marok le Ravageur* \\ Attention : *Gor'marok le Ravageur* peuvent *Enrager* et infliger de gros dégâts très vite \\ [QC5863,3 La base des Cognedunes]
@@ -83,10 +80,7 @@ Guidelime.registerGuide([==[
 [A Hunter,Priest,Shaman,Mage,Warlock][O][L 42.94,9.64 Un'Goro Crater]Après avoir rendu *Muigin et Larion*, parler à *Muigin* et accepter [QA4142 Visite à Gregan]. Cocher cette étape si vous ignorez la suite.
 [A IT11116][G 43.95,7.14 Un'Goro Crater]Parler à *Williden Marshal* \\ Récupérer 1x *Un journal abîmé* \\ Accepter [QA3884 Le journal de Williden] \\ Rendre [QT3884 Le journal de Williden][UI11116-]
 [A IT11186>6][G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Ignorer cette étape si vous n'avez pas les 7 cristaux de puissance, vous finirez plus tard \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ (uniquement si vous avez 7 cristaux de puissance verts : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance bleus : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance jaunes : sinon cocher l'étape)
-[A Warrior,Paladin,Rogue,Druid][G 45.23,5.83 Un'Goro Crater]Parler à *Gryfe* \\ Prendre le point de vol du cratère d'Un'Goro [P Marshal's Refuge] \\ Prendre le vol ou la pierre de foyer vers Gadgetzan. S'assurer d'avoir le point de vol avant de vous téléporter[TAR10583-]
-[A Hunter,Priest,Shaman,Mage,Warlock][G 45.23,5.83 Un'Goro Crater]Parler à *Gryfe* \\ Prendre le point de vol du cratère d'Un'Goro [P Marshal's Refuge][TAR10583-]
-[A Hunter,Priest,Shaman,Mage,Warlock][A Softcore][OC]Retourner à l'auberge [H Tanaris] \\ Sinon, courir jusqu'à Tanaris, mourir volontairement et réapparaître à Gadgetzan
-[A Hunter,Priest,Shaman,Mage,Warlock][A Hardcore][OC]Retourner à l'auberge [H Tanaris] \\ Acheter nourriture/eau si nécessaire
+[G 45.23,5.83 Un'Goro Crater]Parler à *Gryfe* \\ Prendre le [P Marshal's Refuge] Point de vol \\ Prendre le vol vers Tanaris[TAR10583-]
 [OC][G 52.3,28.92 Tanaris]Aller à l'endroit indiqué
 [OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Retirer les objets suivants de votre banque : \\ *Une note soigneusement pliée* (si vous l'avez) \\ *Crocs de gorille* (si vous en avez) \\ *Rapport sur la bière brune du Sot* \\ *Porto Pupellyverbos* \\ *Fragment de tablette atal'ai*[TAR7799-]
 [OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Déposer les objets suivants à la banque : \\ *Sacoche de Torwa* \\ *Humus d'Un'Goro* \\ *Epée d'entraînement de Linken*[TAR7799-]

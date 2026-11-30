@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 1-10 Elwynn Forest Mage AoE][GL OFF]
-[D RestedXP Forever AoE-farming route for Mages, 1-60. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever AoE-farming route for Mages, 1-60. Converted from the RestedXP guide for Guidelime. Continues through level 11 in Dun Morogh before handing off to 10-12 Loch Modan Mage AoE.]
 [GA Alliance,Human,Mage]
 [NX 10-12 Loch Modan Mage AoE]
 [OC]Note that you have selected the AoE guide. AoE is typically a lot harder than single target mage, but a LOT faster
@@ -117,7 +117,7 @@ Hearth to [H Goldshire]
 [A Softcore][OC][G 51.7,49.4,150 Westfall]Die and respawn at the Spirit Healer, or run to Sentinel Hill
 [G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Turn in [QT109 Report to Gryan Stoutmantle]
 [G 57,47.17 Westfall]vendor trash \\ Talk to *Quartermaster Lewis* \\ Accept [QA6181 A Swift Message]
-[G 56.42,30.52 Westfall][XP11+3750 Grind to 3750+/8800xp]
+[G 56.42,30.52 Westfall][XP9+3750 Grind to 3750+/6500xp]
 [G 56.6,52.6 Westfall]Get the Sentinel Hill flight path \\ Talk to *Thor* \\ Turn in [QT6181 A Swift Message] \\ Accept [QA6281 Continue to Stormwind] \\ Fly to [F Stormwind]
 [G 63.16,74.42 Stormwind City]Choose rockets. These have very good damage, and can be used for splitpulling \\ Talk to *Morgan Pestle* \\ Turn in [QT61 Shipment to Stormwind]
 [G 63.86,69.08 Stormwind City][T]Train 1h Swords

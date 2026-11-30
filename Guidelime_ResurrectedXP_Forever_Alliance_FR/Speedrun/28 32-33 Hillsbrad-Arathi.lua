@@ -75,6 +75,6 @@ Guidelime.registerGuide([==[
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Southshore] si vous êtes loin du point de vol \\ Acheter de la nourriture si nécessaire
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Southshore] si vous êtes loin du point de vol \\ Acheter nourriture/eau si nécessaire
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 49.34,52.27 Hillsbrad Foothills][L 45.73,46.09 Arathi Highlands][TAR2432-]Parler à *Darla Harris* ou *Cedrik Prose* \\ Prendre le vol vers [F Wetlands]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 49.34,52.27 Hillsbrad Foothills][L 45.73,46.09 Arathi Highlands][TAR2432-][TAR2835-]Parler à *Darla Harris* ou *Cedrik Prose* \\ Prendre le vol vers [F Wetlands]
 [A Hunter][L 45.73,46.09 Arathi Highlands][TAR2835-]Parler à *Cedrik Prose* \\ Prendre le vol vers [F Wetlands]
 ]==], "RestedXP Forever Speedrun (A) FR")

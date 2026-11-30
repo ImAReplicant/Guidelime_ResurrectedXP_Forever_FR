@@ -4,7 +4,8 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 41-42 Terres ingrates]
 [OC][G 7.27,62.53,25 Wetlands]Se rendre au quai du port de Menethil
-[OC][G 5.08,63.41 Wetlands]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers Theramore
+[OC][G 5.08,63.41 Wetlands]Go to the Menethil Harbor dock
+[OC][L 5.08,63.41 Wetlands]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers Theramore
 [OC]Vous allez faire les Souilles de Tranchebauge. Commencer à chercher un groupe en allant vers le donjon
 [G 66.59,45.22 Dustwallow Marsh]Parler à *Janene l'aubergiste* \\ Lier votre pierre de foyer à [S Theramore][TAR6272-]
 [A Warlock][OC][G 67.48,51.3 Dustwallow Marsh]Aller à l'endroit indiqué
@@ -66,6 +67,7 @@ Fouiller *L'Œil du Porte-froid* à côté du feu de camp \\ [QC96773,1 L'œil d
 [OC]Si vous avez passé le rendu de Faim ! et avez encore la quête, l'abandonner.
 [OC][L 36.09,54.3 Dustwallow Marsh]Si *Balos Jacken* est hostile, le combattre jusqu'à 10% de vie pour qu'il se rende. Lui parler ensuite. \\ Rendre [QT1286 Les déserteurs]
 [O][G 36.09,54.3 Dustwallow Marsh]Parler à *Balos Jacken* \\ Accepter [QA1287 Les déserteurs]
+[G 46.02,57.1 Dustwallow Marsh]Parler à *Tabetha* \\ Accepter [QA2846 La tiare des abysses]
 [G 46.6,50.9,70 Dustwallow Marsh]Tuer *Limons des marais corrosifs*. Les fouiller pour *Épée d'entraînement de Jameson* \\ [QC98233,1 L'épée dans la vase]
 [O][L 54.07,56.49 Dustwallow Marsh]Si vous avez *Les trucs de Razzeric*, fouiller *Lance-hydroglycérine* sur les *Caisse du Bidulium* avant de retourner à Theramore. \\ [QC1187,1 Les trucs de Razzeric]
 [A IT5862][O][L 80.33,76.1 Thousand Needles]Retour facultatif aux plaines Chatoyantes : apporter *Lance-hydroglycérine* à *Razzeric*. \\ Rendre [QT1187 Les trucs de Razzeric] \\ Si vous voulez continuer, prendre *La sécurité d'abord* chez lui. Vous pourrez livrer le booster à *Shreev* à Gadgetzan pendant *46-47 Tanaris/Zul'Farrak*.

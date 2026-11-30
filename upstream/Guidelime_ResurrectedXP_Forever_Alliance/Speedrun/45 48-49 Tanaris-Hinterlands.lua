@@ -31,7 +31,8 @@ Guidelime.registerGuide([==[
 [G 51.05,26.87 Tanaris]Talk to *Sprinkle* \\ Turn in [QT2606 In Good Taste] \\ Accept [QA2641 Sprinkle's Secret Ingredient]
 [G 50.89,26.96 Tanaris]Talk to *Alchemist Pestlezugg* \\ Turn in [QT82 Noxious Lair Investigation]
 [L 51.01,29.34 Tanaris][TAR7823-]Talk to *Bera Stonehammer* \\ Fly to [F Theramore]
-[OC][G 71.4,56.1 Dustwallow Marsh]Take the boat to Menethil Harbor
+[OC][G 71.4,56.1 Dustwallow Marsh]Go to the Theramore dock
+[OC][L 71.4,56.1 Dustwallow Marsh]Take the boat to Menethil Harbor
 [OC][G 9.49,59.69 Wetlands]Go to the marked location
 [OC][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to Hinterlands [F]Aerie Peak[TAR1571-]
 [G 9.75,44.47 The Hinterlands]Talk to *Gryphon Master Talonaxe* \\ Accept [QA2988 Witherbark Cages]

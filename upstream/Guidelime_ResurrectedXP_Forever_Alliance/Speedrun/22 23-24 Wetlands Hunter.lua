@@ -7,7 +7,7 @@ Guidelime.registerGuide([==[
 [G 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Accept [QA484 Young Crocolisk Skins]
 [G 7.95,56.38 Wetlands]Talk to *Dewin Shimmerdawn* \\ [V]Buy as many *Healing Potions* that are available \\ This is a limited supply item. Skip this step if *Dewin Shimmerdawn* doesn't have any[TAR1453-]
 [G 8.36,58.53 Wetlands]Talk to *Karl Boran* \\ Accept [QA279 Claws from the Deep]
-[A NightElf][G 9.49,59.69 Wetlands]Talk to *Shellei* \\ Get the [P Wetlands] flight path[TAR1571-]
+[A NightElf,Skyborne][G 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Get the [P Wetlands] flight path \\ (If you already know this flight path, tick this step off)[TAR1571-]
 [G 10.89,59.66 Wetlands]Talk to *First Mate Fitzsimmons* \\ Accept [QA288 The Third Fleet] \\ Accept [QA463 The Greenwarden]
 [G 10.69,60.95 Wetlands]Talk to *Innkeeper Helbrek* \\ Set your Hearthstone to [S Menethil Harbor][TAR1464-]
 [G 10.69,60.95 Wetlands]Talk to *Innkeeper Helbrek* \\ Buy a *Flagon of Dwarven Honeymead* from him \\ Restock on Food and Water if necessary \\ Buy some extra *Mutton Chops* to serve as pet food if needed \\ [QC288,1 The Third Fleet]
@@ -59,7 +59,7 @@ Hearth to [H Menethil Harbor]
 [OC][L 11.8,57.99 Wetlands]Talk to *Sida* \\ Turn in [QT470 Digging Through the Ooze]
 [G 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Turn in [QT484 Young Crocolisk Skins] \\ Accept [QA471 Apprentice's Duties]
 [G 8.36,58.53 Wetlands]Talk to *Karl Boran* \\ Turn in [QT279 Claws from the Deep] \\ Accept [QA281 Reclaiming Goods]
-[L 9.49,59.69 Wetlands][TAR1571-]Talk to *Shellei Brondir* \\ Fly to [F Ironforge]
+[L 9.49,59.69 Wetlands][TAR1571-]Talk to *Shellei Brondir* \\ Fly to [F Ironforge] \\ (If you do not know the Ironforge flight path yet, travel south overland from Wetlands through Loch Modan and Dun Morogh to Ironforge and tick this step off upon arrival)
 [A IT5352][O]Use the *Book: The Powers Below* to start the quest \\ Accept [QA968 The Powers Below][UI5352-]
 [A Human,NightElf,Gnome,Skyborne][A Guns<1][G 61.18,89.51 Ironforge]Talk to *Buliwyf Stonehand* inside \\ Train Guns [SK Guns 1 -][TAR11865-]
 [A Alchemy1][OC][L 24.94,73.66 Ironforge]Gather 4 *Minor Mana Potions* and 2 *Elixir of Minor Fortitudes* \\ You can buy these from the Auction House, trade players for them or use *Alchemy* if you have it to make them \\ If you are unable to acquire them, skip this step \\ Collect [CI2455,4] \\ Collect [CI2458,2] \\ (Only if you are on An Old Colleague)

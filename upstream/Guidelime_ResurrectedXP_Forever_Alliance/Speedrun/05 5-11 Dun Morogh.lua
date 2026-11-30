@@ -31,8 +31,8 @@ Guidelime.registerGuide([==[
 [OC][L 47.67,52.31 Dun Morogh]Talk to *Gremlock Pilsnor* \\ Turn in [QT96629 Camping 101: Cooking] \\ Train *Cooking* if you can spare 1 silver and want to learn it now.
 [A Rogue][G 47.56,52.61 Dun Morogh]Talk to *Hogral Bakkan* inside in the backroom \\ [T]Train your class spells[TAR1234-]
 [A Rogue][G 47.19,52.4 Dun Morogh]Talk to *Kreg Bilmn* \\ Buy the *Balanced Throwing Daggers* \\ Collect [CI2946,1] \\ (Only if this is an upgrade for your current gear: otherwise tick it off)[TAR1691-]
-[A Rogue][O]Delete the *Small Throwing Knives* from your bags, as they're no longer needed [CI2947,0-]
 [A Rogue][A IT2946][OC]Equip the *Balanced Throwing Daggers* \\ (If it is an upgrade)[UI2946-]
+[A Rogue][A IT2946][O]Only after equipping the *Balanced Throwing Daggers*, delete the *Small Throwing Knives* from your bags (keep them if you skipped the purchase) [CI2947,0-]
 [A Warrior][G 47.36,52.65 Dun Morogh]Talk to *Granis Swiftaxe* inside \\ [T]Train your class spells[TAR1229-]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Druid][G 47.38,52.52 Dun Morogh]Talk to *Innkeeper Belm* inside \\ Set your Hearthstone to [S Thunderbrew Distillery] \\ (Skip this if your Hearthstone is already set to Thunderbrew Distillery: tick it off)[TAR1247-]
 [A Priest,Mage,Warlock][OC][L 47.38,52.52 Dun Morogh]Talk to *Innkeeper Belm* inside \\ [V]Buy as much *Ice Cold Milk* as you can afford[TAR1247-]
@@ -242,7 +242,7 @@ Guidelime.registerGuide([==[
 [A Hunter][A Softcore][OC]Die and respawn at the *Spirit Healer*[TAR6491-]
 [OC][L 34.83,49.28 Loch Modan]Talk to *Vidra Hearthstove* inside \\ Turn in [QT418 Thelsamar Blood Sausages]
 [A Dwarf,Gnome][G 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Turn in [QT6387 Honor Students] \\ Accept [QA6391 Ride to Ironforge]
-[A Human,NightElf,Skyborne][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to [F]Ironforge[TAR1572-]
+[A Human,NightElf,Skyborne][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to [F Ironforge][TAR1572-]
 [A Dwarf,Gnome][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to [F Ironforge][TAR1572-]
 [A Dwarf,Gnome][OC][G 56.71,41.94,20 Ironforge][G 55.75,38.13,20 Ironforge][G 51.57,29.96,15 Ironforge][G 49.65,28.2,12 Ironforge]Follow the lime waypoints in order
 [A Dwarf,Gnome][OC][G 51.52,26.31,10 Ironforge]Travel toward *Golnir Bouldertoe* inside the building
@@ -270,7 +270,7 @@ Guidelime.registerGuide([==[
 [A Cooking50][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ If you don't want to or can't do this, skip this step \\ Buy the following items for a faster turn in at Loch Modan shortly: \\ *Boar Intestines* \\ *Bear Meat* \\ *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ (Skip if you already turned in Thelsamar Blood Sausages)[TAR9859-][TAR8720-][TAR8671-]
 [A Dwarf,Paladin][G 18.1,51.6 Ironforge]Talk to *Innkeeper Firebrew* \\ Set your Hearthstone to [S Ironforge] \\ (Skip this if your Hearthstone is already set to Ironforge: tick it off)[TAR5111-]
 [A Hunter][OC]Hearth to [H Thelsamar] \\ Buy food/water if needed \\ (Only if your Hearthstone is ready and bound to Thelsamar. Skip if you are already in Loch Modan.)
-[A Hunter][OC][L 55.5,47.74 Ironforge]If you are still in Ironforge and did not hearth to Thelsamar, talk to *Gryth Thurden* \\ Fly to [F]Loch Modan[TAR1573-]
+[A Hunter][OC][L 55.5,47.74 Ironforge]If you are still in Ironforge and did not hearth to Thelsamar, talk to *Gryth Thurden* \\ Fly to [F Loch Modan][TAR1573-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 78,51.4 Ironforge]Enter the Deeprun Tram
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Talk to *Monty* on the middle platform in the Deeprun Tram \\ Accept [QA6661 Deeprun Rat Roundup]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Use the *Rat Catcher's Flute* on *Deeprun Rats* in the Deeprun Tram \\ [QC6661,1 Deeprun Rat Roundup][UI17117-]

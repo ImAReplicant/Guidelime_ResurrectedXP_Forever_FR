@@ -3,6 +3,7 @@ Guidelime.registerGuide([==[
 [D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 44-46 Riverglades/Krol'dok]
+[O][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy the following items for a 3300XP quest turn in, only if you plan on completing the Krol'dok Stronghold dungeon soon \\ Skip this step if you wish to not buy any \\ Collect [CI4304,4] \\ Collect [CI3575,12][TAR9859-][TAR8720-][TAR8671-]
 [OC][G 35.9,60.17 Ironforge]Go to the marked location
 [OC][L 35.9,60.17 Ironforge]Talk to *Bailey Stonemantle* \\ Withdraw the following items from your bank: \\ *Kravel's Scheme* \\ *Sample Elven Gem* \\ *Perenolde Tiara* (If you have it) \\ *Tomes of Alterac* (If you have it)[TAR2461-]
 [A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells[TAR258098-]
@@ -31,7 +32,7 @@ Guidelime.registerGuide([==[
 [OC][G 63.83,80.96 Stormwind City][G 61.16,70.68 Stormwind City]Go to the marked location \\ (Auction House)
 [L 63.83,80.96 Stormwind City][L 61.16,70.68 Stormwind City]Check your bank for any missing *Green Hills of Stranglethorn - Pages* and buy any that you still need from the Auction House \\ Chapter.1 requires: Pages 1,4,6,8 \\ Chapter.2 requires: Pages 10,11,14,16 \\ Chapter.3 requires: Pages 18,20,21,24 \\ Chapter.4 requires: Pages 25,26,27 \\ Place any newly bought Pages into your bank. Skip this step if you aren't able to acquire them[TAR2456-][TAR15659-]
 [L 71.29,72.23 Stormwind City][TAR352-]Talk to *Dungar Longdrink* \\ Fly to [F Booty Bay]
-[OC][L 26.94,77.21 Stranglethorn Vale]Talk to *Krazek* up stairs \\ Turn in [QT1116 Dream Dust in the Swamp]
+[A IT5803>9][O][L 26.94,77.21 Stranglethorn Vale]Talk to *Krazek* up stairs \\ Turn in [QT1116 Dream Dust in the Swamp]
 [A IT4278>3][G 26.94,77.21 Stranglethorn Vale]Talk to *Krazek* \\ Accept [QA627 Favor for Krazek] \\ Turn in [QT627 Favor for Krazek] \\ Accept [QA622 Return to Corporal Kaleb]
 [O][G 26.94,77.21 Stranglethorn Vale]Talk to *Krazek* \\ Accept [QA622 Return to Corporal Kaleb]
 [G 27,77.12 Stranglethorn Vale]Talk to *Kebok* \\ Accept [QA209 Skullsplitter Tusks]
@@ -74,6 +75,7 @@ Kill *Kurzen Elites* and *Kurzen Subchiefs* \\ Kill *Colonel Kurzen*. Loot him f
 [G 35.56,10.55 Stranglethorn Vale]Talk to *Sir S. J. Erlgadin* \\ Turn in [QT193 Panther Mastery]
 [G 35.66,10.81 Stranglethorn Vale]Talk to *Hemet Nesingwary* \\ Turn in [QT196 Raptor Mastery]
 [G 35.66,10.81 Stranglethorn Vale]Talk to *Hemet Nesingwary* \\ Accept [QA197 Raptor Mastery]
+[G 35.66,10.81 Stranglethorn Vale]Talk to *Hemet Nesingwary* \\ Turn in [QT78823 Terror of the Desert Skies]
 [OC][G 21.55,16.57,70 Stranglethorn Vale]Kill a *Elder Saltwater Crocolisk*. Loot it for its *Elder Crocolisk Skin* \\ [QC628,1 Excelsior]
 [A Warlock][OC]Buff yourself with *Unending Breath*
 [A Shaman][A IT17057][OC]Buff yourself with *Water Breathing*
@@ -96,12 +98,14 @@ Kill *Kurzen Elites* and *Kurzen Subchiefs* \\ Kill *Colonel Kurzen*. Loot him f
 [G 27.78,77.07 Stranglethorn Vale]Talk to *"Sea Wolf" MacKinley* \\ Turn in [QT607 Return to MacKinley] \\ Accept [QA609 Voodoo Dues]
 [OC][L 28.29,77.59 Stranglethorn Vale]Talk to *Drizzlik* \\ Turn in [QT628 Excelsior]
 [A IT213127][G 28.27,76.36 Stranglethorn Vale]Talk to *Dudd Fizzlescroll* \\ Use the *Partial Mystical Notes* to start the quest \\ Accept [QA95384 Partial Mystical Notes] \\ Turn in [QT95384 Partial Mystical Notes][UI213127-]
+[A IT217161][G 28.38,76.25 Stranglethorn Vale]Talk to *Dudd Fizzlescroll* \\ Use the *Torn Mystical Scroll* to start the quest \\ Accept [QA95385 Torn Mystical Scroll] \\ Turn in [QT95385 Torn Mystical Scroll][UI217161-]
 [G 28.14,78.11 Stranglethorn Vale]Talk to *Glyx* \\ [V]Buy *Greater Healing Potions* from him if they're up[TAR2848-]
 [OC][G 27.6,70,50 Stranglethorn Vale]Head past the pirate camp north of Booty Bay
 [OC][G 26.1,67,50 Stranglethorn Vale]Head through the bridge to the island
 [G 25.99,62.45 Stranglethorn Vale]Kill *Naga Explorers* on the island. Loot them for their *Akiris Reeds* \\ [QC617,1 Akiris by the Bundle]
 [G 32.9,74.1,100 Stranglethorn Vale]Head to the beach east of booty bay
-[O]Open the *Half-Buried Bottles* along the coast. Loot them for a *Carefully Folded Note* \\ Don't start the quest for this yet \\ Collect [CI4098,1]
+[O][L 26.99,83.2 Stranglethorn Vale]Kill *Bloodsail Warlocks*. Loot them for the *Torn Mystical Scroll* \\ Use the *Torn Mystical Scroll* to start the quest \\ Accept [QA95385 Torn Mystical Scroll][UI217161-]
+[OC]Open the *Half-Buried Bottles* along the coast. Loot them for a *Carefully Folded Note* \\ Don't start the quest for this yet \\ Collect [CI4098,1] \\ (From level 45)
 [OC]Kill the *Bloodsail*. Loot them for their *Snuff* and *Dizzy's Eye* \\ [QC587,1 Up to Snuff] \\ [QC576,1 Keep An Eye Out]
 [G 26.99,83.2,70 Stranglethorn Vale]Kill *Bloodsail Swashbucklers* \\ Loot the *Bloodsail Charts* and *Bloodsail Orders*. These can spawn randomly at one of the camps or in the small rowboat \\ [QC604,1 The Bloodsail Buccaneers] \\ [QC604,2 The Bloodsail Buccaneers] \\ [QC604,3 The Bloodsail Buccaneers]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 30.7,88.6 Stranglethorn Vale][L 29.27,88.32 Stranglethorn Vale][L 30.58,90.63 Stranglethorn Vale][L 32.89,88.23 Stranglethorn Vale]Search the Bloodsail Ships for *Cortello's Riddle*. It can spawn on any of the 3 ships \\ Use *Cortello's Riddle* to start the quest \\ Accept [QA624 Cortello's Riddle][UI4056-]
@@ -120,11 +124,29 @@ Kill *Kurzen Elites* and *Kurzen Subchiefs* \\ Kill *Colonel Kurzen*. Loot him f
 [OC][G 35.66,10.81,80 Stranglethorn Vale]Travel to Nesingwary's Expedition
 [G 35.66,10.81 Stranglethorn Vale]Talk to *Sir S. J. Erlgadin* and *Hemet Nesingwary* \\ Turn in [QT197 Raptor Mastery] \\ Accept [QA208 Big Game Hunter]
 [G 35.66,10.81 Stranglethorn Vale]Talk to *Hemet Nesingwary* \\ Accept [QA208 Big Game Hunter]
-[OC][L 35.66,10.53 Stranglethorn Vale]Talk to *Barnil Stonepot* \\ Turn in all your *Green Hills of Stranglethorn - Pages* \\ Skip this step if you don't have all the *Green Hills of Stranglethorn - Chapters* \\ Accept [QA338 The Green Hills of Stranglethorn] \\ Accept [QA339 Chapter I] \\ Accept [QA340 Chapter II] \\ Accept [QA341 Chapter III] \\ Accept [QA342 Chapter IV] \\ Turn in [QT339 Chapter I] \\ Turn in [QT340 Chapter II] \\ Turn in [QT341 Chapter III] \\ Turn in [QT342 Chapter IV] \\ Turn in [QT338 The Green Hills of Stranglethorn]
+[O][L 35.66,10.53 Stranglethorn Vale]If you have at least one complete set of *Green Hills of Stranglethorn* pages, talk to *Barnil Stonepot* \\ Accept [QA338 The Green Hills of Stranglethorn]
+[O][L 35.66,10.53 Stranglethorn Vale]If you have Chapter I pages (1, 4, 6, 8), talk to *Barnil Stonepot* \\ Accept [QA339 Chapter I] \\ Turn in [QT339 Chapter I]
+[O][L 35.66,10.53 Stranglethorn Vale]If you have Chapter II pages (10, 11, 14, 16), talk to *Barnil Stonepot* \\ Accept [QA340 Chapter II] \\ Turn in [QT340 Chapter II]
+[O][L 35.66,10.53 Stranglethorn Vale]If you have Chapter III pages (18, 20, 21, 24), talk to *Barnil Stonepot* \\ Accept [QA341 Chapter III] \\ Turn in [QT341 Chapter III]
+[O][L 35.66,10.53 Stranglethorn Vale]If you have Chapter IV pages (25, 26, 27), talk to *Barnil Stonepot* \\ Accept [QA342 Chapter IV] \\ Turn in [QT342 Chapter IV]
+[O][L 35.66,10.53 Stranglethorn Vale]Once you have all four completed chapters, talk to *Barnil Stonepot* \\ Turn in [QT338 The Green Hills of Stranglethorn]
 [A IT4852][OC]Use the *Flash Bomb* on *King Bangalash* when he is at 55%[UI4852-]
 [G 38.2,35.57 Stranglethorn Vale]Kill *King Bangalash*. Loot him for the *Head of Bangalash* \\ *King Bangalash* will spawn 2 *Panthers* at 50% health. Try to CC him just before 50% if possible so it prevents him from spawning any \\ If you saved the *Flash Bomb* from the Badlands you can use it to *Fear* him. This fear DOES NOT break on damage making it very useful for bringing him below the 50% threshold while CCd \\ [QC208,1 Big Game Hunter] \\ (Only if you are on Big Game Hunter: otherwise tick it off)[UI4852-]
 [OC][G 35.66,10.81 Stranglethorn Vale]Talk to *Hemet Nesingwary* \\ Turn in [QT208 Big Game Hunter]
-[OC][G 44.6,86.4 Duskwood]Travel north into Duskwood and head to Darkshire
+[OC]Hearth to [H Booty Bay]
+[G 27.14,77.45 Stranglethorn Vale][G 27.12,77.21 Stranglethorn Vale]Talk to *Whiskey Slim* and *Crank Fizzlebub* \\ Accept [QA580 Whiskey Slim's Lost Grog] \\ Turn in [QT621 Zanzil's Secret]
+[O][L 27.12,77.21 Stranglethorn Vale]After delivering both *Back to Booty Bay* and *Zanzil's Secret*, talk to *Crank Fizzlebub* \\ Accept [QA1119 Zanzil's Mixture and a Fool's Stout] only when ready to return to Kravel in the Shimmering Flats. Its two-hour timer keeps running while offline \\ To postpone it, hold Shift at Crank turn-ins and tick this optional step off.
+[G 26.92,77.35 Stranglethorn Vale][G 26.94,77.21 Stranglethorn Vale]Talk to *Deeg* and *Krazek* \\ Turn in [QT587 Up to Snuff] \\ Accept [QA2864 Tran'rek]
+[G 27.17,77.01 Stranglethorn Vale]Talk to *Fleet Master Seahorn* \\ Turn in [QT604 The Bloodsail Buccaneers]
+[G 26.76,76.38 Stranglethorn Vale]Talk to *Privateer Bloads* \\ Turn in [QT617 Akiris by the Bundle] \\ Accept [QA623 Akiris by the Bundle]
+[OC][G 26.52,76.47 Stranglethorn Vale]Go to the marked location
+[OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Talk to *Viznik* or *Rickle* \\ Deposit the following items into your bank: \\ *Gorilla Fangs* (If you have any) \\ *Carefully Folded Note* (If you have it)[TAR2625-][TAR8123-]
+[OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Talk to *Viznik* or *Rickle* \\ Withdraw the following items from your bank: \\ *Seaforium Booster*[TAR2625-][TAR8123-]
+[G 27.78,77.07 Stranglethorn Vale]Talk to *"Sea Wolf" MacKinley* \\ Turn in [QT609 Voodoo Dues] \\ Accept [QA2872 Stoley's Debt]
+[A IT217161][G 28.38,76.25 Stranglethorn Vale]Talk to *Dudd Fizzlescroll* \\ Use the *Torn Mystical Scroll* to start the quest \\ Accept [QA95385 Torn Mystical Scroll] \\ Turn in [QT95385 Torn Mystical Scroll][UI217161-]
+[G 28.59,75.9 Stranglethorn Vale]Talk to *Dizzy One-Eye* \\ Turn in [QT576 Keep An Eye Out]
+[OC][G 27.53,77.79 Stranglethorn Vale]Go to the marked location
+[OC][L 27.53,77.79 Stranglethorn Vale]Talk to *Gyll* \\ Fly to [F]Duskwood[TAR2859-]
 [G 75.78,46.16 Duskwood]Talk to *Watchmaster Sorigal* \\ Turn in [QT1477 Vital Supplies] \\ Accept [QA1395 Supplies for Nethergarde]
 [OC][G 88.47,41,50 Duskwood][G 48.02,34.6,60 Deadwind Pass]Follow the lime waypoints in order
 [OC][G 58.43,41.51,50 Deadwind Pass]Travel to Swamp of Sorrows \\ (Skip if you are already in Swamp of Sorrows)
@@ -142,17 +164,5 @@ Kill *Kurzen Elites* and *Kurzen Subchiefs* \\ Kill *Colonel Kurzen*. Loot him f
 [O][L 66.52,21.39 Blasted Lands]If you have the shipment, talk to *Quartermaster Lungertz* and turn in [QT1425 Deliver the Shipment]. Tick this optional step if you are leaving without turning it in.
 [G 66.52,21.39 Blasted Lands]Talk to *Quartermaster Lungertz* \\ Turn in [QT1395 Supplies for Nethergarde]
 [OC][L 65.54,24.34 Blasted Lands]Abandon Mazen's Behest
-[L 65.54,24.34 Blasted Lands][TAR8609-]Talk to *Alexandra Constantine* \\ Get the Blasted Lands Flight Path \\ Fly to [F Booty Bay]
-[G 26.92,77.35 Stranglethorn Vale][G 26.94,77.21 Stranglethorn Vale]Talk to *Deeg* and *Krazek* \\ Turn in [QT587 Up to Snuff] \\ Accept [QA2864 Tran'rek]
-[G 27.17,77.01 Stranglethorn Vale]Talk to *Fleet Master Seahorn* \\ Turn in [QT604 The Bloodsail Buccaneers]
-[OC][L 27.14,77.45 Stranglethorn Vale][L 27.12,77.21 Stranglethorn Vale]Talk to *Whiskey Slim* and *Crank Fizzlebub* \\ Accept [QA580 Whiskey Slim's Lost Grog] \\ Turn in [QT621 Zanzil's Secret] \\ Accept [QA1119 Zanzil's Mixture and a Fool's Stout] \\ (Only if you turned in Back to Booty Bay)
-[OC]Note the Zanzil's Mixture and a Fool's Stout quest has a 2 hour timer that also ticks while you're offline. \\ (If you took Zanzil's Mixture and a Fool's Stout)
-[G 27.14,77.45 Stranglethorn Vale][G 27.12,77.21 Stranglethorn Vale]Talk to *Whiskey Slim* and *Crank Fizzlebub* \\ Accept [QA580 Whiskey Slim's Lost Grog] \\ Turn in [QT621 Zanzil's Secret]
-[O][L 27.12,77.21 Stranglethorn Vale]After delivering both *Back to Booty Bay* and *Zanzil's Secret*, talk to *Crank Fizzlebub* \\ Accept [QA1119 Zanzil's Mixture and a Fool's Stout] only when ready to return to Kravel in the Shimmering Flats. Its two-hour timer keeps running while offline \\ To postpone it, hold Shift at Crank turn-ins and tick this optional step off.
-[G 26.76,76.38 Stranglethorn Vale]Talk to *Privateer Bloads* \\ Turn in [QT617 Akiris by the Bundle] \\ Accept [QA623 Akiris by the Bundle]
-[OC][G 26.52,76.47 Stranglethorn Vale]Go to the marked location
-[OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Talk to *Viznik* or *Rickle* \\ Deposit the following items into your bank: \\ *Gorilla Fangs* (If you have any) \\ *Carefully Folded Note* (If you have it)[TAR2625-][TAR8123-]
-[OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Talk to *Viznik* or *Rickle* \\ Withdraw the following items from your bank: \\ *Seaforium Booster*[TAR2625-][TAR8123-]
-[G 27.78,77.07 Stranglethorn Vale]Talk to *"Sea Wolf" MacKinley* \\ Turn in [QT609 Voodoo Dues] \\ Accept [QA2872 Stoley's Debt]
-[G 28.59,75.9 Stranglethorn Vale]Talk to *Dizzy One-Eye* \\ Turn in [QT576 Keep An Eye Out]
+[L 65.54,24.34 Blasted Lands][TAR8609-]Talk to *Alexandra Constantine* \\ Get the Blasted Lands Flight Path \\ Fly to Riverglades [F Farholde Keep]
 ]==], "RestedXP Forever Dungeon Route (A)")

@@ -4,6 +4,7 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 18-19 Ruins of Lordaeron]
 [A Skyborne][G 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Get the [P Ironforge] flight path[TAR1573-]
+[A NightElf][O][L 64.9,58.5 Dun Morogh]If you joined *Hall of Thanes* directly without *Old Ironforge Incursion*, visit *Earthseer Farsen* in Dun Morogh (and loot *Dark Iron Map* from Dark Iron Spies east at 77.9,62.3 for *Underground Map* if not already done) before entering the dungeon. Tick this off if you already carry or completed *Old Ironforge Incursion*.
 [A Human,Dwarf,Gnome,Skyborne][OC]You will now complete a pre-quest for the Hall of Thanes, then run the dungeon
 [A Human,Dwarf,Gnome,Skyborne][OC]Travel to Dun Morogh
 [A Human,Dwarf,Gnome,Skyborne][G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Accept [QA96392 Farsen's Watch]

@@ -1,5 +1,5 @@
 Guidelime.registerGuide([==[
-[N 34-50 11 Scarlet Monastery][GL OFF]
+[N 34-50 12 Scarlet Monastery][GL OFF]
 [D RestedXP Forever dungeon quest guides: pick up and complete all quests for one dungeon. Converted from the RestedXP guide for Guidelime. Start at level 34 or higher for all required pickups.]
 [GA Alliance]
 [OC]Travel to Desolace

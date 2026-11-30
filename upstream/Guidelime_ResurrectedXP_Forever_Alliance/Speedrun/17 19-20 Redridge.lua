@@ -43,7 +43,7 @@ Guidelime.registerGuide([==[
 [G 66.55,73.35 Stormwind City]Talk to *Elaine Trias* \\ Turn in [QT97222 Gatehouse Goods]
 [A Human,Dwarf,Gnome][OC][G 71.29,72.23 Stormwind City]Go to the marked location
 [A Human,Dwarf,Gnome][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to Redridge Mountains [F]Lakeshire[TAR352-]
-[A NightElf][OC][G 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Get the [P Stormwind] Flight Path \\ If you already know this flight path, continue on foot to Redridge.[TAR352-]
+[A NightElf,Skyborne][OC][G 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Get the [P Stormwind] Flight Path \\ If you already know this flight path, continue on foot to Redridge.[TAR352-]
 [A NightElf,Skyborne][OC][G 33.01,50.99 Elwynn Forest]Exit Stormwind
 [A NightElf,Skyborne][G 16,66,330 Redridge Mountains]Follow the road east from Elwynn Forest into Redridge Mountains. If you are bypassing this part of Redridge, tick this step.
 [G 10.37,71.26 Redridge Mountains]Talk to *Guard Parker* \\ Accept [QA244 Encroaching Gnolls]
@@ -124,10 +124,10 @@ Guidelime.registerGuide([==[
 [A Druid][OC][G 44.15,45.23 Moonglade]Go to the marked location
 [A Druid][OC][L 44.15,45.23 Moonglade]Talk to *Silva Fil'naveth* \\ Fly to Darnassus [F]Teldrassil[TAR11800-]
 [A Druid][G 35.34,8.28 Darnassus]Talk to *Mathrengyl Bearwalker* \\ Turn in [QT98397 To Darnassus]
-[A Druid][OC]Hearth to [H Lakeshire] if still bound there, then fly from Lakeshire to Stormwind. If your hearth is unavailable, travel from Darnassus through Rut'theran Village, Auberdine and Menethil Harbor, then take the tram from Ironforge to Stormwind.
+[A Druid][G 50,50,500 Stormwind City]Hearth to [H Lakeshire] if still bound there, then fly from Lakeshire to Stormwind. If your hearth is unavailable, travel from Darnassus through Rut'theran Village, Auberdine and Menethil Harbor, then take the tram from Ironforge to Stormwind.
 [OC][G 25.5,59.42 Redridge Mountains]Go to the marked location
-[OC][L 25.5,59.42 Redridge Mountains]Talk to *Ariena Stormfeather* \\ Fly to [F Stormwind][TAR931-]
-[G 50,50,500 Stormwind City]Reach Stormwind City. If you are deliberately bypassing this visit, tick this step.
+[OC][L 25.5,59.42 Redridge Mountains]Talk to *Ariena Stormfeather* \\ Fly to [F Stormwind] \\ (If you do not know the Stormwind flight path yet, walk west overland through Elwynn Forest to Stormwind City)[TAR931-]
+[G 50,50,500 Stormwind City]Reach Stormwind City (via flight or by walking west overland through Elwynn Forest). If you are deliberately bypassing this visit, tick this step.
 [A Rogue][OC][L 64.07,68.36 Stormwind City]Talk to *Marda Weller* \\ Buy a *Longsword* and equip it at 21 \\ Buy something from the Auction House if there's something cheaper/better \\ Collect [CI923,1] \\ (Only if you have at least 87s 43c) \\ (If it is an upgrade)[TAR1287-]
 [A Rogue][A IT923][OC]Equip the *Longsword* \\ (If it is an upgrade) \\ (From level 21)[UI923-]
 [OC][L 62.63,34.11 Stormwind City]Talk to *Shoni the Shilent* \\ Turn in [QT2040 Underground Assault]

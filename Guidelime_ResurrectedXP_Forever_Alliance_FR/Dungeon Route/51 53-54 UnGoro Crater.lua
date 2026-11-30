@@ -34,8 +34,8 @@ Guidelime.registerGuide([==[
 [OC]À l'ouest du camp de Torwa, chasser *Dimeurtrodons* et *Jeunes dimeurtrodons*. Les fouiller pour leurs *Os de dinosaure* et *Écailles de diémétradon membraneuses* \\ [QC3882,1 Faites rouler les os] \\ [QC4503,1 La machine volante de Shizzle]
 [G 44.3,90.4,40 Un'Goro Crater]Tuer *Pterreurdactyles*. Les fouiller pour leurs *Écailles de ptérodactyle membraneuses* \\ Inutile de réunir tous les *Écailles de ptérodactyle membraneuses* maintenant \\ [QC4501,1 Attention aux pterreurdactyles] \\ *La machine volante de Shizzle* (facultatif)
 [OC][G 49.93,81.7,70 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante
-[O]Dans la ruche, tuer *Gorishi* pour leur *Glande olfactive gorishi* si vous êtes sur *Fiasco dans la jungle*. Si vous êtes sur *Ecologie étrangère*, utiliser *Unused Scraping Vial* dans la salle circulaire. \\ [QC4496,1 Fiasco dans la jungle][QC3883,1-]
-[G 48.67,85.32 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante \\ Utiliser *Unused Scraping Vial* au centre de la salle circulaire \\ [QC3883,1 Ecologie étrangère]
+[O]Inside the hive, kill *Gorishi* for their *Gorishi Scent Gland* if you are on *Bungle in the Jungle*. If you are on *Alien Ecology*, use the *Unused Scraping Vial* in the circular hatchery room with the hanging larval spawns. \\ [QC4496,1 Fiasco dans la jungle][QC3883,1-]
+[G 48.67,85.32 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante \\ Use the *Unused Scraping Vial* in the centre of the circular hatchery room with the hanging larval spawns \\ [QC3883,1 Ecologie étrangère][UI11132-]
 [G 48.8,85.3 Un'Goro Crater]Tuer *Gorishi*. Les fouiller pour leur *Glande olfactive gorishi* \\ [QC4496,1 Fiasco dans la jungle]
 [OC]En allant au matériel de recherche, chasser *Dimeurtrodons* et *Anciens dimeurtrodons*. Les fouiller pour leurs *Os de dinosaure* et *Écailles de diémétradon membraneuses* \\ [QC3882,1 Faites rouler les os] \\ [QC4503,1 La machine volante de Shizzle] \\ Tuer *Pterreurdactyles frénétiques*. Les fouiller pour leurs *Écailles de ptérodactyle membraneuses* \\ [QC4501,2 Attention aux pterreurdactyles] \\ [QC4503,2 La machine volante de Shizzle]
 [G 38.46,66.07 Un'Goro Crater]Fouiller *Equipement de recherche* au sol \\ [QC3881,2 Le sauvetage de l'expédition]
@@ -86,10 +86,13 @@ Guidelime.registerGuide([==[
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Druid][OC][G 44.15,45.22 Moonglade]Aller à l'endroit indiqué
 [A Druid][OC][L 44.15,45.22 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Teldrassil[TAR11800-]
-[A Mage][OC]Se téléporter à Darnassus
+[A Mage][A Teleport: Darnassus][A IT17031][OC]Se téléporter à Darnassus
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Teldrassil]
+[A Mage][A Teleport: Darnassus<1][L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Teldrassil]
+[A Mage][A Teleport: Darnassus][A IT17031<1][L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Teldrassil]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus. Ne pas rendre encore les quêtes du village de Rut'theran
-[A Mage][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus. Ne pas rendre encore les quêtes du village de Rut'theran
+[A Mage][A Teleport: Darnassus<1][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus. Ne pas rendre encore les quêtes du village de Rut'theran
+[A Mage][A Teleport: Darnassus][A IT17031<1][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus. Ne pas rendre encore les quêtes du village de Rut'theran
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O]Parler à *Héraut Traquelune* \\ *Héraut Traquelune* patrouille dans tout Darnassus \\ Accepter [QA1047 La nouvelle frontière]
 [A Hunter][O]Parler à *Héraut Traquelune* \\ *Héraut Traquelune* patrouille dans tout Darnassus \\ Lancer *Œil d'aigle* pour la trouver plus vite \\ Accepter [QA1047 La nouvelle frontière]
 [O][G 64.02,23 Darnassus]Parler à *Raedon Heurtebrune* \\ Faire les quêtes de tissu de Darnassus. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7792-][QT7792 Un don de laine] \\ Rendre [QA7798-][QT7798 Un don de soie] \\ Rendre [QA7799-][QT7799 Un don de tisse-mage] \\ Rendre [QA7800-][QT7800 Un don d'étoffe runique]

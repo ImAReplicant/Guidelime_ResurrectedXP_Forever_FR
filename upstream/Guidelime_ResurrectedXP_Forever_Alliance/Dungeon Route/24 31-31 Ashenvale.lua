@@ -88,8 +88,8 @@ Use the *Divining Scroll* to create the *Divined Scroll* \\ [QC1016,1 Elemental 
 [OC][L 39.7,42.1 Darnassus]Talk to *Garryeth*, *Lairn* or *Idriana* \\ Deposit the following items into your bank: \\ *Musquash Root*[TAR4209-][TAR4208-][TAR4155-]
 [A Druid][OC][L 34.77,7.37 Darnassus]Talk to *Denatharion* \\ [T]Train your class spells \\ (From level 30)[TAR4218-]
 [A Rogue][OC][L 36.99,21.9 Darnassus]Talk to *Syurna* \\ [T]Train your class spells \\ (From level 30)[TAR4163-]
-[A Warrior,Rogue]Hearth to [H Menethil Harbor] \\ Buy food if needed
-[A Paladin,Hunter,Priest,Shaman,Warlock,Druid]Hearth to [H Menethil Harbor] \\ Buy food/water if needed
+[A Warrior,Rogue][O]Hearth to [H Menethil Harbor] (only if your Hearthstone is ready and bound to Menethil Harbor) \\ Otherwise take the purple portal to Rut'theran Village, fly to Auberdine, and take the boat to Menethil Harbor \\ Buy food if needed
+[A Paladin,Hunter,Priest,Shaman,Warlock,Druid][O]Hearth to [H Menethil Harbor] (only if your Hearthstone is ready and bound to Menethil Harbor) \\ Otherwise take the purple portal to Rut'theran Village, fly to Auberdine, and take the boat to Menethil Harbor \\ Buy food/water if needed
 [A Shaman][OC][L 65.5,76 Wetlands]Travel up the ramp toward *Hervdana Saegrund* inside the cave
 [A Shaman][OC][L 65.77,76.54 Wetlands]Talk to *Hervdana Saegrund* \\ Turn in [QT94500 Call of Water] \\ Accept [QA94501 Call of Water]
 [A Shaman][OC][L 41.77,19.03 Loch Modan]Return to *Norric Lochthane* in Loch Modan via the Dun Algaz path

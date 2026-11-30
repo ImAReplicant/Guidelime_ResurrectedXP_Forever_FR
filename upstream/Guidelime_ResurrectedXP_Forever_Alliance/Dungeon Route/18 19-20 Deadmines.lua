@@ -5,9 +5,9 @@ Guidelime.registerGuide([==[
 [NX 20-21 Darkshore/Ashenvale]
 [G 60.39,75.27 Stormwind City]Talk to *Innkeeper Allison* \\ Set your Hearthstone to [S Stormwind City] \\ (Skip this if your Hearthstone is already set to Stormwind City: tick it off)[TAR6740-]
 [A Human,Gnome,Skyborne][OC][G 71.29,72.23 Stormwind City]Go to the marked location
-[A Human,Gnome,Skyborne][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to [F]Westfall[TAR352-]
+[A Human,Gnome,Skyborne][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to [F Westfall][TAR352-]
 [A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 71.29,72.23 Stormwind City]Go to the marked location
-[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to [F]Westfall[TAR352-]
+[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to [F Westfall][TAR352-]
 [A NightElf][OC]Exit Stormwind. Travel to Westfall
 [A Dwarf,Hunter][OC]Exit Stormwind. Travel to Westfall
 [G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Accept [QA65 The Defias Brotherhood]
@@ -36,17 +36,17 @@ Guidelime.registerGuide([==[
 [G 24.15,53.63 Redridge Mountains]Talk to *Hilary* \\ Turn in [QT3741 Hilary's Necklace]
 [A Rogue][O]Destroy the *Certificate of Thievery*. You don't need it [CI7907,0-]
 [OC][G 25.5,59.42 Redridge Mountains]Go to the marked location
-[OC][L 25.5,59.42 Redridge Mountains]Talk to *Ariena Stormfeather* \\ Fly to [F]Westfall[TAR931-]
+[OC][L 25.5,59.42 Redridge Mountains]Talk to *Ariena Stormfeather* \\ Fly to [F Westfall][TAR931-]
 [G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Turn in [QT132 The Defias Brotherhood] \\ Accept [QA135 The Defias Brotherhood]
 [OC][G 56.55,52.64 Westfall]Go to the marked location
-[OC][L 56.55,52.64 Westfall]Talk to *Thor* \\ Fly to [F]Stormwind[TAR523-]
+[OC][L 56.55,52.64 Westfall]Talk to *Thor* \\ Fly to [F Stormwind][TAR523-]
 [OC][G 77.63,66.22,20 Stormwind City][G 80.36,70.98,20 Stormwind City]Follow the lime waypoints in order
 [OC][G 80.55,70.96,10 Stormwind City]Enter the SI:7 Headquarters. Travel up stairs toward *Master Mathias Shaw*
 [G 78.31,70.74 Stormwind City]Talk to *Master Mathias Shaw* \\ Turn in [QT135 The Defias Brotherhood] \\ Accept [QA141 The Defias Brotherhood]
 [A Rogue][OC][L 78.31,70.74 Stormwind City]Talk to *Master Mathias Shaw* \\ Accept [QA2360 Mathias and the Defias] \\ (From level 20)
 [O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Westfall shortly: \\ If you don't want to or can't do this, skip this step \\ *Flask of Oil* \\ Collect [CI814,5][TAR15659-]
 [OC][G 71.29,72.23 Stormwind City]Go to the marked location
-[OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to [F]Westfall[TAR352-]
+[OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to [F Westfall][TAR352-]
 [G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Turn in [QT141 The Defias Brotherhood] \\ Accept [QA142 The Defias Brotherhood]
 [A Druid][G 52.86,53.71 Westfall]Talk to *Innkeeper Heather* \\ Set your Hearthstone to [S Westfall][TAR8931-]
 [OC][G 44.5,69.62,55 Westfall]Travel to Moonbrook
@@ -60,7 +60,7 @@ Guidelime.registerGuide([==[
 [OC][G 42.55,71.69 Westfall]Enter the Defias Hideout with your group
 [O]Kill the *Defias*. Loot them for their *Red Silk Bandanas* \\ You can also complete this inside the Deadmines \\ [QC214,1 Red Silk Bandanas]
 [G 42.19,82.82 Westfall]Kill *Foreman Thistlenettle*. Loot him for his *Badge* \\ This is completed OUTSIDE of the Dungeon \\ [QC167,1 Oh Brother. . .]
-[G 42.19,82.82 Westfall]Kill *Skeletal Miners*, *Undead Dynamiters* and *Undead Excavators*. Loot them for their *Cards* \\ NOTE: This quest does NOT give bonus XP similar to other dungeon quests, and takes significantly longer to complete. Consider skipping this quest if your group agrees \\ This is completed OUTSIDE of the Dungeon \\ [QC168,1 Collecting Memories]
+[O][L 42.19,82.82 Westfall]Kill *Skeletal Miners*, *Undead Dynamiters* and *Undead Excavators*. Loot them for their *Cards* \\ NOTE: This quest does NOT give bonus XP similar to other dungeon quests, and takes significantly longer to complete. Consider skipping this quest if your group agrees \\ This is completed OUTSIDE of the Dungeon \\ [QC168,1 Collecting Memories]
 [OC][G 40.79,79.3,25 Westfall][G 39.98,77.89,20 Westfall]Follow the lime waypoints in order
 [OC][G 38.15,77.47 Westfall]Enter The Deadmines Dungeon
 Kill *Sneed's Shredder*. Loot it for the *Gnoam Sprecklesprocket* \\ [QC2040,1 Underground Assault]
@@ -80,8 +80,7 @@ Kill *Edwin VanCleef*. Loot him for his *Head* and *An Unsent Letter* \\ Use *An
 [OC][G 56.33,47.52,100 Westfall]Travel to Sentinel Hill
 [G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Turn in [QT166 The Defias Brotherhood]
 [O][L 56.67,47.35 Westfall]Talk to *Scout Riell* atop the tower \\ Turn in [QT214 Red Silk Bandanas]
-[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][OC](If you are above level 19, skip ahead to: Hearth to Stormwind)
-[A Rogue,Druid][OC](If you are above level 19, skip ahead to: Talk to Ariena Stormfeather or Thor)
+[OC](If you are above level 19, skip ahead to: Talk to Ariena Stormfeather or Thor)
 [L 56.55,52.64 Westfall][TAR523-]Talk to *Thor* \\ Fly to Redridge Mountains [F Lakeshire]
 [A Human,Gnome][G 10.37,71.26 Redridge Mountains]Talk to *Guard Parker* \\ Accept [QA244 Encroaching Gnolls]
 [A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 10.37,71.26 Redridge Mountains]Talk to *Guard Parker* \\ Accept [QA244 Encroaching Gnolls]
@@ -97,16 +96,15 @@ Kill *Edwin VanCleef*. Loot him for his *Head* and *An Unsent Letter* \\ Use *An
 [G 28.41,48.97 Redridge Mountains]Talk to *Marshal Marris* \\ Turn in [QT20 Blackrock Menace] \\ Turn in [QT98387 Blackrock Blockade]
 [OC][L 24.89,44.45 Redridge Mountains]Talk to *Magistrate Solomon* \\ Turn in [QT95999 WANTED: Incinerator Gar'im]
 [XP20 Grind to 20]
-[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][OC]Hearth to [H Stormwind] \\ (Only if your Hearthstone is ready)
-[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][OC][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Talk to *Ariena Stormfeather* or *Thor* \\ Fly to [F]Stormwind[TAR931-][TAR523-]
-[A Rogue,Druid][OC][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Talk to *Ariena Stormfeather* or *Thor* \\ Fly to [F]Stormwind[TAR931-][TAR523-]
+[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][OR][OC][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Talk to *Ariena Stormfeather* or *Thor* \\ Fly to [F Stormwind] \\ Or, if the flight is unavailable and your Hearthstone is ready and bound to Stormwind, Hearth to [H Stormwind] instead. Tick this step if you are already in Stormwind.[TAR931-][TAR523-]
+[A Rogue,Druid][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Talk to *Ariena Stormfeather* or *Thor* \\ Fly to [F Stormwind] \\ Tick this step if you are already in Stormwind.[TAR931-][TAR523-]
 [A Rogue][OC][L 77.44,65.31 Stormwind City]Talk to *Osborne* \\ [T]Train your class spells \\ (Only if you are not on Mathias and the Defias) \\ (Skip this if you already know Stealth Rank 2) \\ (Level 20-21 only)[TAR918-]
 [A Rogue][G 78.31,70.74 Stormwind City]Talk to *Master Mathias Shaw* \\ Accept [QA2360 Mathias and the Defias]
 [A IT6452<1][A Rogue][OC][G 71.29,72.23 Stormwind City]Go to the marked location
-[A IT6452<1][A Rogue][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to [F]Westfall[TAR352-]
+[A IT6452<1][A Rogue][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to [F Westfall][TAR352-]
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][G 10.43,53.97 Duskwood]Kill *Pygmy Venom Web Spiders* and *Venom Web Spiders*. Loot them for a *Small Venom Sac* and their *Gooey Spider Legs* \\ You need a *Small Venom Sac* to make an *Anti-Venom* later to remove the *Touch of Zanzil* debuff later \\ Save the *Gooey Spider Legs* for later \\ If you have a Paladin, Druid or Shaman friend you can skip this step and ask them to remove it for you \\ Collect [CI1475,1] \\ Collect 6x *Gooey Spider Leg*
 [A IT6452>0][A Rogue][OC][G 71.29,72.23 Stormwind City]Go to the marked location
-[A IT6452>0][A Rogue][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to [F]Westfall[TAR352-]
+[A IT6452>0][A Rogue][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to [F Westfall][TAR352-]
 [A Rogue][OC]==PAY ATTENTION TO THE UPCOMING SECTION== \\ Press Escape, then go into -> Options -> Controls \\ Check "Enable Interact Key" and bind the "Interact with Target" option to a key \\ Additionally, it's recommended you enable Enemy Nameplates (Default Key: V) as it allows you to see enemies behind some of the corners inside the tower
 [A Rogue][G 68.5,70.08 Westfall]Talk to *Agent Kearnen* \\ You MUST complete this quest to unlock *Poisons*. \\ Turn in [QT2360 Mathias and the Defias] \\ Accept [QA2359 Klaven's Tower]
 [A Rogue][G 71.49,73.49,30 Westfall]*Pick Pocket* the *Malformed Defias Drone*. Loot it for the *Defias Tower Key* \\ You must be in *Stealth* to use *Pick Pocket* \\ The *Malformed Defias Drone* spawns at the entrance to the tower, then patrols around the outside of it \\ Be careful as he deals a LOT of damage. If your *Stealth* breaks, quickly use *Sprint* and run away \\ [QC2359,2 Klaven's Tower] \\ Click HERE for a video guide: https://www.youtube.com/watch?v=5sIew15IcG0
@@ -115,8 +113,7 @@ Kill *Edwin VanCleef*. Loot him for his *Head* and *An Unsent Letter* \\ Use *An
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][OC]Craft an *Anti-Venom* [CI6452,1] \\ (Only while you have Touch of Zanzil) \\ (Only if you know Anti-Venom)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452][OC]Use the *Anti-Venom* in your bags to remove the *Touch of Zanzil* debuff \\ (Only while you have Touch of Zanzil)[UI6452-]
 [A Dwarf,Rogue][OC]Cast *Stoneform* to remove the *Touch of Zanzil* debuff \\ (Only while you have Touch of Zanzil)
-[A Rogue][OC]Hearth to [H Stormwind] \\ (Only if your Hearthstone is ready)
-[A Rogue][OC][L 56.55,52.64 Westfall]Talk to *Thor* \\ Fly to [F]Stormwind[TAR523-]
+[A Rogue][OC][L 56.55,52.64 Westfall]Talk to *Thor* \\ Fly to [F Stormwind][TAR523-]
 [A Human,NightElf,Gnome,Skyborne,Rogue][OC][G 52.9,50.65,20 Stormwind City][G 51.82,48.68,20 Stormwind City][G 51.93,46.14,20 Stormwind City]Follow the lime waypoints in order
 [A Human,NightElf,Gnome,Skyborne,Rogue][OC][G 53,44.67,15 Stormwind City]Travel toward *Shaina Fuller* \\ (Only while you have Touch of Zanzil)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][G 53,44.67 Stormwind City]Talk to *Shaina Fuller* \\ If you have a Paladin, Druid or Shaman friend, ask them to remove the *Touch of Zanzil* for you instead \\ Level your *First Aid* to 80 [SK First Aid 80] \\ (Only while you have Touch of Zanzil)

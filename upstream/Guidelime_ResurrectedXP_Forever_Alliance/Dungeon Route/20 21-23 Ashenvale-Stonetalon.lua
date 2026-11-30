@@ -86,10 +86,11 @@ Guidelime.registerGuide([==[
 [OC][L 34.41,47.98 Ashenvale]Talk to *Daelyshia* \\ Fly to Darkshore \\ (Only if you are in Ashenvale)[TAR4267-]
 [G 36.62,45.59 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4730 Beached Sea Creature] \\ Turn in [QT4731 Beached Sea Turtle] \\ Turn in [QT4732 Beached Sea Turtle] \\ Turn in [QT4733 Beached Sea Creature] \\ Turn in [QT4728 Beached Sea Creature]
 [OC][L 36.09,44.92 Darkshore]Talk to *Gubber Blump* \\ Turn in [QT1138 Fruit of the Sea]
-[OC][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4740 WANTED: Murkdeep!]
+[OC][L 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4740 WANTED: Murkdeep!]
 [OC][L 37.44,41.83 Darkshore]Talk to *Archaeologist Hollee* \\ Turn in [QT731 The Absent Minded Prospector] \\ Accept [QA741 The Absent Minded Prospector]
 [O][G 37.44,41.83 Darkshore]Talk to *Archaeologist Hollee* \\ Accept [QA741 The Absent Minded Prospector]
-[OC][G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT98042 It's All Fun and Games Until...]
+[A Hunter][O][L 37.44,41.83 Darkshore]At level 18 or higher, talk to *Archaeologist Hollee* \\ Accept [QA98461 Unrequited Love]
+[OC][L 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT98042 It's All Fun and Games Until...]
 [A NightElf][OC][L 36.34,45.57 Darkshore]Talk to *Caylais Moonfeather* \\ Fly to Teldrassil[TAR3841-]
 [A Human,Dwarf,Gnome,Skyborne][OC][G 32.75,42.21,60 Darkshore]Travel to the Auberdine Docks. Wait for the Rut'theran Village boat
 [A Human,Dwarf,Gnome,Skyborne][OC][G 33.17,40.21 Darkshore]Take the boat to Rut'theran Village
@@ -103,10 +104,10 @@ Guidelime.registerGuide([==[
 [A Druid,NightElf,Skyborne][G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ Turn in [QT5061 Aquatic Form]
 [A Rogue][G 31.84,16.69,30 Darnassus][G 37,21.92 Darnassus]Enter the Cenarion Enclave \\ Talk to *Syurna* \\ [T]Train your class spells[TAR4163-]
 [A Hunter][G 40.38,8.55 Darnassus]Talk to *Jocaste* \\ [T]Train your class spells[TAR4146-]
-[OC][G 29.47,41.4 Darnassus]Travel through the purple portal to Rut'theran Village
+[G 29.47,41.4,20 Darnassus]Travel through the purple portal to Rut'theran Village \\ Tick this step if you are already in Rut'theran Village or Darkshore.
 [A Warrior,Hunter,Rogue,Priest,Druid][OC][G 58.39,94.01 Teldrassil]Go to the marked location
-[A Warrior,Hunter,Rogue,Priest,Druid][OC][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Fly to [F]Darkshore[TAR3838-]
-[A Paladin,Shaman,Mage,Warlock][OC][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Fly to [F]Darkshore[TAR3838-]
+[A Warrior,Hunter,Rogue,Priest,Druid][OC][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Fly to [F Darkshore][TAR3838-]
+[A Paladin,Shaman,Mage,Warlock][OC][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Fly to [F Darkshore][TAR3838-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][G 32.44,43.71 Darkshore]Take the boat to Menethil Harbor
 [A Warlock][OC][G 30.73,40.99 Darkshore]Take the boat to Stormwind City
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Go via this waypoint

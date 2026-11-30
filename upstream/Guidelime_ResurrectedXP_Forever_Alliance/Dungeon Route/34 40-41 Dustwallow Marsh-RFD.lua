@@ -4,7 +4,8 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 41-42 Badlands]
 [OC][G 7.27,62.53,25 Wetlands]Travel to the Menethil Harbor Dock
-[OC][G 5.08,63.41 Wetlands]Level your *First Aid* while waiting \\ Take the boat to Theramore
+[OC][G 5.08,63.41 Wetlands]Go to the Menethil Harbor dock
+[OC][L 5.08,63.41 Wetlands]Level your *First Aid* while waiting \\ Take the boat to Theramore
 [OC]You will now run Razorfen Downs. Start looking for a group for it while you travel to the dungeon shortly
 [G 66.59,45.22 Dustwallow Marsh]Talk to *Innkeeper Janene* \\ Set your Hearthstone to [S Theramore][TAR6272-]
 [A Warlock][OC][G 67.48,51.3 Dustwallow Marsh]Go to the marked location
@@ -66,6 +67,7 @@ Loot *The Coldbringer's Eye* next to the bonfire \\ [QC96773,1 The Coldbringer's
 [OC]If you skipped the Hungry! turn-in and still hold the quest, abandon it.
 [OC][L 36.09,54.3 Dustwallow Marsh]If *Balos Jacken* is hostile, fight him until 10% health so he submits. Then talk to him. \\ Turn in [QT1286 The Deserters]
 [O][G 36.09,54.3 Dustwallow Marsh]Talk to *Balos Jacken* \\ Accept [QA1287 The Deserters]
+[G 46.02,57.1 Dustwallow Marsh]Talk to *Tabetha* \\ Accept [QA2846 Tiara of the Deep]
 [G 46.6,50.9,70 Dustwallow Marsh]Kill *Corrosive Swamp Oozes*. Loot them for *Jameson's Training Sword* \\ [QC98233,1 Sword in the Slime]
 [O][L 54.07,56.49 Dustwallow Marsh]If you have *Razzeric's Tweaking*, loot the *Seaforium Booster* from the *Gizmorium Shipping Crate* before returning to Theramore. \\ [QC1187,1 Razzeric's Tweaking]
 [A IT5862][O][L 80.33,76.1 Thousand Needles]Optional Shimmering Flats return: bring the *Seaforium Booster* to *Razzeric*. \\ Turn in [QT1187 Razzeric's Tweaking] \\ If you want to continue, take *Safety First* from him. You can deliver the booster to *Shreev* in Gadgetzan during *46-47 Tanaris/Zul'Farrak*.

@@ -31,7 +31,7 @@ Guidelime.registerGuide([==[
 [G 46.45,6.89,40 Stranglethorn Vale]Tuer *Commandos de Kurzen* et *Réducteurs de tête de Kurzen*. Les fouiller pour leur *Etoffe de soie* \\ Se méfier de *Commandos de Kurzen* à *Camouflage* \\ Garder 15 *Etoffe de soie* pour une quête plus tard aux Gorges des Sillons de feu. Inutile de réunir les 15 maintenant \\ Récupérer 15x *Etoffe de soie* \\ [QC574,1 Forces spéciales] \\ [QC574,2 Forces spéciales]
 [G 44.26,7.91 Stranglethorn Vale]Parler à *Wendel Mathers* dans la tour \\ Rendre [QT97047 Un cuistot en cage] \\ Accepter [QA97048 Retour à bon port]
 [A Warrior][G 44.5,9.6 Stranglethorn Vale]Tuer *Hommes-médecine Kurzen*. Les fouiller pour leur *Vietérule* \\ C'est pour votre quête *Hache tourbillon*. Vous pouvez aussi les acheter à l'hôtel des ventes. Si c'est ce que vous faites, ignorer cette étape \\ Si vous prévoyez de faire le monastère écarlate pour *Bonebiter*, vous pouvez ignorer cette étape \\ [QC1712,1 Cyclonien]
-[OC][L 48.64,22.95 Stranglethorn Vale][L 48.79,19.96 Stranglethorn Vale][L 48.86,23.48 Stranglethorn Vale][L 47.6,24 Stranglethorn Vale][L 48,27.6 Stranglethorn Vale][L 45.5,30.3 Stranglethorn Vale][L 45,26.2 Stranglethorn Vale][L 36.09,37.29 Stranglethorn Vale]Tuer *Panthères Ombregueules* \\ *Panthères Ombregueules* sont à *Camouflage* \\ Vous pouvez en trouver plus au sud-ouest si besoin. L'emplacement est marqué sur votre carte \\ Ils partagent aussi leurs apparitions avec *Tigresses de Strangleronce*. Si vous voyez une zone vide sans *Tigresses de Strangleronce*, il y a probablement une panthère \\ [QC192,1 Maîtrise de la chasse à la panthère]
+[O][L 47.64,22.47 Stranglethorn Vale][L 48.08,23.54 Stranglethorn Vale][L 48.82,23.91 Stranglethorn Vale][L 49.58,25.41 Stranglethorn Vale][L 50.29,24.76 Stranglethorn Vale][L 50.25,23.37 Stranglethorn Vale][L 50.26,21.44 Stranglethorn Vale][L 49.29,19.84 Stranglethorn Vale][L 48.33,19.99 Stranglethorn Vale][L 47.75,21.21 Stranglethorn Vale]Tuer *Panthères Ombregueules* \\ *Panthères Ombregueules* sont à *Camouflage* \\ Vous pouvez en trouver plus au sud-ouest si besoin. L'emplacement est marqué sur votre carte \\ Ils partagent aussi leurs apparitions avec *Tigresses de Strangleronce*. Si vous voyez une zone vide sans *Tigresses de Strangleronce*, il y a probablement une panthère \\ [QC192,1 Maîtrise de la chasse à la panthère]
 [A Warrior,Paladin,Rogue][OC]Tuer *Raptors flagellants* \\ *Raptors flagellants* lancent *Fouet*, une étourdissement de 2 secondes \\ Ils peuvent aussi lancer *Désarmement* sur vous pendant 5 secondes \\ [QC195,1 Contrôler la population des raptors]
 [A Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Raptors flagellants* \\ *Raptors flagellants* lancent *Fouet*, une étourdissement de 2 secondes \\ [QC195,1 Contrôler la population des raptors]
 [G 39.1,27.2,70 Stranglethorn Vale]Tuer *Crocilisque Gueule d'acier*. Les fouiller pour leur *Peau* \\ [QC577,1 Un peu d'assemblage est nécessaire]
@@ -42,6 +42,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Trolls Scalp-rouge*. Les fouiller pour leurs *Oreilles* \\ Garder 15 *Etoffe de soie* pour une quête plus tard aux Gorges des Sillons de feu. Inutile de réunir les 15 maintenant \\ [QC189,1 Oreilles de Bloodscalp] \\ Récupérer 15x *Etoffe de soie*
 [OC][G 29.47,19.12,70 Stranglethorn Vale]Se rendre aux ruines de Bal'lal
 [G 29.47,19.12 Stranglethorn Vale]Ouvrir *La Lune la Vallée*. Le fouiller pour *La première légende des trolls* \\ [QC207,1 Le mystère de Kurzen]
+[O][L 31.48,12.89 Stranglethorn Vale]If you came from *35-36 Desolace* without *Anything of Value*, click the *Thoroughly Scavenged Supplies* on the ground \\ Accepter [QA97328 Tout ce qui vaut cher]
 [OC][G 24.66,8.94,70 Stranglethorn Vale]Fouiller *Cargaison volée* au sol \\ [QC97328,1 Tout ce qui vaut cher]
 [OC]Se rendre aux ruines de Zul'Kunda
 [G 23.46,12.8 Stranglethorn Vale]Parler à *Zimmix Krachétincelle* \\ Accepter [QA97329 Où est la clé ?]
@@ -49,7 +50,7 @@ Guidelime.registerGuide([==[
 [G 22.94,12.01 Stranglethorn Vale]Ouvrir *Chute des Gurubashi*. Le fouiller pour *La troisième légende des trolls* \\ [QC207,3 Le mystère de Kurzen]
 [G 24.72,8.9 Stranglethorn Vale]Ouvrir *La tombe de l'empereur*. Le fouiller pour *La quatrième légende des trolls* \\ [QC207,4 Le mystère de Kurzen]
 [G 24.66,8.94,70 Stranglethorn Vale]Tuer les *Trolls* dans les ruines de Zul'Kunda. Les fouiller pour *Clé primitive* \\ [QC97329,1 Où est la clé ?]
-[G 23.46,12.8 Stranglethorn Vale]Parler à *Zimmix Krachétincelle* \\ Rendre [QT97329 Où est la clé ?] \\ Accepter [QA97331 La grande évasion de Zimmix]
+[G 23.46,12.8 Stranglethorn Vale]Parler à *Zimmix Krachétincelle* \\ You might have to wait for him to spawn if somebody has started his escort quest \\ This starts an escort quest \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement) \\ Rendre [QT97329 Où est la clé ?] \\ Accepter [QA97331 La grande évasion de Zimmix]
 Escorter *Zimmix Krachétincelle* hors des ruines de Zul'Kunda \\ [QC97331,1 La grande évasion de Zimmix]
 [A Warrior][L 25.61,9.22 Stranglethorn Vale]Terminer ceci avant de continuer \\ Fouiller *Cargaison volée* au sol \\ [QC97328,1 Tout ce qui vaut cher]
 [A Warrior][G 24,12.34 Stranglethorn Vale][L 25.52,9.36 Stranglethorn Vale]Tuer *Trolls Scalp-rouge*. Les fouiller pour leurs *Oreilles* et *Tusks* \\ Garder 15 *Etoffe de soie* pour une quête plus tard aux Gorges des Sillons de feu. Inutile de réunir les 15 maintenant \\ [QC189,1 Oreilles de Bloodscalp] \\ [QC1712,2 Cyclonien] \\ Récupérer 15x *Etoffe de soie*
@@ -104,11 +105,10 @@ Escorter *Zimmix Krachétincelle* hors des ruines de Zul'Kunda \\ [QC97331,1 La 
 [OC][G 27.68,76.65 Stranglethorn Vale]Parler à *Capitaine Aransas* \\ Rendre [QT97048 Retour à bon port]
 [A IT213127][G 28.27,76.36 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Notes mystiques partielles* pour lancer la quête \\ Accepter [QA95384 Notes mystiques partielles] \\ Rendre [QT95384 Notes mystiques partielles][UI213127-]
 [OC][G 26.35,73.56 Stranglethorn Vale]Parler à *Maître des quais Lozouïe* \\ Rendre [QT97328 Tout ce qui vaut cher]
-[G 26.35,73.56 Stranglethorn Vale]Parler à *Maître des quais Lozouïe* \\ Rendre [QT97331 La grande évasion de Zimmix] \\ Accepter [QA97332 Une confiance deux fois mal placée]
+[G 26.35,73.56 Stranglethorn Vale]Talk to *Wharfmaster Lozgil* (both *Anything of Value* and *Zimmix's Great Escape* are required to unlock *Twice Misplaced Trust*) \\ Rendre [QT97331 La grande évasion de Zimmix] \\ Accepter [QA97332 Une confiance deux fois mal placée]
 [G 28.14,78.11 Stranglethorn Vale]Parler à *Glyx Bonbouilleur* \\ [V]Acheter *Potions de soins supérieures* chez lui s'il en a[TAR2848-]
-[XP38 Farmer jusqu'au niveau 38. Si vous en êtes loin, ignorer cette étape]
+[OC][XP38 Grind to 38. If you are far from 38, skip this step and fly to Stormwind instead]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Stormwind]
-[A Warrior][G 64.83,72.16 Stormwind City]Parler à *Thurman Mullby* \\ Acheter *Dague de lancer corrompue* \\ Récupérer [CI15327,1][TAR1285-]
 [A Mage][OC]Se téléporter à Hurlevent
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe[TAR5498-][TAR5497-]
 ]==], "RestedXP Forever Donjons (A) FR")

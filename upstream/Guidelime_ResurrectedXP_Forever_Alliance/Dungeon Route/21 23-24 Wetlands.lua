@@ -31,6 +31,7 @@ Guidelime.registerGuide([==[
 [A Hunter][O][L 11,58.6 Wetlands]Talk to *Edwina Monzor*. Restock your quiver with *Sharp Arrows* below level 25. If you are nearly 25, you can buy *Razor Arrows* for later. From level 25, fill your quiver with *Razor Arrows* and right-click them to equip them. Tick this step if your quiver is stocked or you are leaving Menethil.[TAR1462-]
 [A IT4371<1][C][G 10.4,56,25 Wetlands][G 10.1,56.9,25 Wetlands][G 10.6,57.2,25 Wetlands][G 10.76,56.74 Wetlands]Buy a *Bronze Tube* from *Neal Allen* for *Look To The Stars*. \\ Tick this step if the vendor is sold out. \\ Collect [CI4371,1][TAR1448-]
 [A IT4371][O][OR][V]Finish trading with *Neal Allen* once you have the tube for *Viktori Prism'Antras*.[QC174-][CI4371,1][TAR1448-]
+[A Hunter][O][L 11.46,52.16 Wetlands]Talk to *Tarrel Rockweaver* \\ Turn in [QT98461 Unrequited Love]
 [A Hunter][G 11.46,52.16 Wetlands]Talk to *Tarrel Rockweaver* \\ Accept [QA305 In Search of The Excavation Team]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Kill *Young Wetlands Crocolisks*. Loot them for their *Young Crocolisk Skin* \\ [QC484,1 Young Crocolisk Skins]
 [A Hunter][OC]Kill *Young Wetlands Crocolisks*. Loot them for their *Young Crocolisk Skin* \\ [QC484,1 Young Crocolisk Skins]

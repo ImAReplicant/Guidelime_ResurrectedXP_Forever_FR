@@ -1,5 +1,5 @@
 Guidelime.registerGuide([==[
-[N 57-60 19 Upper Blackrock Spire][GL OFF]
+[N 57-60 21 Upper Blackrock Spire][GL OFF]
 [D RestedXP Forever dungeon quest guides: pick up and complete all quests for one dungeon. Converted from the RestedXP guide for Guidelime. Start at level 57 or higher for all required pickups.]
 [GA Alliance]
 [OC]This is a 10-man dungeon. You or somebody in your party must have the *Seal of Ascension* to be able to enter Upper Blackrock Spire
@@ -14,6 +14,7 @@ Guidelime.registerGuide([==[
 [OC]Travel to Burning Steppes
 [G 84.8,69 Burning Steppes]Talk to *Mayara Brightwing* \\ Accept [QA4764 Doomrigger's Clasp]
 [G 84.74,69.02 Burning Steppes]Talk to *Marshal Maxwell* \\ If you cannot accept this quest, complete *General Drakkisath's Command* from LBRS first \\ Accept [QA5102 General Drakkisath's Demise]
+[O]Before *Tinkee Steamboil* offers *Egg Freezing* and *Egg Collection*, complete her prerequisite chain starting at Flame Crest in Burning Steppes: *Broodling Essence* -> *Felnok Steelspring* (Winterspring) -> *Chillwind Horns* -> *Return to Tinkee*. Tick this step off if you already completed *Return to Tinkee* or are skipping the egg quests.
 [G 65.2,23.8 Burning Steppes]Talk to *Tinkee* \\ Accept [QA4734 Egg Freezing]
 [O][L 65.2,23.8 Burning Steppes]Talk to *Tinkee* \\ Accept [QA4735 Egg Collection] \\ (Only if you already turned in *Egg Freezing* on an earlier run)
 [OC]Travel to Blackrock Mountain

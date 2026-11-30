@@ -19,10 +19,9 @@ Guidelime.registerGuide([==[
 [A IT11242<1][O][OR][QC3909,1-][G 45.12,25.57 Feralas]If you still need Evoroot for *The Videre Elixir*, talk to *Gregan Brewspewer*. \\ Buy *Bait*. Tick this optional step if you are skipping the elixir. Collect [CI11141,1][TAR7775-]
 [G 42.39,22 Feralas]Talk to *Rockbiter* \\ Accept [QA2844 The Giant Guardian]
 [O][OR][QC3909,1-][G 44.63,10.57 Feralas][G 44.6,10.18 Feralas][L 44.52,10.22 Feralas]Place the *Bait* on the ground next to *Miblon Snarltooth* to distract him[TAR9467-] \\ Loot the *Evoroot* inside the Ruins. Tick this optional step if you are skipping the elixir. Collect [CI11242,1][UI11141-]
-[OC][L 40.54,12.66 Feralas][L 38.51,15.79 Feralas][L 37.75,12.18 Feralas][L 39.93,9.44 Feralas]Loot the *Four Flames* for the *Essences* \\ Collect [CI9257,1] \\ Collect [CI9258,1] \\ Collect [CI9255,1] \\ Collect 1x *Imbel Essence*
+[A IT9263][O][L 40.54,12.66 Feralas][L 38.51,15.79 Feralas][L 37.75,12.18 Feralas][L 39.93,9.44 Feralas]Loot the *Four Flames* for all four *Essences* before starting *Wandering Shay* \\ Collect [CI9257,1] \\ Collect [CI9258,1] \\ Collect [CI9255,1] \\ Collect [CI9256,1]
 [G 38.22,10.3 Feralas]Talk to *Shay Leafrunner* \\ This will start an escort quest \\ Turn in [QT2844 The Giant Guardian] \\ Accept [QA2845 Wandering Shay] \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
 [G 38.25,10.29 Feralas]Open *Shay's Chest*. Loot it for *Shay's Bell* \\ [QC2845,1 Wandering Shay]
-[A IT9263][O][L 40.54,12.66 Feralas][L 38.51,15.79 Feralas][L 37.75,12.18 Feralas][L 39.93,9.44 Feralas]Loot the *Four Flames* for the *Essences* \\ Collect [CI9257,1] \\ Collect [CI9258,1] \\ Collect [CI9255,1] \\ Collect [CI9256,1]
 [OC]Escort *Shay Leafrunner* to safety \\ Use *Shay's Bell* whenever *Shay* wanders away from you \\ If you run too far away from her the quest will fail \\ [QC2845,2 Wandering Shay][UI9189-]
 [G 38.88,13.13 Feralas]Use *Troyas' Stave* at the *Equinex Monolith* \\ [QC2879,1 The Stave of Equinex][UI9263-]
 [G 38.82,13.17 Feralas]Click the *Equinex Monolith* \\ Turn in [QT2879 The Stave of Equinex] \\ Accept [QA2942 The Morrow Stone]

@@ -45,7 +45,7 @@ Guidelime.registerGuide([==[
 [A IT11818][G 65.59,62.17 Searing Gorge]Click on the *Wooden Outhouse* \\ Accept [QA4451 The Key to Freedom] \\ Turn in [QT4451 The Key to Freedom][UI11818-]
 [G 65.59,62.17 Searing Gorge]Click on the *Wooden Outhouse* \\ Accept [QA4449 Caught!]
 [O][G 63.1,60.9 Searing Gorge]Kill *Dark Iron Geologists*. Loot them for their *Silk Cloth* if you still need more \\ You most likely will have to come back for more *Dark Iron Geologists* later \\ [QC4449,1 Caught!] \\ Collect [CI4306,15]
-[G 72.64,79.74 Searing Gorge]Kill *Margol the Rager*. Loot it for *Margol's Horn* \\ Do not Accept the quest for this yet \\ Collect [CI10000,1]
+[OR][G 72.64,79.74 Searing Gorge]Kill *Margol the Rager*. Loot it for *Margol's Horn* \\ Do not Accept the quest for this yet \\ Collect [CI10000,1][QA3181-]
 [G 63.1,60.9 Searing Gorge]Finish this before you go on \\ Kill *Dark Iron Geologists* \\ [QC4449,1 Caught!]
 [G 65.59,62.17 Searing Gorge]Click on the *Wooden Outhouse* \\ Turn in [QT4449 Caught!]
 [G 63.88,60.98 Searing Gorge]Talk to *Dorius Stonetender* \\ This will start an escort. Clear the surrounding area of the pit before accepting this quest \\ Accept [QA3367 Suntara Stones]
@@ -68,7 +68,8 @@ Guidelime.registerGuide([==[
 [L 39.15,50.18 Searing Gorge][L 43.33,51.12 Searing Gorge][L 35.73,60.4 Searing Gorge][L 33.71,53.75 Searing Gorge][L 44.03,60.9 Searing Gorge][L 50.06,54.73 Searing Gorge]Kill *Dark Iron Steamsmiths*. Loot them for the *Smithing Tuyere* \\ Kill *Dark Iron Lookouts*. Loot them for the *Lookout's Spyglass* \\ [QC7728,1 STOLEN: Smithing Tuyere and Lookout's Spyglass] \\ [QC7728,2 STOLEN: Smithing Tuyere and Lookout's Spyglass]
 [OC][G 38.97,27.51 Searing Gorge]Talk to *Taskmaster Scrange* \\ Turn in [QT7728 STOLEN: Smithing Tuyere and Lookout's Spyglass]
 [OC]Use *Margol's Horn* to start the quest \\ Collect 1x *Margol's Horn* \\ Accept [QA3181 The Horn of the Beast][UI10000-]
-[OC][L 37.93,30.86 Searing Gorge]Talk to *Lanie Reed* \\ Fly to [F]Loch Modan \\ (Only if you are on The Horn of the Beast)[TAR2941-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 37.93,30.86 Searing Gorge]Talk to *Lanie Reed* \\ Fly to Loch Modan \\ (Only if you are on The Horn of the Beast)[TAR2941-]
+[A Warlock][OC][L 37.93,30.86 Searing Gorge]Talk to *Lanie Reed* \\ Fly to [F]Loch Modan \\ (Only if you are on The Horn of the Beast)[TAR2941-]
 [A Warrior,Hunter,Priest,Shaman,Mage][OC]Abandon WANTED: Overseer Maltorius \\ Abandon What the Flux? \\ Abandon The Flame's Casing \\ (If Guidelime brings back an earlier line that accepts *What the Flux?* or *The Flame's Casing* once you abandon it: tick that line off)
 [A Paladin,Rogue,Druid][OC]Abandon WANTED: Overseer Maltorius \\ Abandon What the Flux? \\ Abandon The Flame's Casing \\ (If Guidelime brings back the earlier line that accepts *The Flame's Casing* once you abandon it: tick that line off)
 [A Warlock][OC]If *WANTED: Overseer Maltorius* is complete, turn it in to *Lookout Captain Lolo Longstriker* at Thorium Point before leaving Searing Gorge \\ You may abandon any of these quests that you left unfinished: *WANTED: Overseer Maltorius*, *What the Flux?*, and *The Flame's Casing* \\ (If Guidelime brings back an earlier accept after an abandonment, tick it off)

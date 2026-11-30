@@ -81,7 +81,8 @@ Guidelime.registerGuide([==[
 [A Shaman,Warlock][OC][G 63.83,80.96 Stormwind City]Go to the marked location
 [A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Withdraw the following items from your bank: \\ *Farren's Report* \\ *Cleverly Encrypted Letter* \\ *Alterac Granite*[TAR2456-]
 [OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Deposit the following items into your bank: \\ Deposit any *Green Hills of Stranglethorn - Pages* you found[TAR2456-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy a *Draught of Water Breathing* from the Auction House \\ Collect [CI5996,1][TAR15659-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Mage][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy a *Draught of Water Breathing* from the Auction House for *Pearl Diving* (skip/tick this step if skipping *Pearl Diving*, if none are on the AH, or if grouping with a Shaman/Warlock) \\ Collect [CI5996,1][TAR15659-]
+[A Druid][OC][L 61.16,70.68 Stormwind City]Aquatic Form covers *Pearl Diving*, so a *Draught of Water Breathing* from *Auctioneer Jaxon* is optional
 [A Shaman][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy some *Shiny Fish Scales* from the Auction House. Buy a stack of 20 if they are cheap \\ Collect [CI17057,10][TAR15659-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 48.71,87.62 Stormwind City]Talk to *High Sorcerer Andromath* in the Mage Tower \\ Turn in [QT92489 Power Overwhelming]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 31.24,62.82 Stormwind City]Talk to *Shylamiir* \\ Turn in [QT92456 A Green Sample]
@@ -98,7 +99,8 @@ Guidelime.registerGuide([==[
 [A Hunter][G 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* \\ [T]Train your pet spells[TAR2879-]
 [OC][L 62.63,34.11 Stormwind City]Talk to *Shoni the Shilent* \\ Turn in [QT2928 Gyrodrillmatic Excavationators]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Go via this waypoint
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Enter the Deeprun Tram. Take the Tram to Ironforge \\ Level your *First Aid* if needed while waiting for the Tram
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Go to the Deeprun Tram entrance in Stormwind
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 69.2,30.7 Stormwind City]Enter the Deeprun Tram. Take the Tram to Ironforge \\ Level your *First Aid* if needed while waiting for the Tram
 [A Mage][OC]Teleport to Ironforge
 [G 74.64,11.74 Ironforge]Talk to *Prospector Stormpike* \\ Turn in [QT514 Letter to Stormpike]
 [A Warlock][G 74.18,9.37 Ironforge]Talk to *Krom Stoutarm* \\ Turn in [QT1758 Tome of the Cabal]
@@ -121,7 +123,7 @@ Guidelime.registerGuide([==[
 [G 27,77.12 Stranglethorn Vale][G 26.94,77.21 Stranglethorn Vale]Talk to *Kebok* and *Krazek* up stairs on the top floor \\ Turn in [QT213 Hostile Takeover] \\ Accept [QA189 Bloodscalp Ears] \\ Turn in [QT201 Investigate the Camp] \\ Turn in [QT210 Krazek's Cookery]
 [A IT4278>3][G 26.94,77.21 Stranglethorn Vale]Talk to *Krazek* \\ Accept [QA627 Favor for Krazek] \\ Turn in [QT627 Favor for Krazek] \\ Accept [QA622 Return to Corporal Kaleb]
 [O][G 26.94,77.21 Stranglethorn Vale]Talk to *Krazek* \\ Accept [QA622 Return to Corporal Kaleb]
-[G 27.23,76.87 Stranglethorn Vale]Talk to *Baron Revilgaz* \\ Turn in [QT1182 Goblin Sponsorship] \\ Turn in [QT578 The Stone of the Tides] \\ Accept [QA601 Water Elementals]
+[G 27.23,76.87 Stranglethorn Vale]Talk to *Baron Revilgaz* \\ Turn in [QT1182 Goblin Sponsorship] \\ Accept [QA1183 Goblin Sponsorship] \\ Turn in [QT578 The Stone of the Tides] \\ Accept [QA601 Water Elementals]
 [A IT213127][G 28.27,76.36 Stranglethorn Vale]Talk to *Dudd Fizzlescroll* \\ Use the *Partial Mystical Notes* to start the quest \\ Accept [QA95384 Partial Mystical Notes] \\ Turn in [QT95384 Partial Mystical Notes][UI213127-]
 [G 28.29,77.59 Stranglethorn Vale]Talk to *Drizzlik* \\ Turn in [QT575 Supply and Demand] \\ Accept [QA577 Some Assembly Required]
 [G 28.14,78.11 Stranglethorn Vale]Talk to *Glyx* \\ [V]Buy *Greater Healing Potions* from him if they're up[TAR2848-]

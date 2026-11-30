@@ -127,9 +127,9 @@ Kill *Ornery Galestriders*. Loot them for *Lowlands Galestrider Tenderloins*. \\
 [A Hunter][OC]Dismiss your *Windsong Crawler* by right clicking its unit frame and clicking dismiss, otherwise you'll be unable to tame an *Ornery Galestrider* \\ Be careful; it will attack you when dismissed.
 [A Hunter][G 60.91,69.41,35 Zephras Isle]Use your *Taming Rod* on an *Ornery Galestrider* at max range. \\ [QC94979,1 Taming the Beast][UI267298-]
 [A Hunter][G 59.57,72.64 Zephras Isle]Talk to *Quel'ana Quickgale*. \\ Turn in [QT94979 Taming the Beast] \\ Accept [QA94013 Taming the Beast]
-[A Hunter][OC]Dismiss your *Ornery Galestrider* by right clicking its unit frame and clicking dismiss, otherwise you'll be unable to tame an *Vuldren* \\ Be careful; it will attack you when dismissed.
+[A Hunter][OC]Dismiss your *Ornery Galestrider* by right clicking its unit frame and clicking dismiss, otherwise you'll be unable to tame a *Vuldren Alpha* \\ Be careful; it will attack you when dismissed.
 [A Hunter][OC][L 57.11,74.49 Zephras Isle]Enter Gustberry Lowlands
-[A Hunter][G 54.23,75,40 Zephras Isle]Use your *Taming Rod* on a *Vuldren* at max range. \\ [QC94013,1 Taming the Beast][UI264163-]
+[A Hunter][G 54.23,75,40 Zephras Isle]Use your *Taming Rod* on a *Vuldren Alpha* at max range. \\ [QC94013,1 Taming the Beast][UI264163-]
 [A Hunter][OC]Kill *Skyhoppers*. \\ If you find a Tornado, touch it to gain its speed buff. \\ While the Tornado speed buff is active, avoid killing them. \\ [QC93949,1 Bugged]
 [A Hunter][G 59.57,72.64 Zephras Isle]Talk to *Quel'ana Quickgale*. \\ Turn in [QT94013 Taming the Beast] \\ Accept [QA94050 Training the Beast]
 [A Hunter][G 59.6,72.53 Zephras Isle]Talk to *Quel'dora Quickgale*. \\ Turn in [QT94050 Training the Beast]
@@ -264,7 +264,7 @@ Kill *Shadowgale Shrieklings*. Loot them for *Shriekling Talons* and *Pristine S
 [OC]Hearth to [H Valanaar] \\ (Only if your Hearthstone is ready)
 [G 62.18,72.62,160 Zephras Isle]Reach Valanaar. If you enter town away from the inn or are bypassing this visit, tick this step.
 [A Warrior,Hunter,Rogue][OC][L 62.18,72.62 Zephras Isle]Talk to *Donaal Downbreeze*. \\ [V]Vendor trash \\ Don't sell *Stringy Meat*, *Small Eggs*, or *Strider Meat*. \\ We need them for Cooking later.[TAR255940-]
-[A Paladin,Priest,Shaman,Mage,Warlock,Druid][G 62.18,72.62 Zephras Isle]Talk to *Donaal Downbreeze*. \\ Vendor trash \\ Collect [CI1179,20] \\ Don't sell *Stringy Meat*, *Small Eggs*, or *Strider Meat*. \\ We need them for Cooking later.[TAR255940-]
+[A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][L 62.18,72.62 Zephras Isle]Talk to *Donaal Downbreeze*. \\ Vendor trash \\ Buy up to 20 total *Ice Cold Milk* as desired, or skip if declining \\ Collect [CI1179,20] \\ Don't sell *Stringy Meat*, *Small Eggs*, or *Strider Meat*. \\ We need them for Cooking later.[TAR255940-]
 [A Warrior][G 59.89,72.86 Zephras Isle]Talk to *Seena Skybreaker*. \\ Turn in [QT94003 The Skybreaker Bulwark]
 [A Rogue][OC][L 59.91,72.48 Zephras Isle]Talk to *Eltheen Nightbreeze*. \\ [T]Train *Kick* \\ Train *Parry* \\ (Only if you have at least 16s) \\ (From level 12)[TAR252379-]
 [A Hunter][OC][L 59.57,72.64 Zephras Isle]Talk to *Quel'ana Quickgale*. \\ [T]Train *Arcane Shot (Rank 2)* \\ (Only if you have at least 8s) \\ (From level 12)[TAR252389-]
@@ -310,7 +310,7 @@ Kill *Shadowgale Shrieklings*. Loot them for *Shriekling Talons* and *Pristine S
 [OC]Talk to *Denaaris Stargale*. \\ Accept [QA94947 Welcome to Azeroth]
 [OC][G 65.81,83.44 Zephras Isle]Take the Zeppelin to Dalaran City \\ (Skip if you are already in Alterac Mountains)
 [G 12.3,56.31 Alterac Mountains]Do not jump off the zeppelin early, as you may be pushed off the platform. \\ Talk to *Denaaris Stargale*. \\ Accept [QA94947 Welcome to Azeroth]
-[A Druid][G 14.2,59.71 Alterac Mountains]Talk to *Archmage Ansirem Runeweaver*. \\ Accept [QA94912 Child of Nature]
+[A Druid][G 11.71,56.53 Alterac Mountains]Talk to *Alfina Nightgaze*. \\ Accept [QA94912 Child of Nature]
 [G 12.05,56.25 Alterac Mountains]Click on the *Portal* \\ [QC94947,1 Welcome to Azeroth]
 [A Druid][G 35.84,67.39 Stormwind City]Talk to *Sheldras Moontree* \\ Turn in [QT94912 Child of Nature] \\ Accept [QA94914 Moonglade]
 [A Hunter][G 55.09,69.77 Stormwind City]Talk to *Catherine Leland* \\ Buy one *Shiny Bauble* and three *Nightcrawlers* from her. This is for a 900xp quest \\ Collect [CI6529,1] \\ Collect [CI6530,3][TAR5494-]

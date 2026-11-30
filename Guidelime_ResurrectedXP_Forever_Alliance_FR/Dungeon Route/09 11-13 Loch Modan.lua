@@ -16,7 +16,8 @@ Guidelime.registerGuide([==[
 [OC]Abandonner La mission de Foudrepique. Cela débloque La mission du Montagnard Foudrepique, qui donne 550 xp gratuits au rendu
 [OC][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ [V]Acheter jusqu'à 2 *Petites bourses brunes* chez elle si besoin[TAR1682-]
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][L 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Lait glacé*. Viser environ 20[TAR6734-]
-[G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat] \\ Accepter [QA1339 La mission du Montagnard Foudrepique]
+[G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat]
+[OR][L 36.72,41.97 Loch Modan]Parler à *Montagnard Kadrell* \\ Accepter [QA1339 La mission du Montagnard Foudrepique][QT1338-] \\ If Kadrell will not offer *Mountaineer Stormpike's Task* and you took *Stormpike's Order* early, abandon *Stormpike's Order* if it is still in your log, then accept the Task. You can pick up the Order again after turning in the Task.
 [G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le [P Thelsamar] point de vol[TAR1572-]
 [OC][G 24.78,70.17,10 Loch Modan]Passer par ce point de passage
 [OC][G 23.73,75.52,15 Loch Modan]Monter le chemin de terre puis sauter dans le bunker
@@ -35,8 +36,9 @@ Guidelime.registerGuide([==[
 [A Human,Paladin][G 35.48,16.82,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ S'assurer d'avoir 10 *Etoffe de lin* pour votre prochaine quête de classe Paladin \\ [QC416,1 Chasse au rat] \\ Récupérer 10x *Etoffe de lin*
 [A NightElf,Dwarf,Gnome,Skyborne,Paladin][G 35.48,16.82,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ S'assurer d'avoir 10 *Etoffe de lin* pour votre prochaine quête de classe Paladin \\ [QC416,1 Chasse au rat]
 [OC][G 24.13,18.21 Loch Modan]Parler à *Gothor Brumn* \\ [V]Vendre et réparer si nécessaire[TAR1362-]
-[A Human][G 24.77,18.4 Loch Modan]Parler à *Montagnard Foudrepique* \\ Rendre [QT307 Bas les pattes !] \\ Rendre [QT1339 La mission du Montagnard Foudrepique] \\ Accepter [QA1338 La mission de Foudrepique]
-[A Cooking<10][O][L 70.84,51.78 Dun Morogh][L 73.53,50.85 Dun Morogh][L 75.35,48.53 Dun Morogh][L 79.88,46.81 Dun Morogh][L 81.04,43.46 Dun Morogh][L 80.58,36.04 Dun Morogh]Tuer *Sangliers des montagnes*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10] \\ (ignorer si vous êtes déjà à Thelsamar) \\ (ignorer si vous êtes déjà au poste d'Algaz)
+[A Human][O][OR][L 24.77,18.4 Loch Modan]Parler à *Montagnard Foudrepique* \\ Rendre [QT1339 La mission du Montagnard Foudrepique][QT1338-]
+[A Human][G 24.77,18.4 Loch Modan]Parler à *Montagnard Foudrepique* \\ Rendre [QT307 Bas les pattes !] \\ Accepter [QA1338 La mission de Foudrepique]
+[A Cooking<10][O][L 25.27,13.89 Loch Modan][L 30.6,16.56 Loch Modan]Tuer *Sangliers des montagnes*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10] \\ (ignorer si vous êtes déjà à Thelsamar) \\ (ignorer si vous êtes déjà au poste d'Algaz)
 [G 26.9,10.7,90 Loch Modan]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer 3x *Viande d'ours* \\ Récupérer 3x *Tripes de sanglier* \\ Récupérer 3x *Ichor d'araignée* \\ [QC418 Les boudins de Thelsamar]
 [OC]Retourner à Thelsamar
 [O][L 34.83,49.28 Loch Modan]Entrer dans *Stoutlager Inn* et parler à *Vidra Poêlâtre* \\ Rendre [QT418 Les boudins de Thelsamar]

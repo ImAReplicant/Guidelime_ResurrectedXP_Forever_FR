@@ -23,7 +23,7 @@ Guidelime.registerGuide([==[
 [OC][G 7.78,34.06 Duskwood]Talk to *Sven Yorgen* \\ Turn in [QT55 Morbent Fel]
 [OC][G 40.64,3.51,40 Stranglethorn Vale]Go via this waypoint
 [OC][G 38.63,5.05 Stranglethorn Vale][L 44.6,87.57 Duskwood]Travel to the Rebel Camp in northern Stranglethorn Vale
-[OC]Abandon Morbent Fel \\ (If Guidelime brings back the earlier line that accepts *Morbent Fel* once you abandon it: tick that line off)
+[OC]Abandon *Morbent Fel* ONLY if it is still unfinished and you decided to skip it — if you already killed *Morbent Fel*, keep the quest and turn it in to *Sven Yorgen* (7.78,34.06 Duskwood) instead \\ (If Guidelime brings back the earlier line that accepts *Morbent Fel* once you abandon it: tick that line off)
 [G 38.02,3.33 Stranglethorn Vale][G 37.83,3.56 Stranglethorn Vale]Talk to *Sergeant Yohwa* and *Brother Nimetz* \\ Accept [QA574 Special Forces] \\ Accept [QA207 Kurzen's Mystery]
 [G 38.04,3.01 Stranglethorn Vale]Talk to *Lieutenant Doren* \\ Accept [QA200 Bookie Herod]
 [A Hunter][G 38,3 Stranglethorn Vale]Talk to *Corporal Bluth* \\ [V]Restock on *Razor Arrows* if needed[TAR734-]
@@ -43,7 +43,7 @@ Guidelime.registerGuide([==[
 [G 46.45,6.89,40 Stranglethorn Vale]Kill *Kurzen Commandos* and *Kurzen Headshrinkers*. Loot them for their *Silk Cloth* \\ Be cautious of *Kurzen Commandos* in *Stealth* \\ Save 15 *Silk Cloth* for a quest for later in Searing Gorge. You don't need to collect all 15 now \\ Collect 15x *Silk Cloth* \\ [QC574,1 Special Forces] \\ [QC574,2 Special Forces]
 [G 44.26,7.91 Stranglethorn Vale]Talk to *Wendel Mathers* in the tower \\ Turn in [QT97047 The Cook in the Cage] \\ Accept [QA97048 Returning to Port]
 [A Warrior][G 44.5,9.6 Stranglethorn Vale]Kill *Kurzen Medicine Men*. Loot them for their *Liferoot* \\ This is for your *Whirlwind Axe* quest. You may also buy them from the Auction House if you wish. If you will buy them from the Auction House, skip this step \\ If you are planning on running Scarlet Monastery for the *Bonebiter*, you may skip this step \\ [QC1712,1 Cyclonian]
-[O][L 48.64,22.95 Stranglethorn Vale][L 48.79,19.96 Stranglethorn Vale][L 48.86,23.48 Stranglethorn Vale][L 47.6,24 Stranglethorn Vale][L 48,27.6 Stranglethorn Vale][L 45.5,30.3 Stranglethorn Vale][L 45,26.2 Stranglethorn Vale][L 36.09,37.29 Stranglethorn Vale]Kill *Shadowmaw Panthers* \\ *Shadowmaw Panthers* are in *Stealth* \\ You can find more further south-west if needed. The location is marked on your map \\ They also share spawns with *Stranglethorn Tigresses*. This means if you see an empty area with no *Tigresses* there is likely a panther there \\ [QC192,1 Panther Mastery]
+[O][L 47.64,22.47 Stranglethorn Vale][L 48.08,23.54 Stranglethorn Vale][L 48.82,23.91 Stranglethorn Vale][L 49.58,25.41 Stranglethorn Vale][L 50.29,24.76 Stranglethorn Vale][L 50.25,23.37 Stranglethorn Vale][L 50.26,21.44 Stranglethorn Vale][L 49.29,19.84 Stranglethorn Vale][L 48.33,19.99 Stranglethorn Vale][L 47.75,21.21 Stranglethorn Vale]Kill *Shadowmaw Panthers* \\ *Shadowmaw Panthers* are in *Stealth* \\ You can find more further south-west if needed. The location is marked on your map \\ They also share spawns with *Stranglethorn Tigresses*. This means if you see an empty area with no *Tigresses* there is likely a panther there \\ [QC192,1 Panther Mastery]
 [A Warrior,Paladin,Rogue][OC]Kill *Lashtail Raptors* \\ *Lashtail Raptors* cast *Lash* which is a 2 second stun \\ They can also *Disarm* you for 5 seconds \\ [QC195,1 Raptor Mastery]
 [A Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Kill *Lashtail Raptors* \\ *Lashtail Raptors* cast *Lash* which is a 2 second stun \\ [QC195,1 Raptor Mastery]
 [O][G 39.1,27.2,70 Stranglethorn Vale]Kill *Snapjaw Crocolisk*. Loot them for their *Skin* \\ [QC577,1 Some Assembly Required]
@@ -61,7 +61,7 @@ Guidelime.registerGuide([==[
 [G 22.94,12.01 Stranglethorn Vale]Open the *Fall of Gurubashi*. Loot it for *The Third Troll Legend* \\ [QC207,3 Kurzen's Mystery]
 [G 24.72,8.9 Stranglethorn Vale]Open *The Emperor's Tomb*. Loot it for *The Fourth Troll Legend* \\ [QC207,4 Kurzen's Mystery]
 [G 24.66,8.94,70 Stranglethorn Vale]Kill the *Trolls* in the Ruins of Zul'Kunda. Loot them for the *Primitive Key* \\ [QC97329,1 Where's the Key?]
-[G 23.46,12.8 Stranglethorn Vale]Talk to *Zimmix Sputterspark* \\ Turn in [QT97329 Where's the Key?] \\ Accept [QA97331 Zimmix's Great Escape]
+[G 23.46,12.8 Stranglethorn Vale]Talk to *Zimmix Sputterspark* \\ You might have to wait for him to spawn if somebody has started his escort quest \\ This starts an escort quest \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once) \\ Turn in [QT97329 Where's the Key?] \\ Accept [QA97331 Zimmix's Great Escape]
 Escort *Zimmix Sputterspark* out of the Ruins of Zul'Kunda \\ [QC97331,1 Zimmix's Great Escape]
 [A Warrior][L 25.61,9.22 Stranglethorn Vale]Finish this before you go on \\ Loot the *Stolen Shipments* on the ground \\ [QC97328,1 Anything of Value]
 [A Warrior][G 24,12.34 Stranglethorn Vale][L 25.52,9.36 Stranglethorn Vale]Kill *Bloodscalp Trolls*. Loot them for their *Ears* and *Tusks* \\ Save 15 *Silk Cloth* for a quest for later in Searing Gorge. You don't need to collect all 15 now \\ [QC189,1 Bloodscalp Ears] \\ [QC1712,2 Cyclonian] \\ Collect 15x *Silk Cloth*

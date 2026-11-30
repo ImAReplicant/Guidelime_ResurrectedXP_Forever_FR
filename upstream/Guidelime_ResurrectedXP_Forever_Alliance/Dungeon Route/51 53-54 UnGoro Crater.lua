@@ -34,8 +34,8 @@ Guidelime.registerGuide([==[
 [OC]West of Torwa's camp, hunt *Diemetradons* and *Young Diemetradons*. Loot them for their *Dinosaur Bones* and *Webbed Diemetradon Scales* \\ [QC3882,1 Roll the Bones] \\ [QC4503,1 Shizzle's Flyer]
 [G 44.3,90.4,40 Un'Goro Crater]Kill *Pterrordaxes*. Loot them for their *Webbed Pterrordax Scales* \\ You don't need to collect all *Webbed Pterrordax Scales* right now \\ [QC4501,1 Beware of Pterrordax] \\ *Shizzle's Flyer* (optional)
 [OC][G 49.93,81.7,70 Un'Goro Crater]Enter The Slithering Scar Hive
-[O]Inside the hive, kill *Gorishi* for their *Gorishi Scent Gland* if you are on *Bungle in the Jungle*. If you are on *Alien Ecology*, use the *Unused Scraping Vial* in the circular room. \\ [QC4496,1 Bungle in the Jungle][QC3883,1-]
-[G 48.67,85.32 Un'Goro Crater]Enter The Slithering Scar Hive \\ Use the *Unused Scraping Vial* in the centre of the circular room \\ [QC3883,1 Alien Ecology]
+[O]Inside the hive, kill *Gorishi* for their *Gorishi Scent Gland* if you are on *Bungle in the Jungle*. If you are on *Alien Ecology*, use the *Unused Scraping Vial* in the circular hatchery room with the hanging larval spawns. \\ [QC4496,1 Bungle in the Jungle][QC3883,1-]
+[G 48.67,85.32 Un'Goro Crater]Enter The Slithering Scar Hive \\ Use the *Unused Scraping Vial* in the centre of the circular hatchery room with the hanging larval spawns \\ [QC3883,1 Alien Ecology][UI11132-]
 [G 48.8,85.3 Un'Goro Crater]Kill the *Gorishi*. Loot them for their *Gorishi Scent Gland* \\ [QC4496,1 Bungle in the Jungle]
 [OC]On the way to the Research Equipment, hunt *Diemetradons* and *Elder Diemetradons*. Loot them for their *Dinosaur Bones* and *Webbed Diemetradon Scales* \\ [QC3882,1 Roll the Bones] \\ [QC4503,1 Shizzle's Flyer] \\ Kill *Frenzied Pterrordaxes*. Loot them for their *Webbed Pterrordax Scales* \\ [QC4501,2 Beware of Pterrordax] \\ [QC4503,2 Shizzle's Flyer]
 [G 38.46,66.07 Un'Goro Crater]Loot the *Research Equipment* on the ground \\ [QC3881,2 Expedition Salvation]
@@ -86,10 +86,13 @@ Guidelime.registerGuide([==[
 [A Druid][G 52.53,40.56 Moonglade]Teleport to Moonglade \\ Talk to *Loganaar* \\ [T]Train your class spells[TAR12042-]
 [A Druid][OC][G 44.15,45.22 Moonglade]Go to the marked location
 [A Druid][OC][L 44.15,45.22 Moonglade]Talk to *Silva Fil'naveth* \\ Fly to Teldrassil[TAR11800-]
-[A Mage][OC]Teleport to Darnassus
+[A Mage][A Teleport: Darnassus][A IT17031][OC]Teleport to Darnassus
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 63.08,37.16 The Barrens][TAR16227-]Talk to *Bragok* \\ Fly to [F Teldrassil]
+[A Mage][A Teleport: Darnassus<1][L 63.08,37.16 The Barrens][TAR16227-]Talk to *Bragok* \\ Fly to [F Teldrassil]
+[A Mage][A Teleport: Darnassus][A IT17031<1][L 63.08,37.16 The Barrens][TAR16227-]Talk to *Bragok* \\ Fly to [F Teldrassil]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 55.89,89.46 Teldrassil]Take the purple portal into Darnassus. Don't turn in the Rut'theran Village quests yet
-[A Mage][OC][L 55.89,89.46 Teldrassil]Take the purple portal into Darnassus. Don't turn in the Rut'theran Village quests yet
+[A Mage][A Teleport: Darnassus<1][OC][L 55.89,89.46 Teldrassil]Take the purple portal into Darnassus. Don't turn in the Rut'theran Village quests yet
+[A Mage][A Teleport: Darnassus][A IT17031<1][OC][L 55.89,89.46 Teldrassil]Take the purple portal into Darnassus. Don't turn in the Rut'theran Village quests yet
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O]Talk to *Herald Moonstalker* \\ *Herald Moonstalker* patrols throughout Darnassus \\ Accept [QA1047 The New Frontier]
 [A Hunter][O]Talk to *Herald Moonstalker* \\ *Herald Moonstalker* patrols throughout Darnassus \\ Cast *Eagle Eye* to try and find her faster \\ Accept [QA1047 The New Frontier]
 [O][G 64.02,23 Darnassus]Talk to *Raedon Duskstriker* \\ Do the Darnassus cloth turn ins. You'll need 3 stacks of each cloth. Skip this step if you're unable to complete all of them \\ Turn in [QA7792-][QT7792 A Donation of Wool] \\ Turn in [QA7798-][QT7798 A Donation of Silk] \\ Turn in [QA7799-][QT7799 A Donation of Mageweave] \\ Turn in [QA7800-][QT7800 A Donation of Runecloth]

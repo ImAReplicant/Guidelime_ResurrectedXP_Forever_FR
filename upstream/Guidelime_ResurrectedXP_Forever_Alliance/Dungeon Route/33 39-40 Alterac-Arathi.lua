@@ -26,10 +26,10 @@ Guidelime.registerGuide([==[
 [G 52.04,50.73 Arathi Highlands]Open the *Stone of Outer Binding*. Loot it for the *Thundering Key* \\ [QC651,3 Stones of Binding]
 [A Warrior][OC][L 52.12,51.11 Arathi Highlands]Kill *Thundering Exiles*. Loot them for their *Thundering Charms* \\ Collect [CI4480,8]
 [G 46.2,47.75 Arathi Highlands]Talk to *Apprentice Kryten* \\ Turn in [QT691 Worth Its Weight in Gold]
-[OC][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Accept [QA693 Wand over Fist] \\ (Group quest: optional, skip it when solo)
-[OC][L 54.21,77.8 Arathi Highlands]Enter the Bolderfist Hall Cave \\ (Group route: only if you are in a group)
-[OC][L 54.75,81.87 Arathi Highlands]Kill *Kor'gresh Coldrage*. Loot him for *Trelane's Wand* \\ [QC693,1 Wand over Fist] \\ (Group quest: optional, skip it when solo)
-[OC][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Do not accept the follow up yet \\ Turn in [QT693 Wand over Fist] \\ (Group quest: optional, skip it when solo)
+[OC][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Accept [QA693 Wand over Fist] \\ (Optional on this first pass when solo — you will return to Refuge Pointe later with another chance to do it)
+[OC][L 54.21,77.8 Arathi Highlands]Enter the Boulderfist Hall Cave \\ (Optional on this first pass — you will pass again later if you defer *Wand over Fist*)
+[OC][L 54.75,81.87 Arathi Highlands]Kill *Kor'gresh Coldrage*. Loot him for *Trelane's Wand* \\ [QC693,1 Wand over Fist] \\ (Optional on this first pass — you will return later if you defer it)
+[OC][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Do not accept the follow up yet (if you deferred *Wand over Fist*, you can pick it up on the second pass) \\ Turn in [QT693 Wand over Fist]
 [OC][L 45.73,46.09 Arathi Highlands]Talk to *Cedrik Prose* \\ Fly to Southshore \\ (Skip if you are already in Hillsbrad Foothills)[TAR2835-]
 [O]The *Shadowy Assassin* attack on Southshore is a random event \\ If you ever see a *Shadowy Assassin* in Southshore, kill them. Loot them for the *Assassin's Contract* \\ Use the *Assassin's Contract* to start the quest \\ Skip this step if you don't see the event \\ Accept [QA522 Assassin's Contract][UI3668-]
 [G 50.57,57.09 Hillsbrad Foothills]Talk to *Loremaster Dibbs* \\ Turn in [QT538 Southshore] \\ Accept [QA540 Preserving Knowledge]
@@ -41,8 +41,8 @@ Guidelime.registerGuide([==[
 [G 48.14,59.12 Hillsbrad Foothills]Talk to *Magistrate Henry Maleb* \\ Accept [QA512 Noble Deaths]
 [OC][G 21.19,81.87,20 Alterac Mountains]Go via this waypoint
 [OC][G 19.45,72.87,25 Alterac Mountains]Travel to Dalaran
-[G 15.29,73.94 Alterac Mountains]Talk to *Archmage Lan'dalock* \\ Accept [QA96773 The Coldbringer's Eye]
 [G 17.8,66 Alterac Mountains]Talk to *Ranath Nightstride*. \\ Accept [QA96771 Vengeance of the Highborne]
+[G 15.29,73.94 Alterac Mountains]Talk to *Archmage Lan'dalock* \\ Accept [QA96773 The Coldbringer's Eye]
 [G 14.78,61.81,30 Alterac Mountains][G 14.17,59.73 Alterac Mountains]Talk to *Archmage Ansirem Runeweaver* \\ Turn in [QT602 Magical Analysis] \\ Accept [QA603 Ansirem's Key]
 [OC][G 39.83,62.18,80 Alterac Mountains]Go via this waypoint
 [OC][G 37.55,61.44,35 Alterac Mountains]Travel to the Ruins of Alterac. This location will also serve as your exit route, should you need it
@@ -94,10 +94,10 @@ Grind mobs until your Hearthstone cooldown is <6min \\ (Tick this once your Hear
 [OC][L 60.19,53.85 Arathi Highlands][L 60.24,53.92 Arathi Highlands]Talk to *Quae* and *Kinelory* \\ Someone may be doing the *Kinelory* escort if she isn't there. Wait until she returns \\ Accept [QA657 Hints of a New Plague?] \\ Turn in [QT657 Hints of a New Plague?] \\ Accept [QA660 Hints of a New Plague?] \\ (Hold Shift at the NPC, or Guidelime accepts these quests at once)
 [OC]Escort *Kinelory* through Go'Shek Farm \\ [QC660,1 Hints of a New Plague?]
 [OC][L 60.19,53.85 Arathi Highlands]Talk to *Quae* \\ Turn in [QT660 Hints of a New Plague?] \\ Accept [QA661 Hints of a New Plague?]
-[G 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Accept [QA693 Wand over Fist]
-[OC][L 54.21,77.8 Arathi Highlands]Enter the Bolderfist Hall Cave \\ (Only if you turned in Worth Its Weight in Gold)
-[OC][L 54.75,81.87 Arathi Highlands]Kill *Kor'gresh Coldrage*. Loot him for *Trelane's Wand* \\ He will cast *Trelane's Freezing Touch* which has a 3 second cast time that silences you for 12 seconds and slows your attack speed by 25% \\ [QC693,1 Wand over Fist]
-[OC][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Turn in [QT693 Wand over Fist] \\ Accept [QA694 Trelane's Defenses] \\ (Only if you turned in Worth Its Weight in Gold)
+[O][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Accept [QA693 Wand over Fist] \\ (Requires *Worth Its Weight in Gold*; skip/tick this step if you prefer not to clear Boulderfist Hall Cave solo)
+[O][L 54.21,77.8 Arathi Highlands]Enter the Boulderfist Hall Cave (skip/tick if you are skipping *Wand over Fist* solo) \\ (Only if you turned in Worth Its Weight in Gold)
+[O][L 54.75,81.87 Arathi Highlands]Kill *Kor'gresh Coldrage*. Loot him for *Trelane's Wand* (skip/tick this step if you prefer not to clear the cave solo) \\ He will cast *Trelane's Freezing Touch* which has a 3 second cast time that silences you for 12 seconds and slows your attack speed by 25% \\ [QC693,1 Wand over Fist]
+[O][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Turn in [QT693 Wand over Fist] \\ Accept [QA694 Trelane's Defenses] \\ (Only if you turned in Worth Its Weight in Gold; tick this step if you skipped *Wand over Fist*)
 [A Hunter,Rogue,Druid][G 46.04,47.76 Arathi Highlands]Click the *Wanted Board* \\ Accept [QA684 Wanted! Marez Cowl] \\ (Solo route: skip it if you did the group version)
 [OC][L 46.04,47.76 Arathi Highlands]Click the *Wanted Board* \\ Accept [QA684 Wanted! Marez Cowl] \\ Accept [QA685 Wanted! Otto and Falconcrest] \\ (Group quest: optional, skip it when solo)
 [OC][L 87.69,48.17 Hillsbrad Foothills]Travel to Thoradin's Wall at the Arathi Highlands/Hillsbrad Foothills zone border
@@ -203,8 +203,10 @@ Grind mobs until your Hearthstone cooldown is <6min \\ (Tick this once your Hear
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Talk to *Jubahl Corpseseeker* \\ [V]Buy *Grimoires* for your pets[TAR6382-]
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Talk to *Briarthorn* \\ Accept [QA4487 Summon Felsteed] \\ Accept [QA4965 Knowledge of the Orb of Orahil] \\ Train your class spells
 [A Mage][OC]Teleport to Stormwind City
-[A Warrior,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 76.61,51.28,10 Ironforge]Take the tram to Stormwind
-[A Paladin][OC][G 76.61,51.28,10 Ironforge]Take the tram to Stormwind
+[A Warrior,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 76.61,51.28,10 Ironforge]Go to the Deeprun Tram entrance in Ironforge
+[A Warrior,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 76.61,51.28 Ironforge]Take the tram to Stormwind
+[A Paladin][OC][G 76.61,51.28,10 Ironforge]Go to the Deeprun Tram entrance in Ironforge
+[A Paladin][OC][L 76.61,51.28 Ironforge]Take the tram to Stormwind
 [A Paladin][G 50.48,47.49 Stormwind City]Talk to *Duthorian Rall* \\ Accept [QA1661 The Tome of Nobility] \\ Turn in [QA1661-][QT1661 The Tome of Nobility]
 [A Paladin][G 49.6,49.83 Stormwind City]Talk to *Arthur the Faithful* \\ [T]Train your class spells[TAR5491-]
 [G 50.31,45.48 Stormwind City]Talk to *Archbishop Benedictus* \\ Accept [QA3636 Bring the Light]

@@ -8,10 +8,10 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][G 67.48,51.3 Dustwallow Marsh]Go to the marked location
 [A Warlock][OC][L 67.48,51.3 Dustwallow Marsh]Talk to *Baldruc* \\ Fly to [F]Ratchet[TAR4321-]
 [A Warlock][G 62.51,35.45 The Barrens]Talk to *Menara Voidrender* \\ Turn in [QT4965 Knowledge of the Orb of Orahil]
-[A Warlock][G 62.51,35.45 The Barrens]Talk to *Menara Voidrender* \\ Accept [QA1799 Fragments of the Orb of Orahil]
+[A Warlock][G 62.51,35.45 The Barrens]Talk to *Menara Voidrender* \\ Accept [QA1799 Fragments of the Orb of Orahil] \\ Tick this step if Menara does not offer it.
 [A Warlock][G 62.63,35.5 The Barrens]Talk to *Strahad Farsan* \\ Turn in [QT4487 Summon Felsteed]
 [A Warlock][G 62.63,35.5 The Barrens]Talk to *Strahad Farsan* \\ Accept [QA4490 Summon Felsteed] \\ Turn in [QA4490-][QT4490 Summon Felsteed]
-[A Warlock][O][L 62.64,35.3 The Barrens]If you want the Felhound path, talk to *Acolyte Wytula* and accept [QA4962 Shard of a Felhound]. Tick this optional offer if you chose another path.
+[A Warlock][O][L 62.64,35.3 The Barrens]If you want the Felhound path, talk to *Acolyte Wytula* and accept [QA4962 Shard of a Felhound]. If you prefer the Infernal path instead, speak to *Acolyte Magaz* in the same tower for optional [QA4963 Shard of an Infernal]. Tick this optional offer if you chose the other path or neither.[TAR6252-]
 [A Warlock][G 67.48,51.3,65 Dustwallow Marsh]Return to Theramore. Take the flight from *Bragok* in Ratchet or use another route if you lack the flight path.
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Talk to *Doctor Gustaf VanHowzen* \\ Accept [QA6624 Triage]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Channel the *Triage Bandage* on the *Alliance Soldiers*. Prioritize *Critically Injured Soldiers* first \\ [QC6624,1 Triage][UI16991-]
@@ -38,7 +38,7 @@ Guidelime.registerGuide([==[
 [OC][L 45.22,24.23 Dustwallow Marsh]Talk to *Lady Jaina Proudmoore* \\ Turn in [QA1267-][QT1267 The Missing Diplomat]
 [OC][G 35.15,38.26 Dustwallow Marsh]Talk to *Mudcrush Durtfeet* \\ Turn in [QT1177 Hungry!]
 [OC][G 35.74,53.99,45 Dustwallow Marsh]Travel to Lost Point tower
-[OC]Abandon Hungry!
+[OC]Abandon *Hungry!* only if it is unfinished and you are skipping it. Keep a completed *Hungry!* in your quest log to turn in to *Mudcrush Durtfeet* (35.15,38.26 Dustwallow Marsh).
 [OC][L 36.09,54.3 Dustwallow Marsh]If *Balos Jacken* is hostile, fight him until 10% health so he submits. Then talk to him. \\ Turn in [QT1286 The Deserters]
 [O][G 36.09,54.3 Dustwallow Marsh]Accept [QA1287 The Deserters] from *Balos Jacken*.
 [G 46.6,50.9,70 Dustwallow Marsh]Kill *Corrosive Swamp Oozes*. Loot them for *Jameson's Training Sword* \\ [QC98233,1 Sword in the Slime]

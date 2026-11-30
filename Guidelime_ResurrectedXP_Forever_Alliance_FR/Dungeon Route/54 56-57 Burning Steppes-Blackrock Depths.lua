@@ -34,7 +34,8 @@ Guidelime.registerGuide([==[
 [OC][L 41.16,25.54 Searing Gorge]Parler à *Archéologue mourant* \\ Accepter [QA3566 Debout, Obsidion !] \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)
 [OC]Tuer *Lathoric le Noir* et *Obsidion*. Les fouiller pour *Tête de Lathoric le Noir* et *Coeur d'Obsidion* \\ [QC3566,1 Debout, Obsidion !] \\ [QC3566,2 Debout, Obsidion !] \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)
 [OC][L 37.93,30.86 Searing Gorge]Parler à *Lanie Roseau* \\ Prendre le vol vers les Steppes ardentes \\ (route groupe : uniquement si vous êtes en groupe)[TAR2941-]
-[L 55.49,47.73 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Steppes ardentes
+[OC][L 55.49,47.73 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers les Steppes ardentes
+[G 84.33,68.33,65 Burning Steppes]Arriver à Morgan's Vigil, dans les Steppes ardentes.
 [OC][G 78.7,81.1,60 Burning Steppes]Passer par ce point de passage
 [OC][G 77.5,68 Burning Steppes]Se rendre aux Steppes ardentes
 [G 82.4,63.6,60 Burning Steppes][G 84.55,68.68 Burning Steppes]Parler à *Oralius* \\ Accepter [QA3823 Exterminer les Brûlentrailles]
@@ -85,8 +86,9 @@ Guidelime.registerGuide([==[
 [OC][L 84.74,69.02 Burning Steppes]Parler à *Maréchal Maxwell* \\ Rendre [QT4224 Les véritables maîtres] \\ Accepter [QA4241 Maréchal Windsor]
 [OC]Vous allez maintenant voler de point en point pour accepter les quêtes des Profondeurs de Blackrock. \\ Les Profondeurs de Blackrock sont un donjon très labyrinthique. Pour tout terminer de la façon la plus efficace, il faut sortir en cours de route pour rendre et accepter les suites, afin de tout boucler en une seule passe. \\ Essayer de faire en sorte que tous les membres du groupe aient les mêmes quêtes et prérequis, avec 2 à 3 heures de jeu devant eux.
 [OC]Se rendre à Forgefer
-[G 18.1,51.6 Ironforge]Parler à *Brassefeu l'aubergiste* \\ Si vous avez un mage dans le groupe, lier plutôt votre pierre de foyer à Comté-du-Lac \\ Lier votre pierre de foyer à [S Ironforge][TAR5111-]
-[G 39.09,56.19 Ironforge]Parler à *Historienne royale Archesonus* \\ Rendre [QT3701 Les ruines fumantes de Thaurissan] \\ Parler à *Roi Magni Barbe-de-bronze* \\ Accepter [QA4341 Kharan Mighthammer]
+[O][L 18.1,51.6 Ironforge]Parler à *Brassefeu l'aubergiste* \\ Lier votre pierre de foyer à [S Ironforge] if your group does not have a Mage. \\ If you have a Mage in your group, skip/tick this step and bind to Lakeshire at *Innkeeper Brianna* below instead.[TAR5111-]
+[G 38.37,55.3 Ironforge]Parler à *Historienne royale Archesonus* \\ Rendre [QT3701 Les ruines fumantes de Thaurissan]
+[G 39.09,56.19 Ironforge]Parler à *Roi Magni Barbe-de-bronze* \\ Accepter [QA4341 Kharan Mighthammer]
 [OC][L 75.77,23.39 Ironforge]Parler à *Laris Bringuefourbi* \\ Rendre [QT4513 Un grand périple pour une petite gelée]
 [O][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Votre groupe a besoin de 12 *Clés du coffret à reliques* au total pour *Le Coeur de la montagne*. Acheter les clés manquantes si besoin, ou ignorer cette étape si votre groupe en a assez[TAR9859-][TAR8720-][TAR8671-]
 [OC]Se rendre à Kharanos
@@ -106,8 +108,8 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][L 29.37,28.29 Burning Steppes]Cliquer sur *Brazier of Embersight* pour recevoir le malus *Vision de Braiseluise*
 [A Hardcore][G 28.98,28.91 Burning Steppes]Parler à *Franclorn Le Forgebusier* \\ Vous devez avoir le malus *Vision de Braiseluise* pour le voir \\ Accepter [QA3801 Héritage Sombrefer] \\ Rendre [QT3801 Héritage Sombrefer] \\ Accepter [QA3802 Héritage Sombrefer]
 Tuer *Grand seigneur Pyron* \\ *Grand seigneur Pyron* patrouille devant le portail de l'instance BRD \\ [QC4262,1 Grand seigneur Pyron]
-[O]Tuer *Nains* dans les BRD. Les fouiller pour leurs *Sacoches sombrefers* \\ [QC4286,1 Du beau matériel]
 [OC]Entrer dans les Profondeurs de Blackrock
+[O]Tuer *Nains* dans les BRD. Les fouiller pour leurs *Sacoches sombrefers* \\ [QC4286,1 Du beau matériel]
 Parler à *Kharan Force-martel* \\ Si votre groupe n'a pas de voleur, vous devrez peut-être tuer *Grande Interrogatrice Gerstahn* pour obtenir *Clé de la prison* et ouvrir les portes \\ Rendre [QT4341 Kharan Mighthammer] \\ Accepter [QA4342 Légende de Kharan]
 Parler à *Kharan Force-martel* \\ [QC4342,1 Légende de Kharan]
 Parler à *Kharan Force-martel* \\ Rendre [QT4342 Légende de Kharan] \\ Accepter [QA4361 Le porteur des mauvaises nouvelles]
@@ -121,7 +123,7 @@ Parler à *Maréchal Windsor* \\ Accepter [QA4242 Espoir abandonné]
 [G 85.41,70.06 Burning Steppes]Parler à *Jalinda Brindille* \\ Rendre [QT4262 Grand seigneur Pyron] \\ Accepter [QA4263 Incendius !]
 [OC]Entrer dans les Profondeurs de Blackrock
 [OC]Terminer l'événement de boss de l'anneau de la Loi, puis prendre la sortie en haut du tunnel et tourner immédiatement à droite, en passant par-dessus l'anneau de la Loi pour rejoindre la chambre forte
-Ouvrir *Portes de coffre reliques* avec *Clés du coffret à reliques*. Votre groupe peut aussi le faire \\ Tuer *Sentinelle Doomgrip* et les quatre *Assemblages porteguerres* pour l'ouvrir \\ [QC4123,1 Le Coeur de la montagne]
+Ouvrir *Portes de coffre reliques* avec *Clés du coffret à reliques*. Votre groupe peut aussi le faire \\ Kill *Watchman Doomgrip* and the four *Warbringer Constructs* to open the vault, then click and loot the revealed *Heart of the Mountain* object inside the vault before leaving \\ [QC4123,1 Le Coeur de la montagne]
 [OC]Tuer *Fineous Sombrevire*. Le fouiller pour *Souillefer* \\ [QC3802,1 Héritage Sombrefer]
 Tuer *Seigneur Incendius* \\ [QC4263,1 Incendius !]
 [OC]Revenir en courant près de l'endroit au-dessus de l'anneau de la Loi \\ Cliquer sur *Monument de Franclorn Le Forgebusier* \\ Rendre [QT3802 Héritage Sombrefer]
@@ -175,7 +177,7 @@ Parler à *Princesse Moira Barbe-de-bronze* \\ Rendre [QT4362 Le destin du Royau
 [OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer les objets suivants : \\ *Rapport de Long-guet* \\ *Etudes sur la langue des Esprits* \\ *Pique de Jaron* \\ Les 4 *Relic Fragments*[TAR2461-]
 [OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Déposer les objets suivants à la banque : \\ *Lettre de Brikolette*[TAR2461-]
 [A Priest,IT8529<1]Retirer les *Elixirs Noggenfoggers* de votre banque si vous en avez. Ils seront utiles bientôt dans les Maleterres de l'Est pour un gros raccourci de montagne \\ Sinon, récolter *Plumes légères* pour *Plume légère* \\ Récupérer [CI17056,5] \\ Ignorer cette étape si vous prenez la route normale
-[G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter les objets suivants à l'hôtel des ventes. Ils serviront plus tard pour un rendu gratuit dans les Maleterres de l'Est \\ Récupérer [CI12359,2] \\ Récupérer [CI11128,1] \\ Récupérer [CI10562,8] \\ Récupérer [CI10560,8][TAR9859-][TAR8720-][TAR8671-]
+[O][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Optional prep for Smokey LaRue's *That's Asking A Lot* in Eastern Plaguelands — buy these items if available and desired, or skip/tick this step off \\ Récupérer [CI12359,2] \\ Récupérer [CI11128,1] \\ Récupérer [CI10562,8] \\ Récupérer [CI10560,8][TAR9859-][TAR8720-][TAR8671-]
 [OC][L 74.08,48.21 Ironforge]Parler à *Bubulo Acerbus* \\ Faire les quêtes de tissu de Gnomeregan. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7807-][QT7807 Un don de laine] \\ Rendre [QA7808-][QT7808 Un don de soie] \\ Rendre [QA7809-][QT7809 Un don de tisse-mage] \\ Rendre [QA7811-][QT7811 Un don d'étoffe runique]
 [OC][L 43.22,31.57 Ironforge]Parler à *Mistina Targe-acier* \\ Faire les quêtes de tissu de Forgefer. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7802-][QT7802 Un don de laine] \\ Rendre [QA7803-][QT7803 Un don de soie] \\ Rendre [QA7804-][QT7804 Un don de tisse-mage] \\ Rendre [QA7805-][QT7805 Un don d'étoffe runique]
 [A Paladin][G 23.14,6.15 Ironforge]Parler à *Brandur Martel-de-fer* \\ [T]Apprendre vos sorts de classe[TAR5149-]

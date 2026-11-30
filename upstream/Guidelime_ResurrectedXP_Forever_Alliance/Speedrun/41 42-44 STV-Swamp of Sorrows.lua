@@ -18,7 +18,8 @@ Guidelime.registerGuide([==[
 [A Hunter][A IT11307<1][G 71.6,66.6 Ironforge]Talk to *Skolmin Goldfury* inside, on the upper level \\ Check if *Skolmin* has a *Massive Longbow* in stock (it's a limited supply item, he won't always have it). If he has one, buy it. It is a VERY POWERFUL level 42+ weapon \\ Restock on *Jagged Arrows* if needed \\ Skip this step if he doesn't have one \\ Collect [CI11307,1] \\ (Only if this is an upgrade for your current gear: otherwise tick it off)[TAR5122-]
 [A Mage][OC]Teleport to Stormwind
 [A Mage][G 48.71,87.62 Stormwind City]Talk to *High Sorcerer Andromath* \\ Accept [QA1477 Vital Supplies]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 78,52,5 Ironforge]Enter the Deeprun Tram. Take the tram to Stormwind \\ Level your *First Aid* if needed while waiting for the tram
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 78,52,5 Ironforge]Go to the Deeprun Tram entrance in Ironforge
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 78,52 Ironforge]Enter the Deeprun Tram. Take the tram to Stormwind \\ Level your *First Aid* if needed while waiting for the tram
 [OC][G 76.94,47.83 Stormwind City]Talk to *Count Remington Ridgewell* \\ Turn in [QT543 The Perenolde Tiara]
 [G 77.07,30.21 Stormwind City]Talk to *Milton Sheaf* \\ Turn in [QT542 Return to Milton]
 [A Hunter][OC][L 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* inside \\ [T]Train your pet spells \\ (From level 42)[TAR2879-]

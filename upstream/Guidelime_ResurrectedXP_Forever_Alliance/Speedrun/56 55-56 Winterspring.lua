@@ -23,13 +23,13 @@ Guidelime.registerGuide([==[
 [A Hunter][G 64.8,63.78 Winterspring]Escort *Ranshalla* through Owl Wing Thicket \\ Click the *Fire of Elune* torches inside the caves when *Ranshalla* begins channelling her spell on them, and then the *Altar of Elune* at the end \\ [QC4901,1 Guardians of the Altar]
 [G 65.52,60.29,70 Winterspring]Kill *Crazed Owlbeasts*, *Moontouched Owlbeasts* and *Berserk Owlbeasts*. Loot them for a *Blue-feathered Amulet* \\ [QC4864,2 Enraged Wildkin]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 59.06,68.33 Winterspring]Loot the *Frostmaul Shards* on the ground scattered around Frostwhisper Gorge \\ This quest can be difficult. Look for a party if required or skip this step \\ [QC969,1 Luck Be With You]
-[A Hunter][G 59.06,68.33 Winterspring]Loot the *Frostmaul Shards* on the ground scattered around Frostwhisper Gorge \\ This quest can be difficult. Look for a party if required or skip this step \\ [QC969,1 Luck Be With You]
+[A Hunter][O][L 59.06,68.33 Winterspring]Loot the *Frostmaul Shards* on the ground scattered around Frostwhisper Gorge \\ This quest can be difficult. Look for a party if required or skip/tick this step \\ [QC969,1 Luck Be With You]
 [A Warrior,Rogue][A Hardcore][OC]Hearth to [H Everlook] \\ Buy food if needed
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][A Hardcore][OC]Hearth to [H Everlook] \\ Buy food/water if needed
 [A Warrior,Rogue][A Softcore][OC]Hearth to [H Everlook] \\ Buy food if needed
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][A Softcore][OC]Hearth to [H Everlook] \\ Buy food/water if needed
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 61.92,38.3 Winterspring]Talk to *Witch Doctor Mau'ari* \\ Turn in [QT969 Luck Be With You]
-[A Hunter][OC][G 61.92,38.3 Winterspring]Talk to *Witch Doctor Mau'ari* \\ Turn in [QT969 Luck Be With You]
+[A Hunter][OC][L 61.92,38.3 Winterspring]Talk to *Witch Doctor Mau'ari* \\ Turn in [QT969 Luck Be With You]
 [G 52.14,30.43 Winterspring]Travel to Starfall Village and talk to *Jaron Stoneshaper* \\ Turn in [QT4864 Enraged Wildkin]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Kill the *Winterfall Runners*. Loot them for their *Winterfall Crate* \\ Their spawn point is on the west side of Winterspring near the Timbermaw tunnel. \\ [QC5087,1 Winterfall Runners]
 [A Hunter]Kill the *Winterfall Runners*. Loot them for their *Winterfall Crate* \\ Their spawn point is on the west side of Winterspring near the Timbermaw tunnel. \\ Use *Eagle Eye* to try and find them \\ [QC5087,1 Winterfall Runners]
@@ -58,6 +58,6 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 58.4,94.02 Teldrassil]Talk to *Vesprystus* \\ Fly to Darkshore[TAR3838-]
 [A Druid][OC][G 58.4,94.02 Teldrassil]Go to the marked location
 [A Druid][OC][L 58.4,94.02 Teldrassil]Talk to *Vesprystus* \\ Fly to Darkshore[TAR3838-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 32.4,43.8 Darkshore]Take the boat to Wetlands
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][TAR1571-]Talk to *Shellei* \\ Fly to [F]Ironforge
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 32.4,43.8,20 Darkshore]Take the boat to Wetlands
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][TAR1571-]Talk to *Shellei* \\ Fly to [F Ironforge]
 ]==], "RestedXP Forever Speedrun (A)")

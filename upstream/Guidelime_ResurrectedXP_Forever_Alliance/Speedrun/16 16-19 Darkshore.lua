@@ -8,6 +8,7 @@ Guidelime.registerGuide([==[
 [A NightElf][G 37.44,41.84 Darkshore]Talk to *Archaeologist Hollee* \\ Turn in [QT730 Trouble In Darkshore?] \\ Accept [QA729 The Absent Minded Prospector]
 [A NightElf][G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT4762 The Cliffspring River] \\ Turn in [QT97926 Making Do] \\ Accept [QA4763 The Blackwood Corrupted]
 [A !NightElf][G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT4762 The Cliffspring River] \\ Accept [QA4763 The Blackwood Corrupted]
+[A !NightElf][O][L 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT97926 Making Do]
 [OC][L 37.78,44.06 Darkshore]Use the *Empty Cleansing Bowl* at the *Auberdine Moonwell* \\ Collect [CI12347,1][UI12346-]
 [OC][G 42.02,58.87,50 Darkshore][G 43.22,59.69,50 Darkshore][G 43.07,62.45,50 Darkshore][G 42.49,60.68,50 Darkshore]Follow the waypoints to the area where Anaya patrols.
 [L 42.49,60.68 Darkshore]Kill *Anaya Dawnrunner*. Loot her for her *Pendant* \\ [QC963,1 For Love Eternal]
@@ -73,10 +74,10 @@ Guidelime.registerGuide([==[
 [A Hunter][O][G 37.44,41.84 Darkshore]Talk to *Archaeologist Hollee* \\ Turn in [QT731 The Absent Minded Prospector] \\ Accept [QA741 The Absent Minded Prospector]
 [A Hunter][G 37.4,40.6 Darkshore]Talk to *Dalmond* \\ [V]Restock on Ammo[TAR4182-]
 [A IT12355<1][A Druid][OC][G 37.7,40.7 Darkshore]Talk to *Alanndarian Nightsong* \\ Turn in [QT6123 Gathering the Cure]
-[A IT12355<1][A Druid][OC]Abandon Gathering the Cure
+[A IT12355<1][A Druid][OC]If *Gathering the Cure* is complete, turn it in to *Alanndarian Nightsong* above; only abandon it if it is still unfinished and you are choosing to leave it behind
 [A IT12355<1][O][G 50.66,34.94 Darkshore][L 52.38,33.39 Darkshore]Open the *Blackwood Grain Stores*. Loot it for the Blackwood Grain Sample \\ Looting this will spawn 2 *Blackwood Furbolgs* that will aggro and run towards you. Be ready to fight them or reset them \\ If you see *Xabraxxis* yell in chat or see someone fighting him, help them. Open the *Xabraxxis' Demon Bag* he drops on the ground. Loot it for the *Talisman of Corruption* \\ Collect [CI12342,1]
 [A IT12355>0][A Druid][OC][G 37.7,40.7 Darkshore]Talk to *Alanndarian Nightsong* \\ Turn in [QT6123 Gathering the Cure]
-[A IT12355>0][A Druid][OC]Abandon Gathering the Cure
+[A IT12355>0][A Druid][OC]If *Gathering the Cure* is complete, turn it in to *Alanndarian Nightsong* above; only abandon it if it is still unfinished and you are choosing to leave it behind
 [G 51.48,38.26 Darkshore]Kill *Den Mother* \\ Be careful as the *Thistle Cubs* can cast *Ravage*, a melee instant attack which stuns you for 2 seconds \\ [QC2139,1 Tharnariun's Hope]
 [A IT12355<1][O][G 51.83,33.5 Darkshore][L 52.38,33.39 Darkshore]Open the *Blackwood Nut Stores*. Loot it for the Blackwood Nut Sample \\ Looting this will spawn 2 *Blackwood Furbolgs* that will aggro and run towards you. Be ready to fight them or reset them \\ If you see *Xabraxxis* yell in chat or see someone fighting him, help them. Open the *Xabraxxis' Demon Bag* he drops on the ground. Loot it for the *Talisman of Corruption* \\ Collect [CI12343,1]
 [A IT12355<1][O][G 52.86,33.41 Darkshore][L 52.38,33.39 Darkshore]Open the *Blackwood Fruit Stores*. Loot it for the Blackwood Fruit Sample \\ Looting this will spawn 2 *Blackwood Furbolgs* that will aggro and run towards you. Be ready to fight them or reset them \\ If you see *Xabraxxis* yell in chat or see someone fighting him, help them. Open the *Xabraxxis' Demon Bag* he drops on the ground. Loot it for the *Talisman of Corruption* \\ Collect [CI12341,1]

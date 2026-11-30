@@ -119,7 +119,7 @@ Kill Plainstriders. Make sure you have at least 1 light feather for later \\ Col
 [O]Keep an eye out for The Powers Below. It's a low droprate, free quest \\ Collect 1x *Book: The Powers Below* \\ Accept [QA968 The Powers Below]
 [OC][L 38.6,80.5 Darkshore]Kill Grizzled Thistle Bears. Loot them for Scalps \\ [QC1003,1 Buzzbox 525]
 [G 38.3,87.12 Darkshore]Enter The Master's Glaive and clear mobs around the altar in the center \\ [QC944,1 The Master's Glaive]
-Drop the scrying bowl from your inventory on the ground \\ Turn in [QT944 The Master's Glaive] \\ Accept [QA949 The Twilight Camp]
+Use the *Phial of Scrying* from your bags to create the *Scrying Bowl*, then click the *Scrying Bowl* on the ground \\ Turn in [QT944 The Master's Glaive] \\ Accept [QA949 The Twilight Camp][UI5251-]
 [G 38.55,86.03 Darkshore]Click on the book on top of the pedestal. Be careful that Therylune doesnt run off if you started it already \\ Turn in [QT949 The Twilight Camp] \\ Accept [QA950 Return to Onu]
 [G 38.65,87.34 Darkshore]Talk to *Therylune* \\ Accept [QA945 Therylune's Escape]
 Finish the escort quest \\ When you kill the last mob leading out of the glaive, make a campfire and cook all of the meat/eggs you still have to level your cooking skill \\ You need 50 cooking skill for a free quest in Darkshire \\ [QC945,1 Therylune's Escape]

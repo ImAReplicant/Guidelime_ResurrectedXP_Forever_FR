@@ -57,8 +57,8 @@ Guidelime.registerGuide([==[
 [G 34.49,84.25 Elwynn Forest][G 34.66,84.48 Elwynn Forest]Talk to *"Auntie" Bernice Stonefield* and *Ma Stonefield* \\ Accept [QA85 Lost Necklace] \\ Accept [QA88 Princess Must Die!]
 [A Warrior,Rogue][A IT2862<1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
 [A Paladin][A IT3239<1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Sharpening Stones* \\ Collect 5x *Rough Sharpening Stone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Weightstones* (optional) \\ Collect 5x *Rough Weightstone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
 [A Warrior,Rogue][A IT2862][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing)[UI2862-]
 [A Paladin][A IT3239][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing)[UI3239-]
 [OC][L 37.81,85.4 Elwynn Forest]Kill *Kobold Tunnelers* and *Kobold Miners*. Loot them for their *Kobold Candles* and *Gold Dust* \\ [QC60,1 Kobold Candles] \\ [QC47,1 Gold Dust Exchange] \\ [QC91775,2-] \\ While on *Book Return*, also loot any *Lost Books* you still need.
@@ -68,8 +68,8 @@ Guidelime.registerGuide([==[
 [A Priest,Mage,Warlock][OC][L 42.36,89.37 Elwynn Forest]Talk to *Joshua Maclure* \\ [V]Buy as much *Ice Cold Milk* as you can afford[TAR258-]
 [A Warrior,Rogue][A IT2862<1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
 [A Paladin][A IT3239<1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Sharpening Stones* \\ Collect 5x *Rough Sharpening Stone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Weightstones* (optional) \\ Collect 5x *Rough Weightstone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
 [A Warrior,Rogue][A IT2862][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing)[UI2862-]
 [A Paladin][A IT3239][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing)[UI3239-]
 [OC][L 37.81,85.4 Elwynn Forest]Kill *Kobold Tunnelers* and *Kobold Miners*. Loot them for their *Kobold Candles* and *Gold Dust* \\ [QC60,1 Kobold Candles] \\ [QC47,1 Gold Dust Exchange] \\ [QC91775,2-] \\ While on *Book Return*, also loot any *Lost Books* you still need.
@@ -78,8 +78,8 @@ Guidelime.registerGuide([==[
 [G 34.95,83.86 Elwynn Forest]Talk to *Gramma Stonefield* inside \\ Turn in [QT111 Speak with Gramma] \\ Accept [QA107 Note to William]
 [A Warrior,Rogue][A IT2862<1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
 [A Paladin][A IT3239<1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Sharpening Stones* \\ Collect 5x *Rough Sharpening Stone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Weightstones* (optional) \\ Collect 5x *Rough Weightstone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
 [A Warrior,Rogue][A IT2862][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing)[UI2862-]
 [A Paladin][A IT3239][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing)[UI3239-]
 [OC][L 39.14,82.87 Elwynn Forest]Kill *Kobold Tunnelers* and *Kobold Miners*. Loot them for their *Kobold Candles* and *Gold Dust* \\ [QC60,1 Kobold Candles] \\ [QC47,1 Gold Dust Exchange] \\ [QC91775,2-] \\ While on *Book Return*, also loot any *Lost Books* you still need.
@@ -141,8 +141,8 @@ Guidelime.registerGuide([==[
 [G 47.5,62.2 Elwynn Forest]Talk to *Jason Mathers* \\ Turn in [QT99128 Slimy Menace] \\ Accept [QA99129 A Man About a Murloc]
 [A Warrior,Rogue][A IT2862<1][OC]Kill *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
 [A Paladin][A IT3239<1][OC]Kill *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Sharpening Stones* \\ Collect 5x *Rough Sharpening Stone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Weightstones* (optional) \\ Collect 5x *Rough Weightstone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
 [A Warrior,Rogue][A IT2862][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing)[UI2862-]
 [A Paladin][A IT3239][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing)[UI3239-]
 [OC][G 61.65,53.61,15 Elwynn Forest]Enter the Jasperlode Mine
@@ -155,8 +155,8 @@ Guidelime.registerGuide([==[
 [OC][L 58.56,53.29 Elwynn Forest]Travel back to the hills you just ran over for a shortcut to eastern Elwynn Forest \\ (Only if you turned in Rare Books)
 [A Warrior,Rogue][A IT2862<1][OC]Kill *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)
 [A Paladin][A IT3239<1][OC]Kill *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Sharpening Stones* \\ Collect 5x *Rough Sharpening Stone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Weightstones* (optional) \\ Collect 5x *Rough Weightstone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)
 [A Warrior,Rogue][A IT2862][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)[UI2862-]
 [A Paladin][A IT3239][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)[UI3239-]
 [OC][L 61.82,53.87 Elwynn Forest]Exit Jasperlode Mine \\ (Only if you are in Jasperlode Mine)
@@ -292,8 +292,9 @@ Guidelime.registerGuide([==[
 [A Paladin][G 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train 2h Swords[TAR11867-]
 [A Rogue][OC][L 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train 1h Swords \\ (Only if you have at least 55s)[TAR11867-]
 [A Priest][G 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train Staves[TAR11867-]
-[A Mage,Warlock][OC][L 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ Train 1h Swords and Staves \\ (Only if you have at least 20s)[TAR11867-]
-[A Mage,Warlock][G 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train Staves[TAR11867-]
+[A Mage][O][L 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ Train 1h Swords [LE OneHandedSwords 1 -] \\ (Only if you have at least 20s)[TAR11867-]
+[A Warlock][OC][L 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ Train 1h Swords and Staves \\ (Only if you have at least 20s)[TAR11867-]
+[A Warlock][G 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train Staves[TAR11867-]
 [A Priest,Mage,Warlock][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following if you can afford it: \\ *Minor Wizard Oil* and *Smoked Sagefish* \\ Also check for any high DPS *Wand* upgrades that you can use now/soon \\ These will provide a high DPS increase in early levels. If you don't want to or can't do this, skip this step \\ Collect [CI20744,1] \\ Collect [CI21072,20][TAR15659-]
 [A Rogue][OC][L 64.2,68.6 Stormwind City]Talk to *Gunther Weller* \\ Buy a *Hatchet* from him. Equip it later when you're level 11 \\ Alternatively, check the Auction House for something better or cheaper \\ Make sure you save 6s for training later \\ Collect [CI853,1] \\ (If it is an upgrade) \\ (Skip if you are already level 11 or higher)[TAR1289-]
 [A Rogue][OC][L 64.2,68.6 Stormwind City]Talk to *Gunther Weller* \\ Buy a *Hatchet* from him \\ Alternatively, check the Auction House for something better or cheaper \\ Make sure you save 6s for training later \\ Collect [CI853,1] \\ (If it is an upgrade) \\ (From level 11)[TAR1289-]

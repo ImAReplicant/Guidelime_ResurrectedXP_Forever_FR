@@ -55,7 +55,7 @@ Guidelime.registerGuide([==[
 [G 80.09,64.16,60 Loch Modan]Tuer *Busards des montagnes* \\ Vous devez terminer cette quête et revenir vers *Daryl le Jeune* dans les 15 minutes. Si vous échouez, l'abandonner et la reprendre \\ [QC257,1 La fanfaronnade d'un chasseur]
 [G 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Rendre [QT257 La fanfaronnade d'un chasseur]
 [A Cooking<50][G 82.5,63.37 Loch Modan]Parler à *Xandar Bonnebarbe* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez lui \\ Sert à fabriquer *Feux de camp basiques* sur les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1685-]
-[A Hardcore]Retourner à l'auberge [H Thelsamar]
+[A Hardcore][OC]Retourner à l'auberge [H Thelsamar] \\ (Only if your Hearthstone is ready and bound to Thelsamar; otherwise walk back to Thelsamar to *Jern Hornhelm* and tick this step)
 [A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes*[TAR6491-]
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Parler à *Jern Casque-à-cornes* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
 [L 33.94,50.95 Loch Modan][TAR1572-]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Ironforge]

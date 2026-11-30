@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 36-37 Vallée de Strangleronce II]
-[G 67.91,17.5,25 Ironforge][G 69.93,21.25 Ironforge]Parler à *Roetten Martel-de-pierre* \\ *Roetten Martel-de-pierre* patrouille dans la salle des Explorateurs \\ Accepter [QA1453 Les affaires de Récupérateurs SA en Désolace]
+[O][L 67.91,17.5 Ironforge][L 69.93,21.25 Ironforge]Talk to *Roetten Stonehammer* in Ironforge (*Roetten Stonehammer* patrols the Hall of Explorers) \\ Accepter [QA1453 Les affaires de Récupérateurs SA en Désolace] \\ (If entering from Northwatch in The Barrens without this quest, you may skip/tick it off, but skipping *Reclaimers' Business in Desolace* forfeits both *Reagents for Reclaimers Inc.* and *The Karnitol Shipwreck* at *Kreldig Ungor*.)
 [A Warrior][OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Austrivage \\ (uniquement si vous êtes sur La Vigie des vents)[TAR1573-]
 [A Warrior][G 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ Rendre [QT1791 La Vigie des vents] \\ Accepter [QA1712 Cyclonien]
 [A Warrior][G 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ Accepter [QA1712 Cyclonien]
@@ -15,13 +15,14 @@ Guidelime.registerGuide([==[
 [A Mage][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Désolace \\ (uniquement si vous connaissez Téléportation : Darnassus) \\ (uniquement si vous n'êtes pas sur Tort-tue) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)[TAR3838-]
 [A Mage][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers le pic des Serres-Rocheuses \\ (uniquement si vous connaissez Téléportation : Darnassus) \\ (uniquement si vous êtes sur Tort-tue) \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)[TAR3838-]
 [A Mage][OC]Se téléporter à Hurlevent \\ (uniquement si vous êtes à Forgefer)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 76.61,51.28,10 Ironforge]Prendre le tram vers Hurlevent \\ (ignorer si vous êtes déjà à Sombrivage) \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 22.61,56.08 Stormwind City]Prendre le bateau pour Sombrivage \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 76.61,51.28 Ironforge]Go to the Deeprun Tram entrance and take the tram to Stormwind \\ (Skip if you are entering from The Barrens) \\ (ignorer si vous êtes déjà à Sombrivage) \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 22.61,56.08 Stormwind City]Go to the Stormwind dock and take the boat to Darkshore \\ (Skip if you are entering from The Barrens) \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)
 [A Mage][OC][L 22.61,56.08 Stormwind City]Prendre le bateau pour Sombrivage \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses) \\ (uniquement si vous êtes à Hurlevent)
-[OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers le pic des Serres-Rocheuses \\ (uniquement si vous êtes sur Tort-tue) \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)[TAR3841-]
+[OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers le pic des Serres-Rocheuses \\ (uniquement si vous êtes sur Tort-tue) \\ (Skip if you are entering from The Barrens) \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)[TAR3841-]
 [OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Si vous n'avez pas pris le point de vol de la Désolace plus tôt, prendre le vol vers les Serres-Rocheuses à la place \\ Prendre le vol vers la Désolace \\ (uniquement si vous n'êtes pas sur Tort-tue) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)[TAR3841-]
 [OC]Abandonner les quêtes de Dalaran suivantes que vous n'avez pas terminées \\ Abandonner Arcanes affamées \\ Abandonner Un échantillon vert \\ Abandonner Cœur de la perturbation \\ Abandonner Puissance accablante
 [O]Cocher cette étape en arrivant aux Serres-Rocheuses ou en Désolace.
+[O][L 50.29,52.94 Stonetalon Mountains]If entering from Northwatch in The Barrens: ride north through The Barrens and west into Stonetalon Mountains to the dirt path north of Sun Rock Retreat (50.29,52.94), then continue west to *Pocket Litter* (40.75,52.58) \\ Stay well north of and avoid the Horde town of Sun Rock Retreat (especially on Hardcore)
 [OC][L 50.29,52.94 Stonetalon Mountains]Monter par le chemin de terre au nord de la retraite du Rocher-du-Soleil
 [OC][L 40.75,52.58 Stonetalon Mountains]Cliquer sur *Litière de poche* sur la caisse \\ Rendre [QT79192 Tort-tue] \\ Accepter [QA79980 Décaniller]
 [OC][L 40.19,50.8 Stonetalon Mountains]Suivre le sentier à travers les montagnes
@@ -113,15 +114,17 @@ Guidelime.registerGuide([==[
 [OC][G 64.66,10.54 Desolace]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Tanaris) (ignorer si vous êtes déjà aux Mille Pointes)
 [OC][L 64.66,10.54 Desolace]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F]Tanaris \\ (ignorer si vous êtes déjà aux Mille Pointes)[TAR6706-]
 [OC][G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes
-[O]Cocher cette étape en arrivant aux plaines Chatoyantes.
-[G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Rendre [QT1112 Les pièces détachées de Kravel]
-[G 80.18,75.88 Thousand Needles]Parler à *Pozzik* \\ Rendre [QT1183 Mécénat gobelin] \\ Accepter [QA1186 Le dix-huitième pilote]
-[G 80.33,76.1 Thousand Needles]Parler à *Razzeric* \\ Rendre [QT1186 Le dix-huitième pilote] \\ Accepter [QA1187 Les trucs de Razzeric]
-[G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Accepter [QA1114 Une livraison pour les gnomes]
-[G 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Rendre [QT1114 Une livraison pour les gnomes]
-[G 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Accepter [QA1106 Martek l'Exilé]
-[G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Accepter [QA1115 Le marchand de rumeurs]
+Tick this step when you arrive at the Shimmering Flats (or tick to skip if already in Tanaris).
+[O][L 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Rendre [QT1112 Les pièces détachées de Kravel] \\ (Skip/tick if you entered early at Northwatch without *Parts for Kravel*)
+[O][L 80.18,75.88 Thousand Needles]Parler à *Pozzik* \\ Rendre [QT1183 Mécénat gobelin] \\ Accepter [QA1186 Le dix-huitième pilote] \\ (Skip/tick if you did not complete *Goblin Sponsorship* in Booty Bay)
+[O][L 80.33,76.1 Thousand Needles]Parler à *Razzeric* \\ Rendre [QT1186 Le dix-huitième pilote] \\ Accepter [QA1187 Les trucs de Razzeric] \\ (Skip/tick if you did not have *Goblin Sponsorship*)
+[O][L 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Accepter [QA1114 Une livraison pour les gnomes] \\ (Skip/tick if you did not turn in *Parts for Kravel*)
+[O][L 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Rendre [QT1114 Une livraison pour les gnomes] \\ (Skip/tick if you did not have *Delivery to the Gnomes*)
+[O][L 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Accepter [QA1106 Martek l'Exilé] \\ (Skip/tick if you entered early at Northwatch without *Salt Flat Venom* and *Hardened Shells*, or already accepted 1106)
+[O][L 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Accepter [QA1115 Le marchand de rumeurs] \\ (Skip/tick if you did not turn in *Delivery to the Gnomes*)
 [OC][G 51.01,29.34 Tanaris]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà aux Tarides) (ignorer si vous êtes déjà dans la vallée de Strangleronce)
 [OC][L 51.01,29.34 Tanaris]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers [F]Cabestan \\ (ignorer si vous êtes déjà aux Tarides) \\ (ignorer si vous êtes déjà dans la vallée de Strangleronce)[TAR7823-]
-[OC][G 63.74,38.66 The Barrens]Prendre le bateau vers la baie du Butin
+[OC][G 63.74,38.66 The Barrens]Go to the Ratchet dock
+[L 63.74,38.66 The Barrens]Prendre le bateau vers la baie du Butin \\ (Tick this off once you arrive in Booty Bay)
+[O][L 27.53,77.79 Stranglethorn Vale][TAR2859-]After arriving in Booty Bay, if you still have the Duskwood quests (*Armed and Ready* / *Morbent Fel*) at the start of *36-37 Stranglethorn Vale II*, talk to *Gyll* and fly to [F Westfall] (if known) to reach *Sven Yorgen* in western Duskwood, or take the road north through Stranglethorn Vale into Duskwood. If you skipped those Duskwood quests, head north to the Rebel Camp (or the first applicable *36-37 Stranglethorn Vale II* step) instead.
 ]==], "RestedXP Forever Donjons (A) FR")

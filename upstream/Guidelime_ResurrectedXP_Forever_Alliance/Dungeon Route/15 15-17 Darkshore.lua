@@ -14,7 +14,7 @@ Guidelime.registerGuide([==[
 [A IT12238>5][G 36.1,44.93 Darkshore]Talk to *Gubber Blump* \\ Accept [QA1141 The Family and the Fishing Pole] \\ Turn in [QT1141 The Family and the Fishing Pole]
 [G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Accept [QA3524 Washed Ashore]
 [G 36.34,45.57 Darkshore]Talk to *Caylais Moonfeather* \\ Get the [P Auberdine] flight path[TAR3841-]
-[A Human,Dwarf,Skyborne,Hunter][OC][G 40.75,70.49,40 Darkshore]Send your pet to attack a *Thistle Bear*. Once your pet is stunned by the *Thistle Bear*, abandon your pet and start taming it \\ [T]Cast *Tame Beast* on a *Thistle Bear* to tame it \\ (Skip this if you already know Bite (Rank 2))[TAR2163-]
+[A Human,Dwarf,Skyborne,Hunter][O][L 40.75,70.49 Darkshore]Optional pet swap to learn *Claw (Rank 2)* (skip/tick this step if you already know *Bite (Rank 2)* or want to keep your current pet): only if opting in, send your pet to attack a *Thistle Bear*, abandon your current pet once stunned, and cast *Tame Beast* on the *Thistle Bear* to tame it and learn *Claw (Rank 2)*[TAR2163-]
 [G 36.09,51.5,60 Darkshore]Kill *Pygmy Tide Crawlers* and *Young Reef Crawlers*. Loot them for their *Crawler Legs* \\ You may need to go in the water for them \\ Even if some of these are gray, still complete the quest as it is part of a chain \\ [QC983,1 Buzzbox 827]
 [G 36.37,50.92 Darkshore]Open the *Beached Sea Creature*. Loot it for the *Sea Creature Bones* \\ [QC3524,1 Washed Ashore]
 [OC]Use *Tharnariun's Hope* on a *Rabid Thistle Bear* \\ You can waste the trap and make the quest impossible to complete! If it happens to you you need to return to the questgiver and ask for another trap \\ [QC2118,1 Plagued Lands][UI7586-]

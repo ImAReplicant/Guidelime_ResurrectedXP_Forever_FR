@@ -4,12 +4,11 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 42-44 Strangleronce/Marais des Chagrins]
 [A Mage][OC]Se téléporter à Forgefer
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh]Prendre le bateau vers le port de Menethil \\ (ignorer si vous êtes déjà à Forgefer)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh]Go to the Theramore dock \\ (ignorer si vous êtes déjà à Forgefer)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 71.4,56.1 Dustwallow Marsh]Prendre le bateau vers le port de Menethil \\ (ignorer si vous êtes déjà à Forgefer)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Aller à l'emplacement indiqué (ignorer si vous êtes déjà à Forgefer)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Forgefer[TAR1571-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Forgefer \\ (Skip if you are already in Ironforge: tick it off)[TAR1571-]
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Accepter [QA707 Ironband a besoin de vous !]
-[G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Accepter [QA2398 Les nains perdus]
-[G 74.18,9.37 Ironforge]Parler à *Krom Rudebras* \\ Accepter [QA1360 Des Trésors à recouvrer]
 [O][L 69.93,21.25 Ironforge]Parler à *Roetten Martel-de-pierre*, qui patrouille dans la salle des Explorateurs. Apporter *Caisse de Leftwitch* ; le retirer d'abord de la banque si besoin \\ Rendre [QT1467 Des réactifs pour les Récupérateurs] \\ Cocher cette livraison si vous la laissez pour plus tard.
 [O][L 50.83,5.62 Ironforge]Parler à *Gerrig Poigne-d'os* \\ Rendre [QT653 Les alliés de Myzrael] \\ Accepter [QA687 Theldurin l'Egaré]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
@@ -38,18 +37,21 @@ Guidelime.registerGuide([==[
 [G 36.5,48.35,15 Loch Modan][G 37.07,49.38 Loch Modan]Parler à *Ghak Touchesoins* \\ Accepter [QA2500 Les réactifs des Terres ingrates]
 [OC][G 65.93,65.62,80 Loch Modan]Se rendre au site de fouilles d'Ironband
 [G 65.93,65.62 Loch Modan]Parler à *Prospecteur Baguefer* \\ Rendre [QT707 Ironband a besoin de vous !] \\ Accepter [QA738 Trouver Agmond]
-[O]Tuer *Busards*. Les fouiller pour leurs *Gésiers* et *Wings* \\ Tuer *Coyotes*. Les fouiller pour leurs *Crocs* \\ [QC2500,1 Les réactifs des Terres ingrates] \\ Récupérer [CI3404,4] \\ [QC2500,2 Les réactifs des Terres ingrates]
 [OC][G 46.71,76.9,65 Loch Modan]Passer par ce point de passage
 [OC][G 49.23,7.8 Badlands][L 47.04,79.27 Loch Modan]Se rendre aux Terres ingrates
+[G 54.62,12.85 Badlands]Parler à *Dorgaron* \\ Accepter [QA97617 Safety Checks]
+[O]Tuer *Busards*. Les fouiller pour leurs *Gésiers* et *Wings* \\ Tuer *Coyotes*. Les fouiller pour leurs *Crocs* \\ [QC2500,1 Les réactifs des Terres ingrates] \\ Récupérer [CI3404,4] \\ [QC2500,2 Les réactifs des Terres ingrates]
 [G 53.42,43.39 Badlands][G 53.8,43.3 Badlands]Parler à *Prospecteur Ryedol* et *Sigrun Taillefer* \\ Accepter [QA719 Un nain et ses outils] \\ Accepter [QA718 Mirages]
-[OC][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Tuer *Shadowforge Dwarves*. Les fouiller pour *Pioche porte-bonheur de Ryedol* \\ [QC719,1 Un nain et ses outils]
+[O][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Kill *Shadowforge Dwarves*. Loot them for *Ryedol's Lucky Pick* and *Unstudied Artifacts* \\ You don't have to loot all *Unstudied Artifacts* now \\ [QC719,1 Un nain et ses outils]
+[O]Kill *Shadowforge Dwarves* for *Unstudied Artifacts* while in the camp (you will finish any remaining artifacts at Murdaloc's camp later). \\ [QC97617,1 Safety Checks]
 [G 53.03,33.94 Badlands]Cliquer sur *Carte chiffonnée* au sol \\ Accepter [QA720 Un signe d'espoir]
-[G 43.46,30.54,40 Badlands]Tuer *Shadowforge Dwarves*. Les fouiller pour *Pioche porte-bonheur de Ryedol* \\ [QC719,1 Un nain et ses outils]
+[G 53.03,34.66 Badlands]Click the *Explorers' League Supplies* inside the tent. Loot it for the *Explorers' League Mining Helmet* \\ [QC97617,2 Safety Checks]
+[G 43.46,30.54,40 Badlands]Kill *Shadowforge Dwarves*. Loot them for *Ryedol's Lucky Pick* and *Unstudied Artifacts* \\ You don't have to loot all *Unstudied Artifacts* now \\ [QC719,1 Un nain et ses outils]
 [OC][G 66.92,23.45,50 Badlands]Se rendre au camp Kosh
 [G 66.92,23.45 Badlands][L 66.6,21.49 Badlands][L 66.6,22.03 Badlands][L 66.16,21.89 Badlands]Fouiller *Caisse de fournitures* au sol \\ Les *Caisse de fournitures* peuvent apparaître à quelques endroits du camp Kosh \\ [QC718,1 Mirages]
 [G 53.8,43.3 Badlands][G 53.42,43.39 Badlands]Parler à *Sigrun Taillefer* et *Prospecteur Ryedol* \\ Rendre [QT718 Mirages] \\ Accepter [QA733 Demandes variées] \\ Rendre [QT719 Un nain et ses outils] \\ Rendre [QT720 Un signe d'espoir]
-[G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Accepter [QA1108 Indurium]
 [O][L 42.22,52.69 Badlands]Parler à *Martek l'Exilé*. Apporter *Lettre de Féplouf Zéboulon* ; le retirer d'abord de la banque si besoin \\ Rendre [QT1106 Martek l'Exilé] \\ Cocher cette livraison si vous la laissez pour plus tard.
+[G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Accepter [QA1108 Indurium] \\ (If you arrived without *Martek the Exiled* (1106), tick off *Indurium* and its downstream trogg/*News for Fizzle* steps.)
 [A IT4611>8][G 42.39,52.93 Badlands]Parler à *Rigglefuzz* \\ Garder la récompense *Bombe aveuglante* de cette quête pour tuer *Roi Bangalash* à Strangleronce plus tard \\ Accepter [QA705 Pêche aux perles] \\ Rendre [QT705 Pêche aux perles]
 [A IT4852][OC]Garder *Bombe aveuglante* obtenu par cette quête. Il permet de *Peur* toutes les bêtes dans le rayon cible pendant 10 secondes. Cette peur ne se rompt pas aux dégâts
 [G 42.39,52.93 Badlands]Parler à *Rigglefuzz* \\ Accepter [QA703 Ailes de busard grillées]
@@ -58,13 +60,15 @@ Guidelime.registerGuide([==[
 [O]Tuer *Boss Tho'grun*. Le fouiller pour son *Signe de la Terre* \\ *Boss Tho'grun* patrouille dans toutes les Terres ingrates \\ [QC732,1 Tremblement de terre]
 [G 50.89,62.4 Badlands]Cliquer sur *Squelette de nain décrépi* \\ Rendre [QT738 Trouver Agmond] \\ Accepter [QA739 Murdaloc]
 [OC]Tuer *Troggs Cavepierres*. Les fouiller pour leur *Indurium* \\ Ne pas faire de détour pour réunir tous les *Indurium* maintenant. Vous terminerez bientôt \\ [QC1108,1 Indurium]
-[G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres* \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc]
+[G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres*. Les fouiller pour leurs *Unstudied Artifacts* \\ They can also drop a *Primitive Drawing*. Use it to start the quest. Don't worry if you dont find it now \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc] \\ [QC97617,1 Safety Checks] \\ Récupérer 1x *Primitive Drawing* \\ Accepter *Terror of the Desert Skies* (facultatif)
+[G 49.26,68.22 Badlands]Fouiller *Pristine Mattock* au sol \\ [QC97617,3 Safety Checks]
 [O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT687 Theldurin l'Egaré] \\ Accepter [QA692 Les fragments perdus] \\ Accepter [QA709 La solution à la malédiction] \\ Prendre La solution à la malédiction même si vous passez Les fragments perdus ; cocher les étapes facultatives de la chaîne passée.
 [O][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragés*. Les fouiller pour leurs *Scroll Fragments* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus] \\ Si vous avez pris Indurium, tuer aussi *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour *Indurium* en allant des élémentaires aux troggs.
 [O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT692 Les fragments perdus]
 [G 53,72.2,50 Badlands]Tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres*. Les fouiller pour leur *Indurium* \\ [QC1108,1 Indurium]
 [G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Rendre [QT1108 Indurium] \\ Accepter [QA1137 Des nouvelles pour Fizzle]
 [G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Vous devrez peut-être attendre la fin du roleplay \\ Accepter [QA1137 Des nouvelles pour Fizzle]
+[G 54.62,12.85 Badlands]Parler à *Dorgaron* \\ Rendre [QT97617 Safety Checks]
 [A IT3829][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA713 La tête froide l'emporte toujours] \\ Rendre [QT713 La tête froide l'emporte toujours]
 [A IT4389][O][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA714 Un Gyro... quoi ?] \\ Rendre [QT714 Un Gyro... quoi ?]
 [G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA710 Étude des éléments : la roche]

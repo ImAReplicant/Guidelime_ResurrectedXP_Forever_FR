@@ -68,7 +68,7 @@ Guidelime.registerGuide([==[
 [A IT5352][O]Use the *Book: The Powers Below* to start the quest \\ Accept [QA968 The Powers Below][UI5352-]
 [A IT3397>3][G 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Turn in [QT484 Young Crocolisk Skins]
 [A Mage][A IT17031][OC]Teleport to Ironforge
-[OC][L 9.49,59.69 Wetlands][L 33.94,50.95 Loch Modan]Talk to *Shellei Brondir* \\ Fly to [F]Ironforge[TAR1571-][TAR1572-]
+[OC][L 9.49,59.69 Wetlands][L 33.94,50.95 Loch Modan]Talk to *Shellei Brondir* in Menethil Harbor or *Thorgrum Borrelson* in Thelsamar \\ Fly to [F]Ironforge[TAR1571-][TAR1572-]
 [OC][L 24.94,73.66 Ironforge]Gather 4 *Minor Mana Potions* and 2 *Elixir of Minor Fortitudes* \\ You can buy these from the Auction House or trade players for them \\ If you are unable to acquire them, skip this step \\ Collect [CI2455,4] \\ Collect [CI2458,2]
 [A Human,Dwarf,Gnome,Skyborne,Warrior][G 61.18,89.51 Ironforge]Talk to *Buliwyf Stonehand* inside \\ [T]Train 2h Axes[TAR11865-]
 [A NightElf,Warrior][G 61.18,89.51 Ironforge]Talk to *Buliwyf Stonehand* inside \\ [T]Train 2h Axes \\ Train 2h Maces[TAR11865-]

@@ -3,8 +3,8 @@ Guidelime.registerGuide([==[
 [D Route speedrun RestedXP Forever (sans donjons), 1-60. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 5-11 Dun Morogh]
-[A Paladin,Hunter,Rogue,Priest,Mage,Druid][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
 [A Human,NightElf,Skyborne][OC]Vous avez choisi un guide prévu pour les gnomes et les nains. Choisir la même zone de départ que celle où vous commencez
+[A Dwarf,Gnome,Paladin,Hunter,Rogue,Priest,Mage,Druid][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
 [G 29.93,71.2 Dun Morogh]Parler à *Sten Rudebras* \\ Accepter [QA179 Tailleur chez les nains]
 [A Warrior,Shaman,Warlock][OC][G 28.79,68.8,12 Dun Morogh]Passer par ce point de passage
 [A Warrior,Shaman,Warlock][OC][G 28.94,68.39,12 Dun Morogh]Entrer à Anvilmar
@@ -20,8 +20,8 @@ Guidelime.registerGuide([==[
 [A Warrior][OC]Retourner à l'auberge [H Coldridge Valley]
 [A Warlock][A Softcore][OC]Retourner à l'auberge [H Coldridge Valley]
 [G 29.53,73.29,60 Dun Morogh][G 28.56,75.78,60 Dun Morogh][G 27.56,74.33,60 Dun Morogh][G 28.56,72.49,60 Dun Morogh]Tuer *Jeunes loups dépenaillés*. Les fouiller pour leur *Viande de loup coriace* \\ [QC179,1 Tailleur chez les nains]
-[A Warlock][A Softcore][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
-[A Warrior][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
+[A Dwarf,Gnome,Warlock][A Softcore][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
+[A Dwarf,Gnome,Warrior][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
 [G 29.53,73.29,60 Dun Morogh][G 28.56,75.78,60 Dun Morogh][G 27.56,74.33,60 Dun Morogh][G 28.56,72.49,60 Dun Morogh][XP2 Farmer jusqu'au niveau 2]
 [A Priest,Mage,Warlock][OC][L 30.09,71.56 Dun Morogh]Parler à *Adlin Fièroblique* \\ Vendre les objets inutiles \\ Acheter 15 *Eau de source* chez lui \\ Farmer des *Jeunes loups dépenaillés* en plus si vous n'avez pas assez d'argent \\ Récupérer [CI159,15][TAR829-]
 [A Shaman][OC][L 30.09,71.56 Dun Morogh]Parler à *Adlin Fièroblique* \\ Vendre les objets inutiles \\ Acheter 10 *Eau de source* chez lui \\ Farmer des *Jeunes loups dépenaillés* en plus si vous n'avez pas assez d'argent \\ Récupérer [CI159,10][TAR829-]
@@ -52,7 +52,7 @@ Guidelime.registerGuide([==[
 [A Warlock][A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes* \\ S'assurer d'être dans la vallée de Coldridge quand vous mourez ! Sinon vous serez envoyé au cimetière de Kharanos[TAR6491-]
 [A Gnome,Warlock][G 28.65,66.14 Dun Morogh]Parler à *Alamar Grimm* à l'étage \\ Rendre [QT1599 Les débuts] \\ Rendre [QT3115 Note de service contaminée]
 [A Human,NightElf,Dwarf,Skyborne,Warlock][G 28.65,66.14 Dun Morogh]Parler à *Alamar Grimm* à l'étage \\ Rendre [QT1599 Les débuts]
-[A Warlock][A Hardcore][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
+[A Dwarf,Gnome,Warlock][A Hardcore][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
 [G 22.6,71.43 Dun Morogh]Parler à *Talin Oeil-perçant* \\ Rendre [QT233 La distribution du courrier de la Vallée des Frigères] \\ Accepter [QA183 Chasseur de sangliers] \\ Accepter [QA234 La distribution du courrier de la Vallée des Frigères]
 [G 22.28,72.55,45 Dun Morogh]Tuer *Petits sangliers des rochers* \\ [QC183,1 Chasseur de sangliers]
 [G 22.6,71.43 Dun Morogh]Parler à *Talin Oeil-perçant* \\ Rendre [QT183 Chasseur de sangliers]
@@ -61,10 +61,10 @@ Guidelime.registerGuide([==[
 [A Warlock][G 25.08,75.71 Dun Morogh]Parler à *Grelin Blanchebarbe* \\ Rendre [QT234 La distribution du courrier de la Vallée des Frigères]
 [A Hunter][OC][G 25.86,78.2,45 Dun Morogh][G 26.03,79.85,45 Dun Morogh][G 23.72,80.26,45 Dun Morogh][G 22.68,78.89,45 Dun Morogh][G 21.03,76.46,45 Dun Morogh][G 20.67,75.84,45 Dun Morogh]Tuer *Jeunes trolls Crins-de-givre* \\ [QC182,1 La caverne des trolls]
 [A Hunter][L 25.86,78.2 Dun Morogh][L 23.72,80.26 Dun Morogh][L 20.67,75.84 Dun Morogh][XP4 Farmer jusqu'au niveau 4]
-[A Paladin,Hunter,Shaman,Warlock][G 24.98,75.96 Dun Morogh]Parler à *Nori Fièroblique* \\ Cela lance un minuteur de 5 minutes pour la quête. Ne PAS passer en AFK et ne pas se déconnecter pendant les 5 prochaines minutes \\ Accepter [QA3364 Une livraison de thé brûlant]
+[A Paladin,Hunter,Shaman,Warlock][G 24.98,75.96 Dun Morogh]Parler à *Nori Fièroblique* \\ Cela lance un minuteur de 5 minutes pour la quête. Ne PAS passer en AFK et ne pas se déconnecter pendant les 5 prochaines minutes \\ Accepter [QA3364 Une livraison de thé brûlant] \\ If the 5-minute timer expires, abandon the failed Scalding Mornbrew Delivery quest and re-accept it from Nori Pridedrift, or tick off both Scalding Mornbrew Delivery and Bring Back the Mug to skip this timed chain
 [A Paladin,Hunter,Shaman,Warlock][OC][G 28.79,68.8,12 Dun Morogh]Passer par ce point de passage
 [A Paladin,Hunter,Shaman,Warlock][OC][G 28.94,68.39,12 Dun Morogh]Vous avez 5 minutes pour revenir à Anvilmar avant que *Thé brûlant de Durnan* n'expire \\ Entrer à Anvilmar
-[A Paladin,Hunter,Shaman,Warlock][G 28.77,66.38 Dun Morogh]Parler à *Durnan Coupefourrure* à l'intérieur \\ Rendre [QT3364 Une livraison de thé brûlant] \\ Accepter [QA3365 Rapporter la Tasse]
+[A Paladin,Hunter,Shaman,Warlock][G 28.77,66.38 Dun Morogh]Parler à *Durnan Coupefourrure* à l'intérieur \\ If the 5-minute timer expired, abandon the failed quest and return to Nori Pridedrift to re-accept it, or tick off both this step and Bring Back the Mug to skip \\ Rendre [QT3364 Une livraison de thé brûlant] \\ Accepter [QA3365 Rapporter la Tasse]
 [A Human,NightElf,Gnome,Skyborne,Hunter][G 29.18,67.46 Dun Morogh]Parler à *Thorgas Grimson* \\ [T]Apprendre *Morsure de serpent*[TAR895-]
 [A Dwarf,Hunter][G 29.18,67.46 Dun Morogh]Parler à *Thorgas Grimson* \\ Rendre [QT3108 Rune gravée] \\ Apprendre *Morsure de serpent*
 [A Warlock][G 28.65,66.14 Dun Morogh]Parler à *Alamar Grimm* à l'étage \\ [T]Apprendre *Corruption*
@@ -117,9 +117,9 @@ Guidelime.registerGuide([==[
 [A Warrior,Rogue,Priest,Shaman,Mage,Druid][OC][G 26.49,68.27,20 Dun Morogh]Passer par ce point de passage
 [A Warrior,Rogue,Priest,Shaman,Mage,Druid][OC][G 27.09,65.05,20 Dun Morogh]Monter vers les collines au nord de la vallée de Coldridge
 [A Warrior,Rogue,Priest,Shaman,Mage,Druid][G 27.5,62.89 Dun Morogh][G 27.28,62.85 Dun Morogh]Tuer *Léopard des neiges rôdeur* \\ Fouiller *Journal de mécano de Gozwin* au sol \\ [QC97277,2 Grund et Gozwin] \\ [QC97277,1 Grund et Gozwin]
-[A Shaman][OC][L 24.77,61.85 Dun Morogh]Utiliser *Le sapta de terre* à *Spirit Stone* pour invoquer *Manifestation de terre mineure*[UI6635-]
-[A Shaman][G 24.88,61.86 Dun Morogh]Parler à *Manifestation de terre mineure* \\ Rendre [QT94374 L'appel de la terre] \\ Accepter [QA94375 L'appel de la terre]
-[A Shaman][G 28.8,66.19 Dun Morogh]Entrer à Anvilmar [L 28.8,68.73 Dun Morogh] et parler à *Teo Martel-tempête* \\ Rendre [QT94375 L'appel de la terre]
+[A Dwarf,Shaman][OC][L 24.77,61.85 Dun Morogh]Utiliser *Le sapta de terre* à *Spirit Stone* pour invoquer *Manifestation de terre mineure*[UI6635-]
+[A Dwarf,Shaman][G 24.88,61.86 Dun Morogh]Parler à *Manifestation de terre mineure* \\ Rendre [QT94374 L'appel de la terre] \\ Accepter [QA94375 L'appel de la terre]
+[A Dwarf,Shaman][G 28.8,66.19 Dun Morogh]Entrer à Anvilmar [L 28.8,68.73 Dun Morogh] et parler à *Teo Martel-tempête* \\ Rendre [QT94375 L'appel de la terre]
 [A Warrior,Rogue,Priest,Mage,Druid][A Softcore][G 25.07,75.72 Dun Morogh]Parler à *Grelin Blanchebarbe* \\ Rendre [QT218 Le journal volé] \\ Accepter [QA282 Les observations de Senir]
 [A Warrior,Rogue,Priest,Mage,Druid][A IT10440][O][L 24.98,75.96 Dun Morogh]Si vous avez pris *Rapporter la Tasse* et avez encore *Chope de Nori*, parler à *Nori Fièroblique*. \\ Rendre [QT3365 Rapporter la Tasse]
 [A Dwarf,Gnome,Priest][XP4+1690 Farmer jusqu'à 1690+/2100 xp]

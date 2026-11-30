@@ -59,7 +59,8 @@ Guidelime.registerGuide([==[
 [OC][L 78,48.3 Duskwood]Talk to *Herble* \\ If you still need a *Bronze Tube* for Viktori, buy one if it is in stock. You can continue if it is sold out.[TAR3133-] \\ Collect [CI4371,1]
 [A IT4371][G 79.78,48.06 Duskwood]Talk to *Viktori* \\ Accept [QA174 Look To The Stars] \\ Turn in [QT174 Look To The Stars]
 [OC][L 79.78,48.06 Duskwood]If you already delivered the *Bronze Tube*, talk to *Viktori* \\ Accept [QA175 Look To The Stars]
-[O][L 81.46,59.02 Duskwood]Talk to *Mary* \\ Turn in [QT175 Look To The Stars] \\ Then accept her next *Look To The Stars* quest if you want to fight the Insane Ghoul \\ (If you took the delivery to Mary; otherwise tick this step off)
+[O][L 81.46,59.02 Duskwood]Talk to *Mary* \\ Turn in [QT175 Look To The Stars] \\ (If you took the delivery to Mary; otherwise tick this step off)
+[O][L 81.46,59.02 Duskwood]Talk to *Mary* \\ Accept [QA177 Look To The Stars] if you want to fight the *Insane Ghoul* for *Mary's Looking Glass* \\ (Skip or tick this step off if declining the detour)
 [O][L 80.87,71.58 Duskwood]Kill the *Insane Ghoul* and loot *Mary's Looking Glass*. Keep the ghoul slowed, and move out of range of *Curse of Blood* or remove the curse. \\ [QC177,1 Look To The Stars] \\ Keep the Looking Glass for Viktori in *26-31 Duskwood Part 2 Mage AoE*.
 [G 77.48,44.29 Duskwood]Talk to *Felicia* \\ Get the [P Duskwood] flight path
 [OC][G 76.66,23.49,60 Duskwood]Go via this waypoint

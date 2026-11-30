@@ -4,12 +4,11 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 42-44 STV/Swamp of Sorrows]
 [A Mage][OC]Teleport to Ironforge
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh]Take the boat to Menethil Harbor \\ (Skip if you are already in Ironforge)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh]Go to the Theramore dock \\ (Skip if you are already in Ironforge)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 71.4,56.1 Dustwallow Marsh]Take the boat to Menethil Harbor \\ (Skip if you are already in Ironforge)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Go to the marked location (Skip if you are already in Ironforge)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to [F]Ironforge[TAR1571-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to [F]Ironforge \\ (Skip if you are already in Ironforge: tick it off)[TAR1571-]
 [G 74.64,11.74 Ironforge]Talk to *Prospector Stormpike* \\ Accept [QA707 Ironband Wants You!]
-[G 74.64,11.74 Ironforge]Talk to *Prospector Stormpike* \\ Accept [QA2398 The Lost Dwarves]
-[G 74.18,9.37 Ironforge]Talk to *Krom Stoutarm* \\ Accept [QA1360 Reclaimed Treasures]
 [O][L 69.93,21.25 Ironforge]Talk to *Roetten Stonehammer*, who patrols the Hall of Explorers. Bring *Leftwitch's Package*; withdraw it first if banked \\ Turn in [QT1467 Reagents for Reclaimers Inc.] \\ Tick this delivery off if you leave it for later.
 [O][L 50.83,5.62 Ironforge]Talk to *Gerrig Bonegrip* \\ Turn in [QT653 Myzrael's Allies] \\ Accept [QA687 Theldurin the Lost]
 [A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells[TAR258098-]
@@ -38,18 +37,21 @@ Guidelime.registerGuide([==[
 [G 36.5,48.35,15 Loch Modan][G 37.07,49.38 Loch Modan]Talk to *Ghak Healtouch* \\ Accept [QA2500 Badlands Reagent Run]
 [OC][G 65.93,65.62,80 Loch Modan]Travel to Ironband's Excavation Site
 [G 65.93,65.62 Loch Modan]Talk to *Prospector Ironband* \\ Turn in [QT707 Ironband Wants You!] \\ Accept [QA738 Find Agmond]
-[O]Kill *Buzzards*. Loot them for their *Gizzards* and *Wings* \\ Kill *Coyotes*. Loot them for their *Fangs* \\ [QC2500,1 Badlands Reagent Run] \\ Collect [CI3404,4] \\ [QC2500,2 Badlands Reagent Run]
 [OC][G 46.71,76.9,65 Loch Modan]Go via this waypoint
 [OC][G 49.23,7.8 Badlands][L 47.04,79.27 Loch Modan]Travel to Badlands
+[G 54.62,12.85 Badlands]Talk to *Dorgaron* \\ Accept [QA97617 Safety Checks]
+[O]Kill *Buzzards*. Loot them for their *Gizzards* and *Wings* \\ Kill *Coyotes*. Loot them for their *Fangs* \\ [QC2500,1 Badlands Reagent Run] \\ Collect [CI3404,4] \\ [QC2500,2 Badlands Reagent Run]
 [G 53.42,43.39 Badlands][G 53.8,43.3 Badlands]Talk to *Prospector Ryedol* and *Sigrun Ironhew* \\ Accept [QA719 A Dwarf and His Tools] \\ Accept [QA718 Mirages]
-[OC][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Kill *Shadowforge Dwarves*. Loot them for *Ryedol's Lucky Pick* \\ [QC719,1 A Dwarf and His Tools]
+[O][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Kill *Shadowforge Dwarves*. Loot them for *Ryedol's Lucky Pick* and *Unstudied Artifacts* \\ You don't have to loot all *Unstudied Artifacts* now \\ [QC719,1 A Dwarf and His Tools]
+[O]Kill *Shadowforge Dwarves* for *Unstudied Artifacts* while in the camp (you will finish any remaining artifacts at Murdaloc's camp later). \\ [QC97617,1 Safety Checks]
 [G 53.03,33.94 Badlands]Click the *Crumpled Map* on the ground \\ Accept [QA720 A Sign of Hope]
-[G 43.46,30.54,40 Badlands]Kill *Shadowforge Dwarves*. Loot them for *Ryedol's Lucky Pick* \\ [QC719,1 A Dwarf and His Tools]
+[G 53.03,34.66 Badlands]Click the *Explorers' League Supplies* inside the tent. Loot it for the *Explorers' League Mining Helmet* \\ [QC97617,2 Safety Checks]
+[G 43.46,30.54,40 Badlands]Kill *Shadowforge Dwarves*. Loot them for *Ryedol's Lucky Pick* and *Unstudied Artifacts* \\ You don't have to loot all *Unstudied Artifacts* now \\ [QC719,1 A Dwarf and His Tools]
 [OC][G 66.92,23.45,50 Badlands]Travel to Camp Kosh
 [G 66.92,23.45 Badlands][L 66.6,21.49 Badlands][L 66.6,22.03 Badlands][L 66.16,21.89 Badlands]Loot the *Supply Crate* on the ground \\ The *Supply Crate* can spawn in a few locations at Camp Kosh \\ [QC718,1 Mirages]
 [G 53.8,43.3 Badlands][G 53.42,43.39 Badlands]Talk to *Sigrun Ironhew* and *Prospector Ryedol* \\ Turn in [QT718 Mirages] \\ Accept [QA733 Scrounging] \\ Turn in [QT719 A Dwarf and His Tools] \\ Turn in [QT720 A Sign of Hope]
-[G 42.22,52.69 Badlands]Talk to *Martek the Exiled* \\ Accept [QA1108 Indurium]
 [O][L 42.22,52.69 Badlands]Talk to *Martek the Exiled*. Bring *Fizzle Brassbolts' Letter*; withdraw it first if banked \\ Turn in [QT1106 Martek the Exiled] \\ Tick this delivery off if you leave it for later.
+[G 42.22,52.69 Badlands]Talk to *Martek the Exiled* \\ Accept [QA1108 Indurium] \\ (If you arrived without *Martek the Exiled* (1106), tick off *Indurium* and its downstream trogg/*News for Fizzle* steps.)
 [A IT4611>8][G 42.39,52.93 Badlands]Talk to *Rigglefuzz* \\ Save the *Flash Bomb* reward from this quest for killing *King Bangalash* in STV later \\ Accept [QA705 Pearl Diving] \\ Turn in [QT705 Pearl Diving]
 [A IT4852][OC]Keep the *Flash Bomb* you got from this quest. It can be used to *Fear* all beasts in the target radius for 10 seconds. That fear doesn't break on damage
 [G 42.39,52.93 Badlands]Talk to *Rigglefuzz* \\ Accept [QA703 Barbecued Buzzard Wings]
@@ -58,13 +60,15 @@ Guidelime.registerGuide([==[
 [O]Kill *Boss Tho'grun*. Loot him for his *Sign of the Earth* \\ *Boss Tho'grun* patrols across all of Badlands \\ [QC732,1 Tremors of the Earth]
 [G 50.89,62.4 Badlands]Click the *Battered Dwarven Skeleton* \\ Turn in [QT738 Find Agmond] \\ Accept [QA739 Murdaloc]
 [OC]Kill *Stonevault Troggs*. Loot them for their *Indurium* \\ Don't go out of your way to collect all *Indurium* now. You'll complete it shortly \\ [QC1108,1 Indurium]
-[G 49.58,66.66 Badlands]Kill *Murdaloc* and *Stonevault Troggs* \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc]
+[G 49.58,66.66 Badlands]Kill *Murdaloc* and *Stonevault Troggs*. Loot them for their *Unstudied Artifacts* \\ They can also drop a *Primitive Drawing*. Use it to start the quest. Don't worry if you dont find it now \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc] \\ [QC97617,1 Safety Checks] \\ Collect 1x *Primitive Drawing* \\ Accept *Terror of the Desert Skies* (optional)
+[G 49.26,68.22 Badlands]Loot the *Pristine Mattock* on the ground \\ [QC97617,3 Safety Checks]
 [O][L 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Turn in [QT687 Theldurin the Lost] \\ Accept [QA692 The Lost Fragments] \\ Accept [QA709 Solution to Doom] \\ Take Solution to Doom even if you skip The Lost Fragments; tick off the skipped chain's optional steps.
 [O][L 54.66,83.91 Badlands]Kill *Enraged Rock Elementals*. Loot them for their *Scroll Fragments* \\ [QC692,1 The Lost Fragments] \\ [QC692,2 The Lost Fragments] \\ [QC692,3 The Lost Fragments] \\ If you took Indurium, also kill *Stonevault Bonesnappers* and *Stonevault Shamans* for *Indurium* while travelling between the elementals and troggs.
 [O][L 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Turn in [QT692 The Lost Fragments]
 [G 53,72.2,50 Badlands]Kill *Stonevault Bonesnappers* and *Stonevault Shamans*. Loot them for their *Indurium* \\ [QC1108,1 Indurium]
 [G 42.22,52.69 Badlands]Talk to *Martek the Exiled* \\ Turn in [QT1108 Indurium] \\ Accept [QA1137 News for Fizzle]
 [G 42.22,52.69 Badlands]Talk to *Martek the Exiled* \\ You may have to wait for the RP to finish \\ Accept [QA1137 News for Fizzle]
+[G 54.62,12.85 Badlands]Talk to *Dorgaron* \\ Turn in [QT97617 Safety Checks]
 [A IT3829][G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA713 Coolant Heads Prevail] \\ Turn in [QT713 Coolant Heads Prevail]
 [A IT4389][O][G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA714 Gyro... What?] \\ Turn in [QT714 Gyro... What?]
 [G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA710 Study of the Elements: Rock]

@@ -4,7 +4,7 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 19-20 Deadmines]
 [OC]You will now run Ruins of Lordaeron \\ All the quests are picked up inside the dungeon
-[OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ If you do not have the Wetlands flight path, skip this step \\ Fly to [F]Wetlands[TAR1573-] \\ If you take this flight, skip the mountain and swimming route and resume with Shellei Brondir in Menethil Harbor.
+[OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ If you do not have the Wetlands flight path, skip this step \\ Fly to [F Wetlands][TAR1573-] \\ If you take this flight, skip the mountain and swimming route and resume with Shellei Brondir in Menethil Harbor.
 [OC][G 53.37,35.03,30 Dun Morogh][G 51.25,36.6,30 Dun Morogh][G 45.25,39.71,70 Dun Morogh][G 41.27,38.91,80 Dun Morogh]Follow the lime waypoints in order
 [OC][G 37.91,37.7,100 Dun Morogh]Exit Ironforge. Travel to the Dun Morogh -> Wetlands deathskip location \\ (Skip if you are already in Wetlands)
 [OC][G 30.74,34.27,15 Dun Morogh][G 30.81,33.55,15 Dun Morogh][G 31.06,32.54,15 Dun Morogh][G 31.44,32.36,15 Dun Morogh][G 31.67,29.64,15 Dun Morogh][G 32.21,28.78,15 Dun Morogh][G 32.64,27.74,15 Dun Morogh][G 32.7,26.32,15 Dun Morogh]Follow the lime waypoints in order

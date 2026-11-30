@@ -6,7 +6,9 @@ Guidelime.registerGuide([==[
 [G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Accept [QA96392 Farsen's Watch]
 [G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* to view his farsight \\ You can cancel the Farsight once the objective completes \\ [QC96392,1 Farsen's Watch]
 [G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Press ESCAPE to cancel the Farsight \\ Turn in [QT96392 Farsen's Watch]
+[O][L 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Accept [QA96390 Nip 'Em in the Bud]
 [G 77.9,62.3 Dun Morogh]Kill *Dark Iron Spies*. Loot them for the *Dark Iron Map* \\ Use the *Dark Iron Map* to start the quest \\ Accept [QA96391 Underground Map][UI274268-]
+[O][L 77.9,62.3 Dun Morogh]Kill *Dark Iron Spies* \\ [QC96390,1 Nip 'Em in the Bud]
 [G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Turn in [QT96391 Underground Map] \\ Accept [QA96393 Old Ironforge Incursion]
 [OC][L 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Turn in [QT96390 Nip 'Em in the Bud]
 [OC]Travel to Ironforge

@@ -39,8 +39,7 @@ Guidelime.registerGuide([==[
 [OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to Loch Modan[TAR1573-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 35.53,48.4 Loch Modan]Talk to *Innkeeper Hearthstove* inside \\ Set your Hearthstone to [S Thelsamar][TAR6734-]
 [OC][L 49.4,12.9 Loch Modan]Make your way onto the Loch Modan Dam wall and carefully drop down onto the ledge in the center of the Dam. Follow the arrow
-[OC][G 49.42,12.92 Loch Modan]Click the *Carved Figurine* on the ledge \\ Turn in [QT79974 Wet Job] \\ Accept [QA79975 Eagle's Fist]
-[OC][L 49.42,12.92 Loch Modan]Click the *Carved Figurine* on the ledge \\ Accept [QA79975 Eagle's Fist]
+[G 49.42,12.92 Loch Modan]Click the *Carved Figurine* on the ledge \\ Turn in [QT79974 Wet Job] \\ Accept [QA79975 Eagle's Fist] \\ Tick this step if you are not doing Eagle's Fist.
 [A Mage][OC]Teleport to Ironforge \\ (Only if you are on Eagle's Fist)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC]Hearth to [H Thelsamar] \\ (Only if you are on Eagle's Fist)
 [L 33.94,50.95 Loch Modan][L 55.5,47.74 Ironforge][TAR1572-][TAR1573-]Talk to *Thorgrum Borrelson* or *Gryth Thurden* \\ Fly to Arathi Highlands [F]Refuge Pointe
@@ -67,9 +66,9 @@ Guidelime.registerGuide([==[
 [G 52.04,50.73 Arathi Highlands]Open the *Stone of Outer Binding*. Loot it for the *Thundering Key* \\ [QC651,3 Stones of Binding]
 [A Warrior][OC][L 52.12,51.11 Arathi Highlands]Kill *Thundering Exiles*. Loot them for their *Thundering Charms* \\ Collect [CI4480,8]
 [G 46.2,47.75 Arathi Highlands]Talk to *Apprentice Kryten* \\ Turn in [QT691 Worth Its Weight in Gold]
-[OC][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Accept [QA693 Wand over Fist] \\ (Group quest: optional, skip it when solo)
-[OC][L 54.21,77.8 Arathi Highlands][L 54.75,81.87 Arathi Highlands]Enter the Boulderfist Hall cave and kill *Kor'gresh Coldrage*. Loot him for *Trelane's Wand* \\ [QC693,1 Wand over Fist]
-[OC][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Do not accept the follow up yet \\ Turn in [QT693 Wand over Fist]
+[OC][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Accept [QA693 Wand over Fist] \\ (Optional on this first pass when solo — you will return to Refuge Pointe later with another chance to do it)
+[OC][L 54.21,77.8 Arathi Highlands][L 54.75,81.87 Arathi Highlands]Enter the Boulderfist Hall cave and kill *Kor'gresh Coldrage*. Loot him for *Trelane's Wand* (optional on this first pass; you will return later if you defer it) \\ [QC693,1 Wand over Fist]
+[OC][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Do not accept the follow up yet (if you deferred *Wand over Fist*, you can pick it up on the second pass) \\ Turn in [QT693 Wand over Fist]
 [OC][L 45.73,46.09 Arathi Highlands]Talk to *Cedrik Prose* \\ Fly to Southshore[TAR2835-]
 [O]The *Shadowy Assassin* attack on Southshore is a random event \\ If you ever see a *Shadowy Assassin* in Southshore, kill them. Loot them for the *Assassin's Contract* \\ Use the *Assassin's Contract* to start the quest \\ Skip this step if you don't see the event \\ Accept [QA522 Assassin's Contract][UI3668-]
 [G 50.57,57.09 Hillsbrad Foothills]Talk to *Loremaster Dibbs* \\ Turn in [QT538 Southshore]
@@ -116,13 +115,10 @@ Grind mobs until your Hearthstone cooldown is <6min \\ (Tick this once your Hear
 [G 50.57,57.09 Hillsbrad Foothills]Talk to *Loremaster Dibbs* \\ Turn in [QT551 The Ensorcelled Parchment] \\ Accept [QA554 Stormpike's Deciphering]
 [O][L 50.57,57.09 Hillsbrad Foothills]Talk to *Loremaster Dibbs* \\ Turn in [QT540 Preserving Knowledge]
 [G 50.34,59.05 Hillsbrad Foothills]Talk to *Phin Odelic* \\ Accept [QA659 Hints of a New Plague?]
-[OC]If you already have the assignment to recover the *Sealed Folder* from the *Forsaken Courier*, go overland from Southshore. Check Tarren Mill, then follow the courier road into Arathi via Thoradin’s Wall.
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Kill the *Forsaken Courier*. Loot her for her *Sealed Folder* \\ The *Forsaken Courier* patrols the road between Tarren Mill and Go'Shek Farm \\ If you haven't found her by the time you reached Go'Shek, grind the Orcs there for 5 minutes, then skip the step if she hasn't spawned in Jorell's house by then \\ [QC658,1 Hints of a New Plague?]
-[A Hunter][OC]Kill the *Forsaken Courier*. Loot her for her *Sealed Folder* \\ The *Forsaken Courier* patrols the road between Tarren Mill and Go'Shek Farm \\ If you haven't found her by the time you reached Go'Shek, grind the Orcs there for 5 minutes, then skip the step if she hasn't spawned in Jorell's house by then \\ Cast *Eagle Eye* to try and find the *Forsaken Courier* \\ [QC658,1 Hints of a New Plague?]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Go overland from Southshore: check Tarren Mill, then follow the courier road into Arathi via Thoradin's Wall \\ Kill the *Forsaken Courier*. Loot her for her *Sealed Folder* \\ The *Forsaken Courier* patrols the road between Tarren Mill and Go'Shek Farm \\ If you haven't found her by the time you reached Go'Shek, grind the Orcs there for 5 minutes, then skip the step if she hasn't spawned in Jorell's house by then \\ [QC658,1 Hints of a New Plague?]
+[A Hunter][OC]Go overland from Southshore: check Tarren Mill, then follow the courier road into Arathi via Thoradin's Wall \\ Kill the *Forsaken Courier*. Loot her for her *Sealed Folder* \\ The *Forsaken Courier* patrols the road between Tarren Mill and Go'Shek Farm \\ If you haven't found her by the time you reached Go'Shek, grind the Orcs there for 5 minutes, then skip the step if she hasn't spawned in Jorell's house by then \\ Cast *Eagle Eye* to try and find the *Forsaken Courier* \\ [QC658,1 Hints of a New Plague?]
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 25.47,30.11 Arathi Highlands]Open the *Stone of West Binding*. Loot it for the *Burning Key* \\ Make sure the *Forsaken Courier* doesn't sneak past you as you do this! \\ [QC651,1 Stones of Binding]
-[OC][L 87.69,48.17 Hillsbrad Foothills]Travel to Thoradin's Wall at the Arathi Highlands/Hillsbrad Foothills zone border
-[OC][L 24.13,21.47 Arathi Highlands]Climb up the cart and make your way up along the wall
-[OC][L 22.47,24.13 Arathi Highlands]Click the *Messenger Bag* hanging on the wall \\ Turn in [QT79975 Eagle's Fist] \\ Accept [QA79976 This Must Be The Place]
+[OC][L 87.69,48.17 Hillsbrad Foothills][L 24.13,21.47 Arathi Highlands][L 22.47,24.13 Arathi Highlands]Travel to Thoradin's Wall at the Arathi Highlands/Hillsbrad Foothills zone border, climb up the cart and make your way up along the wall \\ Click the *Messenger Bag* hanging on the wall \\ Turn in [QT79975 Eagle's Fist] \\ Accept [QA79976 This Must Be The Place]
 [OC][L 22.47,24.13 Arathi Highlands]Click the *Hastily Rolled-Up Satchel* on the ground \\ Turn in [QT79976 This Must Be The Place]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Kill the *Forsaken Courier*. Loot her for her *Sealed Folder* \\ The *Forsaken Courier* patrols the road between Tarren Mill and Go'Shek Farm \\ If you haven't found her by the time you reached Go'Shek, grind the Orcs there for 5 minutes, then skip the step if she hasn't spawned in Jorell's house by then \\ [QC658,1 Hints of a New Plague?]
 [A Hunter]Kill the *Forsaken Courier*. Loot her for her *Sealed Folder* \\ The *Forsaken Courier* patrols the road between Tarren Mill and Go'Shek Farm \\ If you haven't found her by the time you reached Go'Shek, grind the Orcs there for 5 minutes, then skip the step if she hasn't spawned in Jorell's house by then \\ Cast *Eagle Eye* to try and find the *Forsaken Courier* \\ [QC658,1 Hints of a New Plague?]
@@ -134,16 +130,13 @@ Grind mobs until your Hearthstone cooldown is <6min \\ (Tick this once your Hear
 [OC][L 60.19,53.85 Arathi Highlands][L 60.24,53.92 Arathi Highlands]Talk to *Quae* and *Kinelory* \\ Someone may be doing the *Kinelory* escort if she isn't there. Wait until she returns \\ Accept [QA657 Hints of a New Plague?] \\ Turn in [QT657 Hints of a New Plague?] \\ Accept [QA660 Hints of a New Plague?] \\ (Hold Shift at the NPC, or Guidelime accepts these quests at once)
 [OC]Escort *Kinelory* through Go'Shek Farm \\ [QC660,1 Hints of a New Plague?]
 [OC][L 60.19,53.85 Arathi Highlands]Talk to *Quae* \\ Turn in [QT660 Hints of a New Plague?] \\ Accept [QA661 Hints of a New Plague?]
-[G 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Accept [QA693 Wand over Fist]
-[OC][L 54.21,77.8 Arathi Highlands]Enter the Bolderfist Hall Cave \\ (Only if you turned in Worth Its Weight in Gold)
-[OC][L 54.75,81.87 Arathi Highlands]Kill *Kor'gresh Coldrage*. Loot him for *Trelane's Wand* \\ He will cast *Trelane's Freezing Touch* which has a 3 second cast time that silences you for 12 seconds and slows your attack speed by 25% \\ [QC693,1 Wand over Fist]
-[OC][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Turn in [QT693 Wand over Fist] \\ Accept [QA694 Trelane's Defenses]
+[O][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Accept [QA693 Wand over Fist] \\ (Requires *Worth Its Weight in Gold*; skip/tick this step if you prefer not to clear Boulderfist Hall Cave solo)
+[O][L 54.21,77.8 Arathi Highlands][L 54.75,81.87 Arathi Highlands]Enter the Boulderfist Hall cave and kill *Kor'gresh Coldrage*. Loot him for *Trelane's Wand* (skip/tick this step if you prefer not to clear the cave solo) \\ He will cast *Trelane's Freezing Touch* which has a 3 second cast time that silences you for 12 seconds and slows your attack speed by 25% \\ [QC693,1 Wand over Fist]
+[O][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Turn in [QT693 Wand over Fist] \\ Accept [QA694 Trelane's Defenses] \\ Tick this step if you skip Kor'gresh Coldrage.
 [A Hunter,Rogue,Druid][G 46.04,47.76 Arathi Highlands]Click the *Wanted Board* \\ Accept [QA684 Wanted! Marez Cowl]
-[OC][L 46.04,47.76 Arathi Highlands]Click the *Wanted Board* \\ Accept [QA684 Wanted! Marez Cowl] \\ Accept [QA685 Wanted! Otto and Falconcrest] \\ (Group quest: optional, skip it when solo)
-[OC][L 87.69,48.17 Hillsbrad Foothills]Travel to Thoradin's Wall at the Arathi Highlands/Hillsbrad Foothills zone border
-[OC][L 24.13,21.47 Arathi Highlands]Climb up the cart and make your way up along the wall
-[OC][L 22.47,24.13 Arathi Highlands]Click the *Messenger Bag* hanging on the wall \\ Turn in [QT79975 Eagle's Fist] \\ Accept [QA79976 This Must Be The Place]
-[OC][L 22.47,24.13 Arathi Highlands]Click the *Hastily Rolled-Up Satchel* on the ground \\ Turn in [QT79976 This Must Be The Place]
+[O][L 46.04,47.76 Arathi Highlands]Click the *Wanted Board* \\ Accept [QA684 Wanted! Marez Cowl] \\ Accept [QA685 Wanted! Otto and Falconcrest] \\ Group quests: tick this step if you are solo.
+[O][L 87.69,48.17 Hillsbrad Foothills][L 24.13,21.47 Arathi Highlands][L 22.47,24.13 Arathi Highlands]Travel to Thoradin's Wall at the Arathi Highlands/Hillsbrad Foothills zone border, climb up the cart and make your way up along the wall \\ Click the *Messenger Bag* hanging on the wall \\ Turn in [QT79975 Eagle's Fist] \\ Accept [QA79976 This Must Be The Place]
+[O][L 22.47,24.13 Arathi Highlands]Click the *Hastily Rolled-Up Satchel* on the ground \\ Turn in [QT79976 This Must Be The Place]
 [A Warrior][OC]Kill *Burning Exiles*. Loot them for their *Burning Charms* \\ Collect [CI4479,8]
 [G 25.47,30.11 Arathi Highlands]Open the *Stone of West Binding*. Loot it for the *Burning Key* \\ [QC651,1 Stones of Binding]
 [A Warrior][OC][L 25.6,28.5 Arathi Highlands]Kill *Burning Exiles*. Loot them for their *Burning Charms* \\ Collect [CI4479,8]
@@ -165,7 +158,7 @@ Grind mobs until your Hearthstone cooldown is <6min \\ (Tick this once your Hear
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock][OC][L 29.6,63.68 Arathi Highlands]Kill *Marez Cowl*. Loot her for her *Head* \\ *Marez Cowl* has 2 different spawn locations. One is on the high ground location, and the other is below behind the house. They are marked on your map \\ [QC684,1 Wanted! Marez Cowl] \\ (Group quest (2+ players): optional, skip it when solo)
 [A Rogue,Druid][OC][L 29.6,63.68 Arathi Highlands]Kill *Marez Cowl*. Loot her for her *Head* \\ *Marez Cowl* has 2 different spawn locations. One is on the high ground location, and the other is below behind the house. They are marked on your map \\ [QC684,1 Wanted! Marez Cowl] \\ (Group quest (2+ players): optional, skip it when solo)
 [A Hunter][OC][L 29.6,63.68 Arathi Highlands]Kill *Marez Cowl*. Loot her for her *Head* \\ *Marez Cowl* has 2 different spawn locations. One is on the high ground location, and the other is below behind the house. They are marked on your map \\ Cast *Eagle Eye* to try and find which location she is in \\ [QC684,1 Wanted! Marez Cowl] \\ (Group quest (2+ players): optional, skip it when solo)
-[OC][L 26.03,65.66 Arathi Highlands]Kill *Otto* and *Lord Falconcrest*. Loot them for their *Heads* \\ [QC685,1 Wanted! Otto and Falconcrest] \\ [QC685,2 Wanted! Otto and Falconcrest] \\ (Group quest (4+ players): optional, skip it when solo)
+[O][L 26.03,65.66 Arathi Highlands]Kill *Otto* and *Lord Falconcrest*. Loot them for their *Heads* \\ [QC685,1 Wanted! Otto and Falconcrest] \\ [QC685,2 Wanted! Otto and Falconcrest] \\ (Group quest (4+ players): optional, skip it when solo)
 [A Hunter][G 29.62,62.97 Arathi Highlands][L 29.48,64.15 Arathi Highlands][L 29.6,63.68 Arathi Highlands]Kill *Marez Cowl*. Loot her for her *Head* \\ *Marez Cowl* has 2 different spawn locations. One is on the high ground location, and the other is below behind the house. They are marked on your map \\ Be careful as there are *Stealthed* level 36-37 elite *Syndicate Prowlers* in the area surrounding both her spawns \\ Cast *Eagle Eye* to try and find which location she is in \\ Skip this step if you're not confident in your ability to solo it \\ [QC684,1 Wanted! Marez Cowl]
 [A Rogue,Druid][G 29.62,62.97 Arathi Highlands][L 29.48,64.15 Arathi Highlands][L 29.6,63.68 Arathi Highlands]Kill *Marez Cowl*. Loot her for her *Head* \\ *Marez Cowl* has 2 different spawn locations. One is on the high ground location, and the other is below behind the house. They are marked on your map \\ Be careful as there are *Stealthed* level 36-37 elite *Syndicate Prowlers* in the area surrounding both her spawns \\ Skip this step if you're not confident in your ability to solo it \\ [QC684,1 Wanted! Marez Cowl]
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock][OC][L 29.48,64.15 Arathi Highlands][L 29.62,62.97 Arathi Highlands][L 29.6,63.68 Arathi Highlands]Kill *Marez Cowl*. Loot her for her *Head* \\ *Marez Cowl* has 2 different spawn locations. One is on the high ground location, and the other is below behind the house. They are marked on your map \\ Be careful as there are *Stealthed* level 36-37 elite *Syndicate Prowlers* in the area surrounding both her spawns \\ [QC684,1 Wanted! Marez Cowl]
@@ -205,19 +198,20 @@ Grind mobs until your Hearthstone cooldown is <6min \\ (Tick this once your Hear
 [G 32.28,81.36 Arathi Highlands]Talk to *Shakes O'Breen* \\ Turn in [QT668 Sunken Treasure] \\ Accept [QA669 Sunken Treasure]
 [A Warrior,Hunter,Rogue,Priest,Shaman,Mage,Druid][A Softcore][OC]Die and respawn at the Spirit Healer next to Refuge Pointe[TAR6491-]
 [A Paladin,Warlock][A Softcore][OC]Die and respawn at the Spirit Healer next to Refuge Pointe \\ (From level 40)[TAR6491-]
-[A Hunter,Rogue,Druid][A Softcore][OC][G 45.83,47.54 Arathi Highlands]Talk to *Captain Nials* \\ Turn in [QT684 Wanted! Marez Cowl]
-[A Warrior,Paladin,Priest,Shaman,Mage,Warlock][A Softcore][OC][L 45.83,47.54 Arathi Highlands]Talk to *Captain Nials* \\ Turn in [QT684 Wanted! Marez Cowl]
-[A Softcore][OC][L 45.83,47.54 Arathi Highlands]Talk to *Captain Nials* \\ Turn in [QT685 Wanted! Otto and Falconcrest]
-[A Softcore][OC][L 46.2,47.75 Arathi Highlands]Talk to *Apprentice Kryten* \\ Turn in [QT694 Trelane's Defenses]
-[A Softcore][OC][L 46.2,47.75 Arathi Highlands]Talk to *Apprentice Kryten* \\ Accept [QA695 An Apprentice's Enchantment]
-[A Softcore][OC][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Turn in [QT695 An Apprentice's Enchantment]
-[A Softcore][O]Delete the *Enchanted Agate* from your bags. You will no longer need it. [CI4529,0-]
+[A Hunter,Rogue,Druid][A Softcore][O][G 45.83,47.54 Arathi Highlands]Talk to *Captain Nials* \\ Turn in [QT684 Wanted! Marez Cowl]
+[A Warrior,Paladin,Priest,Shaman,Mage,Warlock][A Softcore][O][L 45.83,47.54 Arathi Highlands]Talk to *Captain Nials* \\ Turn in [QT684 Wanted! Marez Cowl]
+[A Softcore][O][L 45.83,47.54 Arathi Highlands]Talk to *Captain Nials* \\ Turn in [QT685 Wanted! Otto and Falconcrest]
+[A Softcore][O][L 46.2,47.75 Arathi Highlands]Talk to *Apprentice Kryten* \\ Turn in [QT694 Trelane's Defenses]
+[A Softcore][O][L 46.2,47.75 Arathi Highlands]Talk to *Apprentice Kryten* \\ Accept [QA695 An Apprentice's Enchantment]
+[A Softcore][O][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Turn in [QT695 An Apprentice's Enchantment]
+[A Softcore][O]KEEP the *Enchanted Agate* if you plan to continue *Attack on the Tower* (696). Delete the *Enchanted Agate* from your bags ONLY if you are deliberately declining *Attack on the Tower* (696), or tick this step off to keep it. [CI4529,0-]
 [A Paladin,Warlock][A Softcore][XP40 Grind to level 40]
 [A Druid][OC]Cast Teleport: Moonglade \\ (From level 40)
 [A Druid][OC][L 52.53,40.56 Moonglade]Teleport to Moonglade \\ Talk to *Loganaar* \\ [T]Train your class spells \\ (From level 40)[TAR12042-]
-[A Warrior,Rogue][OC]Hearth to [H Southshore] \\ Buy food if needed \\ (Only if your Hearthstone is ready)
-[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Hearth to [H Southshore] \\ Buy food/water if needed \\ (Only if your Hearthstone is ready)
-[A Softcore][OC][L 45.73,46.09 Arathi Highlands]Talk to *Cedrik Prose* \\ Fly to Southshore \\ (Only if your Hearthstone is on cooldown)[TAR2835-]
+[A Warrior,Rogue][A Hardcore][L 45.73,46.09 Arathi Highlands]Hearth to [H Southshore] if ready; otherwise walk back out of Faldir's Cove to Refuge Pointe, talk to *Cedrik Prose* and fly to [F]Southshore (or wait safely for your Hearthstone cooldown if you do not know Southshore) \\ Buy food if needed \\ (Skip if you are already in Southshore: tick it off)[TAR2835-]
+[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][A Hardcore][L 45.73,46.09 Arathi Highlands]Hearth to [H Southshore] if ready; otherwise walk back out of Faldir's Cove to Refuge Pointe, talk to *Cedrik Prose* and fly to [F]Southshore (or wait safely for your Hearthstone cooldown if you do not know Southshore) \\ Buy food/water if needed \\ (Skip if you are already in Southshore: tick it off)[TAR2835-]
+[A Warrior,Rogue][A Softcore][L 45.73,46.09 Arathi Highlands]Hearth to [H Southshore] \\ If your Hearthstone is on cooldown, talk to *Cedrik Prose* and fly to [F]Southshore instead \\ Buy food if needed \\ Tick this step if you are already in Southshore.[TAR2835-]
+[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][A Softcore][L 45.73,46.09 Arathi Highlands]Hearth to [H Southshore] \\ If your Hearthstone is on cooldown, talk to *Cedrik Prose* and fly to [F]Southshore instead \\ Buy food/water if needed \\ Tick this step if you are already in Southshore.[TAR2835-]
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock][A Softcore][OC]Abandon Wanted! Marez Cowl
 [A Hunter,Rogue,Druid][A Softcore][OC]Abandon Wanted! Marez Cowl \\ (If Guidelime brings back the earlier line that accepts *Wanted! Marez Cowl* once you abandon it: tick that line off)
 [A Softcore][OC]Abandon Trelane's Defenses
@@ -225,13 +219,13 @@ Grind mobs until your Hearthstone cooldown is <6min \\ (Tick this once your Hear
 [OC][L 50.57,57.09 Hillsbrad Foothills]Talk to *Loremaster Dibbs* \\ Accept [QA542 Return to Milton]
 [A Paladin,Warlock][A Softcore][L 49.34,52.27 Hillsbrad Foothills][TAR2432-]Talk to *Darla Harris* \\ Fly to [F]Ironforge \\ If you are already in Ironforge, tick off this flight.
 [A Hardcore][L 49.34,52.27 Hillsbrad Foothills][TAR2432-]Talk to *Darla Harris* \\ Fly to Arathi Highlands [F Refuge Pointe]
-[A Hardcore][O]Delete the *Enchanted Agate* from your bags. You will no longer need it. [CI4529,0-]
 [A Hunter,Rogue,Druid][A Hardcore][OC][G 45.83,47.54 Arathi Highlands]Talk to *Captain Nials* \\ Turn in [QT684 Wanted! Marez Cowl]
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock][A Hardcore][OC][L 45.83,47.54 Arathi Highlands]Talk to *Captain Nials* \\ Turn in [QT684 Wanted! Marez Cowl]
 [A Hardcore][OC][L 45.83,47.54 Arathi Highlands]Talk to *Captain Nials* \\ Turn in [QT685 Wanted! Otto and Falconcrest]
 [A Hardcore][OC][L 46.2,47.75 Arathi Highlands]Talk to *Apprentice Kryten* \\ Turn in [QT694 Trelane's Defenses]
 [A Hardcore][OC][L 46.2,47.75 Arathi Highlands]Talk to *Apprentice Kryten* \\ Accept [QA695 An Apprentice's Enchantment]
 [A Hardcore][OC][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Turn in [QT695 An Apprentice's Enchantment]
+[A Hardcore][O]KEEP the *Enchanted Agate* if you plan to continue *Attack on the Tower* (696). Delete the *Enchanted Agate* from your bags ONLY if you are deliberately declining *Attack on the Tower* (696), or tick this step off to keep it. [CI4529,0-]
 [A Paladin,Warlock][A Hardcore][L 45.6,46 Arathi Highlands][TAR2835-]Talk to *Cedrik Prose* \\ Fly to [F Ironforge] \\ If you are already in Ironforge, tick off this flight.
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock][A Hardcore][OC]Abandon Wanted! Marez Cowl
 [A Hunter,Rogue,Druid][A Hardcore][OC]Abandon Wanted! Marez Cowl \\ (If Guidelime brings back the earlier line that accepts *Wanted! Marez Cowl* once you abandon it: tick that line off)

@@ -5,14 +5,14 @@ Guidelime.registerGuide([==[
 [NX 44-45 Riverglades II (speedrun autonome)]
 [OC][G 56.77,79.02,30 Riverglades][G 59.17,77.62,30 Riverglades][G 61.34,80.74,30 Riverglades]Suivre les points de passage lime dans l'ordre
 [OC][G 62.71,84.21 Riverglades]Entrer au donjon de Farholde
-[G 62.71,84.21,30 Riverglades][G 61.57,83.57,20 Riverglades][G 61.82,83.2 Riverglades]Parler à *Sœur Rowland*. \\ Accepter [QA95603 Des chauves-souris dans le beffroi]
+[G 62.98,82.65,30 Riverglades][G 62.71,84.21,30 Riverglades][G 61.57,83.57,20 Riverglades][G 61.82,83.2 Riverglades]Parler à *Sœur Rowland*. \\ Accepter [QA95603 Des chauves-souris dans le beffroi]
 [OC][G 61.28,84.83,10 Riverglades]Tuer *Chauve-souris de la pénombre nichée*. \\ [QC95603,1 Des chauves-souris dans le beffroi]
 [OC][G 60.63,84.98,40 Riverglades]Entrer dans le donjon
 [G 60.44,84.56,10 Riverglades]Tuer *Chauve-souris de la pénombre nichée*. \\ [QC95603,1 Des chauves-souris dans le beffroi]
 [G 61.57,83.57,20 Riverglades][G 61.82,83.08 Riverglades]Entrer dans la chapelle et parler à *Sœur Rowland*. \\ Rendre [QT95603 Des chauves-souris dans le beffroi] \\ Accepter [QA95613 Lumière perpétuelle]
 [OR][G 62.23,86.01 Riverglades]Acheter 5 *Bougie sanctifiée* pour 35 pièces d'argent. Vous en récupérez 30 en terminant la quête. \\ Récupérer [QC95613-][CI17028,5][TAR272437-]
 [G 61.57,83.57,20 Riverglades][G 61.82,83.08 Riverglades]Entrer dans la chapelle et parler à *Sœur Rowland*. \\ Rendre [QT95613 Lumière perpétuelle] \\ Accepter [QA95615 In Memoriam]
-[G 62.11,83.57 Riverglades]Cliquer sur *Bougies remplacées* et les poser. \\ [QC95615,1 In Memoriam]
+[G 62.11,83.57 Riverglades]Place 3 *Memorial Candles* on graves in the Farholde Keep chapel graveyard. \\ [QC95615,1 In Memoriam]
 [G 61.8,83.25 Riverglades]Parler à *Sœur Rowland*. \\ Rendre [QT95615 In Memoriam]
 [G 64.62,83.58,10 Riverglades][G 64.64,84.15 Riverglades]Parler à *Maître de caserne Harlan*. \\ Lier votre pierre de foyer à [S Farholde Keep] \\ (ignorer si votre pierre de foyer est déjà liée au donjon de Farholde : cocher l'étape)[TAR257595-]
 [G 64.62,82.94 Riverglades]Parler à *Cassandra Charron*. \\ Accepter [QA95330 Âme bienveillante]
@@ -38,8 +38,7 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. Récupérer *Charmes du Crépuscule* sur les néophytes et les ombremages. \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ Garder *Journal du maréchal de camp* s'il tombe.
 [G 52.77,42.36 Riverglades]Parler à *Fermier Elbrim*. \\ Accepter [QA94829 Nos pertes]
 [OC][L 46.79,47.34 Riverglades]Tuer *Pillards du Crépuscule*. Les fouiller pour *Souvenirs des fermiers*. \\ Récupérer [CI266148,5] \\ (moins si certains comptent déjà pour Nos pertes)
-[OC]Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. Récupérer *Charmes du Crépuscule* sur les néophytes et les ombremages. \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ Garder *Journal du maréchal de camp* s'il tombe.
-Cliquer sur *Souvenirs enfouis* \\ [QC94829,1 Nos pertes]
+Place the *Farmers' Mementos* on the *Graves* west of Elbrim's Farm \\ [QC94829,1 Nos pertes]
 [G 52.78,42.34 Riverglades]Parler à *Fermier Elbrim*. \\ Rendre [QT94829 Nos pertes] \\ Accepter [QA94858 Tout ce qu'il reste]
 [G 53.61,44.89 Riverglades]Tuer *Fermières converties* dans la hutte. Les fouiller pour *Médaillon endommagé*. \\ [QC94858,2 Tout ce qu'il reste]
 [G 53.73,44.81 Riverglades]Cliquer sur *Poupée abandonnée* \\ [QC94858,1 Tout ce qu'il reste]
@@ -58,7 +57,7 @@ Cliquer sur *Souvenirs enfouis* \\ [QC94829,1 Nos pertes]
 [O][L 45.77,51.03 Riverglades]Si vous avez pris *Mordre la main*, récupérer *Os de doigts du Crépuscule* dans cette zone. \\ [QC94961,1 Mordre la main]
 [OC][G 47.31,51.35 Riverglades]Parler à *Fuzzle* dans la cage. \\ Rendre [QT94961 Mordre la main] \\ Accepter [QA94963 Mordre la main]
 [OC][L 45.77,51.03 Riverglades]Faire le tour de cette zone \\ (uniquement si vous n'êtes pas sur Mordre la main) \\ (uniquement si vous n'avez pas fait Mordre la main)
-[G 47.31,51.31 Riverglades]Parler à *Fuzzle*. \\ C'est votre dernière chance d'accepter la quête de *Fuzzle* sur cette route. S'il est absent, attendre son retour. \\ Accepter [QA94961 Mordre la main]
+[G 47.31,51.31 Riverglades]Parler à *Fuzzle*. \\ This is your final chance to accept the quest from *Fuzzle* along this route. If he is still away, wait for him to return, or tick this step off to skip the *Biting the Hand* chain and continue. \\ Accepter [QA94961 Mordre la main]
 [O][L 45.77,51.03 Riverglades]Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. Les fouiller pour *Os de doigt du Crépuscule*. \\ [QC94961,1 Mordre la main] \\ Si vous avez ignoré Mordre la main, cocher les étapes restantes de Fuzzle.
 [O][L 47.31,51.35 Riverglades]Parler à *Fuzzle* dans la cage. \\ Si *Fuzzle* n'est pas là, attendre son retour. \\ Rendre [QT94961 Mordre la main] \\ Accepter [QA94963 Mordre la main]
 [O]Escorter *Fuzzle* jusqu'au trésor. Le laisser prendre le premier coup. \\ À la fin, tuer *Fuzzle* quand il devient hostile, puis s'éloigner des deux *Nervis des Carmines* qu'il invoque. \\ Valider les objectifs du Crépuscule en chemin, en gardant *Fuzzle* en vue. \\ [QC94963,1 Mordre la main]
@@ -86,7 +85,8 @@ Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Cr
 [A IT7964>7][G 66.15,79.6 Riverglades]Parler à *Amber Murmelame*. \\ Rendre [QT95184 Des lames des plus affûtées]
 [OC]Obtenir 8 *Pierre à aiguiser solide* via la Forge, l'échange ou l'hôtel des ventes. \\ [QC95184,1 Des lames des plus affûtées]
 [O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Accepter [QA96081 Panser les plaies]
-[O][A IT4338>19][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Rendre [QT96081 Panser les plaies]
+[OC]Obtain 20 *Mageweave Cloth* by trading, or using the Auction House. \\ [QC96081,1 Panser les plaies]
+[O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ If you don't want to use Mageweave cloth skip this step \\ Rendre [QT96081 Panser les plaies]
 [O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Accepter [QA96082 Ordres du docteur] \\ Commencer ceci après avoir apporté les 20 *Etoffe de tisse-mage* à frère Lowley pour *Panser les plaies*.
 [O][L 65.54,78.98 Riverglades]Cibler *Bandage de fortune* et utiliser l'objet dans la fenêtre des objets actifs. Pas besoin de bouger. \\ Les bandages ont un temps de recharge de 5 secondes. Attendre la fin avant de les réutiliser. \\ [QC96082,1 Ordres du docteur][UI272126-]
 [O][L 65.55,78.97 Riverglades]Parler à *Frère Lowley*. \\ Rendre [QT96082 Ordres du docteur] \\ Accepter [QA96083 Quarantaine ecclésiastique]
@@ -165,7 +165,8 @@ Tuer *Mystiques des Carmines*, *Trappeurs des Carmines* et *Brutes des Carmines*
 [O][L 39.57,74.65 Riverglades]Si vous avez obtenu *Le groin de Snargl*, parler à *Cédric Dalton*. \\ Rendre [QT94679 Le groin de Snargl]
 [OC][L 37.73,76.02 Riverglades]Parler à *Goren Grislhomme*. \\ [V]Vendre les objets inutiles et réparer votre équipement.[TAR272435-]
 [G 41.17,62.93 Riverglades]Parler à *Halligan Turner*. \\ Rendre [QT94931 Scies volées] \\ Rendre [QT94843 De la graine à la pousse]
-[O]Retourner au donjon de Farholde. Si votre pierre de foyer y est liée et prête, l'utiliser. Sinon, aller au sud-est vers le donjon et entrer dans la chapelle.
+[A Softcore][OC][L 43.93,58.31 Riverglades]Die to the murlocs and respawn at the graveyard. \\ S'asseoir (/sit) en combat pour mourir plus vite.
+[A Softcore][OC][L 62.05,83.56 Riverglades]Talk to the *Spirit Healer* in Farholde Keep to resurrect there[TAR6491-]
 [O][L 61.82,83.08 Riverglades]Parler à *Sœur Rowland* dans la chapelle. \\ Rendre [QT96084 Quelque chose dans l'eau] \\ Accepter [QA96085 Contamination en amont]
 [G 63.84,82.23 Riverglades]Parler à *Tessa Aube-Radieuse*. \\ Rendre [QT95913 Digne d'une princesse] \\ Accepter [QA95961 Peur parentale]
 [G 63.39,80.61 Riverglades]Parler à *Bertrand Front-de-fer*. \\ Rendre [QT96009 Enjeux de taille]

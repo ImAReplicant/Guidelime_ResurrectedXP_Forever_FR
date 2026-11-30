@@ -39,8 +39,8 @@ Guidelime.registerGuide([==[
 [OC]Kill *Diemetradons* and *Young Diemetradons*. Loot them for their *Dinosaur Bones* and *Webbed Diemetradon Scales* \\ [QC3882,1 Roll the Bones] \\ [QC4503,1 Shizzle's Flyer]
 [G 44.3,90.4,40 Un'Goro Crater]Kill *Pterrordaxes*. Loot them for their *Webbed Pterrordax Scales* \\ You don't need to collect all *Webbed Pterrordax Scales* right now \\ [QC4501,1 Beware of Pterrordax] \\ *Shizzle's Flyer*
 [OC][G 49.93,81.7,70 Un'Goro Crater]Enter The Slithering Scar Hive
-[O]Inside the hive, kill *Gorishi* for their *Gorishi Scent Gland* if you are on *Bungle in the Jungle*. If you are on *Alien Ecology*, use the *Unused Scraping Vial* in the circular room. \\ [QC4496,1 Bungle in the Jungle][QC3883,1-]
-[G 48.67,85.32 Un'Goro Crater]Enter The Slithering Scar Hive \\ Use the *Unused Scraping Vial* in the centre of the circular room \\ [QC3883,1 Alien Ecology]
+[O]Inside the hive, kill *Gorishi* for their *Gorishi Scent Gland* if you are on *Bungle in the Jungle*. If you are on *Alien Ecology*, use the *Unused Scraping Vial* in the circular hatchery room with the hanging larval spawns. \\ [QC4496,1 Bungle in the Jungle][QC3883,1-]
+[G 48.67,85.32 Un'Goro Crater]Enter The Slithering Scar Hive \\ Use the *Unused Scraping Vial* in the centre of the circular hatchery room with the hanging larval spawns \\ [QC3883,1 Alien Ecology][UI11132-]
 [G 48.8,85.3 Un'Goro Crater]Kill the *Gorishi*. Loot them for their *Gorishi Scent Gland* \\ [QC4496,1 Bungle in the Jungle]
 [OC]While traveling, hunt *Diemetradons and Elder Diemetradons* for *Dinosaur Bones* for *Roll the Bones* or scales for *Shizzle's Flyer*. Hunt *Frenzied Pterrordaxes* for the flyer's *Webbed Pterrordax Scales*. Kill the Frenzied Pterrordaxes for *Beware of Pterrordax* as well. [QC3882 Roll the Bones][QC4503 Shizzle's Flyer][QC4501,2 Beware of Pterrordax]
 [G 38.46,66.07 Un'Goro Crater]Loot the *Research Equipment* on the ground \\ [QC3881,2 Expedition Salvation]
@@ -74,8 +74,8 @@ Guidelime.registerGuide([==[
 [O][L 67.66,16.76 Un'Goro Crater]If you repaired *A-Me 01* and the escort is offered, accept [QA4245 Chasing A-Me 01] \\ Tick this step if you are leaving the escort for later.
 [OC][L 46.38,13.44 Un'Goro Crater]Escort *A-Me 01* to *Karna Remtravel* at Marshal's Refuge \\ [QC4245,1 Chasing A-Me 01]
 [OC]Talk to *Karna Remtravel* \\ Turn in [QT4245 Chasing A-Me 01]
-[OC][L 45.5,24.5 Un'Goro Crater]Loot *Un'Goro Soil* on the ground \\ Collect [CI11018,25] \\ (Only if you have not done Un'Goro Soil)
-[G 71.64,75.96 Un'Goro Crater]Loot *Un'Goro Soil* on the ground \\ [QC4496,2 Bungle in the Jungle] \\ Talk to *Torwa Pathfinder* \\ Turn in [QT4301 The Mighty U'cha]
+[O][L 45.5,24.5 Un'Goro Crater]Loot *Un'Goro Soil* on the ground (collect 25 total: 5 for *Bungle in the Jungle* in Tanaris plus 20 reserved for *Un'Goro Soil* in Darnassus) \\ Collect [CI11018,25] \\ Tick this step off if you already turned in *Un'Goro Soil* or are deferring it
+[G 71.64,75.96 Un'Goro Crater]Loot *Un'Goro Soil* on the ground (keep 20 extra soil if you still need *Un'Goro Soil* in Darnassus) \\ [QC4496,2 Bungle in the Jungle] \\ Talk to *Torwa Pathfinder* \\ Turn in [QT4301 The Mighty U'cha]
 [OC][G 71.64,75.96 Un'Goro Crater]Talk to *Torwa Pathfinder* \\ Turn in [QT87492 Uncanny Crystal]
 [A IT280459][G 71.64,75.96 Un'Goro Crater]Talk to *Torwa Pathfinder* \\ Use the *Crystal Infused Scale* to start the quest \\ Accept [QA87494 Microcrystal Contamination] \\ Turn in [QT87494 Microcrystal Contamination][UI280459-]
 [OC]Run back to Gadgetzan in Tanaris
@@ -91,10 +91,13 @@ Guidelime.registerGuide([==[
 [A Druid][G 52.53,40.56 Moonglade]Teleport to Moonglade \\ Talk to *Loganaar* \\ [T]Train your class spells[TAR12042-]
 [A Druid][OC][G 44.15,45.22 Moonglade]Go to the marked location
 [A Druid][OC][L 44.15,45.22 Moonglade]Talk to *Silva Fil'naveth* \\ Fly to Teldrassil[TAR11800-]
-[A Mage][OC]Teleport to Darnassus
+[A Mage][A Teleport: Darnassus][A IT17031][OC]Teleport to Darnassus
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 63.08,37.16 The Barrens][TAR16227-]Talk to *Bragok* \\ Fly to [F Teldrassil]
+[A Mage][A Teleport: Darnassus<1][L 63.08,37.16 The Barrens][TAR16227-]Talk to *Bragok* \\ Fly to [F Teldrassil]
+[A Mage][A Teleport: Darnassus][A IT17031<1][L 63.08,37.16 The Barrens][TAR16227-]Talk to *Bragok* \\ Fly to [F Teldrassil]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 55.89,89.46 Teldrassil]Take the purple portal into Darnassus. Don't turn in the Rut'theran Village quests yet
-[A Mage][OC][L 55.89,89.46 Teldrassil]Take the purple portal into Darnassus. Don't turn in the Rut'theran Village quests yet
+[A Mage][A Teleport: Darnassus<1][OC][L 55.89,89.46 Teldrassil]Take the purple portal into Darnassus. Don't turn in the Rut'theran Village quests yet
+[A Mage][A Teleport: Darnassus][A IT17031<1][OC][L 55.89,89.46 Teldrassil]Take the purple portal into Darnassus. Don't turn in the Rut'theran Village quests yet
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O]Talk to *Herald Moonstalker* \\ *Herald Moonstalker* patrols throughout Darnassus \\ Accept [QA1047 The New Frontier]
 [A Hunter][O]Talk to *Herald Moonstalker* \\ *Herald Moonstalker* patrols throughout Darnassus \\ Cast *Eagle Eye* to try and find her faster \\ Accept [QA1047 The New Frontier]
 [O][G 64.02,23 Darnassus]Talk to *Raedon Duskstriker* \\ Do the Darnassus cloth turn ins. You'll need 3 stacks of each cloth. Skip this step if you're unable to complete all of them \\ Turn in [QA7792-][QT7792 A Donation of Wool] \\ Turn in [QA7798-][QT7798 A Donation of Silk] \\ Turn in [QA7799-][QT7799 A Donation of Mageweave] \\ Turn in [QA7800-][QT7800 A Donation of Runecloth]
@@ -104,10 +107,12 @@ Guidelime.registerGuide([==[
 [G 67.43,15.66 Darnassus]Talk to *Innkeeper Saelienne* \\ Accept [QA3763 Assisting Arch Druid Staghelm]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 36.6,42.4,60 Darnassus][G 37.6,16.2,60 Darnassus][G 52.6,19.2,60 Darnassus][G 56.6,8.8,50 Darnassus][G 65.4,15.8,50 Darnassus][G 60.8,23.4,50 Darnassus][G 62.4,55.6,50 Darnassus][G 68,59.2,50 Darnassus][G 63.8,72.2,50 Darnassus][G 60.2,67.8,50 Darnassus][G 49.2,80.8,50 Darnassus][G 39.6,74.6,50 Darnassus][G 38.6,47,50 Darnassus][G 61.6,40.6 Darnassus]Talk to *Herald Moonstalker* \\ *Herald Moonstalker* patrols throughout Darnassus \\ Accept [QA1047 The New Frontier]
 [A Hunter][G 36.6,42.4,60 Darnassus][G 37.6,16.2,60 Darnassus][G 52.6,19.2,60 Darnassus][G 56.6,8.8,50 Darnassus][G 65.4,15.8,50 Darnassus][G 60.8,23.4,50 Darnassus][G 62.4,55.6,50 Darnassus][G 68,59.2,50 Darnassus][G 63.8,72.2,50 Darnassus][G 60.2,67.8,50 Darnassus][G 49.2,80.8,50 Darnassus][G 39.6,74.6,50 Darnassus][G 38.6,47,50 Darnassus][G 61.6,40.6 Darnassus]Talk to *Herald Moonstalker* \\ *Herald Moonstalker* patrols throughout Darnassus \\ Cast *Eagle Eye* to try and find her faster \\ Accept [QA1047 The New Frontier]
-[G 34.81,9.26 Darnassus]Talk to *Arch Druid Fandral Staghelm* at the top floor of the tree \\ Turn in [QT3763 Assisting Arch Druid Staghelm] \\ Accept [QA3764 Un'Goro Soil] \\ Turn in [QT1047 The New Frontier] \\ Accept [QA6761 The New Frontier]
-[G 31.48,8.24 Darnassus]Talk to *Jenal* \\ Turn in [QT3764 Un'Goro Soil]
-[G 34.81,9.26 Darnassus]Talk to *Arch Druid Fandral Staghelm* at the top floor of the tree \\ Accept [QA3781 Morrowgrain Research]
-[G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* on the middle floor \\ Turn in [QT3781 Morrowgrain Research] \\ Turn in [QT6761 The New Frontier] \\ Accept [QA6762 Rabine Saturna]
+[G 34.81,9.26 Darnassus]Talk to *Arch Druid Fandral Staghelm* at the top floor of the tree \\ Turn in [QT3763 Assisting Arch Druid Staghelm] \\ Turn in [QT1047 The New Frontier] \\ Accept [QA6761 The New Frontier]
+[O][L 34.81,9.26 Darnassus]If you brought 20 *Un'Goro Soil*, talk to *Arch Druid Fandral Staghelm* \\ Accept [QA3764 Un'Goro Soil] \\ Skip or tick this step off if you have fewer than 20 *Un'Goro Soil*
+[O][L 31.48,8.24 Darnassus]If you accepted *Un'Goro Soil* and have 20 *Un'Goro Soil*, talk to *Jenal* \\ Turn in [QT3764 Un'Goro Soil] \\ Skip or tick this step off if you have fewer than 20 *Un'Goro Soil* and are deferring it
+[O][L 34.81,9.26 Darnassus]If you finished *Un'Goro Soil* above, talk to *Arch Druid Fandral Staghelm* at the top floor of the tree \\ Accept [QA3781 Morrowgrain Research] \\ Skip or tick this step off if you deferred *Un'Goro Soil* (3781 requires finishing 3764)
+[G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* on the middle floor \\ Turn in [QT6761 The New Frontier] \\ Accept [QA6762 Rabine Saturna]
+[O][L 35.37,8.4 Darnassus]If you accepted *Morrowgrain Research*, talk to *Mathrengyl Bearwalker* on the middle floor \\ Turn in [QT3781 Morrowgrain Research]
 [A Druid][G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ [T]Train your class spells[TAR4217-]
 [A Rogue][G 31.21,17.72,8 Darnassus][G 36.99,21.9 Darnassus]Talk to *Syurna* \\ [T]Train your class spells[TAR4163-]
 [A Hunter][G 40.38,8.55 Darnassus]Talk to *Jocaste* \\ [T]Train your class spells[TAR4146-]

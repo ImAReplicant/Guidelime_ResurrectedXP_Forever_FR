@@ -34,7 +34,8 @@ Guidelime.registerGuide([==[
 [OC][L 41.16,25.54 Searing Gorge]Talk to *Dying Archaeologist* \\ Accept [QA3566 Rise, Obsidion!] \\ (Group quest (4+ players): optional, skip it when solo)
 [OC]Kill *Lathoric the Black* and *Obsidion*. Loot them for the *Head of Lathoric the Black* and the *Heart of Obsidion* \\ [QC3566,1 Rise, Obsidion!] \\ [QC3566,2 Rise, Obsidion!] \\ (Group quest (4+ players): optional, skip it when solo)
 [OC][L 37.93,30.86 Searing Gorge]Talk to *Lanie Reed* \\ Fly to Burning Steppes \\ (Group route: only if you are in a group)[TAR2941-]
-[L 55.49,47.73 Ironforge][TAR1573-]Talk to *Gryth Thurden* \\ Fly to [F]Burning Steppes
+[OC][L 55.49,47.73 Ironforge][TAR1573-]Talk to *Gryth Thurden* \\ Fly to Burning Steppes
+[G 84.33,68.33,65 Burning Steppes]Arrive at Morgan's Vigil in the Burning Steppes.
 [OC][G 78.7,81.1,60 Burning Steppes]Go via this waypoint
 [OC][G 77.5,68 Burning Steppes]Travel to Burning Steppes
 [G 82.4,63.6,60 Burning Steppes][G 84.55,68.68 Burning Steppes]Talk to *Oralius* \\ Accept [QA3823 Extinguish the Firegut]
@@ -85,8 +86,9 @@ Guidelime.registerGuide([==[
 [OC][L 84.74,69.02 Burning Steppes]Talk to *Marshal Maxwell* \\ Turn in [QT4224 The True Masters] \\ Accept [QA4241 Marshal Windsor]
 [OC]You will now fly around to accept quests for Blackrock Depths. \\ Blackrock Depths is a very convoluted dungeon. In order to complete all quests in the most efficient way, it is required to leave the dungeon midrun to turn in/accept follow up quests so it may all be completed in 1 run. \\ Try to ensure all party members have the same quests and prequests complete, along with 2-3 hours of playtime.
 [OC]Travel to Ironforge
-[G 18.1,51.6 Ironforge]Talk to *Innkeeper Firebrew* \\ If you have a Mage in your group you will set your Hearth to Lakeshire instead \\ Set your Hearthstone to [S Ironforge][TAR5111-]
-[G 39.09,56.19 Ironforge]Talk to *Royal Historian Archesonus* \\ Turn in [QT3701 The Smoldering Ruins of Thaurissan] \\ Talk to *King Magni Bronzebeard* \\ Accept [QA4341 Kharan Mighthammer]
+[O][L 18.1,51.6 Ironforge]Talk to *Innkeeper Firebrew* \\ Set your Hearthstone to [S Ironforge] if your group does not have a Mage. \\ If you have a Mage in your group, skip/tick this step and bind to Lakeshire at *Innkeeper Brianna* below instead.[TAR5111-]
+[G 38.37,55.3 Ironforge]Talk to *Royal Historian Archesonus* \\ Turn in [QT3701 The Smoldering Ruins of Thaurissan]
+[G 39.09,56.19 Ironforge]Talk to *King Magni Bronzebeard* \\ Accept [QA4341 Kharan Mighthammer]
 [OC][L 75.77,23.39 Ironforge]Talk to *Laris Geardawdle* \\ Turn in [QT4513 A Little Slime Goes a Long Way]
 [O][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Talk to an *Ironforge Auctioneer* \\ Your party needs 12 *Relic Coffer Keys* total for *The Heart of the Mountain*. Buy missing keys if needed, or skip this step if your group already has enough[TAR9859-][TAR8720-][TAR8671-]
 [OC]Travel to Kharanos
@@ -106,8 +108,8 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][L 29.37,28.29 Burning Steppes]Click the *Brazier of Embersight* to gain the *Emberglow Vision* debuff
 [A Hardcore][G 28.98,28.91 Burning Steppes]Talk to *Franclorn Forgewright* \\ You must have the *Emberglow Vision* debuff to see him \\ Accept [QA3801 Dark Iron Legacy] \\ Turn in [QT3801 Dark Iron Legacy] \\ Accept [QA3802 Dark Iron Legacy]
 Kill *Overmaster Pyron* \\ *Overmaster Pyron* patrols outside of the BRD instance portal \\ [QC4262,1 Overmaster Pyron]
-[O]Kill *Dwarves* inside of BRD. Loot them for their *Dark Iron Fanny Packs* \\ [QC4286,1 The Good Stuff]
 [OC]Enter Blackrock Depths
+[O]Kill *Dwarves* inside of BRD. Loot them for their *Dark Iron Fanny Packs* \\ [QC4286,1 The Good Stuff]
 Talk to *Kharan Mighthammer* \\ If your group does not have a Rogue you may need to kill *High Interrogator Gerstahn* for the *Prison Cell Key* to open the doors \\ Turn in [QT4341 Kharan Mighthammer] \\ Accept [QA4342 Kharan's Tale]
 Talk to *Kharan Mighthammer* \\ [QC4342,1 Kharan's Tale]
 Talk to *Kharan Mighthammer* \\ Turn in [QT4342 Kharan's Tale] \\ Accept [QA4361 The Bearer of Bad News]
@@ -121,7 +123,7 @@ Talk to *Marshal Windsor* \\ Accept [QA4242 Abandoned Hope]
 [G 85.41,70.06 Burning Steppes]Talk to *Jalinda Sprig* \\ Turn in [QT4262 Overmaster Pyron] \\ Accept [QA4263 Incendius!]
 [OC]Enter Blackrock Depths
 [OC]Complete the Ring of Law boss event, then take the exit up the tunnel and immediately turn right, crossing up over the top of the Ring of Law, making your way to the Vault
-Open the *Relic Coffer Doors* with *Relic Coffer Keys*. Your party can also do this \\ Kill *Watchman Doomgrip* and the four *Warbringer Constructs* to open it \\ [QC4123,1 The Heart of the Mountain]
+Open the *Relic Coffer Doors* with *Relic Coffer Keys*. Your party can also do this \\ Kill *Watchman Doomgrip* and the four *Warbringer Constructs* to open the vault, then click and loot the revealed *Heart of the Mountain* object inside the vault before leaving \\ [QC4123,1 The Heart of the Mountain]
 [OC]Kill *Fineous Darkvire*. Loot him for the *Ironfel* \\ [QC3802,1 Dark Iron Legacy]
 Kill *Lord Incendius* \\ [QC4263,1 Incendius!]
 [OC]Run back near the location above the Ring of Law \\ Click the *Monument of Franclorn Forgewright* \\ Turn in [QT3802 Dark Iron Legacy]
@@ -175,7 +177,7 @@ Talk to *Princess Moira Bronzebeard* \\ Turn in [QT4362 The Fate of the Kingdom]
 [OC][L 35.9,60.17 Ironforge]Talk to *Bailey Stonemantle* \\ Withdraw the following items: \\ *Everlook Report* \\ *Studies in Spirit Speaking* \\ *Jaron's Pick* \\ All 4 *Relic Fragments*[TAR2461-]
 [OC][L 35.9,60.17 Ironforge]Talk to *Bailey Stonemantle* \\ Deposit the following items into your bank: \\ *Tinkee's Letter*[TAR2461-]
 [A Priest,IT8529<1]Take out any *Noggenfogger Elixirs* from your bank if you have any. These will come in handy in EPL shortly for a large mountain skip time save \\ Alternatively, collect *Light Feathers* for *Levitate* \\ Collect [CI17056,5] \\ Skip this step if you are taking the regular route
-[G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy the following items from the Auction House. You will need these later for a free quest turn in in EPL \\ Collect [CI12359,2] \\ Collect [CI11128,1] \\ Collect [CI10562,8] \\ Collect [CI10560,8][TAR9859-][TAR8720-][TAR8671-]
+[O][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ Optional prep for Smokey LaRue's *That's Asking A Lot* in Eastern Plaguelands — buy these items if available and desired, or skip/tick this step off \\ Collect [CI12359,2] \\ Collect [CI11128,1] \\ Collect [CI10562,8] \\ Collect [CI10560,8][TAR9859-][TAR8720-][TAR8671-]
 [OC][L 74.08,48.21 Ironforge]Talk to *Bubulo Acerbus* \\ Do the Gnomeregan cloth turn ins. You'll need 3 stacks of each cloth. Skip this step if you're unable to complete all of them \\ Turn in [QA7807-][QT7807 A Donation of Wool] \\ Turn in [QA7808-][QT7808 A Donation of Silk] \\ Turn in [QA7809-][QT7809 A Donation of Mageweave] \\ Turn in [QA7811-][QT7811 A Donation of Runecloth]
 [OC][L 43.22,31.57 Ironforge]Talk to *Mistina Steelshield* \\ Do the Ironforge cloth turn ins. You'll need 3 stacks of each cloth. Skip this step if you're unable to complete all of them \\ Turn in [QA7802-][QT7802 A Donation of Wool] \\ Turn in [QA7803-][QT7803 A Donation of Silk] \\ Turn in [QA7804-][QT7804 A Donation of Mageweave] \\ Turn in [QA7805-][QT7805 A Donation of Runecloth]
 [A Paladin][G 23.14,6.15 Ironforge]Talk to *Brandur Ironhammer* \\ [T]Train your class spells[TAR5149-]

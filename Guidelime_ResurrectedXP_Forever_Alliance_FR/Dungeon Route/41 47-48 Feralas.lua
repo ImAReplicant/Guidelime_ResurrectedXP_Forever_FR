@@ -7,15 +7,16 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Si vous n'avez pas le point de vol de Fort Plume-de-lune, prendre le vol vers Thalanaar et courir jusque-là \\ Prendre le vol vers [F Feathermoon]
 [G 30.24,43.25,35 Feralas]Se rendre à *Fyldren Plumelune* à Fort Plume-de-lune. Depuis Thalanaar, suivre la route à l'ouest en contournant les gardes de la Horde au camp Mojache, puis nager de la côte jusqu'à l'île.
 [OC]Abandonner toutes les quêtes de Zul'Farrak que vous n'avez pas terminées \\ Abandonner Gahz'rilla \\ Abandonner Agent durcissant troll \\ Abandonner Le bâtonnet divino-matic \\ Abandonner Les carapaces de Scarabées \\ Abandonner La prophétie de Mosh'aru
-[G 30.24,43.25 Feralas]Parler à *Fyldren Plumelune* et prendre le [P Feathermoon] point de vol. Si vous le connaissez déjà, ouvrir sa carte de vol ou cocher cette étape.[TAR8019-]
 [G 30.63,42.71 Feralas]Parler à *Pratt McGrubben* \\ Accepter [QA2821 La marque de la qualité]
+[G 30.24,43.25 Feralas]Parler à *Fyldren Plumelune* et prendre le [P Feathermoon] point de vol. Si vous le connaissez déjà, ouvrir sa carte de vol ou cocher cette étape.[TAR8019-]
+[G 31.04,43.11 Feralas]Parler à *Mardrack Puisevert*. \\ Rendre [QT95219 Port de porto]
 [A Hunter][OC][G 31.47,43.15 Feralas]Aller à l'endroit indiqué
 [A Hunter]Parler à *Antarius* \\ Mettre votre familier habituel à l'écurie avant d'apprivoiser un *Coureur Longues-dents* pour *Morsure (rang 6)* \\ Cocher cette étape après avoir mis le familier à l'écurie, ou l'ignorer si vous passez l'apprivoisement[TAR10059-]
-[A Hunter][OC][G 29.8,49.19 Feralas]Lancer *Apprivoiser une bête* sur un *Coureur Longues-dents* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 6)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php \\ Ignorer cette étape si vous passez l'apprivoisement
+[A Hunter][OC][G 29.8,49.19 Feralas]Go to the *Longtooth Runner* area
+[A Hunter][O][L 29.8,49.19 Feralas]Lancer *Apprivoiser une bête* sur un *Coureur Longues-dents* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 6)* \\ Tick this step off once learned or if you are skipping the tame \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [OC][G 31.04,43.12 Feralas]Parler à *Mardrack Puisevert* \\ Racheter nourriture/eau. Une longue session de farm arrive \\ [V]Acheter 5 piles de nourriture/eau[TAR7941-]
 [A Hunter][OC][G 30.64,43.43 Feralas]Parler à *Faralorn* \\ [V]Acheter 25 piles de munitions[TAR7942-]
 [G 30.97,43.49 Feralas]Parler à *Aubergiste Shyria* \\ Lier votre pierre de foyer à [S Feralas][TAR7736-]
-[OC][L 31.04,43.12 Feralas]Parler à *Mardrack Puisevert* \\ Rendre [QT95219 Port de porto]
 [A Hunter][OC][L 31.47,43.15 Feralas]Parler à *Antarius* \\ Après avoir appris *Morsure (rang 6)*, reprendre le familier que vous avez mis à l'écurie[TAR10059-]
 [G 30.38,46.17 Feralas][G 30.28,46.17 Feralas]Parler à *Latronicus Lancelune* et *Shandris Pennelune* \\ Accepter [QA4124 Le messager disparu] \\ Accepter [QA2866 Les ruines de Solarsal]
 [G 31.78,45.5 Feralas][G 31.83,45.61 Feralas]Parler à *Troyas Lunebise* et *Angelas Lunebise* \\ Accepter [QA2939 En savoir plus] \\ Accepter [QA2982 Les Plateaux sauvages]
@@ -27,9 +28,7 @@ Guidelime.registerGuide([==[
 [OC][G 25.49,64.92,40 Feralas]Passer par ce point de passage
 [OC][G 26.13,67.41,30 Feralas]Se rendre à l'île de l'Effroi. Entrer dans l'antre de Shalzaru
 [G 28.51,70.59 Feralas]Tuer *Seigneur Shalzaru*. Le fouiller pour *Relique mystérieuse* \\ [QC2870,1 Contre le Seigneur Shalzaru]
-[A Softcore]Faire des boucles autour de la grotte en farmant *Nagas* jusqu'à obtenir *Balise de détresse OOX-22/FE* \\ Ne pas lancer encore la quête associée \\ Récupérer [CI8705,1]
-[G 27.58,69.02 Feralas][XP45+87500 Faire des boucles autour de la grotte en farmant les nagas jusqu'au niveau 45+87500 xp]
-[OC][G 38.72,75.07,40 Feralas][G 41.24,74.54,40 Feralas]Sortir de la grotte des nagas et aller vers le sud-est en direction de l'océan \\ Nager jusqu'au continent
+[OC][G 38.72,75.07,40 Feralas][G 41.24,74.54,40 Feralas]Sortir de la grotte des nagas et aller vers le sud-est en direction de l'océan \\ Swim to the mainland (if you cannot hearth to Feathermoon after the boat wreckage, swim back to Feathermoon Stronghold)
 [G 45.44,64.96 Feralas]Cliquer sur *Épave de barque* dans l'eau \\ Rendre [QT4125 Le messager disparu] \\ Accepter [QA4127 Débris de bateau]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
@@ -50,7 +49,7 @@ Guidelime.registerGuide([==[
 [OC][L 53.35,55.7 Feralas]Parler à *Robot guidé OOX-22/FE* \\ Rendre [QT2766 Trouvez OOX-22/FE !]
 [OC][L 53.35,55.7 Feralas]Parler à *Robot guidé OOX-22/FE* \\ Accepter [QA2767 Sauvez OOX-22/FE !] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [OC][L 45.67,43.38 Feralas]Escorter *Robot guidé OOX-22/FE* en lieu sûr \\ Cette quête peut être difficile. Vous devrez affronter des vagues de 3/4 monstres. Ignorer cette étape si c'est trop dur \\ [QC2767,1 Sauvez OOX-22/FE !]
-[G 53.66,74.36,10 Feralas][L 55.91,76.03 Feralas]Fouiller *Oeuf d'hippogriffe* dans un nid \\ Récupérer [CI8564,1]
+[OR][G 53.66,74.36,10 Feralas][L 55.91,76.03 Feralas]Fouiller *Oeuf d'hippogriffe* dans un nid \\ Récupérer [CI8564,1][QA2741-]
 [G 59.54,63.13,60 Feralas][G 59.48,66.77 Feralas][G 61.02,56.1,60 Feralas][L 61.7,73.09 Feralas][L 59.11,69.93 Feralas]Tuer *Chamans Gordunnis*, *Démonistes Gordunnis* et *Brutes Gordunnis* \\ Priorité : tuer *Chamans Gordunnis*. Vous devrez peut-être tuer d'autres *Ogres Gordunnis* pour forcer l'apparition de *Chamans Gordunnis* \\ [QC2982,2 Les Plateaux sauvages] \\ [QC2982,1 Les Plateaux sauvages] \\ [QC2982,3 Les Plateaux sauvages]
 [OC][L 58.4,55.57 Feralas][L 57.29,54.1 Feralas][L 55.4,53.49 Feralas][L 56.94,60.64 Feralas][L 59.28,60.55 Feralas]Tuer *Ours Ferpoils*, *Vieils ours Ferpoils* et *Singes Groddocs*. Les fouiller pour leurs *Foies* \\ [QC1452,2 Le Kocktail Kalimdor de Rhapsody] \\ [QC1452,3 Le Kocktail Kalimdor de Rhapsody]
 [G 60.6,62.2 Feralas]Tuer *Hurleurs des vallées* et *Hurleurs des vallées insoumis* \\ Utiliser *Ronce de Yeh'kinya* sur leurs cadavres pour invoquer *Esprit d'Hurleur* \\ Parler à *Esprit d'Hurleur* \\ [QC3520,1 Esprits de Hurleurs][UI10699-]
@@ -82,7 +81,7 @@ Guidelime.registerGuide([==[
 [A Mage][L 26.19,67.51 Feralas]Farmer *Nagas* jusqu'à ce que la recharge de votre pierre de foyer soit sous 10 min ; ne partir pas pour Teldrassil sans pouvoir revenir \\ Cocher cette étape pour partir quand la recharge de votre pierre de foyer est sous 10 minutes, ou si vous avez déjà quitté Feralas.
 [A Druid][OC][G 26.19,67.51 Feralas]S'il vous faut attendre votre pierre de foyer, aller à la grotte des nagas.
 [A Druid][L 26.19,67.51 Feralas]Farmer *Nagas* jusqu'à ce que la recharge de votre pierre de foyer soit sous 10 min ; ne partir pas pour Teldrassil sans pouvoir revenir \\ Cocher cette étape pour partir quand la recharge de votre pierre de foyer est sous 10 minutes, ou si vous avez déjà quitté Feralas.
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 30.24,43.25 Feralas][TAR8019-]Parler à *Fyldren Plumelune* \\ Prendre le vol vers [F Teldrassil]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 30.24,43.25 Feralas][TAR8019-]If you were grinding Nagas on the Isle of Dread, swim back to Feathermoon Stronghold. Talk to *Fyldren Moonfeather* \\ Prendre le vol vers [F Teldrassil]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][OC][L 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ Ignorer cette étape si vous avez déjà appris vos sorts \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus [F]Teldrassil[TAR11800-]
@@ -108,11 +107,8 @@ Guidelime.registerGuide([==[
 [A Human,Warrior,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 84,65.4 Elwynn Forest]S'il vous faut encore une monture et que vous faites ce détour, prendre le bateau vers les Paluns, voler vers Hurlevent et aller au camp de bûcherons de Comté-de-l'Est dans la forêt d'Elwynn. \\ S'il vous manque encore Apprenti cavalier, prendre *Apprendre à monter* chez *Randal Hunter* si c'est proposé et l'apprendre. \\ Chez *Katie Hunter*, rendre *Apprendre à monter* si c'est prêt et se renseigner sur *Première virée à cheval*. Inspecter les montures si cette quête est proposée. \\ Si vous avez déjà pris la récompense de première monture et qu'il vous en faut une autre, regarder les montures en vente.[TAR384-]
 [A Dwarf,Warrior,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 63.4,50.6 Dun Morogh]S'il vous faut encore une monture et que vous faites ce détour, prendre le bateau vers les Paluns, voler vers Forgefer et aller au ranch Amberstill à Dun Morogh. \\ S'il vous manque encore Apprenti cavalier, prendre *Apprendre à monter* chez *Ultham Corne-de-fer* si c'est proposé et l'apprendre. \\ Chez *Veron Distillambre*, rendre *Apprendre à monter* si c'est prêt et se renseigner sur *Première virée à dos de bélier*. Inspecter les montures si cette quête est proposée. \\ Si vous avez déjà pris la récompense de première monture et qu'il vous en faut une autre, regarder les montures en vente.[TAR1261-]
 [A Gnome,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 49.2,48 Dun Morogh]S'il vous faut encore une monture et que vous faites ce détour, prendre le bateau vers les Paluns, voler vers Forgefer et aller au dépôt près de Kharanos à Dun Morogh. \\ S'il vous manque encore Apprenti cavalier, prendre *Apprendre à monter* chez *Binjy Siffleplume* si c'est proposé et l'apprendre. \\ Chez *Milli Siffleplume*, rendre *Apprendre à monter* si c'est prêt et se renseigner sur *Première virée à dos de mécanotrotteur*. Inspecter les montures si cette quête est proposée. \\ Si vous avez déjà pris la récompense de première monture et qu'il vous en faut une autre, regarder les montures en vente.[TAR7955-]
-[A Warrior,Rogue]Retourner à l'auberge [H Feralas] \\ Acheter de la nourriture si nécessaire
-[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Feralas] \\ Acheter nourriture/eau si nécessaire
-[G 26.19,67.51 Feralas][XP48 Retourner à la grotte des nagas et farmer jusqu'au niveau 48]
-[A Warrior,Rogue][OC]Retourner à l'auberge [H Feathermoon Stronghold] \\ Acheter de la nourriture si nécessaire \\ (uniquement si votre pierre de foyer est prête)
-[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Feathermoon Stronghold] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête)
-[A Hunter][G 30.64,43.43 Feralas]Parler à *Faralorn* \\ [V]Acheter des munitions pour le segment suivant[TAR7942-]
-[L 30.24,43.25 Feralas][TAR8019-]Si vous ne pouvez pas utiliser la pierre de foyer vers Fort Plume-de-lune depuis l'île de l'Effroi, revenir à la nage. Depuis Fort Plume-de-lune, parler à *Fyldren Plumelune* et prendre le vol vers [F Tanaris]. Si vous êtes déjà à Thalanaar, prendre le vol depuis *Thyssiana* à la place.
+[A Warrior,Rogue][OC]If your Hearthstone is ready and bound to Feathermoon Stronghold, hearth to [H Feathermoon Stronghold] \\ Acheter de la nourriture si nécessaire
+[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]If your Hearthstone is ready and bound to Feathermoon Stronghold, hearth to [H Feathermoon Stronghold] \\ Acheter nourriture/eau si nécessaire
+[A Hunter][OC][L 30.64,43.43 Feralas]If you hearthed to Feathermoon Stronghold, talk to *Faralorn* \\ [V]Acheter des munitions pour le segment suivant[TAR7942-]
+[G 51.01,29.34,150 Tanaris][L 30.24,43.25 Feralas][TAR8019-]Travel to Gadgetzan in Tanaris. From Feathermoon Stronghold, talk to *Fyldren Moonfeather* and fly to Gadgetzan (or fly from *Thyssiana* if you are in Thalanaar). If your Hearthstone is unavailable in Darnassus, take the portal to Rut'theran Village and fly south via Auberdine to Gadgetzan. If you took the Eastern Kingdoms mount detour, take the Menethil Harbor boat to Theramore and fly to Gadgetzan.
 ]==], "RestedXP Forever Donjons (A) FR")

@@ -1,5 +1,5 @@
 Guidelime.registerGuide([==[
-[N 50-60 15 Maraudon][GL OFF]
+[N 50-60 17 Maraudon][GL OFF]
 [D RestedXP Forever dungeon quest guides: pick up and complete all quests for one dungeon. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [OC]Start looking for a group for Maraudon while you accept the quests

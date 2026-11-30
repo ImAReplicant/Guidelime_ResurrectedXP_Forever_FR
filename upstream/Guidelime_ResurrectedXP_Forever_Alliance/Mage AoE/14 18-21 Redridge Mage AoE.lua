@@ -43,7 +43,7 @@ Guidelime.registerGuide([==[
 [G 43.73,69.49 Redridge Mountains]AoE the murlocs in the area. You'll have to single target the Tidecallers (lightning bolt + healing wave) \\ You can AoE the Shorestrikers (Charge) and Flesheaters (25 damage instant lifesteal on attack chance). Creatively make pulls \\ Save 8 Fins for later \\ [QC127,1 Selling Fish] \\ Collect [CI1468,8]
 [G 55.95,77.55 Redridge Mountains]Get the Condor Meat and Whelp scales from around this area. If you're waiting on respawns, then go east to get some Axes then come back here \\ Collect [CI1080,5] \\ [QC122,1 Underbelly Scales]
 [G 71.19,83.88,50 Redridge Mountains][G 70.44,73.36,50 Redridge Mountains]AoE orcs in the area. Loot them for their axes. Be careful as the Outrunners Net and the Renegades shield bash. \\ Try to avoid killing the Renegades due to their high level. Pull 3 max at a time. AoEing here is Very high risk, medium reward \\ Don't get all the axes yet, you have a better opportunity to finish it later \\ Collect [CI3014,8]
-[G 36.43,54.68 Redridge Mountains]Go underwater. Loot the grey box \\ [QC125,1 The Lost Tools]
+[G 36.43,54.68 Redridge Mountains]Go underwater and open the *Sunken Chest* to loot *Oslow's Toolbox* \\ [QC125,1 The Lost Tools]
 [G 26.98,70.54 Redridge Mountains]Finish off the Goretusk snouts here \\ Collect [CI2296,5]
 [G 25.65,60 Redridge Mountains]Talk to *Deputy Feldon* \\ Turn in [QT246 Assessing the Threat]
 [OC][L 28.41,48.96 Redridge Mountains]Talk to *Marshal Marris* \\ Turn in [QT20 Blackrock Menace]

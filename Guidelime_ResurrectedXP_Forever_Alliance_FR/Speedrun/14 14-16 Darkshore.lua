@@ -24,7 +24,7 @@ Guidelime.registerGuide([==[
 [OC][L 36.1,44.93 Darkshore]Parler à *Gubber Blump* \\ Accepter [QA1138 Fruit de la mer] \\ (à partir du niveau 15)
 [A Human,Dwarf,Gnome,Skyborne][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Accepter [QA3524 Echouage]
 [A Human,Dwarf,Gnome,Skyborne][G 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le [P Auberdine] point de vol[TAR3841-]
-[A Human,Dwarf,Skyborne,Hunter][OC]Envoyer votre familier attaquer un *Ours des chardons*. Une fois votre familier étourdi par *Ours des chardons*, l'abandonner et commencer à apprivoiser la bête \\ [T]Lancer *Apprivoiser une bête* sur un *Ours des chardons* pour l'apprivoiser \\ (ignorer si vous connaissez déjà Morsure (rang 2))[TAR2163-]
+[A Human,Dwarf,Skyborne,Hunter][O][L 40.75,70.49 Darkshore]Optional pet swap to learn *Claw (Rank 2)* (skip/tick this step if you already know *Bite (Rank 2)* or want to keep your current pet): only if opting in, send your pet to attack a *Thistle Bear*, abandon your current pet once stunned, and cast *Tame Beast* on the *Thistle Bear* to tame it and learn *Claw (Rank 2)*[TAR2163-]
 [A Human,Dwarf,Gnome,Skyborne][G 36.09,51.5,60 Darkshore]Tuer *Clampants des marées pygmées* et *Jeunes clampants des récifs*. Les fouiller pour leurs *Pattes de clampant* \\ Vous devrez peut-être aller dans l'eau pour eux \\ Même si certaines sont grises, terminer la quête : elle fait partie d'une chaîne \\ [QC983,1 Bigobox 827]
 [A NightElf][G 36.09,51.5,60 Darkshore]Tuer *Clampants des marées pygmées* et *Jeunes clampants des récifs*. Les fouiller pour leurs *Pattes de clampant* \\ Vous devrez peut-être aller dans l'eau pour eux \\ [QC983,1 Bigobox 827]
 [G 36.37,50.92 Darkshore]Ouvrir *Créature marine échouée*. Le fouiller pour *Os de créature marine* \\ [QC3524,1 Echouage]
@@ -57,7 +57,7 @@ Guidelime.registerGuide([==[
 [A NightElf,Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT6001 Corps et cœur] \\ Apprendre vos sorts de classe
 [A NightElf,Druid][OC][G 28.52,39.89 Darnassus]Traverser le portail violet vers le village de Rut'theran \\ (ignorer si vous êtes déjà à Sombrivage)
 [A NightElf,Druid][OC][G 58.4,94.02 Teldrassil]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Sombrivage)
-[A NightElf,Druid][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Sombrivage[TAR3838-]
+[A NightElf,Druid][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore][TAR3838-]
 [A NightElf,Druid][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade]
 [A NightElf,Druid][G 37.77,44 Darkshore]Utiliser *Tube d'eau vide* au puits de lune d'Auberdine \\ [QC4812,1 Comme l'eau tombe en cascade][UI14338-]
 [G 37.32,43.64 Darkshore]Parler à *Barithras Lunombrage* \\ Accepter [QA947 La caverne aux champignons]
@@ -212,6 +212,7 @@ Guidelime.registerGuide([==[
 [A NightElf,Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe[TAR918-]
 [A NightElf,Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]
 [A NightElf,Hunter][G 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier[TAR2879-]
+[A NightElf][G 59.72,33.79 Stormwind City]Parler à *Grimand Elmore* \\ Accepter [QA353 Livraison pour Foudrepique]
 [A NightElf][OC][G 66.8,33.62,20 Stormwind City]Passer par ce point de passage
 [A NightElf][OC][G 69.12,30.76 Stormwind City]Prendre le tram des profondeurs \\ (ignorer si vous êtes déjà à Forgefer) \\ (ignorer si vous êtes déjà à Loch Modan) \\ (ignorer si vous êtes déjà à Dun Morogh)
 [A NightElf][OC]Prendre le tram vers Forgefer
@@ -254,7 +255,7 @@ Guidelime.registerGuide([==[
 [A NightElf][O]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan \\ (ignorer si vous êtes déjà au poste d'Algaz)
 [A NightElf][OC][G 23.49,18.01,15 Loch Modan]Se rendre au poste d'Algaz
 [A NightElf][OC][G 24.28,17.96,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
-[A NightElf][G 24.76,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Rendre [QT1339 La mission du Montagnard Foudrepique] \\ Accepter [QA307 Bas les pattes !]
+[A NightElf][G 24.76,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Rendre [QT1339 La mission du Montagnard Foudrepique] \\ Rendre [QT353 Livraison pour Foudrepique] \\ Accepter [QA307 Bas les pattes !]
 [A NightElf][O][G 37.71,16.84,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
 [A NightElf][OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine de Silver Stream
 [A NightElf][G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs* dans la mine. Les fouiller pour *Equipement de mineur* \\ [QC307,1 Bas les pattes !]
@@ -341,11 +342,13 @@ Guidelime.registerGuide([==[
 [OC][G 54.93,32.72,20 Darkshore]Passer par ce point de passage
 [OC][G 55.11,33.6,40 Darkshore]Se rendre à la grotte de la rivière Cliffspring
 [G 55.04,33.34,8 Darkshore][G 55.38,36.34 Darkshore]Fouiller *Pédoncules d'amanite* et *Amanite phalloïde* au sol \\ Rester dans la partie haute. S'il n'y a pas de *Amanite phalloïde* au bout du côté nord, descendre et en prendre un dans la salle sud en dessous \\ Attention : *Chevaucheurs des vagues Tempécailles* lancent *Projection aquatique* (instantané à distance : dégâts aux ennemis proches et projection en arrière) - ne pas se placer de façon à être projeté du niveau supérieur de la grotte \\ [QC947,1 La caverne aux champignons] \\ [QC947,2 La caverne aux champignons]
+[A NightElf,Skyborne][A Druid][O][L 55.11,33.6 Darkshore]If you are on *The Principal Source*, use the *Empty Cliffspring Falls Sampler* at the mouth of the cave \\ [QC6122,1 Le principe originel][UI15844-]
 [OC]Tuer *Jeunes trotteurs des forêts*. Les fouiller pour leur *Viande de trotteur* \\ Attention : ils lancent *Fuite* sous 30% de vie \\ Récupérer [CI5469,5] \\ (ignorer si vous avez déjà rendu Brouet de trotteur)
 [OC]Se rendre à Auberdine
 [A NightElf][G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4762 La Bondissante] \\ Rendre [QT97926 Faire avec les moyens du bord] \\ Accepter [QA4763 La corruption des Noirbois]
 [A !NightElf][G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4762 La Bondissante] \\ Accepter [QA4763 La corruption des Noirbois]
 [A Cooking10][A IT5469>4][G 37.7,40.7 Darkshore]Parler à *Alanndarian Chantenuit* \\ Accepter [QA2178 Brouet de trotteur] \\ Rendre [QT2178 Brouet de trotteur]
+[A NightElf,Skyborne][A Druid][OC][L 37.7,40.7 Darkshore]Parler à *Alanndarian Chantenuit* \\ Rendre [QT6122 Le principe originel]
 [A Druid][OC][L 37.7,40.7 Darkshore]Parler à *Alanndarian Chantenuit* \\ Accepter [QA6123 Rassembler les ingrédients du remède]
 [A Human,Dwarf,Gnome,Skyborne][OC][L 37.44,41.84 Darkshore]Parler à *Archéologue Hollee* \\ Accepter [QA729 Les absences du Prospecteur] \\ (uniquement si Nettoyage de l'infection est terminée)
 [G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Rendre [QT982 Océan profond, mer immense]
