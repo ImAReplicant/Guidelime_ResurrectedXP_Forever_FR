@@ -40,7 +40,7 @@ Guidelime.registerGuide([==[
 [G 44.3,90.4,40 Un'Goro Crater]Tuer *Pterreurdactyles*. Les fouiller pour leurs *Écailles de ptérodactyle membraneuses* \\ Inutile de réunir tous les *Écailles de ptérodactyle membraneuses* maintenant \\ [QC4501,1 Attention aux pterreurdactyles] \\ *La machine volante de Shizzle*
 [OC][G 49.93,81.7,70 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante
 [O]Dans la ruche, tuer *Gorishi* pour leur *Glande olfactive gorishi* si vous êtes sur *Fiasco dans la jungle*. Si vous êtes sur *Ecologie étrangère*, utiliser *Unused Scraping Vial* dans la salle de couvaison circulaire avec les pontes larvaires suspendues. \\ [QC4496,1 Fiasco dans la jungle][QC3883,1-]
-[G 48.67,85.32 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante \\ Use the *Unused Scraping Vial* in the centre of the circular hatchery room with the hanging larval spawns \\ [QC3883,1 Ecologie étrangère][UI11132-]
+[G 48.67,85.32 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante \\ Utiliser *Unused Scraping Vial* au centre de la salle de couvaison circulaire avec les pontes larvaires suspendues \\ [QC3883,1 Ecologie étrangère][UI11132-]
 [G 48.8,85.3 Un'Goro Crater]Tuer *Gorishi*. Les fouiller pour leur *Glande olfactive gorishi* \\ [QC4496,1 Fiasco dans la jungle]
 [OC]En chemin, chasser *Diemetradons and Elder Diemetradons* pour *Os de dinosaure* afin d'obtenir *Faites rouler les os* ou des écailles pour *La machine volante de Shizzle*. Chasser *Pterreurdactyles frénétiques* pour *Écailles de ptérodactyle membraneuses* du dépliant. Tuer aussi les ptérodactyles frénétiques pour *Attention aux pterreurdactyles*. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle][QC4501,2 Attention aux pterreurdactyles]
 [G 38.46,66.07 Un'Goro Crater]Fouiller *Equipement de recherche* au sol \\ [QC3881,2 Le sauvetage de l'expédition]
@@ -74,7 +74,7 @@ Guidelime.registerGuide([==[
 [O][L 67.66,16.76 Un'Goro Crater]Si vous avez réparé *A-mi 01* et que l'escorte est proposée, accepter [QA4245 À la poursuite d'A-mi 01] \\ Cocher cette étape si vous reportez l'escorte.
 [OC][L 46.38,13.44 Un'Goro Crater]Escorter *A-mi 01* jusqu'à *Karna Songerrance* au refuge de Marshal \\ [QC4245,1 À la poursuite d'A-mi 01]
 [OC]Parler à *Karna Songerrance* \\ Rendre [QT4245 À la poursuite d'A-mi 01]
-[O][L 45.5,24.5 Un'Goro Crater]Fouiller *Humus d'Un'Goro* au sol (en récolter 25 en tout : 5 pour *Fiasco dans la jungle* à Tanaris et 20 réservés pour *Humus d'Un'Goro* à Darnassus) \\ Récupérer [CI11018,25] \\ Tick this step off if you already turned in *Un'Goro Soil* or are deferring it
+[O][L 45.5,24.5 Un'Goro Crater]Fouiller *Humus d'Un'Goro* au sol (en récolter 25 en tout : 5 pour *Fiasco dans la jungle* à Tanaris et 20 réservés pour *Humus d'Un'Goro* à Darnassus) \\ Récupérer [CI11018,25] \\ Cocher cette étape si vous avez déjà rendu *Humus d'Un'Goro* ou si vous la reportez
 [G 71.64,75.96 Un'Goro Crater]Fouiller *Humus d'Un'Goro* au sol (garder 20 de terre en plus s'il vous faut encore *Humus d'Un'Goro* à Darnassus) \\ [QC4496,2 Fiasco dans la jungle] \\ Parler à *Torwa le Guide* \\ Rendre [QT4301 Le puissant U'cha]
 [OC][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT87492 Cristal insolite]
 [A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristal* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]

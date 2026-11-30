@@ -114,7 +114,7 @@ Guidelime.registerGuide([==[
 [OC][G 64.66,10.54 Desolace]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Tanaris) (ignorer si vous êtes déjà aux Mille Pointes)
 [OC][L 64.66,10.54 Desolace]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F]Tanaris \\ (ignorer si vous êtes déjà aux Mille Pointes)[TAR6706-]
 [OC][G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes
-Tick this step when you arrive at the Shimmering Flats (or tick to skip if already in Tanaris).
+Cocher cette étape en arrivant aux plaines Chatoyantes (ou cocher pour la passer si vous êtes déjà à Tanaris).
 [O][L 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Rendre [QT1112 Les pièces détachées de Kravel] \\ (ignorer et cocher si vous êtes entré tôt à Northwatch sans *Les pièces détachées de Kravel*)
 [O][L 80.18,75.88 Thousand Needles]Parler à *Pozzik* \\ Rendre [QT1183 Mécénat gobelin] \\ Accepter [QA1186 Le dix-huitième pilote] \\ (ignorer et cocher si vous n'avez pas terminé *Mécénat gobelin* à la baie du Butin)
 [O][L 80.33,76.1 Thousand Needles]Parler à *Razzeric* \\ Rendre [QT1186 Le dix-huitième pilote] \\ Accepter [QA1187 Les trucs de Razzeric] \\ (ignorer et cocher si vous n'aviez pas *Mécénat gobelin*)

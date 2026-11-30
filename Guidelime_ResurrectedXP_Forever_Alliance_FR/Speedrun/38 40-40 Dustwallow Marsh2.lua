@@ -8,7 +8,7 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][G 67.48,51.3 Dustwallow Marsh]Aller à l'endroit indiqué
 [A Warlock][OC][L 67.48,51.3 Dustwallow Marsh]Parler à *Baldruc* \\ Prendre le vol vers [F]Cabestan[TAR4321-]
 [A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Taillevide* \\ Rendre [QT4965 Connaissance de l'Orbe d'Orahil]
-[A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Taillevide* \\ Accepter [QA1799 Fragments de l'Orbe d'Orahil] \\ Tick this step if Menara does not offer it.
+[A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Taillevide* \\ Accepter [QA1799 Fragments de l'Orbe d'Orahil] \\ Cocher cette étape si Menara ne la propose pas.
 [A Warlock][G 62.63,35.5 The Barrens]Parler à *Strahad Farsan* \\ Rendre [QT4487 Invoquer un Palefroi corrompu]
 [A Warlock][G 62.63,35.5 The Barrens]Parler à *Strahad Farsan* \\ Accepter [QA4490 Invoquer un Palefroi corrompu] \\ Rendre [QA4490-][QT4490 Invoquer un Palefroi corrompu]
 [A Warlock][O][L 62.64,35.3 The Barrens]Si vous voulez la voie du chien de gangre, parler à *Acolyte Wytula* et accepter [QA4962 Un éclat de gangrechien]. Si vous préférez la voie infernale, parler à *Acolyte Magaz* dans la même tour pour la partie facultative [QA4963 Un éclat d'infernal]. Cocher cette offre facultative si vous avez choisi l'autre voie ou aucune.[TAR6252-]

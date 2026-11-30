@@ -86,7 +86,7 @@ Guidelime.registerGuide([==[
 [OC][L 84.74,69.02 Burning Steppes]Parler à *Maréchal Maxwell* \\ Rendre [QT4224 Les véritables maîtres] \\ Accepter [QA4241 Maréchal Windsor]
 [OC]Vous allez maintenant voler de point en point pour accepter les quêtes des Profondeurs de Blackrock. \\ Les Profondeurs de Blackrock sont un donjon très labyrinthique. Pour tout terminer de la façon la plus efficace, il faut sortir en cours de route pour rendre et accepter les suites, afin de tout boucler en une seule passe. \\ Essayer de faire en sorte que tous les membres du groupe aient les mêmes quêtes et prérequis, avec 2 à 3 heures de jeu devant eux.
 [OC]Se rendre à Forgefer
-[O][L 18.1,51.6 Ironforge]Parler à *Brassefeu l'aubergiste* \\ Lier votre pierre de foyer à [S Ironforge] if your group does not have a Mage. \\ Si vous avez un mage dans votre groupe, ignorer et cocher cette étape et lier plutôt votre pierre de foyer à Comté-du-Lac chez *Brianna l'aubergiste* ci-dessous.[TAR5111-]
+[O][L 18.1,51.6 Ironforge]Parler à *Brassefeu l'aubergiste* \\ Lier votre pierre de foyer à [S Ironforge] si votre groupe n'a pas de mage. \\ Si vous avez un mage dans votre groupe, ignorer et cocher cette étape et lier plutôt votre pierre de foyer à Comté-du-Lac chez *Brianna l'aubergiste* ci-dessous.[TAR5111-]
 [G 38.37,55.3 Ironforge]Parler à *Historienne royale Archesonus* \\ Rendre [QT3701 Les ruines fumantes de Thaurissan]
 [G 39.09,56.19 Ironforge]Parler à *Roi Magni Barbe-de-bronze* \\ Accepter [QA4341 Kharan Mighthammer]
 [OC][L 75.77,23.39 Ironforge]Parler à *Laris Bringuefourbi* \\ Rendre [QT4513 Un grand périple pour une petite gelée]

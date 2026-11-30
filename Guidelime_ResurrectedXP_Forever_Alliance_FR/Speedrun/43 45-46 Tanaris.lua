@@ -35,14 +35,14 @@ Guidelime.registerGuide([==[
 [A Hunter][O]Après avoir apprivoisé *Brûlepatte affamée*, combattre avec lui en traversant les plaines Chatoyantes pour apprendre *Célérité (rang 2)*. Cocher ce rappel quand vous apprenez Ruée ou reprendre votre familier habituel.
 [A Hunter][OC][G 47.7,27.04,50 Tanaris]Passer par ce point de passage
 [A Hunter][OC][G 53.45,24.29 Tanaris]Aller dans la zone de *Brûlepatte affamée*
-[A Hunter][O][L 53.45,24.29 Tanaris]Lancer *Apprivoiser une bête* sur un *Brûlepatte affamée* pour l'apprivoiser \\ Tick this step off once tamed or if you are skipping the tame \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
+[A Hunter][O][L 53.45,24.29 Tanaris]Lancer *Apprivoiser une bête* sur un *Brûlepatte affamée* pour l'apprivoiser \\ Cocher cette étape une fois apprivoisé, ou si vous passez l'apprivoisement \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [OC][G 78.06,77.13 Thousand Needles]Se rendre aux plaines Chatoyantes
 [G 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Rendre [QT1137 Des nouvelles pour Fizzle]
 [O][L 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ C'est une quête à durée limitée. Si le temps est déjà écoulé, l'abandonner \\ Rendre [QT1119 La bière du sot]
 [G 80.33,76.1 Thousand Needles]Parler à *Razzeric* \\ Rendre [QT1189 La sécurité d'abord]
 [G 80.18,75.88 Thousand Needles]Parler à *Pozzik* \\ Accepter [QA1190 Rester dans la course]
 [OC][L 79.81,77.03 Thousand Needles]Parler à *Zamek* pour créer une diversion \\ Rendre [QA1191-][QT1191 La diversion de Zamek]
-[G 77.21,77.39 Thousand Needles]Wait for *Zamek*'s diversion roleplay to finish if the plans are still guarded, then click *Rizzle's Unguarded Plans* on the ground \\ Rendre [QT1190 Rester dans la course] \\ Accepter [QA1194 Les schémas de Rizzle]
+[G 77.21,77.39 Thousand Needles]Attendre la fin du roleplay de diversion de *Zamek* si les plans sont encore gardés, puis cliquer sur *Plans de Séhouf* au sol \\ Rendre [QT1190 Rester dans la course] \\ Accepter [QA1194 Les schémas de Rizzle]
 [O][L 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Accepter [QA1120 Saoulez les gnomes]
 [O][L 77.56,76.94 Thousand Needles]Parler à *Chef-mécanicien gnome* \\ Rendre [QT1120 Saoulez les gnomes]
 [O][L 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Accepter [QA1122 Le compte rendu à Fizzlebub]

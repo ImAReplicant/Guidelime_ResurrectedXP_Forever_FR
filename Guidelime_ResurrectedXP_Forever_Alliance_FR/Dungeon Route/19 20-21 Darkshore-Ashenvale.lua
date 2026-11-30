@@ -78,7 +78,7 @@ Guidelime.registerGuide([==[
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ Cela vous évitera de revenir en courant
 [A Druid][G 56.21,30.64 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT272 L'épreuve du lion de mer] \\ Accepter [QA5061 Forme aquatique]
 [OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est liée à Auberdine) \\ (uniquement si votre pierre de foyer est prête)
-[A Druid][OC][L 48.11,67.35 Moonglade]Si votre pierre de foyer n'est pas disponible, parler à *Sindrayl* et prendre le vol vers [F Auberdine] in Darkshore. If that flight is unavailable, take the Druid flight with *Silva Fil'naveth* [L 44.15,45.23 Moonglade] to Rut'theran Village and fly or take the boat to Auberdine.[TAR10897-]
+[A Druid][OC][L 48.11,67.35 Moonglade]Si votre pierre de foyer n'est pas disponible, parler à *Sindrayl* et prendre le vol vers [F Auberdine] à Sombrivage. Si ce vol n'est pas disponible, prendre le vol de druide avec *Silva Fil'naveth* [L 44.15,45.23 Moonglade] vers le village de Rut'theran, puis voler ou prendre le bateau vers Auberdine.[TAR10897-]
 [A !Druid][OC]Retourner à Auberdine
 [G 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Rendre [QT2139 Espoir de Tharnariun]
 [O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4763 La corruption des Noirbois]

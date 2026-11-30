@@ -68,7 +68,7 @@ Tuer *Ancien gangrené*. Cliquer ensuite sur *Plante gangrenée* au sol \\ [QC92
 [A IT3712>9][G 51.88,58.68 Hillsbrad Foothills]Parler à *Chef Jessen* \\ Accepter [QA555 Bisque de tortue apaisante] \\ Rendre [QT555 Bisque de tortue apaisante]
 [G 48.14,59.12 Hillsbrad Foothills]Parler à *Magistrat Henry Maleb* \\ Rendre [QT505 Syndicat d'assassins] \\ Rendre [QT510 Documents d'annonce d'attaque]
 [G 52.42,55.96 Hillsbrad Foothills]Parler à *Darren Malvew* \\ Rendre [QT564 Un problème très coûteux]
-[OC][L 49.34,52.27 Hillsbrad Foothills]À Austrivage, parler à *Darla Harris* pour prendre le vol vers [F Refuge Pointe] si vous connaissez le point de vol. Sinon prendre la route à l'est par le mur de Thoradin. \\ Watch for the *Forsaken Courier* while flying over or traveling along the road between Go'shek Farm and Tarren Mill—knowing where it is will help for a quest soon.
+[OC][L 49.34,52.27 Hillsbrad Foothills]À Austrivage, parler à *Darla Harris* pour prendre le vol vers [F Refuge Pointe] si vous connaissez le point de vol. Sinon prendre la route à l'est par le mur de Thoradin. \\ Repérer *Messagère des Réprouvés* en survolant ou en parcourant la route entre la ferme de Go'Shek et Moulin-de-Tarren — savoir où il est servira pour une quête bientôt.
 [G 45.73,46.09,40 Arathi Highlands]Se rendre à *Cedrik Prose* à Refuge Pointe. Si vous venez par la route, tourner au nord au panneau de Refuge Pointe.
 [G 45.73,46.09 Arathi Highlands]Parler à *Cedrik Prose* et prendre le [P Refuge Pointe] point de vol. Si vous le connaissez déjà, ouvrir sa carte de vol ou cocher cette étape.[TAR2835-]
 [G 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Accepter [QA681 Le manoir de Nordclos]

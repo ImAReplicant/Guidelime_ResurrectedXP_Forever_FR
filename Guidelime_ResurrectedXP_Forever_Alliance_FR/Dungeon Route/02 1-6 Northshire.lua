@@ -27,9 +27,9 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue][G 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 2)
 [A Priest,Shaman,Mage,Warlock,Druid][G 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 1)
 [A Priest,Mage][O][L 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ [V]Vendre les objets inutiles[TAR152-]
-[A Priest,Mage][G 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ Top up *Refreshing Spring Water* to 10 total \\ Garder au moins 10 pièces de cuivre pour plus tard \\ Récupérer [CI159,10][TAR152-]
+[A Priest,Mage][G 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ Compléter *Eau de source* jusqu'à 10 en tout \\ Garder au moins 10 pièces de cuivre pour plus tard \\ Récupérer [CI159,10][TAR152-]
 [A Warlock][O][L 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ [V]Vendre les objets inutiles[TAR152-]
-[A Warlock][G 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ Top up *Refreshing Spring Water* to 10 total \\ Récupérer [CI159,10][TAR152-]
+[A Warlock][G 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ Compléter *Eau de source* jusqu'à 10 en tout \\ Récupérer [CI159,10][TAR152-]
 [A Warrior,Paladin,Hunter,Shaman,Druid][G 47.69,41.42 Elwynn Forest]Parler à *Godric Rothgar* \\ [V]Vendre les objets inutiles[TAR1213-]
 [A Rogue][OC][L 47.24,41.9 Elwynn Forest]Parler à *Janos Maillepogne* \\ [V]Acheter *Miséricorde* ou *Hache courte* chez lui si vous en avez les moyens \\ (uniquement si c'est une amélioration ; garder votre arme équipée si elle est plus forte)[TAR78-]
 [A Rogue][A IT2139][OC]Équiper *Miséricorde* \\ (uniquement si c'est une amélioration ; garder votre arme équipée si elle est plus forte)[UI2139-]

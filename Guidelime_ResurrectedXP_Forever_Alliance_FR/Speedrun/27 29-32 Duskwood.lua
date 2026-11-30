@@ -9,7 +9,7 @@ Guidelime.registerGuide([==[
 [OC]Abandonner *Cuir des hautes-terres* \\ Abandonner *Horreurs dans les hautes-terres* \\ Abandonner *Perdu dans les fourrés* \\ Abandonner *À la recherche de Lame-chantante*
 [A Shaman][OC][L 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* pour [T]apprendre vos sorts de classe. Au niveau 30 ou plus, accepter aussi *L'appel de l'air* si vous voulez passer par Refuge Pointe.[TAR258098-]
 [A Mage][A Teleport: Ironforge][A IT17031][OC]Se téléporter à Forgefer
-[A Mage][OC][L 9.49,59.69 Wetlands][L 69.2,30.7 Stormwind City]Si vous ne pouvez pas vous téléporter à Forgefer (sort ou rune de téléportation manquant), prendre le vol depuis *Shellei Brondir* au port de Menethil vers [F Ironforge] or take the Deeprun Tram from Stormwind City.[TAR1571-]
+[A Mage][OC][L 9.49,59.69 Wetlands][L 69.2,30.7 Stormwind City]Si vous ne pouvez pas vous téléporter à Forgefer (sort ou rune de téléportation manquant), prendre le vol depuis *Shellei Brondir* au port de Menethil vers [F Ironforge] ou prendre le tram des profondeurs depuis Hurlevent.[TAR1571-]
 [A Mage][G 50,50,480 Ironforge]Arriver à Forgefer.
 [A Mage][G 27.18,8.6 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 [A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter 3 *Rune de téléportation* chez elle \\ Récupérer [CI17031,3][TAR5151-]

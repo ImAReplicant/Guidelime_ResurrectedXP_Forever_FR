@@ -23,7 +23,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 64.8,63.78 Winterspring]Escorter *Ranshalla* à travers le bosquet d'Owl Wing \\ Cliquer sur les *Feu d'Elune* torches dans les grottes quand *Ranshalla* commence à canaliser son sort dessus, puis sur *Autel d'Elune* à la fin \\ [QC4901,1 Les gardiens de l'autel]
 [G 65.52,60.29,70 Winterspring]Tuer *Chouettards affolés*, *Chouettards lunaires* et *Chouettards berserks*. Les fouiller pour *Amulette de la plume bleue* \\ [QC4864,2 Les Indomptables enragés]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 59.06,68.33 Winterspring]Fouiller *Eclats cognegivre* au sol, dispersés autour de la gorge de Froide-Haleine \\ Cette quête peut être difficile. Chercher un groupe si besoin ou ignorer cette étape \\ [QC969,1 Que la chance soit avec vous]
-[A Hunter][O][L 59.06,68.33 Winterspring]Fouiller *Eclats cognegivre* au sol, dispersés autour de la gorge de Froide-Haleine \\ This quest can be difficult. Look for a party if required or skip/tick this step \\ [QC969,1 Que la chance soit avec vous]
+[A Hunter][O][L 59.06,68.33 Winterspring]Fouiller *Eclats cognegivre* au sol, dispersés autour de la gorge de Froide-Haleine \\ Cette quête peut être difficile. Chercher un groupe si besoin, ou ignorer et cocher cette étape \\ [QC969,1 Que la chance soit avec vous]
 [A Warrior,Rogue][A Hardcore][OC]Retourner à l'auberge [H Everlook] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][A Hardcore][OC]Retourner à l'auberge [H Everlook] \\ Acheter nourriture/eau si nécessaire
 [A Warrior,Rogue][A Softcore][OC]Retourner à l'auberge [H Everlook] \\ Acheter de la nourriture si nécessaire

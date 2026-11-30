@@ -104,7 +104,7 @@ Guidelime.registerGuide([==[
 [A Druid,NightElf,Skyborne][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT5061 Forme aquatique]
 [A Rogue][G 31.84,16.69,30 Darnassus][G 37,21.92 Darnassus]Entrer dans l'enclos du Cercle cenarien \\ Parler à *Syurna* \\ [T]Apprendre vos sorts de classe[TAR4163-]
 [A Hunter][G 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe[TAR4146-]
-[G 29.47,41.4,20 Darnassus]Traverser le portail violet vers le village de Rut'theran \\ Tick this step if you are already in Rut'theran Village or Darkshore.
+[G 29.47,41.4,20 Darnassus]Traverser le portail violet vers le village de Rut'theran \\ Cocher cette étape si vous êtes déjà au village de Rut'theran ou à Sombrivage.
 [A Warrior,Hunter,Rogue,Priest,Druid][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué
 [A Warrior,Hunter,Rogue,Priest,Druid][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore][TAR3838-]
 [A Paladin,Shaman,Mage,Warlock][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore][TAR3838-]
