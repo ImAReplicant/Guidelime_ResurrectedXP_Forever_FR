@@ -32,7 +32,7 @@ Guidelime.registerGuide([==[
 [A Rogue][G 47.56,52.61 Dun Morogh]Parler à *Hogral Bakkan* à l'intérieur, dans l'arrière-salle \\ [T]Apprendre vos sorts de classe[TAR1234-]
 [A Rogue][G 47.19,52.4 Dun Morogh]Parler à *Kreg Bilmn* \\ Acheter *Dagues de lancer équilibrées* \\ Récupérer [CI2946,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR1691-]
 [A Rogue][A IT2946][OC]Équiper *Dagues de lancer équilibrées* \\ (si c'est une amélioration)[UI2946-]
-[A Rogue][A IT2946][O]Only after equipping the *Balanced Throwing Daggers*, delete the *Small Throwing Knives* from your bags (keep them if you skipped the purchase) [CI2947,0-]
+[A Rogue][A IT2946][O]Ne supprimer *Dagues de lancer équilibrées* de vos sacs qu'après avoir équipé *Petit couteau de lancer* (les garder si vous avez sauté l'achat) [CI2947,0-]
 [A Warrior][G 47.36,52.65 Dun Morogh]Parler à *Granis Vivehache* à l'intérieur \\ [T]Apprendre vos sorts de classe[TAR1229-]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Druid][G 47.38,52.52 Dun Morogh]Parler à *Belm l'aubergiste* à l'intérieur \\ Lier votre pierre de foyer à [S Thunderbrew Distillery] \\ (ignorer si votre pierre de foyer est déjà liée à la distillerie La Tonnebière : cocher l'étape)[TAR1247-]
 [A Priest,Mage,Warlock][OC][L 47.38,52.52 Dun Morogh]Parler à *Belm l'aubergiste* à l'intérieur \\ [V]Acheter autant de *Lait glacé* que possible[TAR1247-]

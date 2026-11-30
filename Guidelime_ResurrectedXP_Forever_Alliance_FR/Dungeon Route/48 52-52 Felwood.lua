@@ -98,7 +98,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][G 38.56,50.18 Felwood]Aller dans la zone de *Chasseur Bec-de-fer* et *Marteleur de la griffe colérique*
 [A Hunter][O][L 38.56,50.18 Felwood]Si vous avez apprivoisé le *Ravageur Gangrepatte* temporaire ci-dessus, l'abandonner (ne pas abandonner un familier permanent) \\ Lancer *Apprivoiser une bête* sur *Chasseur Bec-de-fer* ou *Marteleur de la griffe colérique* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 7)* \\ Tick this step off once learned or if you are skipping the detour \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [A Warlock][O][L 41.52,44.99 Felwood]Quand vous avez le bois pourrissant et l'essence de venin de sang, retourner voir *Démonet* pour rendre [QT8421 L'anti-étoffe des héros]. Cocher cette étape si vous reportez le retour.
-[A Softcore][OC]Once you land in Felwood, die and respawn at the Spirit Healer[TAR6491-]
+[A Softcore][OC]Une fois arrivé à Gangrebois, mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [A Softcore][OC][G 40.84,66.78 Felwood]Aller à l'endroit indiqué
 [A Softcore][OC][L 40.84,66.78 Felwood]Aller au sud vers les mares de gelée et mourir à l'emplacement de la flèche \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [A Softcore][G 54.14,86.83 Felwood]Parler à *Arathandris Argeciel* \\ Rendre [QT4101 Purifie Gangrebois]

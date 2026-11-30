@@ -49,10 +49,10 @@ Guidelime.registerGuide([==[
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1222 Sauvetage du Puant]
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1204 Soupe de Rochefange aux insectes] \\ Accepter [QA1258 ... Et des bestioles]
 [OC][G 66,45.5 Dustwallow Marsh]Aller à l'endroit indiqué
-[OC][L 66,45.5 Dustwallow Marsh]Parler à *Michael* \\ Stable your pet (only if you do not yet know *Claw (Rank 6)* and plan to tame a temporary *Scorpid Hunter* in Tanaris)[TAR10047-]
+[OC][L 66,45.5 Dustwallow Marsh]Parler à *Michael* \\ Mettre votre familier à l'écurie (uniquement si vous ne connaissez pas encore *Griffe (rang 6)* et que vous prévoyez d'apprivoiser un *Scorpide chasseur* temporaire à Tanaris)[TAR10047-]
 [G 68.21,48.62 Dustwallow Marsh]Parler à *Capitaine Garran Vimaire* \\ Rendre [QT1287 Les déserteurs]
 [L 67.48,51.3 Dustwallow Marsh][TAR4321-]Parler à *Baldruc* \\ Prendre le vol vers Tanaris [F Gadgetzan]
-[OC][G 54.07,32.21 Tanaris]Optional (only if you do not yet know *Claw (Rank 6)*): cast *Tame Beast* on a *Scorpid Hunter* to tame a temporary pet \\ Attaquer des monstres avec pour apprendre *Griffe (rang 6)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
+[OC][G 54.07,32.21 Tanaris]Facultatif (uniquement si vous ne connaissez pas encore *Griffe (rang 6)*) : lancer *Apprivoiser une bête* sur *Scorpide chasseur* pour apprivoiser un familier temporaire \\ Attaquer des monstres avec pour apprendre *Griffe (rang 6)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [OC][G 52.25,28 Tanaris]Aller à l'endroit indiqué
 [O]Si vous avez apprivoisé un *Scorpide chasseur* temporaire pour *Griffe (rang 6)* et que vous l'avez appris, parler à *Laziphus* pour abandonner uniquement ce familier temporaire et reprendre votre familier habituel en écurie (ne pas abandonner *Scorpide chasseur* permanent ; passer cette étape si vous avez ignoré le détour ou si votre familier habituel est déjà actif).[TAR9985-]
 [OC][G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes

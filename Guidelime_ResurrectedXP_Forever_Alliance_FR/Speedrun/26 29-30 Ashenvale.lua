@@ -92,8 +92,8 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [OC][L 39.7,42.1 Darnassus]Parler à *Garryeth*, *Lairn* ou *Idriana* \\ Déposer les objets suivants à la banque : \\ *Racine de Musquash*[TAR4209-][TAR4208-][TAR4155-]
 [A Druid][OC][L 34.77,7.37 Darnassus]Parler à *Denatharion* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 30)[TAR4218-]
 [A Rogue][OC][L 36.99,21.9 Darnassus]Parler à *Syurna* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 30)[TAR4163-]
-[A Warrior,Rogue][O]Retourner à l'auberge [H Menethil Harbor] (uniquement si votre pierre de foyer est prête et liée au port de Menethil) \\ Otherwise take the purple portal to Rut'theran Village, fly to Auberdine, and take the boat to Menethil Harbor \\ Acheter de la nourriture si nécessaire
-[A Paladin,Priest,Shaman,Warlock,Druid][O]Retourner à l'auberge [H Menethil Harbor] (uniquement si votre pierre de foyer est prête et liée au port de Menethil) \\ Otherwise take the purple portal to Rut'theran Village, fly to Auberdine, and take the boat to Menethil Harbor \\ Acheter nourriture/eau si nécessaire
+[A Warrior,Rogue][O]Retourner à l'auberge [H Menethil Harbor] (uniquement si votre pierre de foyer est prête et liée au port de Menethil) \\ Sinon prendre le portail violet vers le village de Rut'theran, prendre le vol vers Auberdine et le bateau vers le port de Menethil \\ Acheter de la nourriture si nécessaire
+[A Paladin,Priest,Shaman,Warlock,Druid][O]Retourner à l'auberge [H Menethil Harbor] (uniquement si votre pierre de foyer est prête et liée au port de Menethil) \\ Sinon prendre le portail violet vers le village de Rut'theran, prendre le vol vers Auberdine et le bateau vers le port de Menethil \\ Acheter nourriture/eau si nécessaire
 [A Shaman][A IT265773][G 65.5,76 Wetlands]Monter la rampe vers *Hervdana Saegrund* dans la grotte
 [A Shaman][A IT265773][G 65.77,76.54 Wetlands]Parler à *Hervdana Saegrund* \\ Rendre [QT94500 L'appel de l'eau][TAR258203-]
 [A Shaman][O][L 65.77,76.54 Wetlands]Après avoir rendu l'outre d'eau, parler à nouveau à *Hervdana Saegrund*. \\ Accepter [QA94501 L'appel de l'eau][TAR258203-]

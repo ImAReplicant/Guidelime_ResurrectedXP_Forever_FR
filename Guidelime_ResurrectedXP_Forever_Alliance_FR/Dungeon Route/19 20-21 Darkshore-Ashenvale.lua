@@ -83,7 +83,7 @@ Guidelime.registerGuide([==[
 [G 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Rendre [QT2139 Espoir de Tharnariun]
 [O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4763 La corruption des Noirbois]
 [G 37.32,43.64 Darkshore]Parler à *Barithras Lunombrage* \\ Rendre [QT947 La caverne aux champignons] \\ Accepter [QA948 Onu]
-[A IT7442][O]Only after turning in or permanently abandoning *Gyromast's Revenge*, delete *Gyromast's Key* from your bags. Keep it and tick/skip this step if *Gyromast's Revenge* is still in your quest log. [CI7442,0-]
+[A IT7442][O]Ne supprimer *La vengeance de Gyromast* de vos sacs qu'après avoir rendu ou définitivement abandonné *Clé de Gyromast*. Le garder et cocher cette étape si *La vengeance de Gyromast* est encore dans votre journal. [CI7442,0-]
 [G 37.21,44.22 Darkshore]Cliquer sur *Avis de recherche* \\ Accepter [QA4740 On recherche : Fondeboue !] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [OC][L 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4727 La tortue de mer échouée]
 [G 35.97,70.81 Darkshore]Cliquer sur *Créature marine échouée* \\ Accepter [QA4728 La créature marine échouée]

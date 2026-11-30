@@ -129,7 +129,7 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [O][L 35.66,10.53 Stranglethorn Vale]Si vous avez les pages du chapitre II (10, 11, 14, 16), parler à *Barnil Potepierre* \\ Accepter [QA340 Chapitre II] \\ Rendre [QT340 Chapitre II]
 [O][L 35.66,10.53 Stranglethorn Vale]Si vous avez les pages du chapitre III (18, 20, 21, 24), parler à *Barnil Potepierre* \\ Accepter [QA341 Chapitre III] \\ Rendre [QT341 Chapitre III]
 [O][L 35.66,10.53 Stranglethorn Vale]Si vous avez les pages du chapitre IV (25, 26, 27), parler à *Barnil Potepierre* \\ Accepter [QA342 Chapitre IV] \\ Rendre [QT342 Chapitre IV]
-[O][L 35.66,10.53 Stranglethorn Vale]Once you have all four completed chapters, talk to *Barnil Stonepot* \\ Rendre [QT338 « Les vertes collines de Strangleronce »]
+[O][L 35.66,10.53 Stranglethorn Vale]Une fois les quatre chapitres terminés, parler à *Barnil Potepierre* \\ Rendre [QT338 « Les vertes collines de Strangleronce »]
 [A IT4852][OC]Utiliser *Bombe aveuglante* sur *Roi Bangalash* quand il est à 55%[UI4852-]
 [G 38.2,35.57 Stranglethorn Vale]Tuer *Roi Bangalash*. Le fouiller pour *Tête de Bangalash* \\ *Roi Bangalash* fait apparaître 2 *Panthères* à 50% de vie. Essayer de le contrôler juste avant 50% pour l'empêcher d'en invoquer \\ Si vous avez gardé *Bombe aveuglante* des Terres ingrates, vous pouvez l'utiliser pour le *Peur*. Cette peur NE se rompt PAS aux dégâts, ce qui est très utile pour le descendre sous 50% pendant qu'il est contrôlé \\ [QC208,1 La chasse au gros gibier] \\ (uniquement si vous êtes sur La chasse au gros gibier : sinon cocher l'étape)[UI4852-]
 [OC][G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT208 La chasse au gros gibier]

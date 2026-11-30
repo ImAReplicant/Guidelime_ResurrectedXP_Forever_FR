@@ -101,6 +101,6 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC][L 68.47,62.82 Loch Modan]Mourir volontairement et réapparaître auprès du Gardien des esprits de Thelsamar[TAR6491-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 33.94,50.95 Loch Modan][TAR1572-]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Ironforge]
 [A Mage][OC]Se téléporter à Forgefer
-[O][L 50.83,5.62 Ironforge]Once in Ironforge, visit the Forlorn Cavern and talk to *Gerrig Bonegrip* \\ Rendre [QT727 L'Abrégé de Yagyin à Forgefer]
+[O][L 50.83,5.62 Ironforge]Une fois à Forgefer, passer par Forlorn Cavern et parler à *Gerrig Poigne-d'os* \\ Rendre [QT727 L'Abrégé de Yagyin à Forgefer]
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 ]==], "RestedXP Forever Speedrun (A) FR")

@@ -96,7 +96,7 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* et *Une lettre qui n'a pas é
 [G 28.41,48.97 Redridge Mountains]Parler à *Maréchal Marris* \\ Rendre [QT20 La menace des Rochenoires] \\ Rendre [QT98387 Barricade rochenoire]
 [OC][L 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT95999 AVIS DE RECHERCHE : incinérateur Gar'im]
 [XP20 Farmer jusqu'au niveau 20]
-[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][OR][OC][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Parler à *Ariena Plumorage* ou *Thor* \\ Prendre le vol vers [F Stormwind] \\ Or, if the flight is unavailable and your Hearthstone is ready and bound to Stormwind, Hearth to [H Stormwind] instead. Tick this step if you are already in Stormwind.[TAR931-][TAR523-]
+[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][OR][OC][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Parler à *Ariena Plumorage* ou *Thor* \\ Prendre le vol vers [F Stormwind] \\ Ou, si le vol n'est pas disponible et que votre pierre de foyer est prête et liée à Hurlevent, revenir à [H Stormwind] instead. Tick this step if you are already in Stormwind.[TAR931-][TAR523-]
 [A Rogue,Druid][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Parler à *Ariena Plumorage* ou *Thor* \\ Prendre le vol vers [F Stormwind] \\ Tick this step if you are already in Stormwind.[TAR931-][TAR523-]
 [A Rogue][OC][L 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe \\ (uniquement si vous n'êtes pas sur Mathias et les Défias) \\ (ignorer si vous connaissez déjà Stealth Rank 2) \\ (niveaux 20-21 uniquement)[TAR918-]
 [A Rogue][G 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Accepter [QA2360 Mathias et les Défias]

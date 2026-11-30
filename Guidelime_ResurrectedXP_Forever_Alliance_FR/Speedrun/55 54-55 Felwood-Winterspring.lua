@@ -45,7 +45,7 @@ Tuer *Winterfall Furbolgs*. Les fouiller pour *Flacon d'eau-de-feu vide* \\ Util
 [OC][G 68.44,5.89,20 Felwood]Retourner en courant à Gangrebois
 [G 60.2,5.84 Felwood]Cliquer sur *Chaudron des Mort-bois* dans le camp *Furbolg* au nord \\ Si vous ouvrez une sortie, cliquer simplement sur *Chaudron des Mort-bois* puis fuir. Pas besoin de tuer tous les *Furbolgs* autour \\ Rendre [QT5084 Corrompu] \\ Accepter [QA5085 Gelée mystère]
 [OC][G 65.28,7.51,20 Felwood]Passer par ce point de passage
-[OC][G 27.76,34.59 Winterspring]Return to Winterspring via Timbermaw Hold
+[OC][G 27.76,34.59 Winterspring]Retourner au Berceau-de-l'Hiver par le fort des Timbermaw
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT5085 Gelée mystère] \\ Accepter [QA5086 Horreurs toxiques]
 [G 60.6,33.7 Winterspring]Fouiller *Plumes de chouettard lunaires* au sol \\ [QC978,1 Les Indomptables lunaires]
 [A Hunter][A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits à Everlook[TAR6491-]

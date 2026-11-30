@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 36-37 Vallée de Strangleronce II]
-[O][L 67.91,17.5 Ironforge][L 69.93,21.25 Ironforge]Talk to *Roetten Stonehammer* in Ironforge (*Roetten Stonehammer* patrols the Hall of Explorers) \\ Accepter [QA1453 Les affaires de Récupérateurs SA en Désolace] \\ (si vous arrivez de Northwatch aux Tarides sans cette quête, vous pouvez l'ignorer et cocher l'étape, mais ignorer *Les affaires de Récupérateurs SA en Désolace* vous prive de *Des réactifs pour les Récupérateurs* et *L'épave de Karnitol* chez *Kreldig Ungor*.)
+[O][L 67.91,17.5 Ironforge][L 69.93,21.25 Ironforge]Parler à *Roetten Martel-de-pierre* à Forgefer (*Roetten Martel-de-pierre* patrouille dans la salle des Explorateurs) \\ Accepter [QA1453 Les affaires de Récupérateurs SA en Désolace] \\ (si vous arrivez de Northwatch aux Tarides sans cette quête, vous pouvez l'ignorer et cocher l'étape, mais ignorer *Les affaires de Récupérateurs SA en Désolace* vous prive de *Des réactifs pour les Récupérateurs* et *L'épave de Karnitol* chez *Kreldig Ungor*.)
 [A Warrior][OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Austrivage \\ (uniquement si vous êtes sur La Vigie des vents)[TAR1573-]
 [A Warrior][G 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ Rendre [QT1791 La Vigie des vents] \\ Accepter [QA1712 Cyclonien]
 [A Warrior][G 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ Accepter [QA1712 Cyclonien]
@@ -22,7 +22,7 @@ Guidelime.registerGuide([==[
 [OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Si vous n'avez pas pris le point de vol de la Désolace plus tôt, prendre le vol vers les Serres-Rocheuses à la place \\ Prendre le vol vers la Désolace \\ (uniquement si vous n'êtes pas sur Tort-tue) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)[TAR3841-]
 [OC]Abandonner les quêtes de Dalaran suivantes que vous n'avez pas terminées \\ Abandonner Arcanes affamées \\ Abandonner Un échantillon vert \\ Abandonner Cœur de la perturbation \\ Abandonner Puissance accablante
 [O]Cocher cette étape en arrivant aux Serres-Rocheuses ou en Désolace.
-[O][L 50.29,52.94 Stonetalon Mountains]Si vous arrivez de Northwatch aux Tarides : monter au nord à travers les Tarides et à l'ouest jusqu'aux Serres-Rocheuses, vers le chemin de terre au nord de la retraite du Rocher-du-Soleil (50.29,52.94), puis continuer à l'ouest jusqu'à *Litière de poche* (40.75,52.58) \\ Stay well north of and avoid the Horde town of Sun Rock Retreat (especially on Hardcore)
+[O][L 50.29,52.94 Stonetalon Mountains]Si vous arrivez de Northwatch aux Tarides : monter au nord à travers les Tarides et à l'ouest jusqu'aux Serres-Rocheuses, vers le chemin de terre au nord de la retraite du Rocher-du-Soleil (50.29,52.94), puis continuer à l'ouest jusqu'à *Litière de poche* (40.75,52.58) \\ Rester bien au nord et éviter la ville de la Horde de la retraite du Rocher-du-Soleil (surtout en hardcore)
 [OC][L 50.29,52.94 Stonetalon Mountains]Monter par le chemin de terre au nord de la retraite du Rocher-du-Soleil
 [OC][L 40.75,52.58 Stonetalon Mountains]Cliquer sur *Litière de poche* sur la caisse \\ Rendre [QT79192 Tort-tue] \\ Accepter [QA79980 Décaniller]
 [OC][L 40.19,50.8 Stonetalon Mountains]Suivre le sentier à travers les montagnes

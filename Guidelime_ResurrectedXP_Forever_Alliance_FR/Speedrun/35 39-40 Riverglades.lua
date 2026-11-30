@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [G 61.57,83.57,20 Riverglades][G 61.82,83.08 Riverglades]Entrer dans la chapelle et parler à *Sœur Rowland*. \\ Rendre [QT95603 Des chauves-souris dans le beffroi] \\ Accepter [QA95613 Lumière perpétuelle]
 [OR][G 62.23,86.01 Riverglades]Acheter 5 *Bougie sanctifiée* pour 35 pièces d'argent. Vous en récupérez 30 en terminant la quête. \\ Récupérer [QC95613-][CI17028,5][TAR272437-]
 [G 61.57,83.57,20 Riverglades][G 61.82,83.08 Riverglades]Entrer dans la chapelle et parler à *Sœur Rowland*. \\ Rendre [QT95613 Lumière perpétuelle] \\ Accepter [QA95615 In Memoriam]
-[G 62.11,83.57 Riverglades]Place 3 *Memorial Candles* on graves in the Farholde Keep chapel graveyard. \\ [QC95615,1 In Memoriam]
+[G 62.11,83.57 Riverglades]Placer 3 *Memorial Candles* sur les tombes du cimetière de la chapelle de Farholde Keep. \\ [QC95615,1 In Memoriam]
 [G 61.8,83.25 Riverglades]Parler à *Sœur Rowland*. \\ Rendre [QT95615 In Memoriam]
 [G 64.62,83.58,10 Riverglades][G 64.64,84.15 Riverglades]Parler à *Maître de caserne Harlan*. \\ Lier votre pierre de foyer à [S Farholde Keep] \\ (ignorer si votre pierre de foyer est déjà liée au donjon de Farholde : cocher l'étape)[TAR257595-]
 [G 64.62,82.94 Riverglades]Parler à *Cassandra Charron*. \\ Accepter [QA95330 Âme bienveillante]
@@ -36,7 +36,7 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. Récupérer *Charmes du Crépuscule* sur les néophytes et les ombremages. \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ Garder *Journal du maréchal de camp* s'il tombe.
 [G 52.77,42.36 Riverglades]Parler à *Fermier Elbrim*. \\ Accepter [QA94829 Nos pertes]
 [OC][L 46.79,47.34 Riverglades]Tuer *Pillards du Crépuscule*. Les fouiller pour *Souvenirs des fermiers*. \\ Récupérer [CI266148,5] \\ (moins si certains comptent déjà pour Nos pertes)
-Place the *Farmers' Mementos* on the *Graves* west of Elbrim's Farm \\ [QC94829,1 Nos pertes]
+Placer *Souvenirs des fermiers* sur *Souvenirs enfouis* à l'ouest de Elbrim's Farm \\ [QC94829,1 Nos pertes]
 [G 52.78,42.34 Riverglades]Parler à *Fermier Elbrim*. \\ Rendre [QT94829 Nos pertes] \\ Accepter [QA94858 Tout ce qu'il reste]
 [G 53.61,44.89 Riverglades]Tuer *Fermières converties* dans la hutte. Les fouiller pour *Médaillon endommagé*. \\ [QC94858,2 Tout ce qu'il reste]
 [G 53.73,44.81 Riverglades]Cliquer sur *Poupée abandonnée* \\ [QC94858,1 Tout ce qu'il reste]
@@ -83,7 +83,7 @@ Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Cr
 [A IT7964>7][G 66.15,79.6 Riverglades]Parler à *Amber Murmelame*. \\ Rendre [QT95184 Des lames des plus affûtées]
 [OC]Obtenir 8 *Pierre à aiguiser solide* via la Forge, l'échange ou l'hôtel des ventes. \\ [QC95184,1 Des lames des plus affûtées]
 [O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Accepter [QA96081 Panser les plaies]
-[OC]Obtain 20 *Mageweave Cloth* by trading, or using the Auction House. \\ [QC96081,1 Panser les plaies]
+[OC]Obtenir 20 *Etoffe de tisse-mage* par l'échange ou à l'hôtel des ventes. \\ [QC96081,1 Panser les plaies]
 [O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Si vous ne voulez pas utiliser de tissu de tisse-mage, passer cette étape \\ Rendre [QT96081 Panser les plaies]
 [O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Accepter [QA96082 Ordres du docteur] \\ Commencer ceci après avoir apporté les 20 *Etoffe de tisse-mage* à frère Lowley pour *Panser les plaies*.
 [O][L 65.54,78.98 Riverglades]Cibler *Bandage de fortune* et utiliser l'objet dans la fenêtre des objets actifs. Pas besoin de bouger. \\ Les bandages ont un temps de recharge de 5 secondes. Attendre la fin avant de les réutiliser. \\ [QC96082,1 Ordres du docteur][UI272126-]
@@ -164,7 +164,7 @@ Tuer *Mystiques des Carmines*, *Trappeurs des Carmines* et *Brutes des Carmines*
 [OC][L 37.73,76.02 Riverglades]Parler à *Goren Grislhomme*. \\ [V]Vendre les objets inutiles et réparer votre équipement.[TAR272435-]
 [G 41.17,62.93 Riverglades]Parler à *Halligan Turner*. \\ Rendre [QT94931 Scies volées] \\ Rendre [QT94843 De la graine à la pousse]
 [A Softcore][OC][L 43.93,58.31 Riverglades]Mourir face aux murlocs et réapparaître au cimetière. \\ S'asseoir (/sit) en combat pour mourir plus vite.
-[A Softcore][OC][L 62.05,83.56 Riverglades]Talk to the *Spirit Healer* in Farholde Keep to resurrect there[TAR6491-]
+[A Softcore][OC][L 62.05,83.56 Riverglades]Parler à *Gardien des âmes* à Farholde Keep pour y ressusciter[TAR6491-]
 [O][L 61.82,83.08 Riverglades]Parler à *Sœur Rowland* dans la chapelle. \\ Rendre [QT96084 Quelque chose dans l'eau] \\ Accepter [QA96085 Contamination en amont]
 [G 63.84,82.23 Riverglades]Parler à *Tessa Aube-Radieuse*. \\ Rendre [QT95913 Digne d'une princesse] \\ Accepter [QA95961 Peur parentale]
 [G 63.39,80.61 Riverglades]Parler à *Bertrand Front-de-fer*. \\ Rendre [QT96009 Enjeux de taille]

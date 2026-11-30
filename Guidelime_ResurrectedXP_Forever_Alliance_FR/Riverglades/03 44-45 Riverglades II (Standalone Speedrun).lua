@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [G 78.76,53.99 Riverglades]Parler à *Aubergiste Zizplink*. \\ Lier votre pierre de foyer à [S Powderfuse Port] \\ (ignorer si votre pierre de foyer est déjà liée à Powderfuse Port : cocher l'étape)[TAR255894-]
 [OR][G 78.44,55.05 Riverglades]Parler à *Gritta Aimelo*. \\ Acheter 1 *Appât frais* pour 80 pièces d'argent. \\ Récupérer [QC95988,2 -][CI271657,1][TAR260487-]
 [G 78.76,53.99 Riverglades]Parler à *Aubergiste Zizplink*. \\ [V]Acheter à manger et à boire au besoin.[TAR255894-]
-[O]Note: *Smuggler's Paradise* (95288) requires completing *A Fur Trade* (94925) -> *A Few Furs for Friz* (94928) from *Watcher Cornelius* in Riverglades I (*Lost Shipping Crate* does not unlock it). Tick this note off to continue.
+[O]Remarque : *Le paradis de la contrebande* (95288) exige d'avoir terminé *Commerce de fourrure* (94925) -> *De la fourrure pour Friz* (94928) de *Guetteur Cornelius* à Riverglades I (*Caisse perdue* ne la débloque pas). Cocher cette remarque pour continuer.
 [G 77.1,52.9 Riverglades]Parler à *Friz Faiblétincelle*. \\ Rendre [QT94841 Caisse perdue] \\ Rendre [QT94928 De la fourrure pour Friz] \\ Accepter [QA95059 La caisse de Faiblétincelle] \\ Accepter [QA95219 Port de porto]
 [O][L 77.1,52.9 Riverglades]Parler à *Friz Faiblétincelle*. \\ Accepter [QA95288 Le paradis de la contrebande] \\ (nécessite *De la fourrure pour Friz* de *Guetteur Cornelius* ; cocher cette étape si vous ne l'avez pas terminée.)
 [A IT274971>9][G 75.99,52.64 Riverglades]Parler à *Jasper Engrechange*. \\ Accepter [QA95982 Pas mes oignons]
@@ -78,7 +78,7 @@ Tuer *Pillards de la mer de l'Est* et *Bombardiers de la mer de l'Est* autour de
 [G 68.16,48.58 Riverglades]Parler à *Slibo Bekdanlo*. \\ Rendre [QT96067 On se défoule !]
 [OC][L 75.67,51.72 Riverglades]Faire le tour de cette zone
 Cliquer sur *Fleur sauvage*. \\ [QC95975,1 Son monde]
-[G 77.1,52.91 Riverglades]Talk to *Friz Frazzlespark* inside the Powderfuse City. \\ Rendre [QT95294 Une aubaine de contrebande] \\ Accepter [QA95296 Transport et manutention] \\ Accepter [QA95295 Je connais un type…]
+[G 77.1,52.91 Riverglades]Parler à *Friz Faiblétincelle* dans Powderfuse City. \\ Rendre [QT95294 Une aubaine de contrebande] \\ Accepter [QA95296 Transport et manutention] \\ Accepter [QA95295 Je connais un type…]
 [G 79.45,52.7 Riverglades]Parler à *Maître de quai Whizzbuzz*. \\ Rendre [QT95124 Amiral Lamora] \\ Rendre [QT95165 À plus, olibrius !]
 [G 79.95,52.49 Riverglades]Parler à *Argo Sifflécume*. \\ Rendre [QT95261 Il faut des tripes] \\ Accepter [QA95267 Le monstre émerge]
 [G 80.85,53.03,40 Riverglades]Tuer *Traquepince*. Le fouiller pour *Pince de Trapclaw*. \\ Valider cet objectif maintenant si vous l'avez ignoré plus tôt. \\ [QC95254,1 AVIS DE RECHERCHE : Traquepince]
@@ -103,7 +103,7 @@ Cliquer sur *Fleur sauvage*. \\ [QC95975,1 Son monde]
 [G 26.53,47.83 Riverglades]Cliquer sur *Conduit* tout en haut de la tour de guet. \\ Affaiblir *Esclave du Crépuscule* sous 25%, puis utiliser *Pierre d'âme d'Ambrehall* pour le capturer. \\ [QC94907,1 Un petit service][UI268646-]
 [G 26.17,40.82,10 Riverglades]Parler à *Maréchal Ryan trouvé*. \\ [QC94887,1 Il faut sauver le maréchal Ryan] \\ Rendre [QT94887 Il faut sauver le maréchal Ryan] \\ Accepter [QA94892 Les dernières volontés d'un maréchal]
 [OC][G 27.67,40.33,20 Riverglades]Cliquer sur *Cages* pour libérer *Eclaireurs de Fort-Lointain*. \\ [QC94888,1 On n'abandonne personne]
-[G 27.49,38.22,10 Riverglades][G 27.52,36.59,20 Riverglades][G 27,35.56,35 Riverglades]Tuer *Mineurs ogres* et *Subjugateurs du Crépuscule* dans la grotte près du Voile du Crépuscule. \\ Squeeze between the fence and the mountain to get over the fence. \\ Laisser *Crag'rog* tranquille. Il est passif ; l'attaquer vous rend attaquable en JcJ. \\ [QC96015,1 Un problème mineur] \\ [QC96015,2 Un problème mineur]
+[G 27.49,38.22,10 Riverglades][G 27.52,36.59,20 Riverglades][G 27,35.56,35 Riverglades]Tuer *Mineurs ogres* et *Subjugateurs du Crépuscule* dans la grotte près du Voile du Crépuscule. \\ Se glisser entre la clôture et la montagne pour passer de l'autre côté. \\ Laisser *Crag'rog* tranquille. Il est passif ; l'attaquer vous rend attaquable en JcJ. \\ [QC96015,1 Un problème mineur] \\ [QC96015,2 Un problème mineur]
 [OC][L 28.01,38.63 Riverglades]Faire le tour de cette zone
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC]Tuer *Fanatiques du Crépuscule*, *Corrupteurs du Crépuscule* et *Champions du Crépuscule* dans le Voile du Crépuscule. \\ Attention avec *Corrupteurs du Crépuscule*. Ils lancent un sort qui applique un malus réduisant vos attributs principaux de 30 pendant 30 minutes. \\ [QC94889,1 Tracer un chemin] \\ [QC94889,2 Tracer un chemin] \\ [QC94889,3 Tracer un chemin]
 [A Mage][OC]Tuer *Fanatiques du Crépuscule*, *Corrupteurs du Crépuscule* et *Champions du Crépuscule* dans le Voile du Crépuscule. \\ Attention avec *Corrupteurs du Crépuscule*. Ils lancent un sort qui applique un malus réduisant vos attributs principaux de 30 pendant 30 minutes. \\ Use *Remove Lesser Curse* on yourself if affected by *Curse of Twilight*. \\ [QC94889,1 Tracer un chemin] \\ [QC94889,2 Tracer un chemin] \\ [QC94889,3 Tracer un chemin]
@@ -117,7 +117,7 @@ Cliquer sur *Cages* pour libérer *Eclaireurs de Fort-Lointain*. \\ [QC94888,1 O
 [O][L 26.74,44.76 Riverglades]Tuer *Suzerain Kilgar*. Le fouiller pour *Tête de Kilgar*. \\ *Suzerain Kilgar* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. L'ignorer annule aussi *Des nouvelles pour Fort-Lointain*, *Souvenirs du Crépuscule* et *La menace du Crépuscule*. \\ [QC94890,1 Ramenez-moi sa tête]
 [O][L 30.71,49.06 Riverglades]Si vous avez vaincu Kilgar, retourner vers *Sergent Riftan*. \\ Rendre [QT94890 Ramenez-moi sa tête] \\ Accepter [QA94891 Des nouvelles pour Fort-Lointain] \\ Accepter [QA94983 Souvenirs du Crépuscule]
 [A Softcore][OC][L 36.74,50.97 Riverglades]Monter la montagne et sauter de la cascade pour mourir et réapparaître au cimetière le plus proche. Éviter d'atterrir dans l'eau.
-[A Softcore][OC][L 62.05,83.56 Riverglades]Talk to the *Spirit Healer* in Farholde Keep to resurrect there[TAR6491-]
+[A Softcore][OC][L 62.05,83.56 Riverglades]Parler à *Gardien des âmes* à Farholde Keep pour y ressusciter[TAR6491-]
 [G 63.84,82.23 Riverglades]Parler à *Tessa Aube-Radieuse*. \\ Rendre [QT95975 Son monde]
 [O][L 61.73,83.21 Riverglades]Si vous avez vaincu Krek, parler à *Sœur Rowland* dans la chapelle. \\ Rendre [QT96085 Contamination en amont]
 [O][L 63.54,85.08 Riverglades]Si vous avez fouillé *Croc de Ghostmaw*, parler à *Wheatley* pour rendre [QT95991 AVIS DE RECHERCHE : Gueule-Fantôme] (ignorer si vous avez évité Ghostmaw).

@@ -28,7 +28,7 @@ Guidelime.registerGuide([==[
 [OC][G 25.49,64.92,40 Feralas]Passer par ce point de passage
 [OC][G 26.13,67.41,30 Feralas]Se rendre à l'île de l'Effroi. Entrer dans l'antre de Shalzaru
 [G 28.51,70.59 Feralas]Tuer *Seigneur Shalzaru*. Le fouiller pour *Relique mystérieuse* \\ [QC2870,1 Contre le Seigneur Shalzaru]
-[OC][G 38.72,75.07,40 Feralas][G 41.24,74.54,40 Feralas]Sortir de la grotte des nagas et aller vers le sud-est en direction de l'océan \\ Swim to the mainland (if you cannot hearth to Feathermoon after the boat wreckage, swim back to Feathermoon Stronghold)
+[OC][G 38.72,75.07,40 Feralas][G 41.24,74.54,40 Feralas]Sortir de la grotte des nagas et aller vers le sud-est en direction de l'océan \\ Nager jusqu'au continent (si vous ne pouvez pas revenir à Plume-de-lune après l'épave, nager jusqu'à Fort Plume-de-lune)
 [G 45.44,64.96 Feralas]Cliquer sur *Épave de barque* dans l'eau \\ Rendre [QT4125 Le messager disparu] \\ Accepter [QA4127 Débris de bateau]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]

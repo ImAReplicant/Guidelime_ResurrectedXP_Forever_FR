@@ -105,7 +105,7 @@ Escorter *Zimmix Krachétincelle* hors des ruines de Zul'Kunda \\ [QC97331,1 La 
 [OC][G 27.68,76.65 Stranglethorn Vale]Parler à *Capitaine Aransas* \\ Rendre [QT97048 Retour à bon port]
 [A IT213127][G 28.27,76.36 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Notes mystiques partielles* pour lancer la quête \\ Accepter [QA95384 Notes mystiques partielles] \\ Rendre [QT95384 Notes mystiques partielles][UI213127-]
 [OC][G 26.35,73.56 Stranglethorn Vale]Parler à *Maître des quais Lozouïe* \\ Rendre [QT97328 Tout ce qui vaut cher]
-[G 26.35,73.56 Stranglethorn Vale]Talk to *Wharfmaster Lozgil* (both *Anything of Value* and *Zimmix's Great Escape* are required to unlock *Twice Misplaced Trust*) \\ Rendre [QT97331 La grande évasion de Zimmix] \\ Accepter [QA97332 Une confiance deux fois mal placée]
+[G 26.35,73.56 Stranglethorn Vale]Parler à *Maître des quais Lozouïe* (*Tout ce qui vaut cher* et *La grande évasion de Zimmix* sont tous deux nécessaires pour débloquer *Une confiance deux fois mal placée*) \\ Rendre [QT97331 La grande évasion de Zimmix] \\ Accepter [QA97332 Une confiance deux fois mal placée]
 [G 28.14,78.11 Stranglethorn Vale]Parler à *Glyx Bonbouilleur* \\ [V]Acheter *Potions de soins supérieures* chez lui s'il en a[TAR2848-]
 [OC][XP38 Farmer jusqu'au niveau 38. Si vous en êtes loin, passer cette étape et prendre plutôt le vol vers Hurlevent]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Stormwind]

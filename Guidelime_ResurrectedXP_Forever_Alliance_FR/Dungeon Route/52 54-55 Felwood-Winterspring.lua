@@ -45,7 +45,7 @@ Tuer *Winterfall Furbolgs*. Les fouiller pour *Flacon d'eau-de-feu vide* \\ Util
 [OC][G 68.44,5.89,20 Felwood]Retourner en courant à Gangrebois
 [G 60.2,5.84 Felwood]Cliquer sur *Chaudron des Mort-bois* dans le camp *Furbolg* au nord \\ Si vous ouvrez une sortie, cliquer simplement sur *Chaudron des Mort-bois* puis fuir. Pas besoin de tuer tous les *Furbolgs* autour \\ Rendre [QT5084 Corrompu] \\ Accepter [QA5085 Gelée mystère]
 [OC][G 65.28,7.51,20 Felwood]Passer par ce point de passage
-[OC][G 27.76,34.59 Winterspring]Return to Winterspring via Timbermaw Hold
+[OC][G 27.76,34.59 Winterspring]Retourner au Berceau-de-l'Hiver par le fort des Timbermaw
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT5085 Gelée mystère] \\ Accepter [QA5086 Horreurs toxiques]
 [G 60.6,33.7 Winterspring]Fouiller *Plumes de chouettard lunaires* au sol \\ [QC978,1 Les Indomptables lunaires]
 [A Hunter][A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits à Everlook[TAR6491-]
@@ -61,7 +61,7 @@ Tuer *Winterfall Furbolgs*. Les fouiller pour *Flacon d'eau-de-feu vide* \\ Util
 [A Hardcore][OC][L 53.93,23.33 Tanaris]Se bander ou manger avant de quitter le cimetière \\ Parler à *Gaeriyan* \\ Vous devez avoir le malus *Expérience de quasi-mort* pour voir *Gaeriyan*, en buvant *Elixir de Videre* \\ Blizzard a modifié cette quête : la consommer ne tuera PAS votre personnage sur les serveurs Hardcore officiels \\ Rendre [QT3912 Rendez-vous à la tombe] \\ Accepter [QA3913 Une situation grave][UI11243-]
 [A Hardcore][OC][L 53.93,23.33 Tanaris]Parler à *Gaeriyan* \\ Vous devez avoir le malus *Expérience de quasi-mort* pour voir *Gaeriyan*, en buvant *Elixir de Videre* \\ Blizzard a modifié cette quête : la consommer ne tuera PAS votre personnage sur les serveurs Hardcore officiels \\ Accepter [QA3913 Une situation grave][UI11243-]
 [A Softcore][O][L 53.93,23.33 Tanaris]Si *Rendez-vous à la tombe* est dans votre journal, parler à *Gaeriyan* \\ Vous devez être mort pour parler à *Gaeriyan* \\ Rendre [QT3912 Rendez-vous à la tombe] \\ Accepter [QA3913 Une situation grave]
-[A Softcore][O][L 53.81,29.06 Tanaris]Resurrect at your corpse or the Spirit Healer first, then click the *Conspicuous Gravestone* \\ Rendre [QT3913 Une situation grave] \\ Accepter [QA3914 L'épée de Linken] \\ (uniquement si vous avez rendu Rendez-vous à la tombe)
+[A Softcore][O][L 53.81,29.06 Tanaris]Ressusciter d'abord sur votre cadavre ou auprès du Gardien des esprits, puis cliquer sur *Une tombe ostentatoire* \\ Rendre [QT3913 Une situation grave] \\ Accepter [QA3914 L'épée de Linken] \\ (uniquement si vous avez rendu Rendez-vous à la tombe)
 [A Hardcore][OC][L 53.81,29.06 Tanaris]Cliquer sur *Une tombe ostentatoire* \\ Rendre [QT3913 Une situation grave] \\ Accepter [QA3914 L'épée de Linken] \\ (uniquement si vous avez rendu Rendez-vous à la tombe)
 [A Hardcore][OC][L 51.01,29.34 Tanaris]Si vous êtes à Tanaris et avez rendu *Rendez-vous à la tombe*, parler à *Bera Martel-de-pierre* et prendre le vol vers le refuge de Marshal, dans Un'Goro.[TAR7823-]
 [A Hardcore][OC][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3914 L'épée de Linken] \\ Accepter [QA3941 Un gnome dans le besoin] \\ (uniquement si vous avez rendu Rendez-vous à la tombe)
