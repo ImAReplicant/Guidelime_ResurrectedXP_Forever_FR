@@ -26,9 +26,9 @@ Guidelime.registerGuide([==[
 [G 52.04,50.73 Arathi Highlands]Ouvrir *Pierre de Lien extérieure*. Le fouiller pour *Clé de tonnerre* \\ [QC651,3 Les pierres de lien]
 [A Warrior][OC][L 52.12,51.11 Arathi Highlands]Tuer *Exilés foudroyants*. Les fouiller pour leurs *Charmes de tonnerre* \\ Récupérer [CI4480,8]
 [G 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Rendre [QT691 Valoir son poids en or]
-[OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Accepter [QA693 La baguette au poing] \\ (Optional on this first pass when solo — you will return to Refuge Pointe later with another chance to do it)
-[OC][L 54.21,77.8 Arathi Highlands]Enter the Boulderfist Hall Cave \\ (Optional on this first pass — you will pass again later if you defer *Wand over Fist*)
-[OC][L 54.75,81.87 Arathi Highlands]Tuer *Kor'gresh Froiderage*. Le fouiller pour *Trelane's Wand* \\ [QC693,1 La baguette au poing] \\ (Optional on this first pass — you will return later if you defer it)
+[OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Accepter [QA693 La baguette au poing] \\ (facultatif à ce premier passage en solo — vous repasserez plus tard à Refuge Pointe avec une autre occasion de la faire)
+[OC][L 54.21,77.8 Arathi Highlands]Enter the Boulderfist Hall Cave \\ (facultatif à ce premier passage — vous repasserez plus tard si vous reportez *La baguette au poing*)
+[OC][L 54.75,81.87 Arathi Highlands]Tuer *Kor'gresh Froiderage*. Le fouiller pour *Trelane's Wand* \\ [QC693,1 La baguette au poing] \\ (facultatif à ce premier passage — vous reviendrez plus tard si vous le reportez)
 [OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Do not accept the follow up yet (if you deferred *Wand over Fist*, you can pick it up on the second pass) \\ Rendre [QT693 La baguette au poing]
 [OC][L 45.73,46.09 Arathi Highlands]Parler à *Cedrik Prose* \\ Prendre le vol vers Austrivage \\ (ignorer si vous êtes déjà dans les contreforts de Hillsbrad)[TAR2835-]
 [O]L'attaque de *Assassin ténébreux* sur Austrivage est un événement aléatoire \\ Si vous voyez un *Assassin ténébreux* à Austrivage, le tuer. Le fouiller pour *Contrat de l'assassin* \\ Utiliser *Contrat de l'assassin* pour lancer la quête \\ Ignorer cette étape si vous ne voyez pas l'événement \\ Accepter [QA522 Contrat de l'assassin][UI3668-]
@@ -94,10 +94,10 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [OC][L 60.19,53.85 Arathi Highlands][L 60.24,53.92 Arathi Highlands]Parler à *Quae* et *Kinelory* \\ Quelqu'un fait peut-être l'escorte *Kinelory* si elle n'est pas là. Attendre son retour \\ Accepter [QA657 Les indices d'une Peste nouvelle ?] \\ Rendre [QT657 Les indices d'une Peste nouvelle ?] \\ Accepter [QA660 Les indices d'une Peste nouvelle ?] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte ces quêtes immédiatement)
 [OC]Escorter *Kinelory* à travers la ferme de Go'Shek \\ [QC660,1 Les indices d'une Peste nouvelle ?]
 [OC][L 60.19,53.85 Arathi Highlands]Parler à *Quae* \\ Rendre [QT660 Les indices d'une Peste nouvelle ?] \\ Accepter [QA661 Les indices d'une Peste nouvelle ?]
-[O][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Accepter [QA693 La baguette au poing] \\ (Requires *Worth Its Weight in Gold*; skip/tick this step if you prefer not to clear Boulderfist Hall Cave solo)
+[O][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Accepter [QA693 La baguette au poing] \\ (nécessite *Valoir son poids en or* ; ignorer et cocher cette étape si vous préférez ne pas nettoyer seul la grotte de Boulderfist Hall)
 [O][L 54.21,77.8 Arathi Highlands]Enter the Boulderfist Hall Cave (skip/tick if you are skipping *Wand over Fist* solo) \\ (uniquement si vous avez rendu Valoir son poids en or)
 [O][L 54.75,81.87 Arathi Highlands]Kill *Kor'gresh Coldrage*. Loot him for *Trelane's Wand* (skip/tick this step if you prefer not to clear the cave solo) \\ Il lance *Toucher glacial de Trelane*, un sort de 3 secondes qui vous réduit au silence 12 secondes et ralentit votre vitesse d'attaque de 25% \\ [QC693,1 La baguette au poing]
-[O][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Rendre [QT693 La baguette au poing] \\ Accepter [QA694 Les défenses de Trelane] \\ (Only if you turned in Worth Its Weight in Gold; tick this step if you skipped *Wand over Fist*)
+[O][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Rendre [QT693 La baguette au poing] \\ Accepter [QA694 Les défenses de Trelane] \\ (uniquement si vous avez rendu Valoir son poids en or ; cocher cette étape si vous avez ignoré *La baguette au poing*)
 [A Hunter,Rogue,Druid][G 46.04,47.76 Arathi Highlands]Cliquer sur *Tableau des recherches* \\ Accepter [QA684 On recherche : Marez Capuche] \\ (route solo : ignorer si vous avez fait la version groupe)
 [OC][L 46.04,47.76 Arathi Highlands]Cliquer sur *Tableau des recherches* \\ Accepter [QA684 On recherche : Marez Capuche] \\ Accepter [QA685 ON RECHERCHE : Otto et Lépervier] \\ (quête de groupe : facultative, à ignorer en solo)
 [OC][L 87.69,48.17 Hillsbrad Foothills]Se rendre au mur de Thoradin, à la frontière entre les Hautes-terres Arathies et les contreforts de Hillsbrad

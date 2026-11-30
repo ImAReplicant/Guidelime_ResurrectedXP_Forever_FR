@@ -40,7 +40,7 @@ Guidelime.registerGuide([==[
 [G 63.07,59.48 Winterspring]Parler à *Ranshalla* \\ Rendre [QT979 Trouver Ranshalla] \\ Accepter [QA4901 Les gardiens de l'autel] \\ Les gardiens de l'autel lancent une quête d'escorte. Si vous êtes en groupe, s'assurer que tout le monde a rendu Trouver Ranshalla d'abord. \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 64.8,63.78 Winterspring]Escorter *Ranshalla* à travers le bosquet d'Owl Wing \\ Cliquer sur les *Feu d'Elune* torches dans les grottes quand *Ranshalla* commence à canaliser son sort dessus, puis sur *Autel d'Elune* à la fin \\ [QC4901,1 Les gardiens de l'autel]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 59.06,68.33 Winterspring]Fouiller *Eclats cognegivre* au sol, dispersés autour de la gorge de Froide-Haleine \\ Cette quête peut être difficile. Chercher un groupe si besoin ou ignorer cette étape \\ [QC969,1 Que la chance soit avec vous]
-[A Hunter][O][L 59.06,68.33 Winterspring]Fouiller *Eclats cognegivre* au sol, dispersés autour de la gorge de Froide-Haleine \\ This quest can be difficult. Look for a party if required or skip/tick this step \\ [QC969,1 Que la chance soit avec vous] \\ (Only if you are on Luck Be With You and attempting it: otherwise skip or tick it off)
+[A Hunter][O][L 59.06,68.33 Winterspring]Fouiller *Eclats cognegivre* au sol, dispersés autour de la gorge de Froide-Haleine \\ This quest can be difficult. Look for a party if required or skip/tick this step \\ [QC969,1 Que la chance soit avec vous] \\ (uniquement si vous êtes sur Que la chance soit avec vous et que vous la tentez : sinon ignorer ou cocher l'étape)
 [A Warrior,Rogue]Retourner à l'auberge [H Everlook] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Everlook] \\ Acheter nourriture/eau si nécessaire
 [G 60.88,37.62 Winterspring]Parler à *Umi Sarcafroisse* \\ Rendre [QT977 Yéti ? Y es-tu ?] \\ Accepter [QA5163 Yéti ? Y es-tu ?]
@@ -64,7 +64,7 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 40.84,66.78 Felwood]Aller à l'endroit indiqué
 [A Softcore][OC][L 40.84,66.78 Felwood]Continuer vers le sud jusqu'à la mare de gelée. S'assurer d'être à l'emplacement de la flèche \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [OC][L 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5242 Un coup final]
-[O][L 51.21,82.1 Felwood]At level 55 or higher, talk to *Greta Mosshoof* \\ Accepter [QA91952 The Source of the Corruption]
+[O][L 51.21,82.1 Felwood]Au niveau 55 ou plus, parler à *Greta Sabot-de-mousse* \\ Accepter [QA91952 The Source of the Corruption]
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 51.35,82.01 Felwood]Parler à *Jessir Arquelune* \\ Rendre [QT5385 Les restes de Trey Lightforge]
 [G 51.14,81.75 Felwood]Parler à *Kelek Gardeciel* \\ Rendre [QT5128 Paroles du Grand Chef]
 [A Softcore][OC][L 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QT4084 Coeur d'argent] \\ Accepter [QA4005 Aquementas]
@@ -168,7 +168,7 @@ Guidelime.registerGuide([==[
 [A Hardcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
 [A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]If *It's Dangerous to Go Alone* is complete, talk to *Cloud Skydancer* \\ Prendre le vol vers le cratère d'Un'Goro [F Marshal's Refuge][TAR15177-]
 [A Softcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
-[OC]Abandonner *C'est dangereux d'y aller seul* ONLY if it is still incomplete and you are skipping it — if it is complete, keep it for the optional *Linken* turn-in
+[OC]Abandonner *C'est dangereux d'y aller seul* UNIQUEMENT si elle est encore incomplète et que vous l'ignorez — si elle est terminée, la garder pour le rendu facultatif de *Linken*
 [A IT11179<1][O][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Nébul Danseciel* ou *Gryfe* \\ Prendre le vol vers [F Tanaris][TAR15177-][TAR10583-]
 [O][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* si *Le pion prend la reine* est prête ou s'il vous manque sa suite \\ Rendre [QT4507 Le pion prend la reine] \\ Accepter [QA4508 Le calme avant la tempête]
 [OC]Abandonner *Le pion prend la reine* uniquement si elle est incomplète et que vous l'ignorez.

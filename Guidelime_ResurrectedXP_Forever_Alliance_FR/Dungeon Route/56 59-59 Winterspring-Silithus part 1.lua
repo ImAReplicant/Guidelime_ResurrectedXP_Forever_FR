@@ -65,11 +65,11 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][G 48.1,67.35 Moonglade]Parler à *Sindrayl* \\ Prendre le [P Moonglade] Point de vol[TAR10897-]
 [A Hardcore][L 48.1,67.35 Moonglade][TAR10897-]Parler à *Sindrayl* \\ Prendre le vol vers Gangrebois [F Talonbranch Glade]
 [A Softcore][OC][L 49.4,31 Felwood]Retourner dans la grotte *Furbolg* \\ Ouvrir votre panneau de réputation et cocher « *At War* » avec le fort des Timbermaw \\ Dès que le canal Général passe à Gangrebois, mourir volontairement sur les *Furbolgs* \\ Mourir et réapparaître auprès du Gardien des esprits à Gangrebois[TAR6491-]
-[A Softcore][OC]After respawning in Felwood, open your Reputation pane and uncheck "*At War*" with Timbermaw Hold if you enabled it for this shortcut and it is still checked
+[A Softcore][OC]Après avoir réapparu à Gangrebois, ouvrir votre panneau de réputation et décocher « *At War* » avec le fort des Timbermaw si vous l'aviez coché pour ce raccourci et qu'il l'est encore
 [A Softcore][OC][G 40.84,66.78 Felwood]Aller à l'endroit indiqué
 [A Softcore][OC][L 40.84,66.78 Felwood]Continuer vers le sud jusqu'à la mare de gelée. S'assurer d'être à l'emplacement de la flèche \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [OC][L 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5242 Un coup final]
-[O][L 51.21,82.1 Felwood]At level 55 or higher, talk to *Greta Mosshoof* \\ Accepter [QA91952 The Source of the Corruption]
+[O][L 51.21,82.1 Felwood]Au niveau 55 ou plus, parler à *Greta Sabot-de-mousse* \\ Accepter [QA91952 The Source of the Corruption]
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 51.35,82.01 Felwood]Parler à *Jessir Arquelune* \\ Rendre [QT5385 Les restes de Trey Lightforge]
 [G 51.14,81.75 Felwood]Parler à *Kelek Gardeciel* \\ Rendre [QT5128 Paroles du Grand Chef]
 [A Softcore][OC][L 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QT4084 Coeur d'argent] \\ Accepter [QA4005 Aquementas]
@@ -172,7 +172,7 @@ Guidelime.registerGuide([==[
 [A Hardcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
 [A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]If *It's Dangerous to Go Alone* is complete, talk to *Cloud Skydancer* \\ Prendre le vol vers le cratère d'Un'Goro [F Marshal's Refuge][TAR15177-]
 [A Softcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
-[OC]Abandonner *C'est dangereux d'y aller seul* ONLY if it is still incomplete and you are skipping it — if it is complete, keep it for the optional *Linken* turn-in
+[OC]Abandonner *C'est dangereux d'y aller seul* UNIQUEMENT si elle est encore incomplète et que vous l'ignorez — si elle est terminée, la garder pour le rendu facultatif de *Linken*
 [A IT11179<1][O][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Nébul Danseciel* ou *Gryfe* \\ Prendre le vol vers [F Tanaris][TAR15177-][TAR10583-]
 [O][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* si *Le pion prend la reine* est prête ou s'il vous manque sa suite \\ Rendre [QT4507 Le pion prend la reine] \\ Accepter [QA4508 Le calme avant la tempête]
 [OC]Abandonner *Le pion prend la reine* uniquement si elle est incomplète et que vous l'ignorez.

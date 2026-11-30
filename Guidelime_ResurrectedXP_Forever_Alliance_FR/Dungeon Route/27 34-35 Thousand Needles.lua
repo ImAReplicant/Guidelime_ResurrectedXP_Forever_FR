@@ -76,5 +76,5 @@ Utiliser *Journal d'Henrig Lonebrow* pour lancer la quête \\ Accepter [QA1100 J
 [O][L 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Rendre [QT1039 Le port des Tarides] \\ Accepter [QA1040 Passage à Baie-du-Butin]
 [G 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Rendre [QT1111 Maître des quais Dizzywig] \\ Accepter [QA1112 Les pièces détachées de Kravel]
 [OC][G 63.68,38.62 The Barrens]Go to the Ratchet dock
-[L 63.68,38.62 The Barrens]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers la baie du Butin \\ (Tick this off once you arrive in Booty Bay)
+[L 63.68,38.62 The Barrens]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers la baie du Butin \\ (cocher l'étape une fois arrivé à la baie du Butin)
 ]==], "RestedXP Forever Donjons (A) FR")

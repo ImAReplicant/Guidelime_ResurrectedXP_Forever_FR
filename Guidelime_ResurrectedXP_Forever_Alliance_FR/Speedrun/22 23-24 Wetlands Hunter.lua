@@ -7,7 +7,7 @@ Guidelime.registerGuide([==[
 [G 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Accepter [QA484 Les peaux de jeune crocilisque]
 [G 7.95,56.38 Wetlands]Parler à *Dewin Scintillaube* \\ [V]Acheter autant de *Potions de soins* que possible \\ Objet à stock limité. Ignorer cette étape si *Dewin Scintillaube* n'en a pas[TAR1453-]
 [G 8.36,58.53 Wetlands]Parler à *Karl Boran* \\ Accepter [QA279 Griffes des profondeurs]
-[A NightElf,Skyborne][G 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le [P Wetlands] point de vol \\ (If you already know this flight path, tick this step off)[TAR1571-]
+[A NightElf,Skyborne][G 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le [P Wetlands] point de vol \\ (si vous connaissez déjà ce point de vol, cocher cette étape)[TAR1571-]
 [G 10.89,59.66 Wetlands]Parler à *Premier officier Fitzsimmons* \\ Accepter [QA288 La IIIe flotte] \\ Accepter [QA463 Le Gouverneur vert]
 [G 10.69,60.95 Wetlands]Parler à *Helbrek l'aubergiste* \\ Lier votre pierre de foyer à [S Menethil Harbor][TAR1464-]
 [G 10.69,60.95 Wetlands]Parler à *Helbrek l'aubergiste* \\ Acheter *Cruche d'hydromiel nain* chez lui \\ Racheter nourriture et eau si nécessaire \\ Acheter quelques *Côtelettes de mouton* en plus comme nourriture pour familier si besoin \\ [QC288,1 La IIIe flotte]
@@ -59,7 +59,7 @@ Retourner à l'auberge [H Menethil Harbor]
 [OC][L 11.8,57.99 Wetlands]Parler à *Sidonie* \\ Rendre [QT470 En creusant dans la vase]
 [G 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Rendre [QT484 Les peaux de jeune crocilisque] \\ Accepter [QA471 Les devoirs de l'apprenti]
 [G 8.36,58.53 Wetlands]Parler à *Karl Boran* \\ Rendre [QT279 Griffes des profondeurs] \\ Accepter [QA281 Récupération de marchandises]
-[L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Ironforge] \\ (If you do not know the Ironforge flight path yet, travel south overland from Wetlands through Loch Modan and Dun Morogh to Ironforge and tick this step off upon arrival)
+[L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Ironforge] \\ (si vous ne connaissez pas encore le point de vol de Forgefer, descendre par voie de terre depuis les Paluns en passant par Loch Modan et Dun Morogh jusqu'à Forgefer et cocher cette étape en arrivant)
 [A IT5352][O]Utiliser *Livre : Les puissances d'en-bas* pour lancer la quête \\ Accepter [QA968 Les puissances d'en-bas][UI5352-]
 [A Human,NightElf,Gnome,Skyborne][A Guns<1][G 61.18,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre* à l'intérieur \\ Apprendre Armes à feu [SK Guns 1 -][TAR11865-]
 [A Alchemy1][OC][L 24.94,73.66 Ironforge]Récolter 4 *Potions de mana mineures* et 2 *Elixirs de robustesse mineures* \\ Vous pouvez les acheter à l'hôtel des ventes, les échanger ou utiliser *Alchimie* si vous l'avez pour les fabriquer \\ Si vous ne pouvez pas les obtenir, ignorer cette étape \\ Récupérer [CI2455,4] \\ Récupérer [CI2458,2] \\ (uniquement si vous êtes sur Un vieux collègue)

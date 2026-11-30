@@ -7,7 +7,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh]Go to the Theramore dock \\ (ignorer si vous êtes déjà à Forgefer)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 71.4,56.1 Dustwallow Marsh]Prendre le bateau vers le port de Menethil \\ (ignorer si vous êtes déjà à Forgefer)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Aller à l'emplacement indiqué (ignorer si vous êtes déjà à Forgefer)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Forgefer \\ (Skip if you are already in Ironforge: tick it off)[TAR1571-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Forgefer \\ (ignorer si vous êtes déjà à Forgefer : cocher l'étape)[TAR1571-]
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Accepter [QA707 Ironband a besoin de vous !]
 [O][L 69.93,21.25 Ironforge]Parler à *Roetten Martel-de-pierre*, qui patrouille dans la salle des Explorateurs. Apporter *Caisse de Leftwitch* ; le retirer d'abord de la banque si besoin \\ Rendre [QT1467 Des réactifs pour les Récupérateurs] \\ Cocher cette livraison si vous la laissez pour plus tard.
 [O][L 50.83,5.62 Ironforge]Parler à *Gerrig Poigne-d'os* \\ Rendre [QT653 Les alliés de Myzrael] \\ Accepter [QA687 Theldurin l'Egaré]
@@ -51,7 +51,7 @@ Guidelime.registerGuide([==[
 [G 66.92,23.45 Badlands][L 66.6,21.49 Badlands][L 66.6,22.03 Badlands][L 66.16,21.89 Badlands]Fouiller *Caisse de fournitures* au sol \\ Les *Caisse de fournitures* peuvent apparaître à quelques endroits du camp Kosh \\ [QC718,1 Mirages]
 [G 53.8,43.3 Badlands][G 53.42,43.39 Badlands]Parler à *Sigrun Taillefer* et *Prospecteur Ryedol* \\ Rendre [QT718 Mirages] \\ Accepter [QA733 Demandes variées] \\ Rendre [QT719 Un nain et ses outils] \\ Rendre [QT720 Un signe d'espoir]
 [O][L 42.22,52.69 Badlands]Parler à *Martek l'Exilé*. Apporter *Lettre de Féplouf Zéboulon* ; le retirer d'abord de la banque si besoin \\ Rendre [QT1106 Martek l'Exilé] \\ Cocher cette livraison si vous la laissez pour plus tard.
-[G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Accepter [QA1108 Indurium] \\ (If you arrived without *Martek the Exiled* (1106), tick off *Indurium* and its downstream trogg/*News for Fizzle* steps.)
+[G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Accepter [QA1108 Indurium] \\ (si vous êtes arrivé sans *Martek l'Exilé* (1106), cocher *Indurium* et les étapes trogg/*Des nouvelles pour Fizzle* qui en découlent.)
 [A IT4611>8][G 42.39,52.93 Badlands]Parler à *Rigglefuzz* \\ Garder la récompense *Bombe aveuglante* de cette quête pour tuer *Roi Bangalash* à Strangleronce plus tard \\ Accepter [QA705 Pêche aux perles] \\ Rendre [QT705 Pêche aux perles]
 [A IT4852][OC]Garder *Bombe aveuglante* obtenu par cette quête. Il permet de *Peur* toutes les bêtes dans le rayon cible pendant 10 secondes. Cette peur ne se rompt pas aux dégâts
 [G 42.39,52.93 Badlands]Parler à *Rigglefuzz* \\ Accepter [QA703 Ailes de busard grillées]

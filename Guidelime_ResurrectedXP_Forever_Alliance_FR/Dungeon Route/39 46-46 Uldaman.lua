@@ -56,7 +56,7 @@ Cliquer sur *Les disques de Norgannon* \\ Rendre [QT2278 Les Disques de platine]
 [O][L 36.38,3.61 Ironforge]Parler à *Talvash del Kissel* \\ (Shattered Necklace follow-up 2/3 — activates after turning in *The Shattered Necklace*) \\ Accepter [QA2199 Le Prix de la Connaissance] \\ Cocher cette étape si vous reportez cette visite.
 [O][L 36.38,3.61 Ironforge]Parler à *Talvash del Kissel* \\ (Shattered Necklace follow-up 1/3 — activates after using the *Shattered Necklace* below) \\ Rendre [QT2198 Le Collier brisé] \\ Cocher cette étape si vous reportez cette visite.
 [A IT7666]Utiliser *Collier brisé* pour lancer la quête \\ Accepter [QA2198 Le Collier brisé][UI7666-]
-[OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Buy the following items for a 2450XP quest turn in \\ Ignorer cette étape si vous ne voulez rien acheter \\ Récupérer [CI2842,5] \\ (If you took The Shattered Necklace)[TAR9859-][TAR8720-][TAR8671-]
+[OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Buy the following items for a 2450XP quest turn in \\ Ignorer cette étape si vous ne voulez rien acheter \\ Récupérer [CI2842,5] \\ (si vous avez pris Le Collier brisé)[TAR9859-][TAR8720-][TAR8671-]
 [OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers Austrivage[TAR1573-]
 [OC][G 21.19,81.87,20 Alterac Mountains]Passer par ce point de passage
 [G 19.45,72.87,25 Alterac Mountains]Se rendre à Dalaran

@@ -82,7 +82,7 @@ Guidelime.registerGuide([==[
 [A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Rapport de Farren* \\ *Lettre astucieusement codée* \\ *Granit d'Alterac*[TAR2456-]
 [OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Déposer tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés[TAR2456-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Buy a *Draught of Water Breathing* from the Auction House for *Pearl Diving* (skip/tick this step if skipping *Pearl Diving*, if none are on the AH, or if grouping with a Shaman/Warlock) \\ Récupérer [CI5996,1][TAR15659-]
-[A Druid][OC][L 61.16,70.68 Stormwind City]Aquatic Form covers *Pearl Diving*, so a *Draught of Water Breathing* from *Auctioneer Jaxon* is optional
+[A Druid][OC][L 61.16,70.68 Stormwind City]La forme aquatique couvre *Pêche aux perles*, donc *Breuvage de respiration aquatique* de *Commissaire-priseur Jaxon* est facultatif
 [A Shaman][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter des *Ecailles de poisson brillantes* à l'hôtel des ventes. Prendre une pile de 20 s'ils sont bon marché \\ Récupérer [CI17057,10][TAR15659-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 48.71,87.62 Stormwind City]Parler à *Grand sorcier Andromath* dans la tour des mages \\ Rendre [QT92489 Puissance accablante]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 31.24,62.82 Stormwind City]Parler à *Shylamiir* \\ Rendre [QT92456 Un échantillon vert]

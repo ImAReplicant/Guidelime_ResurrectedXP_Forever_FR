@@ -126,7 +126,7 @@ Guidelime.registerGuide([==[
 [A Druid][G 35.34,8.28 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT98397 En route vers Darnassus]
 [A Druid][G 50,50,500 Stormwind City]Retourner à l'auberge [H Lakeshire] si vous y êtes encore lié, puis voler de Comté-du-Lac à Hurlevent. Si votre pierre de foyer est indisponible, aller de Darnassus par le village de Rut'theran, Auberdine et le port de Menethil, puis prendre le tram de Forgefer à Hurlevent.
 [OC][G 25.5,59.42 Redridge Mountains]Aller à l'endroit indiqué
-[OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le vol vers [F Stormwind] \\ (If you do not know the Stormwind flight path yet, walk west overland through Elwynn Forest to Stormwind City)[TAR931-]
+[OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le vol vers [F Stormwind] \\ (si vous ne connaissez pas encore le point de vol de Hurlevent, marcher vers l'ouest par voie de terre à travers la forêt d'Elwynn jusqu'à Hurlevent)[TAR931-]
 [G 50,50,500 Stormwind City]Reach Stormwind City (via flight or by walking west overland through Elwynn Forest). If you are deliberately bypassing this visit, tick this step.
 [A Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ Acheter *Epée longue* et l'équiper au niveau 21 \\ Acheter quelque chose à l'hôtel des ventes s'il y a moins cher ou mieux \\ Récupérer [CI923,1] \\ (uniquement si vous avez au moins 87 pièces d'argent et 43 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
 [A Rogue][A IT923][OC]Équiper *Epée longue* \\ (si c'est une amélioration) \\ (à partir du niveau 21)[UI923-]

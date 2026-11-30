@@ -6,7 +6,7 @@ Guidelime.registerGuide([==[
 [A Hardcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
 [A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]If *It's Dangerous to Go Alone* is complete, talk to *Cloud Skydancer* \\ Prendre le vol vers le cratère d'Un'Goro [F Marshal's Refuge][TAR15177-]
 [A Softcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
-[OC]Abandonner *C'est dangereux d'y aller seul* ONLY if it is still incomplete and you are skipping it — if it is complete, keep it for the optional *Linken* turn-in
+[OC]Abandonner *C'est dangereux d'y aller seul* UNIQUEMENT si elle est encore incomplète et que vous l'ignorez — si elle est terminée, la garder pour le rendu facultatif de *Linken*
 [A IT11179<1][OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Nébul Danseciel* ou *Gryfe* \\ Prendre le vol vers [F Tanaris][TAR15177-][TAR10583-]
 [O][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* si *Le pion prend la reine* est prête ou s'il vous manque sa suite \\ Rendre [QT4507 Le pion prend la reine] \\ Accepter [QA4508 Le calme avant la tempête]
 [OC]Abandonner *Le pion prend la reine* uniquement si elle est incomplète et que vous l'ignorez.

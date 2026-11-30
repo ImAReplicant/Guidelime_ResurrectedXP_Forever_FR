@@ -36,7 +36,7 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Gangrétoffe* chez *Commissaire-priseur de Darnassus* s'il vous en faut encore pour *La demande d'un diablotin* ou *Chaud et piquant* à Gangrebois. \\ Si vous avez déjà rendu le tissu gangrené ou voulez passer l'achat, cocher cette étape et continuer. \\ Récupérer [CI14256,1][TAR8669-][TAR8723-]
 [OC][G 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran
 [A Mage][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT3661 Dans les faveurs d'Elune ?]
-[A Mage][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Ignorer cette étape si vous êtes sous le niveau 52. Vous le ferez plus tard \\ Accepter [QA978 Les Indomptables lunaires] \\ (à partir du niveau 52) \\ (Only if you turned in Favored of Elune?)
+[A Mage][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Ignorer cette étape si vous êtes sous le niveau 52. Vous le ferez plus tard \\ Accepter [QA978 Les Indomptables lunaires] \\ (à partir du niveau 52) \\ (uniquement si vous avez rendu Favored of Elune ?)
 [A Mage][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Calmevent* à l'étage \\ Rendre [QT2944 Le Preneur d'images FX] \\ Accepter [QA2943 Troyas]
 [A Mage][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Calmevent* à l'étage \\ Accepter [QA2943 Troyas]
 [A Mage,Druid][L 58.39,94.01 Teldrassil][TAR3838-]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore]

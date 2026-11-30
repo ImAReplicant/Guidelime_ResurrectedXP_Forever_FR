@@ -33,7 +33,7 @@ Guidelime.registerGuide([==[
 [G 80.74,44.38 Burning Steppes]Tuer *Ogres-mage Brûlentrailles*, *Ogres Brûlentrailles* et *Brutes Brûlentrailles* \\ [QC3823,1 Exterminer les Brûlentrailles] \\ [QC3823,2 Exterminer les Brûlentrailles] \\ [QC3823,3 Exterminer les Brûlentrailles]
 [G 84.55,68.68 Burning Steppes]Parler à *Oralius* \\ Rendre [QT3823 Exterminer les Brûlentrailles] \\ Accepter [QA3824 Le seigneur-brute Gor'tesh] \\ Accepter [QA4283 CINQUANTE ! OUI !]
 [OC][G 85.82,68.95 Burning Steppes]Go to *Helendis Riverhorn* for the optional Onyxia attunement starter.
-[O][L 85.82,68.95 Burning Steppes]Parler à *Helendis Ruissecorne* \\ Accepter [QA4182 La menace des draconiens] \\ (Optional Onyxia attunement detour — tick this step off if declining)
+[O][L 85.82,68.95 Burning Steppes]Parler à *Helendis Ruissecorne* \\ Accepter [QA4182 La menace des draconiens] \\ (détour facultatif pour l'attunement d'Onyxia — cocher cette étape si vous refusez)
 [OC][G 65.24,24.01 Burning Steppes]Se rendre à Crête-de-Flammes
 [G 65.24,24.01 Burning Steppes][G 65.15,23.91 Burning Steppes]Parler à *Brikolette Toutevapeur* et *Maxwort Uberbrille* \\ Accepter [QA4726 L'essence de rejeton] \\ Accepter [QA4296 Tablette des Sept]
 [OC][L 81.8,27.8 Burning Steppes][L 91.4,32.6 Burning Steppes][L 89.8,54.6 Burning Steppes][L 81.8,60 Burning Steppes]Tuer *Rejetons noirs*, *Draconides noirs*, *Wyrmides noirs* et un *Drake noir* \\ Ces emplacements sont des alternatives pour récolter l'essence de rejeton. \\ [QC4182,1 La menace des draconiens] \\ [QC4182,2 La menace des draconiens] \\ [QC4182,4 La menace des draconiens] \\ [QC4182,3 La menace des draconiens]

@@ -77,7 +77,7 @@ Guidelime.registerGuide([==[
 [A Druid][G 36,41.4 Moonglade]Utiliser *Demi-pendentif d'agilité aquatique* pour le combiner avec *Demi-pendentif d'endurance aquatique* au sanctuaire de Remulos \\ [QC272,1 L'épreuve du lion de mer][UI15883-]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ Cela vous évitera de revenir en courant
 [A Druid][G 56.21,30.64 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT272 L'épreuve du lion de mer] \\ Accepter [QA5061 Forme aquatique]
-[OC]Retourner à l'auberge [H Auberdine] \\ (Only if your Hearthstone is set to Auberdine) \\ (uniquement si votre pierre de foyer est prête)
+[OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est liée à Auberdine) \\ (uniquement si votre pierre de foyer est prête)
 [A Druid][OC][L 48.11,67.35 Moonglade]If your Hearthstone is unavailable, talk to *Sindrayl* and fly to [F Auberdine] in Darkshore. If that flight is unavailable, take the Druid flight with *Silva Fil'naveth* [L 44.15,45.23 Moonglade] to Rut'theran Village and fly or take the boat to Auberdine.[TAR10897-]
 [A !Druid][OC]Retourner à Auberdine
 [G 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Rendre [QT2139 Espoir de Tharnariun]
@@ -87,7 +87,7 @@ Guidelime.registerGuide([==[
 [G 37.21,44.22 Darkshore]Cliquer sur *Avis de recherche* \\ Accepter [QA4740 On recherche : Fondeboue !] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [OC][L 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4727 La tortue de mer échouée]
 [G 35.97,70.81 Darkshore]Cliquer sur *Créature marine échouée* \\ Accepter [QA4728 La créature marine échouée]
-[OC]If you still have *The Blackwood Corrupted* incomplete in your log, abandon it \\ (If Guidelime reopens the earlier accept line for *The Blackwood Corrupted*, tick that line off)
+[OC]If you still have *The Blackwood Corrupted* incomplete in your log, abandon it \\ (si Guidelime réaffiche la ligne d'acceptation antérieure pour *La corruption des Noirbois*, cocher cette ligne)
 [G 36.64,76.53 Darkshore]Vérifier si *Fondeboue* n'est pas déjà présent dans l'eau (si quelqu'un a raté l'événement ou a laissé *Chasseur Grisebrume* vivant dans sa vague) \\ Tuer *Guerriers Grisebrumes* et *Chasseurs Grisebrumes* dans le camp \\ Aller au feu de camp au centre du campement pour déclencher l'événement *Fondeboue* : \\ 3 vagues apparaîtront depuis l'eau, chacune après avoir tué la précédente : la vague 1 a 3 *Cours-la-côte Grisebrumes* niveau 12-13, la vague 2 a 2 *Guerriers Grisebrumes* niveau 15-16, et la vague 3 a un *Fondeboue* niveau 19 et un *Chasseur Grisebrume* niveau 16-17. Vous pouvez vous éloigner du feu de camp pour éviter d'aggro la vague suivante \\ [QC4740,1 On recherche : Fondeboue !] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT952 Bosquet des Anciens]
 [G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT948 Onu]
@@ -95,7 +95,7 @@ Guidelime.registerGuide([==[
 [A IT5352][O]Utiliser *Livre : Les puissances d'en-bas* pour lancer la quête \\ Accepter [QA968 Les puissances d'en-bas][UI5352-]
 [OC][OR][QT968 -][A Warrior,Paladin,Rogue,Shaman]Tuer *Disciples du Crépuscule* et *Nervis du crépuscule*. Les fouiller pour *Livre : Les puissances d'en-bas* \\ Attention : *Nervis du crépuscule* peuvent lancer *Désarmement* sur vous pendant 6 secondes \\ Attention : *Disciples du Crépuscule* lancent *Rénovation* et *Soins* de 3 secondes \\ Récupérer [CI5352,1] \\ (ignorer si vous êtes au-dessus du niveau 21)
 [OC][OR][QT968 -][A Hunter,Priest,Mage,Warlock,Druid]Tuer *Disciples du Crépuscule* et *Nervis du crépuscule*. Les fouiller pour *Livre : Les puissances d'en-bas* \\ Attention : *Disciples du Crépuscule* lancent *Rénovation* et *Soins* de 3 secondes \\ Récupérer [CI5352,1] \\ (ignorer si vous êtes au-dessus du niveau 21)
-[OC][L 38.54,86.05 Darkshore]Se rendre à Le Glaive du Maître \\ (If you took The Master's Glaive) \\ (ignorer si vous êtes au-dessus du niveau 21)
+[OC][L 38.54,86.05 Darkshore]Se rendre à Le Glaive du Maître \\ (si vous avez pris Le Glaive du Maître) \\ (ignorer si vous êtes au-dessus du niveau 21)
 [G 38.95,86.81 Darkshore]Découvrir Le Glaive du Maître \\ [QC944,1 Le Glaive du Maître] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [OC][OR][QT968 -]Pendant que vous placez la fiole, vérifier les disciples et voyous du Crépuscule tués pour le livre. Récupérer [CI5352,1 Book: The Powers Below] \\ (ignorer si vous êtes au-dessus du niveau 21)
 [OC]Utiliser *Fiole de divination* et le poser au sol \\ (ignorer si vous êtes au-dessus du niveau 21)[UI5251-]
@@ -108,16 +108,16 @@ Guidelime.registerGuide([==[
 [G 40.51,87.09 Darkshore]Escorter *Therylune* hors de The Masters Glaive \\ [QC945,1 L'évasion de Therylune] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [A Warrior,Paladin,Rogue,Shaman][G 39.16,85.3,40 Darkshore]Tuer *Disciples du Crépuscule* et *Nervis du crépuscule*. Les fouiller pour *Œil sans égal* \\ Attention : *Nervis du crépuscule* peuvent lancer *Désarmement* sur vous pendant 6 secondes \\ Attention : *Disciples du Crépuscule* lancent *Rénovation* et *Soins* de 3 secondes \\ [QC98042,1 Rira bien qui rira le dernier] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [A Hunter,Priest,Mage,Warlock,Druid][G 39.16,85.3,40 Darkshore]Tuer *Disciples du Crépuscule* et *Nervis du crépuscule*. Les fouiller pour *Œil sans égal* \\ Attention : *Disciples du Crépuscule* lancent *Rénovation* et *Soins* de 3 secondes \\ [QC98042,1 Rira bien qui rira le dernier] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
-[O]Supprimer *Fiole de divination* de vos sacs, ce n'est plus nécessaire [CI5251,0-] \\ (Only if you turned in The Twilight Camp)
+[O]Supprimer *Fiole de divination* de vos sacs, ce n'est plus nécessaire [CI5251,0-] \\ (uniquement si vous avez rendu Le camp du Marteau du crépuscule)
 [O][G 35.72,83.7 Darkshore]Parler à *Prospecteur Songerrance* \\ Vous devrez peut-être attendre son respawn ou que d'autres terminent l'escorte \\ Rendre [QT729 Les absences du Prospecteur]
 [G 35.72,83.69 Darkshore]Parler à *Prospecteur Songerrance*. Cela lancera une escorte \\ Accepter [QA731 Les absences du Prospecteur] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ [QC731,1 Les absences du Prospecteur]
 [G 32.64,80.71 Darkshore]Cliquer sur *Créature marine échouée* \\ Accepter [QA4730 La créature marine échouée] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
-[G 31.69,83.7 Darkshore]Attention aux dégâts de *Oracles Grisebrumes* infligés par *Éclair*, ils peuvent aussi se soigner avec *Vague de soins* \\ Cliquer sur *Tortue de mer échouée* \\ Accepter [QA4731 La tortue de mer échouée] \\ (Only if you turned in Washed Ashore) \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
+[G 31.69,83.7 Darkshore]Attention aux dégâts de *Oracles Grisebrumes* infligés par *Éclair*, ils peuvent aussi se soigner avec *Vague de soins* \\ Cliquer sur *Tortue de mer échouée* \\ Accepter [QA4731 La tortue de mer échouée] \\ (uniquement si vous avez rendu Echouage) \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [G 31.23,85.56 Darkshore]Attention aux dégâts de *Oracles Grisebrumes* infligés par *Éclair*, ils peuvent aussi se soigner avec *Vague de soins* \\ Cliquer sur *Tortue de mer échouée* \\ Accepter [QA4732 La tortue de mer échouée] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [G 31.25,87.42 Darkshore]Cliquer sur *Créature marine échouée* \\ Accepter [QA4733 La créature marine échouée] \\ Attention aux dégâts de *Oracles Grisebrumes* infligés par *Éclair*, ils peuvent aussi se soigner avec *Vague de soins* \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT950 La page qui rend fou]
-[G 44.4,76.42 Darkshore]Parler à *Kerlonian Eternombre* pour lancer l'escorte \\ Ignorer cette étape s'il n'est pas là. Son respawn peut prendre jusqu'à 25 minutes \\ Quête à durée limitée : vous devez l'escorter jusqu'à son sac en 20 minutes \\ Accepter [QA5321 Le dormeur s'est éveillé] \\ (Only if you turned in Return to Onu: otherwise tick it off)
+[G 44.4,76.42 Darkshore]Parler à *Kerlonian Eternombre* pour lancer l'escorte \\ Ignorer cette étape s'il n'est pas là. Son respawn peut prendre jusqu'à 25 minutes \\ Quête à durée limitée : vous devez l'escorter jusqu'à son sac en 20 minutes \\ Accepter [QA5321 Le dormeur s'est éveillé] \\ (uniquement si vous avez rendu La page qui rend fou : sinon cocher l'étape)
 [G 44.38,76.3 Darkshore]Ouvrir *Coffre de Kerlonian*. Le fouiller pour *Corne de l'éveil* \\ [QC5321,1 Le dormeur s'est éveillé]
 [G 41.76,90.02 Darkshore]Escorter *Kerlonian* jusqu'à son sac à Sombrivage \\ Utiliser *Corne de l'éveil* dès que *Kerlonian* s'endort à côté de lui \\ Éviter de courir sur la route principale autant que possible. Les ennemis n'apparaissent que si vous êtes sur la route \\ [QC5321,2 Le dormeur s'est éveillé][UI13536-]
 [OC][G 29.7,13.6 Ashenvale]Partir vers le sud en Orneval
@@ -130,7 +130,7 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ [QC731,1 Le
 [A Herbalism<1][G 31.89,22.53 Ashenvale]Ouvrir *Bottes de plantes* au sol. Les fouiller pour *Cheveus de Bathran* \\ Ils ressemblent à de petits sacs bruns, parfois à moitié enterrés. Ils sont difficiles à voir \\ [QC1010,1 Les Cheveux de Bathran]
 [G 26.43,38.59 Ashenvale]Parler à *Orendil Largefeuille* \\ Rendre [QT1010 Les Cheveux de Bathran] \\ Accepter [QA1020 Jouvence d'Orendil]
 [G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT970 La Tour d'Althalaxx] \\ Accepter [QA973 La Tour d'Althalaxx] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
-[OC][QT970 -]Abandonner *La tour d'Althalaxx* (the *Gemme d'âme luminescente* part only — do NOT abandon the *Tome d'Ilkrud Magthrull* follow-up) \\ (si Guidelime réaffiche la ligne précédente qui accepte *La tour d'Althalaxx* après que vous l'ayez abandonnée : cocher cette ligne)
+[OC][QT970 -]Abandonner *La tour d'Althalaxx* (seulement la partie *Gemme d'âme luminescente* — NE PAS abandonner la suite *Tome d'Ilkrud Magthrull*) \\ (si Guidelime réaffiche la ligne précédente qui accepte *La tour d'Althalaxx* après que vous l'ayez abandonnée : cocher cette ligne)
 [OC]Se rendre à Astranaar
 [G 34.4,48 Ashenvale]Parler à *Daelyshia* \\ Prendre le [P Astranaar] Point de vol[TAR4267-]
 [G 34.67,48.83 Ashenvale]Parler à *Shindrell Prestefeu* \\ Accepter [QA1008 La grève de Zoram]

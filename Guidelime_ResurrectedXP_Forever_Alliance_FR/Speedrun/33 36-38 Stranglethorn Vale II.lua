@@ -23,7 +23,7 @@ Guidelime.registerGuide([==[
 [OC][G 7.78,34.06 Duskwood]Parler à *Sven Yorgen* \\ Rendre [QT55 Morbent Fel]
 [OC][G 40.64,3.51,40 Stranglethorn Vale]Passer par ce point de passage
 [OC][G 38.63,5.05 Stranglethorn Vale][L 44.6,87.57 Duskwood]Se rendre au camp des rebelles, au nord de la vallée de Strangleronce
-[OC]Abandonner *Morbent Lagangrène* ONLY if it is still unfinished and you decided to skip it — if you already killed *Morbent Lagangrène*, keep the quest and turn it in to *Sven Yorgen* (7.78,34.06 Duskwood) instead \\ (si Guidelime réaffiche la ligne précédente qui accepte *Morbent Lagangrène* après que vous l'ayez abandonnée : cocher cette ligne)
+[OC]Abandonner *Morbent Lagangrène* UNIQUEMENT si elle est encore inachevée et que vous avez décidé de l'ignorer — si vous avez déjà tué *Morbent Lagangrène*, garder la quête et la rendre plutôt à *Sven Yorgen* (7.78,34.06 Bois de la Pénombre) \\ (si Guidelime réaffiche la ligne précédente qui accepte *Morbent Lagangrène* après que vous l'ayez abandonnée : cocher cette ligne)
 [G 38.02,3.33 Stranglethorn Vale][G 37.83,3.56 Stranglethorn Vale]Parler à *Sergent Yohwa* et *Frère Nimetz* \\ Accepter [QA574 Forces spéciales] \\ Accepter [QA207 Le mystère de Kurzen]
 [G 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Accepter [QA200 Herod la Paperasse]
 [A Hunter][G 38,3 Stranglethorn Vale]Parler à *Caporal Bluth* \\ [V]Racheter *Flèches rasoir* si nécessaire[TAR734-]

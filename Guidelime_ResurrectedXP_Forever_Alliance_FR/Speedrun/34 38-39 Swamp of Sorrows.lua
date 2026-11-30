@@ -65,7 +65,7 @@ Guidelime.registerGuide([==[
 [OC][G 71.6,4.5,20 Swamp of Sorrows]Passer par ce point de passage
 [OC][G 42.85,95.24 Riverglades]Se rendre sur la plage au nord-est et longer la côte vers le nord jusqu'à Riverglades
 [G 60.66,81.49 Riverglades]Parler à *Gretchen Maibaie*. \\ Prendre le [P Farholde Keep] Point de vol \\ Si vous connaissez déjà ce point de vol, cocher cette étape.[TAR257087-]
-[OC]Retourner à l'auberge [H Booty Bay] \\ (Only if Dream Dust in the Swamp is complete AND your Hearthstone is bound to Booty Bay and ready; otherwise stay in Riverglades and save Krazek for a later Booty Bay visit, or fly to Booty Bay if desired and fly back to Farholde Keep via Gyll)
+[OC]Retourner à l'auberge [H Booty Bay] \\ (uniquement si De la Poussière de rêve dans les marécages est terminée ET que votre pierre de foyer est liée à la baie du Butin et prête ; sinon rester à Riverglades et garder Krazek pour une visite ultérieure de la baie du Butin, ou prendre le vol vers la baie du Butin si vous le souhaitez et revenir à Farholde Keep par Gyll)
 [OC][L 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* à l'étage \\ Rendre [QT1116 De la Poussière de rêve dans les marécages]
 [OC][L 26.94,77.21 Stranglethorn Vale]Attendre la fin du roleplay \\ Parler à *Krazek* \\ Accepter [QA1117 Des rumeurs pour Kravel]
 [OC][L 27.53,77.79 Stranglethorn Vale]Parler à *Gyll* \\ Prendre le vol vers Riverglades [F]Farholde Keep \\ (ignorer si vous êtes déjà à Riverglades)[TAR2859-]

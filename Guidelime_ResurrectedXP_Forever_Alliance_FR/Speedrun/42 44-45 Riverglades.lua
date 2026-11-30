@@ -16,7 +16,7 @@ Guidelime.registerGuide([==[
 [G 78.76,53.99 Riverglades]Parler à *Aubergiste Zizplink*. \\ [V]Buy food and drinks as needed.[TAR255894-]
 [O]Note: *Smuggler's Paradise* (95288) requires completing *A Fur Trade* (94925) -> *A Few Furs for Friz* (94928) from *Watcher Cornelius* in Riverglades I (*Lost Shipping Crate* does not unlock it). Tick this note off to continue.
 [G 77.1,52.9 Riverglades]Parler à *Friz Faiblétincelle*. \\ Rendre [QT94841 Caisse perdue] \\ Rendre [QT94928 De la fourrure pour Friz] \\ Accepter [QA95059 La caisse de Faiblétincelle] \\ Accepter [QA95219 Port de porto]
-[O][L 77.1,52.9 Riverglades]Parler à *Friz Faiblétincelle*. \\ Accepter [QA95288 Le paradis de la contrebande] \\ (Requires *A Few Furs for Friz* from *Watcher Cornelius*; tick this step off if you did not complete it.)
+[O][L 77.1,52.9 Riverglades]Parler à *Friz Faiblétincelle*. \\ Accepter [QA95288 Le paradis de la contrebande] \\ (nécessite *De la fourrure pour Friz* de *Guetteur Cornelius* ; cocher cette étape si vous ne l'avez pas terminée.)
 [A IT274971>9][G 75.99,52.64 Riverglades]Parler à *Jasper Engrechange*. \\ Accepter [QA95982 Pas mes oignons]
 [A IT274971>9][G 75.99,52.64 Riverglades]Parler à *Jasper Engrechange*. \\ Rendre [QT95982 Pas mes oignons]
 [OR][G 76.76,51.06 Riverglades]Parler à *Krikkane*. \\ Acheter 1 *Poison périmé* pour 15 pièces d'argent. \\ Récupérer [QC95988,4 -][CI271654,1][TAR260560-]
@@ -123,7 +123,7 @@ Cliquer sur *Cages* pour libérer *Eclaireurs de Fort-Lointain*. \\ [QC94888,1 O
 [A Softcore][OC][L 62.05,83.56 Riverglades]Talk to the *Spirit Healer* in Farholde Keep to resurrect there[TAR6491-]
 [G 63.84,82.23 Riverglades]Parler à *Tessa Aube-Radieuse*. \\ Rendre [QT95975 Son monde]
 [O][L 61.73,83.21 Riverglades]If you defeated Krek, talk to *Sister Rowland* inside the chapel. \\ Rendre [QT96085 Contamination en amont]
-[O][L 63.54,85.08 Riverglades]If you looted *Ghostmaw's Fang*, talk to *Wheatley* to turn in [QT95991 AVIS DE RECHERCHE : Gueule-Fantôme] (skip if you bypassed Ghostmaw).
+[O][L 63.54,85.08 Riverglades]If you looted *Ghostmaw's Fang*, talk to *Wheatley* to turn in [QT95991 AVIS DE RECHERCHE : Gueule-Fantôme] (ignorer si vous avez évité Ghostmaw).
 [OC][L 66.89,81.76 Riverglades]Monter sur les remparts du château et entrer dans le donjon par l'entrée supérieure.
 [G 66.76,81.12 Riverglades]Parler à *Ashe Ambrehall*. \\ Rendre [QT94907 Un petit service] \\ Accepter [QA94984 Tome du Crépuscule]
 [O][L 66.76,81.12 Riverglades]Si vous avez apporté *Des nouvelles pour Fort-Lointain*, parler à *Ashe Ambrehall*. \\ Rendre [QT94891 Des nouvelles pour Fort-Lointain]
@@ -137,5 +137,5 @@ Cliquer sur *Cages* pour libérer *Eclaireurs de Fort-Lointain*. \\ [QC94888,1 O
 [O]Si vous avez encore *Souvenirs du Crépuscule*, *Tome du Crépuscule* ou *L'œil de Mugg* et voulez faire le bastion de Krol'dok, ouvrir manuellement le guide anglais *RestedXP Forever Riverglades (A)* et sélectionner *44-45 Riverglades II (Standalone Dungeon)*. \\ Continue with the *Twilight's Hammer cultists* instruction after the Ember Bladewhisper visit, using only the objective and return steps for quests you already hold. Its other pickups and follow-ups are optional. \\ Ce donjon est facultatif ; cocher ce rappel pour continuer la route speedrun.
 [OC][G 60.66,81.49 Riverglades]Parler à *Gretchen Maibaie*. \\ Prendre le vol vers [F]Les Paluns[TAR257087-]
 [OC][G 5.08,63.41 Wetlands]Go to the Menethil Harbor dock
-[L 5.08,63.41 Wetlands]Prendre le bateau vers Theramore \\ Monter votre *Secourisme* en attendant \\ (Tick this off once you arrive in Theramore)
+[L 5.08,63.41 Wetlands]Prendre le bateau vers Theramore \\ Monter votre *Secourisme* en attendant \\ (cocher l'étape une fois arrivé à Theramore)
 ]==], "RestedXP Forever Speedrun (A) FR")

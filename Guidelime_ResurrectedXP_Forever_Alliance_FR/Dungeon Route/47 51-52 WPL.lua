@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 52-52 Gangrebois]
-[O]Parler à *Messager Tombemartel* \\ *Messager Tombemartel* patrouille dans tout Forgefer \\ Accepter [QA5090 Un appel aux armes : les Maleterres] \\ (Skip if you already accepted or turned in the exclusive Stormwind or Darnassus *A Call to Arms: The Plaguelands!* breadcrumb)
+[O]Parler à *Messager Tombemartel* \\ *Messager Tombemartel* patrouille dans tout Forgefer \\ Accepter [QA5090 Un appel aux armes : les Maleterres] \\ (ignorer si vous avez déjà accepté ou rendu la quête d'annonce exclusive de Hurlevent ou de Darnassus pour *Un appel aux armes : les Maleterres*)
 [OC]Se rendre à Forgefer
 [G 75.77,23.39 Ironforge]Parler à *Laris Bringuefourbi* \\ Accepter [QA4512 Un grand périple pour une petite gelée]
 [OC][L 71.83,16.12 Ironforge]Parler à *Conservateur en chef Thorius* \\ *Conservateur en chef Thorius* patrouille dans la salle des Explorateurs \\ Rendre [QT3182 Titre de propriété] \\ Accepter [QA3201 Enfin !] \\ (uniquement si vous avez rendu La corne de la bête)
@@ -27,7 +27,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 70.9,83.6 Ironforge]Parler à *Olmin Barbe-en-feu* \\ Accepter [QA8151 Le charme du chasseur]
 [G 70.86,94.57 Ironforge]Parler à *Xiggs Allumèche* \\ Rendre [QT3450 Une collecte facile] \\ Accepter [QA3451 Signal de la récupération] \\ Rendre [QA3451-][QT3451 Signal de la récupération]
 [OC][G 33.4,20,70 Ironforge][G 25.6,61.6,70 Ironforge][G 64.8,77.8,70 Ironforge][G 70.6,48,70 Ironforge][G 65,22.6,70 Ironforge][G 50.4,10.4,70 Ironforge][G 40.8,39.4,70 Ironforge][G 51.2,56.6,70 Ironforge][G 55.8,35.2,70 Ironforge][G 33,22.4 Ironforge]Patrol Ironforge to find *Courier Hammerfall* (skip if you already accepted or turned in the Stormwind or Darnassus Call to Arms breadcrumb)
-[OR][L 33,22.4 Ironforge]Parler à *Messager Tombemartel* \\ *Messager Tombemartel* patrouille dans tout Forgefer \\ Accepter [QA5090 Un appel aux armes : les Maleterres][QA5066-][QA5091-] \\ (Auto-completes if you already hold or turned in the exclusive Stormwind or Darnassus breadcrumb)
+[OR][L 33,22.4 Ironforge]Parler à *Messager Tombemartel* \\ *Messager Tombemartel* patrouille dans tout Forgefer \\ Accepter [QA5090 Un appel aux armes : les Maleterres][QA5066-][QA5091-] \\ (se valide automatiquement si vous avez déjà ou avez déjà rendu la quête d'annonce exclusive de Hurlevent ou de Darnassus)
 [OC][L 55.49,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan \\ (si vous avez pris Enfin !)[TAR1573-]
 [OC][L 18.19,84.03 Loch Modan]Parler à *Montagnarde Minigravillon* \\ Rendre [QT3201 Enfin !]
 [OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers le pic des Aigles, dans les Hinterlands \\ (uniquement si vous êtes à Loch Modan)[TAR1572-]
@@ -40,7 +40,7 @@ Guidelime.registerGuide([==[
 [O][L 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5066 Un appel aux armes : les Maleterres]
 [O][L 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5091 Un appel aux armes : les Maleterres]
 [O][L 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5090 Un appel aux armes : les Maleterres]
-[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage] \\ (Requires turning in one of the three capital *A Call to Arms: The Plaguelands!* breadcrumbs — Stormwind, Ironforge, or Darnassus — first)
+[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage] \\ (nécessite d'avoir d'abord rendu l'une des trois quêtes d'annonce de capitale pour *Un appel aux armes : les Maleterres* — Hurlevent, Forgefer ou Darnassus)
 [A Paladin][G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT8415 La pointe du Noroît] \\ Accepter [QA8414 La dissipation du mal]
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA5401 Brevet de l'Aube d'argent] \\ Rendre [QA5401-][QT5401 Brevet de l'Aube d'argent]
 [O]Equip the *Argent Dawn Commission* before killing Scourge: Paladins on *Dispelling Evil* MUST equip the *Argent Dawn Commission* (or another Scourgestone trinket) before killing Scourge at Sorrow Hill so *Minion's Scourgestones* drop. Other classes (or players skipping ordinary Scourgestones) may tick this step off.[UI12846-]

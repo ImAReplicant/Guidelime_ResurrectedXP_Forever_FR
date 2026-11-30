@@ -192,7 +192,7 @@ Tuer *Gardien des reliques*. Le fouiller pour *Relique des Titans* \\ Utiliser *
 [A Hunter][OC][G 50.41,58.8 Hillsbrad Foothills]Aller à l'endroit indiqué
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Parler à *Wesley* \\ Reprendre votre familier à l'écurie. Penser à utiliser *Dressage des bêtes* pour lui apprendre Morsure *(Rank 4)*[TAR9978-]
 [A Shaman][OC][L 50.57,69.7 Hillsbrad Foothills]Se rendre au quai d'Austrivage. Prendre le bateau pour Sombrivage \\ Monter votre *Secourisme* en attendant \\ (uniquement si vous êtes niveau 29.8 ou plus)
-[A Shaman][OC][L 36.34,45.57 Darkshore]Talk to *Caylais Moonfeather* in Auberdine \\ Prendre le vol vers [F Ashenvale] (requires the Astranaar flight path; if you do not know it yet, run south along the road from Auberdine into Ashenvale or defer this waterskin step to the Ashenvale chapter) \\ (uniquement si vous êtes niveau 29.8 ou plus)[TAR3841-]
+[A Shaman][OC][L 36.34,45.57 Darkshore]Talk to *Caylais Moonfeather* in Auberdine \\ Prendre le vol vers [F Ashenvale] (nécessite le point de vol d'Astranaar ; si vous ne le connaissez pas encore, descendre au sud par la route depuis Auberdine jusqu'en Orneval ou reporter cette étape d'outre à eau au chapitre Orneval) \\ (uniquement si vous êtes niveau 29.8 ou plus)[TAR3841-]
 [A Shaman][OC][L 34.17,47.79 Ashenvale][QC94500,1 L'appel de l'eau] \\ Utiliser *Outre bleue encore vide* dans le lac autour d'Astranaar \\ (uniquement si vous êtes niveau 29.8 ou plus)[UI265772-]
 [A Warrior,Rogue]Retourner à l'auberge [H Menethil Harbor] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Menethil Harbor] \\ Acheter nourriture/eau si nécessaire

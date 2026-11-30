@@ -47,7 +47,7 @@ Guidelime.registerGuide([==[
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe[TAR5498-][TAR5497-]
 [OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
 [OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ 15 *Etoffe de soie* (si vous les avez)[TAR2456-]
-[OC][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Buy 15 *Silk Cloth* for *Caught!* (4449) in Searing Gorge ONLY if you have not already turned in *Caught!* — skip/tick this step if *Caught!* is already complete or if you prefer to farm *Dark Iron Geologists* in Searing Gorge \\ Récupérer [CI4306,15][TAR15659-]
+[OC][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter 15 *Etoffe de soie* pour *Piégé !* (4449) aux Gorges des Sillons de feu UNIQUEMENT si vous n'avez pas déjà rendu *Piégé !* — ignorer et cocher cette étape si *Piégé !* est déjà terminée ou si vous préférez farmer *Géologues Sombrefers* aux Gorges des Sillons de feu \\ Récupérer [CI4306,15][TAR15659-]
 [G 60.39,75.27 Stormwind City]Parler à *Aubergiste Allison* \\ Lier votre pierre de foyer à [S Stormwind City][TAR6740-]
 [A Druid][G 35.85,67.38 Stormwind City]Parler à *Sheldras Arbrelune* \\ [T]Apprendre vos sorts de classe[TAR5504-]
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent
