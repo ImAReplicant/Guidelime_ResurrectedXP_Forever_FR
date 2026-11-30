@@ -6,14 +6,14 @@ Guidelime.registerGuide([==[
 [OC]Abandonner L'œil attentif
 [A Mage][OC][L 48.21,87.22 Stormwind City]Parler à *Elsharin* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR5498-]
 [A Mage][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Mage][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau massacré et descendre
+[A Mage][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Mage][G 40.14,85.3 Stormwind City]Parler à *Zardeth de la Griffe noire* \\ Accepter [QA335 Un noble brassage]
 [OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
 [OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ *Une page de journal déchirée* \\ *Fiole de suc de zombie* \\ *Doigt de squelette* \\ *Fiole de venin d'araignée*[TAR2456-]
 [A Hunter][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Pierre de Relu* \\ *Fossile d'Outrepanse*[TAR2456-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Druid][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Druid][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau massacré et descendre
-[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau massacré et descendre
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Druid][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
+[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][OC][L 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR5495-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 40.14,85.3 Stormwind City]Parler à *Zardeth de la Griffe noire* \\ Accepter [QA335 Un noble brassage]
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent
@@ -183,7 +183,7 @@ Tuer *Gardien des reliques*. Le fouiller pour *Relique des Titans* \\ Utiliser *
 [G 50.71,58.76,350 Hillsbrad Foothills]Rejoindre Austrivage. Si vous ne pouvez pas y voler, suivre la route à l'ouest depuis Refuge Pointe vers Hillsbrad, puis la route au sud jusqu'à Austrivage.
 [OC]Attention à ne pas croiser *Messagère des Réprouvés* qui patrouille parfois la route de la ferme de Go'Shek à Moulin-de-Tarren \\ (uniquement si vous êtes dans les Hautes-terres Arathies)[TAR2714-][TAR2721-]
 [OC]Attention en entrant à Austrivage ! Des *Camouflé* niveau 37-38 *Assassins ténébreux* tendent régulièrement une embuscade en ville ! \\ Si vous arrivez à en tuer un, vous pourrez fouiller un objet qui lance une quête : *Contrat de l'assassin*. L'événement est rare et les monstres sont difficiles à ce niveau, ne faire pas de détour pour l'obtenir \\ Récupérer [CI3668,1][TAR2434-]
-[OC][G 50.71,58.76,15 Hillsbrad Foothills][G 52.09,58.7 Hillsbrad Foothills]Parler à *Brasseur Sentine* au sous-sol \\ Si vous échouez la quête à durée limitée, l'abandonner et ignorer cette étape \\ If Guidelime brings back the earlier line that accepts *MacKreel's Moonshine* once you abandon it: tick that line off \\ Rendre [QT647 Le tord-boyaux de MacKreel]
+[OC][G 50.71,58.76,15 Hillsbrad Foothills][G 52.09,58.7 Hillsbrad Foothills]Parler à *Brasseur Sentine* au sous-sol \\ Si vous échouez la quête à durée limitée, l'abandonner et ignorer cette étape \\ Si Guidelime réaffiche la ligne antérieure qui accepte *Tord-boyaux de MacKreel* après abandon : cocher cette ligne \\ Rendre [QT647 Le tord-boyaux de MacKreel]
 [A Hunter][OC][G 50.41,58.8 Hillsbrad Foothills]Aller à l'endroit indiqué
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Parler à *Wesley* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Ancienne Rampemousse* bientôt[TAR9978-]
 [G 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le [P Southshore] Point de vol[TAR2432-]

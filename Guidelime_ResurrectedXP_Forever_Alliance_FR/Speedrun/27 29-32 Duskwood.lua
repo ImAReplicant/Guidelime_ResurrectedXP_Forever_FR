@@ -25,7 +25,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 61.55,89.43 Ironforge]Parler à *Thalgus Tonnepoing* en bas \\ Acheter *Carquois lourd* \\ Récupérer [CI7371,1][TAR7976-]
 [G 72.74,94.03 Ironforge]Parler à *Pilote Barbe-longue* \\ Accepter [QA1179 Les frères Brassbolts]
 [A Skyborne][O][L 68.74,48.97 Ironforge]Parler à *Grand Bricoleur Mekkanivelle* à Tinker Town. \\ [QC93963,2 À la découverte de l'Alliance]
-[A Shaman][G 59.83,27.59 Arathi Highlands]Pour *L'appel de l'air*, prendre le vol depuis *Gryth Thurden* à Forgefer [L 55.49,47.72 Ironforge] jusqu'à Refuge Pointe. Sans son point de vol, traverser Loch Modan, Dun Algaz et les Paluns puis le pont de Thandol. Depuis Refuge Pointe, prendre le sentier de montagne [L 60.39,27.05 Arathi Highlands] à *Veyric Hametonne*. Rendre [QT94789 L'appel de l'air]. Cocher cette étape pour reporter le détour et continuer vers Hurlevent.
+[A Shaman][G 59.83,27.59 Arathi Highlands]Pour *L'appel de l'air*, prendre le vol depuis *Gryth Thurden* à Forgefer [L 55.49,47.72 Ironforge] jusqu'à Refuge Pointe. Sans son point de vol, traverser Loch Modan, Dun Algaz et les Paluns puis le viaduc de Thandol. Depuis Refuge Pointe, prendre le sentier de montagne [L 60.39,27.05 Arathi Highlands] à *Veyric Hametonne*. Rendre [QT94789 L'appel de l'air]. Cocher cette étape pour reporter le détour et continuer vers Hurlevent.
 [A Warrior,Paladin,Hunter,Rogue,Priest,Warlock,Druid][OC][G 78,52,5 Ironforge]Prendre le tram des profondeurs. Prendre le tram vers Hurlevent \\ Monter votre *Secourisme* si besoin en attendant le tram
 [A Shaman][G 66.3,34,420 Stormwind City]Rejoindre Hurlevent. Depuis Refuge Pointe, parler à *Cedrik Prose* [L 45.73,46.09 Arathi Highlands] et prendre le vol vers Hurlevent. Si le vol direct est indisponible, retourner à Forgefer et prendre le tram des profondeurs [L 78,52 Ironforge] jusqu'au quartier des nains. Apprendre Secourisme en attendant si besoin.[TAR2835-]
 [A Mage][OC]Se téléporter à Hurlevent
@@ -182,7 +182,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 53.02,86.64 Stormwind City]Parler à *Collin Mauren* \\ Rendre [QT1078 Des retrouvailles pour Mauren]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 50.51,87.46 Stormwind City]Parler à *Archimage Malin* \\ Accepter [QA690 La demande de Malin]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 51.12,95.52 Stormwind City]Parler à *Connor Rivers* \\ Accepter [QA1301 James Hyal]
-[OC][L 40.72,84.87 Stormwind City]Entrer à L'Agneau massacré et descendre \\ (uniquement si Un noble brassage est terminée)
+[OC][L 40.72,84.87 Stormwind City]Entrer à L'Agneau assassiné et descendre \\ (uniquement si Un noble brassage est terminée)
 [O][G 40.14,85.28 Stormwind City]Parler à *Zardeth de la Griffe noire* \\ Rendre [QT335 Un noble brassage] \\ Accepter [QA336 Un noble brassage]
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Accepter [QA1798 À la recherche de Strahad]
@@ -199,8 +199,8 @@ Guidelime.registerGuide([==[
 [A IT2794][G 77.07,30.21 Stormwind City]Parler à *Milton Sheaf* \\ Si vous avez trouvé *Un vieux livre d'histoire*, vous pouvez le rendre \\ Accepter [QA337 Un vieux livre d'histoire] \\ Rendre [QT337 Un vieux livre d'histoire] \\ Accepter [QA538 Austrivage][UI2794-]
 [A IT2794<1][OC]Abandonner Des retrouvailles pour Mauren \\ Abandonner Fleur des cieux
 [A IT2794<1][O][L 77.88,48.94 Stormwind City]Parler à *Seigneur Baurles K. Wishock* \\ Rendre [QT336 Un noble brassage]
-[OC][L 77.07,30.21 Stormwind City]Parler à *Milton Sheaf* \\ Accepter [QA538 Austrivage] \\ (Only if you turned in An Old History Book)
-[A Warlock][O][L 40.14,85.28 Stormwind City][L 40.21,85.3 Stormwind City]Go downstairs in The Slaughtered Lamb and talk to *Zardeth of the Black Claw* and *Zggi* \\ Accepter [QA397 Vous nous avez bien servi] \\ Rendre [QT397 Vous nous avez bien servi]
+[OC][L 77.07,30.21 Stormwind City]Parler à *Milton Sheaf* \\ Accepter [QA538 Austrivage] \\ (uniquement si vous avez rendu Un vieux livre d'histoire)
+[A Warlock][O][L 40.14,85.28 Stormwind City][L 40.21,85.3 Stormwind City]Descendre à L'Agneau assassiné et parler à *Zardeth de la Griffe noire* et *Zggi* \\ Accepter [QA397 Vous nous avez bien servi] \\ Rendre [QT397 Vous nous avez bien servi]
 [A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer \\ Monter votre *Secourisme* si besoin en attendant le tram

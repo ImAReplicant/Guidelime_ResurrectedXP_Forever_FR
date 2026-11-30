@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [A Mage][OC][G 48.84,87.96,10 Stormwind City]Se rendre à la tour des mages
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Elsharin* \\ [T]Apprendre vos sorts de classe[TAR5498-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau massacré et descendre
+[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][G 39.88,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
 [A Priest,Warlock][G 52.86,74.82 Stormwind City]Parler à *Ardwyn Cailen* \\ Acheter *Baguette ardente* si c'est une amélioration \\ Il est important d'acheter une baguette qui n'inflige pas de dégâts d'Ombre : vous affronterez plus tard des monstres résistants à l'Ombre \\ Récupérer [CI5210,1][TAR1312-]
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent
@@ -136,7 +136,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin][OC][L 64.2,68.6 Stormwind City]Parler à *Gunther Weller* \\ Acheter *Faux dace* si vous avez assez d'argent. L'équiper au niveau 21 \\ Acheter quelque chose à l'hôtel des ventes s'il y a moins cher ou mieux \\ Récupérer [CI922,1] \\ (uniquement si vous avez au moins 1 pièce d'or, 20 d'argent et 38 de cuivre) \\ (si c'est une amélioration)[TAR1289-]
 [A Warrior,Paladin][A IT922][OC]Équiper *Faux dace* \\ (si c'est une amélioration) \\ (à partir du niveau 21)[UI922-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau massacré et descendre
+[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][G 39.88,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Accepter [QA1716 La dévoreuse d'âmes]
 [A Mage][OC][G 48.84,87.96,10 Stormwind City]Se rendre à la tour des mages

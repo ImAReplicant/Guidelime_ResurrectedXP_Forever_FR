@@ -4,7 +4,7 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 44-45 Riverglades II (speedrun autonome)]
 [OC][G 56.77,79.02,30 Riverglades][G 59.17,77.62,30 Riverglades][G 61.34,80.74,30 Riverglades]Suivre les points de passage lime dans l'ordre
-[OC][G 62.71,84.21 Riverglades]Entrer au donjon de Farholde
+[OC][G 62.71,84.21 Riverglades]Entrer au donjon de Fort-Lointain
 [G 62.98,82.65,30 Riverglades][G 62.71,84.21,30 Riverglades][G 61.57,83.57,20 Riverglades][G 61.82,83.2 Riverglades]Parler à *Sœur Rowland*. \\ Accepter [QA95603 Des chauves-souris dans le beffroi]
 [OC][G 61.28,84.83,10 Riverglades]Tuer *Chauve-souris de la pénombre nichée*. \\ [QC95603,1 Des chauves-souris dans le beffroi]
 [OC][G 60.63,84.98,40 Riverglades]Entrer dans le donjon
@@ -12,14 +12,14 @@ Guidelime.registerGuide([==[
 [G 61.57,83.57,20 Riverglades][G 61.82,83.08 Riverglades]Entrer dans la chapelle et parler à *Sœur Rowland*. \\ Rendre [QT95603 Des chauves-souris dans le beffroi] \\ Accepter [QA95613 Lumière perpétuelle]
 [OR][G 62.23,86.01 Riverglades]Acheter 5 *Bougie sanctifiée* pour 35 pièces d'argent. Vous en récupérez 30 en terminant la quête. \\ Récupérer [QC95613-][CI17028,5][TAR272437-]
 [G 61.57,83.57,20 Riverglades][G 61.82,83.08 Riverglades]Entrer dans la chapelle et parler à *Sœur Rowland*. \\ Rendre [QT95613 Lumière perpétuelle] \\ Accepter [QA95615 In Memoriam]
-[G 62.11,83.57 Riverglades]Placer 3 *Memorial Candles* sur les tombes du cimetière de la chapelle de Farholde Keep. \\ [QC95615,1 In Memoriam]
+[G 62.11,83.57 Riverglades]Placer 3 *Memorial Candles* sur les tombes du cimetière de la chapelle de Fort-Lointain. \\ [QC95615,1 In Memoriam]
 [G 61.8,83.25 Riverglades]Parler à *Sœur Rowland*. \\ Rendre [QT95615 In Memoriam]
-[G 64.62,83.58,10 Riverglades][G 64.64,84.15 Riverglades]Parler à *Maître de caserne Harlan*. \\ Lier votre pierre de foyer à [S Farholde Keep] \\ (ignorer si votre pierre de foyer est déjà liée au donjon de Farholde : cocher l'étape)[TAR257595-]
+[G 64.62,83.58,10 Riverglades][G 64.64,84.15 Riverglades]Parler à *Maître de caserne Harlan*. \\ Lier votre pierre de foyer à [S Farholde Keep] \\ (ignorer si votre pierre de foyer est déjà liée au donjon de Fort-Lointain : cocher l'étape)[TAR257595-]
 [G 64.62,82.94 Riverglades]Parler à *Cassandra Charron*. \\ Accepter [QA95330 Âme bienveillante]
 [OC][G 64.57,83.5,8 Riverglades][G 66.58,83.06,30 Riverglades]Suivre les points de passage lime dans l'ordre
 [OC][G 66.89,81.76,10 Riverglades]Monter sur les remparts du château et entrer dans le donjon par la première entrée latérale.
 [G 66.68,81.11 Riverglades]Parler à *Ashe Ambrehall*. \\ Accepter [QA94881 De curieux bijoux] \\ Accepter [QA94879 Chutes d'informations]
-[O][L 66.65,81.11 Riverglades]If you brought *The Riverglades Report*, talk to *Demar Brant* upstairs. \\ Rendre [QT95315 Le rapport des rives Claires]
+[O][L 66.65,81.11 Riverglades]Si vous avez apporté *Le rapport des rives Claires*, parler à *Demar Brant* à l'étage. \\ Rendre [QT95315 Le rapport des rives Claires]
 [G 66.65,81.11 Riverglades]Parler à *Demar Brant* à l'étage. \\ Accepter [QA94613 Mon royaume pour un cheval] \\ Accepter [QA94877 Sauver Clairsoleil]
 [OC][L 66.85,79.93 Riverglades]Sortir de la salle du trône par la sortie de l'étage. \\ Éviter l'entrée principale.
 [G 66.13,79.6 Riverglades]Parler à *Amber Murmelame*. \\ Accepter [QA95156 Empaillés et embrochés]
@@ -98,7 +98,7 @@ Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Cr
 [G 61.51,83.64,10 Riverglades]Cliquer sur *Pommes fraîches*. \\ Chercher sous les pommiers. Les pommes sont difficiles à repérer. \\ [QC95561,1 Pomme de reinette et pomme d'api]
 [G 63.85,82.24 Riverglades]Parler à *Tessa Aube-Radieuse*. \\ Rendre [QT95561 Pomme de reinette et pomme d'api] \\ Accepter [QA95913 Digne d'une princesse]
 [G 63.77,81.49,10 Riverglades][G 63.98,80.91,10 Riverglades][G 63.39,80.62 Riverglades]Escalader le mur et parler à *Bertrand Front-de-fer*. \\ Rendre [QT95943 Calvaire de contremaître] \\ Accepter [QA96009 Enjeux de taille]
-[G 62.38,81.52,25 Riverglades][G 61.29,80.71,25 Riverglades][G 60.66,81.49 Riverglades]Parler à *Gretchen Maibaie*. \\ Prendre le point de vol du donjon de Farholde [P][TAR257087-]
+[G 62.38,81.52,25 Riverglades][G 61.29,80.71,25 Riverglades][G 60.66,81.49 Riverglades]Parler à *Gretchen Maibaie*. \\ Prendre le point de vol du donjon de Fort-Lointain [P][TAR257087-]
 [OC]Tuer *Coyotes des plaines*. Les fouiller pour *Peau de coyote*. \\ [QC95913,1 Digne d'une princesse]
 [G 53.83,86.25 Riverglades]Tuer *Fourre-Suie* dans une petite grotte. \\ Le fouiller pour *Fourrure de Fourre-Suie*. \\ [QC94617,1 Vils coyotes]
 [G 54.4,83.13,30 Riverglades]Tuer *Coyotes des plaines*. Les fouiller pour *Peau de coyote*. \\ [QC95913,1 Digne d'une princesse]
@@ -166,7 +166,7 @@ Tuer *Mystiques des Carmines*, *Trappeurs des Carmines* et *Brutes des Carmines*
 [OC][L 37.73,76.02 Riverglades]Parler à *Goren Grislhomme*. \\ [V]Vendre les objets inutiles et réparer votre équipement.[TAR272435-]
 [G 41.17,62.93 Riverglades]Parler à *Halligan Turner*. \\ Rendre [QT94931 Scies volées] \\ Rendre [QT94843 De la graine à la pousse]
 [A Softcore][OC][L 43.93,58.31 Riverglades]Mourir face aux murlocs et réapparaître au cimetière. \\ S'asseoir (/sit) en combat pour mourir plus vite.
-[A Softcore][OC][L 62.05,83.56 Riverglades]Parler à *Gardien des âmes* à Farholde Keep pour y ressusciter[TAR6491-]
+[A Softcore][OC][L 62.05,83.56 Riverglades]Parler à *Gardien des âmes* à Fort-Lointain pour y ressusciter[TAR6491-]
 [O][L 61.82,83.08 Riverglades]Parler à *Sœur Rowland* dans la chapelle. \\ Rendre [QT96084 Quelque chose dans l'eau] \\ Accepter [QA96085 Contamination en amont]
 [G 63.84,82.23 Riverglades]Parler à *Tessa Aube-Radieuse*. \\ Rendre [QT95913 Digne d'une princesse] \\ Accepter [QA95961 Peur parentale]
 [G 63.39,80.61 Riverglades]Parler à *Bertrand Front-de-fer*. \\ Rendre [QT96009 Enjeux de taille]

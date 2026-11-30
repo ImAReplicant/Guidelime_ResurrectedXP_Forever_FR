@@ -101,7 +101,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC][L 69.45,39.18 Loch Modan]Tuer *Anciens sangliers des montagnes* \\ Vous devez terminer cette quête et revenir vers *Daryl le Jeune* en 12 minutes. En cas d'échec, l'abandonner et la reprendre \\ [QC258,1 Le défi d'un chasseur]
 [OC][L 83.28,62.97 Loch Modan]Se diriger vers *Daryl le Jeune* \\ (si vous avez pris Le défi d'un chasseur)
 [XP16-2360 Farmer jusqu'à être à 2360 xp du niveau 16 (12.040/14.400)]
-[OC][L 83.49,65.4 Loch Modan]If you took *A Hunter's Challenge*, return to *Daryl the Youngling* within 12 minutes. If the timer expired, abandon the failed quest and continue to Thelsamar. \\ Rendre [QT258 Le défi d'un chasseur]
+[OC][L 83.49,65.4 Loch Modan]Si vous avez pris *Le défi d'un chasseur*, revenir à *Daryl le Jeune* dans les 12 minutes. Si le minuteur a expiré, abandonner la quête échouée et continuer vers Thelsamar. \\ Rendre [QT258 Le défi d'un chasseur]
 [A Softcore][OC]Sauter hors du pavillon et mourir sur les monstres en dessous \\ Mourir et réapparaître au cimetière de Thelsamar
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Parler à *Jern Casque-à-cornes* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
 [G 40.28,39.28,5 Loch Modan][G 39.62,39.64 Loch Modan]Parler à *Khara Eau-profonde* \\ Rendre [QT86614 L'argent des vagues]

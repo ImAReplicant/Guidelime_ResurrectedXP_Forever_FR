@@ -111,16 +111,16 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][G 32.44,43.71 Darkshore]Prendre le bateau vers le port de Menethil
 [A Warlock][OC][G 30.73,40.99 Darkshore]Prendre le bateau vers Hurlevent
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Entrer à L'Agneau massacré. Descendre
+[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Entrer à L'Agneau assassiné. Descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
 [A Warlock][G 39.54,84.52 Stormwind City]Parler à *Crépi Roncebaie* \\ [V]Acheter *Grimoires* pour votre *Succube* que vous aurez dans un instant. Si vous avez de l'or en plus, en acheter aussi pour votre *Marcheur du Vide*[TAR5520-]
 [A Warlock][O][L 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT65602 Qu'est-ce que l'amour ?] \\ Pour *Incube*, accepter [QA65603 Le lien]
 [A Warlock][G 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1738 Le cœur du bois] \\ Pour *Succube*, accepter [QA1739 Le lien]
 [A Warlock][OC][G 39.18,86.88,18 Stormwind City][G 37.63,85.95,18 Stormwind City][G 40.03,85.95,18 Stormwind City]Suivre les points de passage lime dans l'ordre
 [A Warlock][OC][G 39.14,84.33 Stormwind City]Aller à l'endroit indiqué
-[A Warlock][OC][L 39.14,84.33 Stormwind City]Se rendre au niveau inférieur de L'Agneau massacré \\ Utiliser *Noyau du cœur du bois* pour faire apparaître *Succube invoquée*[UI6913-]
+[A Warlock][OC][L 39.14,84.33 Stormwind City]Se rendre au niveau inférieur de L'Agneau assassiné \\ Utiliser *Noyau du cœur du bois* pour faire apparaître *Succube invoquée*[UI6913-]
 [A Warlock][G 39.14,84.33 Stormwind City]Tuer *Succube invoquée* \\ [QC1739,1 Le lien][UI6913-]
-[A Warlock][O][L 39.14,84.33 Stormwind City]Se rendre au niveau inférieur de L'Agneau massacré \\ Utiliser *Figurine en bois* pour faire apparaître *Figurine en bois* \\ [QC65603,1 Le lien][UI190186-]
+[A Warlock][O][L 39.14,84.33 Stormwind City]Se rendre au niveau inférieur de L'Agneau assassiné \\ Utiliser *Figurine en bois* pour faire apparaître *Figurine en bois* \\ [QC65603,1 Le lien][UI190186-]
 [A Warlock][O][L 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre la reliure de *Incube* [QT65603 Le lien]
 [A Warlock][G 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre la reliure de *Succube* [QT1739 Le lien] \\ Après ce rendu, utiliser *Succube* pour les dégâts ou *Marcheur du Vide* pour la survie.
 [A Warlock][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage

@@ -23,7 +23,7 @@ Guidelime.registerGuide([==[
 [G 49.5,40.7 Elwynn Forest]Parler à *Daniel* \\ Rendre [QT92124 Inventaire des livres]
 [G 49.6,40.41 Elwynn Forest]Parler à *Frère Paxton* \\ Accepter [QA91743 Rongeurs retors]
 [G 47.6,36.72,45 Elwynn Forest]Tuer *Vermines kobolds*. Les fouiller pour leurs *Livres dérobés* \\ Ne pas faire de détour pour fouiller tous les *Livres dérobés* maintenant \\ [QC7,1 Nettoyer le camp des kobolds]
-[G 49.05,38.27,45 Elwynn Forest]Finish killing *Young Wolves* and *Timber Wolves* for their *Tough Wolf Meat* \\ [QC33,1 Les loups derrière la frontière]
+[G 49.05,38.27,45 Elwynn Forest]Finir de tuer *Jeunes loups* et *Loups des bois* pour leur *Viande de loup coriace* \\ [QC33,1 Les loups derrière la frontière]
 [A Warrior,Paladin,Hunter,Rogue][G 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 2)
 [A Priest,Shaman,Mage,Warlock,Druid][G 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 1)
 [A Priest,Mage][O][L 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ [V]Vendre les objets inutiles[TAR152-]

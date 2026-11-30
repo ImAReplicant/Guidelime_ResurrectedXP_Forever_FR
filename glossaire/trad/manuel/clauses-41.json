@@ -1,0 +1,25 @@
+{
+"clauses": {
+"(Only if you turned in An Old History Book)": "(uniquement si vous avez rendu Un vieux livre d'histoire)",
+"(Shattered Necklace follow-up 1/3 — activates after using the {N} below)": "(suite du Collier brisé 1/3 — s'active après avoir utilisé {N} ci-dessous)",
+"(Shattered Necklace follow-up 2/3 — activates after turning in {N})": "(suite du Collier brisé 2/3 — s'active après avoir rendu {N})",
+"(Shattered Necklace follow-up 3/3 — activates after accepting {N})": "(suite du Collier brisé 3/3 — s'active après avoir accepté {N})",
+", then talk to {N} to turn in": ", puis parler à {N} pour rendre",
+"Buy a {N} from him (and a {N} if you are turning in {N})": "Acheter {N} chez lui (et {N} si vous rendez {N})",
+"Farholde Keep": "Fort-Lointain",
+"Finish collecting {N} from {N}": "Finir de récolter {N} chez {N}",
+"Finish gathering any remaining ingredients for {N} and {N}": "Finir de réunir les ingrédients restants pour {N} et {N}",
+"Finish killing {N} and {N} for their {N}": "Finir de tuer {N} et {N} pour leurs {N}",
+"Finish killing {N} and {N} in and around Fargodeep Mine for their {N} and {N}": "Finir de tuer {N} et {N} dans la mine de Fargodeep et alentour pour leurs {N} et {N}",
+"Go down the spiral stairs beneath the Thandol Span and click {N}. Ensure you are on full HP and avoid or crowd-control the two elite {N} (skip this step if you do not want to continue the Thandol Span chain)": "Descendre l'escalier en spirale sous le viaduc de Thandol et cliquer sur {N}. S'assurer d'être à fond de vie et éviter ou contrôler les deux {N} élites (passer cette étape si vous ne voulez pas poursuivre la chaîne du viaduc de Thandol)",
+"Go downstairs in The Slaughtered Lamb and talk to {N} and {N}": "Descendre à L'Agneau assassiné et parler à {N} et {N}",
+"If Guidelime brings back the earlier line that accepts {N} once you abandon it: tick that line off": "Si Guidelime réaffiche la ligne antérieure qui accepte {N} après abandon : cocher cette ligne",
+"If you brought {N}, talk to {N} upstairs.": "Si vous avez apporté {N}, parler à {N} à l'étage.",
+"If you defeated Blademaster Kaijo, talk to {N}.": "Si vous avez vaincu Maître-lame Kaijo, parler à {N}.",
+"If you defeated Komuk, talk to {N}.": "Si vous avez vaincu Komuk, parler à {N}.",
+"If you took {N}, return to {N} within 12 minutes. If the timer expired, abandon the failed quest and continue to Thelsamar.": "Si vous avez pris {N}, revenir à {N} dans les 12 minutes. Si le minuteur a expiré, abandonner la quête échouée et continuer vers Thelsamar.",
+"Kill {N}, {N}, and {N}. Loot {N} if you still need them for {N}": "Tuer {N}, {N} et {N}. Fouiller {N} s'il vous en faut encore pour {N}",
+"Only if you already turned in {N} and are on {N}: kill {N} and loot {N}. Cast {N} on Morgan to control him.": "Uniquement si vous avez déjà rendu {N} et que vous êtes sur {N} : tuer {N} et fouiller {N}. Lancer {N} sur Morgan pour le contrôler.",
+"Only if you already turned in {N} and are on {N}: talk to {N}": "Uniquement si vous avez déjà rendu {N} et que vous êtes sur {N} : parler à {N}"
+}
+}

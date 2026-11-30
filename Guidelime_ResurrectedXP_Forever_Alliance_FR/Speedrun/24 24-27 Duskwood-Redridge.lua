@@ -6,16 +6,16 @@ Guidelime.registerGuide([==[
 [A IT4371<1][C][G 62.4,29.88 Stormwind City]Parler à *Billibub Tournepignon*. Acheter un *Tube en bronze* s'il en a en stock. \\ S'il n'en a pas en stock, cocher cette étape et continuer. \\ Récupérer [CI4371,1][TAR5519-]
 [A IT4371][O][OR][L 62.4,29.88 Stormwind City]Garder *Tube en bronze* pour *Les yeux dans les étoiles*. [V][QC174-][CI4371,1][TAR5519-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Entrer à L'Agneau massacré. Descendre
+[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Entrer à L'Agneau assassiné. Descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
 [A Warlock][G 39.54,84.52 Stormwind City]Parler à *Crépi Roncebaie* \\ [V]Acheter *Grimoires* pour votre *Succube* que vous aurez dans un instant. Si vous avez de l'or en plus, en acheter aussi pour votre *Marcheur du Vide*[TAR5520-]
 [A Warlock][O][L 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Si c'est prêt, rendre [QT65602 Qu'est-ce que l'amour ?] \\ Puis accepter [QA65603 Le lien] si c'est proposé
 [A Warlock][G 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1738 Le cœur du bois] \\ Pour *Succube*, accepter [QA1739 Le lien]
 [A Warlock][OC][G 39.18,86.88,18 Stormwind City][G 37.63,85.95,18 Stormwind City][G 40.03,85.95,18 Stormwind City]Suivre les points de passage lime dans l'ordre
 [A Warlock][OC][G 39.14,84.33 Stormwind City]Aller à l'endroit indiqué
-[A Warlock][OC][L 39.14,84.33 Stormwind City]Se rendre au niveau inférieur de L'Agneau massacré \\ Utiliser *Noyau du cœur du bois* pour faire apparaître *Succube invoquée*[UI6913-]
+[A Warlock][OC][L 39.14,84.33 Stormwind City]Se rendre au niveau inférieur de L'Agneau assassiné \\ Utiliser *Noyau du cœur du bois* pour faire apparaître *Succube invoquée*[UI6913-]
 [A Warlock][G 39.14,84.33 Stormwind City]Tuer *Succube invoquée* \\ [QC1739,1 Le lien][UI6913-]
-[A Warlock][A IT190186][O][L 39.14,84.33 Stormwind City]Au fond de L'Agneau massacré, utiliser *Figurine en bois* pour invoquer et vaincre *Figurine en bois* \\ [QC65603,1 Le lien][UI190186-]
+[A Warlock][A IT190186][O][L 39.14,84.33 Stormwind City]Au fond de L'Agneau assassiné, utiliser *Figurine en bois* pour invoquer et vaincre *Figurine en bois* \\ [QC65603,1 Le lien][UI190186-]
 [A Warlock][OC]Vous pouvez maintenant utiliser *Succube* ou *Marcheur du Vide* comme familier \\ *Succube* inflige de gros dégâts, tandis que *Marcheur du Vide* apporte plus de survie
 [A Warlock][O][L 39.22,85.22 Stormwind City]Après avoir vaincu *Figurine en bois*, parler à *Gakin le Tisse-noir* \\ Rendre la reliure de *Incube* [QT65603 Le lien]
 [A Warlock][G 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre la reliure de *Succube* [QT1739 Le lien]
@@ -218,10 +218,10 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 53.01,86.64 Stormwind City]Parler à *Collin Mauren* \\ Accepter [QA1078 Des retrouvailles pour Mauren]
 [OC][G 53.01,86.64 Stormwind City]Parler à *Collin Mauren* \\ Rendre [QT1076 Des diables dans la marche de l'Ouest]
 [OC]Abandonner Des diables dans la marche de l'Ouest si vous n'avez pas encore terminé la quête \\ (si Guidelime réaffiche la ligne précédente qui accepte *Des diables dans la marche de l'Ouest* après que vous l'ayez abandonnée : cocher cette ligne)
-[OC][L 40.72,84.87 Stormwind City]Se rendre à L'Agneau massacré et descendre \\ (à partir du niveau 25)
+[OC][L 40.72,84.87 Stormwind City]Se rendre à L'Agneau assassiné et descendre \\ (à partir du niveau 25)
 [OC][L 40.14,85.3 Stormwind City]Parler à *Zardeth de la Griffe noire* \\ Accepter [QA335 Un noble brassage] \\ (à partir du niveau 25)
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
-[OC][G 40.72,84.87,15 Stormwind City]Sortir de L'Agneau massacré
+[OC][G 40.72,84.87,15 Stormwind City]Sortir de L'Agneau assassiné
 [G 42.53,72.35 Stormwind City]Parler à *Conservateur Folsom* \\ Rendre [QT70 La légende de Stalvan] \\ Accepter [QA72 La légende de Stalvan]
 [G 42.46,72.04 Stormwind City]Cliquer sur *Caisse scellée* au sol \\ Rendre [QT72 La légende de Stalvan] \\ Accepter [QA74 La légende de Stalvan]
 [A Druid][G 35.85,67.38 Stormwind City]Parler à *Sheldras Arbrelune* \\ [T]Apprendre vos sorts de classe[TAR5504-]

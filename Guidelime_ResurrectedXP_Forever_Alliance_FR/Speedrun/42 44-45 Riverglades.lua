@@ -4,7 +4,7 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 45-46 Tanaris]
 [OC][G 27.53,77.79 Stranglethorn Vale]Aller à l'endroit indiqué
-[OC][L 27.53,77.79 Stranglethorn Vale]Parler à *Gyll* \\ Prendre le vol vers Riverglades [F]Farholde Keep[TAR2859-]
+[OC][L 27.53,77.79 Stranglethorn Vale]Parler à *Gyll* \\ Prendre le vol vers Riverglades [F]Fort-Lointain[TAR2859-]
 [G 72.32,61.92 Riverglades]Cliquer sur *Painted Hide* sur le chevalet de tannage derrière le bateau. \\ Accepter [QA95260 Terreurs enfouies]
 [G 78.49,53.99 Riverglades]Cliquer sur *Avis de recherche*. \\ Accepter [QA95254 AVIS DE RECHERCHE : Traquepince] \\ Accepter [QA95120 AVIS DE RECHERCHE : Vieil Appât-Pourri]
 [G 78.85,54.22 Riverglades]Parler à *Gray Aube-Radieuse*. \\ Rendre [QT95961 Peur parentale]
@@ -120,19 +120,19 @@ Cliquer sur *Cages* pour libérer *Eclaireurs de Fort-Lointain*. \\ [QC94888,1 O
 [O][L 26.74,44.76 Riverglades]Tuer *Suzerain Kilgar*. Le fouiller pour *Tête de Kilgar*. \\ *Suzerain Kilgar* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. L'ignorer annule aussi *Des nouvelles pour Fort-Lointain*, *Souvenirs du Crépuscule* et *La menace du Crépuscule*. \\ [QC94890,1 Ramenez-moi sa tête]
 [O][L 30.71,49.06 Riverglades]Si vous avez vaincu Kilgar, retourner vers *Sergent Riftan*. \\ Rendre [QT94890 Ramenez-moi sa tête] \\ Accepter [QA94891 Des nouvelles pour Fort-Lointain] \\ Accepter [QA94983 Souvenirs du Crépuscule]
 [A Softcore][OC][L 36.74,50.97 Riverglades]Monter la montagne et sauter de la cascade pour mourir et réapparaître au cimetière le plus proche. Éviter d'atterrir dans l'eau.
-[A Softcore][OC][L 62.05,83.56 Riverglades]Parler à *Gardien des âmes* à Farholde Keep pour y ressusciter[TAR6491-]
+[A Softcore][OC][L 62.05,83.56 Riverglades]Parler à *Gardien des âmes* à Fort-Lointain pour y ressusciter[TAR6491-]
 [G 63.84,82.23 Riverglades]Parler à *Tessa Aube-Radieuse*. \\ Rendre [QT95975 Son monde]
 [O][L 61.73,83.21 Riverglades]Si vous avez vaincu Krek, parler à *Sœur Rowland* dans la chapelle. \\ Rendre [QT96085 Contamination en amont]
 [O][L 63.54,85.08 Riverglades]Si vous avez fouillé *Croc de Ghostmaw*, parler à *Wheatley* pour rendre [QT95991 AVIS DE RECHERCHE : Gueule-Fantôme] (ignorer si vous avez évité Ghostmaw).
 [OC][L 66.89,81.76 Riverglades]Monter sur les remparts du château et entrer dans le donjon par l'entrée supérieure.
 [G 66.76,81.12 Riverglades]Parler à *Ashe Ambrehall*. \\ Rendre [QT94907 Un petit service] \\ Accepter [QA94984 Tome du Crépuscule]
 [O][L 66.76,81.12 Riverglades]Si vous avez apporté *Des nouvelles pour Fort-Lointain*, parler à *Ashe Ambrehall*. \\ Rendre [QT94891 Des nouvelles pour Fort-Lointain]
-[O][L 66.67,81.02 Riverglades]If you defeated Komuk, talk to *Demar Brant*. \\ Rendre [QT94926 Marteau funeste]
+[O][L 66.67,81.02 Riverglades]Si vous avez vaincu Komuk, parler à *Demar Brant*. \\ Rendre [QT94926 Marteau funeste]
 [G 66.67,81.02 Riverglades]Parler à *Demar Brant*. \\ Rendre [QT95148 Rapport sur les Gnolls de la garde du Sud] \\ Rendre [QT95059 La caisse de Faiblétincelle] \\ Rendre [QT95066 Le cas de Rog'mar] \\ Rendre [QT94892 Les dernières volontés d'un maréchal] \\ Accepter [QA94893 Derniers mots] \\ Accepter [QA94982 L'œil de Mugg]
 [O][L 66.67,81.02 Riverglades]Après avoir rendu *Des nouvelles pour Fort-Lointain*, parler à *Demar Brant*. \\ Accepter [QA94894 La menace du Crépuscule]
-[OC][G 66.85,79.93,10 Riverglades]Sortir du donjon par l'autre sortie. \\ (uniquement si vous êtes au donjon de Farholde)
+[OC][G 66.85,79.93,10 Riverglades]Sortir du donjon par l'autre sortie. \\ (uniquement si vous êtes au donjon de Fort-Lointain)
 [O]Détruire *Rapport de Rog'mar*. [CI274981,0-]
-[O][L 66.15,79.6 Riverglades]If you defeated Blademaster Kaijo, talk to *Ember Bladewhisper*. \\ Rendre [QT95912 AVIS DE RECHERCHE : maître-lame Kaijo]
+[O][L 66.15,79.6 Riverglades]Si vous avez vaincu Maître-lame Kaijo, parler à *Amber Murmelame*. \\ Rendre [QT95912 AVIS DE RECHERCHE : maître-lame Kaijo]
 [A IT7964>7][G 66.15,79.6 Riverglades]Parler à *Amber Murmelame*. \\ Rendre [QT95184 Des lames des plus affûtées]
 [O]Si vous avez encore *Souvenirs du Crépuscule*, *Tome du Crépuscule* ou *L'œil de Mugg* et voulez faire le bastion de Krol'dok, ouvrir manuellement le guide anglais *RestedXP Forever Riverglades (A)* et sélectionner *44-45 Riverglades II (Standalone Dungeon)*. \\ Continuer avec l'instruction *Twilight's Hammer cultists* après la visite à Ember Bladewhisper, en n'utilisant que les étapes d'objectif et de rendu des quêtes que vous avez déjà. Ses autres prises et suites sont facultatives. \\ Ce donjon est facultatif ; cocher ce rappel pour continuer la route speedrun.
 [OC][G 60.66,81.49 Riverglades]Parler à *Gretchen Maibaie*. \\ Prendre le vol vers [F]Les Paluns[TAR257087-]

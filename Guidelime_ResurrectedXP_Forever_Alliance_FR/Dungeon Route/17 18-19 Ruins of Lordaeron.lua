@@ -56,7 +56,7 @@ Parler à *Capitaine Truman* \\ *Capitaine Truman* est de retour au début du do
 [A Warrior][OC][L 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 20)[TAR5479-][TAR5480-]
 [A Hunter][OC][L 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* à l'intérieur \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 20)[TAR5515-]
 [A Druid][OC][L 36.39,64.21 Stormwind City]Parler à *Theridran* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 20)[TAR5505-]
-[A Warlock][OC][L 40.72,84.87 Stormwind City]Se rendre à L'Agneau massacré et descendre
+[A Warlock][OC][L 40.72,84.87 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][OC][L 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 20)[TAR5495-]
 [A Mage][OC][L 48.84,87.96 Stormwind City]Se rendre à la tour des mages
 [A Mage][OC][L 48.21,87.22 Stormwind City]Parler à *Elsharin* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 20)[TAR5498-]

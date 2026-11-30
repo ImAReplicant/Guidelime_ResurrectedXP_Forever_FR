@@ -8,7 +8,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 
 | Element | Distincts | Traduits | Reste | Occurrences restantes |
 |---|---|---|---|---|
-| Clauses | 4440 | 4419 | 21 | 41 / 39769 (0.1%) |
+| Clauses | 4440 | 4440 | 0 | 0 / 39769 (0.0%) |
 | Noms | 4117 | 3719 | 398 | 1476 / 25581 (5.8%) |
 | Titres de quetes | 1507 | 1377 | 130 | 866 / 14622 (5.9%) |
 | Titres de quetes cites dans la prose | 226 | 226 | 0 | 0 / 745 (0.0%) |
@@ -17,29 +17,8 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 ## Titres de guides (0)
 
 
-## Clauses restees en anglais (21)
+## Clauses restees en anglais (0)
 
-- `If you defeated Blademaster Kaijo, talk to {N}.` (4)
-- `If you defeated Komuk, talk to {N}.` (4)
-- `(Only if you turned in An Old History Book)` (2)
-- `, then talk to {N} to turn in` (2)
-- `Buy a {N} from him (and a {N} if you are turning in {N})` (2)
-- `Farholde Keep` (2)
-- `Finish collecting {N} from {N}` (2)
-- `Finish gathering any remaining ingredients for {N} and {N}` (2)
-- `Finish killing {N} and {N} for their {N}` (2)
-- `Finish killing {N} and {N} in and around Fargodeep Mine for their {N} and {N}` (2)
-- `Go downstairs in The Slaughtered Lamb and talk to {N} and {N}` (2)
-- `If Guidelime brings back the earlier line that accepts {N} once you abandon it: tick that line off` (2)
-- `If you brought {N}, talk to {N} upstairs.` (2)
-- `Kill {N}, {N}, and {N}. Loot {N} if you still need them for {N}` (2)
-- `Only if you already turned in {N} and are on {N}: kill {N} and loot {N}. Cast {N} on Morgan to control him.` (2)
-- `Only if you already turned in {N} and are on {N}: talk to {N}` (2)
-- `(Shattered Necklace follow-up 1/3 — activates after using the {N} below)` (1)
-- `(Shattered Necklace follow-up 2/3 — activates after turning in {N})` (1)
-- `(Shattered Necklace follow-up 3/3 — activates after accepting {N})` (1)
-- `Go down the spiral stairs beneath the Thandol Span and click {N}. Ensure you are on full HP and avoid or crowd-control the two elite {N} (skip this step if you do not want to continue the Thandol Span chain)` (1)
-- `If you took {N}, return to {N} within 12 minutes. If the timer expired, abandon the failed quest and continue to Thelsamar.` (1)
 
 ## Noms restes en anglais (398)
 

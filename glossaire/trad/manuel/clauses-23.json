@@ -1,7 +1,5 @@
 {
 "clauses": {
-"If you saved the {N} from the Badlands you can use it to {N} him. This fear DOES NOT break on damage making it very useful for bringing him below the 50% threshold while CCd": "Si vous avez gardé {N} des Terres ingrates, vous pouvez l'utiliser pour le {N}. Cette peur NE se rompt PAS aux dégâts, ce qui est très utile pour le descendre sous 50% pendant qu'il est contrôlé",
-"Refuge Pointe for {N}. If you lack the flight path, tick the Veyric turn-in step below to defer the detour and take the tram to Stormwind, or ride through Loch Modan, Dun Algaz and the Wetlands, then north across the Thandol Span to Refuge Pointe.": "Refuge Pointe pour {N}. Si vous n'avez pas le point de vol, cocher l'étape de rendu de Veyric ci-dessous pour reporter le détour et prendre le tram vers Hurlevent, ou traverser Loch Modan, Dun Algaz et les Paluns puis le pont de Thandol vers le nord jusqu'à Refuge Pointe.",
 "Any mob in Un'Goro Crater may drop it": "N'importe quel monstre du cratère d'Un'Goro peut le lâcher",
 "Anyone in the party may loot the {N}": "N'importe qui dans le groupe peut fouiller {N}",
 "Approach {N} on the island.": "Approcher {N} sur l'île.",
@@ -109,6 +107,8 @@
 "Don't skip this step, you'll need this for a quest later": "Ne pas passer cette étape, vous en aurez besoin pour une quête plus tard",
 "Drop back into the Slag Pit.": "Redescendre dans la fosse aux scories.",
 "Drop down onto the ramp below": "Sauter sur la rampe en dessous",
-"ENSURE ALL PARTY MEMBERS HAVE AUTO ACCEPT OFF FOR THIS STEP!": "S'assurer QUE TOUS LES MEMBRES DU GROUPE ONT L'ACCEPTATION AUTOMATIQUE DÉSACTIVÉE POUR CETTE ÉTAPE !"
+"ENSURE ALL PARTY MEMBERS HAVE AUTO ACCEPT OFF FOR THIS STEP!": "S'assurer QUE TOUS LES MEMBRES DU GROUPE ONT L'ACCEPTATION AUTOMATIQUE DÉSACTIVÉE POUR CETTE ÉTAPE !",
+"If you saved the {N} from the Badlands you can use it to {N} him. This fear DOES NOT break on damage making it very useful for bringing him below the 50% threshold while CCd": "Si vous avez gardé {N} des Terres ingrates, vous pouvez l'utiliser pour le {N}. Cette peur NE se rompt PAS aux dégâts, ce qui est très utile pour le descendre sous 50% pendant qu'il est contrôlé",
+"Refuge Pointe for {N}. If you lack the flight path, tick the Veyric turn-in step below to defer the detour and take the tram to Stormwind, or ride through Loch Modan, Dun Algaz and the Wetlands, then north across the Thandol Span to Refuge Pointe.": "Refuge Pointe pour {N}. Si vous n'avez pas le point de vol, cocher l'étape de rendu de Veyric ci-dessous pour reporter le détour et prendre le tram vers Hurlevent, ou traverser Loch Modan, Dun Algaz et les Paluns puis le viaduc de Thandol vers le nord jusqu'à Refuge Pointe."
 }
 }

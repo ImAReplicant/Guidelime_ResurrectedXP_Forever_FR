@@ -116,7 +116,7 @@ Guidelime.registerGuide([==[
 [G 66.55,73.35 Stormwind City]Parler à *Elaine Trias* \\ Rendre [QT97222 Livraison au corps de garde]
 [A Druid][G 36.11,64.39 Stormwind City]Parler à *Theridran* \\ [T]Apprendre vos sorts de classe[TAR5505-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau massacré et descendre
+[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
 [A Mage][OC][G 48.84,87.96,10 Stormwind City]Se rendre à la tour des mages
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Elsharin* \\ [T]Apprendre vos sorts de classe[TAR5498-]

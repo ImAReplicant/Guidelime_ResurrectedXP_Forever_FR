@@ -138,7 +138,7 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* et *Une lettre qui n'a pas é
 [A Shaman][OC][G 78,52,5 Ironforge]Prendre le tram des profondeurs. Prendre le tram vers Hurlevent
 [G 57.74,47.87 Stormwind City]Parler à *Baros Alexston* \\ Rendre [QT373 La lettre non envoyée] \\ Accepter [QA389 Bazil Thredd]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau massacré et descendre
+[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Accepter [QA1716 La dévoreuse d'âmes]
 [A Mage][OC][G 48.84,87.96,10 Stormwind City]Se rendre à la tour des mages

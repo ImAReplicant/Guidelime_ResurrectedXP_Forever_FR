@@ -86,7 +86,7 @@ Guidelime.registerGuide([==[
 [G 43.13,85.72 Elwynn Forest]Parler à *Billy Maclure* \\ Rendre [QT84 Revenir voir Billy] \\ Accepter [QA87 Dent-d'or]
 [G 39.92,80.11 Elwynn Forest]Entrer dans l'un des grands espaces ouverts de la mine de Fargodeep \\ [QC62,1 La mine de Fargodeep]
 [G 41.73,78.02 Elwynn Forest]Tuer *Dent-d'or*. Le fouiller pour *Collier de Bernice* \\ Attention : il attaque généralement avec le *Mineur kobold* à côté de lui \\ [QC87,1 Dent-d'or]
-[G 39.14,82.87 Elwynn Forest]Finish killing *Kobold Tunnelers* and *Kobold Miners* in and around Fargodeep Mine for their *Kobold Candles* and *Gold Dust* \\ [QC60,1 Les bougies de kobolds] \\ [QC47,1 L'échange de poussière d'or]
+[G 39.14,82.87 Elwynn Forest]Finir de tuer *Tunneliers kobolds* et *Mineurs kobolds* dans la mine de Fargodeep et alentour pour leurs *bougies de kobolds* et *Poussière d'or* \\ [QC60,1 Les bougies de kobolds] \\ [QC47,1 L'échange de poussière d'or]
 [OC][L 41.61,79.88 Elwynn Forest]Tuer *Nimsy* dans la mine de Fargodeep. Le fouiller pour *Livre d'images : Les Joyeux Élémentaires* \\ Essayer de trouver un groupe pour cette étape. Les *Kobolds* réapparaissent très vite dans la grotte \\ Il invoque aussi un *Grondeur* en renfort. Attention si vous tentez le solo. Ignorer cette étape si vous ne pouvez pas le tuer \\ [QC91775,1 Restitution de livres]
 [A Warrior][OC]Garder un seul *Potion de soins mineure* désormais : vous en aurez besoin pour Rolf's Corpse plus tard
 [OC][L 39.14,82.87 Elwynn Forest][XP7+1140 Farmer jusqu'à 1140+/4500 xp] \\ (uniquement si Restitution de livres est terminée)
@@ -304,7 +304,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 58.72,68.72 Stormwind City]Parler à *Lina Stover* \\ [V]Acheter 6 piles de *Flèches aiguisées* et détruire les *Flèches grossières* restants[TAR1297-]
 [A Hunter][A IT2507][OC]Équiper *Arc recourbé stratifié*[UI2507-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau massacré et descendre
+[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1685 Convocation de Gakin] \\ Accepter [QA1688 Surena Caledon]
 [A Warlock][A Hardcore][OC][G 42.11,65.93 Elwynn Forest]Sortir de Hurlevent
 [A Warlock][OC][G 42.11,65.93 Elwynn Forest]Se rendre à Comté-de-l'Or
@@ -325,11 +325,11 @@ Guidelime.registerGuide([==[
 [A Warlock][G 25.65,60 Redridge Mountains]Parler à *Adjoint Feldon* \\ Rendre [QT244 Des gnolls encombrants]
 [A Warlock][L 25.5,59.42 Redridge Mountains][TAR931-]Parler à *Ariena Plumorage* \\ Prendre le point de vol des Carmines \\ Prendre le vol vers [F Stormwind]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau massacré et descendre
+[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][OC][L 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 12)[TAR5495-]
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1688 Surena Caledon] \\ Accepter [QA1689 Le lien]
 [A Warlock][OC][G 39.18,86.88,18 Stormwind City][G 37.63,85.95,18 Stormwind City][G 40.03,85.95,18 Stormwind City]Suivre les points de passage lime dans l'ordre
-[A Warlock][G 39.14,84.33 Stormwind City]Au fond de L'Agneau massacré, utiliser *Echarpe de pierre de sang* pour invoquer et tuer *Marcheur du Vide invoqué* \\ [QC1689,1 Le lien][UI6928-]
+[A Warlock][G 39.14,84.33 Stormwind City]Au fond de L'Agneau assassiné, utiliser *Echarpe de pierre de sang* pour invoquer et tuer *Marcheur du Vide invoqué* \\ [QC1689,1 Le lien][UI6928-]
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1689 Le lien]
 [A Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ N'apprendre que *Double maniement* et *Sprint* \\ [T]Apprendre *Double maniement* \\ Apprendre *Sprint*[TAR918-]
 [A Rogue][A IT2494][OC]Équiper *Stylet* en main gauche \\ (si c'est une amélioration)[UI2494-]

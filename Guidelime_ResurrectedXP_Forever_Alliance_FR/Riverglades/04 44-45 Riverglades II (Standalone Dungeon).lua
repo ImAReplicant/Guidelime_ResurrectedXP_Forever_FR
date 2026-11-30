@@ -117,18 +117,18 @@ Cliquer sur *Cages* pour libérer *Eclaireurs de Fort-Lointain*. \\ [QC94888,1 O
 [O][L 26.74,44.76 Riverglades]Tuer *Suzerain Kilgar*. Le fouiller pour *Tête de Kilgar*. \\ *Suzerain Kilgar* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. L'ignorer annule aussi *Des nouvelles pour Fort-Lointain*, *Souvenirs du Crépuscule* et *La menace du Crépuscule*. \\ [QC94890,1 Ramenez-moi sa tête]
 [O][L 30.71,49.06 Riverglades]Si vous avez vaincu Kilgar, retourner vers *Sergent Riftan*. \\ Rendre [QT94890 Ramenez-moi sa tête] \\ Accepter [QA94891 Des nouvelles pour Fort-Lointain] \\ Accepter [QA94983 Souvenirs du Crépuscule]
 [A Softcore][OC][L 36.74,50.97 Riverglades]Monter la montagne et sauter de la cascade pour mourir et réapparaître au cimetière le plus proche. Éviter d'atterrir dans l'eau.
-[A Softcore][OC][L 62.05,83.56 Riverglades]Parler à *Gardien des âmes* à Farholde Keep pour y ressusciter[TAR6491-]
+[A Softcore][OC][L 62.05,83.56 Riverglades]Parler à *Gardien des âmes* à Fort-Lointain pour y ressusciter[TAR6491-]
 [G 63.84,82.23 Riverglades]Parler à *Tessa Aube-Radieuse*. \\ Rendre [QT95975 Son monde]
 [O][L 61.73,83.21 Riverglades]Si vous avez vaincu Krek, parler à *Sœur Rowland* dans la chapelle. \\ Rendre [QT96085 Contamination en amont]
 [O][L 63.54,85.08 Riverglades]Si vous avez fouillé *Croc de Ghostmaw*, parler à *Wheatley* pour rendre [QT95991 AVIS DE RECHERCHE : Gueule-Fantôme] (ignorer si vous avez évité Ghostmaw).
 [OC][L 66.89,81.76 Riverglades]Monter sur les remparts du château et entrer dans le donjon par l'entrée latérale supérieure.
 [G 66.76,81.12 Riverglades]Parler à *Ashe Ambrehall*. \\ Rendre [QT94907 Un petit service] \\ Accepter [QA94984 Tome du Crépuscule]
 [O][L 66.76,81.12 Riverglades]Si vous avez apporté *Des nouvelles pour Fort-Lointain*, parler à *Ashe Ambrehall*. \\ Rendre [QT94891 Des nouvelles pour Fort-Lointain]
-[O][L 66.67,81.02 Riverglades]If you defeated Komuk, talk to *Demar Brant*. \\ Rendre [QT94926 Marteau funeste]
+[O][L 66.67,81.02 Riverglades]Si vous avez vaincu Komuk, parler à *Demar Brant*. \\ Rendre [QT94926 Marteau funeste]
 [G 66.67,81.02 Riverglades]Parler à *Demar Brant*. \\ Rendre [QT95148 Rapport sur les Gnolls de la garde du Sud] \\ Rendre [QT95059 La caisse de Faiblétincelle] \\ Rendre [QT95066 Le cas de Rog'mar] \\ Rendre [QT94892 Les dernières volontés d'un maréchal] \\ Accepter [QA94893 Derniers mots] \\ Accepter [QA94982 L'œil de Mugg]
 [O][L 66.67,81.02 Riverglades]Après avoir rendu *Des nouvelles pour Fort-Lointain*, parler à *Demar Brant*. \\ Accepter [QA94894 La menace du Crépuscule]
-[OC][G 66.85,79.93,10 Riverglades]Sortir du donjon par l'autre sortie. \\ (uniquement si vous êtes au donjon de Farholde)
-[O][L 66.15,79.6 Riverglades]If you defeated Blademaster Kaijo, talk to *Ember Bladewhisper*. \\ Rendre [QT95912 AVIS DE RECHERCHE : maître-lame Kaijo]
+[OC][G 66.85,79.93,10 Riverglades]Sortir du donjon par l'autre sortie. \\ (uniquement si vous êtes au donjon de Fort-Lointain)
+[O][L 66.15,79.6 Riverglades]Si vous avez vaincu Maître-lame Kaijo, parler à *Amber Murmelame*. \\ Rendre [QT95912 AVIS DE RECHERCHE : maître-lame Kaijo]
 [A IT7964>7][G 66.15,79.6 Riverglades]Parler à *Amber Murmelame*. \\ Rendre [QT95184 Des lames des plus affûtées]
 [O]Tuer *Twilight's Hammer cultists* dans la forteresse de Krol'dok. Les fouiller pour *Bracelet du Crépuscule*. \\ [QC94983,1 Souvenirs du Crépuscule]
 [O]Tuer *Zalfan Lunombre*. Regarder à droite en montant la rampe vers *Nar'gurk* : il patrouille juste à côté. \\ [QC96771,1 La vengeance des Bien-nés]
@@ -139,7 +139,7 @@ Cliquer sur *Cages* pour libérer *Eclaireurs de Fort-Lointain*. \\ [QC94888,1 O
 [A IT267138][O]Cliquer sur *Moulage krol'dok* dans la fenêtre des objets actifs pour accepter la quête. \\ Accepter [QA94980 Moulage krol'dok][UI267138-]
 Tuer *Nar'gurk*. Le fouiller pour *Tome du Crépuscule*. \\ [QC94984,1 Tome du Crépuscule]
 Tuer *Suzerain Mugg*. Le fouiller pour *L'œil de Mugg*. \\ [QC94982,1 L'œil de Mugg]
-[O]Une fois vos objectifs de donjon terminés, quitter la forteresse de Krol'dok. Riftan est dehors au front ouest, Ashe et Demar sont au donjon de Farholde.
+[O]Une fois vos objectifs de donjon terminés, quitter la forteresse de Krol'dok. Riftan est dehors au front ouest, Ashe et Demar sont au donjon de Fort-Lointain.
 [O][L 30.71,49.06 Riverglades]Parler à *Sergent Riftan*. \\ Rendre [QT94983 Souvenirs du Crépuscule] \\ Si vous voulez continuer cette chaîne facultative, demander *L'essence rémanente* à Riftan après la récompense.
 [O]Si vous avez pris *Moulage krol'dok*, l'apporter à *Alphonse Dumas* en sortant du donjon.
 [O][L 64.46,82.03 Riverglades]Parler à *Alphonse Dumas*. \\ Rendre [QT94980 Moulage krol'dok] \\ Accepter [QA94981 Ingrédients clés]
@@ -148,7 +148,7 @@ Tuer *Suzerain Mugg*. Le fouiller pour *L'œil de Mugg*. \\ [QC94982,1 L'œil de
 [OC][G 64.57,83.5,8 Riverglades][G 66.58,83.06,30 Riverglades]Suivre les points de passage lime dans l'ordre
 [OC][G 66.89,81.76,10 Riverglades]Monter sur les remparts du château et entrer dans le donjon par l'entrée latérale supérieure.
 [G 66.75,81.11 Riverglades]Parler à *Ashe Ambrehall*. \\ Rendre [QT94984 Tome du Crépuscule]
-[O][L 66.75,81.11 Riverglades]Entrer au donjon de Farholde en montant sur les remparts et en utilisant l'entrée latérale supérieure. \\ Parler à *Ashe Ambrehall*. \\ Rendre [QT94997 L'essence rémanente] \\ Si vous voulez continuer cette chaîne facultative, demander *Curiosités intrigantes* à Ashe après la récompense.
+[O][L 66.75,81.11 Riverglades]Entrer au donjon de Fort-Lointain en montant sur les remparts et en utilisant l'entrée latérale supérieure. \\ Parler à *Ashe Ambrehall*. \\ Rendre [QT94997 L'essence rémanente] \\ Si vous voulez continuer cette chaîne facultative, demander *Curiosités intrigantes* à Ashe après la récompense.
 [G 66.66,81.01 Riverglades]Parler à *Demar Brant*. \\ Rendre [QT94982 L'œil de Mugg]
 [OC][G 66.9,82,5 Riverglades]Sortir par la même sortie
 [O][L 66.27,83.27 Riverglades]Parler à *Mélanie Sable* à l'intérieur de la maison. \\ Rendre [QT94998 Curiosités intrigantes]

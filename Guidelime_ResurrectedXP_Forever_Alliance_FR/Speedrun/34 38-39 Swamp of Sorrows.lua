@@ -9,7 +9,7 @@ Guidelime.registerGuide([==[
 [A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard \\ *Les nageoires incrustées* \\ *Perles bleues* \\ *Sac de bracelets d'élémentaires d'eau*[TAR2456-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 60.39,75.27 Stormwind City]Parler à *Aubergiste Allison* \\ Lier votre pierre de foyer à [S Stormwind City] \\ (uniquement si vous n'êtes pas sur De la Poussière de rêve dans les marécages)[TAR6740-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Entrer à L'Agneau massacré et descendre
+[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Entrer à L'Agneau assassiné et descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
 [A Warlock][G 39.54,84.52 Stormwind City]Parler à *Crépi Roncebaie* \\ [V]Acheter *Grimoires* pour vos familiers[TAR5520-]
 [G 51.79,93.6 Stormwind City]Parler à *Angus Stern* \\ Accepter [QA1260 Morgan Stern]
@@ -65,8 +65,8 @@ Guidelime.registerGuide([==[
 [OC][G 71.6,4.5,20 Swamp of Sorrows]Passer par ce point de passage
 [OC][G 42.85,95.24 Riverglades]Se rendre sur la plage au nord-est et longer la côte vers le nord jusqu'à Riverglades
 [G 60.66,81.49 Riverglades]Parler à *Gretchen Maibaie*. \\ Prendre le [P Farholde Keep] Point de vol \\ Si vous connaissez déjà ce point de vol, cocher cette étape.[TAR257087-]
-[OC]Retourner à l'auberge [H Booty Bay] \\ (uniquement si De la Poussière de rêve dans les marécages est terminée ET que votre pierre de foyer est liée à la baie du Butin et prête ; sinon rester à Riverglades et garder Krazek pour une visite ultérieure de la baie du Butin, ou prendre le vol vers la baie du Butin si vous le souhaitez et revenir à Farholde Keep par Gyll)
+[OC]Retourner à l'auberge [H Booty Bay] \\ (uniquement si De la Poussière de rêve dans les marécages est terminée ET que votre pierre de foyer est liée à la baie du Butin et prête ; sinon rester à Riverglades et garder Krazek pour une visite ultérieure de la baie du Butin, ou prendre le vol vers la baie du Butin si vous le souhaitez et revenir à Fort-Lointain par Gyll)
 [OC][L 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* à l'étage \\ Rendre [QT1116 De la Poussière de rêve dans les marécages]
 [OC][L 26.94,77.21 Stranglethorn Vale]Attendre la fin du roleplay \\ Parler à *Krazek* \\ Accepter [QA1117 Des rumeurs pour Kravel]
-[OC][L 27.53,77.79 Stranglethorn Vale]Parler à *Gyll* \\ Prendre le vol vers Riverglades [F]Farholde Keep \\ (ignorer si vous êtes déjà à Riverglades)[TAR2859-]
+[OC][L 27.53,77.79 Stranglethorn Vale]Parler à *Gyll* \\ Prendre le vol vers Riverglades [F]Fort-Lointain \\ (ignorer si vous êtes déjà à Riverglades)[TAR2859-]
 ]==], "RestedXP Forever Speedrun (A) FR")

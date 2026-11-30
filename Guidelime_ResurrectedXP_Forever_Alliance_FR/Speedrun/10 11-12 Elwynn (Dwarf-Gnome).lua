@@ -21,7 +21,7 @@ Guidelime.registerGuide([==[
 [A Warrior][G 69.3,79 Elwynn Forest]Tuer *Princesse*. La fouiller pour son *Collier* \\ *Princesse* vous aggro avec ses deux *Entourage porcin* \\ *Princesse* lance aussi *Charge précipitée* qui inflige de lourds dégâts \\ Accumuler 100 de rage avant d'attaquer *Princesse* \\ Se préparer à utiliser *Potion de soins inférieure* \\ [QC88,1 Princesse doit mourir !]
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][G 69.3,79 Elwynn Forest]Tuer *Princesse*. La fouiller pour son *Collier* \\ *Princesse* vous aggro avec ses deux *Entourage porcin* \\ *Princesse* lance aussi *Charge précipitée* qui inflige de lourds dégâts \\ Se préparer à utiliser *Potion de soins inférieure* \\ Vidéo de référence : https://www.youtube.com/watch?v=GRrXOV-UvD4 \\ [QC88,1 Princesse doit mourir !]
 [A Rogue][G 69.3,79 Elwynn Forest]Tuer *Princesse*. La fouiller pour son *Collier* \\ *Princesse* vous aggro avec ses deux *Entourage porcin* \\ *Princesse* lance aussi *Charge précipitée* qui inflige de lourds dégâts \\ S'assurer que *Évasion* est prêt. Si vous avez du mal, utiliser la barrière avec les armes de jet pour exploiter le pathing et gagner du temps \\ Se préparer à utiliser *Potion de soins inférieure* \\ Vidéo de référence : https://www.youtube.com/watch?v=GRrXOV-UvD4 \\ [QC88,1 Princesse doit mourir !]
-[A Warlock][O][L 71.1,80.66 Elwynn Forest]Only if you already turned in *The Collector* and are on *Manhunt*: kill *Morgan the Collector* and loot *The Collector's Ring*. Cast *Fear* on Morgan to control him. \\ [QC147,1 Chasse à l'homme]
+[A Warlock][O][L 71.1,80.66 Elwynn Forest]Uniquement si vous avez déjà rendu *Le collecteur* et que vous êtes sur *Chasse à l'homme* : tuer *Morgan le collecteur* et fouiller *Anneau du collecteur*. Lancer *Peur* sur Morgan pour le contrôler. \\ [QC147,1 Chasse à l'homme]
 [A Warlock][G 71.1,80.66 Elwynn Forest]Tuer *Surena Caledon*. La fouiller pour son *Choker* \\ Se concentrer sur les *Surena Caledon* et les tuer très vite \\ Lancer *Peur* sur *Morgan le collecteur* en continu \\ [QC1688,1 Surena Caledon]
 [OC][G 73.97,72.18,30 Elwynn Forest]Aller vers l'est jusqu'à *Garde Thomas*
 [G 73.97,72.18 Elwynn Forest]Parler à *Garde Thomas* \\ Rendre [QT35 Inquiétudes supplémentaires] \\ Accepter [QA37 Trouver les gardes disparus] \\ Accepter [QA52 Protéger la frontière]
@@ -56,11 +56,11 @@ Guidelime.registerGuide([==[
 [G 63.16,74.41 Stormwind City]Parler à *Morgan Pilon* \\ Rendre [QT61 Une cargaison pour Hurlevent] (choisir la récompense 1) \\ On choisit *Roquettes explosives* en récompense. Il fait de bons dégâts et permet le « split pulling », très utile \\ Vidéo de référence sur le « split pulling ». Courte et indispensable : https://www.youtube.com/watch?v=H-IwZ6P-ldY
 [G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre plus vite vos quêtes à la marche de l'Ouest : \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ *Viande filandreuse de vautour* \\ *Oeil de murloc* \\ *Groin de broche-tripes* \\ *Okra* \\ *Foie de broche-tripes* \\ Récupérer [CI729,3] \\ Récupérer [CI730,3] \\ Récupérer [CI731,3] \\ Récupérer [CI732,3] \\ Récupérer [CI723,8][TAR15659-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau massacré et descendre
+[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1688 Surena Caledon] \\ Accepter [QA1689 Le lien]
 [A Warlock][OC][G 39.18,86.88,18 Stormwind City][G 37.63,85.95,18 Stormwind City][G 40.03,85.95,18 Stormwind City]Suivre les points de passage lime dans l'ordre
-[A Warlock][G 39.14,84.33 Stormwind City]Au fond de L'Agneau massacré, utiliser *Echarpe de pierre de sang* pour invoquer et tuer *Marcheur du Vide invoqué* \\ [QC1689,1 Le lien][UI6928-]
+[A Warlock][G 39.14,84.33 Stormwind City]Au fond de L'Agneau assassiné, utiliser *Echarpe de pierre de sang* pour invoquer et tuer *Marcheur du Vide invoqué* \\ [QC1689,1 Le lien][UI6928-]
 [A Warlock][A Softcore][OC]Commencer à lancer *Connexion vitale* en remontant vers *Gakin le Tisse-noir*, un deathskip arrive
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1689 Le lien]
 [A Warlock][A Softcore][OC]Raccourci facultatif de Comté-de-l'Or : mourir et réapparaître auprès du Gardien des esprits en utilisant *Connexion vitale* et en vous tenant sur le feu de camp à côté[TAR6491-]
@@ -68,7 +68,7 @@ Guidelime.registerGuide([==[
 [G 42.11,65.93 Elwynn Forest]Parler à *Maréchal Dughan* \\ Rendre [QT39 Remettre le rapport de Thomas]
 [A Warlock][O]Parler à *Maréchal Dughan* \\ Rendre [QT176 On recherche : « Lardeur »]
 [A Warlock][O]Parler à *Maréchal Dughan* \\ Rendre [QT123 Le collecteur]
-[A Warlock][O]Only if you already turned in *The Collector* and are on *Manhunt*: talk to *Marshal Dughan* \\ Rendre [QT147 Chasse à l'homme]
+[A Warlock][O]Uniquement si vous avez déjà rendu *Le collecteur* et que vous êtes sur *Chasse à l'homme* : parler à *Maréchal Dughan* \\ Rendre [QT147 Chasse à l'homme]
 [A Warrior][OC][L 41.09,65.77 Elwynn Forest]Parler à *Lyria Du Lac* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 12)[TAR913-]
 [A Paladin][OC][L 41.1,66.04 Elwynn Forest]Parler à *Frère Wilhelm* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 12)[TAR927-]
 [A Rogue,Priest,Mage][OC][L 43.88,66.55 Elwynn Forest]Monter à l'étage de l'auberge \\ (à partir du niveau 12)

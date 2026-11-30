@@ -7,7 +7,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Druid][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard \\ *Les nageoires incrustées* \\ *Perles bleues* \\ *Sac de bracelets d'élémentaires d'eau* \\ *Breuvage de respiration aquatique*[TAR2456-]
 [A Shaman,Warlock][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Entrer à L'Agneau massacré et descendre
+[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Entrer à L'Agneau assassiné et descendre
 [A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard \\ *Les nageoires incrustées* \\ *Perles bleues* \\ *Sac de bracelets d'élémentaires d'eau*[TAR2456-]
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
 [A Warlock][G 39.54,84.52 Stormwind City]Parler à *Crépi Roncebaie* \\ [V]Acheter *Grimoires* pour vos familiers[TAR5520-]

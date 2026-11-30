@@ -78,7 +78,7 @@ Guidelime.registerGuide([==[
 [A Priest,Warlock][A IT11288][O]Au niveau 13 ou plus, équiper *Grande baguette magique* si c'est l'amélioration choisie. Cocher ce rappel si vous l'avez déjà équipée ou choisi une autre baguette.[UI11288-]
 [A Priest,Warlock][A IT5208][OC]Au niveau 15 ou plus, équiper *Baguette de fonte* si c'est une amélioration.[UI5208-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau massacré et descendre
+[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
 [A Warlock][G 39.54,84.52 Stormwind City]Parler à *Crépi Roncebaie* \\ [V]Acheter *Grimoire de Consumer l'ombre (rang 1)* et *Grimoire of Sacrifice (Rank 1)* si vous en avez les moyens. Sinon, vous pourrez les acheter plus tard[TAR5520-]
 [A Mage][OC][G 48.84,87.96,10 Stormwind City]Se rendre à la tour des mages

@@ -88,8 +88,8 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Druid][OC][G 30.45,46 Dun Morogh]Parler à *Keeg Gibn* \\ [V]Vendre les objets inutiles[TAR1697-]
 [A Priest,Mage,Warlock][OC][L 30.45,46 Dun Morogh]Parler à *Keeg Gibn* \\ Acheter jusqu'à 20 *Lait glacé* chez lui \\ Récupérer [CI1179,20][TAR1697-]
 [G 30.19,45.73 Dun Morogh][G 30.19,45.53 Dun Morogh]Parler à *Rejold Brasselorge* et *Marleth Brasselorge* \\ Rendre [QT318 L'Evershine] \\ Accepter [QA319 Une faveur pour un tonneau d'Evershine] \\ Accepter [QA315 La bière parfaite] \\ Accepter [QA310 Bières rivales]
-[G 31.21,39.19 Dun Morogh]Kill *Elder Crag Boars*, *Ice Claw Bears*, and *Snow Leopards*. Loot *Crag Boar Ribs* if you still need them for *Beer Basted Boar Ribs* \\ [QC319,2 Une faveur pour un tonneau d'Evershine] \\ [QC319,1 Une faveur pour un tonneau d'Evershine] \\ [QC319,3 Une faveur pour un tonneau d'Evershine]
-[G 31.21,39.19 Dun Morogh]Finish collecting *Crag Boar Ribs* from *Elder Crag Boars* \\ [QC384,1 Côtes de sanglier à la bière]
+[G 31.21,39.19 Dun Morogh]Tuer *Anciens sangliers des rochers*, *Ours Griffeglaces* et *Léopards des neiges*. Fouiller *Côtes de sanglier des rochers* s'il vous en faut encore pour *Côtes de sanglier à la bière* \\ [QC319,2 Une faveur pour un tonneau d'Evershine] \\ [QC319,1 Une faveur pour un tonneau d'Evershine] \\ [QC319,3 Une faveur pour un tonneau d'Evershine]
+[G 31.21,39.19 Dun Morogh]Finir de récolter *Côtes de sanglier des rochers* chez *Anciens sangliers des rochers* \\ [QC384,1 Côtes de sanglier à la bière]
 [G 30.19,45.73 Dun Morogh]Parler à *Rejold Brasselorge* \\ Rendre [QT319 Une faveur pour un tonneau d'Evershine] \\ Accepter [QA320 Retour vers Bellowfiz]
 [O]Tuer *Chasseurs de têtes Crins-de-givre* dans la grotte \\ [QC287,1 Le repaire des Frostmane]
 [OC][L 24.68,50.84 Dun Morogh]Monter sur le côté de l'entrée de la grotte. Sauter dans le fort Frostmane
@@ -98,7 +98,7 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][G 47.38,52.52 Dun Morogh]Retourner à Kharanos
 [A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes*[TAR6491-]
 [G 46.77,53.81 Dun Morogh]Parler à *Senir Blanchebarbe* \\ Rendre [QT98323 Sécuriser la montagne] \\ Rendre [QT287 Le repaire des Frostmane]
-[G 47.38,52.52 Dun Morogh]Parler à *Belm l'aubergiste* à l'intérieur \\ Buy a *Rhapsody Malt* from him (and a *Thunder Ale* if you are turning in *Bitter Rivals*) \\ [QC384,2 Côtes de sanglier à la bière]
+[G 47.38,52.52 Dun Morogh]Parler à *Belm l'aubergiste* à l'intérieur \\ Acheter *Bière au malt Rhapsody* chez lui (et *Tonneblonde* si vous rendez *Bières rivales*) \\ [QC384,2 Côtes de sanglier à la bière]
 [OC][L 47.38,52.52 Dun Morogh]Parler à *Belm l'aubergiste* à l'intérieur \\ Acheter *Tonneblonde* chez lui \\ Récupérer [CI2686,1]
 [OC][L 47.64,52.65 Dun Morogh]Parler à *Jarven Tonnebière* en bas \\ Rendre *Distraire Jarven*[TAR1373-]
 [G 47.72,52.7 Dun Morogh]Cliquer sur *Tonneau de Tonneblonde non gardé* \\ Rendre [QT310 Bières rivales] \\ Accepter [QA311 Retour chez Marleth]
@@ -291,7 +291,7 @@ Guidelime.registerGuide([==[
 [A Warrior][G 76.77,52.54 Stormwind City]Parler à *Bartleby* \\ Rendre [QT1640 Battre Bartleby] \\ Accepter [QA1665 Tasse de Bartleby]
 [A Warrior][G 77.13,53.25 Stormwind City]Parler à *Harry Burlguard* \\ Rendre [QT1665 Tasse de Bartleby]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
-[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau massacré et descendre
+[A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Accepter [QA1688 Surena Caledon]
 [A Warrior,Paladin][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à deux mains[TAR11867-]
