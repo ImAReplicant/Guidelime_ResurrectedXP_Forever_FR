@@ -43,7 +43,7 @@ Guidelime.registerGuide([==[
 [G 52.08,69.41 Zephras Isle]Escorter *Fillion Flammebrise* en lieu sûr. \\ Éviter les oiseaux et cliquer sur Fillion hors combat, sinon vous serez téléporté dehors. \\ Si un oiseau vous attaque, annuler l'aura de transport pour éviter d'être téléporté dehors. \\ [QC92849,2 L'érudit disparu]
 [G 52.06,69.4 Zephras Isle]Parler à *Fillion Flammebrise*. \\ Rendre [QT92849 L'érudit disparu] \\ Accepter [QA92850 L'érudit disparu]
 [OC][L 52.02,65.51 Zephras Isle]Entrer dans la grotte
-[OC][L 52.48,66.04 Zephras Isle]Utiliser *Read Ley Line* pour +100% de régénération passive de mana et de vie. \\ (uniquement si vous êtes dans l'antre des Hurleurs) \\ (uniquement si Read Ley Line est disponible)
+[OC][L 52.48,66.04 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si vous êtes dans l'antre des Hurleurs) \\ (uniquement si Read Ley Line est disponible)
 [G 52.02,65.51 Zephras Isle]Tuer *Matriarche criailleuse*. Le fouiller pour *Tête de matriarche criailleuse*. \\ [QC92850,1 L'érudit disparu]
 [OC]Tuer *Clampants chantevents*. Les fouiller pour *Viande de clampant chantevent*. \\ [QC93317,1 La saison des crabes]
 [OC][L 51.31,68.99 Zephras Isle]Sortir de la grotte \\ (uniquement si vous êtes dans l'antre des Hurleurs)
@@ -63,11 +63,11 @@ Guidelime.registerGuide([==[
 [A Druid]Utiliser *Tapette à papillons virevolteurs* plusieurs fois sur *Papillons virevolteurs* \\ Cliquer sur *Poussière de papillon virevolteur*. \\ lancer *Racines enchevêtrantes* et utiliser la tapette sur le même papillon virevolteur pour plus de poussière. \\ [QC92683,1 Poussière de voltemouche][UI253666-]
 Tuer *Fouette-vents hargneux*. Les fouiller pour *Filets de trotteur des trombes des plaines*. \\ Attention : *Fouette-vents hargneux* utilisent *Nuage de poussière* pour réduire vos chances de toucher. \\ [QC92684,1 Trotteurs gloutons]
 [G 46.71,81.94,40 Zephras Isle]Parler à *Aamelia Champ-des-Vents*. \\ Si une Tornade est proche, l'utiliser pour voyager plus vite. \\ Elle peut se déplacer entre plusieurs endroits pendant une séquence de roleplay. \\ La chercher de loin ou suivre son dialogue ; la flèche n'indique qu'un emplacement approximatif. \\ Rendre [QT92682 Rendez-vous utile] \\ Rendre [QT92684 Trotteurs gloutons] (choisir la récompense 3) \\ Rendre [QT92698 Quelle est ma tâche ?] \\ Rendre [QT92683 Poussière de voltemouche] \\ Accepter [QA92685 Les collines ont des yeux]
-[OC][L 45.73,80.86 Zephras Isle]Utiliser *Read Ley Line* pour +100% de régénération passive de mana et de vie. \\ (uniquement si vous êtes au verger Windfield) \\ (uniquement si Read Ley Line est disponible)
-[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Bandit Highwaymen*. Les fouiller pour *Tapette à voltemouches*. \\ Attention aux ennemis camouflés dans le verger. \\ [QC92685,1 Les collines ont des yeux]
-[A Rogue][OC]Équiper *Tapette à papillons virevolteurs* si vous n'avez pas *Gourdin zéphrali*. \\ Tuer *Bandit Highwaymen*. Les fouiller pour *Tapette à voltemouches*. \\ Attention aux ennemis camouflés dans le verger. \\ [QC92685,1 Les collines ont des yeux][UI263329-]
+[OC][L 45.73,80.86 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si vous êtes au verger Windfield) \\ (uniquement si Read Ley Line est disponible)
+[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Bandits de grand chemin*. Les fouiller pour *Tapette à voltemouches*. \\ Attention aux ennemis camouflés dans le verger. \\ [QC92685,1 Les collines ont des yeux]
+[A Rogue][OC]Équiper *Tapette à papillons virevolteurs* si vous n'avez pas *Gourdin zéphrali*. \\ Tuer *Bandits de grand chemin*. Les fouiller pour *Tapette à voltemouches*. \\ Attention aux ennemis camouflés dans le verger. \\ [QC92685,1 Les collines ont des yeux][UI263329-]
 [OC][G 44.81,74.4,30 Zephras Isle]Monter la montagne \\ Si vous voyez une Tornade, l'utiliser pour voyager plus vite.
-[G 45.62,72.36,35 Zephras Isle]Tuer *Bandit Highwaymen*. Les fouiller pour *Tapette à voltemouches*. \\ [QC92685,1 Les collines ont des yeux]
+[G 45.62,72.36,35 Zephras Isle]Tuer *Bandits de grand chemin*. Les fouiller pour *Tapette à voltemouches*. \\ [QC92685,1 Les collines ont des yeux]
 [G 45.62,72.36,35 Zephras Isle][XP10 Farmer jusqu'au niveau 10]
 [OC]Parler à *Aamelia Champ-des-Vents*. \\ Elle peut se déplacer entre plusieurs endroits pendant une séquence de roleplay. \\ La chercher de loin ou suivre son dialogue ; la flèche n'indique qu'un emplacement approximatif. \\ Rendre [QT92685 Les collines ont des yeux] \\ Accepter [QA92693 Tenir bon sans mollir]
 [OC][L 47.51,78.49 Zephras Isle]Sauter de la montagne et utiliser *Marche sur l'air* en plein vol pour aller vers le point de passage. \\ (si vous avez encore Les collines ont des yeux) \\ (uniquement si Marche sur l'air est disponible)
@@ -127,9 +127,9 @@ Tuer *Fouette-vents hargneux*. Les fouiller pour *Filets de trotteur des trombes
 [A Hunter][OC]Renvoyer *Clampant chantevent* par clic droit sur son cadre et « renvoyer », sinon vous ne pourrez pas apprivoiser un *Fouette-vent hargneux* \\ Attention : il vous attaquera quand vous le renverrez.
 [A Hunter][G 60.91,69.41,35 Zephras Isle]Utiliser *Bâtonnet de domptage* sur *Fouette-vent hargneux* à portée maximale. \\ [QC94979,1 Dompter la bête][UI267298-]
 [A Hunter][G 59.57,72.64 Zephras Isle]Parler à *Quel'ana Vent-Vif*. \\ Rendre [QT94979 Dompter la bête] \\ Accepter [QA94013 Dompter la bête]
-[A Hunter][OC]Renvoyer votre *Fouette-vent hargneux* en faisant un clic droit sur son cadre d'unité puis sur renvoyer, sinon vous ne pourrez pas apprivoiser *Vuldren Alpha* \\ Attention : il vous attaquera quand vous le renverrez.
+[A Hunter][OC]Renvoyer votre *Fouette-vent hargneux* en faisant un clic droit sur son cadre d'unité puis sur renvoyer, sinon vous ne pourrez pas apprivoiser *Alpha vuldrène* \\ Attention : il vous attaquera quand vous le renverrez.
 [A Hunter][OC][L 57.11,74.49 Zephras Isle]Entrer dans les basses-terres de Gustberry
-[A Hunter][G 54.23,75,40 Zephras Isle]Utiliser *Bâtonnet de domptage* sur *Vuldren Alpha* à portée maximale. \\ [QC94013,1 Dompter la bête][UI264163-]
+[A Hunter][G 54.23,75,40 Zephras Isle]Utiliser *Bâtonnet de domptage* sur *Alpha vuldrène* à portée maximale. \\ [QC94013,1 Dompter la bête][UI264163-]
 [A Hunter][OC]Tuer *Saute-ciels*. \\ Si vous trouvez une Tornade, la toucher pour obtenir son buff de vitesse. \\ Tant que le buff de vitesse Tornade est actif, éviter de les tuer. \\ [QC93949,1 Les insectes ont des oreilles]
 [A Hunter][G 59.57,72.64 Zephras Isle]Parler à *Quel'ana Vent-Vif*. \\ Rendre [QT94013 Dompter la bête] \\ Accepter [QA94050 Entraîner la bête]
 [A Hunter][G 59.6,72.53 Zephras Isle]Parler à *Quel'dora Vent-Vif*. \\ Rendre [QT94050 Entraîner la bête]
@@ -150,7 +150,7 @@ Tuer *Fouette-vents hargneux*. Les fouiller pour *Filets de trotteur des trombes
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 65.36,71.79 Zephras Isle]Sauter de l'arbre et utiliser *Marche sur l'air* pour voler vers le point de passage. \\ (uniquement si Marche sur l'air est disponible)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 65.96,74.31 Zephras Isle]Parler à *Ealaane Foulenimbus*. \\ Accepter [QA94896 Un coup de main pour les réfugiés] \\ Accepter [QA94897 Le sort de l'être aimé]
 [A Druid][G 65.96,74.31 Zephras Isle]Parler à *Ealaane Foulenimbus*. \\ Ne pas utiliser *Marche sur l'air* pendant cette étape. \\ Accepter [QA94896 Un coup de main pour les réfugiés] \\ Accepter [QA94897 Le sort de l'être aimé]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 64,74.06 Zephras Isle]Utiliser *Read Ley Line* pour +100% de régénération passive de mana et de vie. \\ (uniquement si Read Ley Line est disponible)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 64,74.06 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si Read Ley Line est disponible)
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Bagarreurs al'aketh*. \\ Les fouiller pour *Charmes de pierre de vent al'akeths*. \\ Vous progresserez ici mais terminerez probablement la quête plus tard ailleurs. \\ *Soigneurs al'aketh* peuvent se soigner eux-mêmes ou les autres. Étourdir leurs soins si possible. \\ [QC92834,1 Rendre au centuple]
 [A Rogue][OC]Tuer *Bagarreurs al'aketh*. \\ Les fouiller pour *Charmes de pierre de vent al'akeths*. \\ Vous progresserez ici mais terminerez probablement la quête plus tard ailleurs. \\ *Soigneurs al'aketh* peuvent se soigner eux-mêmes ou les autres. Garder de l'énergie pour étourdir leurs soins si vous ne pouvez pas les tuer avant. \\ [QC92834,1 Rendre au centuple]
 [A Warrior,Paladin][G 63.59,73.6,25 Zephras Isle][G 64.4,73.23,30 Zephras Isle][G 65.36,71.79,30 Zephras Isle][G 65.76,68.4,30 Zephras Isle][G 69.64,67.07 Zephras Isle]Parler à *Yorana Roseauvent*. \\ Si une Tornade est proche, l'utiliser pour voyager plus vite. \\ Rendre [QT93320 Défense des tours] (choisir la récompense 3) \\ Accepter [QA92642 Perturbation logistique] \\ Accepter [QA92645 Briser la Briseuse]
@@ -167,7 +167,7 @@ Tuer *Fouette-vents hargneux*. Les fouiller pour *Filets de trotteur des trombes
 [A Druid][G 69.78,61.61 Zephras Isle]Parler à *Urs'endris*. \\ Rendre [QT94006 Le grand esprit ursera] \\ Accepter [QA94638 Force et clémence]
 [A Druid][OC]Tuer *Bagarreurs al'aketh*, *Prêcheurs al'aketh* et *Pilleurs al'aketh*. \\ Les fouiller pour *Charmes de pierre de vent al'akeths*. \\ Vous progresserez ici mais terminerez probablement la quête plus tard ailleurs. \\ [QC92834,1 Rendre au centuple]
 [A Druid][OC]Tuer *Soigneurs al'aketh* et *Bagarreurs al'aketh*. \\ *Soigneurs al'aketh* peuvent se soigner eux-mêmes ou les autres. Étourdir leurs soins si possible. \\ [QC92642,1 Perturbation logistique] \\ [QC92642,2 Perturbation logistique]
-[A Druid][OC][L 69.08,61.98 Zephras Isle]Utiliser *Read Ley Line* pour +100% de régénération passive de mana et de vie. \\ (uniquement si Read Ley Line est disponible)
+[A Druid][OC][L 69.08,61.98 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si Read Ley Line est disponible)
 [A Druid][OC]Tuer *Commandante Belguilos* au deuxième étage de la maison. \\ [QC92645,1 Briser la Briseuse]
 [A Druid][OC][G 67.39,63.3,15 Zephras Isle]Passer par-dessus la montagne
 [A Druid][G 65.58,65.63 Zephras Isle]Tuer *Commandante Belguilos* au deuxième étage de la maison. \\ [QC92645,1 Briser la Briseuse]
@@ -221,7 +221,7 @@ Tuer *Fouette-vents hargneux*. Les fouiller pour *Filets de trotteur des trombes
 [OC]Tuer *Creux du vent libéré*. \\ [QC93172,1 Libérez les creux]
 [OC]Prendre une caisse de *Effets abandonnés* en allant vers Resaan, puis cocher cette étape. Récupérer le reste plus tard. [QC94896,1 Un coup de main pour les réfugiés]
 [G 57.04,29.36 Zephras Isle]Cliquer sur *Héritage de Resaan* \\ [QC94897,1 Le sort de l'être aimé]
-[OC][L 59.1,33.38 Zephras Isle]Utiliser *Read Ley Line* pour +100% de régénération passive de mana et de vie. \\ (uniquement si vous êtes dans les ruines de Ban'aethal) \\ (uniquement si Read Ley Line est disponible)
+[OC][L 59.1,33.38 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si vous êtes dans les ruines de Ban'aethal) \\ (uniquement si Read Ley Line est disponible)
 [OC][L 59.08,34.75 Zephras Isle]Faire le tour de cette zone
 [OC]Tuer *Creux du vent libéré*. \\ [QC93172,1 Libérez les creux]
 Cliquer sur *Caisses* \\ [QC94896,1 Un coup de main pour les réfugiés]
@@ -229,22 +229,22 @@ Tuer *Creux du vent libéré*. \\ [QC93172,1 Libérez les creux]
 [OC]Tuer *Hurleurs de la rafale d'ombre*. \\ Les fouiller pour *Serres de hurleur*. \\ [QC92741,1 Visiteuses indésirables]
 [OC]Cliquer sur *Graine de zéphyr*, surtout autour des arbres. \\ [QC93160,1 Les richesses de la forêt]
 [G 61.76,39.14 Zephras Isle]Parler à *Elegael Piquepatte*. \\ Rendre [QT94484 Un silence angoissant] \\ Accepter [QA94485 Les larmes de la Dame] \\ Accepter [QA94486 Des plumes pour le bandage] \\ Accepter [QA94487 Indignes même dans la mort]
-[OC]En approchant de *Vayn Mirelune*, avancer vos quêtes. Cliquer sur *Tear Moss* sur les arbres. \\ [QC94485,1 Les larmes de la Dame] \\ Tuer *Hurleurs de la rafale d'ombre*. Les fouiller pour *Plumes de criailleuse en parfait état*. \\ [QC94486,1 Des plumes pour le bandage] \\ Tuer *Fantassins al'aketh* et *Chasse-tempêtes al'aketh*. \\ Les fouiller pour *Héritages ensanglantés* et *Charmes de pierre de vent al'akeths*. \\ [QC94487,1 Indignes même dans la mort] \\ [QC92834,1 Rendre au centuple]
+[OC]En approchant de *Vayn Mirelune*, avancer vos quêtes. Cliquer sur *Mousse de larme* sur les arbres. \\ [QC94485,1 Les larmes de la Dame] \\ Tuer *Hurleurs de la rafale d'ombre*. Les fouiller pour *Plumes de criailleuse en parfait état*. \\ [QC94486,1 Des plumes pour le bandage] \\ Tuer *Fantassins al'aketh* et *Chasse-tempêtes al'aketh*. \\ Les fouiller pour *Héritages ensanglantés* et *Charmes de pierre de vent al'akeths*. \\ [QC94487,1 Indignes même dans la mort] \\ [QC92834,1 Rendre au centuple]
 [G 63.8,36.03 Zephras Isle]Parler à *Vayn Mirelune*. \\ Accepter [QA93165 La miséricorde tombe dans l'oreille d'un sourd]
-[OC]En chassant dans la forêt de Shadowgale, avancer vos quêtes. Cliquer sur *Tear Moss* sur les arbres. \\ [QC94485,1 Les larmes de la Dame] \\ Tuer *Hurleurs de la rafale d'ombre*. Les fouiller pour *Plumes de criailleuse en parfait état*. \\ [QC94486,1 Des plumes pour le bandage]
+[OC]En chassant dans la forêt de Shadowgale, avancer vos quêtes. Cliquer sur *Mousse de larme* sur les arbres. \\ [QC94485,1 Les larmes de la Dame] \\ Tuer *Hurleurs de la rafale d'ombre*. Les fouiller pour *Plumes de criailleuse en parfait état*. \\ [QC94486,1 Des plumes pour le bandage]
 [G 63.04,37.12,40 Zephras Isle]Tuer *Fantassins al'aketh* et *Chasse-tempêtes al'aketh*. \\ Les fouiller pour *Héritages ensanglantés*, *Oreilles de sectateur al'akeths* et *Charmes de pierre de vent al'akeths*. \\ [QC94487,1 Indignes même dans la mort] \\ [QC92834,1 Rendre au centuple] \\ [QC93165,1 La miséricorde tombe dans l'oreille d'un sourd]
 [G 63.04,37.12,40 Zephras Isle]Fouiller *Héritages ensanglantés* sur les *Fantassins al'aketh* et *Stormchasers*. \\ [QC94487,1 Indignes même dans la mort]
 [G 63.04,37.12,40 Zephras Isle]Fouiller *Charmes de pierre de vent al'akeths* sur les *Fantassins al'aketh* et *Stormchasers*. \\ [QC92834,1 Rendre au centuple]
 [G 62.83,38.25 Zephras Isle]Cliquer sur *Graine de zéphyr*, surtout autour des arbres ici. \\ [QC93160,1 Les richesses de la forêt]
 [OC]Tuer *Hurleurs de la rafale d'ombre*. \\ Les fouiller pour *Serres de hurleur* et *Plumes de criailleuse en parfait état*. \\ [QC92741,1 Visiteuses indésirables] \\ [QC94486,1 Des plumes pour le bandage]
-[OC]Cliquer sur *Tear Moss* sur les arbres. \\ [QC94485,1 Les larmes de la Dame]
+[OC]Cliquer sur *Mousse de larme* sur les arbres. \\ [QC94485,1 Les larmes de la Dame]
 [A Warrior,Paladin][G 53.97,38.9 Zephras Isle]Parler à *Ermite étrange*. \\ Rendre [QT93160 Les richesses de la forêt] \\ Rendre [QT93172 Libérez les creux] (choisir la récompense 3)
 [A Hunter,Rogue,Shaman,Druid][G 53.97,38.9 Zephras Isle]Parler à *Ermite étrange*. \\ Rendre [QT93160 Les richesses de la forêt] \\ Rendre [QT93172 Libérez les creux] (choisir la récompense 1)
 [A Priest,Mage,Warlock][G 53.97,38.9 Zephras Isle]Parler à *Ermite étrange*. \\ Rendre [QT93160 Les richesses de la forêt] \\ Rendre [QT93172 Libérez les creux] (choisir la récompense 2)
 [A Engineering1][OC][L 53.97,38.9 Zephras Isle]Parler à *Ermite étrange*. \\ Rendre [QT98285 Introduction au camping : l'ingénierie]
 [OC][L 54.93,38.11 Zephras Isle]Faire le tour de cette zone
 [OC]Tuer *Hurleurs de la rafale d'ombre*. Les fouiller pour *Serres de hurleur* et *Plumes de criailleuse en parfait état*. \\ [QC92741,1 Visiteuses indésirables] \\ [QC94486,1 Des plumes pour le bandage]
-Cliquer sur *Tear Moss* \\ [QC94485,1 Les larmes de la Dame]
+Cliquer sur *Mousse de larme* \\ [QC94485,1 Les larmes de la Dame]
 Tuer *Hurleurs de la rafale d'ombre*. Les fouiller pour *Serres de hurleur* et *Plumes de criailleuse en parfait état*. \\ [QC92741,1 Visiteuses indésirables] \\ [QC94486,1 Des plumes pour le bandage]
 [G 61.76,39.13 Zephras Isle]Parler à *Elegael Piquepatte*. \\ Rendre [QT94485 Les larmes de la Dame] \\ Rendre [QT94487 Indignes même dans la mort] \\ Rendre [QT94486 Des plumes pour le bandage] \\ Accepter [QA94488 Ces liens qui nous entravent] \\ Accepter [QA94489 La douleur de la trahison]
 [G 65.54,36.3 Zephras Isle]Tuer *Commandant Haalien*. Le fouiller pour *La tête coupée* et *Missive déchirée*. \\ [QC94488,1 Ces liens qui nous entravent] \\ Récupérer [CI265476,1]
@@ -302,7 +302,7 @@ Tuer *Hurleurs de la rafale d'ombre*. Les fouiller pour *Serres de hurleur* et *
 [A Hunter,Rogue,Shaman,Druid][G 66.18,76.65 Zephras Isle]Parler à *Valennia Poing-Tempête*. \\ Rendre [QT92640 Une situation désespérée] (choisir la récompense 1) \\ Accepter [QA93065 Préparation à la bataille]
 [A Priest,Mage,Warlock][G 66.18,76.65 Zephras Isle]Parler à *Valennia Poing-Tempête*. \\ Rendre [QT92640 Une situation désespérée] (choisir la récompense 3) \\ Accepter [QA93065 Préparation à la bataille]
 [OC][L 63.9,74.16 Zephras Isle]Sauter de l'arbre et utiliser *Marche sur l'air* pour voler vers le point de passage. \\ (uniquement si Marche sur l'air est disponible)
-[OC][L 63.9,74.16 Zephras Isle]Utiliser *Read Ley Line* pour +100% de régénération passive de mana et de vie. \\ (uniquement si Read Ley Line est disponible)
+[OC][L 63.9,74.16 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si Read Ley Line est disponible)
 [G 61.15,70.91 Zephras Isle]Parler à *Valennia Poing-Tempête*. \\ Si une Tornade est proche, l'utiliser pour voyager plus vite. \\ [QC93065,1 Préparation à la bataille] \\ Rendre [QT93065 Préparation à la bataille]
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][G 60.95,73.17,15 Zephras Isle][G 60.64,72.94,8 Zephras Isle][G 60.64,72.66 Zephras Isle]Parler à *Nyalah Feu-Ardent* à l'intérieur de la maison. \\ Rendre [QT93317 La saison des crabes]
 [OC]Abandonner toutes les quêtes « Camping 101 » restantes. \\ Abandonner Introduction au camping : le minage \\ Abandonner Introduction au camping : le dépeçage \\ Abandonner Introduction au camping : la cuisine \\ Abandonner Introduction au camping : l'herboristerie \\ Abandonner Introduction au camping : les premiers soins \\ Abandonner Introduction au camping : la pêche \\ Abandonner Introduction au camping : l'alchimie \\ Abandonner Introduction au camping : la forge \\ Abandonner Introduction au camping : la couture \\ Abandonner Introduction au camping : l'enchantement \\ Abandonner Introduction au camping : le travail du cuir \\ Abandonner Introduction au camping : l'ingénierie \\ Abandonner AVIS DE RECHERCHE : Vulgara l'Insatiable \\ Abandonner Une grande aventure \\ (si Guidelime réaffiche la ligne précédente qui accepte *Introduction au camping : l'ingénierie* après que vous l'ayez abandonnée : cocher cette ligne)
@@ -310,7 +310,7 @@ Tuer *Hurleurs de la rafale d'ombre*. Les fouiller pour *Serres de hurleur* et *
 [OC]Parler à *Denaaris Trombétoile*. \\ Accepter [QA94947 Bienvenue sur Azeroth]
 [OC][G 65.81,83.44 Zephras Isle]Prendre le zeppelin vers Dalaran \\ (ignorer si vous êtes déjà dans les monts Alterac)
 [G 12.3,56.31 Alterac Mountains]Ne pas sauter du zeppelin trop tôt, vous pourriez être poussé hors de la plateforme. \\ Parler à *Denaaris Trombétoile*. \\ Accepter [QA94947 Bienvenue sur Azeroth]
-[A Druid][G 11.71,56.53 Alterac Mountains]Parler à *Alfina Nightgaze*. \\ Accepter [QA94912 Enfant de la nature]
+[A Druid][G 11.71,56.53 Alterac Mountains]Parler à *Alfina Noctemire*. \\ Accepter [QA94912 Enfant de la nature]
 [G 12.05,56.25 Alterac Mountains]Cliquer sur *Portail* \\ [QC94947,1 Bienvenue sur Azeroth]
 [A Druid][G 35.84,67.39 Stormwind City]Parler à *Sheldras Arbrelune* \\ Rendre [QT94912 Enfant de la nature] \\ Accepter [QA94914 Reflet-de-Lune]
 [A Hunter][G 55.09,69.77 Stormwind City]Parler à *Catherine Leland* \\ Acheter un *Verroterie brillante* et trois *Asticots* chez elle. C'est pour une quête à 900 xp \\ Récupérer [CI6529,1] \\ Récupérer [CI6530,3][TAR5494-]

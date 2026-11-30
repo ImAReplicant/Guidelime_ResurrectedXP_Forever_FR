@@ -58,9 +58,9 @@ Guidelime.registerGuide([==[
 [OC][L 22.25,20.36 Wetlands]Tuer *Crocilisques géants des Paluns*. Les fouiller pour leur *Peau* \\ [QC471,1 Les devoirs de l'apprenti]
 [G 14,29.8 Wetlands][G 15,24 Wetlands]Tuer *Marins maudits*, *Soldats de marine maudits* et *Premier officier Snellig*. Le fouiller pour son *Tabatière de Snellig* \\ [QC289,1 L'équipage maudit] \\ [QC289,2 L'équipage maudit] \\ [QC289,3 L'équipage maudit]
 [OC][L 17.6,29 Wetlands]Tuer *Crocilisques géants des Paluns*. Les fouiller pour leur *Peau* \\ [QC471,1 Les devoirs de l'apprenti]
-[OC][L 30.8,31 Wetlands][L 37.8,29.6 Wetlands][L 43,33.2 Wetlands]Tuer *Mosshides*. Les fouiller pour leurs *Silex bruts* \\ [QC277,1 Feu interdit]
+[OC][L 30.8,31 Wetlands][L 37.8,29.6 Wetlands][L 43,33.2 Wetlands]Tuer *Poils-moussus*. Les fouiller pour leurs *Silex bruts* \\ [QC277,1 Feu interdit]
 [G 44.25,25.61 Wetlands]Tuer *Limons cramoisis*, *Limons monstrueux* et *Limons noirs*. Les fouiller pour *Sac de Sidonie* \\ [QC470,1 En creusant dans la vase]
-[OC][L 30.8,31 Wetlands][L 37.8,29.6 Wetlands][L 43,33.2 Wetlands]Tuer *Mosshides* en allant au camp des orcs. Les fouiller pour leurs *Silex bruts* \\ Pas besoin de valider cet objectif maintenant, mais essayer d'avancer un peu \\ [QC277,1 Feu interdit]
+[OC][L 30.8,31 Wetlands][L 37.8,29.6 Wetlands][L 43,33.2 Wetlands]Tuer *Poils-moussus* en allant au camp des orcs. Les fouiller pour leurs *Silex bruts* \\ Pas besoin de valider cet objectif maintenant, mais essayer d'avancer un peu \\ [QC277,1 Feu interdit]
 [OC][G 43.04,41.63,80 Wetlands]Se rendre au campement des orcs Gueule-de-dragon
 [OC]Tuer *Dragonmaw Orcs*. Les fouiller pour leurs *Bannières de guerre* \\ Attention : *Ecumeurs Gueules-de-dragon* vous lanceront *Filet* si nécessaire \\ [QC464,1 Bannières de guerre]
 [G 45.59,42.6 Wetlands][L 45.42,45.72 Wetlands][L 49.46,46.81 Wetlands][L 38.46,46.01 Wetlands]Cliquer sur *Plans d'attaque des Dos-hirsute* au sol \\ Éloigner les monstres des camps pour réinitialiser ceux qui vous ont aggro en plus \\ [QC98221,1 Tiré des cendres] \\ [QC98221,3 Tiré des cendres] \\ [QC98221,2 Tiré des cendres] \\ [QC98221,4 Tiré des cendres]
@@ -70,7 +70,7 @@ Guidelime.registerGuide([==[
 [G 38.91,52.34 Wetlands][G 38.81,52.39 Wetlands]Parler à *Merrin Tisseroche* et *Prospecteur Whelgar* \\ Rendre [QT305 À la recherche de l'équipe de fouilles] \\ Accepter [QA306 À la recherche de l'équipe de fouilles] \\ Accepter [QA299 Découverte du passé]
 [OC][L 38.86,52.21 Wetlands]Fouiller *Fossile d'Outrepanse* au sol \\ [QC943,2 Les absences du Prospecteur] \\ (uniquement si vous avez rendu la partie précédente)
 [A Hunter][OC]Tuer *Raptors tachetés* et *Hurleurs tachetés*. Les fouiller pour *Pierre de Relu* \\ Ne pas faire de détour pour terminer ça maintenant. Vous tuerez d'autres *Raptors* plus tard \\ [QC943,1 Les absences du Prospecteur] \\ (uniquement si vous avez rendu la partie précédente)
-[G 43,33.2 Wetlands]Tuer *Mosshides*. Les fouiller pour leurs *Silex bruts* \\ [QC277,1 Feu interdit]
+[G 43,33.2 Wetlands]Tuer *Poils-moussus*. Les fouiller pour leurs *Silex bruts* \\ [QC277,1 Feu interdit]
 [OC][G 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT277 Feu interdit] \\ Accepter [QA275 Fièvre sur le pays]
 [G 64.78,75.31 Wetlands]Fouiller *Racine de Musquash* au sol \\ [QC335,2 Un noble brassage]
 [A Shaman][OC][L 65.5,76 Wetlands]Monter la rampe vers *Hervdana Saegrund* dans la grotte

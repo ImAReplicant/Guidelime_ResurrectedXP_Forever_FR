@@ -34,9 +34,9 @@ Guidelime.registerGuide([==[
 [A IT3719][O][L 49.43,55.53 Hillsbrad Foothills]Si vous avez à la fois *Cape d'homme des collines* et *Rouleau d'étoffe de laine*, parler à *Bartolo Ginsetti* et accepter [QA565 La cape en fourrure de yéti de Bartolo]. Sinon cocher cette récupération facultative. Maintenir Maj en parlant à Bartolo pour éviter l'acceptation automatique.
 [OC][L 45.46,31.25 Hillsbrad Foothills]Entrer dans la grotte des yétis de Darrow Hill
 [OC]Commencer à chercher un groupe pour le donjon de Dalaran. Vous le ferez bientôt
-[OC]Tuer *Yetis*. Les fouiller pour leur *Fur* \\ [QC565,4 La cape en fourrure de yéti de Bartolo]
+[OC]Tuer *Yétis*. Les fouiller pour leur *Fur* \\ [QC565,4 La cape en fourrure de yéti de Bartolo]
 [G 44.49,29.74 Hillsbrad Foothills]Fouiller *Granit d'Alterac* au sol \\ *Granit d'Alterac* apparaît dans toute la grotte \\ [QC689,1 Hommage royal]
-[OC][L 44.49,29.74 Hillsbrad Foothills][L 41.6,65 Alterac Mountains][L 36.6,70.6 Alterac Mountains][L 31.2,52.8 Alterac Mountains]Tuer *Yetis*. Les fouiller pour leur *Fur* \\ Si tous les *Yetis* sont morts dans la grotte, vous pouvez aussi tuer les *Yetis* au nord, autour des monts Alterac \\ [QC565,4 La cape en fourrure de yéti de Bartolo]
+[OC][L 44.49,29.74 Hillsbrad Foothills][L 41.6,65 Alterac Mountains][L 36.6,70.6 Alterac Mountains][L 31.2,52.8 Alterac Mountains]Tuer *Yétis*. Les fouiller pour leur *Fur* \\ Si tous les *Yétis* sont morts dans la grotte, vous pouvez aussi tuer les *Yétis* au nord, autour des monts Alterac \\ [QC565,4 La cape en fourrure de yéti de Bartolo]
 [OC][G 17.85,85.1,70 Alterac Mountains][G 11.31,82.74,70 Alterac Mountains]Suivre les points de passage lime dans l'ordre
 [OC][G 67.99,47.36,50 Silverpine Forest]Se rendre au donjon de Dalaran \\ Ne pas entrer dans Dalaran. L'accès se fait par un égout à l'extérieur, du côté ouest
 [G 68.62,45.13 Silverpine Forest]Parler à *Image de l'archimage Modera* \\ Rendre [QT92432 Une requête alarmante] \\ Accepter [QA92458 Cœur de la perturbation] \\ Accepter [QA92457 Arcanes affamées]
@@ -52,7 +52,7 @@ Tuer *Ancien gangrené*. Cliquer ensuite sur *Plante gangrenée* au sol \\ [QC92
 [OC][L 68.62,45.13 Silverpine Forest]Si *Arcanes affamées* est prête, parler à *Image de l'archimage Modera* au même arrêt \\ Rendre [QT92457 Arcanes affamées] \\ Si elle n'est pas terminée et que vous ne comptez pas refaire City of Dalaran, abandonner la quête. Sinon, continuer vers les monts Alterac.
 [OC][G 26.54,81.26,20 Alterac Mountains]Passer par ce point de passage
 [OC][G 29.26,79.73,50 Alterac Mountains]Se rendre sur la colline la plus à l'ouest des monts Alterac
-[OC]Tuer *Larrons du Syndicat* et *Détrousseurs du Syndicat* \\ Tuer tous les *Syndicate* du camp sur la colline à l'ouest de la route. Cet objectif peut être difficile si vous passez des monstres et devrez revenir en arrière \\ [QC505,1 Syndicat d'assassins] \\ [QC505,2 Syndicat d'assassins]
+[OC]Tuer *Larrons du Syndicat* et *Détrousseurs du Syndicat* \\ Tuer tous les *Syndicat* du camp sur la colline à l'ouest de la route. Cet objectif peut être difficile si vous passez des monstres et devrez revenir en arrière \\ [QC505,1 Syndicat d'assassins] \\ [QC505,2 Syndicat d'assassins]
 [G 58.32,67.95 Alterac Mountains]Cliquer sur *Documents du syndicat* sur la table \\ Accepter [QA510 Documents d'annonce d'attaque] \\ Accepter [QA511 Lettre codée]
 [G 58.31,67.92,90 Alterac Mountains]Tuer *Larrons du Syndicat* et *Détrousseurs du Syndicat* \\ [QC505,1 Syndicat d'assassins] \\ [QC505,2 Syndicat d'assassins]
 [G 38.78,91.07,65 Alterac Mountains][L 30.92,84.58 Alterac Mountains]Finir de tuer *Lions des montagnes*. Vérifier la colline la plus à l'ouest s'il en manque, et tuer tous les *Lion des montagnes massif* croisés en chemin. \\ [QC564,1 Un problème très coûteux]

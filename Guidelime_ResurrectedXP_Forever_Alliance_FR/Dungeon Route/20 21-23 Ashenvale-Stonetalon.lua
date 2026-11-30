@@ -10,7 +10,7 @@ Guidelime.registerGuide([==[
 [G 33.3,67.79 Ashenvale]Fouiller *Buissons couverts de poussière d'étoile* pour *Poignée de poussière d'étoile* \\ Leurs points d'apparition sont dispersés sur toute l'île \\ [QC1034,1 Les ruines de Chimétoile]
 [A Softcore][OC][L 31.67,64.24 Ashenvale][L 31.21,61.6 Ashenvale]Se rendre au pied de la montagne \\ Courir droit au nord en montant la montagne
 [A Softcore][OC][G 27.5,60.76,8 Ashenvale]Monter la colline à côté du grand arbre, à droite de l'entrée du sanctuaire de la Cicatrice de feu \\ Sauter par-dessus la racine et longer la droite pour éviter d'aggro les monstres
-[A Softcore][G 25.27,60.68 Ashenvale]Tuer *Ilkrud Magthrull*. Le fouiller pour son *Tome* \\ *Ilkrud Magthrull* lance *Gardiens d'Ilkrud*, un sort de 5 secondes qui invoque 2 marcheurs du Vide. L'interrompre si possible \\ S'ouvrir une sortie si besoin pour tout réinitialiser avec *Succube*. Vous pouvez passer si c'est trop difficile et le faire dans la section d'Orneval plus tard \\ [QC973,1 La Tour d'Althalaxx]
+[A Softcore][G 25.27,60.68 Ashenvale]Tuer *Ilkrud Magthrull*. Le fouiller pour son *Grimoire* \\ *Ilkrud Magthrull* lance *Gardiens d'Ilkrud*, un sort de 5 secondes qui invoque 2 marcheurs du Vide. L'interrompre si possible \\ S'ouvrir une sortie si besoin pour tout réinitialiser avec *Succube*. Vous pouvez passer si c'est trop difficile et le faire dans la section d'Orneval plus tard \\ [QC973,1 La Tour d'Althalaxx]
 [O][L 22.64,51.91 Ashenvale]Parler à *Therysil* \\ Rendre [QT945 L'évasion de Therylune]
 [O][L 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT973 La Tour d'Althalaxx]
 [G 14.79,31.29 Ashenvale]Parler à *Talen* \\ Accepter [QA1007 L'ancienne statuette]

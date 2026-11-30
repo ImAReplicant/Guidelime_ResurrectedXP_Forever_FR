@@ -98,13 +98,13 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [G 27.78,77.07 Stranglethorn Vale]Parler à *MacKinley "Loup des mers"* \\ Rendre [QT607 De retour chez MacKinley] \\ Accepter [QA609 Gages vaudou]
 [OC][L 28.29,77.59 Stranglethorn Vale]Parler à *Drizzlik* \\ Rendre [QT628 L'Excelsior de chez Drizzlik]
 [A IT213127][G 28.27,76.36 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Notes mystiques partielles* pour lancer la quête \\ Accepter [QA95384 Notes mystiques partielles] \\ Rendre [QT95384 Notes mystiques partielles][UI213127-]
-[A IT217161][G 28.38,76.25 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Torn Mystical Scroll* pour lancer la quête \\ Accepter [QA95385 Torn Mystical Scroll] \\ Rendre [QT95385 Torn Mystical Scroll][UI217161-]
+[A IT217161][G 28.38,76.25 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Parchemin mystique déchiré* pour lancer la quête \\ Accepter [QA95385 Torn Mystical Scroll] \\ Rendre [QT95385 Torn Mystical Scroll][UI217161-]
 [G 28.14,78.11 Stranglethorn Vale]Parler à *Glyx Bonbouilleur* \\ [V]Acheter *Potions de soins supérieures* chez lui s'il en a[TAR2848-]
 [OC][G 27.6,70,50 Stranglethorn Vale]Passer le camp de pirates au nord de la baie du Butin
 [OC][G 26.1,67,50 Stranglethorn Vale]Traverser le pont jusqu'à l'île
 [G 25.99,62.45 Stranglethorn Vale]Tuer *Explorateurs nagas* sur l'île. Les fouiller pour leurs *Roseaux akiris* \\ [QC617,1 De derrière les fagots]
 [G 32.9,74.1,100 Stranglethorn Vale]Se rendre sur la plage à l'est de la baie du Butin
-[O][L 26.99,83.2 Stranglethorn Vale]Tuer *Démonistes de la Voiles sanglantes*. Les fouiller pour *Torn Mystical Scroll* \\ Utiliser *Torn Mystical Scroll* pour lancer la quête \\ Accepter [QA95385 Torn Mystical Scroll][UI217161-]
+[O][L 26.99,83.2 Stranglethorn Vale]Tuer *Démonistes de la Voiles sanglantes*. Les fouiller pour *Parchemin mystique déchiré* \\ Utiliser *Parchemin mystique déchiré* pour lancer la quête \\ Accepter [QA95385 Torn Mystical Scroll][UI217161-]
 [OC]Ouvrir *Bouteilles à moitiés ensevelies* le long de la côte. Les fouiller pour *Une note soigneusement pliée* \\ Ne pas lancer encore la quête associée \\ Récupérer [CI4098,1] \\ (à partir du niveau 45)
 [OC]Tuer *Bloodsail*. Les fouiller pour leur *Tabac à priser* et *Oeil de Dizzy* \\ [QC587,1 Faire un tabac] \\ [QC576,1 Gardez un œil dehors]
 [G 26.99,83.2,70 Stranglethorn Vale]Tuer *Bretteurs de la Voiles sanglantes* \\ Fouiller *Cartes de la Voile sanglante* et *Ordres de la Voile sanglante*. Ils apparaissent aléatoirement dans un des camps ou dans la petite barque \\ [QC604,1 Les boucaniers de la Voile sanglante] \\ [QC604,2 Les boucaniers de la Voile sanglante] \\ [QC604,3 Les boucaniers de la Voile sanglante]
@@ -143,7 +143,7 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Déposer les objets suivants à la banque : \\ *Crocs de gorille* (si vous en avez) \\ *Une note soigneusement pliée* (si vous l'avez)[TAR2625-][TAR8123-]
 [OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Retirer les objets suivants de votre banque : \\ *Lance-hydroglycérine*[TAR2625-][TAR8123-]
 [G 27.78,77.07 Stranglethorn Vale]Parler à *MacKinley "Loup des mers"* \\ Rendre [QT609 Gages vaudou] \\ Accepter [QA2872 Les dettes de Stoley]
-[A IT217161][G 28.38,76.25 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Torn Mystical Scroll* pour lancer la quête \\ Accepter [QA95385 Torn Mystical Scroll] \\ Rendre [QT95385 Torn Mystical Scroll][UI217161-]
+[A IT217161][G 28.38,76.25 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Parchemin mystique déchiré* pour lancer la quête \\ Accepter [QA95385 Torn Mystical Scroll] \\ Rendre [QT95385 Torn Mystical Scroll][UI217161-]
 [G 28.59,75.9 Stranglethorn Vale]Parler à *Dizzy le Borgne* \\ Rendre [QT576 Gardez un œil dehors]
 [OC][G 27.53,77.79 Stranglethorn Vale]Aller à l'endroit indiqué
 [OC][L 27.53,77.79 Stranglethorn Vale]Parler à *Gyll* \\ Prendre le vol vers [F]Bois de la Pénombre[TAR2859-]
@@ -151,12 +151,12 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [OC][G 88.47,41,50 Duskwood][G 48.02,34.6,60 Deadwind Pass]Suivre les points de passage lime dans l'ordre
 [OC][G 58.43,41.51,50 Deadwind Pass]Se rendre au marais des Chagrins \\ (ignorer si vous êtes déjà au marais des Chagrins)
 [G 22.87,48.18 Swamp of Sorrows]Cliquer sur *Un parchemin trempé* dans l'eau sous le pont \\ Rendre [QT624 Devinette de Cortello] \\ Accepter [QA625 Devinette de Cortello]
-[O]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Khadgar's Essays* \\ [QC1364,1 Les ordres de Mazen]
+[O]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Essais de Khadgar* \\ [QC1364,1 Les ordres de Mazen]
 [G 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Accepter [QA1398 Bois flotté]
 [OC][L 79.81,6.9 Swamp of Sorrows][L 90.41,23.85 Swamp of Sorrows][L 94.83,48.68 Swamp of Sorrows][L 82.18,91.74 Swamp of Sorrows]Fouiller *Bois flotté séché au soleil* au sol le long de la côte \\ [QC1398,1 Bois flotté]
 [G 91.56,70.07,70 Swamp of Sorrows]Tuer *Clampants des vases* et *Clampants monstrueux*. Les fouiller pour leurs *Pattes de clampant en parfait état* \\ [QC1258,1 ... Et des bestioles]
 [G 91.56,70.07,70 Swamp of Sorrows][L 79.85,7.98 Swamp of Sorrows][L 89.98,25.91 Swamp of Sorrows][L 94.65,49.99 Swamp of Sorrows][L 82.35,92.29 Swamp of Sorrows]Fouiller *Bois flotté séché au soleil* au sol le long de la côte \\ [QC1398,1 Bois flotté]
-[G 14.97,37.31 Swamp of Sorrows]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Khadgar's Essays* \\ Le taux de chute est très faible. Quand il n'y a plus rien à tuer à Misty Valley, ignorer cette étape \\ [QC1364,1 Les ordres de Mazen]
+[G 14.97,37.31 Swamp of Sorrows]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Essais de Khadgar* \\ Le taux de chute est très faible. Quand il n'y a plus rien à tuer à Misty Valley, ignorer cette étape \\ [QC1364,1 Les ordres de Mazen]
 [OC][L 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Rendre [QT1398 Bois flotté]
 [O][G 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Accepter [QA1425 Livrer la première cargaison]
 [OC][G 51.98,7.43 Blasted Lands][L 33.23,67.31 Swamp of Sorrows]Se rendre aux Terres foudroyées

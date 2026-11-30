@@ -128,11 +128,11 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [OC][G 88.47,41,50 Duskwood][G 48.02,34.6,60 Deadwind Pass]Suivre les points de passage lime dans l'ordre
 [OC][G 58.43,41.51,50 Deadwind Pass]Se rendre au marais des Chagrins
 [G 22.87,48.18 Swamp of Sorrows]Cliquer sur *Un parchemin trempé* dans l'eau sous le pont \\ Rendre [QT624 Devinette de Cortello] \\ Accepter [QA625 Devinette de Cortello]
-[O]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Khadgar's Essays* \\ [QC1364,1 Les ordres de Mazen]
+[O]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Essais de Khadgar* \\ [QC1364,1 Les ordres de Mazen]
 [OC][L 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Accepter [QA1398 Bois flotté] \\ (uniquement si vous êtes sur ... Et des bestioles)
 [OC][L 91.56,70.07 Swamp of Sorrows]Tuer *Clampants des vases* et *Clampants monstrueux*. Les fouiller pour leurs *Pattes de clampant en parfait état* \\ [QC1258,1 ... Et des bestioles] \\ (uniquement si vous êtes sur Bois flotté)
 [OC][L 79.85,7.98 Swamp of Sorrows][L 89.98,25.91 Swamp of Sorrows][L 94.65,49.99 Swamp of Sorrows][L 82.35,92.29 Swamp of Sorrows]Fouiller *Bois flotté séché au soleil* au sol le long de la côte \\ [QC1398,1 Bois flotté] \\ (uniquement si vous êtes sur ... Et des bestioles)
-[G 14.97,37.31 Swamp of Sorrows]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Khadgar's Essays* \\ Le taux de chute est très faible. Quand il n'y a plus rien à tuer à Misty Valley, ignorer cette étape \\ [QC1364,1 Les ordres de Mazen]
+[G 14.97,37.31 Swamp of Sorrows]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Essais de Khadgar* \\ Le taux de chute est très faible. Quand il n'y a plus rien à tuer à Misty Valley, ignorer cette étape \\ [QC1364,1 Les ordres de Mazen]
 [OC][L 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Rendre [QT1398 Bois flotté]
 [O][G 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Accepter [QA1425 Livrer la première cargaison]
 [OC][G 51.98,7.43 Blasted Lands][L 33.23,67.31 Swamp of Sorrows]Se rendre aux Terres foudroyées

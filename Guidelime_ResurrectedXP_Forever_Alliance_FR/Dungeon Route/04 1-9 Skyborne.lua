@@ -12,9 +12,9 @@ Tuer *Pesky Cirrusflies*. \\ Priorité à eux \\ [QC92462,1 Enquête sur l'infes
 Tuer *Jeunes vuldrènes*. \\ [QC92461,1 Équilibre et harmonie]
 [G 43.44,24.78 Zephras Isle]Parler à *Elatrell Frêleplume*. \\ Ne pas utiliser *Marche sur l'air*, on en aura besoin bientôt. \\ Rendre [QT92462 Enquête sur l'infestation] \\ Accepter [QA92463 La reine mouche-cirrus]
 [A Warrior][OC][L 43.66,24.13 Zephras Isle]Parler à *Maître-lame Ren*. \\ [T]Apprendre *Cri de guerre* \\ (uniquement si vous avez au moins 10 pièces de cuivre) \\ (ignorer si vous connaissez déjà Cri de guerre (rang 2))[TAR251964-]
-[G 43.53,24.34,20 Zephras Isle][G 43.78,24.38,5 Zephras Isle][G 43.66,24.25,5 Zephras Isle][G 43.66,24.23,5 Zephras Isle][G 43.83,24.32,8 Zephras Isle][G 43.8,24.05 Zephras Isle]Monter l'escalier en spirale, puis parler à *Halaan Hawk Eye* au sommet de la tour. \\ Accepter [QA94414 Les ancres de Zéphras]
-[G 43.8,24.05 Zephras Isle]Parler à *Halaan Hawk Eye*. \\ Se déplacer ou appuyer sur ÉCHAP pour annuler. \\ [QC94414,1 Les ancres de Zéphras]
-[G 43.8,24.05 Zephras Isle]Parler à *Halaan Hawk Eye*. \\ Se déplacer ou appuyer sur ÉCHAP pour annuler. \\ Rendre [QT94414 Les ancres de Zéphras]
+[G 43.53,24.34,20 Zephras Isle][G 43.78,24.38,5 Zephras Isle][G 43.66,24.25,5 Zephras Isle][G 43.66,24.23,5 Zephras Isle][G 43.83,24.32,8 Zephras Isle][G 43.8,24.05 Zephras Isle]Monter l'escalier en spirale, puis parler à *Halaan Oeil-de-Faucon* au sommet de la tour. \\ Accepter [QA94414 Les ancres de Zéphras]
+[G 43.8,24.05 Zephras Isle]Parler à *Halaan Oeil-de-Faucon*. \\ Se déplacer ou appuyer sur ÉCHAP pour annuler. \\ [QC94414,1 Les ancres de Zéphras]
+[G 43.8,24.05 Zephras Isle]Parler à *Halaan Oeil-de-Faucon*. \\ Se déplacer ou appuyer sur ÉCHAP pour annuler. \\ Rendre [QT94414 Les ancres de Zéphras]
 [G 43.65,24.05 Zephras Isle]Parler à *Myriaal Sillebrume*. \\ Accepter [QA92474 Tomber avec panache]
 [O][G 42.06,23.48 Zephras Isle]En tombant de la tour, utiliser *Marche sur l'air* et viser le donneur de quête. \\ Vous pouvez aussi simplement sauter et spammer le bouton au sol. \\ Si *Marche sur l'air* est en recharge, continuer et réessayer quand c'est prêt. \\ [QC92474 Tomber avec panache]
 [A Warrior][G 42.06,23.48 Zephras Isle]Parler à *Rorian le Cherchejour*. \\ Rendre [QT92461 Équilibre et harmonie] (choisir la récompense 1) \\ Accepter [QA92464 Agitation élémentaire] \\ Accepter [QA92532 La voie du guerrier]
@@ -45,7 +45,7 @@ Tuer *Jeunes vuldrènes*. \\ [QC92461,1 Équilibre et harmonie]
 [G 47.29,21.9 Zephras Isle]Parler à *Yala Veillevent*. \\ Rendre [QT92464 Agitation élémentaire] \\ Accepter [QA92465 Des agitateurs, des provocateurs, des animaux]
 [O]Cliquer sur *Cristaux* \\ Compter environ 10 pierres cassées, mais il peut en falloir jusqu'à 15. \\ Si la zone est anormalement bondée, camper un point d'apparition ou alterner entre les pierres proches. \\ [QC93552,1 Collecte de pierres de vent]
 [O]Tuer *Convertis al'aketh* et *Vents tumultueux*. \\ Priorité : *Vents tumultueux* \\ [QC92465,1 Des agitateurs, des provocateurs, des animaux] \\ [QC92465,2 Des agitateurs, des provocateurs, des animaux]
-[G 46.41,18.21 Zephras Isle]Utiliser *Read Ley Line* près de la faille bleue au sol \\ Présents dans toute la zone. Utiliser *Read Ley Line* près de l'un d'eux pour +100% de régénération de mana et de vie pendant 15 min au lieu de 15 s. \\ [QC92597,1 Lecture des lignes telluriques]
+[G 46.41,18.21 Zephras Isle]Utiliser *Lecture des lignes telluriques* près de la faille bleue au sol \\ Présents dans toute la zone. Utiliser *Lecture des lignes telluriques* près de l'un d'eux pour +100% de régénération de mana et de vie pendant 15 min au lieu de 15 s. \\ [QC92597,1 Lecture des lignes telluriques]
 [OC][L 46.85,17.68 Zephras Isle]Faire le tour de cette zone
 Tuer *Convertis al'aketh* et *Vents tumultueux*. \\ Priorité : *Vents tumultueux* \\ [QC92465,1 Des agitateurs, des provocateurs, des animaux] \\ [QC92465,2 Des agitateurs, des provocateurs, des animaux]
 Cliquer sur *Cristaux* \\ Compter environ 10 pierres cassées, mais il peut en falloir jusqu'à 15. \\ Si la zone est anormalement bondée, camper un point d'apparition ou alterner entre les pierres proches. \\ [QC93552,1 Collecte de pierres de vent]
@@ -105,9 +105,9 @@ Cliquer sur *Cristaux* \\ Compter environ 10 pierres cassées, mais il peut en f
 [OC][G 37.04,32.93,20 Zephras Isle]Tuer *Malduko Fracasse-nuage*. \\ [QC92544,3 Voyous al'aketh]
 [OC][G 36.03,33.55,50 Zephras Isle]Se rendre au niveau supérieur du temple
 [G 36.03,33.55 Zephras Isle]Tuer *Malduko Fracasse-nuage* au sommet du temple. \\ [QC92544,3 Voyous al'aketh]
-[OC][L 35.57,33.84 Zephras Isle]Utiliser *Read Ley Line* pour +100% de régénération passive de mana et de vie. \\ (uniquement si Read Ley Line est disponible)
+[OC][L 35.57,33.84 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si Read Ley Line est disponible)
 [OC][L 35.33,34.19 Zephras Isle]Faire le tour de cette zone
-[G 35.33,34.19,30 Zephras Isle]Tuer *Brutes al'aketh* et *Néophytes al'aketh*. \\ Renouveler *Read Ley Line* près de la ligne tellurique \\ [QC92544,1 Voyous al'aketh] \\ [QC92544,2 Voyous al'aketh]
+[G 35.33,34.19,30 Zephras Isle]Tuer *Brutes al'aketh* et *Néophytes al'aketh*. \\ Renouveler *Lecture des lignes telluriques* près de la ligne tellurique \\ [QC92544,1 Voyous al'aketh] \\ [QC92544,2 Voyous al'aketh]
 [XP5+1740 Farmer jusqu'au niveau 5, 1740+/2800 xp, pour atteindre le niveau 6 après les rendus du village suivant et pouvoir apprendre de nouveaux sorts.]
 [G 38.32,30.18 Zephras Isle]Parler à *Hanaa Ventenuit*. \\ Rendre [QT92544 Voyous al'aketh]
 [OC][L 50.27,76.45 Zephras Isle][L 57.91,75.86 Zephras Isle][L 42.13,39.24 Zephras Isle][L 64,75.79 Zephras Isle][L 52.67,41.92 Zephras Isle][L 68.63,65.95 Zephras Isle][L 48.14,56.56 Zephras Isle][L 54.92,44.76 Zephras Isle][L 39.6,45.11 Zephras Isle][L 58.55,52.75 Zephras Isle][L 47.74,69.57 Zephras Isle][L 50.22,76.77 Zephras Isle][L 53.51,71.46 Zephras Isle][L 54.46,60.13 Zephras Isle][L 64.52,46.4 Zephras Isle][L 46.52,71.19 Zephras Isle][L 59.59,43.9 Zephras Isle][L 62.15,70.42 Zephras Isle][L 52.5,79 Zephras Isle][L 54.36,72.97 Zephras Isle][L 62.52,73.74 Zephras Isle][L 42.85,41.26 Zephras Isle][L 58.8,74.36 Zephras Isle][L 64.84,67.52 Zephras Isle][L 52.41,70.33 Zephras Isle][L 43.74,59.77 Zephras Isle][L 54.22,64.13 Zephras Isle][L 64.44,79.62 Zephras Isle][L 58.77,50.45 Zephras Isle][L 57.28,70.5 Zephras Isle][L 68.16,74.89 Zephras Isle][L 60.94,73.58 Zephras Isle][L 48.36,80.52 Zephras Isle][L 58.4,47.31 Zephras Isle][L 58.78,50.39 Zephras Isle][L 41.45,54.37 Zephras Isle][L 37.25,46.84 Zephras Isle][L 40.43,46.88 Zephras Isle][L 46.58,38.35 Zephras Isle][L 43.16,65.06 Zephras Isle][L 60.44,66.16 Zephras Isle][L 61.06,73.57 Zephras Isle][L 58.04,44.13 Zephras Isle]Point d'apparition possible d'une Tornade[UI255663-]
@@ -155,7 +155,7 @@ Cliquer sur *Cristaux* \\ Compter environ 10 pierres cassées, mais il peut en f
 [OC]Tuer *Bennic « Mauvais vent »*. \\ [QC92517,2 L'élément du crime]
 [OC][G 48.81,36.43,10 Zephras Isle][G 49.35,35.79,15 Zephras Isle]Suivre les points de passage lime dans l'ordre
 [OC][G 49.54,34.33,70 Zephras Isle]Entrer dans la grotte
-[OC][L 50.59,33.51 Zephras Isle]Utiliser *Read Ley Line* pour +100% de régénération passive de mana et de vie. \\ (uniquement si vous êtes dans la cache des bandits) \\ (uniquement si Read Ley Line est disponible)
+[OC][L 50.59,33.51 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si vous êtes dans la cache des bandits) \\ (uniquement si Read Ley Line est disponible)
 [G 50.68,34.21 Zephras Isle]Tuer *Bennic « Mauvais vent »*. \\ [QC92517,2 L'élément du crime]
 [G 50.27,33.41,25 Zephras Isle]Tuer *Bandits des hautes-terres*. Les fouiller pour *Pierre de vent chapardée*. \\ [QC92517,1 L'élément du crime] \\ [QC93319,1 Les pierres de vent chapardées]
 [G 50.27,33.41,25 Zephras Isle]Tuer *Bandits des hautes-terres* ici. \\ [QC92517,1 L'élément du crime]
@@ -205,7 +205,7 @@ Rester assis jusqu'à validation. Si bouger ou sauter interrompt votre repos, s'
 [A Leatherworking1][OC][L 41.66,44.78 Zephras Isle]Parler à *Raan Aile-sauvage* \\ Accepter [QA97969 Introduction au camping : le travail du cuir]
 [OC]Si une Tornade est proche, la toucher pour gagner +40% de vitesse de déplacement pendant 5 minutes. Infliger des dégâts annule l'effet.
 [OC]Tuer *Voyant novice des Sculpte-vents tué*. \\ [QC94413,1 Un affront magique]
-[OC][L 39,47.37 Zephras Isle]Utiliser *Read Ley Line* pour +100% de régénération passive de mana et de vie. \\ (uniquement si Read Ley Line est disponible)
+[OC][L 39,47.37 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si Read Ley Line est disponible)
 [G 37.96,46.86,40 Zephras Isle]Tuer *Voyant novice des Sculpte-vents tué*. \\ [QC94413,1 Un affront magique]
 [OC][L 36.44,50.93 Zephras Isle]Sauter de la montagne et utiliser *Marche sur l'air* pour voler vers le point de passage. \\ Attention près du point de passage : deux gryphons patrouillent la zone. \\ (uniquement si Marche sur l'air est disponible)
 [OC][L 36.44,50.93 Zephras Isle]Faire le tour de cette zone
@@ -277,7 +277,7 @@ Tuer *Jeunes hippogriffes*, *Protecteurs hippogriffes* et *Matriarche hippogriff
 [O]Tuer *Mandes-foudre al'aketh*. Les fouiller pour *Fournitures de Shen'dar volées*. \\ *Mandes-foudre al'aketh* lancent *Nuage d'éclairs*. Sortir du nuage sans aggro les ennemis proches. \\ Cliquer sur *Caches de fournitures* (petits sacs). \\ [QC92550,1 Malheur dans les hautes-terres] \\ [QC92551,1 Fournitures volées]
 [O]Tuer *Foudre vivante*. \\ Attention : *Foudre vivante* utilisent une capacité similaire à Coup de tonnerre qui inflige trois fois leurs dégâts de mêlée en un seul coup. \\ [QC92550,2 Malheur dans les hautes-terres]
 [OC][L 50.29,56.95 Zephras Isle]Sauter de la tour et utiliser *Marche sur l'air* pour voler vers le point de passage. \\ (uniquement si Fournitures volées n'est pas encore terminée) \\ (uniquement si Marche sur l'air est disponible)
-[OC][L 48.36,58.49 Zephras Isle]Utiliser *Read Ley Line* pour +100% de régénération passive de mana et de vie. \\ Si une Tornade est proche, la toucher pour gagner +40% de vitesse de déplacement pendant 5 minutes. Infliger des dégâts annule l'effet. \\ (uniquement si Read Ley Line est disponible)
+[OC][L 48.36,58.49 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ Si une Tornade est proche, la toucher pour gagner +40% de vitesse de déplacement pendant 5 minutes. Infliger des dégâts annule l'effet. \\ (uniquement si Read Ley Line est disponible)
 [G 50.38,56.93 Zephras Isle]Tuer *Commandant Cyclas*. Le fouiller pour *Tête du commandant Cyclas*. \\ [QC92550,3 Malheur dans les hautes-terres]
 [OC][L 49.88,56.54 Zephras Isle]Faire le tour de cette zone
 Tuer *Mandes-foudre al'aketh*. Les fouiller pour *Fournitures de Shen'dar volées*. \\ *Mandes-foudre al'aketh* lancent *Nuage d'éclairs*. Sortir du nuage sans aggro les ennemis proches. \\ Cliquer sur *Caches de fournitures*. \\ [QC92550,1 Malheur dans les hautes-terres] \\ [QC92551,1 Fournitures volées]

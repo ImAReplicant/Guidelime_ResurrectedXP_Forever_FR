@@ -25,7 +25,7 @@ Guidelime.registerGuide([==[
 [OC][G 36.83,37.56,30 Ashenvale]Se rendre au village de Thistlefur. Suivre la flèche pour un raccourci
 [G 39.59,36.31 Ashenvale]Tuer *Dal Griffe-de-sang*. Le fouiller pour son *Crâne* \\ *Dal Griffe-de-sang* patrouille au village de Thistlefur \\ [QC1054,1 Diminution de la menace]
 [G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Accepter [QA973 La Tour d'Althalaxx]
-[G 25.27,60.68 Ashenvale]Tuer *Ilkrud Magthrull*. Le fouiller pour son *Tome* \\ *Ilkrud Magthrull* lance *Gardiens d'Ilkrud*, un sort de 5 secondes qui invoque 2 marcheurs du Vide. L'interrompre si possible \\ S'ouvrir une sortie si besoin pour pouvoir tout réinitialiser avec *Succube* \\ [QC973,1 La Tour d'Althalaxx]
+[G 25.27,60.68 Ashenvale]Tuer *Ilkrud Magthrull*. Le fouiller pour son *Grimoire* \\ *Ilkrud Magthrull* lance *Gardiens d'Ilkrud*, un sort de 5 secondes qui invoque 2 marcheurs du Vide. L'interrompre si possible \\ S'ouvrir une sortie si besoin pour pouvoir tout réinitialiser avec *Succube* \\ [QC973,1 La Tour d'Althalaxx]
 [G 22.23,52.98 Ashenvale]Parler à *Sentinelle Melyria Ombregivre* \\ Accepter [QA1022 Le Val hurlant]
 [G 21.73,53.34 Ashenvale]Parler à *Illiyana* \\ Accepter [QA1021 Vil satyre ! dryades en danger !]
 [O][L 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT973 La Tour d'Althalaxx] \\ Accepter [QA1140 La Tour d'Althalaxx] \\ Si vous passez la partie des cercles d'emprisonnement, cocher ses étapes facultatives restantes.

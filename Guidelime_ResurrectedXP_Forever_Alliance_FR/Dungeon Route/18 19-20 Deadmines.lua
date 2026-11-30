@@ -58,7 +58,7 @@ Guidelime.registerGuide([==[
 [G 56.67,47.35 Westfall]Parler à *Eclaireur Riell* au sommet de la tour \\ Accepter [QA214 Les masques rouges en soie]
 [OC][G 42.65,71.38 Westfall][L 56.45,69.98 Westfall][L 56.43,74.34 Westfall][L 59.38,74.18 Westfall][L 60.87,74.36 Westfall][L 60.9,77.64 Westfall][L 63.44,77.34 Westfall][L 65.2,75.29 Westfall][L 63.59,72.86 Westfall][L 63.83,70.13 Westfall]Farmer *Gnolls* au sud de la colline des Sentinelles en formant un groupe pour les Mortemines \\ Une fois votre groupe formé, se rendre à Moonbrook
 [OC][G 42.55,71.69 Westfall]Entrer dans la cache des Defias avec votre groupe
-[O]Tuer *Defias*. Les fouiller pour leurs *masques rouges en soie* \\ Vous pouvez aussi valider ceci dans les Mortemines \\ [QC214,1 Les masques rouges en soie]
+[O]Tuer *Défias*. Les fouiller pour leurs *masques rouges en soie* \\ Vous pouvez aussi valider ceci dans les Mortemines \\ [QC214,1 Les masques rouges en soie]
 [G 42.19,82.82 Westfall]Tuer *Contremaître Crispechardon*. Le fouiller pour son *Badge* \\ Se valide À L'EXTÉRIEUR du donjon \\ [QC167,1 Oh, mon frère…]
 [O][L 42.19,82.82 Westfall]Tuer *Mineurs squelettes*, *Dynamiteurs morts-vivant* et *Excavateurs morts-vivant*. Les fouiller pour leurs *Cards* \\ NOTE : cette quête ne donne PAS d'expérience bonus comme les autres quêtes de donjon et prend bien plus de temps. Envisager de la passer si votre groupe est d'accord \\ Se valide À L'EXTÉRIEUR du donjon \\ [QC168,1 À la recherche de Cartes du Syndicat des Mineurs]
 [OC][G 40.79,79.3,25 Westfall][G 39.98,77.89,20 Westfall]Suivre les points de passage lime dans l'ordre

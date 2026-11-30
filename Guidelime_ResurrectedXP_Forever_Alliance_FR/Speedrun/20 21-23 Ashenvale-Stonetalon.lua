@@ -59,7 +59,7 @@ Guidelime.registerGuide([==[
 [G 39.59,36.31 Ashenvale]Tuer *Dal Griffe-de-sang*. Le fouiller pour son *Crâne* \\ *Dal Griffe-de-sang* patrouille au village de Thistlefur \\ [QC1054,1 Diminution de la menace]
 [O]Tuer et fouiller les coureurs Patte-fantôme croisés en quêtant. Garder les *Steaks de loup* obtenus. Il vous en faudra 10 pour une quête de cuisine plus tard \\ Récupérer [CI1015,10]
 [OC][G 27.5,60.76,8 Ashenvale]Monter la colline à côté du grand arbre, à droite de l'entrée du sanctuaire de la Cicatrice de feu \\ Sauter par-dessus la racine et longer la droite pour éviter d'aggro les monstres
-[G 25.27,60.68 Ashenvale]Tuer *Ilkrud Magthrull*. Le fouiller pour son *Tome* \\ *Ilkrud Magthrull* lance *Gardiens d'Ilkrud*, un sort de 5 secondes qui invoque 2 marcheurs du Vide. L'interrompre si possible \\ S'ouvrir une sortie si besoin pour pouvoir tout réinitialiser avec *Succube* \\ [QC973,1 La Tour d'Althalaxx]
+[G 25.27,60.68 Ashenvale]Tuer *Ilkrud Magthrull*. Le fouiller pour son *Grimoire* \\ *Ilkrud Magthrull* lance *Gardiens d'Ilkrud*, un sort de 5 secondes qui invoque 2 marcheurs du Vide. L'interrompre si possible \\ S'ouvrir une sortie si besoin pour pouvoir tout réinitialiser avec *Succube* \\ [QC973,1 La Tour d'Althalaxx]
 [OC][G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT973 La Tour d'Althalaxx]
 [A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [OC][G 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Rendre [QT1035 Le lac Tombeciel]

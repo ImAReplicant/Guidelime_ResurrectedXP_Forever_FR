@@ -34,7 +34,7 @@ Guidelime.registerGuide([==[
 [OC]En quêtant au marais des Chagrins, attention à *Explorateurs de Pierrêche* : on les trouve sur les routes et dans les camps dispersés dans la zone. \\ Bien qu'inoffensifs seuls, toute action hostile envers eux VOUS ACTIVE LE FLAG JcJ[TAR862-]
 [OC][L 13.96,61.67 Swamp of Sorrows]Tuer *Jeunes dragonnets* et *Dragonnets rêveurs*. Les fouiller pour leurs *Grains de poussière de rêve* \\ Vous ne trouverez pas assez de *Whelps* pour finir cette quête en une passe : continuer avec d'autres quêtes \\ [QC1116,1 De la Poussière de rêve dans les marécages]
 [G 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Accepter [QA1396 Des créatures sauvages rôdent]
-[O]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Khadgar's Essays* \\ Le taux de chute de cet objet est très faible. Ne pas faire de détour pour cette quête \\ [QC1364,1 Les ordres de Mazen] \\ (ignorer si vous êtes au-dessus du niveau 40)
+[O]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Essais de Khadgar* \\ Le taux de chute de cet objet est très faible. Ne pas faire de détour pour cette quête \\ [QC1364,1 Les ordres de Mazen] \\ (ignorer si vous êtes au-dessus du niveau 40)
 [G 22.35,50.44 Swamp of Sorrows]Parler à *Père Tuttle* \\ Cela lancera une quête d'escorte \\ Accepter [QA93585 Ma Lumière à moi]
 [G 25.98,31.41 Swamp of Sorrows]Escorter *Père Tuttle* jusqu'au Havre \\ [QC93585,1 Ma Lumière à moi]
 [G 26.06,31.44 Swamp of Sorrows]Parler à *Magtoor* \\ Rendre [QT93585 Ma Lumière à moi] \\ Accepter [QA1389 Les cristaux de draenéthyste]

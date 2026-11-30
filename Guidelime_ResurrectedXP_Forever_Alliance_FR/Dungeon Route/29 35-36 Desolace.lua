@@ -49,7 +49,7 @@ Guidelime.registerGuide([==[
 [G 33.2,31.6 Desolace]Tuer *Pinceurs Claquesecs* et *Rampants Claquesecs*. Les fouiller pour *Clé d'argent de Rackmore* \\ [QC6161,1 Revendiquer le trésor de Rackmore !]
 [OC]Tuer *Scorpashis mordeurs* et *Flagellants scorpashis*. Les fouiller pour leur *Venin* \\ Tuer *Vieux kodos*. Les fouiller pour leurs *Peaux* \\ Vous devrez peut-être tuer *Basilics Mâchesables* pour forcer l'apparition de *Scorpashis mordeurs* et *Flagellants scorpashis* \\ [QC1459,1 Des réactifs pour les Récupérateurs] \\ [QC1459,2 Des réactifs pour les Récupérateurs]
 [G 60.86,61.86 Desolace]Parler à *Smeed Fouillevis* \\ Accepter [QA5561 Le rassemblement des kodos]
-[G 69.4,73.4 Desolace]Tuer *Magram Centaurs*. Les fouiller pour leurs *Oreilles* \\ Continuer à tuer *Magram Centaurs* jusqu'à atteindre la réputation *amicale* avec les centaures du clan Gelkis \\ [QC1387,1 La prime aux centaures] \\ [QC1382,1 Une étrange alliance]
+[G 69.4,73.4 Desolace]Tuer *Centaures Magram*. Les fouiller pour leurs *Oreilles* \\ Continuer à tuer *Centaures Magram* jusqu'à atteindre la réputation *amicale* avec les centaures du clan Gelkis \\ [QC1387,1 La prime aux centaures] \\ [QC1382,1 Une étrange alliance]
 [G 69.4,73.4 Desolace]Fouiller *Oreilles de centaure* sur les centaures Magram. [QC1387,1 La prime aux centaures]
 [G 36.23,79.25 Desolace]Parler à *Uthek la Sage* \\ Rendre [QT1382 Une étrange alliance] \\ Accepter [QA1384 Raid sur les Kolkar]
 [OC][L 69.4,73.4 Desolace]Farmer jusqu'à ce que votre pierre de foyer soit rechargée

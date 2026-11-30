@@ -47,7 +47,7 @@ Guidelime.registerGuide([==[
 [A Human,Warlock][G 49.87,42.65 Elwynn Forest]Parler à *Drusilla La Salle* \\ Rendre [QT3105 Lettre contaminée] \\ Accepter [QA1598 Le Tome dérobé] \\ Apprendre *Immolation*
 [A Human,Warlock][A Hardcore][G 56.7,44 Elwynn Forest]Ouvrir *Livres dérobés*. Le fouiller pour *Puissance du Vide* \\ [QC1598,1 Le Tome dérobé]
 [A Human,Warlock][A Softcore][G 56.7,44 Elwynn Forest]Ouvrir *Livres dérobés*. Le fouiller pour *Puissance du Vide* \\ [QC1598,1 Le Tome dérobé]
-[A Human,Warlock][A Softcore][OC][L 49.53,43.49 Elwynn Forest]Mourir et réapparaître auprès du Gardien des esprits \\ S'il n'y a pas de *Defias* à proximité, revenir en courant[TAR6491-]
+[A Human,Warlock][A Softcore][OC][L 49.53,43.49 Elwynn Forest]Mourir et réapparaître auprès du Gardien des esprits \\ S'il n'y a pas de *Défias* à proximité, revenir en courant[TAR6491-]
 [A Human,Warlock][G 49.87,42.65 Elwynn Forest]Parler à *Drusilla La Salle* \\ Rendre [QT1598 Le Tome dérobé]
 [A Human,Warlock][OC]Lancer *Invocation d'un diablotin*
 [OC]Tuer *Kobolds*. Les fouiller pour leurs *Livres dérobés* \\ [QC91743,1 Rongeurs retors]
