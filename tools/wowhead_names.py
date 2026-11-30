@@ -7,7 +7,7 @@ Wowhead n'expose pas d'API publique : on utilise les deux endpoints JSON que ser
 Le nom anglais du tooltip sert de verification (search renvoie aussi des homonymes).
 
 Usage : python3 tools/wowhead_names.py [--limit N] [--delay S] [--check [--limit N]]
-Sortie : glossaire/trad/29-wowhead.json (section "noms"), fusionne par build_fr.py.
+Sortie : glossaire/trad/machine/wowhead.json (section "noms"), fusionne par build_fr.py.
 """
 import argparse
 import contextlib
@@ -25,7 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_fr import RANK, Translator, meme_nom, pluralize_fr, singular_candidates  # noqa: E402
 
 GL = os.path.join(ROOT, "glossaire")
-OUT = os.path.join(GL, "trad", "29-wowhead.json")
+OUT = os.path.join(GL, "trad", "machine", "wowhead.json")
 SEARCH = "https://www.wowhead.com/forever/search/suggestions-template?q=%s"
 TOOLTIP = "https://nether.wowhead.com/forever/tooltip/%s/%s?locale=%s"
 AGENT = "Mozilla/5.0 (X11; Linux x86_64)"
@@ -117,8 +117,9 @@ def suspect(name, fr, keys):
 
 
 def check(keys, en_ids, limit):
-    """Divergences entre les noms Wowhead FR et le dump client (30-client.json)."""
-    client = json.load(open(os.path.join(GL, "trad", "30-client.json"), encoding="utf-8"))["noms"]
+    """Divergences entre les noms Wowhead FR et le dump client (machine/client.json)."""
+    client = json.load(open(os.path.join(GL, "trad", "machine", "client.json"),
+                            encoding="utf-8"))["noms"]
     bad = [(n, fr) for n, fr in sorted(client.items()) if suspect(n, fr, keys)]
     print("entrees client suspectes (sans reseau) :", len(bad))
     for n, fr in bad:
@@ -198,6 +199,7 @@ def main():
     print("noms a interroger :", len(todo), "| deja resolus par Wowhead :", len(done))
 
     def save():
+        os.makedirs(os.path.dirname(OUT), exist_ok=True)
         json.dump({"noms": done}, open(OUT, "w", encoding="utf-8"),
                   ensure_ascii=False, indent=0, sort_keys=True)
 

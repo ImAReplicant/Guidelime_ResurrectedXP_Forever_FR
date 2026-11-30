@@ -33,7 +33,7 @@ le tableau ci-dessous indique seulement la source de chaque type de texte.
 
 | Élément | Source de la traduction |
 |---|---|
-| Instructions hors balises | glossaire manuel (`glossaire/trad/`) — 100 % des occurrences |
+| Instructions hors balises | glossaire manuel (`glossaire/trad/manuel/`) — 100 % des occurrences |
 | Titres de quêtes | base `questsDB_frFR` + `import_sv.py` + `import_dump.py` |
 | Noms de PNJ / objets / objets interactifs | bases frFR de Guidelime + résolution par identifiant + Wowhead Forever + dump client + glossaire |
 | Titres de guides, détails de guides | glossaire manuel — 100 % |
@@ -41,7 +41,7 @@ le tableau ci-dessous indique seulement la source de chaque type de texte.
 Ce qui reste en anglais est volontaire : ce sont les noms propres absents des bases frFR de Guidelime —
 contenu ajouté par WoW Forever (que le client français affiche aussi en anglais) **et** quelques PNJ/objets
 classiques que ces bases ne couvrent pas (ex. `Stitches`, « Balafreux » en français). Un nom traduit à la
-main dans `glossaire/trad/33-noms-verifies.json` est prioritaire. La liste exacte est dans
+main dans `glossaire/trad/correction/noms-verifies.json` est prioritaire. La liste exacte est dans
 `RAPPORT-traduction.md`.
 
 **Ne sont jamais modifiés** : les codes de balises, les identifiants de quêtes/objectifs, les coordonnées,
@@ -75,20 +75,20 @@ Les unités restant à traduire sont listées par `RAPPORT-traduction.md`, rég�
    résolution par cette règle est publiée en tableau dans `RAPPORT-traduction.md`, section « Noms
    abrégés résolus par suffixe », parce que c'est la règle la plus heuristique de la chaîne ;
 5. **titres de quêtes** cités dans la prose, via `questsDB_frFR` puis les dictionnaires de quêtes
-   importés (`30-client.json`, `32-sv.json`, `31-quetes-manuelles.json`).
+   importés (`machine/client.json`, `machine/sv.json`, `manuel/quetes-31.json`).
 
 Le résultat est écrit dans `glossaire/auto_noms_ids.json` (nom → nom FR), `glossaire/name_ids.json`
 (nom → identifiant), `glossaire/quest_ids.json` (titre de quête → id) et `glossaire/en_ids.json`
 (identifiant → nom anglais), tous régénérés par `extract.py`.
 
-Les noms importés du client (`30-client.json`) sont appariés par identifiant et ne remplacent jamais un nom
-des bases Guidelime frFR : `build_fr.py` écarte les entrées en conflit, elles ne servent que pour le contenu
-absent de ces bases. `29-wowhead.json` reçoit le même traitement.
+Les noms importés du client (`machine/client.json`) sont appariés par identifiant et ne remplacent jamais un
+nom des bases Guidelime frFR : `build_fr.py` écarte les entrées en conflit, elles ne servent que pour le
+contenu absent de ces bases. `machine/wowhead.json` reçoit le même traitement.
 
-Une correction manuelle de nom va dans un fichier **numéroté après 32** (`33-noms-verifies.json`) : elle
-gagne sur ces sources. Le build échoue si deux fichiers **dont aucun n'est une source appariée** donnent
-deux valeurs pour la même clé, et se contente d'un avertissement quand une source appariée écrase une
-correction manuelle placée trop tôt.
+Une correction manuelle de nom va dans le palier **`correction/`** (`correction/noms-verifies.json`) : elle
+gagne sur tout le reste, sans message. Le build échoue si deux fichiers du palier `manuel/` donnent deux
+valeurs pour la même clé, et se contente d'un avertissement quand une source machine écrase une entrée
+manuelle placée dans `manuel/`.
 
 ### Compléter les noms restants via Wowhead (sans lancer WoW)
 
@@ -107,13 +107,13 @@ sur le nom anglais, puis repli sur le singulier (`Al'Aketh Healers` → `Al'Aket
 al'aketh », re-pluralisé). Le nom anglais renvoyé par la recherche est comparé au nom cherché avant
 d'appeler le tooltip (la recherche renvoie aussi des homonymes) ; pour un identifiant déjà apparié
 (`name_ids.json`), c'est `en_ids.json` qui sert de contrôle, sans requête. Sortie :
-`glossaire/trad/29-wowhead.json`, numéroté **avant** les fichiers issus du client (`30-client.json`,
-`32-sv.json`, `33-noms-verifies.json`) pour que ceux-ci restent prioritaires. Le tool est reprenable
+`glossaire/trad/machine/wowhead.json`, dans le palier machine : les fichiers du client et des
+SavedVariables y sont fusionnés **après** lui, donc ils restent prioritaires. Le tool est reprenable
 (les noms déjà résolus ne sont pas réinterrogés) et limitable : `--limit N`, `--delay S` ; sur un 403 de
 Wowhead il patiente puis reprend là où il s'était arrêté.
 
 `python3 tools/wowhead_names.py --check` compare, lui, les noms Wowhead aux noms lus dans le client
-(`30-client.json`) et liste les divergences : écarts de capitalisation (`Une Note chiffonnée` côté
+(`machine/client.json`) et liste les divergences : écarts de capitalisation (`Une Note chiffonnée` côté
 Wowhead) et entrées client douteuses, où un objectif de quête a été pris pour un nom propre.
 
 Le client reste la référence d'affichage ; il reste nécessaire pour les sorts et les quelques PNJ absents
@@ -130,8 +130,8 @@ python3 tools/import_dump.py ~/.../WTF/Account/<COMPTE>/SavedVariables/Guidelime
 python3 tools/build_fr.py && python3 tools/validate.py
 ```
 
-`import_dump.py` écrit `glossaire/trad/30-client.json` (sections `noms` et `quetes`) et `import_sv.py`
-`glossaire/trad/32-sv.json`, fusionnés comme les autres fichiers de glossaire. À relancer après chaque
+`import_dump.py` écrit `glossaire/trad/machine/client.json` (sections `noms` et `quetes`) et `import_sv.py`
+`glossaire/trad/machine/sv.json`, fusionnés comme les autres fichiers de glossaire. À relancer après chaque
 ajout de guide.
 
 `import_dump.py` écarte trois familles de paires et compte chaque cause dans sa sortie
@@ -161,11 +161,23 @@ traduction sans Guidelime installé.
 1. Remplacer les fichiers de `Speedrun/`, `Dungeon Route/`, `Riverglades/` par la nouvelle version.
 2. Relancer les trois commandes ci-dessus.
 3. Les chaînes déjà traduites sont conservées (mémoire de traduction) ; `RAPPORT-traduction.md` liste
-   uniquement ce qui reste à traduire, à ajouter dans un nouveau fichier `glossaire/trad/NN.json`.
+   uniquement ce qui reste à traduire, à ajouter dans un nouveau fichier de `glossaire/trad/manuel/`.
 
 ### Format du glossaire
 
-`glossaire/trad/*.json`, fusionnés par ordre alphabétique :
+`glossaire/trad/` contient trois paliers, fusionnés dans cet ordre — une clé du palier suivant écrase
+celle du précédent :
+
+| Palier | Contenu | Fusionné |
+|---|---|---|
+| `manuel/` | traductions écrites à la main (`clauses-00.json`, `noms-05.json`…) | en premier |
+| `machine/` | `wowhead.json`, puis `client.json`, puis `sv.json` : la référence d'affichage | au milieu |
+| `correction/` | `noms-verifies.json` : corrections assumées — écrase **tout**, machine comme manuel | en dernier |
+
+Le nom d'un fichier ne porte donc **aucune priorité** : `<section>-<lot>.json` sert seulement à retrouver
+un lot dans un `ls`. Pour ajouter une traduction, créer un fichier dans `manuel/` (ou compléter un lot
+existant) ; une correction d'un nom machine va dans `correction/`. Chaque fichier porte une ou plusieurs
+sections :
 
 ```json
 {

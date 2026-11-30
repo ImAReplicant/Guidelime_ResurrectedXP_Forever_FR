@@ -6,7 +6,7 @@ Certains addons mettent en cache les titres de quetes lus dans le client, par id
 hors ligne, en complement du dump Guidelime_FR_Dump.
 
 Usage : python3 tools/import_sv.py <dossier SavedVariables>
-Sortie : glossaire/trad/32-sv.json (section "quetes")
+Sortie : glossaire/trad/machine/sv.json (section "quetes")
 """
 import glob
 import json
@@ -44,7 +44,8 @@ def main():
 
     # pas de section "noms" : les liens |Hitem:| des addons de sacs ne sont pas un appariement
     # fiable (Benedict's Chest -> « Caillou brut ») et les bases Guidelime font foi sur les noms
-    path = os.path.join(GL, "trad", "32-sv.json")
+    path = os.path.join(GL, "trad", "machine", "sv.json")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     json.dump({"quetes": quetes}, open(path, "w", encoding="utf-8"),
               ensure_ascii=False, indent=0, sort_keys=True)
     print("recupere dans les SavedVariables : %d titres de quetes -> %s" % (len(quetes), path))

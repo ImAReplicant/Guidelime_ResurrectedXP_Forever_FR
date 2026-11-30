@@ -100,7 +100,8 @@ rouge (`release.py --selftest` exige cette section). La section créée est un *
 
 - **Ne jamais éditer un fichier généré** : `Guidelime_ResurrectedXP_Forever_Alliance_FR/`,
   `RAPPORT-traduction.md`, `glossaire/{cles,name_ids,quest_ids,en_ids,auto_*}.json`,
-  `glossaire/trad/{29,30,32}-*.json`, `Guidelime_FR_Dump/`. On édite la source, puis on relance la chaîne.
+  `glossaire/trad/{machine,correction}/`, `Guidelime_FR_Dump/`. On édite la source, puis on relance la
+  chaîne.
 - **Toute modification d'un guide sous `upstream/` exige `build_fr.py` + `validate.py` dans le même
   commit** : la CI échoue sinon (« fichiers générés non à jour »).
 - Le français du guide est à l'**infinitif** en début d'instruction (« Parler à », « Cocher »), et le
@@ -115,17 +116,15 @@ rouge (`release.py --selftest` exige cette section). La section créée est un *
 - **Ne jamais traduire** les noms de zones dans `[G …]`/`[L …]`, les classes/races de `[A …]`/`[GA …]`,
   ni `[F …]`/`[P …]` (clés de recherche de Guidelime). `[S …]`/`[H …]` restent en anglais par choix.
 - Pas de commentaire dans le code Python/Lua produit ; les commentaires existants expliquent un « pourquoi ».
-- `glossaire/trad/` est fusionné par ordre alphabétique (le dernier fichier gagne) : `merge_trad()`
-  **fait échouer le build** dès que deux fichiers **dont aucun n'est une source appariée** donnent des
-  valeurs différentes pour la même clé. Une clé recopiée à l'identique passe, et une source appariée par
-  identifiant (`29-wowhead.json`, `30-client.json`) peut toujours être corrigée à la main dans un
-  fichier tardif comme `33-noms-verifies.json` : c'est le chemin documenté pour un nom faux. Dans
-  l'autre sens — une correction placée dans un fichier précoce, écrasée par une source appariée — le
-  build l'annonce sans échouer. `32-sv.json` est **écrit par `import_sv.py`** : il est du côté machine
-  pour le conflit de valeurs (le filtre qui écarte les noms déjà couverts par les bases ne vise que la
-  section `noms`, que `32-sv.json` ne contient plus). Une correction manuelle doit donc aller dans un
-  fichier **numéroté après 32** (`33-…`), sinon c'est la valeur du client qui l'emporte (avec un
-  avertissement).
+- `glossaire/trad/` est fusionné **par paliers**, pas par nom de fichier : `manuel/`, puis `machine/`
+  (`wowhead.json`, `client.json`, `sv.json`), puis `correction/`. Une clé du palier suivant écrase celle
+  du précédent ; le nom d'un fichier ne porte aucune priorité. `merge_trad()` **fait échouer le build**
+  dès que deux fichiers du palier `manuel/` donnent des valeurs différentes pour la même clé (une clé
+  recopiée à l'identique passe). Une source machine qui écrase une entrée de `manuel/` est annoncée sans
+  échouer ; le palier `correction/` écrase **tout** sans rien dire, machine comme manuel — c'est son rôle,
+  et le chemin documenté pour un nom faux (`correction/noms-verifies.json`). Un `.json` posé à la racine de
+  `trad/` n'est **pas** fusionné : le build l'annonce et l'ignore, comme une section mal nommée (un
+  `"guide"` au lieu de `"guides"`).
 - La section de `CHANGELOG.md` d'une version est **lue par les joueurs** : les détails d'outillage
   (`glossaire/`, `tools/`, `CI`, `RAPPORT-`) vont dans le corps du commit, pas dans le journal.
   `release.py` échoue si la section de la version courante manque et avertit si elle cite de l'outillage.
@@ -187,8 +186,9 @@ courante.
 
 - Le texte d'objectif sous un `[QC…]` vient de Questie et du client : un `|4personnage tué:personnages
   tués;` affiché en jeu est un défaut des données de la quête, pas du guide (identique en anglais).
-- `glossaire/trad/30-client.json` ne peut être régénéré qu'avec un dump client (`gen_dump.py` +
-  `import_dump.py`) ; sinon on le corrige à la main et `validate.py` signale les entrées douteuses.
+- `glossaire/trad/machine/client.json` ne peut être régénéré qu'avec un dump client (`gen_dump.py` +
+  `import_dump.py`) ; sinon on corrige à la main dans `correction/` et `validate.py` signale les entrées
+  douteuses.
 - `wowhead_names.py` est limité par le débit de Wowhead : lancer par lots (`--limit`, `--delay`), il
   reprend là où il s'est arrêté et patiente sur un 403.
 - Le contrôle de syntaxe Lua de `validate.py` n'a lieu **qu'en CI** (le workflow installe `lua5.1`) ou

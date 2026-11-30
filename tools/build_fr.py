@@ -19,12 +19,16 @@ from addon import ADDON, OUT, TOC, DIRS  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GL = os.path.join(ROOT, "glossaire")
-DUMP = "30-client.json"
-WOWHEAD = "29-wowhead.json"
-SV = "32-sv.json"
-# sources ecrites par un outil, pas une decision humaine : la base Guidelime fait foi sur leurs noms,
-# et un desaccord avec un fichier manuel n'est pas une erreur (le fichier tardif corrige)
-APPARIEES = (DUMP, WOWHEAD, SV)
+# paliers fusionnes dans cet ordre : une cle du palier suivant ecrase celle du precedent. Le nom du
+# fichier ne porte donc aucune priorite — seule la section, pour retrouver un lot dans un `ls`.
+MANUEL = "manuel"          # traductions ecrites a la main
+MACHINE = "machine"        # bases Guidelime, Wowhead, dump client : la reference d'affichage
+CORRECTION = "correction"  # corrections assumees d'une source machine (chemin documente)
+PALIERS = (MANUEL, MACHINE, CORRECTION)
+# ordre des sources machine : la derniere fait foi. Le client voit le jeu, il bat Wowhead ; les
+# titres de quetes memorises par d'autres addons battent le dump du client. Pas de numero dans ces
+# noms : la priorite est ici, pas dans un tri alphabetique.
+MACHINE_ORDRE = ("wowhead.json", "client.json", "sv.json")
 EN = os.path.join(ROOT, "upstream", "Guidelime_ResurrectedXP_Forever_Alliance")
 SEP = "\\" * 2
 TAG = re.compile(r"\[([^\]]*)\]")
@@ -105,51 +109,70 @@ def load(name):
 
 
 def merge_trad(directory=None, auto=None):
-    """Fusionne glossaire/trad/*.json par ordre alphabetique. Deux fichiers dont aucun n'est une
-    source appariee (APPARIEES) qui donnent des valeurs differentes pour la meme cle font echouer le
-    build ; une source appariee peut, elle, etre corrigee a la main dans un fichier tardif — c'est le
-    chemin documente pour un nom faux (33-noms-verifies.json). `auto` : noms deja couverts par les
-    bases Guidelime (par defaut auto_noms.json ; le test en fournit un)."""
+    """Fusionne les trois paliers de glossaire/trad/ : manuel, puis machine, puis correction.
+    Deux fichiers du meme palier manuel qui donnent des valeurs differentes pour la meme cle font
+    echouer le build ; une source machine qui ecrase une entree manuelle le signale (la base
+    Guidelime fait foi sur les noms) ; le palier correction ecrase tout sans rien dire, machine
+    comme manuel — c'est le chemin documente pour un nom faux (correction/noms-verifies.json).
+    `auto` : noms deja couverts par les bases Guidelime (par defaut auto_noms.json ; le test en
+    fournit un)."""
     merged = {"clauses": {}, "noms": {}, "quetes": {}, "guides": {}, "details": {}}
     auto = load("auto_noms.json") if auto is None else auto
     d = directory or os.path.join(GL, "trad")
     origin = {}
     messages = []  # (texte, fatal) : un seul point d'impression, un seul format a retoucher
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
-        if not f.endswith(".json"):
-            continue
-        data = json.load(open(os.path.join(d, f), encoding="utf-8"))
-        for key in merged:
-            items = data.get(key, {})
-            if key == "noms" and f in APPARIEES:
-                # sources appariees par identifiant : les bases Guidelime font foi
-                items = {k: v for k, v in items.items() if k.lower() not in auto}
-            for k, v in items.items():
-                if k in merged[key] and merged[key][k] != v:
-                    src = origin[(key, k)]
-                    if f in APPARIEES:
-                        if src in APPARIEES:
-                            # deux sources appariees divergent : la derniere gagne, le dire
-                            messages.append(("glossaire : %s de %s ecrase la source appariee %s : %r"
-                                             % (key, f, src, k), False))
-                        else:
-                            # une source appariee ecrase une correction manuelle : avertir, pas echouer
-                            messages.append(("glossaire : %s de %s ecrase une correction manuelle"
-                                             " de %s : %r" % (key, f, src, k), False))
-                    elif src not in APPARIEES:
-                        # deux decisions humaines qui se contredisent : c'est une erreur
-                        messages.append(("glossaire : %s de %s contredit %s : %r"
-                                         % (key, f, src, k), True))
-                merged[key][k] = v
-                origin[(key, k)] = f
+        if f.endswith(".json"):
+            # un fichier pose a la racine serait ignore en silence : c'est le piege a eviter
+            messages.append(("glossaire : %s ignore, a ranger dans un des paliers (%s)"
+                             % (f, ", ".join(PALIERS)), False))
+    for palier in PALIERS:
+        pd = os.path.join(d, palier)
+        fichiers = [f for f in sorted(os.listdir(pd)) if f.endswith(".json")] \
+            if os.path.isdir(pd) else []
+        if palier == MACHINE:
+            # un fichier machine inconnu passe apres les trois sources connues
+            fichiers.sort(key=lambda f: (MACHINE_ORDRE.index(f) if f in MACHINE_ORDRE
+                                         else len(MACHINE_ORDRE), f))
+        for f in fichiers:
+            nom = palier + "/" + f
+            data = json.load(open(os.path.join(pd, f), encoding="utf-8"))
+            inconnues = sorted(set(data) - set(merged))
+            if inconnues:
+                # une faute de frappe sur le nom d'une section perdrait ses traductions en silence
+                messages.append(("glossaire : %s ignore la section %s (attendues : %s)"
+                                 % (nom, ", ".join(inconnues), ", ".join(merged)), False))
+            for key in merged:
+                items = data.get(key, {})
+                if key == "noms" and palier == MACHINE:
+                    # sources appariees par identifiant : les bases Guidelime font foi
+                    items = {k: v for k, v in items.items() if k.lower() not in auto}
+                for k, v in items.items():
+                    if k in merged[key] and merged[key][k] != v:
+                        src, src_palier = origin[(key, k)]
+                        if palier == MANUEL and src_palier == MANUEL:
+                            # deux decisions humaines qui se contredisent : c'est une erreur
+                            messages.append(("glossaire : %s de %s contredit %s : %r"
+                                             % (key, nom, src, k), True))
+                        elif palier == MACHINE and src_palier == MACHINE:
+                            # deux sources machine divergent : la derniere gagne, le dire
+                            messages.append(("glossaire : %s de %s ecrase la source machine %s : %r"
+                                             % (key, nom, src, k), False))
+                        elif palier == MACHINE:
+                            # une source machine ecrase une entree manuelle : avertir, pas echouer
+                            messages.append(("glossaire : %s de %s ecrase une entree manuelle"
+                                             " de %s : %r" % (key, nom, src, k), False))
+                        # une correction ecrase sans rien dire : c'est son role
+                    merged[key][k] = v
+                    origin[(key, k)] = (nom, palier)
     fatales = 0
     for text, fatal in messages:
         print(text)
         fatales += fatal
     if fatales:
         # un message par cle : trois fichiers en desaccord sur une cle comptent deux conflits
-        raise SystemExit("glossaire : %d conflit(s) de valeurs entre fichiers de glossaire/trad/"
-                         " (aucun des deux n'est une source appariee)" % fatales)
+        raise SystemExit("glossaire : %d conflit(s) de valeurs dans le palier %s"
+                         % (fatales, MANUEL))
     return merged
 
 
@@ -608,12 +631,16 @@ def selftest_heuristiques():
 
 
 def selftest_merge_trad():
-    """Fusion du glossaire : conflits entre fichiers et priorite des sources appariees."""
-    # une cle definie deux fois dans glossaire/trad/ doit faire echouer le build
+    """Fusion du glossaire : conflits dans un palier, priorite entre paliers."""
     tmp = tempfile.mkdtemp(prefix="trad-")
     # base Guidelime simulee : le test ne depend d'aucune donnee du depot (et une cle absente de
     # la vraie base le prouve — si le parametre disparait, la cle survit et le test echoue)
     auto = {"zzz test name": "Nom de base"}
+    for palier in PALIERS:
+        os.makedirs(os.path.join(tmp, palier))
+
+    def ecrire(palier, nom, data):
+        json.dump(data, open(os.path.join(tmp, palier, nom), "w", encoding="utf-8"))
 
     def fusionne():
         """merge_trad sur le dossier de test : (resultat, sortie). Un SystemExit est renvoye, pas leve."""
@@ -625,45 +652,45 @@ def selftest_merge_trad():
             return exc, out.getvalue()
 
     try:
-        for name, value in (("01.json", "Aller à {N}"), ("02.json", "Voir {N}")):
-            json.dump({"clauses": {"Talk to {N}": value}},
-                      open(os.path.join(tmp, name), "w", encoding="utf-8"))
+        # deux fichiers du meme palier manuel qui se contredisent : erreur, le message nomme les deux
+        ecrire(MANUEL, "clauses-01.json", {"clauses": {"Talk to {N}": "Aller à {N}"}})
+        ecrire(MANUEL, "clauses-02.json", {"clauses": {"Talk to {N}": "Voir {N}"}})
         resultat, sortie = fusionne()
         assert isinstance(resultat, SystemExit), "cle en conflit : SystemExit attendu"
-        # le message doit nommer le fichier qui gagnait avant, sinon il faut fouiller 35 fichiers
-        assert "de 02.json contredit 01.json" in sortie, sortie
-        # une source appariee par identifiant ne remplace pas la base Guidelime ; un fichier
-        # manuel, si (meme cle : la source appariee est ecartee avant la fusion, sans conflit)
-        json.dump({"noms": {"Zzz Test Name": "Faux"}},
-                  open(os.path.join(tmp, "29-wowhead.json"), "w", encoding="utf-8"))
-        os.unlink(os.path.join(tmp, "02.json"))
-        os.unlink(os.path.join(tmp, "01.json"))
-        assert "Zzz Test Name" not in fusionne()[0]["noms"], "29-wowhead.json ecrase la base"
-        json.dump({"noms": {"Zzz Test Name": "Nom verifie"}},
-                  open(os.path.join(tmp, "33-noms-verifies.json"), "w", encoding="utf-8"))
-        assert fusionne()[0]["noms"]["Zzz Test Name"] == "Nom verifie", "le glossaire manuel perd"
-        # corriger a la main un nom venu du dump client est le chemin documente : pas un conflit
-        json.dump({"noms": {"Bogus Name": "Nom faux"}},
-                  open(os.path.join(tmp, "30-client.json"), "w", encoding="utf-8"))
-        json.dump({"noms": {"Bogus Name": "Nom corrigé"}},
-                  open(os.path.join(tmp, "33-noms-verifies.json"), "w", encoding="utf-8"))
-        assert fusionne()[0]["noms"]["Bogus Name"] == "Nom corrigé", "correction manuelle refusee"
-        # une source appariee qui ecrase une correction manuelle doit le dire, sans echouer
-        json.dump({"noms": {"Manual Name": "Manuel"}},
-                  open(os.path.join(tmp, "05.json"), "w", encoding="utf-8"))
-        json.dump({"noms": {"Manual Name": "Wowhead"}},
-                  open(os.path.join(tmp, "29-wowhead.json"), "w", encoding="utf-8"))
+        assert "de manuel/clauses-02.json contredit manuel/clauses-01.json" in sortie, sortie
+        os.unlink(os.path.join(tmp, MANUEL, "clauses-02.json"))
+        os.unlink(os.path.join(tmp, MANUEL, "clauses-01.json"))
+        # une source machine ne remplace pas la base Guidelime (la cle est ecartee avant la fusion)
+        ecrire(MACHINE, "wowhead.json", {"noms": {"Zzz Test Name": "Faux"}})
+        assert "Zzz Test Name" not in fusionne()[0]["noms"], "la source machine ecrase la base"
+        # une correction ecrase la source machine sans rien dire : c'est son role
+        ecrire(MACHINE, "client.json", {"noms": {"Bogus Name": "Nom faux"}})
+        ecrire(CORRECTION, "noms-verifies.json", {"noms": {"Bogus Name": "Nom corrigé"}})
+        fusion, sortie = fusionne()
+        assert fusion["noms"]["Bogus Name"] == "Nom corrigé", "correction refusee"
+        assert "Bogus Name" not in sortie, sortie
+        # une source machine qui ecrase une entree manuelle doit le dire, sans echouer
+        ecrire(MANUEL, "noms-05.json", {"noms": {"Manual Name": "Manuel"}})
+        ecrire(MACHINE, "wowhead.json", {"noms": {"Manual Name": "Wowhead"}})
         fusion, sortie = fusionne()
         assert fusion["noms"]["Manual Name"] == "Wowhead"
-        assert "ecrase une correction manuelle" in sortie, sortie
-        # deux sources appariees qui divergent : la derniere gagne, mais pas en silence
-        json.dump({"noms": {"Zzz Src Name": "Wowhead"}},
-                  open(os.path.join(tmp, "29-wowhead.json"), "w", encoding="utf-8"))
-        json.dump({"noms": {"Zzz Src Name": "Dump client"}},
-                  open(os.path.join(tmp, "30-client.json"), "w", encoding="utf-8"))
+        assert "ecrase une entree manuelle" in sortie, sortie
+        # deux sources machine qui divergent : la derniere gagne, mais pas en silence
+        ecrire(MACHINE, "wowhead.json", {"noms": {"Zzz Src Name": "Wowhead"}})
+        ecrire(MACHINE, "client.json", {"noms": {"Zzz Src Name": "Dump client"}})
         fusion, sortie = fusionne()
         assert fusion["noms"]["Zzz Src Name"] == "Dump client"
-        assert "ecrase la source appariee 29-wowhead.json" in sortie, sortie
+        assert "ecrase la source machine machine/wowhead.json" in sortie, sortie
+        # un json laisse a la racine du glossaire n'est pas ignore en silence
+        ecrire("", "99.json", {"clauses": {"Orphan": "Orphelin"}})
+        fusion, sortie = fusionne()
+        assert "Orphan" not in fusion["clauses"], "fichier hors palier fusionne"
+        assert "99.json ignore" in sortie, sortie
+        # une section mal nommee (guides -> guide) est signalee au lieu de perdre ses traductions
+        ecrire(MANUEL, "guides-09.json", {"guide": {"Westfall": "Marche de l'Ouest"}})
+        fusion, sortie = fusionne()
+        assert "Westfall" not in fusion["guides"]
+        assert "manuel/guides-09.json ignore la section guide" in sortie, sortie
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
@@ -674,14 +701,14 @@ def selftest_aucune_ecriture():
     garde = {k: globals()[k] for k in ("GL", "EN", "OUT", "ROOT")}
     try:
         gl = os.path.join(base, "gl")
-        os.makedirs(os.path.join(gl, "trad"))
+        os.makedirs(os.path.join(gl, "trad", MANUEL))
         json.dump({"clauses": {"Talk to {N}": 1}, "noms": {}, "quetes": {}, "guides": {}},
                   open(os.path.join(gl, "cles.json"), "w", encoding="utf-8"))
         json.dump({}, open(os.path.join(gl, "auto_noms.json"), "w", encoding="utf-8"))
         json.dump({}, open(os.path.join(gl, "auto_quetes.json"), "w", encoding="utf-8"))
         # traduction volontairement sans {N} pour un original qui en porte un
         json.dump({"clauses": {"Talk to {N}": "Parler sans placeholder"}},
-                  open(os.path.join(gl, "trad", "00.json"), "w", encoding="utf-8"))
+                  open(os.path.join(gl, "trad", MANUEL, "clauses-00.json"), "w", encoding="utf-8"))
         for d in DIRS:
             os.makedirs(os.path.join(base, "en", d))
             open(os.path.join(base, "en", d, "01.lua"), "w", encoding="utf-8").write(
@@ -786,7 +813,7 @@ def main():
            "Genere par `tools/build_fr.py`. Voir `README-FR.md` pour la politique de traduction.", "",
            "Les elements restants sont volontairement laisses en anglais : contenu ajoute par WoW Forever",
            "ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une entree dans",
-           "`glossaire/trad/*.json` puis relancer `tools/build_fr.py`.", "",
+           "`glossaire/trad/manuel/*.json` puis relancer `tools/build_fr.py`.", "",
            "| Element | Distincts | Traduits | Reste | Occurrences restantes |",
            "|---|---|---|---|---|",
            "| Clauses | %d | %d | %d | %d / %d (%.1f%%) |" % (

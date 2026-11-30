@@ -71,9 +71,5 @@
 "Wetlands/Hillsbrad": "Les Paluns/Hautebrande",
 "Riverglades I (Standalone Dungeon)": "Riverglades I (donjon autonome)",
 "Riverglades I (Standalone Speedrun)": "Riverglades I (speedrun autonome)"
-},
-"clauses": {
-"(Skip if you are already in Dustwallow Marsh)": "(ignorer si vous êtes déjà au marais de Dustwallow)",
-"(Only if you are in Farholde Keep)": "(uniquement si vous êtes au donjon de Farholde)"
 }
 }

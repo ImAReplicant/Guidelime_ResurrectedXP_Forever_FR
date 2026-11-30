@@ -4,7 +4,7 @@ Genere par `tools/build_fr.py`. Voir `README-FR.md` pour la politique de traduct
 
 Les elements restants sont volontairement laisses en anglais : contenu ajoute par WoW Forever
 ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une entree dans
-`glossaire/trad/*.json` puis relancer `tools/build_fr.py`.
+`glossaire/trad/manuel/*.json` puis relancer `tools/build_fr.py`.
 
 | Element | Distincts | Traduits | Reste | Occurrences restantes |
 |---|---|---|---|---|

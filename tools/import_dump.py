@@ -3,7 +3,7 @@
 
 Usage : python3 tools/import_dump.py <SavedVariables/Guidelime_FR_Dump.lua>
         python3 tools/import_dump.py --selftest
-Sortie : glossaire/trad/30-client.json (fusionne comme les autres glossaires)
+Sortie : glossaire/trad/machine/client.json (fusionne comme les autres glossaires)
          sections "noms" (objets/PNJ) et "quetes" (titres de quetes)
 """
 import json
@@ -150,7 +150,8 @@ def main():
         if fr:
             quetes[title] = fr
 
-    path = os.path.join(GL, "trad", "30-client.json")
+    path = os.path.join(GL, "trad", "machine", "client.json")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     json.dump({"noms": noms, "quetes": quetes}, open(path, "w", encoding="utf-8"),
               ensure_ascii=False, indent=0, sort_keys=True)
     print("importes depuis le client : %d noms, %d titres de quetes | ecartes : %d identifiant,"
