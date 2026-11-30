@@ -61,7 +61,7 @@ Guidelime.registerGuide([==[
 [G 69.45,40.39 Stormwind City]Parler à *Brohann Ventrabière* \\ Rendre [QT1469 L'histoire de Rhapsody]
 [A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Réapprendre les sorts de votre familier. Apprendre Résistance au Feu (rang 4) et Résistance à l'Ombre (rang 3)[TAR2879-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 68.99,30.96,30 Stormwind City]Go to the Deeprun Tram entrance in Stormwind
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 68.99,30.96,30 Stormwind City]Aller à l'entrée du tram des profondeurs à Hurlevent
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 68.99,30.96 Stormwind City]Prendre le tram vers Forgefer
 [A Mage][OC]Se téléporter à Forgefer
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]

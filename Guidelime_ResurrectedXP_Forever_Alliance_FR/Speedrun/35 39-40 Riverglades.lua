@@ -163,7 +163,7 @@ Tuer *Mystiques des Carmines*, *Trappeurs des Carmines* et *Brutes des Carmines*
 [O][L 39.57,74.65 Riverglades]Si vous avez obtenu *Le groin de Snargl*, parler à *Cédric Dalton*. \\ Rendre [QT94679 Le groin de Snargl]
 [OC][L 37.73,76.02 Riverglades]Parler à *Goren Grislhomme*. \\ [V]Vendre les objets inutiles et réparer votre équipement.[TAR272435-]
 [G 41.17,62.93 Riverglades]Parler à *Halligan Turner*. \\ Rendre [QT94931 Scies volées] \\ Rendre [QT94843 De la graine à la pousse]
-[A Softcore][OC][L 43.93,58.31 Riverglades]Die to the murlocs and respawn at the graveyard. \\ S'asseoir (/sit) en combat pour mourir plus vite.
+[A Softcore][OC][L 43.93,58.31 Riverglades]Mourir face aux murlocs et réapparaître au cimetière. \\ S'asseoir (/sit) en combat pour mourir plus vite.
 [A Softcore][OC][L 62.05,83.56 Riverglades]Talk to the *Spirit Healer* in Farholde Keep to resurrect there[TAR6491-]
 [O][L 61.82,83.08 Riverglades]Parler à *Sœur Rowland* dans la chapelle. \\ Rendre [QT96084 Quelque chose dans l'eau] \\ Accepter [QA96085 Contamination en amont]
 [G 63.84,82.23 Riverglades]Parler à *Tessa Aube-Radieuse*. \\ Rendre [QT95913 Digne d'une princesse] \\ Accepter [QA95961 Peur parentale]

@@ -57,7 +57,7 @@ Guidelime.registerGuide([==[
 [A Warlock][O][L 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F]Theramore[TAR6706-] \\ Si vous êtes déjà au marais de Dustwallow, cocher cette étape de vol.
 [A Warlock][G 62.51,35.45 The Barrens]Si vous avez capturé l'esprit, voler de Theramore à Cabestan et apporter *Rubis de Felhas* et *Esprit de gangrechien emprisonné* à *Menara Taillevide* dans la tour au-dessus de la ville. Les retirer d'abord de la banque si besoin. \\ Rendre [QT4962 Un éclat de gangrechien] \\ Si vous avez passé la chasse au chien de gangre, cocher cette étape.
 [A Warlock][G 67.48,51.3 Dustwallow Marsh]Si vous avez visité *Menara*, revenir en vol à Theramore depuis Cabestan avec *Bragok* pour le bateau du port de Menethil. \\ Si vous avez déjà dépassé Theramore et passé ce détour, cocher cette étape.
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.46,56.3 Dustwallow Marsh]Go to the Theramore dock
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.46,56.3 Dustwallow Marsh]Aller au quai de Theramore
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 71.46,56.3 Dustwallow Marsh]Prendre le bateau vers le port de Menethil
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]

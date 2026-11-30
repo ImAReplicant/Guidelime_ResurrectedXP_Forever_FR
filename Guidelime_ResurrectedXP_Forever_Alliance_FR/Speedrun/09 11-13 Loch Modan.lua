@@ -15,7 +15,7 @@ Guidelime.registerGuide([==[
 [OC][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ [V]Acheter jusqu'à 2 *Petites bourses brunes* chez elle si besoin[TAR1682-]
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][L 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Lait glacé*. Viser environ 20[TAR6734-]
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat]
-[OR][L 36.72,41.97 Loch Modan]Parler à *Montagnard Kadrell* \\ Accepter [QA1339 La mission du Montagnard Foudrepique][QT1338-] \\ If Kadrell will not offer *Mountaineer Stormpike's Task* and you took *Stormpike's Order* early, abandon *Stormpike's Order* if it is still in your log, then accept the Task. You can pick up the Order again after turning in the Task.
+[OR][L 36.72,41.97 Loch Modan]Parler à *Montagnard Kadrell* \\ Accepter [QA1339 La mission du Montagnard Foudrepique][QT1338-] \\ Si Kadrell ne propose pas *La mission du Montagnard Foudrepique* et que vous avez pris *La mission de Foudrepique* trop tôt, abandonner *La mission de Foudrepique* si elle est encore dans votre journal, puis accepter la Task. Vous pourrez reprendre l'Order après avoir rendu la Task.
 [G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le [P Thelsamar] point de vol[TAR1572-]
 [OC][G 24.78,70.17,10 Loch Modan]Passer par ce point de passage
 [OC][G 23.73,75.52,15 Loch Modan]Monter le chemin de terre puis sauter dans le bunker

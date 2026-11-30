@@ -4,7 +4,7 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 41-42 Terres ingrates]
 [OC][G 7.27,62.53,25 Wetlands]Se rendre au quai du port de Menethil
-[OC][G 5.08,63.41 Wetlands]Go to the Menethil Harbor dock
+[OC][G 5.08,63.41 Wetlands]Aller au quai du port de Menethil
 [OC][L 5.08,63.41 Wetlands]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers Theramore
 [OC]Vous allez faire les Souilles de Tranchebauge. Commencer à chercher un groupe en allant vers le donjon
 [G 66.59,45.22 Dustwallow Marsh]Parler à *Janene l'aubergiste* \\ Lier votre pierre de foyer à [S Theramore][TAR6272-]

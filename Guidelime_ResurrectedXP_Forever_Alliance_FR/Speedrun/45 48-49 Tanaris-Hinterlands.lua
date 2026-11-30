@@ -31,7 +31,7 @@ Guidelime.registerGuide([==[
 [G 51.05,26.87 Tanaris]Parler à *Saupoudr* \\ Rendre [QT2606 De bon goût] \\ Accepter [QA2641 L'ingrédient secret de Sprinkle]
 [G 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Rendre [QT82 Enquête au Repaire nuisible]
 [L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers [F Theramore]
-[OC][G 71.4,56.1 Dustwallow Marsh]Go to the Theramore dock
+[OC][G 71.4,56.1 Dustwallow Marsh]Aller au quai de Theramore
 [OC][L 71.4,56.1 Dustwallow Marsh]Prendre le bateau vers le port de Menethil
 [OC][G 9.49,59.69 Wetlands]Aller à l'endroit indiqué
 [OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers les Hinterlands [F]Pic des Aigles[TAR1571-]

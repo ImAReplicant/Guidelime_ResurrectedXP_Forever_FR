@@ -4,7 +4,7 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 42-44 Strangleronce/Marais des Chagrins]
 [A Mage][OC]Se téléporter à Forgefer
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh]Go to the Theramore dock \\ (ignorer si vous êtes déjà à Forgefer)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh]Aller au quai de Theramore \\ (ignorer si vous êtes déjà à Forgefer)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 71.4,56.1 Dustwallow Marsh]Prendre le bateau vers le port de Menethil \\ (ignorer si vous êtes déjà à Forgefer)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Aller à l'emplacement indiqué (ignorer si vous êtes déjà à Forgefer)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Forgefer \\ (ignorer si vous êtes déjà à Forgefer : cocher l'étape)[TAR1571-]
@@ -45,7 +45,7 @@ Guidelime.registerGuide([==[
 [O][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Kill *Shadowforge Dwarves*. Loot them for *Ryedol's Lucky Pick* and *Unstudied Artifacts* \\ You don't have to loot all *Unstudied Artifacts* now \\ [QC719,1 Un nain et ses outils]
 [O]Kill *Shadowforge Dwarves* for *Unstudied Artifacts* while in the camp (you will finish any remaining artifacts at Murdaloc's camp later). \\ [QC97617,1 Safety Checks]
 [G 53.03,33.94 Badlands]Cliquer sur *Carte chiffonnée* au sol \\ Accepter [QA720 Un signe d'espoir]
-[G 53.03,34.66 Badlands]Click the *Explorers' League Supplies* inside the tent. Loot it for the *Explorers' League Mining Helmet* \\ [QC97617,2 Safety Checks]
+[G 53.03,34.66 Badlands]Cliquer sur *Explorers' League Supplies* dans la tente. Le fouiller pour *Explorers' League Mining Helmet* \\ [QC97617,2 Safety Checks]
 [G 43.46,30.54,40 Badlands]Kill *Shadowforge Dwarves*. Loot them for *Ryedol's Lucky Pick* and *Unstudied Artifacts* \\ You don't have to loot all *Unstudied Artifacts* now \\ [QC719,1 Un nain et ses outils]
 [OC][G 66.92,23.45,50 Badlands]Se rendre au camp Kosh
 [G 66.92,23.45 Badlands][L 66.6,21.49 Badlands][L 66.6,22.03 Badlands][L 66.16,21.89 Badlands]Fouiller *Caisse de fournitures* au sol \\ Les *Caisse de fournitures* peuvent apparaître à quelques endroits du camp Kosh \\ [QC718,1 Mirages]

@@ -45,7 +45,7 @@ Place the *Farmers' Mementos* on the *Graves* west of Elbrim's Farm \\ [QC94829,
 [G 49.65,47.53,15 Riverglades][G 48.68,47.06,20 Riverglades][G 47.57,49.63,20 Riverglades][G 47.7,47.37 Riverglades]Descendre par le trou. \\ Parler à *Apprentie Claire*. \\ Ne pas attaquer *Frappe-orteils*. L'attaquer vous active le flag JcJ. \\ Accepter [QA95643 Purge indifférenciée] \\ Accepter [QA95642 Abominables magies]
 [OC][G 47.22,51.41,40 Riverglades]Aller vers les ritualistes du Crépuscule et les brutes imprégnées.
 [L 47.22,51.41 Riverglades]Kill *Twilight Ritualists* and *Empowered Brutes*, and use the *Crystal Catalyst* on *Twilight Ritualists*, *Empowered Brutes*, and *Ritual Circles* while fighting (using it puts you in combat; prioritize *Ritual Circles* for more progress). \\ [QC95643,2 Purge indifférenciée] \\ [QC95643,1 Purge indifférenciée][UI269990-]
-[L 47.22,51.41 Riverglades]Finish using the *Crystal Catalyst* on *Twilight Ritualists*, *Empowered Brutes*, and *Ritual Circles* to absorb their magic (puts you in combat; prioritize *Ritual Circles*). \\ [QC95642,1 Abominables magies][UI269990-]
+[L 47.22,51.41 Riverglades]Finir d'utiliser *Catalyseur de cristal* sur *Ritualistes du Crépuscule*, *Brutes imprégnées* et *Catalyseur de cristal* pour absorber leur magie (vous met en combat ; donner la priorité à *Catalyseur de cristal*). \\ [QC95642,1 Abominables magies][UI269990-]
 [G 47.53,49.74,20 Riverglades][G 47.7,47.36 Riverglades]Descendre par le trou. \\ Parler à *Apprentie Claire* dans la cage. \\ Rendre [QT95643 Purge indifférenciée] \\ Rendre [QT95642 Abominables magies] \\ Accepter [QA95562 Des têtes à couper]
 [O][L 44.64,51.07 Riverglades]Tuer *Chogg'Zac* et *Zac*. \\ *Chogg'Zac* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. L'ignorer annule aussi *Une troublante découverte*. \\ Les fouiller pour *Tête de Chogg* et *Tête de Zac*. \\ Aggro soigneusement les *Ogres* devant lui pour les combattre séparément. \\ [QC95562,1 Des têtes à couper] \\ [QC95562,2 Des têtes à couper]
 [O][L 47.64,47.29 Riverglades]Si vous avez obtenu les deux têtes, retourner dans les cryptes et descendre par le trou. \\ Parler à *Apprentie Claire*. \\ Rendre [QT95562 Des têtes à couper] \\ Accepter [QA94884 Une troublante découverte]
@@ -163,7 +163,7 @@ Tuer *Mystiques des Carmines*, *Trappeurs des Carmines* et *Brutes des Carmines*
 [O][L 39.57,74.65 Riverglades]Si vous avez obtenu *Le groin de Snargl*, parler à *Cédric Dalton*. \\ Rendre [QT94679 Le groin de Snargl]
 [OC][L 37.73,76.02 Riverglades]Parler à *Goren Grislhomme*. \\ [V]Vendre les objets inutiles et réparer votre équipement.[TAR272435-]
 [G 41.17,62.93 Riverglades]Parler à *Halligan Turner*. \\ Rendre [QT94931 Scies volées] \\ Rendre [QT94843 De la graine à la pousse]
-[A Softcore][OC][L 43.93,58.31 Riverglades]Die to the murlocs and respawn at the graveyard. \\ S'asseoir (/sit) en combat pour mourir plus vite.
+[A Softcore][OC][L 43.93,58.31 Riverglades]Mourir face aux murlocs et réapparaître au cimetière. \\ S'asseoir (/sit) en combat pour mourir plus vite.
 [A Softcore][OC][L 62.05,83.56 Riverglades]Talk to the *Spirit Healer* in Farholde Keep to resurrect there[TAR6491-]
 [O][L 61.82,83.08 Riverglades]Parler à *Sœur Rowland* dans la chapelle. \\ Rendre [QT96084 Quelque chose dans l'eau] \\ Accepter [QA96085 Contamination en amont]
 [G 63.84,82.23 Riverglades]Parler à *Tessa Aube-Radieuse*. \\ Rendre [QT95913 Digne d'une princesse] \\ Accepter [QA95961 Peur parentale]
@@ -187,7 +187,7 @@ Tuer *Mystiques des Carmines*, *Trappeurs des Carmines* et *Brutes des Carmines*
 [A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier[TAR2879-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Go to the Deeprun Tram entrance in Stormwind
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Aller à l'entrée du tram des profondeurs à Hurlevent
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer \\ Monter votre *Secourisme* si besoin en attendant le tram
 [A Mage][OC]Se téléporter à Forgefer
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Accepter [QA525 D'autres mystères]

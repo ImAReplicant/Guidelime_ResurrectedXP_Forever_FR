@@ -34,7 +34,7 @@ Guidelime.registerGuide([==[
 [L 50.96,27.24 Tanaris]Parler à *Shreev* \\ Accepter [QA1189 La sécurité d'abord]
 [A Hunter][O]Après avoir apprivoisé *Brûlepatte affamée*, combattre avec lui en traversant les plaines Chatoyantes pour apprendre *Célérité (rang 2)*. Cocher ce rappel quand vous apprenez Ruée ou reprendre votre familier habituel.
 [A Hunter][OC][G 47.7,27.04,50 Tanaris]Passer par ce point de passage
-[A Hunter][OC][G 53.45,24.29 Tanaris]Go to the *Starving Blisterpaw* area
+[A Hunter][OC][G 53.45,24.29 Tanaris]Aller dans la zone de *Brûlepatte affamée*
 [A Hunter][O][L 53.45,24.29 Tanaris]Lancer *Apprivoiser une bête* sur un *Brûlepatte affamée* pour l'apprivoiser \\ Tick this step off once tamed or if you are skipping the tame \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [OC][G 78.06,77.13 Thousand Needles]Se rendre aux plaines Chatoyantes
 [G 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Rendre [QT1137 Des nouvelles pour Fizzle]

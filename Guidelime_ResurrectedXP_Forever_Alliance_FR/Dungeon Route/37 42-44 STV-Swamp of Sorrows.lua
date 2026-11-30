@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 44-46 Riverglades/Krol'dok]
-[O][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Buy the following items for a 3300XP quest turn in, only if you plan on completing the Krol'dok Stronghold dungeon soon \\ Ignorer cette étape si vous ne voulez rien acheter \\ Récupérer [CI4304,4] \\ Récupérer [CI3575,12][TAR9859-][TAR8720-][TAR8671-]
+[O][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter les objets suivants pour un rendu de quête à 3300 xp, uniquement si vous comptez faire le donjon Krol'dok Stronghold bientôt \\ Ignorer cette étape si vous ne voulez rien acheter \\ Récupérer [CI4304,4] \\ Récupérer [CI3575,12][TAR9859-][TAR8720-][TAR8671-]
 [OC][G 35.9,60.17 Ironforge]Aller à l'endroit indiqué
 [OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer les objets suivants de votre banque : \\ *Plan de Kravel* \\ *Echantillon de gemme elfique* \\ *Tiare de Perenolde* (si vous l'avez) \\ *Tomes d'Alterac* (si vous l'avez)[TAR2461-]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]

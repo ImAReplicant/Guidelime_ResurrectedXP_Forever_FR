@@ -7,7 +7,7 @@ Guidelime.registerGuide([==[
 [O][L 52.14,30.43 Winterspring]Parler à *Jaron Sculptepierre* \\ Accepter [QA4861 Les Indomptables enragés] \\ (ignorer si vous êtes déjà au Mont Hyjal)
 [O][L 66.4,47.2 Winterspring][L 61.16,24.29 Winterspring]Kill and loot any *Chimaeras* and *Owls* \\ [QC92859,1 Shroud of the Winter Wilds] \\ [QC92859,2 Shroud of the Winter Wilds] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [O][L 60.78,37.8 Winterspring]Parler à *Evie Tourbouillon* \\ Rendre [QT92859 Shroud of the Winter Wilds] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
-[O][A IT281234<1][L 60.78,37.8 Winterspring]Talk to *Evie Whirlbrew* if you already completed *Shroud of the Winter Wilds* and have no *Potion of Winterspring Shrouding* left \\ Collect 5 *Chillwind Chimaera Fur* and 5 *Winterspring Owl Feathers* and turn in the repeatable quest before entering Darkwhisper Gorge \\ Accepter [QA98462 Shroud of the Winter Wilds] \\ Rendre [QT98462 Shroud of the Winter Wilds] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
+[O][A IT281234<1][L 60.78,37.8 Winterspring]Talk to *Evie Whirlbrew* if you already completed *Shroud of the Winter Wilds* and have no *Potion of Winterspring Shrouding* left \\ Récolter 5 *Chillwind Chimaera Fur* et 5 *Winterspring Owl Feathers* et rendre la quête répétable avant d'entrer dans Darkwhisper Gorge \\ Accepter [QA98462 Shroud of the Winter Wilds] \\ Rendre [QT98462 Shroud of the Winter Wilds] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [OC]Aller au sud jusqu'à Dun Mandarr \\ (si vous avez pris Les Indomptables enragés)
 [OC][L 58.99,59.78 Winterspring]Cliquer sur *Caisse endommagée* au sol \\ Rendre [QT4861 Les Indomptables enragés] \\ Accepter [QA4863 Les Indomptables enragés] \\ (ignorer si vous êtes déjà au Mont Hyjal)
 [O][L 58.99,59.78 Winterspring]Cliquer sur *Caisse endommagée* au sol \\ Accepter [QA4863 Les Indomptables enragés] \\ (ignorer si vous êtes déjà au Mont Hyjal)
@@ -17,10 +17,10 @@ Guidelime.registerGuide([==[
 [O][L 63.07,59.48 Winterspring]Parler à *Ranshalla* \\ Rendre [QT979 Trouver Ranshalla] \\ Passer la quête d'escorte suivante \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [O][L 65.52,60.29 Winterspring]Tuer *Chouettards affolés*, *Chouettards lunaires* et *Chouettards berserks*. Les fouiller pour *Amulette de la plume bleue* \\ [QC4864,2 Les Indomptables enragés] \\ (uniquement si vous avez rendu la partie précédente) \\ (ignorer si vous êtes déjà au Mont Hyjal)
 [O][L 31.27,45.16 Winterspring]If you turned in *The New Springs* (980) and have not accepted *Strange Sources*, visit *Donova Snowden* before crossing Darkwhisper Gorge \\ Accepter [QA4842 Sources étranges] \\ (ignorer si vous êtes déjà au Mont Hyjal)
-[O][L 59.88,73.95 Winterspring]Explore Darkwhisper Gorge. You can do this without aggroing any of the nearby Elites \\ [QC4842,1 Sources étranges] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
-[OC]Use the *Potion of Winterspring Shrouding* to avoid getting killed by the elite demons \\ Do not enter Darkwhisper Gorge without a *Potion of Winterspring Shrouding* — if you have none, complete the repeatable *Shroud of the Winter Wilds* quest at *Evie Whirlbrew* in Everlook first \\ (ignorer si vous êtes déjà au Mont Hyjal)[UI281234-]
+[O][L 59.88,73.95 Winterspring]Explorer Darkwhisper Gorge. Vous pouvez le faire sans attirer les élites proches \\ [QC4842,1 Sources étranges] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
+[OC]Use the *Potion of Winterspring Shrouding* to avoid getting killed by the elite demons \\ Ne pas entrer dans Darkwhisper Gorge sans *Potion of Winterspring Shrouding* — si vous n'en avez pas, terminer d'abord la quête répétable *Shroud of the Winter Wilds* chez *Evie Tourbouillon* à Everlook \\ (ignorer si vous êtes déjà au Mont Hyjal)[UI281234-]
 [OC][L 59.9,77.3 Winterspring][L 61.2,80.8 Winterspring][L 58.3,81.7 Winterspring][L 55.8,81.9 Winterspring][L 54.6,84.4 Winterspring][L 51.3,84.1 Winterspring]Suivre les points de passage lime dans l'ordre \\ (ignorer si vous êtes déjà au Mont Hyjal)
-[OC][L 47.63,81.63 Winterspring]Cross the Darkwhisper Gorge into Hyjal \\ (ignorer si vous êtes déjà au Mont Hyjal)[UI281234-]
+[OC][L 47.63,81.63 Winterspring]Traverser Darkwhisper Gorge jusqu'au Mont Hyjal \\ (ignorer si vous êtes déjà au Mont Hyjal)[UI281234-]
 [G 79.92,70.63 Mount Hyjal]Parler à *Quintus Wainworth* \\ Rendre [QT92842 A Cousin Abroad] (de *Officier de l'Aube d'argent Purecarde* aux Maleterres de l'Ouest si vous l'avez pris) \\ Accepter [QA96833 Venom Maws]
 [G 75.27,77.49 Mount Hyjal]Cliquer sur *Loose Cog* au sol \\ Accepter [QA94479 One Person's Trash]
 [G 73.37,81.84 Mount Hyjal]Parler à *Ketharas* \\ Rendre [QT96833 Venom Maws] \\ Rendre [QT94479 One Person's Trash] \\ Rendre [QT91952 The Source of the Corruption] (de *Greta Sabot-de-mousse* à Gangrebois si vous l'avez pris) \\ Accepter [QA96796 Woods Workshop] \\ Accepter [QA95569 Hope for Hatchlings] \\ Accepter [QA95568 Seeds for a New Season]
@@ -33,10 +33,10 @@ Guidelime.registerGuide([==[
 [G 62.96,83.12 Mount Hyjal]Utiliser *Bag of Enchanted Seeds* sur *Ruined Catapult* \\ [QC93747,2 Violence Into Verdure][UI269944-]
 [G 55.59,84.16 Mount Hyjal]Parler à *Thylaen* \\ Accepter [QA91923 Celastrus the Bitter]
 [G 54.08,84.26 Mount Hyjal]Parler à *Hyacinth* \\ Accepter [QA91754 Rub Some Dirt In It] \\ Accepter [QA91755 Leaves to Ligatures]
-[G 55.02,82.69 Mount Hyjal]Parler à *Bluebell* \\ Get the Tainted Foothills Flight Path [P][TAR260626-]
+[G 55.02,82.69 Mount Hyjal]Parler à *Bluebell* \\ Prendre le point de vol de Tainted Foothills [P][TAR260626-]
 [O]Look for small patches of soil with a faint blue glow and loot *Untainted Soil* \\ [QC91754,1 Rub Some Dirt In It]
 [G 73.32,81.72 Mount Hyjal]Parler à *Ketharas* \\ Rendre [QT93747 Violence Into Verdure]
-[OC]Kill *Tainted Shrubberies*, loot them for their *Leaves* \\ Don't go out of your way to complete this quest for now \\ [QC91755,1 Leaves to Ligatures]
+[OC]Kill *Tainted Shrubberies*, loot them for their *Leaves* \\ Ne pas faire de détour pour terminer cette quête pour l'instant \\ [QC91755,1 Leaves to Ligatures]
 [OC][G 63.45,65.94,40 Mount Hyjal][G 65.32,63.94,30 Mount Hyjal]Suivre les points de passage lime dans l'ordre
 [OC][G 62.41,61.46,50 Mount Hyjal]Se diriger vers *Kaylaena*
 [G 60.17,61.32 Mount Hyjal]Parler à *Kaylaena Springwhisper* \\ Rendre [QT96796 Woods Workshop] \\ Accepter [QA92008 Premiere Parts] \\ Accepter [QA92594 Kindling, Kinda]
@@ -54,7 +54,7 @@ Guidelime.registerGuide([==[
 [G 53.73,84.35 Mount Hyjal]Utiliser *Herbal Soil Poultice* sur *Fraxinus* \\ [QC91770,1 Bark Bite][UI247963-]
 [G 53.67,84.36 Mount Hyjal]Parler à *Fraxinus* \\ Rendre [QT91770 Bark Bite] \\ Rendre [QT90487 Ancient Allies] \\ Accepter [QA92959 The Dying Ancients]
 [OC][G 54.86,84.5 Mount Hyjal]Parler à *Thylaen* \\ Rendre [QT91923 Celastrus the Bitter]
-[G 62.26,78.69 Mount Hyjal]Click on the *Corrupted Tree* to summon *Sunderbark*. After you defeat him, right click his corpse \\ This is an elite quest, he casts *Entangling Roots* and has about 3 times more HP than a normal mob \\ [QC92959,1 The Dying Ancients]
+[G 62.26,78.69 Mount Hyjal]Cliquer sur *Corrupted Tree* pour invoquer *Sunderbark*. Après l'avoir vaincu, faire un clic droit sur son cadavre \\ This is an elite quest, he casts *Entangling Roots* and has about 3 times more HP than a normal mob \\ [QC92959,1 The Dying Ancients]
 [G 53.67,84.36 Mount Hyjal]Parler à *Fraxinus* \\ Rendre [QT92959 The Dying Ancients]
 [OC][L 53.67,84.36 Mount Hyjal]Parler à *Fraxinus* \\ Accepter [QA95766 Fine Feathered Friend] \\ (si vous avez déjà rendu Celastrus the Bitter)
 [OC][L 48.32,85.82 Mount Hyjal]Parler à *Curious Crow* \\ Rendre [QT95766 Fine Feathered Friend]
@@ -99,7 +99,7 @@ Guidelime.registerGuide([==[
 [O][L 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT4842 Sources étranges]
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Accepter [QA5128 Paroles du Grand Chef]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 66.3,2.9 Felwood][L 62.33,36.64 Winterspring][L 54.97,82.83 Mount Hyjal]Prendre le vol vers [F]Moonglade from *Maethrya* in Everlook or *Bluebell* in Mount Hyjal \\ From western Winterspring, take the furbolg tunnel through Felwood instead
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 66.3,2.9 Felwood][L 62.33,36.64 Winterspring][L 54.97,82.83 Mount Hyjal]Prendre le vol vers [F]Moonglade from *Maethrya* in Everlook or *Bluebell* in Mount Hyjal \\ Depuis l'ouest du Berceau-de-l'Hiver, prendre plutôt le tunnel furbolg à travers Gangrebois
 [G 56.19,30.38 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT92612 Aid from Moonglade] \\ Accepter [QA96209 The Ancient, Orokai]
 [G 41.49,43.7 Moonglade]Parler à *Orokai* \\ Rendre [QT96209 The Ancient, Orokai] \\ Accepter [QA95006 Stolen Power]
 [G 40.66,43.61 Moonglade]Talk to *Orokai*, then wait until the roleplay completes \\ [QC95006,1 Stolen Power]
@@ -112,7 +112,7 @@ Guidelime.registerGuide([==[
 [OC][L 62.33,36.64 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers [F]Tainted Foothills[TAR11138-]
 [OC][G 63.45,65.94,40 Mount Hyjal][G 65.32,63.94,30 Mount Hyjal]Suivre les points de passage lime dans l'ordre
 [OC][G 62.41,61.46,50 Mount Hyjal]Se diriger vers *Kaylaena*
-[G 60.43,62.18 Mount Hyjal]Deliver the *Crate of Exotic Parts* to *Kaylaena* \\ The crate will periodically damage and slow you but you can keep jumping to avoid it! \\ [QC92009,1 Crate Expectations]
+[G 60.43,62.18 Mount Hyjal]Livrer *Crate of Exotic Parts* à *Kaylaena* \\ The crate will periodically damage and slow you but you can keep jumping to avoid it! \\ [QC92009,1 Crate Expectations]
 [G 60.17,61.36 Mount Hyjal]Parler à *Kaylaena Springwhisper* \\ Rendre [QT92594 Kindling, Kinda] \\ Rendre [QT92009 Crate Expectations] \\ Accepter [QA92011 Rubble Rummage]
 [G 73.3,81.72 Mount Hyjal]Parler à *Ketharas* \\ Rendre [QT93773 The Pact] \\ Accepter [QA96930 The Capricious Corvid] \\ Accepter [QA92171 Taking to New Heights]
 [G 48.32,85.8 Mount Hyjal]Parler à *Curious Crow* \\ Rendre [QT96930 The Capricious Corvid] \\ Accepter [QA96931 Heading Up the Mountain]
@@ -126,16 +126,16 @@ Guidelime.registerGuide([==[
 [G 18.76,61.94 Mount Hyjal]Parler à *Eluneth* \\ Accepter [QA90865 Eyes of the Watchers]
 [O]Tuer *Hyjal Owls*. Les fouiller pour leurs *Plumes* \\ Loot any *Hyjal Owl Nests* you see for *Feathers* \\ The *Hyjal Owl Nests* are found in the short trees with yellow leaves \\ [QC95027,1 Feathers in Flight]
 [G 20.62,71.63 Mount Hyjal]Parler à *Brerufa* \\ Accepter [QA93952 Balance Through Strength]
-[O]Loot *Deadwood Tribal Beads* as you kill the *Furbolgs* \\ Each 8 you loot will award 600xp \\ Récupérer [CI263439,8]
+[O]Loot *Deadwood Tribal Beads* as you kill the *Furbolgs* \\ Chaque fois que vous en fouillez 8, vous gagnez 600 xp \\ Récupérer [CI263439,8]
 [G 30.1,78.4,50 Mount Hyjal]Tuer *Deadwood Den Guardians* \\ [QC93952,1 Balance Through Strength]
 [G 30.1,78.4,50 Mount Hyjal][G 20.59,71.64 Mount Hyjal]Parler à *Brerufa* \\ Rendre [QT93952 Balance Through Strength] \\ Accepter [QA92111 Of Friend and Fur]
 [OC][G 21.02,74.28,20 Mount Hyjal]Passer par ce point de passage
 [OC][G 20.74,77.58,20 Mount Hyjal]Entrer dans la grotte
 [G 21.09,80.06 Mount Hyjal]Parler à *Osi Mistpaw* \\ Rendre [QT92111 Of Friend and Fur] \\ Accepter [QA93831 Sweetpaw Jam]
 [OC][G 20.74,77.58,20 Mount Hyjal]Passer par ce point de passage
-[OC][G 21.02,74.28,20 Mount Hyjal]Exit the cave
+[OC][G 21.02,74.28,20 Mount Hyjal]Sortir de la grotte
 [G 30.1,78.4,50 Mount Hyjal][G 35.9,76.2,50 Mount Hyjal][G 35.3,74.2,30 Mount Hyjal][G 25.5,74.71 Mount Hyjal]Parler à *Personal Survival Pack* \\ Rendre [QT96559 Supply Drop] \\ Accepter [QA93383 Contents Under Pressure]
-[G 25.91,74.28 Mount Hyjal]Click on the *Personal Survival Pack* and wait for it to discharge \\ [QC93383,1 Contents Under Pressure]
+[G 25.91,74.28 Mount Hyjal]Cliquer sur *Personal Survival Pack* et attendre qu'il se décharge \\ [QC93383,1 Contents Under Pressure]
 [G 25.53,74.62 Mount Hyjal]Parler à *Personal Survival Pack* \\ Rendre [QT93383 Contents Under Pressure]
 [G 35.3,74.2,30 Mount Hyjal]Loot *Bear Berries* from the ground in the valley \\ [QC93831,1 Sweetpaw Jam]
 [OC][G 21.02,74.28,20 Mount Hyjal]Passer par ce point de passage
@@ -148,7 +148,7 @@ Guidelime.registerGuide([==[
 [G 20.88,79.9 Mount Hyjal]Parler à *Suma Mossmane* \\ Accepter [QA93825 Barkbound Blessings]
 [O]Loot *Moonveil Moss* from the trees on your way to the Deadwood Furbolgs \\ [QC93825,1 Barkbound Blessings]
 [OC][G 20.74,77.58,20 Mount Hyjal]Passer par ce point de passage
-[OC][G 21.02,74.28,20 Mount Hyjal]Exit the cave
+[OC][G 21.02,74.28,20 Mount Hyjal]Sortir de la grotte
 [G 30.1,78.4,50 Mount Hyjal]Tuer *Deadwood Fel-Tenders* et *Totemics* \\ [QC93826,2 Deal Dread to Deadwood] \\ [QC93826,1 Deal Dread to Deadwood]
 [G 35.3,74.2,30 Mount Hyjal]Tuer *Hyjal Owls*. Les fouiller pour leurs *Plumes* \\ Loot any *Hyjal Owl Nests* you see for *Feathers* \\ The *Hyjal Owl Nests* are found in the short trees with yellow leaves \\ [QC95027,1 Feathers in Flight]
 [G 35.26,77.62 Mount Hyjal]Loot *Moonveil Moss* from the trees on your way back to the den \\ [QC93825,1 Barkbound Blessings]
@@ -157,7 +157,7 @@ Guidelime.registerGuide([==[
 [G 20.86,79.84 Mount Hyjal]Parler à *Suma Mossmane* \\ Rendre [QT93825 Barkbound Blessings]
 [G 21.77,79.37 Mount Hyjal]Parler à *Elder Pinespeaker* \\ Rendre [QT93826 Deal Dread to Deadwood]
 [OC][G 20.74,77.58,20 Mount Hyjal]Passer par ce point de passage
-[OC][G 21.02,74.28,20 Mount Hyjal]Exit the cave
+[OC][G 21.02,74.28,20 Mount Hyjal]Sortir de la grotte
 [A IT263439>7][OC][L 20.58,71.71 Mount Hyjal]Parler à *Brerufa* \\ Rendre *Beads for Brerufa*[TAR256978-]
 [A Hunter][G 15.59,50.15 Mount Hyjal]Parler à *Hnaz Blunderflame* \\ Rendre [QT95027 Feathers in Flight]
 [O]Kill *Fleshflay Raveners* on the way to the next quest, but don't worry about the other quests yet. You will return to the undead area soon! \\ Attention : ils lancent une maladie de 30 minutes qui réduit votre vitesse de déplacement de 20 % ! \\ [QC92449,2 Blight No More]
@@ -165,8 +165,8 @@ Guidelime.registerGuide([==[
 [G 31.41,50.37 Mount Hyjal]Parler à *Shalla'kal* \\ Accepter [QA93615 Kits and Cats]
 [G 32.86,54.37 Mount Hyjal]Parler à *Galvinquam Leafsyre* \\ Accepter [QA96979 Sacred Refreshment]
 [G 41.46,44.94 Mount Hyjal]Use *Galvinquam's Drinking Gourd* on the bridge next to the waterfall \\ [QC96979,1 Sacred Refreshment][UI275991-]
-[G 41.69,45.75 Mount Hyjal]Click the Crow Effigy on the railing of the bridge to make Jereman fly down to you \\ Parler à *Jereman* \\ Rendre [QT96931 Heading Up the Mountain] \\ Accepter [QA96939 The Balance of Life and Death] \\ Accepter [QA96964 A Clever Creature] \\ Accepter [QA96978 Violent Venison]
-[G 41.6,36.91 Mount Hyjal]Click on *Brie* (kitten) \\ It will appear when you get close \\ [QC93615,3 Kits and Cats]
+[G 41.69,45.75 Mount Hyjal]Cliquer sur l'effigie de corbeau sur la rambarde du pont pour faire descendre Jereman vers vous \\ Parler à *Jereman* \\ Rendre [QT96931 Heading Up the Mountain] \\ Accepter [QA96939 The Balance of Life and Death] \\ Accepter [QA96964 A Clever Creature] \\ Accepter [QA96978 Violent Venison]
+[G 41.6,36.91 Mount Hyjal]Cliquer sur *Brie* (chaton) \\ It will appear when you get close \\ [QC93615,3 Kits and Cats]
 [G 43.86,37.64 Mount Hyjal]Parler à *Johun "Punchy" Dillas* \\ Accepter [QA92015 Area Denial Skunks]
 [G 43.45,36.88 Mount Hyjal]Use the *Skunk Traps* found on the ground to repel the skunks \\ Try not to walk into the skunks or they will slow you and run away! \\ [QC92015,1 Area Denial Skunks]
 [G 43.87,37.68 Mount Hyjal]Parler à *Johun "Punchy" Dillas* \\ Rendre [QT92015 Area Denial Skunks] \\ Accepter [QA92014 Fox Hole]
@@ -175,11 +175,11 @@ Guidelime.registerGuide([==[
 [G 27.05,50.05 Mount Hyjal]Parler à *Marrosis* \\ Rendre [QT96939 The Balance of Life and Death] \\ Accepter [QA92317 Stolen Life] \\ Accepter [QA96957 Bone Sweet Bone]
 [O]Tuer *Fleshflay Raveners* et *Forgotten Soldiers* \\ Attention : ils lancent une maladie de 30 minutes qui réduit votre vitesse de déplacement de 20 % \\ [QC92449,2 Blight No More] \\ [QC92449,1 Blight No More] \\ Tuer *Eternal Sentries* \\ They are inanimate *Gargoyles* that will become hostile once you move close to them! \\ [QC90865,1 Eyes of the Watchers] \\ Loot *Sun-Bleached Bones* from the ground \\ [QC96957,1 Bone Sweet Bone]
 [O]Loot the *Ring of the Fallen Soldier* and the *Drop of Stolen Life* from *Undead* in the area \\ [QC90702,1 Disturbed Grave] \\ [QC92317,1 Stolen Life]
-[O][G 22.91,54.96 Mount Hyjal]Parler à *Veteran of the Third War* \\ He will spawn after you kill *Undead* \\ Accepter [QA92100 Anywhere But Here]
+[O][G 22.91,54.96 Mount Hyjal]Parler à *Veteran of the Third War* \\ Il apparaîtra après que vous aurez tué *Undead* \\ Accepter [QA92100 Anywhere But Here]
 [G 27.42,57.73 Mount Hyjal]Use the *Survivor's Torch* to summon the *Scourge Reanimator* \\ Kill him as he spawns and loot him for his *Amulet* \\ [QC92591,1 Final Death][UI274411-]
 [G 27.08,62.2 Mount Hyjal]Talk to *Whisperfur* (kitten) \\ It will appear when you get close \\ [QC93615,2 Kits and Cats]
 [G 23.2,50.15 Mount Hyjal]Loot the *Ring of the Fallen Soldier* and the *Drop of Stolen Life* from *Undead* in the area \\ [QC90702,1 Disturbed Grave] \\ [QC92317,1 Stolen Life]
-[G 22.91,54.96 Mount Hyjal]Parler à *Veteran of the Third War* \\ He will spawn after you kill *Undead* \\ Accepter [QA92100 Anywhere But Here]
+[G 22.91,54.96 Mount Hyjal]Parler à *Veteran of the Third War* \\ Il apparaîtra après que vous aurez tué *Undead* \\ Accepter [QA92100 Anywhere But Here]
 [G 23.2,50.15 Mount Hyjal]Tuer *Fleshflay Raveners* et *Forgotten Soldiers* \\ Attention : ils lancent une maladie de 30 minutes qui réduit votre vitesse de déplacement de 20 % \\ [QC92449,2 Blight No More] \\ [QC92449,1 Blight No More] \\ Tuer *Eternal Sentries* \\ They are inanimate *Gargoyles* that will become hostile once you move close to them! \\ [QC90865,1 Eyes of the Watchers] \\ Loot *Sun-Bleached Bones* from the ground \\ [QC96957,1 Bone Sweet Bone]
 [G 18.8,61.89 Mount Hyjal]Parler à *Eluneth* \\ Rendre [QT90865 Eyes of the Watchers]
 [G 15.61,54.6 Mount Hyjal]Parler à *Sefira Everbright* \\ Rendre [QT90702 Disturbed Grave] \\ Rendre [QT92449 Blight No More] \\ Rendre [QT92591 Final Death] \\ Accepter [QA91688 To the Summit of Eternity] \\ Accepter [QA90750 More Work?]
@@ -197,7 +197,7 @@ Guidelime.registerGuide([==[
 [G 27.04,50.13 Mount Hyjal]Parler à *Marrosis* \\ Rendre [QT96957 Bone Sweet Bone]
 [O]Kill all *Rustleaf Foxes* you see! Loot them for their *Tails* \\ [QC92014,1 Fox Hole]
 [G 42.1,52.02 Mount Hyjal]Parler à *Lisbael Highfeather* \\ Accepter [QA96145 Past Wing and Claw]
-[O]Kill *Wormwing Harpies*, loot them for their *Amulets* \\ Don't go out of your way to complete this now! \\ [QC93827,1 Windswept Wards]
+[O]Kill *Wormwing Harpies*, loot them for their *Amulets* \\ Ne pas faire de détour pour la terminer maintenant ! \\ [QC93827,1 Windswept Wards]
 [G 48.6,56.26 Mount Hyjal]Cliquer sur *Corrupted Growth* sur l'arbre \\ Accepter [QA96296 Fetid Corruption]
 [O]Fouiller *Corrupted Growths* \\ They can be found on sides of trees and trunks \\ [QC96296,1 Fetid Corruption]
 [G 54.37,63.84 Mount Hyjal]Parler à *Skylord Omnuron* \\ Rendre [QT92171 Taking to New Heights] \\ Accepter [QA92500 A Bit of the Sky] \\ Accepter [QA91883 Spear of the Skylord]
@@ -206,17 +206,17 @@ Guidelime.registerGuide([==[
 [O]Loot *Bangles* from the harpy nests on the ground \\ [QC96252,1 Tarnished Treasures]
 [O]Kill *Zarrat Wormwing*. Loot her for *Omnuron's Spear* \\ She is *Stealthed* and patrols around the area \\ [QC91883,1 Spear of the Skylord]
 [G 47.79,59.4 Mount Hyjal]Loot the *Jewel of the Horizon* from the ground \\ [QC92500,1 A Bit of the Sky]
-[G 45,59.4,30 Mount Hyjal]Finish the harpy area: kill *Zarrat Wormwing* for *Omnuron's Spear* (she is *Stealthed* and patrols around the area), loot *Bangles* from the harpy nests on the ground and *Corrupted Growths* from the sides of trees, and kill *Wormwing Harpies* for their *Pinfeathers* and *Amulets* \\ [QC91883,1 Spear of the Skylord] \\ [QC96252,1 Tarnished Treasures] \\ [QC96296,1 Fetid Corruption] \\ [QC93827,1 Windswept Wards] \\ [QC92147,1 Highfeather Helper]
+[G 45,59.4,30 Mount Hyjal]Finir la zone des harpies : tuer *Zarrat Wormwing* pour *Omnuron's Spear* (elle est *Camouflé* et patrouille dans la zone), fouiller *Bangles* dans les nids de harpies au sol et *Corrupted Growths* sur les flancs des arbres, et tuer *Wormwing Harpies* pour leurs *Pinfeathers* et *Amulettes* \\ [QC91883,1 Spear of the Skylord] \\ [QC96252,1 Tarnished Treasures] \\ [QC96296,1 Fetid Corruption] \\ [QC93827,1 Windswept Wards] \\ [QC92147,1 Highfeather Helper]
 [G 54.36,63.84 Mount Hyjal]Parler à *Skylord Omnuron* \\ Rendre [QT91883 Spear of the Skylord]
 [G 54.42,63.86 Mount Hyjal]Parler à *Phoebe Highfeather* \\ Rendre [QT96252 Tarnished Treasures] \\ Rendre [QT92147 Highfeather Helper] \\ Rendre [QT96296 Fetid Corruption]
-[G 35.5,54.4,50 Mount Hyjal]Finish killing *Rustleaf Foxes* for their *Tails* \\ [QC92014,1 Fox Hole]
+[G 35.5,54.4,50 Mount Hyjal]Finir de tuer *Rustleaf Foxes* pour leurs *Tails* \\ [QC92014,1 Fox Hole]
 [G 43.88,37.78 Mount Hyjal]Parler à *Johun "Punchy" Dillas* \\ Rendre [QT92014 Fox Hole] \\ Accepter [QA96992 Resupply]
 [G 39.4,37.3,30 Mount Hyjal][G 41.4,45,30 Mount Hyjal][G 41,50.9,30 Mount Hyjal][G 30.1,46.7,70 Mount Hyjal][G 28.58,42.98 Mount Hyjal]Parler à *Kala'th* \\ Rendre [QT96978 Violent Venison] \\ Accepter [QA93617 Prey and Predator]
 [O]Tuer *Predatory Hyjal Stags* \\ [QC93617,1 Prey and Predator]
 [O]Loot *Metal Brackets* and *Nails* from the ground around the ruins \\ [QC96992,2 Resupply] \\ [QC96992,1 Resupply]
 [G 38.56,47.42 Mount Hyjal]Talk to *Solstice* (kitten) \\ She will appear when you get close \\ [QC93615,1 Kits and Cats]
 [G 33.6,41.7,30 Mount Hyjal]Tuer *Predatory Hyjal Stags* \\ [QC93617,1 Prey and Predator]
-[G 35.9,42.1,30 Mount Hyjal]Finish looting *Metal Brackets* and *Nails* from the ground around the ruins \\ [QC96992,2 Resupply] \\ [QC96992,1 Resupply]
+[G 35.9,42.1,30 Mount Hyjal]Finir de fouiller *Metal Brackets* et *Nails* au sol autour des ruines \\ [QC96992,2 Resupply] \\ [QC96992,1 Resupply]
 [G 28.67,43.17 Mount Hyjal]Parler à *Kala'th* \\ Rendre [QT93617 Prey and Predator]
 [G 31.42,50.33 Mount Hyjal]Parler à *Shalla'kal* \\ Rendre [QT93615 Kits and Cats]
 [G 43.9,37.59 Mount Hyjal]Parler à *Johun "Punchy" Dillas* \\ Rendre [QT96992 Resupply] \\ Accepter [QA92593 Avalanche of Corruption]
@@ -232,18 +232,18 @@ Guidelime.registerGuide([==[
 [O]Loot *Metal Scraps*, *Calcified Excrement* and *Frayed Wires* from the ground as you quest \\ Loot *Abandoned Supplies*. They are small metal toolboxes scattered around \\ [QC92011,3 Rubble Rummage] \\ [QC92011,2 Rubble Rummage] \\ [QC92011,1 Rubble Rummage] \\ [QC96971,1 To Outfox a Demon]
 [G 54.96,40.07 Mount Hyjal]Cliquer sur *Southeast Bonfire* \\ [QC96959,2 Blademaster's Bonfires]
 [G 49.05,36.21 Mount Hyjal]Cliquer sur *South Bonfire* \\ [QC96959,1 Blademaster's Bonfires]
-[G 49.42,34.48 Mount Hyjal]Click *Azgalor's Remains* and loot his *Ashes* \\ [QC92335,1 Ashes of the Legion Ascent]
-[G 55.6,37.3,70 Mount Hyjal]Finish killing *Felhounds* for *Ephemeral Essence* \\ Attention : ils lancent *Mana Burn* et *Devour Magic*, qui peuvent dissiper vos améliorations ! \\ [QC92960,1 Siphoned Ephemeral Essence] \\ *Maerion's Misery* (facultatif)
+[G 49.42,34.48 Mount Hyjal]Cliquer sur *Azgalor's Remains* et le fouiller pour *Ashes* \\ [QC92335,1 Ashes of the Legion Ascent]
+[G 55.6,37.3,70 Mount Hyjal]Finir de tuer *Gangrechiens* pour *Ephemeral Essence* \\ Attention : ils lancent *Mana Burn* et *Devour Magic*, qui peuvent dissiper vos améliorations ! \\ [QC92960,1 Siphoned Ephemeral Essence] \\ *Maerion's Misery* (facultatif)
 [OC][L 43.87,32.04 Mount Hyjal]Parler à *Witherbeard* \\ Rendre [QT95793 Stemming the Demon Tide]
 [G 43.83,32.11 Mount Hyjal]Parler à *Elaena Moonwhisper* \\ Rendre [QT92960 Siphoned Ephemeral Essence] \\ Accepter [QA96003 Drawing Down the Malevolent]
 [G 49.25,32.67 Mount Hyjal]Parler à *Yashiro* \\ WARNING! Next quest is a difficult escort! Consider finding a group if possible! \\ Rendre [QT96959 Blademaster's Bonfires] \\ Accepter [QA96983 Yashiro's Windwalk]
 [O]Kill *Defiling Hounds* as you quest, loot them for their *Spikes* \\ Attention : ils lancent *Mana Burn* et *Devour Magic*, qui peuvent dissiper vos améliorations ! \\ [QC97009,1 Maerion's Misery]
-[OC][G 61.59,31.3 Mount Hyjal]Escort *Yashiro*. You might have to fight a 40k hp Doomguard on the way and the end fight is another 35k hp Doomguard \\ Let Yashiro tank the Doomguards and try to kill them before he dies. Skip this quest if you can't do it \\ [QC96983,1 Yashiro's Windwalk]
+[OC][G 61.59,31.3 Mount Hyjal]Escorter *Yashiro*. Vous devrez peut-être affronter un garde funeste de 40k points de vie en chemin, et le combat final est un autre garde funeste de 35k points de vie \\ Let Yashiro tank the Doomguards and try to kill them before he dies. Skip this quest if you can't do it \\ [QC96983,1 Yashiro's Windwalk]
 [OC][L 61.48,31.43 Mount Hyjal]Parler à *Yashiro* \\ Rendre [QT96983 Yashiro's Windwalk]
 [G 58.75,32.1 Mount Hyjal]Use the *Eye of Endless Influence* to weaken *Bethra'zel* and then kill him \\ [QC96003,1 Drawing Down the Malevolent][UI271879-]
-[G 55.6,37.3,70 Mount Hyjal]Finish killing *Felhounds* for their *Spikes* \\ Attention : ils lancent *Mana Burn* et *Devour Magic*, qui peuvent dissiper vos améliorations ! \\ [QC97009,1 Maerion's Misery]
+[G 55.6,37.3,70 Mount Hyjal]Finir de tuer *Gangrechiens* pour leurs *Pointes* \\ Attention : ils lancent *Mana Burn* et *Devour Magic*, qui peuvent dissiper vos améliorations ! \\ [QC97009,1 Maerion's Misery]
 [G 63.25,25.89 Mount Hyjal]Parler à *Maerion Thaelemaches* \\ Rendre [QT97009 Maerion's Misery] \\ Accepter [QA97010 Blind Vengeance]
-[G 53.7,33.44 Mount Hyjal]Enter the tower and go up to the top floor \\ Throw the *Explosive Runeshards* onto the ground below \\ [QC92593,1 Avalanche of Corruption] \\ [QC97010,1 Blind Vengeance][UI276145-]
+[G 53.7,33.44 Mount Hyjal]Entrer dans la tour et monter au dernier étage \\ Throw the *Explosive Runeshards* onto the ground below \\ [QC92593,1 Avalanche of Corruption] \\ [QC97010,1 Blind Vengeance][UI276145-]
 [G 51.04,39.36 Mount Hyjal]Use the *Eye of Endless Influence* to weaken *Mazzogore* and then kill him \\ [QC96003,2 Drawing Down the Malevolent][UI271879-]
 [G 55.6,37.3,70 Mount Hyjal]Tuer *Felguard Sentinels* \\ [QC95793,1 Stemming the Demon Tide]
 [G 43.79,32.25 Mount Hyjal]Parler à *Elaena Moonwhisper* \\ Rendre [QT96003 Drawing Down the Malevolent] \\ Accepter [QA96025 As the Crow Flies]
@@ -263,10 +263,10 @@ Guidelime.registerGuide([==[
 [OC][G 63.45,65.94,40 Mount Hyjal][G 65.32,63.94,30 Mount Hyjal]Suivre les points de passage lime dans l'ordre
 [OC][G 62.41,61.46,50 Mount Hyjal]Se diriger vers *Kaylaena*
 [G 60.15,61.37 Mount Hyjal]Parler à *Kaylaena Springwhisper* \\ Rendre [QT92011 Rubble Rummage] \\ Accepter [QA92328 Siegecraft]
-[G 60.56,61.13 Mount Hyjal]Click the *Left Gear* and *Right Gear* of the Glaive Thrower \\ [QC92328,2 Siegecraft]
-[G 60.56,61.13 Mount Hyjal]Click the *Left and Right Battery* to connect the cables \\ [QC92328,1 Siegecraft]
+[G 60.56,61.13 Mount Hyjal]Cliquer sur *Left Gear* et *Right Gear* du lance-glaives \\ [QC92328,2 Siegecraft]
+[G 60.56,61.13 Mount Hyjal]Cliquer sur *Left and Right Battery* pour brancher les câbles \\ [QC92328,1 Siegecraft]
 [G 60.17,61.34 Mount Hyjal]Parler à *Kaylaena Springwhisper* \\ Rendre [QT92328 Siegecraft] \\ Accepter [QA92329 Drum Up Trouble]
-[G 59.13,64.12 Mount Hyjal]Click on the *Barrel* to summon *Ghansurok*. Fight him off until he flees \\ [QC92329,1 Drum Up Trouble]
+[G 59.13,64.12 Mount Hyjal]Cliquer sur *Barrel* pour invoquer *Ghansurok*. Le combattre jusqu'à ce qu'il fuie \\ [QC92329,1 Drum Up Trouble]
 [G 60.12,61.37 Mount Hyjal]Parler à *Kaylaena Springwhisper* \\ Rendre [QT92329 Drum Up Trouble]
 [G 73.36,81.83 Mount Hyjal]Parler à *Ketharas* \\ Rendre [QT92317 Stolen Life] \\ Rendre [QT92500 A Bit of the Sky] \\ Rendre [QT92335 Ashes of the Legion Ascent] \\ Accepter [QA90647 The Staff of the Mountain]
 [OC]Retourner à l'auberge [H Summit of Eternity]
@@ -274,30 +274,30 @@ Guidelime.registerGuide([==[
 [O]Kill all *Mountain Squallclimbers* and *Wildbreath Chimaeroks* you see! Loot them for *Feathers* and *Hair* \\ [QC92017,1 Cleansing Winds] \\ [QC92017,2 Cleansing Winds]
 [O]Loot *Thorn Seeds* from the ground as you quest \\ [QC93407,1 A Thorn in the Paw]
 [G 72.7,43.8,50 Mount Hyjal]Use the *Staff of the Mountain* on *Blackthorne Cultists* and *Adepts* to dispel their ward \\ Kill *Blackthorne Cultists* and *Adepts*. Be careful not to pull any of the elite Priests or Outrunners! \\ Loot *Cultists* for the *Kris* and *Adepts* for the *Staff* \\ [QC92169,2 Paying Back the Pact] \\ [QC92169,1 Paying Back the Pact] \\ [QC93584,2 Cult Closure] \\ [QC93584,1 Cult Closure] \\ [QC92533,1 Twisted Tools] \\ [QC92533,2 Twisted Tools][UI267079-]
-[G 83.2,38.7,80 Mount Hyjal]Finish killing *Mountain Squallclimbers* and *Wildbreath Chimaeroks*. Loot them for *Feathers* and *Hair* \\ [QC92017,1 Cleansing Winds] \\ [QC92017,2 Cleansing Winds]
+[G 83.2,38.7,80 Mount Hyjal]Finir de tuer *Mountain Squallclimbers* et *Wildbreath Chimaeroks*. Les fouiller pour *Plumes* et *Hair* \\ [QC92017,1 Cleansing Winds] \\ [QC92017,2 Cleansing Winds]
 [G 73.1,44.2,50 Mount Hyjal]Loot *Thorn Seeds* from the ground as you quest \\ [QC93407,1 A Thorn in the Paw]
 [G 68.98,47.4 Mount Hyjal]Parler à *Toron Rockhoof* \\ Rendre [QT92533 Twisted Tools]
 [G 68.32,46.7 Mount Hyjal]Parler à *Marn Euhorn* \\ Rendre [QT92017 Cleansing Winds] \\ Accepter [QA96302 Arch Absolution] \\ Accepter [QA92016 Rootwork]
 [G 68.96,49.81 Mount Hyjal]Parler à *Thisalee Crow* \\ Rendre [QT93584 Cult Closure] \\ Accepter [QA96303 Memory Mist]
 [G 68.85,50.59 Mount Hyjal]Parler à *Tiala Whitemane* \\ Rendre [QT92169 Paying Back the Pact] \\ Rendre [QT93407 A Thorn in the Paw] \\ Accepter [QA92833 Ve'han's Fall] \\ Accepter [QA93547 A Thorny Solution] \\ Accepter [QA93127 Summit Sentries]
-[G 70.12,48.47 Mount Hyjal]Click the *Ashen Soil* on the ground to plant the Thorn Seed \\ [QC93547,3 A Thorny Solution]
-[G 71.1,48.77 Mount Hyjal]Click the *Ashen Soil* on the ground to plant the Thorn Seed \\ [QC93547,1 A Thorny Solution]
-[G 69.16,45.62 Mount Hyjal]Click the *Ashen Soil* on the ground to plant the Thorn Seed \\ [QC93547,2 A Thorny Solution]
+[G 70.12,48.47 Mount Hyjal]Cliquer sur *Ashen Soil* au sol pour planter la graine d'épines \\ [QC93547,3 A Thorny Solution]
+[G 71.1,48.77 Mount Hyjal]Cliquer sur *Ashen Soil* au sol pour planter la graine d'épines \\ [QC93547,1 A Thorny Solution]
+[G 69.16,45.62 Mount Hyjal]Cliquer sur *Ashen Soil* au sol pour planter la graine d'épines \\ [QC93547,2 A Thorny Solution]
 [G 68.59,44.05 Mount Hyjal]Parler à *Fayran Elthas* \\ Accepter [QA93444 Bait the Beast]
 [G 70.62,39.98 Mount Hyjal]Travel north up the hill and use *Marn's Warding Incense* to perform the ritual \\ [QC96302,1 Arch Absolution][UI273801-]
 [G 68.38,46.72 Mount Hyjal]Parler à *Marn Euhorn* \\ Rendre [QT96302 Arch Absolution]
 [O]Use the *Enchanted Branch* on wisps floating around the Well of Eternity \\ [QC96303,1 Memory Mist][UI273857-]
 [G 74.34,36.59 Mount Hyjal]Swim deep down into the Well of Eternity until the quest completes. You won't drown doing this \\ [QC92016,1 Rootwork]
-[G 76.65,35.1 Mount Hyjal]Enter the hut through the side to avoid fighting the mobs at the entrance \\ Use the *Staff of the Mountain* on *Ve'han* to weaken him then kill him \\ [QC92833,1 Ve'han's Fall][UI267079-]
-[G 76.85,35.39 Mount Hyjal]Click the *Bookshelf* inside the hut \\ Accepter [QA93521 Challenger of the Gods]
+[G 76.65,35.1 Mount Hyjal]Entrer dans la hutte par le côté pour éviter de combattre les monstres de l'entrée \\ Use the *Staff of the Mountain* on *Ve'han* to weaken him then kill him \\ [QC92833,1 Ve'han's Fall][UI267079-]
+[G 76.85,35.39 Mount Hyjal]Cliquer sur *Bookshelf* dans la hutte \\ Accepter [QA93521 Challenger of the Gods]
 [G 76.5,39.32,50 Mount Hyjal]Use the *Enchanted Branch* on wisps floating around the Well of Eternity \\ [QC96303,1 Memory Mist][UI273857-]
 [OC]Kill a *Nightsaber Guardian*. Loot it for a *Tender Nightsaber Haunch* \\ They are *Stealthed*, be careful! \\ Récupérer [CI274151,1]
-[G 68.47,27.21 Mount Hyjal]Click the *Sentinel Stone* to empower it \\ [QC93127,2 Summit Sentries]
+[G 68.47,27.21 Mount Hyjal]Cliquer sur *Sentinel Stone* pour le charger \\ [QC93127,2 Summit Sentries]
 [G 70.8,27.6 Mount Hyjal]Kill a *Nightsaber Guardian*. Loot it for a *Tender Nightsaber Haunch* \\ They are *Stealthed*, be careful! \\ Récupérer [CI274151,1]
 [G 69.28,21.59 Mount Hyjal]Use the *Tender Nightsaber Haunch* to bait *Ghansurok* \\ Kill him and loot him for his *Heart* \\ This quest is HARD, skip it if you can't solo him or find a group \\ [QC93444,1 Bait the Beast] \\ [QC93444,2 Bait the Beast][UI274151-]
-[G 83,26.7 Mount Hyjal]Click the *Sentinel Stone* to empower it \\ [QC93127,1 Summit Sentries]
+[G 83,26.7 Mount Hyjal]Cliquer sur *Sentinel Stone* pour le charger \\ [QC93127,1 Summit Sentries]
 [G 71.98,48.36 Mount Hyjal]Move to the waypoint to discover the entrance to Hyjal Summit \\ [QC96494,1 Gathering Storm]
-[G 84.73,36.32 Mount Hyjal]Click the *Sentinel Stone* to empower it \\ [QC93127,3 Summit Sentries]
+[G 84.73,36.32 Mount Hyjal]Cliquer sur *Sentinel Stone* pour le charger \\ [QC93127,3 Summit Sentries]
 [G 68.96,49.91 Mount Hyjal]Parler à *Thisalee Crow* \\ Rendre [QT96303 Memory Mist]
 [G 68.85,50.59 Mount Hyjal]Parler à *Tiala Whitemane* \\ Rendre [QT92833 Ve'han's Fall] \\ Rendre [QT93521 Challenger of the Gods] \\ Rendre [QT93547 A Thorny Solution] \\ Rendre [QT93127 Summit Sentries] \\ Accepter [QA99670 Return to Jereman] \\ Accepter [QA93848 Work Well Done]
 [G 68.38,46.69 Mount Hyjal]Parler à *Marn Euhorn* \\ Rendre [QT92016 Rootwork]
@@ -307,14 +307,14 @@ Guidelime.registerGuide([==[
 [OC]Kill the *Blackthorne Courier* and loot him for *Blackthorne Intelligence* \\ This quest is HARD! He's an 18k hp elite patrolling the entire area with a *Cultist* and an *Adept* \\ Skip this step if you can't solo him or find a group \\ [QC93422,1 Blackthorne Blackout] \\ [QC93422,2 Blackthorne Blackout]
 [G 78.64,28.99 Mount Hyjal]Kill the *Blackthorne Courier* and loot him for *Blackthorne Intelligence* \\ This quest is HARD! He's an 18k hp elite patrolling the entire area with a *Cultist* and an *Adept* \\ Skip this step if you can't solo him or find a group \\ [QC93422,1 Blackthorne Blackout] \\ [QC93422,2 Blackthorne Blackout]
 [O][L 70.69,51.23 Mount Hyjal]Parler à *Rhylin Stonethorn* \\ Rendre [QT93422 Blackthorne Blackout]
-[OC][L 73.62,39.25 Mount Hyjal]Enter the Well of Eternity to cleanse the heart \\ [QC96301,1 Power Wash]
+[OC][L 73.62,39.25 Mount Hyjal]Entrer dans le Puits d'Éternité pour purifier le cœur \\ [QC96301,1 Power Wash]
 [OC][L 68.42,46.7 Mount Hyjal]Parler à *Marn Euhorn* \\ Rendre [QT96301 Power Wash]
 [L 68.69,44.16 Mount Hyjal][TAR41861-]Parler à *Fayran Elthas* \\ Prendre le vol vers [F Tainted Foothills]
 [G 73.31,81.69 Mount Hyjal]Parler à *Ketharas* \\ Rendre [QT93848 Work Well Done]
 [OC][G 21.02,74.28,20 Mount Hyjal]Passer par ce point de passage
 [OC][G 20.74,77.58,20 Mount Hyjal]Entrer dans la grotte
 [G 20.61,78.8 Mount Hyjal]Parler à *Thobon Sapclaw* \\ Rendre [QT93827 Windswept Wards]
-[G 41.65,45.63 Mount Hyjal]Click the Crow Effigy on the railing of the bridge to make Jereman fly down to you \\ Parler à *Jereman* \\ Rendre [QT99670 Return to Jereman]
+[G 41.65,45.63 Mount Hyjal]Cliquer sur l'effigie de corbeau sur la rambarde du pont pour faire descendre Jereman vers vous \\ Parler à *Jereman* \\ Rendre [QT99670 Return to Jereman]
 [G 43.82,37.82 Mount Hyjal]Parler à *Johun "Punchy" Dillas* \\ Rendre [QT96494 Gathering Storm] \\ Accepter [QA96529 A Shaw Deal]
 [L 68.66,44.15 Mount Hyjal][TAR41861-]Parler à *Fayran Elthas* \\ Prendre le vol vers [F Everlook]
 [G 61.33,38.87 Winterspring]Parler à *Aubergiste Vizzie* \\ Rendre [QT93197 Mending Communications] \\ Accepter [QA93406 Unfrozen Deliveries]

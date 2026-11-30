@@ -107,7 +107,7 @@ Escorter *Zimmix Krachétincelle* hors des ruines de Zul'Kunda \\ [QC97331,1 La 
 [OC][G 26.35,73.56 Stranglethorn Vale]Parler à *Maître des quais Lozouïe* \\ Rendre [QT97328 Tout ce qui vaut cher]
 [G 26.35,73.56 Stranglethorn Vale]Talk to *Wharfmaster Lozgil* (both *Anything of Value* and *Zimmix's Great Escape* are required to unlock *Twice Misplaced Trust*) \\ Rendre [QT97331 La grande évasion de Zimmix] \\ Accepter [QA97332 Une confiance deux fois mal placée]
 [G 28.14,78.11 Stranglethorn Vale]Parler à *Glyx Bonbouilleur* \\ [V]Acheter *Potions de soins supérieures* chez lui s'il en a[TAR2848-]
-[OC][XP38 Grind to 38. If you are far from 38, skip this step and fly to Stormwind instead]
+[OC][XP38 Farmer jusqu'au niveau 38. Si vous en êtes loin, passer cette étape et prendre plutôt le vol vers Hurlevent]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Stormwind]
 [A Mage][OC]Se téléporter à Hurlevent
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe[TAR5498-][TAR5497-]

@@ -27,9 +27,9 @@ Guidelime.registerGuide([==[
 [A Warrior][OC][L 52.12,51.11 Arathi Highlands]Tuer *Exilés foudroyants*. Les fouiller pour leurs *Charmes de tonnerre* \\ Récupérer [CI4480,8]
 [G 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Rendre [QT691 Valoir son poids en or]
 [OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Accepter [QA693 La baguette au poing] \\ (facultatif à ce premier passage en solo — vous repasserez plus tard à Refuge Pointe avec une autre occasion de la faire)
-[OC][L 54.21,77.8 Arathi Highlands]Enter the Boulderfist Hall Cave \\ (facultatif à ce premier passage — vous repasserez plus tard si vous reportez *La baguette au poing*)
+[OC][L 54.21,77.8 Arathi Highlands]Entrer dans la grotte de Boulderfist Hall \\ (facultatif à ce premier passage — vous repasserez plus tard si vous reportez *La baguette au poing*)
 [OC][L 54.75,81.87 Arathi Highlands]Tuer *Kor'gresh Froiderage*. Le fouiller pour *Trelane's Wand* \\ [QC693,1 La baguette au poing] \\ (facultatif à ce premier passage — vous reviendrez plus tard si vous le reportez)
-[OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Do not accept the follow up yet (if you deferred *Wand over Fist*, you can pick it up on the second pass) \\ Rendre [QT693 La baguette au poing]
+[OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Ne pas accepter encore la suite (si vous avez reporté *La baguette au poing*, vous pourrez la prendre au deuxième passage) \\ Rendre [QT693 La baguette au poing]
 [OC][L 45.73,46.09 Arathi Highlands]Parler à *Cedrik Prose* \\ Prendre le vol vers Austrivage \\ (ignorer si vous êtes déjà dans les contreforts de Hillsbrad)[TAR2835-]
 [O]L'attaque de *Assassin ténébreux* sur Austrivage est un événement aléatoire \\ Si vous voyez un *Assassin ténébreux* à Austrivage, le tuer. Le fouiller pour *Contrat de l'assassin* \\ Utiliser *Contrat de l'assassin* pour lancer la quête \\ Ignorer cette étape si vous ne voyez pas l'événement \\ Accepter [QA522 Contrat de l'assassin][UI3668-]
 [G 50.57,57.09 Hillsbrad Foothills]Parler à *Maître des traditions Dibbs* \\ Rendre [QT538 Austrivage] \\ Accepter [QA540 L'entretien des connaissances]
@@ -95,7 +95,7 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [OC]Escorter *Kinelory* à travers la ferme de Go'Shek \\ [QC660,1 Les indices d'une Peste nouvelle ?]
 [OC][L 60.19,53.85 Arathi Highlands]Parler à *Quae* \\ Rendre [QT660 Les indices d'une Peste nouvelle ?] \\ Accepter [QA661 Les indices d'une Peste nouvelle ?]
 [O][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Accepter [QA693 La baguette au poing] \\ (nécessite *Valoir son poids en or* ; ignorer et cocher cette étape si vous préférez ne pas nettoyer seul la grotte de Boulderfist Hall)
-[O][L 54.21,77.8 Arathi Highlands]Enter the Boulderfist Hall Cave (skip/tick if you are skipping *Wand over Fist* solo) \\ (uniquement si vous avez rendu Valoir son poids en or)
+[O][L 54.21,77.8 Arathi Highlands]Entrer dans la grotte de Boulderfist Hall (ignorer et cocher si vous ignorez *La baguette au poing* en solo) \\ (uniquement si vous avez rendu Valoir son poids en or)
 [O][L 54.75,81.87 Arathi Highlands]Kill *Kor'gresh Coldrage*. Loot him for *Trelane's Wand* (skip/tick this step if you prefer not to clear the cave solo) \\ Il lance *Toucher glacial de Trelane*, un sort de 3 secondes qui vous réduit au silence 12 secondes et ralentit votre vitesse d'attaque de 25% \\ [QC693,1 La baguette au poing]
 [O][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Rendre [QT693 La baguette au poing] \\ Accepter [QA694 Les défenses de Trelane] \\ (uniquement si vous avez rendu Valoir son poids en or ; cocher cette étape si vous avez ignoré *La baguette au poing*)
 [A Hunter,Rogue,Druid][G 46.04,47.76 Arathi Highlands]Cliquer sur *Tableau des recherches* \\ Accepter [QA684 On recherche : Marez Capuche] \\ (route solo : ignorer si vous avez fait la version groupe)
@@ -203,9 +203,9 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoires* pour vos familiers[TAR6382-]
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantin* \\ Accepter [QA4487 Invoquer un Palefroi corrompu] \\ Accepter [QA4965 Connaissance de l'Orbe d'Orahil] \\ Apprendre vos sorts de classe
 [A Mage][OC]Se téléporter à Hurlevent
-[A Warrior,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 76.61,51.28,10 Ironforge]Go to the Deeprun Tram entrance in Ironforge
+[A Warrior,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 76.61,51.28,10 Ironforge]Aller à l'entrée du tram des profondeurs à Forgefer
 [A Warrior,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 76.61,51.28 Ironforge]Prendre le tram vers Hurlevent
-[A Paladin][OC][G 76.61,51.28,10 Ironforge]Go to the Deeprun Tram entrance in Ironforge
+[A Paladin][OC][G 76.61,51.28,10 Ironforge]Aller à l'entrée du tram des profondeurs à Forgefer
 [A Paladin][OC][L 76.61,51.28 Ironforge]Prendre le tram vers Hurlevent
 [A Paladin][G 50.48,47.49 Stormwind City]Parler à *Duthorian Rall* \\ Accepter [QA1661 Le Tome de noblesse] \\ Rendre [QA1661-][QT1661 Le Tome de noblesse]
 [A Paladin][G 49.6,49.83 Stormwind City]Parler à *Arthur le Fidèle* \\ [T]Apprendre vos sorts de classe[TAR5491-]

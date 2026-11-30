@@ -71,7 +71,7 @@ Guidelime.registerGuide([==[
 [G 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5155 Les forces de Jaedenar] \\ Accepter [QA5157 Recueillir de l'eau souillée]
 [G 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QT4421 La corruption des Jadefeu] \\ Accepter [QA4906 Plus de corruption]
 [G 35.17,59.78 Felwood]Utiliser *Gourde vide* au puits de lune au centre de Jaedenar \\ [QC5157,1 Recueillir de l'eau souillée][UI12922-]
-[G 42.08,47.29 Felwood]Click the *Statue of Malorn* in the pool \\ Accepter [QA86611 Stag Lord's Bauble]
+[G 42.08,47.29 Felwood]Cliquer sur *Statue of Malorn* dans le bassin \\ Accepter [QA86611 Stag Lord's Bauble]
 [G 41.54,43.01,50 Felwood][G 41.1,41.06 Felwood]Tuer *Bêtes d'entropie* et *Horreurs d'entropie* \\ [QC5156,1 Enquête sur la corruption] \\ [QC5156,2 Enquête sur la corruption] \\ [QC5156,3 Enquête sur la corruption]
 [G 38.98,22.31 Felwood]Tuer *Xavaric*. Le fouiller pour *Flûte de Xavaric* \\ Utiliser *Flûte de Xavaric* pour lancer la quête \\ [QC4906,4 Plus de corruption] \\ Accepter [QA939 Flûte de Xavaric][UI11668-]
 [G 38.98,22.31,70 Felwood]Tuer *Implorateurs de l'enfer Jadefeus*, *Traîtres Jadefeus* et *Entourloupeur Jadefeu*. Les fouiller pour leurs *Liens maudits jadefeus* \\ [QC4906,1 Plus de corruption] \\ [QC4906,2 Plus de corruption] \\ [QC4906,3 Plus de corruption] \\ [QC939,1 Flûte de Xavaric]
@@ -91,11 +91,11 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][G 60.39,37.92 Winterspring]Aller à l'endroit indiqué
 [A Hunter][OC][L 60.39,37.92 Winterspring]Parler à *Azzleby* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Ravageur Gangrepatte* bientôt[TAR11119-]
 [L 62.33,36.61 Winterspring][TAR11138-]Parler à *Maethrya* \\ Prendre le point de vol de Berceau-de-l'Hiver \\ Prendre le vol vers [F Felwood]
-[A Hunter][OC][G 62.19,17.11 Felwood]Go to the *Felpaw Ravager* area
+[A Hunter][OC][G 62.19,17.11 Felwood]Aller dans la zone de *Ravageur Gangrepatte*
 [A Hunter][O][L 62.19,17.11 Felwood]Lancer *Apprivoiser une bête* sur un *Ravageur Gangrepatte* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 7)* \\ Tick this step off once learned or if you are skipping the detour \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [A Hunter][OC][G 51.22,29.61,70 Felwood][G 49.66,34.65,70 Felwood][G 39.23,36.84,70 Felwood][G 38.38,41.71,70 Felwood]Suivre les points de passage lime dans l'ordre
-[A Hunter][OC][G 38.56,50.18 Felwood]Go to the *Ironbeak Hunter* and *Angerclaw Mauler* area
-[A Hunter][O][L 38.56,50.18 Felwood]If you tamed the temporary *Felpaw Ravager* above, abandon it (do not abandon a permanent pet) \\ Cast *Tame Beast* on an *Ironbeak Hunter* or *Angerclaw Mauler* to tame it \\ Attaquer des monstres avec pour apprendre *Griffe (rang 7)* \\ Tick this step off once learned or if you are skipping the detour \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
+[A Hunter][OC][G 38.56,50.18 Felwood]Aller dans la zone de *Chasseur Bec-de-fer* et *Marteleur de la griffe colérique*
+[A Hunter][O][L 38.56,50.18 Felwood]If you tamed the temporary *Felpaw Ravager* above, abandon it (do not abandon a permanent pet) \\ Lancer *Apprivoiser une bête* sur *Chasseur Bec-de-fer* ou *Marteleur de la griffe colérique* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 7)* \\ Tick this step off once learned or if you are skipping the detour \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [A Warlock][O][L 41.52,44.99 Felwood]Quand vous avez le bois pourrissant et l'essence de venin de sang, retourner voir *Démonet* pour rendre [QT8421 L'anti-étoffe des héros]. Cocher cette étape si vous reportez le retour.
 [A Softcore][OC][G 40.84,66.78 Felwood]Aller à l'endroit indiqué
 [A Softcore][OC][L 40.84,66.78 Felwood]Aller au sud vers les mares de gelée et mourir à l'emplacement de la flèche \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]

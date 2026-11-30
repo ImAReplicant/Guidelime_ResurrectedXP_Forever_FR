@@ -12,7 +12,7 @@ Guidelime.registerGuide([==[
 [G 31.04,43.11 Feralas]Parler à *Mardrack Puisevert*. \\ Rendre [QT95219 Port de porto]
 [A Hunter][OC][G 31.47,43.15 Feralas]Aller à l'endroit indiqué
 [A Hunter]Parler à *Antarius* \\ Mettre votre familier habituel à l'écurie avant d'apprivoiser un *Coureur Longues-dents* pour *Morsure (rang 6)* \\ Cocher cette étape après avoir mis le familier à l'écurie, ou l'ignorer si vous passez l'apprivoisement[TAR10059-]
-[A Hunter][OC][G 29.8,49.19 Feralas]Go to the *Longtooth Runner* area
+[A Hunter][OC][G 29.8,49.19 Feralas]Aller dans la zone de *Coureur Longues-dents*
 [A Hunter][O][L 29.8,49.19 Feralas]Lancer *Apprivoiser une bête* sur un *Coureur Longues-dents* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 6)* \\ Tick this step off once learned or if you are skipping the tame \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [OC][G 31.04,43.12 Feralas]Parler à *Mardrack Puisevert* \\ Racheter nourriture/eau. Une longue session de farm arrive \\ [V]Acheter 5 piles de nourriture/eau[TAR7941-]
 [A Hunter][OC][G 30.64,43.43 Feralas]Parler à *Faralorn* \\ [V]Acheter 25 piles de munitions[TAR7942-]

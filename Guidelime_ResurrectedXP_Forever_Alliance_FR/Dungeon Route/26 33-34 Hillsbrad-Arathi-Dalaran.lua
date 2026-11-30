@@ -49,7 +49,7 @@ Tuer *Enigme arcanique* \\ [QC92489,1 Puissance accablante]
 Tuer *Ancien gangrené*. Cliquer ensuite sur *Plante gangrenée* au sol \\ [QC92456,1 Un échantillon vert]
 [OC]Sortir de l'instance de Dalaran
 [G 68.62,45.13 Silverpine Forest]Parler à *Image de l'archimage Modera* \\ Rendre [QT92458 Cœur de la perturbation]
-[OC][L 68.62,45.13 Silverpine Forest]Si *Arcanes affamées* est prête, parler à *Image de l'archimage Modera* au même arrêt \\ Rendre [QT92457 Arcanes affamées] \\ If it is not complete and you are not planning on running City of Dalaran again, abandon the quest. Otherwise continue to Alterac.
+[OC][L 68.62,45.13 Silverpine Forest]Si *Arcanes affamées* est prête, parler à *Image de l'archimage Modera* au même arrêt \\ Rendre [QT92457 Arcanes affamées] \\ Si elle n'est pas terminée et que vous ne comptez pas refaire City of Dalaran, abandonner la quête. Sinon, continuer vers Alterac.
 [OC][G 26.54,81.26,20 Alterac Mountains]Passer par ce point de passage
 [OC][G 29.26,79.73,50 Alterac Mountains]Se rendre sur la colline la plus à l'ouest des monts Alterac
 [OC]Tuer *Larrons du Syndicat* et *Détrousseurs du Syndicat* \\ Tuer tous les *Syndicate* du camp sur la colline à l'ouest de la route. Cet objectif peut être difficile si vous passez des monstres et devrez revenir en arrière \\ [QC505,1 Syndicat d'assassins] \\ [QC505,2 Syndicat d'assassins]

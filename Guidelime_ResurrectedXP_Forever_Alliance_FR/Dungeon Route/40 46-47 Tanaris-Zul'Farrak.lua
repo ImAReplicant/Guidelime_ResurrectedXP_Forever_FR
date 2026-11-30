@@ -20,7 +20,7 @@ Guidelime.registerGuide([==[
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
-[A Mage][OC][L 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Buy *Runes of Teleportation* if needed (10 suggested) \\ Récupérer [CI17031,10][TAR5151-]
+[A Mage][OC][L 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter *Runes de téléportation* si besoin (10 suggérés) \\ Récupérer [CI17031,10][TAR5151-]
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Theramore] si votre pierre de foyer est prête et liée là-bas \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Theramore] si votre pierre de foyer est prête et liée là-bas \\ Acheter nourriture/eau si nécessaire
 [OC]Retourner à Theramore
