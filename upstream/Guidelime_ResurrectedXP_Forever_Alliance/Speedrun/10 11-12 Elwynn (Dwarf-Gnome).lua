@@ -43,12 +43,12 @@ Guidelime.registerGuide([==[
 [G 76.7,82.5 Elwynn Forest]Loot the *Waterlogged Axe* on the ground \\ [QC91733,1 Downstream]
 [OC]Kill *Prowlers* and *Young Forest Bears* \\ [QC52,1 Protect the Frontier] \\ [QC52,2 Protect the Frontier]
 [G 77.3,86.8 Elwynn Forest]Loot the *Waterlogged Toolbox* on the ground \\ [QC91733,3 Downstream]
-[G 76.5,86.05 Elwynn Forest]Kill *Croaky*. Loot him for *Croaky's Head* \\ Use *Croaky's Head* to start the quest \\ He is a level 11 elite. Skip this step if you are unable to kill him \\ Accept [QA91740 Croaky's Head][UI247826-]
+[O][L 76.5,86.05 Elwynn Forest]Kill *Croaky*. Loot him for *Croaky's Head* \\ Use *Croaky's Head* to start the quest \\ He is a level 11 elite. Skip this step if you are unable to kill him \\ Accept [QA91740 Croaky's Head][UI247826-]
 [G 77.5,74.52,55 Elwynn Forest]Kill *Prowlers* and *Young Forest Bears* \\ [QC52,1 Protect the Frontier] \\ [QC52,2 Protect the Frontier]
 [G 73.97,72.18 Elwynn Forest]Talk to *Guard Thomas* \\ Turn in [QT52 Protect the Frontier] \\ Turn in [QT71 Report to Thomas] \\ Accept [QA39 Deliver Thomas' Report] \\ Accept [QA109 Report to Gryan Stoutmantle]
 [G 76.5,71.9 Elwynn Forest]Talk to *Ormin Pelford* \\ Turn in [QT91733 Downstream]
-[OC]Travel to Ridgepoint Tower
-[G 84.75,79.32 Elwynn Forest]Talk to *Merell Ross* \\ Turn in [QT91740 Croaky's Head]
+[O]If you looted *Croaky's Head*, travel to Ridgepoint Tower
+[O][L 84.75,79.32 Elwynn Forest]Talk to *Merell Ross* \\ Turn in [QT91740 Croaky's Head]
 [OC][G 12.31,69.6 Redridge Mountains]Travel to Redridge Mountains
 [G 10.37,71.26 Redridge Mountains]Talk to *Guard Parker* \\ Accept [QA244 Encroaching Gnolls]
 [G 25.65,60 Redridge Mountains]Talk to *Deputy Feldon* \\ Be careful of high level mobs en route \\ Turn in [QT244 Encroaching Gnolls]
@@ -89,8 +89,8 @@ Guidelime.registerGuide([==[
 [G 54,53 Westfall]Talk to *Scout Galiaan* \\ Accept [QA153 Red Leather Bandanas]
 [G 56.55,52.64 Westfall]Talk to *Thor* \\ Get the [P Sentinel Hill] flight path[TAR523-]
 [A Dwarf,Paladin][OC]Hearth to [H Ironforge] \\ Buy food/water if needed \\ (Only if your Hearthstone is ready and bound to Ironforge)
-[A Dwarf,Paladin][OC][L 56.55,52.64 Westfall]If you are still at Sentinel Hill, talk to *Thor* \\ Fly to [F]Ironforge[TAR523-]
+[A Dwarf,Paladin][OC][L 56.55,52.64 Westfall]If you are still at Sentinel Hill, talk to *Thor* \\ Fly to [F Ironforge][TAR523-]
 [A Warrior,Rogue][OC]Hearth to [H Thelsamar] \\ Buy food if needed \\ (Only if your Hearthstone is ready and bound to Thelsamar)
 [A Priest,Shaman,Mage,Warlock,Druid][OC]Hearth to [H Thelsamar] \\ Buy food/water if needed \\ (Only if your Hearthstone is ready and bound to Thelsamar)
-[A Warrior,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 56.55,52.64 Westfall]If you are still at Sentinel Hill, talk to *Thor* \\ Fly to [F]Loch Modan[TAR523-]
+[A Warrior,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 56.55,52.64 Westfall]If you are still at Sentinel Hill, talk to *Thor* \\ Fly to [F Loch Modan][TAR523-]
 ]==], "RestedXP Forever Speedrun (A)")

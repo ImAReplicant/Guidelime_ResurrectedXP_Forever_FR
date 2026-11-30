@@ -43,12 +43,12 @@ Guidelime.registerGuide([==[
 [G 76.7,82.5 Elwynn Forest]Fouiller *Hache détrempée* au sol \\ [QC91733,1 En aval]
 [OC]Tuer *Rôdeurs* et *Jeunes ours des forêts* \\ [QC52,1 Protéger la frontière] \\ [QC52,2 Protéger la frontière]
 [G 77.3,86.8 Elwynn Forest]Fouiller *Boîte à outils détrempée* au sol \\ [QC91733,3 En aval]
-[G 76.5,86.05 Elwynn Forest]Tuer *Coassie*. Le fouiller pour *Tête de Croaky* \\ Utiliser *Tête de Croaky* pour lancer la quête \\ C'est un élite niveau 11. Ignorer cette étape si vous ne pouvez pas le tuer \\ Accepter [QA91740 La tête de Coassie][UI247826-]
+[O][L 76.5,86.05 Elwynn Forest]Tuer *Coassie*. Le fouiller pour *Tête de Croaky* \\ Utiliser *Tête de Croaky* pour lancer la quête \\ C'est un élite niveau 11. Ignorer cette étape si vous ne pouvez pas le tuer \\ Accepter [QA91740 La tête de Coassie][UI247826-]
 [G 77.5,74.52,55 Elwynn Forest]Tuer *Rôdeurs* et *Jeunes ours des forêts* \\ [QC52,1 Protéger la frontière] \\ [QC52,2 Protéger la frontière]
 [G 73.97,72.18 Elwynn Forest]Parler à *Garde Thomas* \\ Rendre [QT52 Protéger la frontière] \\ Rendre [QT71 Faire son rapport au garde Thomas] \\ Accepter [QA39 Remettre le rapport de Thomas] \\ Accepter [QA109 Aller voir Gryan Stoutmantle]
 [G 76.5,71.9 Elwynn Forest]Parler à *Ormin Pelford* \\ Rendre [QT91733 En aval]
-[OC]Se rendre à la tour de Ridgepoint
-[G 84.75,79.32 Elwynn Forest]Parler à *Merell Ross* \\ Rendre [QT91740 La tête de Coassie]
+[O]If you looted *Croaky's Head*, travel to Ridgepoint Tower
+[O][L 84.75,79.32 Elwynn Forest]Parler à *Merell Ross* \\ Rendre [QT91740 La tête de Coassie]
 [OC][G 12.31,69.6 Redridge Mountains]Se rendre aux Carmines
 [G 10.37,71.26 Redridge Mountains]Parler à *Garde Parker* \\ Accepter [QA244 Des gnolls encombrants]
 [G 25.65,60 Redridge Mountains]Parler à *Adjoint Feldon* \\ Attention aux monstres de haut niveau en chemin \\ Rendre [QT244 Des gnolls encombrants]
@@ -89,8 +89,8 @@ Guidelime.registerGuide([==[
 [G 54,53 Westfall]Parler à *Eclaireur Galiaan* \\ Accepter [QA153 Les masques en cuir rouge]
 [G 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le [P Sentinel Hill] point de vol[TAR523-]
 [A Dwarf,Paladin][OC]Retourner à l'auberge [H Ironforge] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête et liée à Forgefer)
-[A Dwarf,Paladin][OC][L 56.55,52.64 Westfall]Si vous êtes encore à la colline des Sentinelles, parler à *Thor* \\ Prendre le vol vers [F]Forgefer[TAR523-]
+[A Dwarf,Paladin][OC][L 56.55,52.64 Westfall]Si vous êtes encore à la colline des Sentinelles, parler à *Thor* \\ Prendre le vol vers [F Ironforge][TAR523-]
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Thelsamar] \\ Acheter de la nourriture si nécessaire \\ (uniquement si votre pierre de foyer est prête et liée à Thelsamar)
 [A Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Thelsamar] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête et liée à Thelsamar)
-[A Warrior,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 56.55,52.64 Westfall]Si vous êtes encore à la colline des Sentinelles, parler à *Thor* \\ Prendre le vol vers [F]Loch Modan[TAR523-]
+[A Warrior,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 56.55,52.64 Westfall]Si vous êtes encore à la colline des Sentinelles, parler à *Thor* \\ Prendre le vol vers [F Loch Modan][TAR523-]
 ]==], "RestedXP Forever Speedrun (A) FR")

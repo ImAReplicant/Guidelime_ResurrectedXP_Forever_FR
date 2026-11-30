@@ -3,10 +3,10 @@ Guidelime.registerGuide([==[
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 6-11 Forêt d'Elwynn]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
-[A Warlock][A Softcore][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
 [A NightElf,Dwarf,Gnome,Skyborne][OC]Vous avez choisi un guide prévu pour les humains. Choisir la même zone de départ que celle où vous commencez
+[A Human,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
 [A Mage][OC]Noter que vous avez choisi le guide mage mono-cible. Le mono-cible est bien plus sûr que le mage AoE, mais BEAUCOUP plus lent
+[A Human,Warlock][A Softcore][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
 [G 48.17,42.94 Elwynn Forest]Parler à *Adjoint Willem* \\ Accepter [QA783 Menace intérieure]
 [A Warrior][G 46.4,40.3,35 Elwynn Forest][G 47.49,41.57 Elwynn Forest][G 50.24,42.29 Elwynn Forest]Tuer *Jeunes loups* jusqu'à avoir au moins 10 pièces de cuivre d'objets à vendre \\ Vous apprendrez *Cri de guerre*, ce qui accélère le leveling initial \\ Parler à *Frère Danil* \\ Vendre les objets inutiles \\ Parler à *Llane Beshere* à l'intérieur, en bas \\ [T]Apprendre *Cri de guerre*
 [G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* \\ Rendre [QT783 Menace intérieure] \\ Accepter [QA7 Nettoyer le camp des kobolds]
@@ -26,12 +26,14 @@ Guidelime.registerGuide([==[
 [G 49.05,38.27,45 Elwynn Forest]Finish killing *Young Wolves* and *Timber Wolves* for their *Tough Wolf Meat* \\ [QC33,1 Les loups derrière la frontière]
 [A Warrior,Paladin,Hunter,Rogue][G 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 2)
 [A Priest,Shaman,Mage,Warlock,Druid][G 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 1)
-[A Priest,Mage][G 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ Vendre les objets inutiles \\ Acheter 10 *Eau de source* de plus chez lui \\ Garder au moins 10 pièces de cuivre pour plus tard \\ Récupérer [CI159,10][TAR152-]
-[A Warlock][G 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ Vendre les objets inutiles \\ Acheter 10 *Eau de source* de plus chez lui \\ Récupérer [CI159,10][TAR152-]
+[A Priest,Mage][O][L 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ [V]Vendre les objets inutiles[TAR152-]
+[A Priest,Mage][G 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ Top up *Refreshing Spring Water* to 10 total \\ Garder au moins 10 pièces de cuivre pour plus tard \\ Récupérer [CI159,10][TAR152-]
+[A Warlock][O][L 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ [V]Vendre les objets inutiles[TAR152-]
+[A Warlock][G 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ Top up *Refreshing Spring Water* to 10 total \\ Récupérer [CI159,10][TAR152-]
 [A Warrior,Paladin,Hunter,Shaman,Druid][G 47.69,41.42 Elwynn Forest]Parler à *Godric Rothgar* \\ [V]Vendre les objets inutiles[TAR1213-]
-[A Rogue][OC][L 47.24,41.9 Elwynn Forest]Parler à *Janos Maillepogne* \\ [V]Acheter *Miséricorde* ou *Hache courte* chez lui si vous en avez les moyens[TAR78-]
-[A Rogue][A IT2139][OC]Équiper *Miséricorde*[UI2139-]
-[A Rogue][A IT2134][OC]Équiper *Hache courte*[UI2134-]
+[A Rogue][OC][L 47.24,41.9 Elwynn Forest]Parler à *Janos Maillepogne* \\ [V]Acheter *Miséricorde* ou *Hache courte* chez lui si vous en avez les moyens \\ (Only if it is an upgrade; keep your equipped weapon if stronger)[TAR78-]
+[A Rogue][A IT2139][OC]Équiper *Miséricorde* \\ (Only if it is an upgrade; keep your equipped weapon if stronger)[UI2139-]
+[A Rogue][A IT2134][OC]Équiper *Hache courte* \\ (Only if it is an upgrade; keep your equipped weapon if stronger)[UI2134-]
 [A Human,Warrior][G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* \\ Rendre [QT7 Nettoyer le camp des kobolds] \\ Accepter [QA15 Enquête sur la crête aux échos] \\ Accepter [QA3100 Lettre simple]
 [A Human,Paladin][G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* \\ Rendre [QT7 Nettoyer le camp des kobolds] \\ Accepter [QA15 Enquête sur la crête aux échos] \\ Accepter [QA3101 Lettre consacrée]
 [A Human,Hunter][G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* \\ Rendre [QT7 Nettoyer le camp des kobolds] \\ Accepter [QA15 Enquête sur la crête aux échos] \\ Accepter [QA92479 Une lettre écrite à la hâte]

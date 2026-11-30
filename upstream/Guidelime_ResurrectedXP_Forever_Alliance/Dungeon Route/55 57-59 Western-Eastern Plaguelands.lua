@@ -13,6 +13,7 @@ Guidelime.registerGuide([==[
 [G 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Accept [QA5092 Clear the Way]
 [G 42.97,83.55 Western Plaguelands]Talk to *Argent Officer Pureheart* \\ Turn in [QT6028 The Everlook Report]
 [G 42.97,83.55 Western Plaguelands]Talk to *Argent Officer Pureheart* \\ Accept [QA5401 Argent Dawn Commission] \\ Turn in [QT5401 Argent Dawn Commission]
+[O][L 42.97,83.55 Western Plaguelands]At level 55 or higher, talk to *Argent Officer Pureheart* \\ Accept [QA92842 A Cousin Abroad]
 [OC]Equip the *Argent Dawn Commission* to start collecting *Scourgestones*[UI12846-]
 [G 50.01,76.9 Western Plaguelands]Kill *Skeletal Flayers* and *Slavering Ghouls* \\ [QC5092,1 Clear the Way] \\ [QC5092,2 Clear the Way]
 [G 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Turn in [QT5092 Clear the Way]
@@ -87,7 +88,7 @@ Guidelime.registerGuide([==[
 [G 23.07,72.63 Eastern Plaguelands]Kill *Zaeldarr the Outcast*. Loot him for his *Head* \\ [QC6021,1 Zaeldarr the Outcast]
 [G 22.9,72.95 Eastern Plaguelands]Click the *Torn Scroll* on the ground \\ Accept [QA6024 Hameya's Plea]
 [OC][G 23.82,74.46 Eastern Plaguelands]Go to the marked location
-[OC][L 23.82,74.46 Eastern Plaguelands]Click the *Loose Dirt Mound* to summon *Mercutio Filthgorger* and 3 additional *Crypt Robbers*
+[OC][L 23.82,74.46 Eastern Plaguelands]This fight is very hard and spawns *Mercutio Filthgorger* with 3 *Crypt Robber* adds — be ready to split-pull or skip this step (and abandon or defer *Of Forgotten Memories* below) \\ Only if attempting the fight: click the *Loose Dirt Mound* to summon *Mercutio Filthgorger* and 3 *Crypt Robbers*
 [G 23.82,74.46 Eastern Plaguelands]Kill *Mercutio Filthgorger*. Loot him for *Taelan's Hammer* \\ Pull only *Mercutio Filthgorger* and run away until the adds have reset if needed to fight him alone \\ This quest can be very hard, skip it if you have to \\ Try to split pull him if you can \\ Click here for a reference video: https://www.youtube.com/live/svdic7rZYv4?si=ZSkwOWQdlWGDx_yK&t=7175 \\ Click here to watch a video about splitpulling (useful to learn): https://www.youtube.com/watch?v=H-IwZ6P-ldY \\ [QC5781,1 Of Forgotten Memories]
 [OC][G 5.18,35.45 Eastern Plaguelands]Talk to *Tirion Fordring* \\ Turn in [QT5781 Of Forgotten Memories] \\ Accept [QA5845 Of Lost Honor]
 [OC]Abandon Of Forgotten Memories \\ (If Guidelime brings back the earlier line that accepts *Of Forgotten Memories* once you abandon it: tick that line off)

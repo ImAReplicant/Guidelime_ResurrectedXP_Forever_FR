@@ -9,7 +9,7 @@ Guidelime.registerGuide([==[
 [G 10.6,60.77 Wetlands]Mikhail might be stuck in an rp animation, you may have to wait a few seconds \\ Talk to *Mikhail* \\ Turn in [QT1249 The Missing Diplomat]
 [G 10.55,60.26 Wetlands]Talk to *Tapoke "Slim" Jahn* behind you \\ Accept [QA1250 The Missing Diplomat]
 [G 10.6,60.77 Wetlands]Talk to *Mikhail* \\ Turn in [QT1250 The Missing Diplomat] \\ Accept [QA1264 The Missing Diplomat]
-[G 12.11,64.2 Wetlands]Run out the inn, and swim over to the murlocs \\ Turn in [QT321 Lightforge Iron] \\ Accept [QA324 The Lost Ingots]
+[G 12.11,64.2 Wetlands]Run out of the inn, swim to the wreck among the murlocs, and open the underwater *Waterlogged Chest* \\ Turn in [QT321 Lightforge Iron] \\ Accept [QA324 The Lost Ingots]
 [G 12.99,64.06,100 Wetlands][G 10.26,67.93,100 Wetlands][G 9.9,72.02,100 Wetlands]Single-target nuke the murlocs. Be careful as they net \\ The droprate can be really bad on this quest \\ [QC324,1 The Lost Ingots]
 [G 10.85,55.9 Wetlands]Talk to *Harlo Barnaby* \\ Accept [QA472 Fall of Dun Modr]
 [G 15.49,23.5 Wetlands]Run up the back of the ship. Kill Captain Halyndor. Don't cast on him when he has the green shield around him, as it reflects spells \\ [QC290,1 Lifting the Curse]

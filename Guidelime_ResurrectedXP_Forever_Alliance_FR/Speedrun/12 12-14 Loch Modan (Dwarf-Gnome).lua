@@ -19,7 +19,7 @@ Guidelime.registerGuide([==[
 [A Dwarf,Paladin][OC][G 27.62,12.18,12 Ironforge]Se diriger vers *Tiza Forgeguerre* à l'étage
 [A Dwarf,Paladin][G 27.62,12.18 Ironforge]Parler à *Tiza Forgeguerre* à l'étage \\ Rendre [QT1778 Le Tome de divinité] \\ Accepter [QA1779 Le Tome de divinité]
 [A Dwarf,Paladin][G 23.54,8.3 Ironforge]Parler à *Muiredon Forgeguerre* à l'étage \\ Rendre [QT1779 Le Tome de divinité] \\ Accepter [QA1783 Le Tome de divinité]
-[A Paladin][OC][L 55.5,47.74 Ironforge]Depuis Forgefer, parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
+[A Paladin][OC][L 55.5,47.74 Ironforge]Depuis Forgefer, parler à *Gryth Thurden* \\ Prendre le vol vers [F Loch Modan][TAR1573-]
 [OC][L 34.83,49.28 Loch Modan]Si *Les boudins de Thelsamar* est prête, la rendre à *Vidra Poêlâtre* dans *Stoutlager Inn*. Si la quête est inachevée, continuer et utiliser le rendu plus tard, après avoir réuni les composants.
 [G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ [V]Acheter *Petites bourses brunes* chez elle si nécessaire[TAR1682-]
 [A Warrior,Rogue][G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Pain fraîchement cuit* si nécessaire[TAR6734-]
@@ -93,8 +93,8 @@ Guidelime.registerGuide([==[
 [A Shaman][OC][L 23.47,48.28 Loch Modan]Descendre prudemment la montagne jusqu'à Loch Modan
 [OC][L 48.07,39.69 Loch Modan]Cliquer sur *Boîte de pêche abandonnée* au fond du lac \\ NOTE : cela peut apparaître à plusieurs endroits différents. Nager dans les environs jusqu'à voir le point d'exclamation sur votre minicarte \\ Attention aux *Jeune Battrodon* de haut niveau \\ Accepter [QA86614 L'argent des vagues] \\ (à partir du niveau 13)
 [OC][L 39.62,39.64 Loch Modan]Parler à *Khara Eau-profonde* \\ Rendre [QT86614 L'argent des vagues] \\ (à partir du niveau 13)
-[A Human,NightElf,Gnome,Skyborne][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F]Forgefer[TAR1572-]
-[A Dwarf,Warrior,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F]Forgefer[TAR1572-]
+[A Human,NightElf,Gnome,Skyborne][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Ironforge][TAR1572-]
+[A Dwarf,Warrior,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Ironforge][TAR1572-]
 [A Dwarf,Paladin][OC][G 21.5,67.84,20 Loch Modan][G 21.39,66.36,20 Loch Modan][G 21.11,65.01,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 16.34,58.52,20 Loch Modan]Suivre les points de passage lime dans l'ordre
 [A Dwarf,Paladin][OC][G 84.26,51.37 Dun Morogh]Se rendre à Dun Morogh
 [A Dwarf,Paladin][OC][G 78.32,58.09 Dun Morogh]Aller à l'endroit indiqué

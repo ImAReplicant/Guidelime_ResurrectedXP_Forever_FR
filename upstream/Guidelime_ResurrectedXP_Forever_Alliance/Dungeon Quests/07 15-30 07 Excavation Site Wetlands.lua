@@ -30,12 +30,12 @@ Kill the *Relic Guardian*. Loot it for the *Titan Relic* \\ Use the *Titan Relic
 [G 11.86,58.84 Wetlands]Talk to *Caitlin Grassman* \\ Turn in [QT95809 Heartwoven]
 [G 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Turn in [QT98815 Highland Hides]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Go to the marked location
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to [F]Ironforge[TAR1571-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to [F Ironforge][TAR1571-]
 [A Mage][OC]Teleport to Ironforge
 [G 69.93,18.55 Ironforge]Talk to *High Explorer Magellas* \\ Turn in [QT98824 Prehistoric Prism]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 55.49,47.72 Ironforge]Talk to *Gryth Thurden* \\ Fly to Redridge Mountains Lakeshire[TAR1573-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 55.49,47.72 Ironforge]Talk to *Gryth Thurden* \\ Fly to Redridge Mountains [F Lakeshire][TAR1573-]
 [A Mage][OC]Teleport to Stormwind City
-[A Mage][OC][L 70.96,72.52 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to Redridge Mountains [F]Lakeshire[TAR352-]
+[A Mage][OC][L 70.96,72.52 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to Redridge Mountains [F Lakeshire][TAR352-]
 [G 25.76,46.44 Redridge Mountains]Talk to *Dorin Songblade* \\ Turn in [QT95795 Fallen in the Fen]
 You have completed the Excavation Site: Wetlands quest guide. Please select a new guide
 ]==], "RestedXP Forever Dungeon Quests (A)")

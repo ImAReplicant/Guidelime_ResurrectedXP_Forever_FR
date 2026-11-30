@@ -19,7 +19,7 @@ Guidelime.registerGuide([==[
 [G 25.08,75.71 Dun Morogh]Talk to *Grelin Whitebeard* \\ Turn in [QT234 Coldridge Valley Mail Delivery] \\ Accept [QA182 The Troll Cave]
 [G 25,76 Dun Morogh]Talk to *Nori Pridedrift* \\ Accept [QA3364 Scalding Mornbrew Delivery] \\ Once accepted, a 5 minute timer will start. Relax and follow the guide
 [G 28.7,77.5 Dun Morogh]Go up here and kill Troggs if you're not done with them by now \\ [QC170,1 A New Threat]
-[O][G 28.8,66.4 Dun Morogh][L 25,76 Dun Morogh]If you were too slow and failed the timed quest, go and pick it up again \\ Talk to *Nori Pridedrift* \\ Accept [QA3364 Scalding Mornbrew Delivery] \\ Talk to *Durnan Furcutter* \\ Turn in [QT3364 Scalding Mornbrew Delivery]
+[O][G 25,76 Dun Morogh]If you were too slow and failed the timed quest, abandon the failed copy in your quest log if still present, return to *Nori Pridedrift*, and accept [QA3364 Scalding Mornbrew Delivery] again, then continue to *Durnan Furcutter* on the next step.
 [G 28.8,66.4 Dun Morogh]Talk to *Durnan Furcutter* \\ Turn in [QT3364 Scalding Mornbrew Delivery] \\ Accept [QA3365 Bring Back the Mug] \\ vendor trash
 [G 28.71,66.37 Dun Morogh]Talk to *Marryk Nurribit* \\ Turn in [QT3114 Glyphic Memorandum] \\ Train your class spells
 [G 29.7,71.2 Dun Morogh]Run back out the bunker \\ Talk to *Balir Frosthammer* \\ Turn in [QT170 A New Threat]

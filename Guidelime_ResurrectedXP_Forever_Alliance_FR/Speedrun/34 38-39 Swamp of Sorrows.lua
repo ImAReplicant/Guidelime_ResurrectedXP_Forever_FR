@@ -40,7 +40,7 @@ Guidelime.registerGuide([==[
 [G 26.51,30.38 Swamp of Sorrows]Parler à *Pelluk* \\ Accepter [QA93430 Récupération de l'appât]
 [OC]Tuer *Noboru le Gourdin*. Le fouiller pour *Casse-tête de Noboru* \\ Utiliser *Casse-tête de Noboru* pour lancer la quête \\ *Noboru le Gourdin* patrouille sur une grande partie du marais des Chagrins. Il apparaît là où commence la patrouille, à l'est \\ Accepter [QA1392 Noboru le Gourdin][UI6196-]
 [G 26.6,52.4,70 Swamp of Sorrows][G 26.6,47,70 Swamp of Sorrows][G 44,41.6 Swamp of Sorrows]Tuer *Jeunes crocilisques Dents-de-scie*, *Tisseuses des pleurs* et *Jaguars du marécage* \\ [QC1396,1 Des créatures sauvages rôdent] \\ [QC1396,2 Des créatures sauvages rôdent] \\ [QC1396,3 Des créatures sauvages rôdent]
-[G 14.2,58.8 Swamp of Sorrows][L 61.8,54.6 Swamp of Sorrows]Tuer tous les respawns de *Jeunes dragonnets* et *Dragonnets rêveurs*. Les fouiller pour leurs *Grains de poussière de rêve* \\ [QC1116,1 De la Poussière de rêve dans les marécages]
+[G 14.2,58.8 Swamp of Sorrows][L 61.8,54.6 Swamp of Sorrows]Kill *Adolescent Whelps* and *Dreaming Whelps* at the western waypoint (14.2,58.8), or kill *Green Wyrmkin* and *Green Scalebanes* at the eastern map pin (61.8,54.6) as an alternative source. Loot them for their *Specks of Dream Dust* \\ [QC1116,1 De la Poussière de rêve dans les marécages]
 [G 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Rendre [QT1396 Des créatures sauvages rôdent] \\ Accepter [QA1421 Le chariot perdu]
 [OC][L 63.26,22.35 Swamp of Sorrows]Tuer *Perdus* \\ Tuer *Lost One Fishermen*. Les fouiller pour leur *Appât porte-bonheur* \\ [QC93429,1 Le sang de mon sang] \\ [QC93430,1 Récupération de l'appât]
 [OC][L 63.26,22.35 Swamp of Sorrows]Fouiller *Cristaux de draenéthyste* au sol \\ [QC1389,1 Les cristaux de draenéthyste]
@@ -65,7 +65,7 @@ Guidelime.registerGuide([==[
 [OC][G 71.6,4.5,20 Swamp of Sorrows]Passer par ce point de passage
 [OC][G 42.85,95.24 Riverglades]Se rendre sur la plage au nord-est et longer la côte vers le nord jusqu'à Riverglades
 [G 60.66,81.49 Riverglades]Parler à *Gretchen Maibaie*. \\ Prendre le [P Farholde Keep] Point de vol \\ Si vous connaissez déjà ce point de vol, cocher cette étape.[TAR257087-]
-[OC]Retourner à l'auberge [H Booty Bay] \\ (uniquement si De la Poussière de rêve dans les marécages est terminée)
+[OC]Retourner à l'auberge [H Booty Bay] \\ (Only if Dream Dust in the Swamp is complete AND your Hearthstone is bound to Booty Bay and ready; otherwise stay in Riverglades and save Krazek for a later Booty Bay visit, or fly to Booty Bay if desired and fly back to Farholde Keep via Gyll)
 [OC][L 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* à l'étage \\ Rendre [QT1116 De la Poussière de rêve dans les marécages]
 [OC][L 26.94,77.21 Stranglethorn Vale]Attendre la fin du roleplay \\ Parler à *Krazek* \\ Accepter [QA1117 Des rumeurs pour Kravel]
 [OC][L 27.53,77.79 Stranglethorn Vale]Parler à *Gyll* \\ Prendre le vol vers Riverglades [F]Farholde Keep \\ (ignorer si vous êtes déjà à Riverglades)[TAR2859-]

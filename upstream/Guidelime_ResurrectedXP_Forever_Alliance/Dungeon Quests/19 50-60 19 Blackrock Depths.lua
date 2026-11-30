@@ -1,11 +1,11 @@
 Guidelime.registerGuide([==[
-[N 55-60 17 Blackrock Depths][GL OFF]
+[N 55-60 19 Blackrock Depths][GL OFF]
 [D RestedXP Forever dungeon quest guides: pick up and complete all quests for one dungeon. Converted from the RestedXP guide for Guidelime. Start at level 55 or higher for all required pickups.]
 [GA Alliance]
 [OC]You will now fly around to accept quests for Blackrock Depths. \\ Blackrock Depths is a very convoluted dungeon. In order to complete all quests in the most efficient way, it is required to leave the dungeon midrun to turn in/accept follow up quests so it may all be completed in 1 run. \\ Try to ensure all party members have the same quests and prequests complete, along with 2-3 hours of playtime.
 [OC]Remember to take out *Black Dragonflight Molt* from your bank if you completed the quest in Searing Gorge for it earlier. You will need it shortly \\ Collect [CI10575,1]
 [OC]Travel to Ironforge
-[G 18.1,51.6 Ironforge]Talk to *Innkeeper Firebrew* \\ If you have a Mage in your group you will set your Hearth to Lakeshire instead \\ Set your Hearthstone to [S Ironforge][TAR5111-]
+[O][L 18.1,51.6 Ironforge]Talk to *Innkeeper Firebrew* \\ Set your Hearthstone to [S Ironforge] if your group does not have a Mage. \\ If you have a Mage in your group, skip/tick this step and bind to Lakeshire at *Innkeeper Brianna* below instead.[TAR5111-]
 [G 39.09,56.19 Ironforge]Talk to *King Magni Bronzebeard* \\ If you cannot accept this quest, complete *The Smoldering Ruins of Thaurissan* first \\ Accept [QA4341 Kharan Mighthammer]
 [OC][L 75.77,23.39 Ironforge]Talk to *Laris Geardawdle* \\ Turn in [QT4513 A Little Slime Goes a Long Way]
 [OC]Travel to Kharanos

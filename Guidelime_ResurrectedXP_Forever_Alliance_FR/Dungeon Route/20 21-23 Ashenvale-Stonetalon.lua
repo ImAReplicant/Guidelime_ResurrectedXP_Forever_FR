@@ -86,10 +86,11 @@ Guidelime.registerGuide([==[
 [OC][L 34.41,47.98 Ashenvale]Parler à *Daelyshia* \\ Prendre le vol vers Sombrivage \\ (uniquement si vous êtes en Orneval)[TAR4267-]
 [G 36.62,45.59 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4730 La créature marine échouée] \\ Rendre [QT4731 La tortue de mer échouée] \\ Rendre [QT4732 La tortue de mer échouée] \\ Rendre [QT4733 La créature marine échouée] \\ Rendre [QT4728 La créature marine échouée]
 [OC][L 36.09,44.92 Darkshore]Parler à *Gubber Blump* \\ Rendre [QT1138 Fruit de la mer]
-[OC][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4740 On recherche : Fondeboue !]
+[OC][L 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4740 On recherche : Fondeboue !]
 [OC][L 37.44,41.83 Darkshore]Parler à *Archéologue Hollee* \\ Rendre [QT731 Les absences du Prospecteur] \\ Accepter [QA741 Les absences du Prospecteur]
 [O][G 37.44,41.83 Darkshore]Parler à *Archéologue Hollee* \\ Accepter [QA741 Les absences du Prospecteur]
-[OC][G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT98042 Rira bien qui rira le dernier]
+[A Hunter][O][L 37.44,41.83 Darkshore]At level 18 or higher, talk to *Archaeologist Hollee* \\ Accepter [QA98461 Unrequited Love]
+[OC][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT98042 Rira bien qui rira le dernier]
 [A NightElf][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers Teldrassil[TAR3841-]
 [A Human,Dwarf,Gnome,Skyborne][OC][G 32.75,42.21,60 Darkshore]Se rendre aux quais d'Auberdine. Attendre le bateau pour le village de Rut'theran
 [A Human,Dwarf,Gnome,Skyborne][OC][G 33.17,40.21 Darkshore]Prendre le bateau vers le village de Rut'theran
@@ -103,10 +104,10 @@ Guidelime.registerGuide([==[
 [A Druid,NightElf,Skyborne][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT5061 Forme aquatique]
 [A Rogue][G 31.84,16.69,30 Darnassus][G 37,21.92 Darnassus]Entrer dans l'enclos du Cercle cenarien \\ Parler à *Syurna* \\ [T]Apprendre vos sorts de classe[TAR4163-]
 [A Hunter][G 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe[TAR4146-]
-[OC][G 29.47,41.4 Darnassus]Traverser le portail violet vers le village de Rut'theran
+[G 29.47,41.4,20 Darnassus]Traverser le portail violet vers le village de Rut'theran \\ Tick this step if you are already in Rut'theran Village or Darkshore.
 [A Warrior,Hunter,Rogue,Priest,Druid][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué
-[A Warrior,Hunter,Rogue,Priest,Druid][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Sombrivage[TAR3838-]
-[A Paladin,Shaman,Mage,Warlock][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Sombrivage[TAR3838-]
+[A Warrior,Hunter,Rogue,Priest,Druid][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore][TAR3838-]
+[A Paladin,Shaman,Mage,Warlock][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore][TAR3838-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][G 32.44,43.71 Darkshore]Prendre le bateau vers le port de Menethil
 [A Warlock][OC][G 30.73,40.99 Darkshore]Prendre le bateau vers Hurlevent
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage

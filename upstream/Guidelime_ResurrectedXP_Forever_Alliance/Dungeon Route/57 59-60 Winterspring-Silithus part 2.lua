@@ -2,12 +2,12 @@ Guidelime.registerGuide([==[
 [N 59-60 Winterspring/Silithus part 2][GL OFF]
 [D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
-[A Hardcore][OC][L 50.58,34.45 Silithus]Talk to *Cloud Skydancer* \\ Fly to Un'Goro Crater [F]Marshal's Refuge \\ (Only if It's Dangerous to Go Alone is complete)[TAR15177-]
-[A Hardcore][OC][L 44.66,8.1 Un'Goro Crater]Talk to *Linken* \\ Turn in [QT3962 It's Dangerous to Go Alone]
-[A Softcore][OC][L 50.58,34.45 Silithus]Talk to *Cloud Skydancer* \\ Fly to Un'Goro Crater [F]Marshal's Refuge \\ (Only if It's Dangerous to Go Alone is complete)[TAR15177-]
-[A Softcore][OC][L 44.66,8.1 Un'Goro Crater]Talk to *Linken* \\ Turn in [QT3962 It's Dangerous to Go Alone]
-[OC]Abandon It's Dangerous to Go Alone
-[OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus]Talk to *Cloud Skydancer* or *Gryfe* \\ Fly to [F]Tanaris \\ If you are already in Tanaris, tick this travel reminder.[TAR15177-][TAR10583-]
+[A Hardcore][A IT11179][OC][L 50.58,34.45 Silithus]If *It's Dangerous to Go Alone* is complete, talk to *Cloud Skydancer* \\ Fly to Un'Goro Crater [F Marshal's Refuge][TAR15177-]
+[A Hardcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Talk to *Linken* \\ Turn in [QT3962 It's Dangerous to Go Alone]
+[A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]If *It's Dangerous to Go Alone* is complete, talk to *Cloud Skydancer* \\ Fly to Un'Goro Crater [F Marshal's Refuge][TAR15177-]
+[A Softcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Talk to *Linken* \\ Turn in [QT3962 It's Dangerous to Go Alone]
+[OC]Abandon *It's Dangerous to Go Alone* ONLY if it is still incomplete and you are skipping it — if it is complete, keep it for the optional *Linken* turn-in
+[A IT11179<1][OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Talk to *Cloud Skydancer* or *Gryfe* \\ Fly to [F Tanaris][TAR15177-][TAR10583-]
 [O][L 50.89,26.96 Tanaris]Talk to *Alchemist Pestlezugg* if *Pawn Captures Queen* is ready or if you still need its follow-up \\ Turn in [QT4507 Pawn Captures Queen] \\ Accept [QA4508 Calm Before the Storm]
 [OC]Abandon *Pawn Captures Queen* only if it is incomplete and you are skipping it.
 [G 51.57,26.76 Tanaris]Talk to *Tran'rek* \\ Turn in [QT4504 Super Sticky]
@@ -21,9 +21,9 @@ Guidelime.registerGuide([==[
 [G 63.07,59.48 Winterspring]Talk to *Ranshalla* \\ Turn in [QT979 Find Ranshalla] \\ Accept [QA4901 Guardians of the Altar] \\ Guardians of the Altar will begin an escort quest. If you're in a party ensure everyone has turned in Find Ranshalla first. \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
 [G 63.07,59.48 Winterspring]Talk to *Ranshalla* \\ Accept [QA4901 Guardians of the Altar] \\ Guardians of the Altar will begin an escort quest. If you're in a party ensure everyone has turned in Find Ranshalla first. \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
 [G 64.8,63.78 Winterspring]Escort *Ranshalla* through Owl Wing Thicket \\ Click the *Fire of Elune* torches inside the caves when *Ranshalla* begins channelling her spell on them, and then the *Altar of Elune* at the end \\ [QC4901,1 Guardians of the Altar]
-[OC][L 61.63,38.61 Winterspring]Talk to *Felnok Steelspring* \\ Turn in [QT4809 Chillwind Horns]
-[OC][G 60.2,24.6 Winterspring][G 61.63,38.61 Winterspring]Kill *Fledgling Chillwinds*, *Chillwind Chimaeras* and *Chillwind Ravagers*. Loot them for their *Uncracked Chillwind Horns* \\ [QC4809,1 Chillwind Horns] \\ Turn in [QT4809 Chillwind Horns] \\ Talk to *Felnok Steelspring*
-[OC]Skip the *Chimaera* quest and turn in the quests you have if you're ready to ding 60 \\ (Tick this off once your XP plus the quests you can still turn in are enough for level 60)
+[O][L 61.63,38.61 Winterspring]Talk to *Felnok Steelspring* \\ Turn in [QT4809 Chillwind Horns]
+[O][G 60.2,24.6 Winterspring][G 61.63,38.61 Winterspring]Kill *Fledgling Chillwinds*, *Chillwind Chimaeras* and *Chillwind Ravagers*. Loot them for their *Uncracked Chillwind Horns* \\ [QC4809,1 Chillwind Horns] \\ Turn in [QT4809 Chillwind Horns] \\ Talk to *Felnok Steelspring*
+[O]Skip the *Chimaera* quest and turn in the quests you have if you're ready to ding 60 (tick off the optional *Chillwind Horns* rows above to skip them) \\ (Tick this off once your XP plus the quests you can still turn in are enough for level 60)
 [A Druid][OC]Cast Teleport: Moonglade
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 62.33,36.61 Winterspring]Talk to *Maethrya* \\ Fly to Moonglade[TAR11138-]
 [O][L 44.88,35.6 Moonglade]Talk to *Umber* \\ *Umber* may be patrolling through Nighthaven \\ Turn in [QT6844 Umber, Archivist] \\ Accept [QA6845 Uncovering Past Secrets]

@@ -8,7 +8,9 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to [F]Ironforge[TAR1571-]
 [OC]Abandon *Highland Hides* \\ Abandon *Horrors in the Highland* \\ Abandon *Lost in the Thicket Things* \\ Abandon *Songblade Search*
 [A Shaman][OC][L 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* to [T]train your class spells. At level 30 or higher, also accept *Call of Air* if you want to visit Refuge Pointe.[TAR258098-]
-[A Mage][OC]Teleport to Ironforge
+[A Mage][A Teleport: Ironforge][A IT17031][OC]Teleport to Ironforge
+[A Mage][OC][L 9.49,59.69 Wetlands][L 69.2,30.7 Stormwind City]If you cannot teleport to Ironforge (missing spell or Rune of Teleportation), fly from *Shellei Brondir* in Menethil Harbor to [F Ironforge] or take the Deeprun Tram from Stormwind City.[TAR1571-]
+[A Mage][G 50,50,480 Ironforge]Arrive in Ironforge.
 [A Mage][G 27.18,8.6 Ironforge]Talk to *Dink* \\ [T]Train your class spells[TAR7312-]
 [A Mage][G 31.33,27.8 Ironforge]Talk to *Ginny Longberry* \\ Buy 3 *Rune of Teleportation* from her \\ Collect [CI17031,3][TAR5151-]
 [G 69.93,18.55 Ironforge]Talk to *High Explorer Magellas* \\ Turn in [QT98824 Prehistoric Prism]
@@ -46,8 +48,8 @@ Guidelime.registerGuide([==[
 [A Shaman][OC]Travel to Stendel's Pond
 [A Shaman][OC]Use the *Water Sapta* at the *Forgotten Shrine* to summon the *Corrupt Minor Manifestation of Water*[UI6637-]
 [A Shaman][G 45.54,59.93 Westfall]Kill the *Corrupt Minor Manifestation of Water*. Loot it for the *Corrupt Manifestation's Bracers* \\ [QC94502,1 Call of Water]
-[A Shaman,Dwarf,Gnome,Skyborne][OC][L 45.54,59.93 Westfall]Click the *Forgotten Shrine* \\ Turn in [QT94502 Call of Water] \\ Accept [QA94503 Call of Water]
-[A Shaman,Dwarf,Gnome,Skyborne][OC][L 46.42,59.16 Westfall]Talk to a *Minor Manifestation of Water* in the water \\ Turn in [QT94503 Call of Water] \\ Accept [QA94505 Call of Water]
+[A Shaman,Dwarf,Skyborne][OC][L 45.54,59.93 Westfall]Click the *Forgotten Shrine* \\ Turn in [QT94502 Call of Water] \\ Accept [QA94503 Call of Water]
+[A Shaman,Dwarf,Skyborne][OC][L 46.42,59.16 Westfall]Talk to a *Minor Manifestation of Water* in the water \\ Turn in [QT94503 Call of Water] \\ Accept [QA94505 Call of Water]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock,Druid][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to Duskwood[TAR352-]
 [A Shaman][OC][L 56.55,52.64 Westfall][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* or *Thor* \\ Fly to Duskwood[TAR352-][TAR523-]
 [G 75.75,47.56 Duskwood]Talk to *Calor* \\ Accept [QA173 Worgen in the Woods]
@@ -207,7 +209,7 @@ Guidelime.registerGuide([==[
 [A Leatherworking150][G 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy a *Hillman's Cloak* and a *Bolt of Woolen Cloth* to complete an optional quest coming up in Hillsbrad Foothills \\ Buy 4 *Lesser Bloodstone Ore* to complete an optional quest coming up in Stranglethorn Vale \\ You may also craft the *Hillman's Cloak* with Leatherworking \\ Skip this step if you cannot acquire them \\ Collect [CI3719,1] \\ Collect [CI2997,1] \\ Collect [CI4278,4][TAR9859-][TAR8720-][TAR8671-]
 [A Leatherworking<150][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy a *Hillman's Cloak* and a *Bolt of Woolen Cloth* to complete an optional quest coming up in Hillsbrad Foothills \\ Buy 4 *Lesser Bloodstone Ore* to complete an optional quest coming up in Stranglethorn Vale \\ Skip this step if you cannot acquire them \\ Collect [CI3719,1] \\ Collect [CI2997,1] \\ Collect [CI4278,4][TAR9859-][TAR8720-][TAR8671-]
 [A Shaman][OC][L 55.51,47.75 Ironforge]Talk to *Gryth* \\ Fly to [F]Loch Modan \\ (Only if you are on Call of Water)[TAR1573-]
-[A Shaman,Dwarf,Gnome,Skyborne][OC][L 41.77,19.03 Loch Modan]Talk to *Norric Lochthane* \\ Turn in [QT94505 Call of Water]
+[A Shaman,Dwarf,Skyborne][OC][L 41.77,19.03 Loch Modan]Talk to *Norric Lochthane* \\ Turn in [QT94505 Call of Water]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock,Druid][OC][L 55.5,47.7 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Wetlands[TAR1573-]
 [A Shaman][OC][L 33.94,50.95 Loch Modan][L 55.5,47.7 Ironforge]Talk to *Gryth Thurden* or *Thorgrum Borrelson* \\ Fly to Wetlands[TAR1573-][TAR1572-]
 [OC]Abandon The Stockade Riots \\ Abandon The Color of Blood \\ Abandon Quell the Uprising \\ Abandon Crime and Punishment \\ Abandon What Comes Around... \\ Abandon The Fury Runs Deep

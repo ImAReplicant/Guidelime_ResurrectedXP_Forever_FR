@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: Guidelime |cff2a9df4ResurrectedXP Forever|r (Alliance)
 ## Author: RestedXP (route), converted for Guidelime
-## Version: 1.8.0
+## Version: 1.9.3
 ## Dependencies: Guidelime, Questie, QuestieDB
 ## Notes: RestedXP Forever leveling guides (Alliance) for Guidelime on WoW: Forever
 
@@ -65,6 +65,7 @@ Speedrun\57 56-57 Burning Steppes.lua
 Speedrun\58 57-59 Western-Eastern Plaguelands.lua
 Speedrun\59 59-59 Winterspring-Silithus part 1.lua
 Speedrun\60 59-60 Winterspring-Silithus part 2.lua
+Speedrun\61 60-60 Mount Hyjal.lua
 Dungeon Route\01 1-6 Shadowglen.lua
 Dungeon Route\02 1-6 Northshire.lua
 Dungeon Route\03 1-5 Coldridge Valley.lua
@@ -122,6 +123,7 @@ Dungeon Route\54 56-57 Burning Steppes-Blackrock Depths.lua
 Dungeon Route\55 57-59 Western-Eastern Plaguelands.lua
 Dungeon Route\56 59-59 Winterspring-Silithus part 1.lua
 Dungeon Route\57 59-60 Winterspring-Silithus part 2.lua
+Dungeon Route\58 60-60 Mount Hyjal.lua
 Mage AoE\01 1-10 ADV Elwynn Forest Human Mage AoE.lua
 Mage AoE\02 1-10 ADV Dun Morogh Gnome Mage AoE.lua
 Mage AoE\03 1-10 Elwynn Forest Mage AoE.lua
@@ -152,20 +154,22 @@ Dungeon Quests\07 15-30 07 Excavation Site Wetlands.lua
 Dungeon Quests\08 30-50 08 Gnomeregan.lua
 Dungeon Quests\09 30-50 09 City of Dalaran.lua
 Dungeon Quests\10 30-50 10 Razorfen Kraul.lua
-Dungeon Quests\11 30-50 11 Scarlet Monastery.lua
-Dungeon Quests\12 30-50 12 Razorfen Downs.lua
-Dungeon Quests\13 30-50 13 Uldaman.lua
-Dungeon Quests\14 30-50 14 Zul'Farrak.lua
-Dungeon Quests\15 50-60 15 Maraudon.lua
-Dungeon Quests\16 50-60 16 Sunken Temple.lua
-Dungeon Quests\17 50-60 17 Blackrock Depths.lua
-Dungeon Quests\18 50-60 18 Lower Blackrock Spire.lua
-Dungeon Quests\19 50-60 19 Upper Blackrock Spire.lua
-Dungeon Quests\20 50-60 20 Scholomance.lua
-Dungeon Quests\21 50-60 21 Stratholme.lua
-Dungeon Quests\22 50-60 22 Dire Maul (East).lua
-Dungeon Quests\23 50-60 23 Dire Maul (West).lua
-Dungeon Quests\24 50-60 24 Dire Maul (North).lua
+Dungeon Quests\11 30-50 11 The Drowned City.lua
+Dungeon Quests\12 30-50 12 Scarlet Monastery.lua
+Dungeon Quests\13 30-50 13 Razorfen Downs.lua
+Dungeon Quests\14 30-50 14 Uldaman.lua
+Dungeon Quests\15 30-50 15 Zul'Farrak.lua
+Dungeon Quests\16 30-50 16 Alcaz Prison.lua
+Dungeon Quests\17 50-60 17 Maraudon.lua
+Dungeon Quests\18 50-60 18 Sunken Temple.lua
+Dungeon Quests\19 50-60 19 Blackrock Depths.lua
+Dungeon Quests\20 50-60 20 Lower Blackrock Spire.lua
+Dungeon Quests\21 50-60 21 Upper Blackrock Spire.lua
+Dungeon Quests\22 50-60 22 Scholomance.lua
+Dungeon Quests\23 50-60 23 Stratholme.lua
+Dungeon Quests\24 50-60 24 Dire Maul (East).lua
+Dungeon Quests\25 50-60 25 Dire Maul (West).lua
+Dungeon Quests\26 50-60 26 Dire Maul (North).lua
 Riverglades\01 38-40 Riverglades I (Standalone Speedrun).lua
 Riverglades\02 38-40 Riverglades I (Standalone Dungeon).lua
 Riverglades\03 44-45 Riverglades II (Standalone Speedrun).lua

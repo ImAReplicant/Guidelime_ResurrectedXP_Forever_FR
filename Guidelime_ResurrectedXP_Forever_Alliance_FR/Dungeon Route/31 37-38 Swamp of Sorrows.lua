@@ -6,10 +6,9 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Druid][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
 [A Warrior,Paladin,Hunter,Rogue,Priest,Druid][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard \\ *Les nageoires incrustées* \\ *Perles bleues* \\ *Sac de bracelets d'élémentaires d'eau* \\ *Breuvage de respiration aquatique*[TAR2456-]
 [A Shaman,Warlock][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
-[A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard \\ *Les nageoires incrustées* \\ *Perles bleues* \\ *Sac de bracelets d'élémentaires d'eau*[TAR2456-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 60.39,75.27 Stormwind City]Parler à *Aubergiste Allison* \\ Lier votre pierre de foyer à [S Stormwind City][TAR6740-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Entrer à L'Agneau massacré et descendre
+[A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard \\ *Les nageoires incrustées* \\ *Perles bleues* \\ *Sac de bracelets d'élémentaires d'eau*[TAR2456-]
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
 [A Warlock][G 39.54,84.52 Stormwind City]Parler à *Crépi Roncebaie* \\ [V]Acheter *Grimoires* pour vos familiers[TAR5520-]
 [G 51.79,93.6 Stormwind City]Parler à *Angus Stern* \\ Accepter [QA1260 Morgan Stern]
@@ -25,7 +24,9 @@ Guidelime.registerGuide([==[
 [A Hunter][G 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier[TAR2879-]
 [A Mage][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
 [A Mage][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard[TAR2456-]
-[L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Duskwood]
+[A Warrior,Hunter,Rogue][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
+[A Warrior,Hunter,Rogue][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F]Bois de la Pénombre[TAR352-]
+[A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F]Bois de la Pénombre[TAR352-]
 [G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Comté-de-Duskwood. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT228 Mor'Ladim] \\ Accepter [QA229 La fille qui survécut]
 [G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Comté-de-Duskwood. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Accepter [QA229 La fille qui survécut]
 [G 74.54,46.08 Duskwood]Parler à *Gardienne Ladimore*, elle patrouille autour de la place principale de Comté-de-Duskwood \\ Rendre [QT229 La fille qui survécut]
@@ -40,7 +41,7 @@ Guidelime.registerGuide([==[
 [OC][G 26.12,31.78 Swamp of Sorrows]Parler à *Karana* \\ Accepter [QA93429 Le sang de mon sang]
 [G 26.51,30.38 Swamp of Sorrows]Parler à *Pelluk* \\ Accepter [QA93430 Récupération de l'appât]
 [G 26.12,31.78 Swamp of Sorrows]Parler à *Karana* \\ Accepter [QA93429 Le sang de mon sang]
-[OC]Tuer *Noboru le Gourdin*. Le fouiller pour *Casse-tête de Noboru* \\ Utiliser *Casse-tête de Noboru* pour lancer la quête \\ *Noboru le Gourdin* patrouille sur une grande partie du marais des Chagrins. Son parcours est marqué sur votre carte. Il apparaît là où commence la patrouille, à l'est \\ Accepter [QA1392 Noboru le Gourdin][UI6196-]
+[OC][L 55.5,36.75 Swamp of Sorrows]Tuer *Noboru le Gourdin*. Le fouiller pour *Casse-tête de Noboru* \\ Utiliser *Casse-tête de Noboru* pour lancer la quête \\ *Noboru the Cudgel* patrols a large section of Swamp of Sorrows. The map pin marks his eastern patrol start (55.5,36.75); the full patrol route is marked on the later Noboru cleanup step. \\ Accepter [QA1392 Noboru le Gourdin][UI6196-]
 [G 26.6,52.4,70 Swamp of Sorrows][G 26.6,47,70 Swamp of Sorrows][G 44,41.6 Swamp of Sorrows]Tuer *Jeunes crocilisques Dents-de-scie*, *Tisseuses des pleurs* et *Jaguars du marécage* \\ [QC1396,1 Des créatures sauvages rôdent] \\ [QC1396,2 Des créatures sauvages rôdent] \\ [QC1396,3 Des créatures sauvages rôdent]
 [OC][L 14.2,58.8 Swamp of Sorrows][L 61.8,54.6 Swamp of Sorrows]Tuer tous les respawns de *Jeunes dragonnets* et *Dragonnets rêveurs*. Les fouiller pour leurs *Grains de poussière de rêve* \\ [QC1116,1 De la Poussière de rêve dans les marécages]
 [G 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Rendre [QT1396 Des créatures sauvages rôdent] \\ Accepter [QA1421 Le chariot perdu]
@@ -55,7 +56,7 @@ Guidelime.registerGuide([==[
 [G 57.43,26.08,70 Swamp of Sorrows]Fouiller *Cristaux de draenéthyste* au sol \\ [QC1389,1 Les cristaux de draenéthyste]
 [G 57.43,26.08,70 Swamp of Sorrows]Tuer *Perdus* \\ Tuer *Lost One Fishermen*. Les fouiller pour leur *Appât porte-bonheur* \\ [QC93429,1 Le sang de mon sang] \\ [QC93430,1 Récupération de l'appât]
 [G 57.43,26.08,70 Swamp of Sorrows]Tuer *Perdus* dans le sanctuaire en friche. [QC93429,1 Le sang de mon sang]
-[OC]Tuer *Noboru le Gourdin*. Le fouiller pour *Casse-tête de Noboru* \\ Utiliser *Casse-tête de Noboru* pour lancer la quête \\ *Noboru le Gourdin* patrouille sur une grande partie du marais des Chagrins. Son parcours est marqué sur votre carte. Il apparaît là où commence la patrouille, à l'est \\ Accepter [QA1392 Noboru le Gourdin][UI6196-]
+[OC][L 55.5,36.75 Swamp of Sorrows]Tuer *Noboru le Gourdin*. Le fouiller pour *Casse-tête de Noboru* \\ Utiliser *Casse-tête de Noboru* pour lancer la quête \\ *Noboru the Cudgel* patrols a large section of Swamp of Sorrows. The map pin marks his eastern patrol start (55.5,36.75); the full patrol route is marked on the later Noboru cleanup step. \\ Accepter [QA1392 Noboru le Gourdin][UI6196-]
 [G 47.81,39.76 Swamp of Sorrows]Cliquer sur *Coffre de Galen* au sol \\ Rendre [QT1393 L'évasion de Galen]
 [G 32.81,38.68,70 Swamp of Sorrows][L 34.88,45.88 Swamp of Sorrows][L 38.34,38.75 Swamp of Sorrows][L 40.53,32.83 Swamp of Sorrows][L 45.18,36.7 Swamp of Sorrows][L 50.58,39.02 Swamp of Sorrows][L 55.5,36.75 Swamp of Sorrows]Tuer *Noboru le Gourdin*. Le fouiller pour *Casse-tête de Noboru* \\ Utiliser *Casse-tête de Noboru* pour lancer la quête \\ *Noboru le Gourdin* patrouille sur une grande partie du marais des Chagrins. Son parcours est marqué sur votre carte. Il apparaît là où commence la patrouille, à l'est \\ Accepter [QA1392 Noboru le Gourdin][UI6196-]
 [G 25.98,31.41 Swamp of Sorrows]Parler à *Magtoor* \\ Rendre [QT1389 Les cristaux de draenéthyste] \\ Rendre [QT1392 Noboru le Gourdin]
@@ -67,7 +68,4 @@ Guidelime.registerGuide([==[
 [OC][G 71.6,4.5,20 Swamp of Sorrows]Passer par ce point de passage
 [OC][G 42.85,95.24 Riverglades]Se rendre sur la plage au nord-est et longer la côte vers le nord jusqu'à Riverglades
 [G 60.66,81.49 Riverglades]Parler à *Gretchen Maibaie*. \\ Prendre le [P Farholde Keep] Point de vol \\ Si vous connaissez déjà ce point de vol, cocher cette étape.[TAR257087-]
-[A IT5803>9][O][L 26.94,77.21 Stranglethorn Vale]Avec les dix *Grains de poussière de rêve*, retourner à la baie du Butin par la pierre de foyer si elle y est liée, ou y aller quand c'est pratique. Parler à *Krazek* à l'étage pour rendre [QT1116 De la Poussière de rêve dans les marécages]. Cocher ce rappel pour reporter le trajet.
-[O][L 26.94,77.21 Stranglethorn Vale]Après avoir rendu la poussière de rêve, attendre *Krazek* à l'étage de la baie du Butin et accepter [QA1117 Des rumeurs pour Kravel]. Depuis la baie du Butin, *Gyll* [L 27.53,77.79 Stranglethorn Vale] peut vous ramener en vol au donjon de Farholde. Cocher cette étape si vous passez la suite.
-[O][L 77.78,77.26 Thousand Needles]Si vous transportez [QT1117 Des rumeurs pour Kravel], le livrer à *Kravel Koalbarbe* dans le guide facultatif 40-41 Désolace. Sélectionner ce guide après 39-40 Alterac/Arathi si vous voulez finir la livraison. Cocher ce rappel pour continuer la route par défaut.
 ]==], "RestedXP Forever Donjons (A) FR")

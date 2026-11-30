@@ -2,7 +2,7 @@ Guidelime.registerGuide([==[
 [N 20-30 05 Blackfathom Deeps][GL OFF]
 [D RestedXP Forever dungeon quest guides: pick up and complete all quests for one dungeon. Converted from the RestedXP guide for Guidelime. Start at level 20 or higher for all required pickups.]
 [GA Alliance]
-[O][L 50.83,5.61 Ironforge]At level 18 or higher, visit *Gerrig Bonegrip* in Ironforge before entering Blackfathom Deeps. Accept [QA971 Knowledge in the Deeps] \\ Tick this off if you are below level 18 or are skipping this detour.
+[O][L 50.83,5.61 Ironforge]At level 18 or higher, visit *Gerrig Bonegrip* in Ironforge before entering Blackfathom Deeps. Accept [QA971 Knowledge in the Deeps] \\ If *The Powers Below* is active in your quest log, *Gerrig Bonegrip* will not offer *Knowledge in the Deeps* until you turn in *The Powers Below* to him first. \\ Tick this off if you are below level 18, cannot turn in *The Powers Below* yet, or are skipping this detour.
 [OC]Travel to Stormwind
 [G 36.24,67.61 Stormwind City]Talk to *Argos Nightwhisper* \\ Accept [QA3765 The Corruption Abroad]
 [OC]Travel to Darnassus \\ Buy a portal from a Mage if this is an option, otherwise travel to Wetlands and get the boat to Auberdine, followed by another boat to Darnassus

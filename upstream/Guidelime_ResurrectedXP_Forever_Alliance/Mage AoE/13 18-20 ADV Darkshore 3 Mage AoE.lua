@@ -27,7 +27,7 @@ Guidelime.registerGuide([==[
 [G 38.65,87.34 Darkshore]Travel to The Master's Glaive \\ [QC944,1 The Master's Glaive]
 [A IT5352][O]Use *Book: The Powers Below* to start the quest. [QA968 The Powers Below][UI5352-]
 [OC][OR]While at the Twilight camp, kill *Twilight Disciples* and *Twilight Thugs* for the *Book: The Powers Below*. [CI5352,1][QA968-]
-[G 38.55,86.03 Darkshore]Place the *Phial of Scrying* on the ground \\ This has a 5 second cast time \\ Click the *Phial of Scrying* on the ground \\ Turn in [QT944 The Master's Glaive] \\ Accept [QA949 The Twilight Camp][UI5251-]
+[G 38.55,86.03 Darkshore]Use the *Phial of Scrying* from your bags to create the *Scrying Bowl* (5 second cast time) \\ Click the *Scrying Bowl* on the ground \\ Turn in [QT944 The Master's Glaive] \\ Accept [QA949 The Twilight Camp][UI5251-]
 [OC][OR]While at the Twilight camp, kill *Twilight Disciples* and *Twilight Thugs* for the *Book: The Powers Below*. [CI5352,1][QA968-]
 [G 38.55,86.03 Darkshore]Click the *Twilight Tome* \\ Turn in [QT949 The Twilight Camp] \\ Accept [QA950 Return to Onu]
 [OC][OR]While at the Twilight camp, kill *Twilight Disciples* and *Twilight Thugs* for the *Book: The Powers Below*. [CI5352,1][QA968-]

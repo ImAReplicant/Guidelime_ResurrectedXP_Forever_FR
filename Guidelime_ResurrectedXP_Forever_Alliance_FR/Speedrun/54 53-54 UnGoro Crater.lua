@@ -39,8 +39,8 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Dimeurtrodons* et *Jeunes dimeurtrodons*. Les fouiller pour leurs *Os de dinosaure* et *Écailles de diémétradon membraneuses* \\ [QC3882,1 Faites rouler les os] \\ [QC4503,1 La machine volante de Shizzle]
 [G 44.3,90.4,40 Un'Goro Crater]Tuer *Pterreurdactyles*. Les fouiller pour leurs *Écailles de ptérodactyle membraneuses* \\ Inutile de réunir tous les *Écailles de ptérodactyle membraneuses* maintenant \\ [QC4501,1 Attention aux pterreurdactyles] \\ *La machine volante de Shizzle*
 [OC][G 49.93,81.7,70 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante
-[O]Dans la ruche, tuer *Gorishi* pour leur *Glande olfactive gorishi* si vous êtes sur *Fiasco dans la jungle*. Si vous êtes sur *Ecologie étrangère*, utiliser *Unused Scraping Vial* dans la salle circulaire. \\ [QC4496,1 Fiasco dans la jungle][QC3883,1-]
-[G 48.67,85.32 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante \\ Utiliser *Unused Scraping Vial* au centre de la salle circulaire \\ [QC3883,1 Ecologie étrangère]
+[O]Inside the hive, kill *Gorishi* for their *Gorishi Scent Gland* if you are on *Bungle in the Jungle*. If you are on *Alien Ecology*, use the *Unused Scraping Vial* in the circular hatchery room with the hanging larval spawns. \\ [QC4496,1 Fiasco dans la jungle][QC3883,1-]
+[G 48.67,85.32 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante \\ Use the *Unused Scraping Vial* in the centre of the circular hatchery room with the hanging larval spawns \\ [QC3883,1 Ecologie étrangère][UI11132-]
 [G 48.8,85.3 Un'Goro Crater]Tuer *Gorishi*. Les fouiller pour leur *Glande olfactive gorishi* \\ [QC4496,1 Fiasco dans la jungle]
 [OC]En chemin, chasser *Diemetradons and Elder Diemetradons* pour *Os de dinosaure* afin d'obtenir *Faites rouler les os* ou des écailles pour *La machine volante de Shizzle*. Chasser *Pterreurdactyles frénétiques* pour *Écailles de ptérodactyle membraneuses* du dépliant. Tuer aussi les ptérodactyles frénétiques pour *Attention aux pterreurdactyles*. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle][QC4501,2 Attention aux pterreurdactyles]
 [G 38.46,66.07 Un'Goro Crater]Fouiller *Equipement de recherche* au sol \\ [QC3881,2 Le sauvetage de l'expédition]
@@ -74,8 +74,8 @@ Guidelime.registerGuide([==[
 [O][L 67.66,16.76 Un'Goro Crater]Si vous avez réparé *A-mi 01* et que l'escorte est proposée, accepter [QA4245 À la poursuite d'A-mi 01] \\ Cocher cette étape si vous reportez l'escorte.
 [OC][L 46.38,13.44 Un'Goro Crater]Escorter *A-mi 01* jusqu'à *Karna Songerrance* au refuge de Marshal \\ [QC4245,1 À la poursuite d'A-mi 01]
 [OC]Parler à *Karna Songerrance* \\ Rendre [QT4245 À la poursuite d'A-mi 01]
-[OC][L 45.5,24.5 Un'Goro Crater]Fouiller *Humus d'Un'Goro* au sol \\ Récupérer [CI11018,25] \\ (uniquement si vous n'avez pas fait La terre d'Un'Goro)
-[G 71.64,75.96 Un'Goro Crater]Fouiller *Humus d'Un'Goro* au sol \\ [QC4496,2 Fiasco dans la jungle] \\ Parler à *Torwa le Guide* \\ Rendre [QT4301 Le puissant U'cha]
+[O][L 45.5,24.5 Un'Goro Crater]Loot *Un'Goro Soil* on the ground (collect 25 total: 5 for *Bungle in the Jungle* in Tanaris plus 20 reserved for *Un'Goro Soil* in Darnassus) \\ Récupérer [CI11018,25] \\ Tick this step off if you already turned in *Un'Goro Soil* or are deferring it
+[G 71.64,75.96 Un'Goro Crater]Loot *Un'Goro Soil* on the ground (keep 20 extra soil if you still need *Un'Goro Soil* in Darnassus) \\ [QC4496,2 Fiasco dans la jungle] \\ Parler à *Torwa le Guide* \\ Rendre [QT4301 Le puissant U'cha]
 [OC][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT87492 Cristal insolite]
 [A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristal* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
 [OC]Retourner en courant à Gadgetzan, à Tanaris
@@ -91,10 +91,13 @@ Guidelime.registerGuide([==[
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Druid][OC][G 44.15,45.22 Moonglade]Aller à l'endroit indiqué
 [A Druid][OC][L 44.15,45.22 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Teldrassil[TAR11800-]
-[A Mage][OC]Se téléporter à Darnassus
+[A Mage][A Teleport: Darnassus][A IT17031][OC]Se téléporter à Darnassus
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Teldrassil]
+[A Mage][A Teleport: Darnassus<1][L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Teldrassil]
+[A Mage][A Teleport: Darnassus][A IT17031<1][L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Teldrassil]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus. Ne pas rendre encore les quêtes du village de Rut'theran
-[A Mage][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus. Ne pas rendre encore les quêtes du village de Rut'theran
+[A Mage][A Teleport: Darnassus<1][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus. Ne pas rendre encore les quêtes du village de Rut'theran
+[A Mage][A Teleport: Darnassus][A IT17031<1][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus. Ne pas rendre encore les quêtes du village de Rut'theran
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O]Parler à *Héraut Traquelune* \\ *Héraut Traquelune* patrouille dans tout Darnassus \\ Accepter [QA1047 La nouvelle frontière]
 [A Hunter][O]Parler à *Héraut Traquelune* \\ *Héraut Traquelune* patrouille dans tout Darnassus \\ Lancer *Œil d'aigle* pour la trouver plus vite \\ Accepter [QA1047 La nouvelle frontière]
 [O][G 64.02,23 Darnassus]Parler à *Raedon Heurtebrune* \\ Faire les quêtes de tissu de Darnassus. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7792-][QT7792 Un don de laine] \\ Rendre [QA7798-][QT7798 Un don de soie] \\ Rendre [QA7799-][QT7799 Un don de tisse-mage] \\ Rendre [QA7800-][QT7800 Un don d'étoffe runique]
@@ -104,10 +107,12 @@ Guidelime.registerGuide([==[
 [G 67.43,15.66 Darnassus]Parler à *Saelienne l'aubergiste* \\ Accepter [QA3763 L'aide à l'archidruide Staghelm]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 36.6,42.4,60 Darnassus][G 37.6,16.2,60 Darnassus][G 52.6,19.2,60 Darnassus][G 56.6,8.8,50 Darnassus][G 65.4,15.8,50 Darnassus][G 60.8,23.4,50 Darnassus][G 62.4,55.6,50 Darnassus][G 68,59.2,50 Darnassus][G 63.8,72.2,50 Darnassus][G 60.2,67.8,50 Darnassus][G 49.2,80.8,50 Darnassus][G 39.6,74.6,50 Darnassus][G 38.6,47,50 Darnassus][G 61.6,40.6 Darnassus]Parler à *Héraut Traquelune* \\ *Héraut Traquelune* patrouille dans tout Darnassus \\ Accepter [QA1047 La nouvelle frontière]
 [A Hunter][G 36.6,42.4,60 Darnassus][G 37.6,16.2,60 Darnassus][G 52.6,19.2,60 Darnassus][G 56.6,8.8,50 Darnassus][G 65.4,15.8,50 Darnassus][G 60.8,23.4,50 Darnassus][G 62.4,55.6,50 Darnassus][G 68,59.2,50 Darnassus][G 63.8,72.2,50 Darnassus][G 60.2,67.8,50 Darnassus][G 49.2,80.8,50 Darnassus][G 39.6,74.6,50 Darnassus][G 38.6,47,50 Darnassus][G 61.6,40.6 Darnassus]Parler à *Héraut Traquelune* \\ *Héraut Traquelune* patrouille dans tout Darnassus \\ Lancer *Œil d'aigle* pour la trouver plus vite \\ Accepter [QA1047 La nouvelle frontière]
-[G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Rendre [QT3763 L'aide à l'archidruide Staghelm] \\ Accepter [QA3764 La terre d'Un'Goro] \\ Rendre [QT1047 La nouvelle frontière] \\ Accepter [QA6761 La nouvelle frontière]
-[G 31.48,8.24 Darnassus]Parler à *Jenal* \\ Rendre [QT3764 La terre d'Un'Goro]
-[G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Accepter [QA3781 La recherche sur la Fibre d'aurore]
-[G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* à l'étage intermédiaire \\ Rendre [QT3781 La recherche sur la Fibre d'aurore] \\ Rendre [QT6761 La nouvelle frontière] \\ Accepter [QA6762 Rabine Saturna]
+[G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Rendre [QT3763 L'aide à l'archidruide Staghelm] \\ Rendre [QT1047 La nouvelle frontière] \\ Accepter [QA6761 La nouvelle frontière]
+[O][L 34.81,9.26 Darnassus]If you brought 20 *Un'Goro Soil*, talk to *Arch Druid Fandral Staghelm* \\ Accepter [QA3764 La terre d'Un'Goro] \\ Skip or tick this step off if you have fewer than 20 *Un'Goro Soil*
+[O][L 31.48,8.24 Darnassus]If you accepted *Un'Goro Soil* and have 20 *Un'Goro Soil*, talk to *Jenal* \\ Rendre [QT3764 La terre d'Un'Goro] \\ Skip or tick this step off if you have fewer than 20 *Un'Goro Soil* and are deferring it
+[O][L 34.81,9.26 Darnassus]If you finished *Un'Goro Soil* above, talk to *Arch Druid Fandral Staghelm* at the top floor of the tree \\ Accepter [QA3781 La recherche sur la Fibre d'aurore] \\ Skip or tick this step off if you deferred *Un'Goro Soil* (3781 requires finishing 3764)
+[G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* à l'étage intermédiaire \\ Rendre [QT6761 La nouvelle frontière] \\ Accepter [QA6762 Rabine Saturna]
+[O][L 35.37,8.4 Darnassus]If you accepted *Morrowgrain Research*, talk to *Mathrengyl Bearwalker* on the middle floor \\ Rendre [QT3781 La recherche sur la Fibre d'aurore]
 [A Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ [T]Apprendre vos sorts de classe[TAR4217-]
 [A Rogue][G 31.21,17.72,8 Darnassus][G 36.99,21.9 Darnassus]Parler à *Syurna* \\ [T]Apprendre vos sorts de classe[TAR4163-]
 [A Hunter][G 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe[TAR4146-]

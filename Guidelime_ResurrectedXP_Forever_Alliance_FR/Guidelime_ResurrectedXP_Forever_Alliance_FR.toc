@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: Guidelime |cff2a9df4ResurrectedXP Forever FR|r (Alliance)
 ## Author: RestedXP (route), converted for Guidelime, traduction FR non officielle
-## Version: 1.8.0-fr.7
+## Version: 1.9.3-fr.1
 ## Dependencies: Guidelime, Questie, QuestieDB
 ## Notes: Traduction francaise du guide RestedXP Forever (Alliance) pour Guidelime.
 ## IconTexture: Interface\AddOns\Guidelime_ResurrectedXP_Forever_Alliance_FR\Media\Icon.tga
@@ -69,6 +69,7 @@ Speedrun\57 56-57 Burning Steppes.lua
 Speedrun\58 57-59 Western-Eastern Plaguelands.lua
 Speedrun\59 59-59 Winterspring-Silithus part 1.lua
 Speedrun\60 59-60 Winterspring-Silithus part 2.lua
+Speedrun\61 60-60 Mount Hyjal.lua
 Dungeon Route\01 1-6 Shadowglen.lua
 Dungeon Route\02 1-6 Northshire.lua
 Dungeon Route\03 1-5 Coldridge Valley.lua
@@ -126,6 +127,7 @@ Dungeon Route\54 56-57 Burning Steppes-Blackrock Depths.lua
 Dungeon Route\55 57-59 Western-Eastern Plaguelands.lua
 Dungeon Route\56 59-59 Winterspring-Silithus part 1.lua
 Dungeon Route\57 59-60 Winterspring-Silithus part 2.lua
+Dungeon Route\58 60-60 Mount Hyjal.lua
 Riverglades\01 38-40 Riverglades I (Standalone Speedrun).lua
 Riverglades\02 38-40 Riverglades I (Standalone Dungeon).lua
 Riverglades\03 44-45 Riverglades II (Standalone Speedrun).lua

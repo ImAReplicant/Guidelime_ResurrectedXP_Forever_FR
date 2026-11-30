@@ -3,10 +3,10 @@ Guidelime.registerGuide([==[
 [D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 6-11 Elwynn Forest]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][O]Delete the *Hearthstone* from your bags, as it's no longer needed [CI6948,0-]
-[A Warlock][A Softcore][O]Delete the *Hearthstone* from your bags, as it's no longer needed [CI6948,0-]
 [A NightElf,Dwarf,Gnome,Skyborne][OC]You have selected a guide meant for Humans. You should choose the same starter zone that you start in
+[A Human,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][O]Delete the *Hearthstone* from your bags, as it's no longer needed [CI6948,0-]
 [A Mage][OC]Note that you have selected the single target Mage guide. Single target is a lot safer than AoE Mage, but a LOT slower
+[A Human,Warlock][A Softcore][O]Delete the *Hearthstone* from your bags, as it's no longer needed [CI6948,0-]
 [G 48.17,42.94 Elwynn Forest]Talk to *Deputy Willem* \\ Accept [QA783 A Threat Within]
 [A Warrior][G 46.4,40.3,35 Elwynn Forest][G 47.49,41.57 Elwynn Forest][G 50.24,42.29 Elwynn Forest]Kill *Young Wolves* until you have 10c+ worth of vendor trash \\ You will train *Battle Shout* which increases early leveling speeds \\ Talk to *Brother Danil* \\ Vendor trash \\ Talk to *Llane Beshere* inside downstairs \\ [T]Train *Battle Shout*
 [G 48.92,41.61 Elwynn Forest]Talk to *Marshal McBride* \\ Turn in [QT783 A Threat Within] \\ Accept [QA7 Kobold Camp Cleanup]
@@ -26,12 +26,14 @@ Guidelime.registerGuide([==[
 [G 49.05,38.27,45 Elwynn Forest]Finish killing *Young Wolves* and *Timber Wolves* for their *Tough Wolf Meat* \\ [QC33,1 Wolves Across the Border]
 [A Warrior,Paladin,Hunter,Rogue][G 48.94,40.17 Elwynn Forest]Talk to *Eagan Peltskinner* \\ Turn in [QT33 Wolves Across the Border] (choose reward 2)
 [A Priest,Shaman,Mage,Warlock,Druid][G 48.94,40.17 Elwynn Forest]Talk to *Eagan Peltskinner* \\ Turn in [QT33 Wolves Across the Border] (choose reward 1)
-[A Priest,Mage][G 47.49,41.57 Elwynn Forest]Talk to *Brother Danil* \\ Vendor Trash \\ Buy 10 more *Refreshing Spring Water* from him \\ Make sure you save 10c or more for later \\ Collect [CI159,10][TAR152-]
-[A Warlock][G 47.49,41.57 Elwynn Forest]Talk to *Brother Danil* \\ Vendor Trash \\ Buy 10 more *Refreshing Spring Water* from him \\ Collect [CI159,10][TAR152-]
+[A Priest,Mage][O][L 47.49,41.57 Elwynn Forest]Talk to *Brother Danil* \\ [V]Vendor Trash[TAR152-]
+[A Priest,Mage][G 47.49,41.57 Elwynn Forest]Talk to *Brother Danil* \\ Top up *Refreshing Spring Water* to 10 total \\ Make sure you save 10c or more for later \\ Collect [CI159,10][TAR152-]
+[A Warlock][O][L 47.49,41.57 Elwynn Forest]Talk to *Brother Danil* \\ [V]Vendor Trash[TAR152-]
+[A Warlock][G 47.49,41.57 Elwynn Forest]Talk to *Brother Danil* \\ Top up *Refreshing Spring Water* to 10 total \\ Collect [CI159,10][TAR152-]
 [A Warrior,Paladin,Hunter,Shaman,Druid][G 47.69,41.42 Elwynn Forest]Talk to *Godric Rothgar* \\ [V]Vendor Trash[TAR1213-]
-[A Rogue][OC][L 47.24,41.9 Elwynn Forest]Talk to *Janos Hammerknuckle* \\ [V]Buy a *Dirk* or *Hand Axe* from him if you can afford it[TAR78-]
-[A Rogue][A IT2139][OC]Equip the *Dirk*[UI2139-]
-[A Rogue][A IT2134][OC]Equip the *Hand Axe*[UI2134-]
+[A Rogue][OC][L 47.24,41.9 Elwynn Forest]Talk to *Janos Hammerknuckle* \\ [V]Buy a *Dirk* or *Hand Axe* from him if you can afford it \\ (Only if it is an upgrade; keep your equipped weapon if stronger)[TAR78-]
+[A Rogue][A IT2139][OC]Equip the *Dirk* \\ (Only if it is an upgrade; keep your equipped weapon if stronger)[UI2139-]
+[A Rogue][A IT2134][OC]Equip the *Hand Axe* \\ (Only if it is an upgrade; keep your equipped weapon if stronger)[UI2134-]
 [A Human,Warrior][G 48.92,41.61 Elwynn Forest]Talk to *Marshal McBride* \\ Turn in [QT7 Kobold Camp Cleanup] \\ Accept [QA15 Investigate Echo Ridge] \\ Accept [QA3100 Simple Letter]
 [A Human,Paladin][G 48.92,41.61 Elwynn Forest]Talk to *Marshal McBride* \\ Turn in [QT7 Kobold Camp Cleanup] \\ Accept [QA15 Investigate Echo Ridge] \\ Accept [QA3101 Consecrated Letter]
 [A Human,Hunter][G 48.92,41.61 Elwynn Forest]Talk to *Marshal McBride* \\ Turn in [QT7 Kobold Camp Cleanup] \\ Accept [QA15 Investigate Echo Ridge] \\ Accept [QA92479 A Scribbled Letter]

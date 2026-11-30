@@ -24,7 +24,7 @@ Guidelime.registerGuide([==[
 [G 47.01,35.68,35 Elwynn Forest]Kill *Kobold Vermin* \\ Kill Level 1 *Kobold Vermin* if possible \\ [QC7,1 Kobold Camp Cleanup]
 [G 49.32,37.91,35 Elwynn Forest]Kill *Young Wolves* and *Timber Wolves*. Loot them for their *Tough Wolf Meat* \\ Focus on the *Young Wolves* \\ [QC33,1 Wolves Across the Border]
 [G 48.94,40.16 Elwynn Forest]Talk to *Eagan* \\ Turn in [QT33 Wolves Across the Border] (choose reward 1)
-[G 47.48,41.46 Elwynn Forest]Talk to *Danil* \\ Vendor Trash \\ Collect [CI159,10][TAR152-]
+[G 47.48,41.46 Elwynn Forest]Talk to *Danil* \\ Vendor Trash \\ Top up to 10 *Refreshing Spring Water* if needed \\ Collect [CI159,10][TAR152-]
 [G 48.92,41.61 Elwynn Forest]Talk to *McBride* inside \\ Turn in [QT7 Kobold Camp Cleanup] \\ Accept [QA15 Investigate Echo Ridge] \\ Accept [QA3104 Glyphic Letter]
 [G 47.25,36.41,35 Elwynn Forest]Kill *Kobold Workers* \\ [QC15,1 Investigate Echo Ridge]
 [G 49.32,37.91,35 Elwynn Forest][XP3+1110 Grind to 1110+/1400xp]
@@ -32,7 +32,7 @@ Guidelime.registerGuide([==[
 [G 48.92,41.61 Elwynn Forest]Talk to *McBride* inside \\ Turn in [QT15 Investigate Echo Ridge] \\ Accept [QA21 Skirmish at Echo Ridge]
 [OC][G 48.97,41.14,10 Elwynn Forest][G 49.26,40.67,10 Elwynn Forest][G 49.66,40.15,10 Elwynn Forest]Follow the lime waypoints in order
 [OC][G 49.66,39.41,10 Elwynn Forest]Jump from the stairs to the rail \\ Travel toward *Khelden* upstairs
-[G 49.66,39.41 Elwynn Forest]Talk to *Khelden* \\ Turn in [QT3104 Glyphic Letter] \\ Train *Frostbolt*
+[G 49.66,39.41 Elwynn Forest]Talk to *Khelden* \\ Turn in [QT3104 Glyphic Letter] \\ Train *Frostbolt* [LE SP 116 1 -]
 [OC][G 49.66,40.15,10 Elwynn Forest][G 49.26,40.67,10 Elwynn Forest][G 48.97,41.14,10 Elwynn Forest]Follow the lime waypoints in order
 [OC][G 48.17,42.94,10 Elwynn Forest]Travel toward *Willem*
 [G 48.17,42.94 Elwynn Forest]Talk to *Willem* \\ Accept [QA18 Brotherhood of Thieves]

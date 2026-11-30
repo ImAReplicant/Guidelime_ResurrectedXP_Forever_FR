@@ -65,9 +65,11 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][G 48.1,67.35 Moonglade]Talk to *Sindrayl* \\ Get the [P Moonglade] Flight path[TAR10897-]
 [A Hardcore][L 48.1,67.35 Moonglade][TAR10897-]Talk to *Sindrayl* \\ Fly to Felwood [F Talonbranch Glade]
 [A Softcore][OC][L 49.4,31 Felwood]Head back into the *Furbolg* cave \\ Open your Reputation pane and mark "*At War*" with Timbermaw Hold \\ Once the General chat changes to Felwood, die to the *Furbolgs* intentionally \\ Die and respawn at the Spirit Healer in Felwood[TAR6491-]
+[A Softcore][OC]After respawning in Felwood, open your Reputation pane and uncheck "*At War*" with Timbermaw Hold if you enabled it for this shortcut and it is still checked
 [A Softcore][OC][G 40.84,66.78 Felwood]Go to the marked location
 [A Softcore][OC][L 40.84,66.78 Felwood]Continue south to the slime pond. Ensure you are at the arrow location \\ Die and respawn at the Spirit Healer[TAR6491-]
 [OC][L 51.21,82.1 Felwood]Talk to *Greta Mosshoof* \\ Turn in [QT5242 A Final Blow]
+[O][L 51.21,82.1 Felwood]At level 55 or higher, talk to *Greta Mosshoof* \\ Accept [QA91952 The Source of the Corruption]
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 51.35,82.01 Felwood]Talk to *Jessir Moonbow* \\ Turn in [QT5385 The Remains of Trey Lightforge]
 [G 51.14,81.75 Felwood]Talk to *Kelek Skykeeper* \\ Turn in [QT5128 Words of the High Chief]
 [A Softcore][OC][L 51.35,81.51 Felwood]Talk to *Eridan Bluewind* \\ Turn in [QT4084 Silver Heart] \\ Accept [QA4005 Aquementas]
@@ -150,9 +152,9 @@ Guidelime.registerGuide([==[
 [G 41.4,80.8 Silithus][G 39,56.2 Silithus]Kill *Stonelash Flayers* and *Stonelash Pincers*. Loot them for their *Stingers* \\ Kill *Rock Stalkers*. Loot them for their *Fangs* \\ [QC8278,1 Noggle's Last Hope] \\ [QC8278,2 Noggle's Last Hope] \\ [QC8278,3 Noggle's Last Hope]
 [OC]Travel to Cenarion Hold
 [G 51.15,38.29 Silithus]Talk to *Windcaller Proudhorn* \\ Turn in [QT8281 Stepping Up Security]
-[A IT20452>9][A Cooking285][O][G 51.89,39.16 Silithus]Talk to *Calandrath* \\ Turn in [QT8317 Kitchen Assistance]
-[A Cooking285][OC][L 49.88,36.33 Silithus]Talk to *Mishta* \\ Buy 10 *Soothing Spices* from her \\ Collect [CI3713,10] \\ (Only if you turned in Sharing the Knowledge)[TAR15179-]
-[A Cooking285][OC][L 50.87,38.41 Silithus]Using your *Cooking* profession, cook up 10 *Smoked Desert Dumplings* at the Cooking Brazier in Cenarion Hold \\ Collect [CI20452,10] \\ (Only if you turned in Sharing the Knowledge)
+[A IT20452<10][A Cooking285][OC][L 49.88,36.33 Silithus]Talk to *Mishta* \\ Buy 10 *Soothing Spices* from her \\ Collect [CI3713,10] \\ (Only if you turned in Sharing the Knowledge)[TAR15179-]
+[A IT20452<10][A Cooking285][OC][L 50.87,38.41 Silithus]Using your *Cooking* profession, cook up 10 *Smoked Desert Dumplings* at the Cooking Brazier in Cenarion Hold \\ Collect [CI20452,10] \\ (Only if you turned in Sharing the Knowledge)
+[A IT20452>9][A Cooking285][O][L 51.89,39.16 Silithus]Talk to *Calandrath* \\ Turn in [QT8317 Kitchen Assistance]
 [G 51.7,38.5 Silithus][G 51.61,38.52 Silithus]Talk to *Beetix Ficklespragg* and *Noggle Ficklespragg* upstairs \\ Turn in [QT8278 Noggle's Last Hope] \\ Accept [QA8282 Noggle's Lost Satchel]
 [G 49.2,34.18 Silithus]Talk to *Commander Mar'alith* \\ Turn in [QT8304 Dearest Natalia]
 [O]Kill any of the *Twilight's Hammer*. Loot them for their *Encrypted Twilight Texts* \\ Collect [CI20404,20]
@@ -166,12 +168,12 @@ Guidelime.registerGuide([==[
 [G 48.57,37.78 Silithus]Talk to *Bor Wildmane* \\ Turn in [QT8318 Secret Communication]
 [G 49.2,34.18 Silithus]Talk to *Commander Mar'alith* \\ Turn in [QT8287 A Terrible Purpose]
 [G 51.61,38.52 Silithus]Talk to *Noggle Ficklespragg* upstairs \\ Turn in [QT8282 Noggle's Lost Satchel]
-[A Hardcore][OC][L 50.58,34.45 Silithus]Talk to *Cloud Skydancer* \\ Fly to Un'Goro Crater [F]Marshal's Refuge \\ (Only if It's Dangerous to Go Alone is complete)[TAR15177-]
-[A Hardcore][OC][L 44.66,8.1 Un'Goro Crater]Talk to *Linken* \\ Turn in [QT3962 It's Dangerous to Go Alone]
-[A Softcore][OC][L 50.58,34.45 Silithus]Talk to *Cloud Skydancer* \\ Fly to Un'Goro Crater [F]Marshal's Refuge \\ (Only if It's Dangerous to Go Alone is complete)[TAR15177-]
-[A Softcore][OC][L 44.66,8.1 Un'Goro Crater]Talk to *Linken* \\ Turn in [QT3962 It's Dangerous to Go Alone]
-[OC]Abandon It's Dangerous to Go Alone
-[OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus]Talk to *Cloud Skydancer* or *Gryfe* \\ Fly to [F]Tanaris \\ If you are already in Tanaris, tick this travel reminder.[TAR15177-][TAR10583-]
+[A Hardcore][A IT11179][OC][L 50.58,34.45 Silithus]If *It's Dangerous to Go Alone* is complete, talk to *Cloud Skydancer* \\ Fly to Un'Goro Crater [F Marshal's Refuge][TAR15177-]
+[A Hardcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Talk to *Linken* \\ Turn in [QT3962 It's Dangerous to Go Alone]
+[A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]If *It's Dangerous to Go Alone* is complete, talk to *Cloud Skydancer* \\ Fly to Un'Goro Crater [F Marshal's Refuge][TAR15177-]
+[A Softcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Talk to *Linken* \\ Turn in [QT3962 It's Dangerous to Go Alone]
+[OC]Abandon *It's Dangerous to Go Alone* ONLY if it is still incomplete and you are skipping it — if it is complete, keep it for the optional *Linken* turn-in
+[A IT11179<1][O][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Talk to *Cloud Skydancer* or *Gryfe* \\ Fly to [F Tanaris][TAR15177-][TAR10583-]
 [O][L 50.89,26.96 Tanaris]Talk to *Alchemist Pestlezugg* if *Pawn Captures Queen* is ready or if you still need its follow-up \\ Turn in [QT4507 Pawn Captures Queen] \\ Accept [QA4508 Calm Before the Storm]
 [OC]Abandon *Pawn Captures Queen* only if it is incomplete and you are skipping it.
 [G 51.57,26.76 Tanaris]Talk to *Tran'rek* \\ Turn in [QT4504 Super Sticky]

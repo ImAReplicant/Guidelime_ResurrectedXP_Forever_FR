@@ -1,5 +1,5 @@
 Guidelime.registerGuide([==[
-[N 32-50 12 Razorfen Downs][GL OFF]
+[N 32-50 13 Razorfen Downs][GL OFF]
 [D RestedXP Forever dungeon quest guides: pick up and complete all quests for one dungeon. Converted from the RestedXP guide for Guidelime. Start at level 32 or higher for all required pickups.]
 [GA Alliance]
 [O][L 50.31,45.48 Stormwind City]At level 39 or higher, travel to Stormwind City and talk to *Archbishop Benedictus* \\ Accept [QA3636 Bring the Light]

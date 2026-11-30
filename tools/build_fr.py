@@ -36,7 +36,7 @@ NAME = re.compile(r"\*([^*]+)\*")
 QUEST_TAG = re.compile(r"^(Q[AATCS])([0-9/?]+)((?:,[0-9]*)?)(\s*)(.*)$")
 XP_TAG = re.compile(r"^(XP)\s*(\d+)([+\-.]?)(\d*)\s*(.*)$")
 GUIDE_TAG = re.compile(r"^(NX|LI|N)(\s*)(.*)$")
-FR_SUFFIX = "-fr.7"  # suffixe de la version FR, a bumper avec le guide
+FR_SUFFIX = "-fr.1"  # suffixe de la version FR, a bumper avec le guide
 # projets : CurseForge https://www.curseforge.com/wow/addons/guidelime-resurrectedxp-forever-alliance-fr
 #            Wago      https://addons.wago.io/addons/guidelime-resurrectedxp-forever-alliance-fr
 WEBSITE = "https://github.com/ImAReplicant/Guidelime_ResurrectedXP_Forever_FR"

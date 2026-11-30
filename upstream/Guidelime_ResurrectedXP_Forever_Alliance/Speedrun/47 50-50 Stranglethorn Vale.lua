@@ -47,7 +47,7 @@ Guidelime.registerGuide([==[
 [A Mage][G 48.21,87.22 Stormwind City]Talk to *Jennea* \\ [T]Train your class spells[TAR5498-][TAR5497-]
 [OC][G 63.83,80.96 Stormwind City]Go to the marked location
 [OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Withdraw the following items from your bank: \\ 15 *Silk Cloth* (If you have them)[TAR2456-]
-[G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy *Silk Cloth* from the Auction House for a quest later in Searing Gorge \\ Collect [CI4306,15][TAR15659-]
+[OC][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy 15 *Silk Cloth* for *Caught!* (4449) in Searing Gorge ONLY if you have not already turned in *Caught!* — skip/tick this step if *Caught!* is already complete or if you prefer to farm *Dark Iron Geologists* in Searing Gorge \\ Collect [CI4306,15][TAR15659-]
 [G 60.39,75.27 Stormwind City]Talk to *Innkeeper Allison* \\ Set your Hearthstone to [S Stormwind City][TAR6740-]
 [A Druid][G 35.85,67.38 Stormwind City]Talk to *Sheldras Moontree* \\ [T]Train your class spells[TAR5504-]
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Travel to the Stormwind Cathedral
@@ -61,7 +61,8 @@ Guidelime.registerGuide([==[
 [G 69.45,40.39 Stormwind City]Talk to *Brohann Caskbelly* \\ Turn in [QT1469 Rhapsody's Tale]
 [A Hunter][G 67.35,36.25 Stormwind City]Talk to *Einris Brightspear* \\ [T]Train your class spells[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* \\ [T]Retrain your pet. Learn Fire Resistance (Rank 4) and Shadow Resistance (Rank 3)[TAR2879-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 68.99,30.96,30 Stormwind City]Take the Tram to Ironforge
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 68.99,30.96,30 Stormwind City]Go to the Deeprun Tram entrance in Stormwind
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 68.99,30.96 Stormwind City]Take the Tram to Ironforge
 [A Mage][OC]Teleport to Ironforge
 [A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells[TAR258098-]
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Talk to *Jubahl Corpseseeker* \\ [V]Buy *Grimoires* for your pets[TAR6382-]

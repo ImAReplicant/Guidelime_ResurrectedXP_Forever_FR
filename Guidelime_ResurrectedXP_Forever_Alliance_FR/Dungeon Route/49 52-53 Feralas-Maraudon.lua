@@ -19,10 +19,9 @@ Guidelime.registerGuide([==[
 [A IT11242<1][O][OR][QC3909,1-][G 45.12,25.57 Feralas]S'il vous faut encore de la racine d'Evor pour *L'élixir de Videre*, parler à *Gregan Gerbebière*. \\ Acheter *Appât*. Cocher cette étape facultative si vous ignorez l'élixir. Récupérer [CI11141,1][TAR7775-]
 [G 42.39,22 Feralas]Parler à *Croque-roc* \\ Accepter [QA2844 Le garde géant]
 [O][OR][QC3909,1-][G 44.63,10.57 Feralas][G 44.6,10.18 Feralas][L 44.52,10.22 Feralas]Poser *Appât* au sol à côté de *Miblon Grondequenotte* pour le distraire[TAR9467-] \\ Fouiller *Evoracine* dans les ruines. Cocher cette étape facultative si vous ignorez l'élixir. Récupérer [CI11242,1][UI11141-]
-[OC][L 40.54,12.66 Feralas][L 38.51,15.79 Feralas][L 37.75,12.18 Feralas][L 39.93,9.44 Feralas]Fouiller *Four Flames* pour *Essences* \\ Récupérer [CI9257,1] \\ Récupérer [CI9258,1] \\ Récupérer [CI9255,1] \\ Récupérer 1x *Essence Imbel*
+[A IT9263][O][L 40.54,12.66 Feralas][L 38.51,15.79 Feralas][L 37.75,12.18 Feralas][L 39.93,9.44 Feralas]Loot the *Four Flames* for all four *Essences* before starting *Wandering Shay* \\ Récupérer [CI9257,1] \\ Récupérer [CI9258,1] \\ Récupérer [CI9255,1] \\ Récupérer [CI9256,1]
 [G 38.22,10.3 Feralas]Parler à *Shay Coursefeuille* \\ Cela lancera une quête d'escorte \\ Rendre [QT2844 Le garde géant] \\ Accepter [QA2845 Shay l'égarée] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 38.25,10.29 Feralas]Ouvrir *Coffre de Shay*. Le fouiller pour *Cloche de Shay* \\ [QC2845,1 Shay l'égarée]
-[A IT9263][O][L 40.54,12.66 Feralas][L 38.51,15.79 Feralas][L 37.75,12.18 Feralas][L 39.93,9.44 Feralas]Fouiller *Four Flames* pour *Essences* \\ Récupérer [CI9257,1] \\ Récupérer [CI9258,1] \\ Récupérer [CI9255,1] \\ Récupérer [CI9256,1]
 [OC]Escorter *Shay Coursefeuille* en lieu sûr \\ Utiliser *Cloche de Shay* dès que *Shay Coursefeuille* s'éloigne de vous \\ Si vous vous éloignez trop d'elle, la quête échouera \\ [QC2845,2 Shay l'égarée][UI9189-]
 [G 38.88,13.13 Feralas]Utiliser *Bâton de Troyas* à *Monolithe d'Equinex* \\ [QC2879,1 Le Bâton d'Equinex][UI9263-]
 [G 38.82,13.17 Feralas]Cliquer sur *Monolithe d'Equinex* \\ Rendre [QT2879 Le Bâton d'Equinex] \\ Accepter [QA2942 La Pierre du matin]

@@ -49,7 +49,7 @@ Kill the *Arcanic Enigma* \\ [QC92489,1 Power Overwhelming]
 Kill the *Fel Ancient*. Click the *Fel Plant* on the ground after \\ [QC92456,1 A Green Sample]
 [OC]Zone out of the City of Dalaran
 [G 68.62,45.13 Silverpine Forest]Talk to *Image of Archmage Modera* \\ Turn in [QT92458 Heart of Disruption]
-[OC][L 68.62,45.13 Silverpine Forest]If *Starving Arcane* is ready, talk to *Image of Archmage Modera* at this same stop \\ Turn in [QT92457 Starving Arcane] \\ Otherwise continue to Alterac.
+[OC][L 68.62,45.13 Silverpine Forest]If *Starving Arcane* is ready, talk to *Image of Archmage Modera* at this same stop \\ Turn in [QT92457 Starving Arcane] \\ If it is not complete and you are not planning on running City of Dalaran again, abandon the quest. Otherwise continue to Alterac.
 [OC][G 26.54,81.26,20 Alterac Mountains]Go via this waypoint
 [OC][G 29.26,79.73,50 Alterac Mountains]Head to the Alterac Mountains hill located furthest west
 [OC]Kill *Syndicate Thieves* and *Syndicate Footpads* \\ Kill all *Syndicate* mobs you see in the camp on the hill west of the road. This quest objective may be hard to complete if you skip mobs and you'd have to backtrack \\ [QC505,1 Syndicate Assassins] \\ [QC505,2 Syndicate Assassins]
@@ -68,10 +68,10 @@ Kill the *Fel Ancient*. Click the *Fel Plant* on the ground after \\ [QC92456,1 
 [A IT3712>9][G 51.88,58.68 Hillsbrad Foothills]Talk to *Chef Jessen* \\ Accept [QA555 Soothing Turtle Bisque] \\ Turn in [QT555 Soothing Turtle Bisque]
 [G 48.14,59.12 Hillsbrad Foothills]Talk to *Magistrate Henry Maleb* \\ Turn in [QT505 Syndicate Assassins] \\ Turn in [QT510 Foreboding Plans]
 [G 52.42,55.96 Hillsbrad Foothills]Talk to *Darren Malvew* \\ Turn in [QT564 Costly Menace]
-[OC][L 49.34,52.27 Hillsbrad Foothills]At Southshore, talk to *Darla Harris* to fly to [F Refuge Pointe] if you know the flight path. Otherwise take the road east through Thoradin's Wall.
+[OC][L 49.34,52.27 Hillsbrad Foothills]At Southshore, talk to *Darla Harris* to fly to [F Refuge Pointe] if you know the flight path. Otherwise take the road east through Thoradin's Wall. \\ Watch for the *Forsaken Courier* while flying over or traveling along the road between Go'shek Farm and Tarren Mill—knowing where it is will help for a quest soon.
 [G 45.73,46.09,40 Arathi Highlands]Head to *Cedrik Prose* at Refuge Pointe. If you came by road, turn north at the signpost for Refuge Pointe.
 [G 45.73,46.09 Arathi Highlands]Talk to *Cedrik Prose* and get the [P Refuge Pointe] flight path. If you already know it, open his flight map or tick this step.[TAR2835-]
-[G 45.83,47.54 Arathi Highlands]Talk to *Captain Nials* \\ While on the flight path try to see if you fly over the *Forsaken Courier*. It travels the road from Go'shek farm to Tarren Mill. Knowing where it is will be useful for a quest soon \\ Accept [QA681 Northfold Manor]
+[G 45.83,47.54 Arathi Highlands]Talk to *Captain Nials* \\ Accept [QA681 Northfold Manor]
 [G 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Turn in [QT690 Malin's Request]
 [G 60.19,53.85 Arathi Highlands]Talk to *Quae* \\ Turn in [QT659 Hints of a New Plague?] \\ Accept [QA658 Hints of a New Plague?]
 [A First Aid<151][O][G 26.97,58.83 Arathi Highlands]Travel to Stromgarde Keep to further train your *First Aid* \\ Follow the Arrow very closely once you are inside, as there are a lot of Elite mobs in the Keep \\ Talk to *Deneb Walker* \\ Buy the *Expert First Aid - Under Wraps*, *Manual: Heavy Silk Bandage* and *Manual: Mageweave Bandage* from him \\ *Deneb Walker* also has limited supply items such as *Scrolls* and *Potions* as well which you should buy \\ Collect [CI16084,1] \\ Collect [CI16112,1] \\ Collect [CI16113,1][TAR2805-]

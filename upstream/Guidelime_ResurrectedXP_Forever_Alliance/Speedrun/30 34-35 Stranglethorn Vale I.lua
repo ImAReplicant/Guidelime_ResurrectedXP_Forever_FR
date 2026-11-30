@@ -93,7 +93,7 @@ Guidelime.registerGuide([==[
 [A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Withdraw the following items from your bank: \\ *Farren's Report* \\ *Cleverly Encrypted Letter* \\ *Alterac Granite*[TAR2456-]
 [OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Deposit the following items into your bank: \\ Deposit any *Green Hills of Stranglethorn - Pages* you found[TAR2456-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy a *Draught of Water Breathing* from the Auction House \\ Collect [CI5996,1][TAR15659-]
-[A Shaman][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy some *Shiny Fish Scales* from the Auction House. Buy a stack if they are cheap \\ Collect [CI17057,10][TAR15659-]
+[A Shaman][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy some *Shiny Fish Scales* from the Auction House. Buy a stack of 20 if they are cheap \\ Collect [CI17057,10][TAR15659-]
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Travel to the Stormwind Cathedral
 [A Paladin][G 49.71,48.63,10 Stormwind City][G 49.6,49.83 Stormwind City]Talk to *Arthur the Faithful* \\ [T]Train your class spells[TAR5491-]
 [A Priest][G 49.5,45.22 Stormwind City]Talk to *Brother Joshua* \\ [T]Train your class spells[TAR5489-]

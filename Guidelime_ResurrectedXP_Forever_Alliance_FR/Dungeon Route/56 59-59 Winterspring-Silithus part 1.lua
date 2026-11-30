@@ -65,9 +65,11 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][G 48.1,67.35 Moonglade]Parler à *Sindrayl* \\ Prendre le [P Moonglade] Point de vol[TAR10897-]
 [A Hardcore][L 48.1,67.35 Moonglade][TAR10897-]Parler à *Sindrayl* \\ Prendre le vol vers Gangrebois [F Talonbranch Glade]
 [A Softcore][OC][L 49.4,31 Felwood]Retourner dans la grotte *Furbolg* \\ Ouvrir votre panneau de réputation et cocher « *At War* » avec le fort des Timbermaw \\ Dès que le canal Général passe à Gangrebois, mourir volontairement sur les *Furbolgs* \\ Mourir et réapparaître auprès du Gardien des esprits à Gangrebois[TAR6491-]
+[A Softcore][OC]After respawning in Felwood, open your Reputation pane and uncheck "*At War*" with Timbermaw Hold if you enabled it for this shortcut and it is still checked
 [A Softcore][OC][G 40.84,66.78 Felwood]Aller à l'endroit indiqué
 [A Softcore][OC][L 40.84,66.78 Felwood]Continuer vers le sud jusqu'à la mare de gelée. S'assurer d'être à l'emplacement de la flèche \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [OC][L 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5242 Un coup final]
+[O][L 51.21,82.1 Felwood]At level 55 or higher, talk to *Greta Mosshoof* \\ Accepter [QA91952 The Source of the Corruption]
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 51.35,82.01 Felwood]Parler à *Jessir Arquelune* \\ Rendre [QT5385 Les restes de Trey Lightforge]
 [G 51.14,81.75 Felwood]Parler à *Kelek Gardeciel* \\ Rendre [QT5128 Paroles du Grand Chef]
 [A Softcore][OC][L 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QT4084 Coeur d'argent] \\ Accepter [QA4005 Aquementas]
@@ -150,9 +152,9 @@ Guidelime.registerGuide([==[
 [G 41.4,80.8 Silithus][G 39,56.2 Silithus]Tuer *Ecorcheurs Cinglepierres* et *Pinceurs Cinglepierres*. Les fouiller pour leurs *Stingers* \\ Tuer *Traqueuses des rochers*. Les fouiller pour leurs *Crocs* \\ [QC8278,1 Le dernier espoir de Noggle] \\ [QC8278,2 Le dernier espoir de Noggle] \\ [QC8278,3 Le dernier espoir de Noggle]
 [OC]Se rendre au poste du Cercle cenarien
 [G 51.15,38.29 Silithus]Parler à *Imploratrice céleste Corne-fière* \\ Rendre [QT8281 Améliorer la sécurité]
-[A IT20452>9][A Cooking285][O][G 51.89,39.16 Silithus]Parler à *Calandrath* \\ Rendre [QT8317 Un coup de main à la cuisine]
-[A Cooking285][OC][L 49.88,36.33 Silithus]Parler à *Mishta* \\ Acheter 10 *Epices apaisantes* chez elle \\ Récupérer [CI3713,10] \\ (uniquement si vous avez rendu Partager la connaissance)[TAR15179-]
-[A Cooking285][OC][L 50.87,38.41 Silithus]Avec votre métier *Cuisine*, cuisiner 10 *Boulettes fumées du désert* au brasero de cuisine du poste du Cercle cenarien \\ Récupérer [CI20452,10] \\ (uniquement si vous avez rendu Partager la connaissance)
+[A IT20452<10][A Cooking285][OC][L 49.88,36.33 Silithus]Parler à *Mishta* \\ Acheter 10 *Epices apaisantes* chez elle \\ Récupérer [CI3713,10] \\ (uniquement si vous avez rendu Partager la connaissance)[TAR15179-]
+[A IT20452<10][A Cooking285][OC][L 50.87,38.41 Silithus]Avec votre métier *Cuisine*, cuisiner 10 *Boulettes fumées du désert* au brasero de cuisine du poste du Cercle cenarien \\ Récupérer [CI20452,10] \\ (uniquement si vous avez rendu Partager la connaissance)
+[A IT20452>9][A Cooking285][O][L 51.89,39.16 Silithus]Parler à *Calandrath* \\ Rendre [QT8317 Un coup de main à la cuisine]
 [G 51.7,38.5 Silithus][G 51.61,38.52 Silithus]Parler à *Beetix Kalefragile* et *Noggle Kalefragile* à l'étage \\ Rendre [QT8278 Le dernier espoir de Noggle] \\ Accepter [QA8282 La sacoche perdue de Noggle]
 [G 49.2,34.18 Silithus]Parler à *Commandant Mar'alith* \\ Rendre [QT8304 Chère Natalia]
 [O]Tuer n'importe lequel des *Twilight's Hammer*. Les fouiller pour leurs *Textes du crépuscule cryptés* \\ Récupérer [CI20404,20]
@@ -166,12 +168,12 @@ Guidelime.registerGuide([==[
 [G 48.57,37.78 Silithus]Parler à *Bor Crin-sauvage* \\ Rendre [QT8318 Communications secrètes]
 [G 49.2,34.18 Silithus]Parler à *Commandant Mar'alith* \\ Rendre [QT8287 Un terrible but]
 [G 51.61,38.52 Silithus]Parler à *Noggle Kalefragile* à l'étage \\ Rendre [QT8282 La sacoche perdue de Noggle]
-[A Hardcore][OC][L 50.58,34.45 Silithus]Parler à *Nébul Danseciel* \\ Prendre le vol vers le cratère d'Un'Goro [F]Refuge de Marshal \\ (uniquement si C'est dangereux d'y aller seul est terminée)[TAR15177-]
-[A Hardcore][OC][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
-[A Softcore][OC][L 50.58,34.45 Silithus]Parler à *Nébul Danseciel* \\ Prendre le vol vers le cratère d'Un'Goro [F]Refuge de Marshal \\ (uniquement si C'est dangereux d'y aller seul est terminée)[TAR15177-]
-[A Softcore][OC][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
-[OC]Abandonner C'est dangereux d'y aller seul
-[OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus]Parler à *Nébul Danseciel* ou *Gryfe* \\ Prendre le vol vers [F]Tanaris \\ Si vous êtes déjà à Tanaris, cocher ce rappel de trajet.[TAR15177-][TAR10583-]
+[A Hardcore][A IT11179][OC][L 50.58,34.45 Silithus]If *It's Dangerous to Go Alone* is complete, talk to *Cloud Skydancer* \\ Prendre le vol vers le cratère d'Un'Goro [F Marshal's Refuge][TAR15177-]
+[A Hardcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
+[A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]If *It's Dangerous to Go Alone* is complete, talk to *Cloud Skydancer* \\ Prendre le vol vers le cratère d'Un'Goro [F Marshal's Refuge][TAR15177-]
+[A Softcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
+[OC]Abandonner *C'est dangereux d'y aller seul* ONLY if it is still incomplete and you are skipping it — if it is complete, keep it for the optional *Linken* turn-in
+[A IT11179<1][O][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Nébul Danseciel* ou *Gryfe* \\ Prendre le vol vers [F Tanaris][TAR15177-][TAR10583-]
 [O][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* si *Le pion prend la reine* est prête ou s'il vous manque sa suite \\ Rendre [QT4507 Le pion prend la reine] \\ Accepter [QA4508 Le calme avant la tempête]
 [OC]Abandonner *Le pion prend la reine* uniquement si elle est incomplète et que vous l'ignorez.
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Rendre [QT4504 Ultra collant]

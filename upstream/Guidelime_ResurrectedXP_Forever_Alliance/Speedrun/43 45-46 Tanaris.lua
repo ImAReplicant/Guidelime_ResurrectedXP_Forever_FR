@@ -34,14 +34,15 @@ Guidelime.registerGuide([==[
 [L 50.96,27.24 Tanaris]Talk to *Shreev* \\ Accept [QA1189 Safety First]
 [A Hunter][O]After taming the *Starving Blisterpaw*, fight with it while crossing Shimmering Flats to learn *Dash (Rank 2)*. Tick this reminder when you learn Dash or retrieve your usual pet.
 [A Hunter][OC][G 47.7,27.04,50 Tanaris]Go via this waypoint
-[A Hunter][OC][G 53.45,24.29 Tanaris]Cast *Tame Beast* on a *Starving Blisterpaw* to tame it \\ More info about pet training: https://www.wow-petopia.com/classic/training.php
+[A Hunter][OC][G 53.45,24.29 Tanaris]Go to the *Starving Blisterpaw* area
+[A Hunter][O][L 53.45,24.29 Tanaris]Cast *Tame Beast* on a *Starving Blisterpaw* to tame it \\ Tick this step off once tamed or if you are skipping the tame \\ More info about pet training: https://www.wow-petopia.com/classic/training.php
 [OC][G 78.06,77.13 Thousand Needles]Travel to The Shimmering Flats
 [G 78.06,77.13 Thousand Needles]Talk to *Fizzle Brassbolts* \\ Turn in [QT1137 News for Fizzle]
 [O][L 77.78,77.26 Thousand Needles]Talk to *Kravel Koalbeard* \\ This is a timed quest. If it has timed out already, abandon it instead \\ Turn in [QT1119 Zanzil's Mixture and a Fool's Stout]
 [G 80.33,76.1 Thousand Needles]Talk to *Razzeric* \\ Turn in [QT1189 Safety First]
 [G 80.18,75.88 Thousand Needles]Talk to *Pozzik* \\ Accept [QA1190 Keeping Pace]
 [OC][L 79.81,77.03 Thousand Needles]Talk to *Zamek* create a diversion \\ Turn in [QA1191-][QT1191 Zamek's Distraction]
-[G 77.21,77.39 Thousand Needles]Click *Rizzle's Unguarded Plans* on the ground \\ Turn in [QT1190 Keeping Pace] \\ Accept [QA1194 Rizzle's Schematics]
+[G 77.21,77.39 Thousand Needles]Wait for *Zamek*'s diversion roleplay to finish if the plans are still guarded, then click *Rizzle's Unguarded Plans* on the ground \\ Turn in [QT1190 Keeping Pace] \\ Accept [QA1194 Rizzle's Schematics]
 [O][L 77.78,77.26 Thousand Needles]Talk to *Kravel Koalbeard* \\ Accept [QA1120 Get the Gnomes Drunk]
 [O][L 77.56,76.94 Thousand Needles]Talk to *Gnome Pit Boss* \\ Turn in [QT1120 Get the Gnomes Drunk]
 [O][L 77.78,77.26 Thousand Needles]Talk to *Kravel Koalbeard* \\ Accept [QA1122 Report Back to Fizzlebub]

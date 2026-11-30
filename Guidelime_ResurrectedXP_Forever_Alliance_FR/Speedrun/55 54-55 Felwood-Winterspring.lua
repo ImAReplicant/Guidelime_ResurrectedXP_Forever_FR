@@ -36,14 +36,16 @@ Tuer *Massacreurs de Jaedenar*, *Tisseurs d'ombre de Jaedenar*, *Démonistes de 
 [A Softcore][O][L 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Accepter [QA3912 Rendez-vous à la tombe]
 [A Hardcore][OC][L 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Blizzard a modifié la chaîne de quêtes de *L'élixir de Videre* : elle ne vous tue plus sur les serveurs Hardcore officiels \\ Accepter [QA3912 Rendez-vous à la tombe]
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT980 Les nouvelles sources]
+[O][L 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Accepter [QA4842 Sources étranges]
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Accepter [QA5082 La menace des Tombe-hiver]
 [O][G 41.6,42.8 Winterspring][L 32.4,37.6 Winterspring]Tuer *Guides Tombes-hiver*, *Protecteurs Tombes-hiver* et *Totémiques Tombes-hiver* \\ [QC5082,1 La menace des Tombe-hiver] \\ [QC5082,2 La menace des Tombe-hiver] \\ [QC5082,3 La menace des Tombe-hiver]
 Tuer *Winterfall Furbolgs*. Les fouiller pour *Flacon d'eau-de-feu vide* \\ Utiliser *Flacon d'eau-de-feu vide* pour lancer la quête \\ Accepter [QA5083 L'eau de feu de Tombe-hiver][UI12771-]
 [G 41.6,42.8 Winterspring][L 32.4,37.6 Winterspring]Terminer ceci avant de continuer \\ Tuer *Guides Tombes-hiver*, *Protecteurs Tombes-hiver* et *Totémiques Tombes-hiver* \\ [QC5082,1 La menace des Tombe-hiver] \\ [QC5082,2 La menace des Tombe-hiver] \\ [QC5082,3 La menace des Tombe-hiver]
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT5082 La menace des Tombe-hiver] \\ Rendre [QT5083 L'eau de feu de Tombe-hiver] \\ Accepter [QA5084 Corrompu]
-[OC]Retourner en courant à Gangrebois
+[OC][G 68.44,5.89,20 Felwood]Retourner en courant à Gangrebois
 [G 60.2,5.84 Felwood]Cliquer sur *Chaudron des Mort-bois* dans le camp *Furbolg* au nord \\ Si vous ouvrez une sortie, cliquer simplement sur *Chaudron des Mort-bois* puis fuir. Pas besoin de tuer tous les *Furbolgs* autour \\ Rendre [QT5084 Corrompu] \\ Accepter [QA5085 Gelée mystère]
-[OC][G 65.48,3.47,20 Felwood]Retraverser le fort des Timbermaw jusqu'à *Donova*, à Berceau-de-l'Hiver
+[OC][G 65.28,7.51,20 Felwood]Passer par ce point de passage
+[OC][G 27.76,34.59 Winterspring]Return to Winterspring via Timbermaw Hold
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT5085 Gelée mystère] \\ Accepter [QA5086 Horreurs toxiques]
 [G 60.6,33.7 Winterspring]Fouiller *Plumes de chouettard lunaires* au sol \\ [QC978,1 Les Indomptables lunaires]
 [A Hunter][A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits à Everlook[TAR6491-]
@@ -52,7 +54,7 @@ Tuer *Winterfall Furbolgs*. Les fouiller pour *Flacon d'eau-de-feu vide* \\ Util
 [A Hunter][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT978 Les Indomptables lunaires] \\ Accepter [QA979 Trouver Ranshalla]
 [A Warrior,Rogue]Retourner à l'auberge [H Ratchet] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Ratchet] \\ Acheter nourriture/eau si nécessaire
-[A Softcore][O][L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Tanaris] \\ Ne prendre le vol vers Tanaris que si *Rendez-vous à la tombe* est dans votre journal. Sinon prendre plus tard le vol d'Azshara depuis Cabestan.
+[A Softcore][O][L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F]Tanaris \\ Ne prendre le vol vers Tanaris que si *Rendez-vous à la tombe* est dans votre journal. Sinon prendre plus tard le vol d'Azshara depuis Cabestan.
 [A Hardcore][OC][L 63.08,37.16 The Barrens]Parler à *Bragok* \\ Prendre le vol vers [F]Tanaris \\ (si vous avez pris Rendez-vous à la tombe)[TAR16227-]
 [A Softcore][OC][L 53.99,28.63 Tanaris]Avec *Rendez-vous à la tombe* dans votre journal, utiliser *Elixir de Videre* au cimetière de Tanaris
 [A Hardcore][OC][L 53.99,28.63 Tanaris]Utiliser *Elixir de Videre* au cimetière de Tanaris \\ Blizzard a modifié cette quête : la consommer ne tuera PAS votre personnage sur les serveurs Hardcore officiels, mais descendra votre vie à 3%. Se bander ou manger avant de quitter le cimetière \\ (si vous avez pris Rendez-vous à la tombe)[UI11243-]
@@ -63,7 +65,7 @@ Tuer *Winterfall Furbolgs*. Les fouiller pour *Flacon d'eau-de-feu vide* \\ Util
 [A Hardcore][OC][L 51.01,29.34 Tanaris]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers le refuge de Marshal, dans Un'Goro \\ (uniquement si vous avez rendu Rendez-vous à la tombe)[TAR7823-]
 [A Hardcore][OC][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3914 L'épée de Linken] \\ Accepter [QA3941 Un gnome dans le besoin] \\ (uniquement si vous avez rendu Rendez-vous à la tombe)
 [A Hardcore][OC][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Rendre [QT3941 Un gnome dans le besoin] \\ Accepter [QA3942 Les souvenirs de Linken] \\ (uniquement si vous avez rendu Rendez-vous à la tombe)
-[A Softcore][OC][L 51.01,29.34 Tanaris]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers Un'Goro [F]Refuge de Marshal[TAR7823-] \\ Ne prendre ce vol que si vous êtes à Tanaris après la visite du cimetière.
+[A Softcore][A IT11162][OC][L 51.01,29.34 Tanaris]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers Un'Goro [F]Refuge de Marshal[TAR7823-]
 [A Softcore][O][L 44.66,8.1 Un'Goro Crater]Si vous avez poursuivi la chaîne facultative de Linken, parler à *Linken* \\ Rendre [QT3914 L'épée de Linken] \\ Accepter [QA3941 Un gnome dans le besoin]
 [A Softcore][O][L 41.92,2.7 Un'Goro Crater]Si vous avez poursuivi la chaîne facultative de Linken, parler à *J.D. Collie* \\ Rendre [QT3941 Un gnome dans le besoin] \\ Accepter [QA3942 Les souvenirs de Linken]
 [OC][L 45.23,5.83 Un'Goro Crater]Parler à *Gryfe* \\ Prendre le vol vers Azshara \\ (uniquement si vous êtes dans le cratère d'Un'Goro)[TAR10583-]
@@ -98,5 +100,5 @@ Jeter *Flûte des anciens* [CI11445,0-]
 [O][OR][L 51.97,30.39 Winterspring]Parler à *Wynd Pistenuit* pour rendre [QT5250 Pluie-d'Etoiles] ou [QT5249 Au Berceau-de-l'Hiver]. Si vous partez sans la rendre, cocher cette étape.
 [G 51.97,30.39 Winterspring]Parler à *Wynd Pistenuit* pour accepter [QA5244 Les ruines de Kel'Theril].
 [G 52.14,30.43 Winterspring]Parler à *Jaron Sculptepierre*. \\ Rendre [QT5244 Les ruines de Kel'Theril]. \\ Accepter [QA5245 Les Esprits troublés de Kel'Theril] et [QA4861 Les Indomptables enragés].
-[G 50.88,41.71 Winterspring][G 52.42,41.5 Winterspring][G 53.3,43.43 Winterspring][G 55.13,42.98 Winterspring]Cliquer sur *Fragments de relique de Bien-né* au sol \\ [QC5245,2 Les Esprits troublés de Kel'Theril] \\ [QC5245,4 Les Esprits troublés de Kel'Theril] \\ [QC5245,3 Les Esprits troublés de Kel'Theril] \\ [QC5245,1 Les Esprits troublés de Kel'Theril]
+[G 50.88,41.71 Winterspring][G 52.42,41.5 Winterspring][G 53.3,43.43 Winterspring][G 55.13,42.98 Winterspring]Bring *Jaron's Pick* and click the *Highborne Relic Fragments* at the four marked relic sites to retrieve them \\ [QC5245,2 Les Esprits troublés de Kel'Theril] \\ [QC5245,4 Les Esprits troublés de Kel'Theril] \\ [QC5245,3 Les Esprits troublés de Kel'Theril] \\ [QC5245,1 Les Esprits troublés de Kel'Theril]
 ]==], "RestedXP Forever Speedrun (A) FR")

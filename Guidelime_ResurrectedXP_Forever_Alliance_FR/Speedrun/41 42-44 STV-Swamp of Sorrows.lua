@@ -18,7 +18,8 @@ Guidelime.registerGuide([==[
 [A Hunter][A IT11307<1][G 71.6,66.6 Ironforge]Parler à *Skolmin Furidor* à l'intérieur, au niveau supérieur \\ Vérifier si *Skolmin* a *Arc long massif* en stock (objet à stock limité, il n'en a pas toujours). Si oui, l'acheter. C'est une arme TRÈS PUISSANTE niveau 42+ \\ Racheter *Flèches dentelées* si nécessaire \\ Ignorer cette étape s'il n'en a pas \\ Récupérer [CI11307,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR5122-]
 [A Mage][OC]Se téléporter à Hurlevent
 [A Mage][G 48.71,87.62 Stormwind City]Parler à *Grand sorcier Andromath* \\ Accepter [QA1477 Fournitures vitales]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 78,52,5 Ironforge]Prendre le tram des profondeurs. Prendre le tram vers Hurlevent \\ Monter votre *Secourisme* si besoin en attendant le tram
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 78,52,5 Ironforge]Go to the Deeprun Tram entrance in Ironforge
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 78,52 Ironforge]Prendre le tram des profondeurs. Prendre le tram vers Hurlevent \\ Monter votre *Secourisme* si besoin en attendant le tram
 [OC][G 76.94,47.83 Stormwind City]Parler à *Comte Remington Bellornière* \\ Rendre [QT543 La tiare de Perenolde]
 [G 77.07,30.21 Stormwind City]Parler à *Milton Sheaf* \\ Rendre [QT542 Les livres de Milton]
 [A Hunter][OC][L 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* à l'intérieur \\ [T]Apprendre les sorts de votre familier \\ (à partir du niveau 42)[TAR2879-]

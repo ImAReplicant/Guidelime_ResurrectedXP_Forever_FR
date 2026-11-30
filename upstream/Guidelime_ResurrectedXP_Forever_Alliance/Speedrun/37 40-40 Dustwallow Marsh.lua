@@ -49,12 +49,12 @@ Guidelime.registerGuide([==[
 [G 66.34,45.47 Dustwallow Marsh]Talk to *Morgan Stern* \\ Turn in [QT1222 Stinky's Escape]
 [G 66.34,45.47 Dustwallow Marsh]Talk to *Morgan Stern* \\ Turn in [QT1204 Mudrock Soup and Bugs] \\ Accept [QA1258 ... and Bugs]
 [OC][G 66,45.5 Dustwallow Marsh]Go to the marked location
-[OC][L 66,45.5 Dustwallow Marsh]Talk to *Michael* \\ Stable your pet[TAR10047-]
+[OC][L 66,45.5 Dustwallow Marsh]Talk to *Michael* \\ Stable your pet (only if you do not yet know *Claw (Rank 6)* and plan to tame a temporary *Scorpid Hunter* in Tanaris)[TAR10047-]
 [G 68.21,48.62 Dustwallow Marsh]Talk to *Captain Garran Vimes* \\ Turn in [QT1287 The Deserters]
 [L 67.48,51.3 Dustwallow Marsh][TAR4321-]Talk to *Baldruc* \\ Fly to Tanaris [F Gadgetzan]
-[OC][G 54.07,32.21 Tanaris]Cast *Tame Beast* on a *Scorpid Hunter* to tame it \\ Attack mobs with it to learn *Claw (Rank 6)* \\ Click here for more info about pet training: https://www.wow-petopia.com/classic/training.php
+[OC][G 54.07,32.21 Tanaris]Optional (only if you do not yet know *Claw (Rank 6)*): cast *Tame Beast* on a *Scorpid Hunter* to tame a temporary pet \\ Attack mobs with it to learn *Claw (Rank 6)* \\ Click here for more info about pet training: https://www.wow-petopia.com/classic/training.php
 [OC][G 52.25,28 Tanaris]Go to the marked location
-Talk to *Laziphus* \\ Abandon the *Scorpid Hunter* \\ Withdraw your main pet[TAR9985-] \\ Tick this step when your main pet is out of the stable.
+[O]If you tamed a temporary *Scorpid Hunter* for *Claw (Rank 6)* and have learned it, talk to *Laziphus* to abandon only that temporary pet and withdraw your stabled regular pet (do not abandon a permanent *Scorpid Hunter*; skip this step if you skipped the detour or already have your regular pet active).[TAR9985-]
 [OC][G 77.78,77.26,100 Thousand Needles]Travel to The Shimmering Flats
 [G 78.06,77.13 Thousand Needles]Talk to *Fizzle Brassbolts* \\ Accept [QA1106 Martek the Exiled]
 [OC][L 78.14,77.12 Thousand Needles]Talk to *Wizzle Brassbolts* \\ Turn in [QT1107 Encrusted Tail Fins]

@@ -4,7 +4,7 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 19-20 Les Mortemines]
 [OC]Vous allez maintenant faire les ruines de Lordaeron \\ Toutes les quêtes se prennent à l'intérieur du donjon
-[OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Si vous n'avez pas le point de vol des Paluns, ignorer cette étape \\ Prendre le vol vers [F]Les Paluns[TAR1573-] \\ Si vous prenez ce vol, passer la route par la montagne et à la nage, et reprendre avec Shellei Brondir au port de Menethil.
+[OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Si vous n'avez pas le point de vol des Paluns, ignorer cette étape \\ Prendre le vol vers [F Wetlands][TAR1573-] \\ Si vous prenez ce vol, passer la route par la montagne et à la nage, et reprendre avec Shellei Brondir au port de Menethil.
 [OC][G 53.37,35.03,30 Dun Morogh][G 51.25,36.6,30 Dun Morogh][G 45.25,39.71,70 Dun Morogh][G 41.27,38.91,80 Dun Morogh]Suivre les points de passage lime dans l'ordre
 [OC][G 37.91,37.7,100 Dun Morogh]Sortir de Forgefer. Se rendre au point de deathskip de Dun Morogh vers les Paluns \\ (ignorer si vous êtes déjà aux Paluns)
 [OC][G 30.74,34.27,15 Dun Morogh][G 30.81,33.55,15 Dun Morogh][G 31.06,32.54,15 Dun Morogh][G 31.44,32.36,15 Dun Morogh][G 31.67,29.64,15 Dun Morogh][G 32.21,28.78,15 Dun Morogh][G 32.64,27.74,15 Dun Morogh][G 32.7,26.32,15 Dun Morogh]Suivre les points de passage lime dans l'ordre

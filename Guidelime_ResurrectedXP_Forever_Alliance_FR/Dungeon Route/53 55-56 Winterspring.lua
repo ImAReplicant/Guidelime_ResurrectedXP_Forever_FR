@@ -39,7 +39,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC]Abandonner Que la chance soit avec vous si vous ne l'avez pas terminée plus tôt \\ (si Guidelime réaffiche la ligne précédente qui accepte *Que la chance soit avec vous* après que vous l'ayez abandonnée : cocher cette ligne)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [A Mage][OC]Se téléporter à Darnassus
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 62.33,36.61 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers Teldrassil \\ (uniquement si vous êtes à Berceau-de-l'Hiver)[TAR11138-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 62.33,36.61 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers [F]Teldrassil \\ (uniquement si vous êtes à Berceau-de-l'Hiver)[TAR11138-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT978 Les Indomptables lunaires]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Accepter [QA979 Trouver Ranshalla]
 [A Hunter][OC][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT4901 Les gardiens de l'autel]
@@ -58,6 +58,6 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers Sombrivage[TAR3838-]
 [A Druid][OC][G 58.4,94.02 Teldrassil]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Sombrivage)
 [A Druid][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers Sombrivage[TAR3838-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 32.4,43.8 Darkshore]Prendre le bateau vers les Paluns
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Forgefer
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 32.4,43.8,20 Darkshore]Prendre le bateau vers les Paluns
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Ironforge]
 ]==], "RestedXP Forever Donjons (A) FR")

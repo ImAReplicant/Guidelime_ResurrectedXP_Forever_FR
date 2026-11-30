@@ -1,5 +1,5 @@
 Guidelime.registerGuide([==[
-[N 54-60 22 Dire Maul (East)][GL OFF]
+[N 54-60 24 Dire Maul (East)][GL OFF]
 [D RestedXP Forever dungeon quest guides: pick up and complete all quests for one dungeon. Converted from the RestedXP guide for Guidelime. Start at level 54 or higher for all required pickups.]
 [GA Alliance]
 [OC]Start looking for a group for Dire Maul (East) while you accept the quests for the dungeon
@@ -16,5 +16,5 @@ Kill *Lethtendris*. Loot her for *Lethtendris's Web* \\ [QC7488,1 Lethtendris's 
 [O][L 51.68,45.1 Moonglade]At level 56 or higher, after completing *A Reliquary of Purity*, travel to Moonglade and talk to *Rabine Saturna* \\ Accept [QA5526 Shards of the Felvine]
 [O]Use the *Reliquary of Purity* \\ [QC5526,1 Shards of the Felvine][UI18539-]
 [O][L 51.68,45.1 Moonglade]Talk to *Rabine Saturna* \\ Turn in [QT5526 Shards of the Felvine]
-You have completed the Dire Maul (East) quest guide. Choose your next guide. \\ To complete *Elven Legends*, select [LI 56-60 23 Dire Maul (West)] or [LI 54-60 24 Dire Maul (North)] when running that wing. Both guides take you to the library and back to *Scholar Runethorn*.
+You have completed the Dire Maul (East) quest guide. Choose your next guide. \\ To complete *Elven Legends*, select [LI 56-60 25 Dire Maul (West)] or [LI 54-60 26 Dire Maul (North)] when running that wing. Both guides take you to the library and back to *Scholar Runethorn*.
 ]==], "RestedXP Forever Dungeon Quests (A)")

@@ -3,8 +3,8 @@ Guidelime.registerGuide([==[
 [D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 5-11 Dun Morogh]
-[A Paladin,Hunter,Rogue,Priest,Mage,Druid][O]Delete the *Hearthstone* from your bags, as it's no longer needed [CI6948,0-]
 [A Human,NightElf,Skyborne][OC]You have selected a guide meant for Gnomes and Dwarves. You should choose the same starter zone that you start in
+[A Dwarf,Gnome,Paladin,Hunter,Rogue,Priest,Mage,Druid][O]Delete the *Hearthstone* from your bags, as it's no longer needed [CI6948,0-]
 [G 29.93,71.2 Dun Morogh]Talk to *Sten Stoutarm* \\ Accept [QA179 Dwarven Outfitters]
 [A Warrior,Shaman,Warlock][OC][G 28.79,68.8,12 Dun Morogh]Go via this waypoint
 [A Warrior,Shaman,Warlock][OC][G 28.94,68.39,12 Dun Morogh]Enter Anvilmar
@@ -20,8 +20,8 @@ Guidelime.registerGuide([==[
 [A Warrior][OC]Hearth to [H Coldridge Valley]
 [A Warlock][A Softcore][OC]Hearth to [H Coldridge Valley]
 [G 29.53,73.29,60 Dun Morogh][G 28.56,75.78,60 Dun Morogh][G 27.56,74.33,60 Dun Morogh][G 28.56,72.49,60 Dun Morogh]Kill *Ragged Young Wolves*. Loot them for their *Tough Wolf Meat* \\ [QC179,1 Dwarven Outfitters]
-[A Warlock][A Softcore][O]Delete the *Hearthstone* from your bags, as it's no longer needed [CI6948,0-]
-[A Warrior][O]Delete the *Hearthstone* from your bags, as it's no longer needed [CI6948,0-]
+[A Dwarf,Gnome,Warlock][A Softcore][O]Delete the *Hearthstone* from your bags, as it's no longer needed [CI6948,0-]
+[A Dwarf,Gnome,Warrior][O]Delete the *Hearthstone* from your bags, as it's no longer needed [CI6948,0-]
 [G 29.53,73.29,60 Dun Morogh][G 28.56,75.78,60 Dun Morogh][G 27.56,74.33,60 Dun Morogh][G 28.56,72.49,60 Dun Morogh][XP2 Grind to level 2]
 [A Priest,Mage,Warlock][OC][L 30.09,71.56 Dun Morogh]Talk to *Adlin Pridedrift* \\ Vendor Trash \\ Buy 15 *Refreshing Spring Water* from him \\ Grind extra *Ragged Young Wolves* if you don't have enough money \\ Collect [CI159,15][TAR829-]
 [A Shaman][OC][L 30.09,71.56 Dun Morogh]Talk to *Adlin Pridedrift* \\ Vendor Trash \\ Buy 10 *Refreshing Spring Water* from him \\ Grind extra *Ragged Young Wolves* if you don't have enough money \\ Collect [CI159,10][TAR829-]
@@ -52,7 +52,7 @@ Guidelime.registerGuide([==[
 [A Warlock][A Softcore][OC]Die and respawn at the *Spirit Healer* \\ Ensure your subzone is Coldridge Valley when you die! Otherwise you will be sent to the Kharanos graveyard[TAR6491-]
 [A Gnome,Warlock][G 28.65,66.14 Dun Morogh]Talk to *Alamar Grimm* upstairs \\ Turn in [QT1599 Beginnings] \\ Turn in [QT3115 Tainted Memorandum]
 [A Human,NightElf,Dwarf,Skyborne,Warlock][G 28.65,66.14 Dun Morogh]Talk to *Alamar Grimm* upstairs \\ Turn in [QT1599 Beginnings]
-[A Warlock][A Hardcore][O]Delete the *Hearthstone* from your bags, as it's no longer needed [CI6948,0-]
+[A Dwarf,Gnome,Warlock][A Hardcore][O]Delete the *Hearthstone* from your bags, as it's no longer needed [CI6948,0-]
 [G 22.6,71.43 Dun Morogh]Talk to *Talin Keeneye* \\ Turn in [QT233 Coldridge Valley Mail Delivery] \\ Accept [QA183 The Boar Hunter] \\ Accept [QA234 Coldridge Valley Mail Delivery]
 [G 22.28,72.55,45 Dun Morogh]Kill *Small Crag Boars* \\ [QC183,1 The Boar Hunter]
 [G 22.6,71.43 Dun Morogh]Talk to *Talin Keeneye* \\ Turn in [QT183 The Boar Hunter]
@@ -61,10 +61,10 @@ Guidelime.registerGuide([==[
 [A Warlock][G 25.08,75.71 Dun Morogh]Talk to *Grelin Whitebeard* \\ Turn in [QT234 Coldridge Valley Mail Delivery]
 [A Hunter][OC][G 25.86,78.2,45 Dun Morogh][G 26.03,79.85,45 Dun Morogh][G 23.72,80.26,45 Dun Morogh][G 22.68,78.89,45 Dun Morogh][G 21.03,76.46,45 Dun Morogh][G 20.67,75.84,45 Dun Morogh]Kill *Frostmane Troll Whelps* \\ [QC182,1 The Troll Cave]
 [A Hunter][L 25.86,78.2 Dun Morogh][L 23.72,80.26 Dun Morogh][L 20.67,75.84 Dun Morogh][XP4 Grind to level 4]
-[A Paladin,Hunter,Shaman,Warlock][G 24.98,75.96 Dun Morogh]Talk to *Nori Pridedrift* \\ This will start a 5 minute timer for the quest. Do NOT go AFK or log out for the next 5 minutes \\ Accept [QA3364 Scalding Mornbrew Delivery]
+[A Paladin,Hunter,Shaman,Warlock][G 24.98,75.96 Dun Morogh]Talk to *Nori Pridedrift* \\ This will start a 5 minute timer for the quest. Do NOT go AFK or log out for the next 5 minutes \\ Accept [QA3364 Scalding Mornbrew Delivery] \\ If the 5-minute timer expires, abandon the failed Scalding Mornbrew Delivery quest and re-accept it from Nori Pridedrift, or tick off both Scalding Mornbrew Delivery and Bring Back the Mug to skip this timed chain
 [A Paladin,Hunter,Shaman,Warlock][OC][G 28.79,68.8,12 Dun Morogh]Go via this waypoint
 [A Paladin,Hunter,Shaman,Warlock][OC][G 28.94,68.39,12 Dun Morogh]You have 5 minutes to return to Anvilmar before *Durnan's Scalding Mornbrew* expires \\ Enter Anvilmar
-[A Paladin,Hunter,Shaman,Warlock][G 28.77,66.38 Dun Morogh]Talk to *Durnan Furcutter* inside \\ Turn in [QT3364 Scalding Mornbrew Delivery] \\ Accept [QA3365 Bring Back the Mug]
+[A Paladin,Hunter,Shaman,Warlock][G 28.77,66.38 Dun Morogh]Talk to *Durnan Furcutter* inside \\ If the 5-minute timer expired, abandon the failed quest and return to Nori Pridedrift to re-accept it, or tick off both this step and Bring Back the Mug to skip \\ Turn in [QT3364 Scalding Mornbrew Delivery] \\ Accept [QA3365 Bring Back the Mug]
 [A Human,NightElf,Gnome,Skyborne,Hunter][G 29.18,67.46 Dun Morogh]Talk to *Thorgas Grimson* \\ [T]Train *Serpent Sting*[TAR895-]
 [A Dwarf,Hunter][G 29.18,67.46 Dun Morogh]Talk to *Thorgas Grimson* \\ Turn in [QT3108 Etched Rune] \\ Train *Serpent Sting*
 [A Warlock][G 28.65,66.14 Dun Morogh]Talk to *Alamar Grimm* upstairs \\ [T]Train *Corruption*
@@ -117,9 +117,9 @@ Guidelime.registerGuide([==[
 [A Warrior,Rogue,Priest,Shaman,Mage,Druid][OC][G 26.49,68.27,20 Dun Morogh]Go via this waypoint
 [A Warrior,Rogue,Priest,Shaman,Mage,Druid][OC][G 27.09,65.05,20 Dun Morogh]Travel up to the hills in northern Coldridge Valley
 [A Warrior,Rogue,Priest,Shaman,Mage,Druid][G 27.5,62.89 Dun Morogh][G 27.28,62.85 Dun Morogh]Kill the *Snow Leopard Prowler* \\ Loot *Gozwin's Mechanic's Log* on the ground \\ [QC97277,2 Grund and Gozwin] \\ [QC97277,1 Grund and Gozwin]
-[A Shaman][OC][L 24.77,61.85 Dun Morogh]Use the *Earth Sapta* at the *Spirit Stone* to summon the *Minor Manifestation of Earth*[UI6635-]
-[A Shaman][G 24.88,61.86 Dun Morogh]Talk to *Minor Manifestation of Earth* \\ Turn in [QT94374 Call of Earth] \\ Accept [QA94375 Call of Earth]
-[A Shaman][G 28.8,66.19 Dun Morogh]Enter Anvilmar [L 28.8,68.73 Dun Morogh] and talk to *Teo Hammerstorm* \\ Turn in [QT94375 Call of Earth]
+[A Dwarf,Shaman][OC][L 24.77,61.85 Dun Morogh]Use the *Earth Sapta* at the *Spirit Stone* to summon the *Minor Manifestation of Earth*[UI6635-]
+[A Dwarf,Shaman][G 24.88,61.86 Dun Morogh]Talk to *Minor Manifestation of Earth* \\ Turn in [QT94374 Call of Earth] \\ Accept [QA94375 Call of Earth]
+[A Dwarf,Shaman][G 28.8,66.19 Dun Morogh]Enter Anvilmar [L 28.8,68.73 Dun Morogh] and talk to *Teo Hammerstorm* \\ Turn in [QT94375 Call of Earth]
 [A Warrior,Rogue,Priest,Mage,Druid][A Softcore][G 25.07,75.72 Dun Morogh]Talk to *Grelin Whitebeard* \\ Turn in [QT218 The Stolen Journal] \\ Accept [QA282 Senir's Observations]
 [A Warrior,Rogue,Priest,Mage,Druid][A IT10440][O][L 24.98,75.96 Dun Morogh]If you took *Bring Back the Mug* and still have *Nori's Mug*, talk to *Nori Pridedrift*. \\ Turn in [QT3365 Bring Back the Mug]
 [A Dwarf,Gnome,Priest][XP4+1690 Grind to 1690+/2100xp]

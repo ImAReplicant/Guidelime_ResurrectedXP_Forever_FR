@@ -39,8 +39,7 @@ Guidelime.registerGuide([==[
 [OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers Loch Modan[TAR1573-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* à l'intérieur \\ Lier votre pierre de foyer à [S Thelsamar][TAR6734-]
 [OC][L 49.4,12.9 Loch Modan]Monter sur le mur du barrage de Loch Modan et descendre prudemment sur le rebord au centre du barrage. Suivre la flèche
-[OC][G 49.42,12.92 Loch Modan]Cliquer sur *Figurine sculptée* sur le rebord \\ Rendre [QT79974 Travail humide] \\ Accepter [QA79975 Le poing de l'aigle]
-[OC][L 49.42,12.92 Loch Modan]Cliquer sur *Figurine sculptée* sur le rebord \\ Accepter [QA79975 Le poing de l'aigle]
+[G 49.42,12.92 Loch Modan]Cliquer sur *Figurine sculptée* sur le rebord \\ Rendre [QT79974 Travail humide] \\ Accepter [QA79975 Le poing de l'aigle] \\ Tick this step if you are not doing Eagle's Fist.
 [A Mage][OC]Se téléporter à Forgefer \\ (uniquement si vous êtes sur Le poing de l'aigle)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC]Retourner à l'auberge [H Thelsamar] \\ (uniquement si vous êtes sur Le poing de l'aigle)
 [L 33.94,50.95 Loch Modan][L 55.5,47.74 Ironforge][TAR1572-][TAR1573-]Parler à *Thorgrum Borrelson* ou *Gryth Thurden* \\ Prendre le vol vers les Hautes-terres Arathies [F]Refuge Pointe
@@ -67,9 +66,9 @@ Guidelime.registerGuide([==[
 [G 52.04,50.73 Arathi Highlands]Ouvrir *Pierre de Lien extérieure*. Le fouiller pour *Clé de tonnerre* \\ [QC651,3 Les pierres de lien]
 [A Warrior][OC][L 52.12,51.11 Arathi Highlands]Tuer *Exilés foudroyants*. Les fouiller pour leurs *Charmes de tonnerre* \\ Récupérer [CI4480,8]
 [G 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Rendre [QT691 Valoir son poids en or]
-[OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Accepter [QA693 La baguette au poing] \\ (quête de groupe : facultative, à ignorer en solo)
-[OC][L 54.21,77.8 Arathi Highlands][L 54.75,81.87 Arathi Highlands]Entrer dans la grotte de Boulderfist Hall et tuer *Kor'gresh Froiderage*. Le fouiller pour *Trelane's Wand* \\ [QC693,1 La baguette au poing]
-[OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Ne pas accepter encore la suite \\ Rendre [QT693 La baguette au poing]
+[OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Accepter [QA693 La baguette au poing] \\ (Optional on this first pass when solo — you will return to Refuge Pointe later with another chance to do it)
+[OC][L 54.21,77.8 Arathi Highlands][L 54.75,81.87 Arathi Highlands]Enter the Boulderfist Hall cave and kill *Kor'gresh Coldrage*. Loot him for *Trelane's Wand* (optional on this first pass; you will return later if you defer it) \\ [QC693,1 La baguette au poing]
+[OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Do not accept the follow up yet (if you deferred *Wand over Fist*, you can pick it up on the second pass) \\ Rendre [QT693 La baguette au poing]
 [OC][L 45.73,46.09 Arathi Highlands]Parler à *Cedrik Prose* \\ Prendre le vol vers Austrivage[TAR2835-]
 [O]L'attaque de *Assassin ténébreux* sur Austrivage est un événement aléatoire \\ Si vous voyez un *Assassin ténébreux* à Austrivage, le tuer. Le fouiller pour *Contrat de l'assassin* \\ Utiliser *Contrat de l'assassin* pour lancer la quête \\ Ignorer cette étape si vous ne voyez pas l'événement \\ Accepter [QA522 Contrat de l'assassin][UI3668-]
 [G 50.57,57.09 Hillsbrad Foothills]Parler à *Maître des traditions Dibbs* \\ Rendre [QT538 Austrivage]
@@ -116,13 +115,10 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [G 50.57,57.09 Hillsbrad Foothills]Parler à *Maître des traditions Dibbs* \\ Rendre [QT551 Le Parchemin ensorcelé] \\ Accepter [QA554 Foudrepique décode]
 [O][L 50.57,57.09 Hillsbrad Foothills]Parler à *Maître des traditions Dibbs* \\ Rendre [QT540 L'entretien des connaissances]
 [G 50.34,59.05 Hillsbrad Foothills]Parler à *Phin Odelic* \\ Accepter [QA659 Les indices d'une Peste nouvelle ?]
-[OC]Si vous avez l'assignation pour récupérer *Documents scellés* chez *Messagère des Réprouvés*, partir par voie de terre depuis Austrivage. Vérifier Moulin-de-Tarren, puis suivre la route du courrier vers l'Arathi par le mur de Thoradin.
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Messagère des Réprouvés*. La fouiller pour ses *Documents scellés* \\ *Messagère des Réprouvés* patrouille sur la route entre Moulin-de-Tarren et la ferme de Go'Shek \\ Si vous ne l'avez pas trouvée en arrivant à Go'Shek, farmer les orcs sur place 5 minutes, puis ignorer l'étape si elle n'est pas apparue dans la maison de Jorell entre-temps \\ [QC658,1 Les indices d'une Peste nouvelle ?]
-[A Hunter][OC]Tuer *Messagère des Réprouvés*. La fouiller pour ses *Documents scellés* \\ *Messagère des Réprouvés* patrouille sur la route entre Moulin-de-Tarren et la ferme de Go'Shek \\ Si vous ne l'avez pas trouvée en arrivant à Go'Shek, farmer les orcs sur place 5 minutes, puis ignorer l'étape si elle n'est pas apparue dans la maison de Jorell entre-temps \\ Lancer *Œil d'aigle* pour essayer de trouver *Messagère des Réprouvés* \\ [QC658,1 Les indices d'une Peste nouvelle ?]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Go overland from Southshore: check Tarren Mill, then follow the courier road into Arathi via Thoradin's Wall \\ Tuer *Messagère des Réprouvés*. La fouiller pour ses *Documents scellés* \\ *Messagère des Réprouvés* patrouille sur la route entre Moulin-de-Tarren et la ferme de Go'Shek \\ Si vous ne l'avez pas trouvée en arrivant à Go'Shek, farmer les orcs sur place 5 minutes, puis ignorer l'étape si elle n'est pas apparue dans la maison de Jorell entre-temps \\ [QC658,1 Les indices d'une Peste nouvelle ?]
+[A Hunter][OC]Go overland from Southshore: check Tarren Mill, then follow the courier road into Arathi via Thoradin's Wall \\ Tuer *Messagère des Réprouvés*. La fouiller pour ses *Documents scellés* \\ *Messagère des Réprouvés* patrouille sur la route entre Moulin-de-Tarren et la ferme de Go'Shek \\ Si vous ne l'avez pas trouvée en arrivant à Go'Shek, farmer les orcs sur place 5 minutes, puis ignorer l'étape si elle n'est pas apparue dans la maison de Jorell entre-temps \\ Lancer *Œil d'aigle* pour essayer de trouver *Messagère des Réprouvés* \\ [QC658,1 Les indices d'une Peste nouvelle ?]
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 25.47,30.11 Arathi Highlands]Ouvrir *Pierre de Lien occidentale*. Le fouiller pour *Clé ardente* \\ S'assurer que *Messagère des Réprouvés* ne vous échappe pas pendant ceci ! \\ [QC651,1 Les pierres de lien]
-[OC][L 87.69,48.17 Hillsbrad Foothills]Se rendre au mur de Thoradin, à la frontière entre les Hautes-terres Arathies et les contreforts de Hillsbrad
-[OC][L 24.13,21.47 Arathi Highlands]Monter sur la charrette et progresser le long du mur
-[OC][L 22.47,24.13 Arathi Highlands]Cliquer sur *Sac de messager* accroché au mur \\ Rendre [QT79975 Le poing de l'aigle] \\ Accepter [QA79976 Ça doit être ici]
+[OC][L 87.69,48.17 Hillsbrad Foothills][L 24.13,21.47 Arathi Highlands][L 22.47,24.13 Arathi Highlands]Travel to Thoradin's Wall at the Arathi Highlands/Hillsbrad Foothills zone border, climb up the cart and make your way up along the wall \\ Cliquer sur *Sac de messager* accroché au mur \\ Rendre [QT79975 Le poing de l'aigle] \\ Accepter [QA79976 Ça doit être ici]
 [OC][L 22.47,24.13 Arathi Highlands]Cliquer sur *Besace roulée à la hâte* au sol \\ Rendre [QT79976 Ça doit être ici]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Tuer *Messagère des Réprouvés*. La fouiller pour ses *Documents scellés* \\ *Messagère des Réprouvés* patrouille sur la route entre Moulin-de-Tarren et la ferme de Go'Shek \\ Si vous ne l'avez pas trouvée en arrivant à Go'Shek, farmer les orcs sur place 5 minutes, puis ignorer l'étape si elle n'est pas apparue dans la maison de Jorell entre-temps \\ [QC658,1 Les indices d'une Peste nouvelle ?]
 [A Hunter]Tuer *Messagère des Réprouvés*. La fouiller pour ses *Documents scellés* \\ *Messagère des Réprouvés* patrouille sur la route entre Moulin-de-Tarren et la ferme de Go'Shek \\ Si vous ne l'avez pas trouvée en arrivant à Go'Shek, farmer les orcs sur place 5 minutes, puis ignorer l'étape si elle n'est pas apparue dans la maison de Jorell entre-temps \\ Lancer *Œil d'aigle* pour essayer de trouver *Messagère des Réprouvés* \\ [QC658,1 Les indices d'une Peste nouvelle ?]
@@ -134,16 +130,13 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [OC][L 60.19,53.85 Arathi Highlands][L 60.24,53.92 Arathi Highlands]Parler à *Quae* et *Kinelory* \\ Quelqu'un fait peut-être l'escorte *Kinelory* si elle n'est pas là. Attendre son retour \\ Accepter [QA657 Les indices d'une Peste nouvelle ?] \\ Rendre [QT657 Les indices d'une Peste nouvelle ?] \\ Accepter [QA660 Les indices d'une Peste nouvelle ?] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte ces quêtes immédiatement)
 [OC]Escorter *Kinelory* à travers la ferme de Go'Shek \\ [QC660,1 Les indices d'une Peste nouvelle ?]
 [OC][L 60.19,53.85 Arathi Highlands]Parler à *Quae* \\ Rendre [QT660 Les indices d'une Peste nouvelle ?] \\ Accepter [QA661 Les indices d'une Peste nouvelle ?]
-[G 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Accepter [QA693 La baguette au poing]
-[OC][L 54.21,77.8 Arathi Highlands]Entrer dans la grotte de Bolderfist Hall \\ (uniquement si vous avez rendu Valoir son poids en or)
-[OC][L 54.75,81.87 Arathi Highlands]Tuer *Kor'gresh Froiderage*. Le fouiller pour *Trelane's Wand* \\ Il lance *Toucher glacial de Trelane*, un sort de 3 secondes qui vous réduit au silence 12 secondes et ralentit votre vitesse d'attaque de 25% \\ [QC693,1 La baguette au poing]
-[OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Rendre [QT693 La baguette au poing] \\ Accepter [QA694 Les défenses de Trelane]
+[O][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Accepter [QA693 La baguette au poing] \\ (Requires *Worth Its Weight in Gold*; skip/tick this step if you prefer not to clear Boulderfist Hall Cave solo)
+[O][L 54.21,77.8 Arathi Highlands][L 54.75,81.87 Arathi Highlands]Enter the Boulderfist Hall cave and kill *Kor'gresh Coldrage*. Loot him for *Trelane's Wand* (skip/tick this step if you prefer not to clear the cave solo) \\ Il lance *Toucher glacial de Trelane*, un sort de 3 secondes qui vous réduit au silence 12 secondes et ralentit votre vitesse d'attaque de 25% \\ [QC693,1 La baguette au poing]
+[O][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Rendre [QT693 La baguette au poing] \\ Accepter [QA694 Les défenses de Trelane] \\ Tick this step if you skip Kor'gresh Coldrage.
 [A Hunter,Rogue,Druid][G 46.04,47.76 Arathi Highlands]Cliquer sur *Tableau des recherches* \\ Accepter [QA684 On recherche : Marez Capuche]
-[OC][L 46.04,47.76 Arathi Highlands]Cliquer sur *Tableau des recherches* \\ Accepter [QA684 On recherche : Marez Capuche] \\ Accepter [QA685 ON RECHERCHE : Otto et Lépervier] \\ (quête de groupe : facultative, à ignorer en solo)
-[OC][L 87.69,48.17 Hillsbrad Foothills]Se rendre au mur de Thoradin, à la frontière entre les Hautes-terres Arathies et les contreforts de Hillsbrad
-[OC][L 24.13,21.47 Arathi Highlands]Monter sur la charrette et progresser le long du mur
-[OC][L 22.47,24.13 Arathi Highlands]Cliquer sur *Sac de messager* accroché au mur \\ Rendre [QT79975 Le poing de l'aigle] \\ Accepter [QA79976 Ça doit être ici]
-[OC][L 22.47,24.13 Arathi Highlands]Cliquer sur *Besace roulée à la hâte* au sol \\ Rendre [QT79976 Ça doit être ici]
+[O][L 46.04,47.76 Arathi Highlands]Cliquer sur *Tableau des recherches* \\ Accepter [QA684 On recherche : Marez Capuche] \\ Accepter [QA685 ON RECHERCHE : Otto et Lépervier] \\ Group quests: tick this step if you are solo.
+[O][L 87.69,48.17 Hillsbrad Foothills][L 24.13,21.47 Arathi Highlands][L 22.47,24.13 Arathi Highlands]Travel to Thoradin's Wall at the Arathi Highlands/Hillsbrad Foothills zone border, climb up the cart and make your way up along the wall \\ Cliquer sur *Sac de messager* accroché au mur \\ Rendre [QT79975 Le poing de l'aigle] \\ Accepter [QA79976 Ça doit être ici]
+[O][L 22.47,24.13 Arathi Highlands]Cliquer sur *Besace roulée à la hâte* au sol \\ Rendre [QT79976 Ça doit être ici]
 [A Warrior][OC]Tuer *Exilés ardents*. Les fouiller pour leurs *Charmes ardents* \\ Récupérer [CI4479,8]
 [G 25.47,30.11 Arathi Highlands]Ouvrir *Pierre de Lien occidentale*. Le fouiller pour *Clé ardente* \\ [QC651,1 Les pierres de lien]
 [A Warrior][OC][L 25.6,28.5 Arathi Highlands]Tuer *Exilés ardents*. Les fouiller pour leurs *Charmes ardents* \\ Récupérer [CI4479,8]
@@ -165,7 +158,7 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock][OC][L 29.6,63.68 Arathi Highlands]Tuer *Marez Capuche*. La fouiller pour sa *Tête* \\ *Marez Capuche* a 2 points d'apparition. L'un est sur la hauteur, l'autre en contrebas derrière la maison. Ils sont marqués sur votre carte \\ [QC684,1 On recherche : Marez Capuche] \\ (quête de groupe (2+ joueurs) : facultative, à ignorer en solo)
 [A Rogue,Druid][OC][L 29.6,63.68 Arathi Highlands]Tuer *Marez Capuche*. La fouiller pour sa *Tête* \\ *Marez Capuche* a 2 points d'apparition. L'un est sur la hauteur, l'autre en contrebas derrière la maison. Ils sont marqués sur votre carte \\ [QC684,1 On recherche : Marez Capuche] \\ (quête de groupe (2+ joueurs) : facultative, à ignorer en solo)
 [A Hunter][OC][L 29.6,63.68 Arathi Highlands]Tuer *Marez Capuche*. La fouiller pour sa *Tête* \\ *Marez Capuche* a 2 points d'apparition. L'un est sur la hauteur, l'autre en contrebas derrière la maison. Ils sont marqués sur votre carte \\ Lancer *Œil d'aigle* pour essayer de savoir à quel emplacement elle se trouve \\ [QC684,1 On recherche : Marez Capuche] \\ (quête de groupe (2+ joueurs) : facultative, à ignorer en solo)
-[OC][L 26.03,65.66 Arathi Highlands]Tuer *Otto* et *Seigneur Lépervier*. Les fouiller pour leurs *Têtes* \\ [QC685,1 ON RECHERCHE : Otto et Lépervier] \\ [QC685,2 ON RECHERCHE : Otto et Lépervier] \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)
+[O][L 26.03,65.66 Arathi Highlands]Tuer *Otto* et *Seigneur Lépervier*. Les fouiller pour leurs *Têtes* \\ [QC685,1 ON RECHERCHE : Otto et Lépervier] \\ [QC685,2 ON RECHERCHE : Otto et Lépervier] \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)
 [A Hunter][G 29.62,62.97 Arathi Highlands][L 29.48,64.15 Arathi Highlands][L 29.6,63.68 Arathi Highlands]Tuer *Marez Capuche*. La fouiller pour sa *Tête* \\ *Marez Capuche* a 2 points d'apparition. L'un est sur la hauteur, l'autre en contrebas derrière la maison. Ils sont marqués sur votre carte \\ Attention : il y a des *Camouflé* élites niveau 36-37 (*Rôdeurs du Syndicat*) autour de ses deux points d'apparition \\ Lancer *Œil d'aigle* pour essayer de savoir à quel emplacement elle se trouve \\ Ignorer cette étape si vous n'êtes pas sûr de pouvoir la faire en solo \\ [QC684,1 On recherche : Marez Capuche]
 [A Rogue,Druid][G 29.62,62.97 Arathi Highlands][L 29.48,64.15 Arathi Highlands][L 29.6,63.68 Arathi Highlands]Tuer *Marez Capuche*. La fouiller pour sa *Tête* \\ *Marez Capuche* a 2 points d'apparition. L'un est sur la hauteur, l'autre en contrebas derrière la maison. Ils sont marqués sur votre carte \\ Attention : il y a des *Camouflé* élites niveau 36-37 (*Rôdeurs du Syndicat*) autour de ses deux points d'apparition \\ Ignorer cette étape si vous n'êtes pas sûr de pouvoir la faire en solo \\ [QC684,1 On recherche : Marez Capuche]
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock][OC][L 29.48,64.15 Arathi Highlands][L 29.62,62.97 Arathi Highlands][L 29.6,63.68 Arathi Highlands]Tuer *Marez Capuche*. La fouiller pour sa *Tête* \\ *Marez Capuche* a 2 points d'apparition. L'un est sur la hauteur, l'autre en contrebas derrière la maison. Ils sont marqués sur votre carte \\ Attention : il y a des *Camouflé* élites niveau 36-37 (*Rôdeurs du Syndicat*) autour de ses deux points d'apparition \\ [QC684,1 On recherche : Marez Capuche]
@@ -205,19 +198,20 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [G 32.28,81.36 Arathi Highlands]Parler à *Shakes O'Breen* \\ Rendre [QT668 Le trésor englouti] \\ Accepter [QA669 Le trésor englouti]
 [A Warrior,Hunter,Rogue,Priest,Shaman,Mage,Druid][A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits près de Refuge Pointe[TAR6491-]
 [A Paladin,Warlock][A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits près de Refuge Pointe \\ (à partir du niveau 40)[TAR6491-]
-[A Hunter,Rogue,Druid][A Softcore][OC][G 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT684 On recherche : Marez Capuche]
-[A Warrior,Paladin,Priest,Shaman,Mage,Warlock][A Softcore][OC][L 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT684 On recherche : Marez Capuche]
-[A Softcore][OC][L 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT685 ON RECHERCHE : Otto et Lépervier]
-[A Softcore][OC][L 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Rendre [QT694 Les défenses de Trelane]
-[A Softcore][OC][L 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Accepter [QA695 Enchantement d'Apprenti]
-[A Softcore][OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Rendre [QT695 Enchantement d'Apprenti]
-[A Softcore][O]Supprimer *Agate enchantée* de vos sacs. Vous n'en aurez plus besoin. [CI4529,0-]
+[A Hunter,Rogue,Druid][A Softcore][O][G 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT684 On recherche : Marez Capuche]
+[A Warrior,Paladin,Priest,Shaman,Mage,Warlock][A Softcore][O][L 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT684 On recherche : Marez Capuche]
+[A Softcore][O][L 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT685 ON RECHERCHE : Otto et Lépervier]
+[A Softcore][O][L 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Rendre [QT694 Les défenses de Trelane]
+[A Softcore][O][L 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Accepter [QA695 Enchantement d'Apprenti]
+[A Softcore][O][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Rendre [QT695 Enchantement d'Apprenti]
+[A Softcore][O]KEEP the *Enchanted Agate* if you plan to continue *Attack on the Tower* (696). Delete the *Enchanted Agate* from your bags ONLY if you are deliberately declining *Attack on the Tower* (696), or tick this step off to keep it. [CI4529,0-]
 [A Paladin,Warlock][A Softcore][XP40 Farmer jusqu'au niveau 40]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ (à partir du niveau 40)
 [A Druid][OC][L 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 40)[TAR12042-]
-[A Warrior,Rogue][OC]Retourner à l'auberge [H Southshore] \\ Acheter de la nourriture si nécessaire \\ (uniquement si votre pierre de foyer est prête)
-[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Southshore] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête)
-[A Softcore][OC][L 45.73,46.09 Arathi Highlands]Parler à *Cedrik Prose* \\ Prendre le vol vers Austrivage \\ (uniquement si votre pierre de foyer est en recharge)[TAR2835-]
+[A Warrior,Rogue][A Hardcore][L 45.73,46.09 Arathi Highlands]Retourner à l'auberge [H Southshore] if ready; otherwise walk back out of Faldir's Cove to Refuge Pointe, talk to *Cedrik Prose* and fly to [F]Southshore (or wait safely for your Hearthstone cooldown if you do not know Southshore) \\ Acheter de la nourriture si nécessaire \\ (Skip if you are already in Southshore: tick it off)[TAR2835-]
+[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][A Hardcore][L 45.73,46.09 Arathi Highlands]Retourner à l'auberge [H Southshore] if ready; otherwise walk back out of Faldir's Cove to Refuge Pointe, talk to *Cedrik Prose* and fly to [F]Southshore (or wait safely for your Hearthstone cooldown if you do not know Southshore) \\ Acheter nourriture/eau si nécessaire \\ (Skip if you are already in Southshore: tick it off)[TAR2835-]
+[A Warrior,Rogue][A Softcore][L 45.73,46.09 Arathi Highlands]Retourner à l'auberge [H Southshore] \\ If your Hearthstone is on cooldown, talk to *Cedrik Prose* and fly to [F]Southshore instead \\ Acheter de la nourriture si nécessaire \\ Tick this step if you are already in Southshore.[TAR2835-]
+[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][A Softcore][L 45.73,46.09 Arathi Highlands]Retourner à l'auberge [H Southshore] \\ If your Hearthstone is on cooldown, talk to *Cedrik Prose* and fly to [F]Southshore instead \\ Acheter nourriture/eau si nécessaire \\ Tick this step if you are already in Southshore.[TAR2835-]
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock][A Softcore][OC]Abandonner On recherche : Marez Capuche
 [A Hunter,Rogue,Druid][A Softcore][OC]Abandonner On recherche : Marez Capuche \\ (si Guidelime réaffiche la ligne précédente qui accepte *On recherche : Marez Capuche* après que vous l'ayez abandonnée : cocher cette ligne)
 [A Softcore][OC]Abandonner Les défenses de Trelane
@@ -225,13 +219,13 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [OC][L 50.57,57.09 Hillsbrad Foothills]Parler à *Maître des traditions Dibbs* \\ Accepter [QA542 Les livres de Milton]
 [A Paladin,Warlock][A Softcore][L 49.34,52.27 Hillsbrad Foothills][TAR2432-]Parler à *Darla Harris* \\ Prendre le vol vers [F]Forgefer \\ Si vous êtes déjà à Forgefer, cocher ce vol.
 [A Hardcore][L 49.34,52.27 Hillsbrad Foothills][TAR2432-]Parler à *Darla Harris* \\ Prendre le vol vers les Hautes-terres Arathies [F Refuge Pointe]
-[A Hardcore][O]Supprimer *Agate enchantée* de vos sacs. Vous n'en aurez plus besoin. [CI4529,0-]
 [A Hunter,Rogue,Druid][A Hardcore][OC][G 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT684 On recherche : Marez Capuche]
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock][A Hardcore][OC][L 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT684 On recherche : Marez Capuche]
 [A Hardcore][OC][L 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT685 ON RECHERCHE : Otto et Lépervier]
 [A Hardcore][OC][L 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Rendre [QT694 Les défenses de Trelane]
 [A Hardcore][OC][L 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Accepter [QA695 Enchantement d'Apprenti]
 [A Hardcore][OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Rendre [QT695 Enchantement d'Apprenti]
+[A Hardcore][O]KEEP the *Enchanted Agate* if you plan to continue *Attack on the Tower* (696). Delete the *Enchanted Agate* from your bags ONLY if you are deliberately declining *Attack on the Tower* (696), or tick this step off to keep it. [CI4529,0-]
 [A Paladin,Warlock][A Hardcore][L 45.6,46 Arathi Highlands][TAR2835-]Parler à *Cedrik Prose* \\ Prendre le vol vers [F Ironforge] \\ Si vous êtes déjà à Forgefer, cocher ce vol.
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock][A Hardcore][OC]Abandonner On recherche : Marez Capuche
 [A Hunter,Rogue,Druid][A Hardcore][OC]Abandonner On recherche : Marez Capuche \\ (si Guidelime réaffiche la ligne précédente qui accepte *On recherche : Marez Capuche* après que vous l'ayez abandonnée : cocher cette ligne)

@@ -27,7 +27,12 @@ Guidelime.registerGuide([==[
 [L 51.01,29.34 Tanaris][TAR7823-]Talk to *Bera Stonehammer* \\ Fly to [F Theramore]
 [A IT9234][O][G 46.02,57.1 Dustwallow Marsh]Talk to *Tabetha* \\ Turn in [QT2846 Tiara of the Deep] \\ To skip this hand-in and advance the arrow, tick this step off.
 [OC][G 71.4,56.1 Dustwallow Marsh]Take the boat to Menethil Harbor \\ (Skip if you are already in The Hinterlands)
-[OC][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to Hinterlands [F]Aerie Peak[TAR1571-]
+[L 9.49,59.69 Wetlands][TAR1571-]Talk to *Shellei Brondir* \\ Fly to [F Southshore]
+[OC][G 21.19,81.87,20 Alterac Mountains]Go via this waypoint
+[OC][G 19.45,72.87,25 Alterac Mountains]Travel to Dalaran
+[O][G 15.29,73.94 Alterac Mountains]Talk to *Archmage Lan'dalock* \\ Turn in [QT96770 The Witch Doctor's Head] \\ If this quest is unfinished or you skip this turn-in, tick off this step.
+[G 18.51,65.66 Alterac Mountains]Talk to *Arille Azuregaze* \\ Accept [QA96609 A Taste of Home]
+[L 49.34,52.27 Hillsbrad Foothills][TAR2432-]Talk to *Darla Harris* \\ Fly to Hinterlands [F Aerie Peak]
 [G 9.75,44.47 The Hinterlands]Talk to *Gryphon Master Talonaxe* \\ Accept [QA2988 Witherbark Cages]
 [O]Loot the *Wildkin Feathers* on the ground \\ These are scattered on the ground throughout all of The Hinterlands \\ [QC3661,1 Favored of Elune?]
 [G 26.94,48.59 The Hinterlands]Talk to *Rhapsody Shindigger* \\ Turn in [QT1452 Rhapsody's Kalimdor Kocktail] \\ Give Rhapsody about 35 seconds to finish his story. \\ Accept [QA1469 Rhapsody's Tale]

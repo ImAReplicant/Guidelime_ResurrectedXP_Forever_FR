@@ -40,14 +40,14 @@ Guidelime.registerGuide([==[
 [G 63.07,59.48 Winterspring]Talk to *Ranshalla* \\ Turn in [QT979 Find Ranshalla] \\ Accept [QA4901 Guardians of the Altar] \\ Guardians of the Altar will begin an escort quest. If you're in a party ensure everyone has turned in Find Ranshalla first. \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
 [G 64.8,63.78 Winterspring]Escort *Ranshalla* through Owl Wing Thicket \\ Click the *Fire of Elune* torches inside the caves when *Ranshalla* begins channelling her spell on them, and then the *Altar of Elune* at the end \\ [QC4901,1 Guardians of the Altar]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 59.06,68.33 Winterspring]Loot the *Frostmaul Shards* on the ground scattered around Frostwhisper Gorge \\ This quest can be difficult. Look for a party if required or skip this step \\ [QC969,1 Luck Be With You]
-[A Hunter][G 59.06,68.33 Winterspring]Loot the *Frostmaul Shards* on the ground scattered around Frostwhisper Gorge \\ This quest can be difficult. Look for a party if required or skip this step \\ [QC969,1 Luck Be With You] \\ (Only if you are on Luck Be With You: otherwise tick it off)
+[A Hunter][O][L 59.06,68.33 Winterspring]Loot the *Frostmaul Shards* on the ground scattered around Frostwhisper Gorge \\ This quest can be difficult. Look for a party if required or skip/tick this step \\ [QC969,1 Luck Be With You] \\ (Only if you are on Luck Be With You and attempting it: otherwise skip or tick it off)
 [A Warrior,Rogue]Hearth to [H Everlook] \\ Buy food if needed
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Hearth to [H Everlook] \\ Buy food/water if needed
 [G 60.88,37.62 Winterspring]Talk to *Umi Rumplesnicker* \\ Turn in [QT977 Are We There, Yeti?] \\ Accept [QA5163 Are We There, Yeti?]
 [G 61.54,38.61 Winterspring]Use *Umi's Mechanical Yeti* on *Legacki* \\ [QC5163,1 Are We There, Yeti?][UI12928-]
 [OC][L 61.63,38.61 Winterspring]Talk to *Felnok Steelspring* \\ Turn in [QT4809 Chillwind Horns]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 61.92,38.3 Winterspring]Talk to *Witch Doctor Mau'ari* \\ Turn in [QT969 Luck Be With You]
-[A Hunter][OC][G 61.92,38.3 Winterspring]Talk to *Witch Doctor Mau'ari* \\ Turn in [QT969 Luck Be With You]
+[A Hunter][OC][L 61.92,38.3 Winterspring]Talk to *Witch Doctor Mau'ari* \\ Turn in [QT969 Luck Be With You]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Abandon Luck Be With You if you did not complete it
 [A Hunter][OC]Abandon Luck Be With You if you did not complete it \\ (If Guidelime brings back the earlier line that accepts *Luck Be With You* once you abandon it: tick that line off)
 [OC][G 61.45,36.97 Winterspring]Go to the marked location
@@ -64,6 +64,7 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 40.84,66.78 Felwood]Go to the marked location
 [A Softcore][OC][L 40.84,66.78 Felwood]Continue south to the slime pond. Ensure you are at the arrow location \\ Die and respawn at the Spirit Healer[TAR6491-]
 [OC][L 51.21,82.1 Felwood]Talk to *Greta Mosshoof* \\ Turn in [QT5242 A Final Blow]
+[O][L 51.21,82.1 Felwood]At level 55 or higher, talk to *Greta Mosshoof* \\ Accept [QA91952 The Source of the Corruption]
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 51.35,82.01 Felwood]Talk to *Jessir Moonbow* \\ Turn in [QT5385 The Remains of Trey Lightforge]
 [G 51.14,81.75 Felwood]Talk to *Kelek Skykeeper* \\ Turn in [QT5128 Words of the High Chief]
 [A Softcore][OC][L 51.35,81.51 Felwood]Talk to *Eridan Bluewind* \\ Turn in [QT4084 Silver Heart] \\ Accept [QA4005 Aquementas]
@@ -147,9 +148,9 @@ Guidelime.registerGuide([==[
 [G 41.4,80.8 Silithus][G 39,56.2 Silithus]Kill *Stonelash Flayers* and *Stonelash Pincers*. Loot them for their *Stingers* \\ Kill *Rock Stalkers*. Loot them for their *Fangs* \\ [QC8278,1 Noggle's Last Hope] \\ [QC8278,2 Noggle's Last Hope] \\ [QC8278,3 Noggle's Last Hope]
 [OC]Travel to Cenarion Hold
 [G 51.15,38.29 Silithus]Talk to *Windcaller Proudhorn* \\ Turn in [QT8281 Stepping Up Security]
-[A IT20452>9][A Cooking285][O][G 51.89,39.16 Silithus]Talk to *Calandrath* \\ Turn in [QT8317 Kitchen Assistance]
-[A Cooking285][OC][L 49.88,36.33 Silithus]Talk to *Mishta* \\ Buy 10 *Soothing Spices* from her \\ Collect [CI3713,10][TAR15179-]
-[A Cooking285][OC][L 50.87,38.41 Silithus]Using your *Cooking* profession, cook up 10 *Smoked Desert Dumplings* at the Cooking Brazier in Cenarion Hold \\ Collect [CI20452,10]
+[A IT20452<10][A Cooking285][OC][L 49.88,36.33 Silithus]Talk to *Mishta* \\ Buy 10 *Soothing Spices* from her \\ Collect [CI3713,10][TAR15179-]
+[A IT20452<10][A Cooking285][OC][L 50.87,38.41 Silithus]Using your *Cooking* profession, cook up 10 *Smoked Desert Dumplings* at the Cooking Brazier in Cenarion Hold \\ Collect [CI20452,10]
+[A IT20452>9][A Cooking285][O][L 51.89,39.16 Silithus]Talk to *Calandrath* \\ Turn in [QT8317 Kitchen Assistance]
 [G 51.7,38.5 Silithus][G 51.61,38.52 Silithus]Talk to *Beetix Ficklespragg* and *Noggle Ficklespragg* upstairs \\ Turn in [QT8278 Noggle's Last Hope] \\ Accept [QA8282 Noggle's Lost Satchel]
 [G 49.2,34.18 Silithus]Talk to *Commander Mar'alith* \\ Turn in [QT8304 Dearest Natalia]
 [O]Kill any of the *Twilight's Hammer*. Loot them for their *Encrypted Twilight Texts* \\ Collect [CI20404,20]
@@ -163,12 +164,12 @@ Guidelime.registerGuide([==[
 [G 48.57,37.78 Silithus]Talk to *Bor Wildmane* \\ Turn in [QT8318 Secret Communication]
 [G 49.2,34.18 Silithus]Talk to *Commander Mar'alith* \\ Turn in [QT8287 A Terrible Purpose]
 [G 51.61,38.52 Silithus]Talk to *Noggle Ficklespragg* upstairs \\ Turn in [QT8282 Noggle's Lost Satchel]
-[A Hardcore][OC][L 50.58,34.45 Silithus]Talk to *Cloud Skydancer* \\ Fly to Un'Goro Crater [F]Marshal's Refuge \\ (Only if It's Dangerous to Go Alone is complete)[TAR15177-]
-[A Hardcore][OC][L 44.66,8.1 Un'Goro Crater]Talk to *Linken* \\ Turn in [QT3962 It's Dangerous to Go Alone]
-[A Softcore][OC][L 50.58,34.45 Silithus]Talk to *Cloud Skydancer* \\ Fly to Un'Goro Crater [F]Marshal's Refuge \\ (Only if It's Dangerous to Go Alone is complete)[TAR15177-]
-[A Softcore][OC][L 44.66,8.1 Un'Goro Crater]Talk to *Linken* \\ Turn in [QT3962 It's Dangerous to Go Alone]
-[OC]Abandon It's Dangerous to Go Alone
-[OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus]Talk to *Cloud Skydancer* or *Gryfe* \\ Fly to [F]Tanaris \\ If you are already in Tanaris, tick this travel reminder.[TAR15177-][TAR10583-]
+[A Hardcore][A IT11179][OC][L 50.58,34.45 Silithus]If *It's Dangerous to Go Alone* is complete, talk to *Cloud Skydancer* \\ Fly to Un'Goro Crater [F Marshal's Refuge][TAR15177-]
+[A Hardcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Talk to *Linken* \\ Turn in [QT3962 It's Dangerous to Go Alone]
+[A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]If *It's Dangerous to Go Alone* is complete, talk to *Cloud Skydancer* \\ Fly to Un'Goro Crater [F Marshal's Refuge][TAR15177-]
+[A Softcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Talk to *Linken* \\ Turn in [QT3962 It's Dangerous to Go Alone]
+[OC]Abandon *It's Dangerous to Go Alone* ONLY if it is still incomplete and you are skipping it — if it is complete, keep it for the optional *Linken* turn-in
+[A IT11179<1][O][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Talk to *Cloud Skydancer* or *Gryfe* \\ Fly to [F Tanaris][TAR15177-][TAR10583-]
 [O][L 50.89,26.96 Tanaris]Talk to *Alchemist Pestlezugg* if *Pawn Captures Queen* is ready or if you still need its follow-up \\ Turn in [QT4507 Pawn Captures Queen] \\ Accept [QA4508 Calm Before the Storm]
 [OC]Abandon *Pawn Captures Queen* only if it is incomplete and you are skipping it.
 [G 51.57,26.76 Tanaris]Talk to *Tran'rek* \\ Turn in [QT4504 Super Sticky]

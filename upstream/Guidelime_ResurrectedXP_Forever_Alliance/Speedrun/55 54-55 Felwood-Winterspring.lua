@@ -36,14 +36,16 @@ Kill *Jaedenar Enforcers*, *Jaedenar Darkweavers*, *Jaedenar Warlocks* and *Jaed
 [A Softcore][O][L 31.27,45.16 Winterspring]Talk to *Donova Snowden* \\ Accept [QA3912 Meet at the Grave]
 [A Hardcore][OC][L 31.27,45.16 Winterspring]Talk to *Donova Snowden* \\ Blizzard has adjusted the quest chain for *The Videre Elixir* so it will no longer kill you on Official Hardcore Servers \\ Accept [QA3912 Meet at the Grave]
 [G 31.27,45.16 Winterspring]Talk to *Donova Snowden* \\ Turn in [QT980 The New Springs]
+[O][L 31.27,45.16 Winterspring]Talk to *Donova Snowden* \\ Accept [QA4842 Strange Sources]
 [G 31.27,45.16 Winterspring]Talk to *Donova Snowden* \\ Accept [QA5082 Threat of the Winterfall]
 [O][G 41.6,42.8 Winterspring][L 32.4,37.6 Winterspring]Kill *Winterfall Pathfinders*, *Winterfall Den Watchers* and *Winterfall Totemics* \\ [QC5082,1 Threat of the Winterfall] \\ [QC5082,2 Threat of the Winterfall] \\ [QC5082,3 Threat of the Winterfall]
 Kill *Winterfall Furbolgs*. Loot them for a *Empty Firewater Flask* \\ Use the *Empty Firewater Flask* to start the quest \\ Accept [QA5083 Winterfall Firewater][UI12771-]
 [G 41.6,42.8 Winterspring][L 32.4,37.6 Winterspring]Finish this before you go on \\ Kill *Winterfall Pathfinders*, *Winterfall Den Watchers* and *Winterfall Totemics* \\ [QC5082,1 Threat of the Winterfall] \\ [QC5082,2 Threat of the Winterfall] \\ [QC5082,3 Threat of the Winterfall]
 [G 31.27,45.16 Winterspring]Talk to *Donova Snowden* \\ Turn in [QT5082 Threat of the Winterfall] \\ Turn in [QT5083 Winterfall Firewater] \\ Accept [QA5084 Falling to Corruption]
-[OC]Run back to Felwood
+[OC][G 68.44,5.89,20 Felwood]Run back to Felwood
 [G 60.2,5.84 Felwood]Click the *Deadwood Cauldron* in the northern *Furbolg* camp \\ If you create an escape path, you can simply click the *Deadwood Cauldron* and then run away. You don't need to kill all surrounding *Furbolgs* \\ Turn in [QT5084 Falling to Corruption] \\ Accept [QA5085 Mystery Goo]
-[OC][G 65.48,3.47,20 Felwood]Run back through Timbermaw Hold to *Donova* in Winterspring
+[OC][G 65.28,7.51,20 Felwood]Go via this waypoint
+[OC][G 27.76,34.59 Winterspring]Return to Winterspring via Timbermaw Hold
 [G 31.27,45.16 Winterspring]Talk to *Donova Snowden* \\ Turn in [QT5085 Mystery Goo] \\ Accept [QA5086 Toxic Horrors]
 [G 60.6,33.7 Winterspring]Loot *Moontouched Feathers* on the ground \\ [QC978,1 Moontouched Wildkin]
 [A Hunter][A Softcore][OC]Die and respawn at the Spirit Healer in Everlook[TAR6491-]
@@ -52,7 +54,7 @@ Kill *Winterfall Furbolgs*. Loot them for a *Empty Firewater Flask* \\ Use the *
 [A Hunter][OC][L 55.5,92.05 Teldrassil]Talk to *Erelas Ambersky* \\ Turn in [QT978 Moontouched Wildkin] \\ Accept [QA979 Find Ranshalla]
 [A Warrior,Rogue]Hearth to [H Ratchet] \\ Buy food if needed
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Hearth to [H Ratchet] \\ Buy food/water if needed
-[A Softcore][O][L 63.08,37.16 The Barrens][TAR16227-]Talk to *Bragok* \\ Fly to [F Tanaris] \\ Only fly to Tanaris if *Meet at the Grave* is in your log. Otherwise take the later Azshara flight from Ratchet.
+[A Softcore][O][L 63.08,37.16 The Barrens][TAR16227-]Talk to *Bragok* \\ Fly to [F]Tanaris \\ Only fly to Tanaris if *Meet at the Grave* is in your log. Otherwise take the later Azshara flight from Ratchet.
 [A Hardcore][OC][L 63.08,37.16 The Barrens]Talk to *Bragok* \\ Fly to [F]Tanaris \\ (If you took Meet at the Grave)[TAR16227-]
 [A Softcore][OC][L 53.99,28.63 Tanaris]With *Meet at the Grave* in your log, use the *Videre Elixir* at the Tanaris graveyard
 [A Hardcore][OC][L 53.99,28.63 Tanaris]Use the *Videre Elixir* at the Tanaris graveyard \\ Blizzard has adjusted this quest so consuming this will NOT kill your character on Official Hardcore Servers. It will lower your health to 3% however. Ensure you bandage or eat food before leaving the graveyard \\ (If you took Meet at the Grave)[UI11243-]
@@ -63,7 +65,7 @@ Kill *Winterfall Furbolgs*. Loot them for a *Empty Firewater Flask* \\ Use the *
 [A Hardcore][OC][L 51.01,29.34 Tanaris]Talk to *Bera Stonehammer* \\ Fly to Un'Goro Marshal's Refuge \\ (Only if you turned in Meet at the Grave)[TAR7823-]
 [A Hardcore][OC][L 44.66,8.1 Un'Goro Crater]Talk to *Linken* \\ Turn in [QT3914 Linken's Sword] \\ Accept [QA3941 A Gnome's Assistance] \\ (Only if you turned in Meet at the Grave)
 [A Hardcore][OC][L 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Turn in [QT3941 A Gnome's Assistance] \\ Accept [QA3942 Linken's Memory] \\ (Only if you turned in Meet at the Grave)
-[A Softcore][OC][L 51.01,29.34 Tanaris]Talk to *Bera Stonehammer* \\ Fly to Un'Goro [F]Marshal's Refuge[TAR7823-] \\ Only take this flight if you are in Tanaris after the graveyard visit.
+[A Softcore][A IT11162][OC][L 51.01,29.34 Tanaris]Talk to *Bera Stonehammer* \\ Fly to Un'Goro [F]Marshal's Refuge[TAR7823-]
 [A Softcore][O][L 44.66,8.1 Un'Goro Crater]If you continued the optional Linken chain, talk to *Linken* \\ Turn in [QT3914 Linken's Sword] \\ Accept [QA3941 A Gnome's Assistance]
 [A Softcore][O][L 41.92,2.7 Un'Goro Crater]If you continued the optional Linken chain, talk to *J.D. Collie* \\ Turn in [QT3941 A Gnome's Assistance] \\ Accept [QA3942 Linken's Memory]
 [OC][L 45.23,5.83 Un'Goro Crater]Talk to *Gryfe* \\ Fly to Azshara \\ (Only if you are in Un'Goro Crater)[TAR10583-]
@@ -98,5 +100,5 @@ Throw away the *Flute of the Ancients* [CI11445,0-]
 [O][OR][L 51.97,30.39 Winterspring]Talk to *Wynd Nightchaser* to turn in [QT5250 Starfall] or [QT5249 To Winterspring!]. If you leave without turning it in, tick this step.
 [G 51.97,30.39 Winterspring]Talk to *Wynd Nightchaser* to accept [QA5244 The Ruins of Kel'Theril].
 [G 52.14,30.43 Winterspring]Talk to *Jaron Stoneshaper*. \\ Turn in [QT5244 The Ruins of Kel'Theril]. \\ Accept [QA5245 Troubled Spirits of Kel'Theril] and [QA4861 Enraged Wildkin].
-[G 50.88,41.71 Winterspring][G 52.42,41.5 Winterspring][G 53.3,43.43 Winterspring][G 55.13,42.98 Winterspring]Click the *Highborne Relic Fragments* on the ground \\ [QC5245,2 Troubled Spirits of Kel'Theril] \\ [QC5245,4 Troubled Spirits of Kel'Theril] \\ [QC5245,3 Troubled Spirits of Kel'Theril] \\ [QC5245,1 Troubled Spirits of Kel'Theril]
+[G 50.88,41.71 Winterspring][G 52.42,41.5 Winterspring][G 53.3,43.43 Winterspring][G 55.13,42.98 Winterspring]Bring *Jaron's Pick* and click the *Highborne Relic Fragments* at the four marked relic sites to retrieve them \\ [QC5245,2 Troubled Spirits of Kel'Theril] \\ [QC5245,4 Troubled Spirits of Kel'Theril] \\ [QC5245,3 Troubled Spirits of Kel'Theril] \\ [QC5245,1 Troubled Spirits of Kel'Theril]
 ]==], "RestedXP Forever Speedrun (A)")

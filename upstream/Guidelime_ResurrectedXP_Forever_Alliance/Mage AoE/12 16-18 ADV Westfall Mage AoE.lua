@@ -31,7 +31,7 @@ Guidelime.registerGuide([==[
 [A Gnome][OC][G 53.54,31.72,60 Westfall]AoE *Harvest Watchers* and *Harvest Golems*. Loot them for their *Flasks of Oil* and *Hops* \\ Remember to *Flamestrike*/*Arcane Explosion* AoE now \\ [QC9,1 The Killing Fields] \\ Collect [CI814,5] \\ Collect [CI1274,5]
 [A Gnome][OC]AoE *Young Goretusks*. Loot them for their *Goretusk Livers* and *Goretusk Snouts* \\ AoE *Young Fleshrippers*. Loot them for their *Stringy Vulture Meat* \\ Collect [CI723,8] \\ Collect [CI731,3] \\ Collect [CI729,3]
 [A Human][G 56.33,47.52 Westfall][G 57,47.17 Westfall]Talk to *Gryan* and then *Lewis* inside \\ Accept [QA65 The Defias Brotherhood] \\ Turn in [QT6285 Return to Lewis]
-[A NightElf,Dwarf,Skyborne][G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* to accept [QA65 The Defias Brotherhood]
+[A NightElf,Dwarf,Skyborne][G 56.33,47.52 Westfall][G 56.42,47.62 Westfall]Talk to *Gryan Stoutmantle* and *Captain Danuvin* \\ Accept [QA65 The Defias Brotherhood] \\ Accept [QA102 Patrolling Westfall]
 [A Gnome][G 56.33,47.52 Westfall][G 56.42,47.62 Westfall]Talk to *Gryan* and *Danuvin* \\ Turn in [QT109 Report to Gryan Stoutmantle] \\ Accept [QA65 The Defias Brotherhood] \\ Accept [QA12 The People's Militia] \\ Accept [QA102 Patrolling Westfall]
 [G 53.98,52.99 Westfall]Talk to *Galiaan* \\ Accept [QA153 Red Leather Bandanas]
 [OC][L 52.86,53.72 Westfall]Talk to *Heather* \\ Buy up to 45 *Melon Juice* at 1s each, as your budget allows. \\ Collect [CI1205,45][TAR8931-]

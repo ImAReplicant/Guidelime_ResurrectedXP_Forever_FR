@@ -2,12 +2,12 @@ Guidelime.registerGuide([==[
 [N 59-60 Berceau-de-l'Hiver/Silithus partie 2][GL OFF]
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
-[A Hardcore][OC][L 50.58,34.45 Silithus]Parler à *Nébul Danseciel* \\ Prendre le vol vers le cratère d'Un'Goro [F]Refuge de Marshal \\ (uniquement si C'est dangereux d'y aller seul est terminée)[TAR15177-]
-[A Hardcore][OC][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
-[A Softcore][OC][L 50.58,34.45 Silithus]Parler à *Nébul Danseciel* \\ Prendre le vol vers le cratère d'Un'Goro [F]Refuge de Marshal \\ (uniquement si C'est dangereux d'y aller seul est terminée)[TAR15177-]
-[A Softcore][OC][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
-[OC]Abandonner C'est dangereux d'y aller seul
-[OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus]Parler à *Nébul Danseciel* ou *Gryfe* \\ Prendre le vol vers [F]Tanaris \\ Si vous êtes déjà à Tanaris, cocher ce rappel de trajet.[TAR15177-][TAR10583-]
+[A Hardcore][A IT11179][OC][L 50.58,34.45 Silithus]If *It's Dangerous to Go Alone* is complete, talk to *Cloud Skydancer* \\ Prendre le vol vers le cratère d'Un'Goro [F Marshal's Refuge][TAR15177-]
+[A Hardcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
+[A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]If *It's Dangerous to Go Alone* is complete, talk to *Cloud Skydancer* \\ Prendre le vol vers le cratère d'Un'Goro [F Marshal's Refuge][TAR15177-]
+[A Softcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
+[OC]Abandonner *C'est dangereux d'y aller seul* ONLY if it is still incomplete and you are skipping it — if it is complete, keep it for the optional *Linken* turn-in
+[A IT11179<1][OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Nébul Danseciel* ou *Gryfe* \\ Prendre le vol vers [F Tanaris][TAR15177-][TAR10583-]
 [O][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* si *Le pion prend la reine* est prête ou s'il vous manque sa suite \\ Rendre [QT4507 Le pion prend la reine] \\ Accepter [QA4508 Le calme avant la tempête]
 [OC]Abandonner *Le pion prend la reine* uniquement si elle est incomplète et que vous l'ignorez.
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Rendre [QT4504 Ultra collant]
@@ -21,9 +21,9 @@ Guidelime.registerGuide([==[
 [G 63.07,59.48 Winterspring]Parler à *Ranshalla* \\ Rendre [QT979 Trouver Ranshalla] \\ Accepter [QA4901 Les gardiens de l'autel] \\ Les gardiens de l'autel lancent une quête d'escorte. Si vous êtes en groupe, s'assurer que tout le monde a rendu Trouver Ranshalla d'abord. \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 63.07,59.48 Winterspring]Parler à *Ranshalla* \\ Accepter [QA4901 Les gardiens de l'autel] \\ Les gardiens de l'autel lancent une quête d'escorte. Si vous êtes en groupe, s'assurer que tout le monde a rendu Trouver Ranshalla d'abord. \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 64.8,63.78 Winterspring]Escorter *Ranshalla* à travers le bosquet d'Owl Wing \\ Cliquer sur les *Feu d'Elune* torches dans les grottes quand *Ranshalla* commence à canaliser son sort dessus, puis sur *Autel d'Elune* à la fin \\ [QC4901,1 Les gardiens de l'autel]
-[OC][L 61.63,38.61 Winterspring]Parler à *Felnok Ressordacier* \\ Rendre [QT4809 Cornes de Noroît]
-[OC][G 60.2,24.6 Winterspring][G 61.63,38.61 Winterspring]Tuer *Petites Noroîts*, *Chimères Noroîts* et *Ravageurs Noroîts*. Les fouiller pour leurs *Cornes intactes de Noroît* \\ [QC4809,1 Cornes de Noroît] \\ Rendre [QT4809 Cornes de Noroît] \\ Parler à *Felnok Ressordacier*
-[OC]Passer la quête *Chimaera* et rendre vos quêtes si vous êtes prêt à passer 60 \\ (cocher une fois que votre expérience plus les quêtes encore à rendre suffisent pour le niveau 60)
+[O][L 61.63,38.61 Winterspring]Parler à *Felnok Ressordacier* \\ Rendre [QT4809 Cornes de Noroît]
+[O][G 60.2,24.6 Winterspring][G 61.63,38.61 Winterspring]Tuer *Petites Noroîts*, *Chimères Noroîts* et *Ravageurs Noroîts*. Les fouiller pour leurs *Cornes intactes de Noroît* \\ [QC4809,1 Cornes de Noroît] \\ Rendre [QT4809 Cornes de Noroît] \\ Parler à *Felnok Ressordacier*
+[O]Skip the *Chimaera* quest and turn in the quests you have if you're ready to ding 60 (tick off the optional *Chillwind Horns* rows above to skip them) \\ (cocher une fois que votre expérience plus les quêtes encore à rendre suffisent pour le niveau 60)
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 62.33,36.61 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers Reflet-de-Lune[TAR11138-]
 [O][L 44.88,35.6 Moonglade]Parler à *Umber* \\ *Umber* patrouille peut-être à Havrenuit \\ Rendre [QT6844 Umber, Archiviste] \\ Accepter [QA6845 Les secrets du passé]

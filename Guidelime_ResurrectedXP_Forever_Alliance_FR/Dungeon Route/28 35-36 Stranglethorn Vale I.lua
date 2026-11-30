@@ -81,7 +81,8 @@ Guidelime.registerGuide([==[
 [A Shaman,Warlock][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
 [A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Rapport de Farren* \\ *Lettre astucieusement codée* \\ *Granit d'Alterac*[TAR2456-]
 [OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Déposer tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés[TAR2456-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter *Breuvage de respiration aquatique* à l'hôtel des ventes \\ Récupérer [CI5996,1][TAR15659-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Mage][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Buy a *Draught of Water Breathing* from the Auction House for *Pearl Diving* (skip/tick this step if skipping *Pearl Diving*, if none are on the AH, or if grouping with a Shaman/Warlock) \\ Récupérer [CI5996,1][TAR15659-]
+[A Druid][OC][L 61.16,70.68 Stormwind City]Aquatic Form covers *Pearl Diving*, so a *Draught of Water Breathing* from *Auctioneer Jaxon* is optional
 [A Shaman][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter des *Ecailles de poisson brillantes* à l'hôtel des ventes. Prendre une pile de 20 s'ils sont bon marché \\ Récupérer [CI17057,10][TAR15659-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 48.71,87.62 Stormwind City]Parler à *Grand sorcier Andromath* dans la tour des mages \\ Rendre [QT92489 Puissance accablante]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 31.24,62.82 Stormwind City]Parler à *Shylamiir* \\ Rendre [QT92456 Un échantillon vert]
@@ -98,7 +99,8 @@ Guidelime.registerGuide([==[
 [A Hunter][G 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier[TAR2879-]
 [OC][L 62.63,34.11 Stormwind City]Parler à *Shoni la Silencieuse* \\ Rendre [QT2928 Excavateurs gyrodrilmatiques]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer \\ Monter votre *Secourisme* si besoin en attendant le tram
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Go to the Deeprun Tram entrance in Stormwind
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer \\ Monter votre *Secourisme* si besoin en attendant le tram
 [A Mage][OC]Se téléporter à Forgefer
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Rendre [QT514 Le maître des lettres]
 [A Warlock][G 74.18,9.37 Ironforge]Parler à *Krom Rudebras* \\ Rendre [QT1758 Tome de la Cabale]
@@ -121,7 +123,7 @@ Guidelime.registerGuide([==[
 [G 27,77.12 Stranglethorn Vale][G 26.94,77.21 Stranglethorn Vale]Parler à *Kebok* et *Krazek* à l'étage, au dernier niveau \\ Rendre [QT213 Une ponction musclée] \\ Accepter [QA189 Oreilles de Bloodscalp] \\ Rendre [QT201 L'enquête au camp] \\ Rendre [QT210 La cuisine de Krazeck]
 [A IT4278>3][G 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* \\ Accepter [QA627 Un service pour Krazek] \\ Rendre [QT627 Un service pour Krazek] \\ Accepter [QA622 La cocotte du caporal Kaleb]
 [O][G 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* \\ Accepter [QA622 La cocotte du caporal Kaleb]
-[G 27.23,76.87 Stranglethorn Vale]Parler à *Baron Revilgaz* \\ Rendre [QT1182 Mécénat gobelin] \\ Rendre [QT578 La Pierre des marées] \\ Accepter [QA601 Les élémentaires d'eau]
+[G 27.23,76.87 Stranglethorn Vale]Parler à *Baron Revilgaz* \\ Rendre [QT1182 Mécénat gobelin] \\ Accepter [QA1183 Mécénat gobelin] \\ Rendre [QT578 La Pierre des marées] \\ Accepter [QA601 Les élémentaires d'eau]
 [A IT213127][G 28.27,76.36 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Notes mystiques partielles* pour lancer la quête \\ Accepter [QA95384 Notes mystiques partielles] \\ Rendre [QT95384 Notes mystiques partielles][UI213127-]
 [G 28.29,77.59 Stranglethorn Vale]Parler à *Drizzlik* \\ Rendre [QT575 L'offre et la demande] \\ Accepter [QA577 Un peu d'assemblage est nécessaire]
 [G 28.14,78.11 Stranglethorn Vale]Parler à *Glyx Bonbouilleur* \\ [V]Acheter *Potions de soins supérieures* chez lui s'il en a[TAR2848-]

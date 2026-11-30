@@ -21,9 +21,9 @@ Guidelime.registerGuide([==[
 [G 25.08,75.71 Dun Morogh]Talk to *Grelin Whitebeard* \\ Make sure you have 3 inventory slots for these turnins/accepts \\ Turn in [QT182 The Troll Cave] (choose reward 4) \\ Accept [QA218 The Stolen Journal]
 [OC][L 29.67,79.68 Dun Morogh]Enter the Cave. Run through the path you cleared (without fighting if possible) toward the Frozen Lake inside
 [G 30.48,80.16 Dun Morogh]Kill the *Frostmane Troll Whelp* in front of you \\ Kill *Grik'nir the Cold*. Loot him for *Grelin Whitebeard's Journal* \\ Be careful as he casts *Frost Shock* (Range Instant: Deals 10 Frost damage and slows movespeed by 50% for 8 seconds) \\ [QC218,1 The Stolen Journal]
-[G 25.08,75.71 Dun Morogh][L 24.98,75.96 Dun Morogh]Talk to *Grelin Whitebeard* and *Nori Pridedrift* \\ Turn in [QT218 The Stolen Journal] \\ Accept [QA282 Senir's Observations] \\ Accept [QA3364 Scalding Mornbrew Delivery]
+[G 25.08,75.71 Dun Morogh][L 24.98,75.96 Dun Morogh]Talk to *Grelin Whitebeard* and *Nori Pridedrift* \\ Turn in [QT218 The Stolen Journal] \\ Accept [QA282 Senir's Observations] \\ Accept [QA3364 Scalding Mornbrew Delivery] \\ Note: *Scalding Mornbrew Delivery* has a 5-minute timer—deliver it straight to *Durnan Furcutter* in Anvilmar before optional vendoring
 [OC][L 28.63,68.43 Dun Morogh]Enter Anvilmar
-[OC][L 28.66,67.74 Dun Morogh]Talk to *Rybrad Coldbank* \\ [V]Vendor Trash[TAR945-]
+[OC][L 28.66,67.74 Dun Morogh]Talk to *Rybrad Coldbank* \\ [V]Vendor Trash (only after turning in *Scalding Mornbrew Delivery* or if you have plenty of time left on the 5-minute timer)[TAR945-]
 [G 28.77,66.37 Dun Morogh][G 28.71,66.37 Dun Morogh]Talk to *Durnan Furcutter* and *Marryk Nurribit* \\ Turn in [QT3364 Scalding Mornbrew Delivery] \\ Accept [QA3365 Bring Back the Mug] \\ Turn in [QT3114 Glyphic Memorandum] \\ Train your class spells (Arcane Intellect, Frostbolt)
 [O][G 27.86,76.48,50 Dun Morogh]Kill ALL *Rockjaw Troggs* you see and *Burly Rockjaw Troggs* \\ [QC170,1 A New Threat] \\ [QC170,2 A New Threat]
 [OC][L 29.71,71.25 Dun Morogh]Talk to *Balir Frosthammer* \\ Turn in [QT170 A New Threat] (choose reward 3)
@@ -160,7 +160,8 @@ Guidelime.registerGuide([==[
 [G 23.23,73.67 Loch Modan]Talk to *Rugelfuss* \\ Accept [QA267 The Trogg Threat]
 [G 32.93,49.51,40 Loch Modan][G 34.49,47.44,40 Loch Modan][G 37.05,46.11,40 Loch Modan][G 37.39,45.17,40 Loch Modan][G 37.12,42.79 Loch Modan]Talk to *Kadrell* \\ *Kadrell* patrols along the main Thelsamar road \\ Turn in [QT414 Stout to Kadrell] \\ Accept [QA416 Rat Catching] \\ Accept [QA1339 Mountaineer Stormpike's Task]
 [G 37.18,47.13,10 Loch Modan][G 37.02,47.8 Loch Modan]Talk to *Brock* \\ He can be inside or outside the building \\ Accept [QA6387 Honor Students]
-[G 33.94,50.96 Loch Modan]Talk to *Thorgrum* \\ Get the Thelsamar flight path \\ Turn in [QT6387 Honor Students] \\ Accept [QA6391 Ride to Ironforge]
+[G 33.94,50.96 Loch Modan]Talk to *Thorgrum* \\ Get the [P Thelsamar] flight path \\ If you already know this flight path, tick this step off.[TAR1572-]
+[G 33.94,50.96 Loch Modan]Talk to *Thorgrum* \\ Turn in [QT6387 Honor Students] \\ Accept [QA6391 Ride to Ironforge]
 [G 55.5,47.74,100 Ironforge][L 33.94,50.96 Loch Modan]Talk to *Thorgrum* \\ Fly to [F]Ironforge[TAR1572-]
 [OC][G 55.81,38.35,30 Ironforge][G 51.83,29.77,15 Ironforge][G 49.67,28.23,12 Ironforge]Follow the lime waypoints in order
 [OC][G 51.54,26.3,10 Ironforge]Go inside the building \\ Travel toward *Golnir*

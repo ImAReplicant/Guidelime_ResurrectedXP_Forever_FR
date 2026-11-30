@@ -4,7 +4,8 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 35-36 Vallée de Strangleronce I]
 [OC][G 7.27,62.53,25 Wetlands]Se rendre au quai du port de Menethil
-[OC][G 5.08,63.41 Wetlands]Prendre le bateau vers Theramore \\ Monter votre *Secourisme* en attendant \\ (ignorer si vous êtes déjà à Tanaris) \\ (ignorer si vous êtes déjà aux Mille Pointes) \\ (ignorer si vous êtes déjà aux Tarides)
+[OC][G 5.08,63.41 Wetlands]Go to the Menethil Harbor dock \\ (ignorer si vous êtes déjà à Tanaris) \\ (ignorer si vous êtes déjà aux Mille Pointes) \\ (ignorer si vous êtes déjà aux Tarides)
+[OC][L 5.08,63.41 Wetlands]Prendre le bateau vers Theramore \\ Monter votre *Secourisme* en attendant \\ (ignorer si vous êtes déjà à Tanaris) \\ (ignorer si vous êtes déjà aux Mille Pointes) \\ (ignorer si vous êtes déjà aux Tarides)
 [G 67.48,51.3 Dustwallow Marsh]Parler à *Baldruc* \\ Prendre le [P Theramore] Point de vol[TAR4321-]
 [A Hunter][G 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Racheter *Flèches rasoir* si nécessaire[TAR4892-]
 [G 67.88,48.24 Dustwallow Marsh]Parler à *Greffier Lendry* à l'étage du donjon \\ Rendre [QT1302 James Hyal]
@@ -26,7 +27,7 @@ Guidelime.registerGuide([==[
 [G 35.15,38.26 Dustwallow Marsh]Parler à *Pilebou Piessale* \\ Accepter [QA1177 Faim !]
 [G 29.7,47.65 Dustwallow Marsh][G 29.83,48.24 Dustwallow Marsh][G 29.63,48.61 Dustwallow Marsh]Cliquer sur *Traces de sabot* au sol \\ Cliquer sur *Insigne de la garde de Theramore* sur la planche en bois \\ Cliquer sur *Bouclier noir* accroché à la cheminée \\ Accepter [QA1284 Des empreintes de sabots suspectes] \\ Accepter [QA1252 Lieutenant Paval Reethe] \\ Accepter [QA1253 Le Bouclier noir]
 [O][L 46.36,73.86 The Barrens]Cliquer sur *Restes brûlés* au sol près de la tour. \\ Rendre [QT79008 … et cette note que vous avez trouvée]
-[O][L 46.38,73.81 The Barrens]Après avoir rendu *… et cette note que vous avez trouvée*, cliquer sur *Planche clouée* sur la tour \\ Accepter [QA79192 Tort-tue] \\ Cette livraison continue à l'ouverture Serres-Rocheuses du guide 35-36 Désolace. Sélectionner manuellement ce guide alternatif le moment venu ; la route par défaut choisit la vallée de Strangleronce.
+[O][L 46.38,73.81 The Barrens]Après avoir rendu *… et cette note que vous avez trouvée*, cliquer sur *Planche clouée* sur la tour \\ Accepter [QA79192 Tort-tue] \\ This delivery continues at the Stonetalon opening of *35-36 Desolace*. Finish the remaining Thousand Needles/Shimmering Flats/Ratchet steps here first if you want the *Parts for Kravel* (1111->1112), *Goblin Sponsorship* (1178->1183), and *Martek the Exiled* (1104+1105->1106) chains; switching immediately at Northwatch skips those chains (the default route chooses Stranglethorn Vale instead).
 [OC][G 32.09,22.33 Thousand Needles][L 44.21,91.22 The Barrens]Se rendre aux Mille Pointes
 [OC][G 31.3,28.11 Thousand Needles]Fouiller *Journal d'Henrig Lonebrow* au sol à côté du cadavre du nain \\ Récupérer [CI5791,1]
 Utiliser *Journal d'Henrig Lonebrow* pour lancer la quête \\ Accepter [QA1100 Journal de Lonebrow][UI5791-]
@@ -42,7 +43,7 @@ Utiliser *Journal d'Henrig Lonebrow* pour lancer la quête \\ Accepter [QA1100 J
 [L 87.5,65.6 Thousand Needles][L 82.6,54.8 Thousand Needles][L 73.5,59.9 Thousand Needles][L 71.8,73.4 Thousand Needles][L 77.65,87.34 Thousand Needles]Faire des boucles autour des plaines Chatoyantes jusqu'à valider tous les objectifs \\ Tuer *Charognards des Salines* et *Vautours des Salines*. Les fouiller pour leurs *Bones* \\ Tuer *Tortues nacrétoiles*, *Tortues fouisseuses nacrétoiles* et *Mordeuses nacrétoiles*. Les fouiller pour leurs *Shells* \\ Ne pas faire de détour pour réunir tous les *Viande de tortue* \\ Tuer *Scorpides saccageurs* et *Scorpides terrifiants*. Les fouiller pour leur *Venin* \\ Tuer *Basilics du sel gemmes*, *Peaux de cristal du sel gemmes* et *Contemplateurs du sel gemmes* \\ Ouvrir *Décombres de chariot explosif*. Le fouiller pour *Pièces de chariot explosif* \\ [QC1176,1 Allégement de la structure] \\ [QC1105,1 Les carapaces durcies] \\ [QC1104,1 Le venin acide des salines] \\ [QC1175,1 Les cahots de la piste] \\ [QC1175,2 Les cahots de la piste] \\ [QC1175,3 Les cahots de la piste] \\ [QC1110,1 Pièces de chariot explosif]
 [G 81.63,77.95 Thousand Needles]Parler à *Maître pisteur Zherin* \\ Rendre [QT1175 Les cahots de la piste]
 [G 80.18,75.88 Thousand Needles]Parler à *Pozzik* \\ Rendre [QT1176 Allégement de la structure] \\ Accepter [QA1178 Mécénat gobelin]
-[G 78.06,77.13 Thousand Needles][G 78.14,77.12 Thousand Needles]Parler à *Féplouf Zéboulon* et *Lachnouf Zéboulon* \\ Rendre [QT1104 Le venin acide des salines] \\ Rendre [QT1105 Les carapaces durcies]
+[G 78.06,77.13 Thousand Needles][G 78.14,77.12 Thousand Needles]Parler à *Féplouf Zéboulon* et *Lachnouf Zéboulon* \\ Rendre [QT1104 Le venin acide des salines] \\ Rendre [QT1105 Les carapaces durcies] \\ Accepter [QA1106 Martek l'Exilé]
 [G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Rendre [QT1110 Pièces de chariot explosif] \\ Accepter [QA1111 Maître des quais Dizzywig] \\ Accepter [QA5762 Hemet Nesingwary]
 [OC][G 51.01,29.35,150 Tanaris]Se rendre à Tanaris
 [G 51.01,29.34 Tanaris]Parler à *Bera Martel-de-pierre* \\ Prendre le [P Tanaris] Point de vol[TAR7823-]
@@ -73,6 +74,7 @@ Utiliser *Journal d'Henrig Lonebrow* pour lancer la quête \\ Accepter [QA1100 J
 [A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Taillevide* \\ Rendre [QT4738 À la recherche de Menara Voidrender]
 [A Warlock][G 62.63,35.5 The Barrens]Parler à *Strahad Farsan* \\ Rendre [QT1798 À la recherche de Strahad] \\ Accepter [QA1758 Tome de la Cabale]
 [O][L 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Rendre [QT1039 Le port des Tarides] \\ Accepter [QA1040 Passage à Baie-du-Butin]
-[G 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Rendre [QT1111 Maître des quais Dizzywig]
-[OC][G 63.68,38.62 The Barrens]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers la baie du Butin
+[G 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Rendre [QT1111 Maître des quais Dizzywig] \\ Accepter [QA1112 Les pièces détachées de Kravel]
+[OC][G 63.68,38.62 The Barrens]Go to the Ratchet dock
+[L 63.68,38.62 The Barrens]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers la baie du Butin \\ (Tick this off once you arrive in Booty Bay)
 ]==], "RestedXP Forever Donjons (A) FR")

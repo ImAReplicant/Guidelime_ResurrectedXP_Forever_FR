@@ -1,5 +1,5 @@
 Guidelime.registerGuide([==[
-[N 40-50 14 Zul'Farrak][GL OFF]
+[N 40-50 15 Zul'Farrak][GL OFF]
 [D RestedXP Forever dungeon quest guides: pick up and complete all quests for one dungeon. Converted from the RestedXP guide for Guidelime. Start at level 40 or higher for all required pickups.]
 [GA Alliance]
 [OC]Travel to The Hinterlands
@@ -15,7 +15,7 @@ Guidelime.registerGuide([==[
 [OC]Travel to Blasted Lands
 [G 66.9,19.47 Blasted Lands]Talk to *Thadius Grimshade* atop the Tower \\ Turn in [QT2990 Thadius Grimshade] \\ Accept [QA2991 Nekrum's Medallion]
 [OC]Travel to Steamwheedle Port in Tanaris
-[G 67,22.4 Tanaris]Talk to *Yeh'kinya* \\ This is a prerequisite quest for Zul'Farrak \\ Accept [QA3520 Screecher Spirits]
+[G 67,22.4 Tanaris]Talk to *Yeh'kinya* \\ This unlocks *The Prophecy of Mosh'aru* tablet quest in Zul'Farrak \\ Accept [QA3520 Screecher Spirits]
 [OC]Travel to Feralas
 [G 58.39,51.88,80 Feralas]Kill *Vale Screechers* \\ Use *Yeh'kinya's Bramble* on their corpses. Talk to the *Screecher Spirit* that appears \\ [QC3520,1 Screecher Spirits][UI10699-]
 [OC]Travel to Dustwallow Marsh
@@ -41,7 +41,7 @@ Defend *Sergeant Bly* and his band. Move down with them and kill *Nekrum Gutchew
 [OC]Loot *Troll Temper* from trolls as your group progresses. [QC3042,1 Troll Temper]
 Kill *Hydromancer Velratha*. Loot her for the *Tiara of the Deep* and the *Second Mosh'aru Tablet* \\ [QC2846,1 Tiara of the Deep] \\ [QC3527,2 The Prophecy of Mosh'aru]
 [OC]Loot *Troll Temper* from trolls as your group progresses. [QC3042,1 Troll Temper]
-Use the *Mallet of Zul'Farrak* on the *Gong of Zul'Farrak* to summon *Gahz'rilla* \\ Kill *Gahz'rilla*. Loot him for *Gahz'rilla's Electrified Scale* \\ If no one in your party has the *Mallet of Zul'Farrak* you will not be able to summon *Gahz'rilla* \\ [QC2770,1 Gahz'rilla]
+[O]Use the *Mallet of Zul'Farrak* on the *Gong of Zul'Farrak* to summon *Gahz'rilla* \\ Kill *Gahz'rilla*. Loot him for *Gahz'rilla's Electrified Scale* \\ If no one in your party has the *Mallet of Zul'Farrak*, skip or tick off this step \\ [QC2770,1 Gahz'rilla]
 Kill *Trolls*. Loot them for their *Troll Temper* \\ [QC3042,1 Troll Temper]
 [OC]Leave Zul'Farrak
 [G 51.41,28.75 Tanaris]Talk to *Trenton Lighthammer* \\ Turn in [QT3042 Troll Temper]
@@ -50,7 +50,7 @@ Kill *Trolls*. Loot them for their *Troll Temper* \\ [QC3042,1 Troll Temper]
 [OC][G 66.99,22.35,100 Tanaris]Travel to Steamwheedle Port
 [G 66.99,22.35 Tanaris]Talk to *Yeh'kinya* \\ Turn in [QT3527 The Prophecy of Mosh'aru]
 [OC][G 70.58,62.69,200 Thousand Needles]Travel to the Shimmering Flats
-[G 78.14,77.12 Thousand Needles]Talk to *Wizzle Brassbolts* \\ Turn in [QT2770 Gahz'rilla]
+[O][L 78.14,77.12 Thousand Needles]Talk to *Wizzle Brassbolts* \\ Turn in [QT2770 Gahz'rilla] \\ Skip this step (and abandon *Gahz'rilla*) if *Gahz'rilla* was not summoned
 [OC]Travel to Dustwallow Marsh
 [G 46.02,57.1 Dustwallow Marsh]Talk to *Tabetha* \\ Turn in [QT2846 Tiara of the Deep]
 [OC]Travel to Blasted Lands

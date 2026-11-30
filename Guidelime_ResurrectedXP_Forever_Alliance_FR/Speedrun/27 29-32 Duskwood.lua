@@ -8,7 +8,9 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Forgefer[TAR1571-]
 [OC]Abandonner *Cuir des hautes-terres* \\ Abandonner *Horreurs dans les hautes-terres* \\ Abandonner *Perdu dans les fourrés* \\ Abandonner *À la recherche de Lame-chantante*
 [A Shaman][OC][L 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* pour [T]apprendre vos sorts de classe. Au niveau 30 ou plus, accepter aussi *L'appel de l'air* si vous voulez passer par Refuge Pointe.[TAR258098-]
-[A Mage][OC]Se téléporter à Forgefer
+[A Mage][A Teleport: Ironforge][A IT17031][OC]Se téléporter à Forgefer
+[A Mage][OC][L 9.49,59.69 Wetlands][L 69.2,30.7 Stormwind City]If you cannot teleport to Ironforge (missing spell or Rune of Teleportation), fly from *Shellei Brondir* in Menethil Harbor to [F Ironforge] or take the Deeprun Tram from Stormwind City.[TAR1571-]
+[A Mage][G 50,50,480 Ironforge]Arriver à Forgefer.
 [A Mage][G 27.18,8.6 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 [A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter 3 *Rune de téléportation* chez elle \\ Récupérer [CI17031,3][TAR5151-]
 [G 69.93,18.55 Ironforge]Parler à *Grand Explorateur Magellas* \\ Rendre [QT98824 Prisme préhistorique]
@@ -46,8 +48,8 @@ Guidelime.registerGuide([==[
 [A Shaman][OC]Se rendre à l'étang de Stendel
 [A Shaman][OC]Utiliser *Sapta d'eau* à *Sanctuaire oublié* pour invoquer *Manifestation d'eau corrompue mineure*[UI6637-]
 [A Shaman][G 45.54,59.93 Westfall]Tuer *Manifestation d'eau corrompue mineure*. Le fouiller pour *Bracelets de manifestation corrompue* \\ [QC94502,1 L'appel de l'eau]
-[A Shaman,Dwarf,Gnome,Skyborne][OC][L 45.54,59.93 Westfall]Cliquer sur *Sanctuaire oublié* \\ Rendre [QT94502 L'appel de l'eau] \\ Accepter [QA94503 L'appel de l'eau]
-[A Shaman,Dwarf,Gnome,Skyborne][OC][L 46.42,59.16 Westfall]Parler à *Manifestation d'eau mineure* dans l'eau \\ Rendre [QT94503 L'appel de l'eau] \\ Accepter [QA94505 L'appel de l'eau]
+[A Shaman,Dwarf,Skyborne][OC][L 45.54,59.93 Westfall]Cliquer sur *Sanctuaire oublié* \\ Rendre [QT94502 L'appel de l'eau] \\ Accepter [QA94503 L'appel de l'eau]
+[A Shaman,Dwarf,Skyborne][OC][L 46.42,59.16 Westfall]Parler à *Manifestation d'eau mineure* dans l'eau \\ Rendre [QT94503 L'appel de l'eau] \\ Accepter [QA94505 L'appel de l'eau]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock,Druid][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers le bois de la Pénombre[TAR352-]
 [A Shaman][OC][L 56.55,52.64 Westfall][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* ou *Thor* \\ Prendre le vol vers le bois de la Pénombre[TAR352-][TAR523-]
 [G 75.75,47.56 Duskwood]Parler à *Calor* \\ Accepter [QA173 Worgens dans les bois]
@@ -207,7 +209,7 @@ Guidelime.registerGuide([==[
 [A Leatherworking150][G 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Cape d'homme des collines* et *Rouleau d'étoffe de laine* pour une quête facultative à venir dans les contreforts de Hillsbrad \\ Acheter 4 *Minerai de pierre de sang inférieur* pour une quête facultative à venir dans la vallée de Strangleronce \\ Vous pouvez aussi fabriquer *Cape d'homme des collines* avec Travail du cuir \\ Ignorer cette étape si vous ne pouvez pas les obtenir \\ Récupérer [CI3719,1] \\ Récupérer [CI2997,1] \\ Récupérer [CI4278,4][TAR9859-][TAR8720-][TAR8671-]
 [A Leatherworking<150][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Cape d'homme des collines* et *Rouleau d'étoffe de laine* pour une quête facultative à venir dans les contreforts de Hillsbrad \\ Acheter 4 *Minerai de pierre de sang inférieur* pour une quête facultative à venir dans la vallée de Strangleronce \\ Ignorer cette étape si vous ne pouvez pas les obtenir \\ Récupérer [CI3719,1] \\ Récupérer [CI2997,1] \\ Récupérer [CI4278,4][TAR9859-][TAR8720-][TAR8671-]
 [A Shaman][OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan \\ (uniquement si vous êtes sur L'appel de l'eau)[TAR1573-]
-[A Shaman,Dwarf,Gnome,Skyborne][OC][L 41.77,19.03 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT94505 L'appel de l'eau]
+[A Shaman,Dwarf,Skyborne][OC][L 41.77,19.03 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT94505 L'appel de l'eau]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock,Druid][OC][L 55.5,47.7 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Les Paluns[TAR1573-]
 [A Shaman][OC][L 33.94,50.95 Loch Modan][L 55.5,47.7 Ironforge]Parler à *Gryth Thurden* ou *Thorgrum Borrelson* \\ Prendre le vol vers les Paluns[TAR1573-][TAR1572-]
 [OC]Abandonner Les Emeutes de la Prison \\ Abandonner La couleur du Sang \\ Abandonner Écraser la rébellion \\ Abandonner Crime et Châtiments \\ Abandonner Ce qui se passait ailleurs… \\ Abandonner Fureur dans les Profondeurs

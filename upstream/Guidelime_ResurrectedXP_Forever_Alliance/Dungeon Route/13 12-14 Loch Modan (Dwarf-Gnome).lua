@@ -18,7 +18,7 @@ Guidelime.registerGuide([==[
 [A Dwarf,Paladin][OC][G 27.62,12.18,12 Ironforge]Travel toward *Tiza Battleforge* upstairs
 [A Dwarf,Paladin][G 27.62,12.18 Ironforge]Talk to *Tiza Battleforge* upstairs \\ Turn in [QT1778 The Tome of Divinity] \\ Accept [QA1779 The Tome of Divinity]
 [A Dwarf,Paladin][G 23.54,8.3 Ironforge]Talk to *Muiredon Battleforge* upstairs \\ Turn in [QT1779 The Tome of Divinity] \\ Accept [QA1783 The Tome of Divinity]
-[A Paladin][OC][L 55.5,47.74 Ironforge]From Ironforge, talk to *Gryth Thurden* \\ Fly to [F]Loch Modan[TAR1573-]
+[A Paladin][OC][L 55.5,47.74 Ironforge]From Ironforge, talk to *Gryth Thurden* \\ Fly to [F Loch Modan][TAR1573-]
 [OC][L 34.83,49.28 Loch Modan]If *Thelsamar Blood Sausages* is ready, turn it in to *Vidra Hearthstove* in the *Stoutlager Inn*. If the quest is unfinished, continue and use the later hand-in after collecting the ingredients.
 [G 34.76,48.62 Loch Modan]Talk to *Yanni Stoutheart* \\ [V]Buy *Small Brown Pouches* from her if needed[TAR1682-]
 [A Warrior,Rogue][G 35.53,48.4 Loch Modan]Talk to *Innkeeper Hearthstove* \\ [V]Buy some *Freshly Baked Bread* if needed[TAR6734-]
@@ -92,8 +92,8 @@ Guidelime.registerGuide([==[
 [A Shaman][OC][L 23.47,48.28 Loch Modan]Carefully drop down the mountain into Loch Modan
 [OC][L 48.07,39.69 Loch Modan]Click the *Discarded Fishing Toolbox* on the lake floor \\ NOTE: This can spawn in one of many different locations. Swim around until you see the exclamation point on your minimap \\ Be careful of high level *Young Threshadon* \\ Accept [QA86614 Silver of the Waves] \\ (From level 13)
 [OC][L 39.62,39.64 Loch Modan]Talk to *Khara Deepwater* \\ Turn in [QT86614 Silver of the Waves] \\ (From level 13)
-[A Human,NightElf,Gnome,Skyborne][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to [F]Ironforge[TAR1572-]
-[A Dwarf,Warrior,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to [F]Ironforge[TAR1572-]
+[A Human,NightElf,Gnome,Skyborne][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to [F Ironforge][TAR1572-]
+[A Dwarf,Warrior,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to [F Ironforge][TAR1572-]
 [A Dwarf,Paladin][OC][G 21.5,67.84,20 Loch Modan][G 21.39,66.36,20 Loch Modan][G 21.11,65.01,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 16.34,58.52,20 Loch Modan]Follow the lime waypoints in order
 [A Dwarf,Paladin][OC][G 84.26,51.37 Dun Morogh]Travel to Dun Morogh
 [A Dwarf,Paladin][OC][G 78.32,58.09 Dun Morogh]Go to the marked location

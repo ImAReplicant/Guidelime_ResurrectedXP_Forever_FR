@@ -47,7 +47,7 @@ Guidelime.registerGuide([==[
 [G 65.59,62.17 Searing Gorge]Click on the *Wooden Outhouse* \\ Accept [QA4449 Caught!]
 [O][G 63.1,60.9 Searing Gorge]Kill *Dark Iron Geologists*. Loot them for their *Silk Cloth* if you still need more \\ You most likely will have to come back for more *Dark Iron Geologists* later \\ [QC4449,1 Caught!] \\ Collect [CI4306,15]
 [G 72.64,79.74 Searing Gorge]Kill *Margol the Rager*. Loot it for *Margol's Horn* \\ Do not Accept the quest for this yet \\ Collect [CI10000,1]
-[G 63.1,60.9 Searing Gorge]Finish this before you go on \\ Kill *Dark Iron Geologists* \\ [QC4449,1 Caught!]
+[G 63.1,60.9 Searing Gorge]Finish this before you go on \\ Kill *Dark Iron Geologists* (keep looting them or other humanoids if you are still short on *Silk Cloth* before heading to the *Wooden Outhouse*) \\ [QC4449,1 Caught!] \\ Collect [CI4306,15]
 [G 65.59,62.17 Searing Gorge]Click on the *Wooden Outhouse* \\ Turn in [QT4449 Caught!]
 [G 63.88,60.98 Searing Gorge]Talk to *Dorius Stonetender* \\ This will start an escort. Clear the surrounding area of the pit before accepting this quest \\ Accept [QA3367 Suntara Stones]
 [A IT10000][O]Use the *Margol's Horn* to accept The Horn of the Beast [QA3181 The Horn of the Beast][UI10000-]
@@ -70,18 +70,18 @@ Guidelime.registerGuide([==[
 [L 39.15,50.18 Searing Gorge][L 43.33,51.12 Searing Gorge][L 35.73,60.4 Searing Gorge][L 33.71,53.75 Searing Gorge][L 44.03,60.9 Searing Gorge][L 50.06,54.73 Searing Gorge]Kill *Dark Iron Steamsmiths*. Loot them for the *Smithing Tuyere* \\ Kill *Dark Iron Lookouts*. Loot them for the *Lookout's Spyglass* \\ [QC7728,1 STOLEN: Smithing Tuyere and Lookout's Spyglass] \\ [QC7728,2 STOLEN: Smithing Tuyere and Lookout's Spyglass]
 [OC][G 38.97,27.51 Searing Gorge]Talk to *Taskmaster Scrange* \\ Turn in [QT7728 STOLEN: Smithing Tuyere and Lookout's Spyglass]
 [OC]Use *Margol's Horn* to start the quest \\ Collect 1x *Margol's Horn* \\ Accept [QA3181 The Horn of the Beast][UI10000-]
-[OC][L 37.93,30.86 Searing Gorge]Talk to *Lanie Reed* \\ Fly to [F]Loch Modan \\ (Only if you are on The Horn of the Beast)[TAR2941-]
+[OC][L 37.93,30.86 Searing Gorge]Talk to *Lanie Reed* \\ Fly to Loch Modan \\ (Only if you are on The Horn of the Beast)[TAR2941-]
 [A Warrior,Hunter,Priest,Shaman,Mage][OC]Abandon WANTED: Overseer Maltorius \\ Abandon What the Flux? \\ Abandon The Flame's Casing \\ (If Guidelime brings back an earlier line that accepts *What the Flux?* or *The Flame's Casing* once you abandon it: tick that line off)
 [A Paladin,Rogue,Druid][OC]Abandon WANTED: Overseer Maltorius \\ Abandon What the Flux? \\ Abandon The Flame's Casing \\ (If Guidelime brings back the earlier line that accepts *The Flame's Casing* once you abandon it: tick that line off)
 [A Warlock][OC]Abandon WANTED: Overseer Maltorius \\ Abandon What the Flux? \\ Abandon The Flame's Casing \\ (If Guidelime brings back an earlier line that accepts *WANTED: Overseer Maltorius*, *What the Flux?* or *The Flame's Casing* once you abandon it: tick that line off)
 [OC][L 18.19,84.03 Loch Modan]Talk to *Mountaineer Pebblebitty* \\ Turn in [QT3181 The Horn of the Beast]
 [OC][L 18.19,84.03 Loch Modan]Talk to *Mountaineer Pebblebitty* \\ Accept [QA3182 Proof of Deed]
-[A Mage][OC]Teleport to Ironforge
-[A Mage][G 27.17,8.58 Ironforge]Talk to *Dink* \\ [T]Train your class spells[TAR7312-]
-[A Mage][G 31.33,27.8 Ironforge]Talk to *Ginny Longberry* \\ Buy 10 *Rune of Teleportations* from her \\ Collect [CI17031,10][TAR5151-]
 [A Druid][OC]Cast Teleport: Moonglade \\ (From level 52)
 [A Druid][OC][L 52.53,40.56 Moonglade]Teleport to Moonglade \\ Talk to *Loganaar* \\ [T]Train your class spells \\ (From level 52)[TAR12042-]
+[A Mage][OC]Teleport to Stormwind City
+[A Mage][G 48.21,87.22 Stormwind City]Talk to *Jennea* \\ [T]Train your class spells[TAR5498-]
+[A Mage][O][L 63.11,74.9 Stormwind City]Talk to *Kyra Boucher* \\ If you are low on *Rune of Teleportation*, buy enough for the teleports ahead \\ Collect [CI17031,10][TAR1275-]
 [A Warrior,Rogue]Hearth to [H Stormwind] \\ Buy food if needed
-[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Hearth to [H Stormwind] \\ Buy food/water if needed
+[A Paladin,Hunter,Priest,Shaman,Warlock,Druid]Hearth to [H Stormwind] \\ Buy food/water if needed
 [O][G 53.93,81.68 Stormwind City]Talk to *Clavicus Knavingham* up stairs \\ Do the Stormwind cloth turn ins. You'll need 3 stacks of each cloth. Skip this step if you're unable to complete all of them \\ Turn in [QA7791-][QT7791 A Donation of Wool] \\ Turn in [QA7793-][QT7793 A Donation of Silk] \\ Turn in [QA7794-][QT7794 A Donation of Mageweave] \\ Turn in [QA7795-][QT7795 A Donation of Runecloth]
 ]==], "RestedXP Forever Dungeon Route (A)")

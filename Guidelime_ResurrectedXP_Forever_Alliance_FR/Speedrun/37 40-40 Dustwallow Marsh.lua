@@ -49,12 +49,12 @@ Guidelime.registerGuide([==[
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1222 Sauvetage du Puant]
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1204 Soupe de Rochefange aux insectes] \\ Accepter [QA1258 ... Et des bestioles]
 [OC][G 66,45.5 Dustwallow Marsh]Aller à l'endroit indiqué
-[OC][L 66,45.5 Dustwallow Marsh]Parler à *Michael* \\ Mettre votre familier à l'écurie[TAR10047-]
+[OC][L 66,45.5 Dustwallow Marsh]Parler à *Michael* \\ Stable your pet (only if you do not yet know *Claw (Rank 6)* and plan to tame a temporary *Scorpid Hunter* in Tanaris)[TAR10047-]
 [G 68.21,48.62 Dustwallow Marsh]Parler à *Capitaine Garran Vimaire* \\ Rendre [QT1287 Les déserteurs]
 [L 67.48,51.3 Dustwallow Marsh][TAR4321-]Parler à *Baldruc* \\ Prendre le vol vers Tanaris [F Gadgetzan]
-[OC][G 54.07,32.21 Tanaris]Lancer *Apprivoiser une bête* sur un *Scorpide chasseur* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 6)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
+[OC][G 54.07,32.21 Tanaris]Optional (only if you do not yet know *Claw (Rank 6)*): cast *Tame Beast* on a *Scorpid Hunter* to tame a temporary pet \\ Attaquer des monstres avec pour apprendre *Griffe (rang 6)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [OC][G 52.25,28 Tanaris]Aller à l'endroit indiqué
-Parler à *Laziphus* \\ Abandonner *Scorpide chasseur* \\ Reprendre votre familier principal[TAR9985-] \\ Cocher cette étape quand votre familier principal est sorti de l'écurie.
+[O]If you tamed a temporary *Scorpid Hunter* for *Claw (Rank 6)* and have learned it, talk to *Laziphus* to abandon only that temporary pet and withdraw your stabled regular pet (do not abandon a permanent *Scorpid Hunter*; skip this step if you skipped the detour or already have your regular pet active).[TAR9985-]
 [OC][G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes
 [G 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Accepter [QA1106 Martek l'Exilé]
 [OC][L 78.14,77.12 Thousand Needles]Parler à *Lachnouf Zéboulon* \\ Rendre [QT1107 Les nageoires incrustées]

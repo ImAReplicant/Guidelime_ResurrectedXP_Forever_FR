@@ -13,6 +13,7 @@ Guidelime.registerGuide([==[
 [G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage]
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Rendre [QT6028 Le rapport de Long-guet]
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA5401 Brevet de l'Aube d'argent] \\ Rendre [QT5401 Brevet de l'Aube d'argent]
+[O][L 42.97,83.55 Western Plaguelands]At level 55 or higher, talk to *Argent Officer Pureheart* \\ Accepter [QA92842 A Cousin Abroad]
 [OC]Équiper *Brevet de l'Aube d'argent* pour commencer à récolter *Brevet de l'Aube d'argent*[UI12846-]
 [G 50.01,76.9 Western Plaguelands]Tuer *Ecorcheurs Squelettes* et *Goules écumantes* \\ [QC5092,1 Nettoyer le passage] \\ [QC5092,2 Nettoyer le passage]
 [G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5092 Nettoyer le passage]
@@ -87,7 +88,7 @@ Guidelime.registerGuide([==[
 [G 23.07,72.63 Eastern Plaguelands]Tuer *Zaeldarr le Banni*. Le fouiller pour sa *Tête* \\ [QC6021,1 Zaeldarr le Banni]
 [G 22.9,72.95 Eastern Plaguelands]Cliquer sur *Parchemin déchiré* au sol \\ Accepter [QA6024 L'appel d'Hameya]
 [OC][G 23.82,74.46 Eastern Plaguelands]Aller à l'endroit indiqué
-[OC][L 23.82,74.46 Eastern Plaguelands]Cliquer sur *Mont fangeux* pour invoquer *Mercutio Filthgorger* et 3 *Pilleurs de crypte* de plus
+[OC][L 23.82,74.46 Eastern Plaguelands]This fight is very hard and spawns *Mercutio Filthgorger* with 3 *Crypt Robber* adds — be ready to split-pull or skip this step (and abandon or defer *Of Forgotten Memories* below) \\ Only if attempting the fight: click the *Loose Dirt Mound* to summon *Mercutio Filthgorger* and 3 *Crypt Robbers*
 [G 23.82,74.46 Eastern Plaguelands]Tuer *Mercutio Filthgorger*. Le fouiller pour *Marteau de Taelan* \\ N'aggro que *Mercutio Filthgorger* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ Cette quête peut être très difficile, l'ignorer si nécessaire \\ Essayer de le split pull si possible \\ Vidéo de référence : https://www.youtube.com/live/svdic7rZYv4?si=ZSkwOWQdlWGDx_yK&t=7175 \\ Vidéo sur le splitpull (utile à apprendre) : https://www.youtube.com/watch?v=H-IwZ6P-ldY \\ [QC5781,1 Aux mémoires perdues]
 [OC][G 5.18,35.45 Eastern Plaguelands]Parler à *Tirion Fordring* \\ Rendre [QT5781 Aux mémoires perdues] \\ Accepter [QA5845 De l'honneur perdu]
 [OC]Abandonner Aux mémoires perdues \\ (si Guidelime réaffiche la ligne précédente qui accepte *Aux mémoires perdues* après que vous l'ayez abandonnée : cocher cette ligne)

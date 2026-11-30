@@ -57,8 +57,8 @@ Guidelime.registerGuide([==[
 [G 34.49,84.25 Elwynn Forest][G 34.66,84.48 Elwynn Forest]Parler à *"Tatie" Bernice Stonefield* et *Maman Champierreux* \\ Accepter [QA85 Le collier perdu] \\ Accepter [QA88 Princesse doit mourir !]
 [A Warrior,Rogue][A IT2862<1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
 [A Paladin][A IT3239<1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres à aiguiser grossières* \\ Récupérer 5x *Pierre à aiguiser grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres de lest grossières* (facultatif) \\ Récupérer 5x *Pierre de lest grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (uniquement si vous connaissez Forge)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (uniquement si vous connaissez Forge)
 [A Warrior,Rogue][A IT2862][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI2862-]
 [A Paladin][A IT3239][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI3239-]
 [OC][L 37.81,85.4 Elwynn Forest]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Les fouiller pour leurs *bougies de kobolds* et *Poussière d'or* \\ [QC60,1 Les bougies de kobolds] \\ [QC47,1 L'échange de poussière d'or] \\ [QC91775,2-] \\ Pendant *Restitution de livres*, fouiller aussi tous les *Livres perdus* dont vous avez encore besoin.
@@ -68,8 +68,8 @@ Guidelime.registerGuide([==[
 [A Priest,Mage,Warlock][OC][L 42.36,89.37 Elwynn Forest]Parler à *Joshua Maclure* \\ [V]Acheter autant de *Lait glacé* que possible[TAR258-]
 [A Warrior,Rogue][A IT2862<1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
 [A Paladin][A IT3239<1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres à aiguiser grossières* \\ Récupérer 5x *Pierre à aiguiser grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres de lest grossières* (facultatif) \\ Récupérer 5x *Pierre de lest grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (uniquement si vous connaissez Forge)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (uniquement si vous connaissez Forge)
 [A Warrior,Rogue][A IT2862][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI2862-]
 [A Paladin][A IT3239][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI3239-]
 [OC][L 37.81,85.4 Elwynn Forest]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Les fouiller pour leurs *bougies de kobolds* et *Poussière d'or* \\ [QC60,1 Les bougies de kobolds] \\ [QC47,1 L'échange de poussière d'or] \\ [QC91775,2-] \\ Pendant *Restitution de livres*, fouiller aussi tous les *Livres perdus* dont vous avez encore besoin.
@@ -78,8 +78,8 @@ Guidelime.registerGuide([==[
 [G 34.95,83.86 Elwynn Forest]Parler à *Mamie Champierreux* à l'intérieur \\ Rendre [QT111 Discuter avec Mamie] \\ Accepter [QA107 Note pour William]
 [A Warrior,Rogue][A IT2862<1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
 [A Paladin][A IT3239<1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres à aiguiser grossières* \\ Récupérer 5x *Pierre à aiguiser grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres de lest grossières* (facultatif) \\ Récupérer 5x *Pierre de lest grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (uniquement si vous connaissez Forge)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (uniquement si vous connaissez Forge)
 [A Warrior,Rogue][A IT2862][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI2862-]
 [A Paladin][A IT3239][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI3239-]
 [OC][L 39.14,82.87 Elwynn Forest]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Les fouiller pour leurs *bougies de kobolds* et *Poussière d'or* \\ [QC60,1 Les bougies de kobolds] \\ [QC47,1 L'échange de poussière d'or] \\ [QC91775,2-] \\ Pendant *Restitution de livres*, fouiller aussi tous les *Livres perdus* dont vous avez encore besoin.
@@ -141,8 +141,8 @@ Guidelime.registerGuide([==[
 [G 47.5,62.2 Elwynn Forest]Parler à *Jason Mathers* \\ Rendre [QT99128 Menace visqueuse] \\ Accepter [QA99129 Solution anti-Murloc]
 [A Warrior,Rogue][A IT2862<1][OC]Tuer *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
 [A Paladin][A IT3239<1][OC]Tuer *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres à aiguiser grossières* \\ Récupérer 5x *Pierre à aiguiser grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres de lest grossières* (facultatif) \\ Récupérer 5x *Pierre de lest grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (uniquement si vous connaissez Forge)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (uniquement si vous connaissez Forge)
 [A Warrior,Rogue][A IT2862][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI2862-]
 [A Paladin][A IT3239][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI3239-]
 [OC][G 61.65,53.61,15 Elwynn Forest]Entrer dans la mine de Jasperlode
@@ -155,8 +155,8 @@ Guidelime.registerGuide([==[
 [OC][L 58.56,53.29 Elwynn Forest]Retourner sur les collines que vous venez de traverser pour un raccourci vers l'est de la forêt d'Elwynn \\ (uniquement si vous avez rendu Des livres rares)
 [A Warrior,Rogue][A IT2862<1][OC]Tuer *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Jasperlode)
 [A Paladin][A IT3239<1][OC]Tuer *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Jasperlode)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres à aiguiser grossières* \\ Récupérer 5x *Pierre à aiguiser grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Jasperlode)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres de lest grossières* (facultatif) \\ Récupérer 5x *Pierre de lest grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Jasperlode)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Jasperlode)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Jasperlode)
 [A Warrior,Rogue][A IT2862][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Jasperlode)[UI2862-]
 [A Paladin][A IT3239][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Jasperlode)[UI3239-]
 [OC][L 61.82,53.87 Elwynn Forest]Sortir de la mine de Jasperlode \\ (uniquement si vous êtes dans la mine de Jasperlode)
@@ -292,8 +292,9 @@ Guidelime.registerGuide([==[
 [A Paladin][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à deux mains[TAR11867-]
 [A Rogue][OC][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à une main \\ (uniquement si vous avez au moins 55 pièces d'argent)[TAR11867-]
 [A Priest][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Bâtons[TAR11867-]
-[A Mage,Warlock][OC][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Apprendre Épées à une main et Bâtons \\ (uniquement si vous avez au moins 20 pièces d'argent)[TAR11867-]
-[A Mage,Warlock][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Bâtons[TAR11867-]
+[A Mage][O][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Apprendre Épées à une main [LE OneHandedSwords 1 -] \\ (uniquement si vous avez au moins 20 pièces d'argent)[TAR11867-]
+[A Warlock][OC][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Apprendre Épées à une main et Bâtons \\ (uniquement si vous avez au moins 20 pièces d'argent)[TAR11867-]
+[A Warlock][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Bâtons[TAR11867-]
 [A Priest,Mage,Warlock][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter ce qui suit si vous en avez les moyens : \\ *Huile de sorcier mineure* et *Saugepoisson fumé* \\ Vérifier aussi les améliorations de *Baguette* à haut DPS utilisables maintenant ou bientôt \\ Cela apporte un gros gain de DPS dans les premiers niveaux. Si vous ne voulez pas ou ne pouvez pas, ignorer cette étape \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20][TAR15659-]
 [A Rogue][OC][L 64.2,68.6 Stormwind City]Parler à *Gunther Weller* \\ Acheter *Hachette* chez lui. L'équiper au niveau 11 \\ Sinon, regarder à l'hôtel des ventes pour quelque chose de mieux ou moins cher \\ Garder 6 pièces d'argent pour vos sorts plus tard \\ Récupérer [CI853,1] \\ (si c'est une amélioration) \\ (ignorer si vous êtes déjà niveau 11 ou plus)[TAR1289-]
 [A Rogue][OC][L 64.2,68.6 Stormwind City]Parler à *Gunther Weller* \\ Acheter *Hachette* chez lui \\ Sinon, regarder à l'hôtel des ventes pour quelque chose de mieux ou moins cher \\ Garder 6 pièces d'argent pour vos sorts plus tard \\ Récupérer [CI853,1] \\ (si c'est une amélioration) \\ (à partir du niveau 11)[TAR1289-]

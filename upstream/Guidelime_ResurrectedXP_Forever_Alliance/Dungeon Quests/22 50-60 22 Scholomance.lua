@@ -1,5 +1,5 @@
 Guidelime.registerGuide([==[
-[N 57-60 20 Scholomance][GL OFF]
+[N 57-60 22 Scholomance][GL OFF]
 [D RestedXP Forever dungeon quest guides: pick up and complete all quests for one dungeon. Converted from the RestedXP guide for Guidelime. Start at level 57 or higher for all required pickups.]
 [GA Alliance]
 [OC]You will now be directed to pick up all available quests for Scholomance
@@ -38,6 +38,6 @@ Loot the *Deeds* throughout Scholomance \\ *The Deed to Southshore* is located i
 [OC]Travel to Light's Hope Chapel in Eastern Plaguelands
 [G 71.66,49.94 Eastern Plaguelands]Talk to *Betina Bigglezink* \\ Turn in [QT5529 Plagued Hatchlings]
 [A IT13920][OC]Use the *Healthy Dragon Scale* to accept [QA5582 Healthy Dragon Scale] \\ Talk to *Betina Bigglezink* \\ Turn in [QT5582 Healthy Dragon Scale]
-[OC]Select the "Stratholme guide" in order to continue with the quest chain of "The Human, Ras Frostwhisper"
+[OC]Optional: continue with [LI 57-60 23 Stratholme] to finish the *The Human, Ras Frostwhisper* quest chain
 You have completed the Scholomance quest guide. Please select a new guide
 ]==], "RestedXP Forever Dungeon Quests (A)")

@@ -19,6 +19,7 @@ Guidelime.registerGuide([==[
 [A Rogue][G 77.44,65.31 Stormwind City]Talk to *Osborne* \\ [T]Train your class spells[TAR918-]
 [A Hunter][G 67.35,36.25 Stormwind City]Talk to *Einris Brightspear* \\ [T]Train your class spells[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* \\ [T]Train your pet spells[TAR2879-]
+[G 59.72,33.79 Stormwind City]Talk to *Grimand Elmore* \\ Accept [QA353 Stormpike's Delivery]
 [OC][G 66.8,33.62,20 Stormwind City]Go via this waypoint
 [OC][G 69.12,30.76 Stormwind City]Enter the Deeprun Tram
 [OC]Take the tram to Ironforge
@@ -60,7 +61,7 @@ Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 De
 [OC]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ Save any Chunks of Boar Meat to use for leveling *Cooking* later \\ Don't go out of your way to complete this right now. You'll come back to Loch Modan soon
 [OC][G 23.49,18.01,15 Loch Modan]Travel to Algaz Station
 [OC][G 24.28,17.96,12 Loch Modan]Enter the Bunker. Go to the top floor
-[G 24.76,18.4 Loch Modan]Talk to *Mountaineer Stormpike* inside the bunker \\ Turn in [QT1339 Mountaineer Stormpike's Task] \\ Accept [QA307 Filthy Paws]
+[G 24.76,18.4 Loch Modan]Talk to *Mountaineer Stormpike* inside the bunker \\ Turn in [QT1339 Mountaineer Stormpike's Task] \\ Turn in [QT353 Stormpike's Delivery] \\ Accept [QA307 Filthy Paws]
 [OC][G 37.71,16.84,50 Loch Modan]Kill *Tunnel Rats*. Loot them for their *Ears* \\ [QC416,1 Rat Catching]
 [OC][G 35.5,18.9,20 Loch Modan]Enter the Silver Stream Mine
 [G 35.93,22.55 Loch Modan]Open the *Miners' League Crates* inside the mine. Loot them for the *Miners' Gear* \\ [QC307,1 Filthy Paws]
@@ -115,6 +116,6 @@ Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 De
 [A Warrior][G 65.9,88.41 Ironforge]Talk to *Bilban Tosslespanner* \\ [T]Train your class spells[TAR5114-]
 [A Druid][OC]Cast Teleport: Moonglade
 [A Druid][G 52.53,40.57 Moonglade]Talk to *Loganaar* \\ [T]Train your class spells[TAR12042-]
-[O]Finish the existing Ironforge training and hearth to Auberdine, then manually select *16-19 Darkshore* in *RestedXP Forever Speedrun (A)*. \\ Thundris near its start receives *Making Do*. \\ For a newly accepted *Stormpike's Order* you still carry, deliver *Stormpike's Request* to *Furen Longbeard* at 64.62,37.24 in Stormwind during your next city visit. \\ His return instructions also appear in *11-13 Loch Modan* and *11-13 Loch Modan (Hunter)*; use only the matching delivery step, without replaying their earlier quests. \\ Keep the later request even if you abandoned an older copy earlier in this guide. Tick this reminder off when finished.
+[O]Finish the existing Ironforge training and hearth to Auberdine, then manually select *16-19 Darkshore* in *RestedXP Forever Speedrun (A)*. \\ Thundris near its start receives *Making Do* (non-Night-Elves carrying *Making Do* use the optional Thundris turn-in step right at the start of *16-19 Darkshore*). \\ For a newly accepted *Stormpike's Order* you still carry, deliver *Stormpike's Request* to *Furen Longbeard* at 64.62,37.24 in Stormwind during your next city visit. \\ His return instructions also appear in *11-13 Loch Modan* and *11-13 Loch Modan (Hunter)*; use only the matching delivery step, without replaying their earlier quests. \\ Keep the later request even if you abandoned an older copy earlier in this guide. Tick this reminder off when finished.
 [OC]From Ironforge or Moonglade, hearth to [H Auberdine]
 ]==], "RestedXP Forever Speedrun (A)")

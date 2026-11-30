@@ -24,7 +24,7 @@ Guidelime.registerGuide([==[
 [OC][L 36.1,44.93 Darkshore]Talk to *Gubber Blump* \\ Accept [QA1138 Fruit of the Sea] \\ (From level 15)
 [A Human,Dwarf,Gnome,Skyborne][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Accept [QA3524 Washed Ashore]
 [A Human,Dwarf,Gnome,Skyborne][G 36.34,45.57 Darkshore]Talk to *Caylais Moonfeather* \\ Get the [P Auberdine] flight path[TAR3841-]
-[A Human,Dwarf,Skyborne,Hunter][OC]Send your pet to attack a *Thistle Bear*. Once your pet is stunned by the *Thistle Bear*, abandon your pet and start taming it \\ [T]Cast *Tame Beast* on a *Thistle Bear* to tame it \\ (Skip this if you already know Bite (Rank 2))[TAR2163-]
+[A Human,Dwarf,Skyborne,Hunter][O][L 40.75,70.49 Darkshore]Optional pet swap to learn *Claw (Rank 2)* (skip/tick this step if you already know *Bite (Rank 2)* or want to keep your current pet): only if opting in, send your pet to attack a *Thistle Bear*, abandon your current pet once stunned, and cast *Tame Beast* on the *Thistle Bear* to tame it and learn *Claw (Rank 2)*[TAR2163-]
 [A Human,Dwarf,Gnome,Skyborne][G 36.09,51.5,60 Darkshore]Kill *Pygmy Tide Crawlers* and *Young Reef Crawlers*. Loot them for their *Crawler Legs* \\ You may need to go in the water for them \\ Even if some of these are gray, still complete the quest as it is part of a chain \\ [QC983,1 Buzzbox 827]
 [A NightElf][G 36.09,51.5,60 Darkshore]Kill *Pygmy Tide Crawlers* and *Young Reef Crawlers*. Loot them for their *Crawler Legs* \\ You may need to go in the water for them \\ [QC983,1 Buzzbox 827]
 [G 36.37,50.92 Darkshore]Open the *Beached Sea Creature*. Loot it for the *Sea Creature Bones* \\ [QC3524,1 Washed Ashore]
@@ -57,7 +57,7 @@ Guidelime.registerGuide([==[
 [A NightElf,Druid][G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ Turn in [QT6001 Body and Heart] \\ Train your class spells
 [A NightElf,Druid][OC][G 28.52,39.89 Darnassus]Travel through the purple portal to Rut'theran Village \\ (Skip if you are already in Darkshore)
 [A NightElf,Druid][OC][G 58.4,94.02 Teldrassil]Go to the marked location \\ (Skip if you are already in Darkshore)
-[A NightElf,Druid][OC][L 58.4,94.02 Teldrassil]Talk to *Vesprystus* \\ Fly to [F]Darkshore[TAR3838-]
+[A NightElf,Druid][OC][L 58.4,94.02 Teldrassil]Talk to *Vesprystus* \\ Fly to [F Darkshore][TAR3838-]
 [A NightElf,Druid][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4811 The Red Crystal] \\ Accept [QA4812 As Water Cascades]
 [A NightElf,Druid][G 37.77,44 Darkshore]Use the *Empty Water Tube* at the Auberdine moonwell \\ [QC4812,1 As Water Cascades][UI14338-]
 [G 37.32,43.64 Darkshore]Talk to *Barithras Moonshade* \\ Accept [QA947 Cave Mushrooms]
@@ -212,6 +212,7 @@ Guidelime.registerGuide([==[
 [A NightElf,Rogue][G 77.44,65.31 Stormwind City]Talk to *Osborne* \\ [T]Train your class spells[TAR918-]
 [A NightElf,Hunter][G 67.35,36.25 Stormwind City]Talk to *Einris Brightspear* \\ [T]Train your class spells[TAR5515-]
 [A NightElf,Hunter][G 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* \\ [T]Train your pet spells[TAR2879-]
+[A NightElf][G 59.72,33.79 Stormwind City]Talk to *Grimand Elmore* \\ Accept [QA353 Stormpike's Delivery]
 [A NightElf][OC][G 66.8,33.62,20 Stormwind City]Go via this waypoint
 [A NightElf][OC][G 69.12,30.76 Stormwind City]Enter the Deeprun Tram \\ (Skip if you are already in Ironforge) \\ (Skip if you are already in Loch Modan) \\ (Skip if you are already in Dun Morogh)
 [A NightElf][OC]Take the tram to Ironforge
@@ -254,7 +255,7 @@ Guidelime.registerGuide([==[
 [A NightElf][O]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ Save any Chunks of Boar Meat to use for leveling *Cooking* later \\ Don't go out of your way to complete this right now. You'll come back to Loch Modan soon \\ (Skip if you are already in Algaz Station)
 [A NightElf][OC][G 23.49,18.01,15 Loch Modan]Travel to Algaz Station
 [A NightElf][OC][G 24.28,17.96,12 Loch Modan]Enter the Bunker. Go to the top floor
-[A NightElf][G 24.76,18.4 Loch Modan]Talk to *Mountaineer Stormpike* inside the bunker \\ Turn in [QT1339 Mountaineer Stormpike's Task] \\ Accept [QA307 Filthy Paws]
+[A NightElf][G 24.76,18.4 Loch Modan]Talk to *Mountaineer Stormpike* inside the bunker \\ Turn in [QT1339 Mountaineer Stormpike's Task] \\ Turn in [QT353 Stormpike's Delivery] \\ Accept [QA307 Filthy Paws]
 [A NightElf][O][G 37.71,16.84,50 Loch Modan]Kill *Tunnel Rats*. Loot them for their *Ears* \\ [QC416,1 Rat Catching]
 [A NightElf][OC][G 35.5,18.9,20 Loch Modan]Enter the Silver Stream Mine
 [A NightElf][G 35.93,22.55 Loch Modan]Open the *Miners' League Crates* inside the mine. Loot them for the *Miners' Gear* \\ [QC307,1 Filthy Paws]
@@ -341,11 +342,13 @@ Guidelime.registerGuide([==[
 [OC][G 54.93,32.72,20 Darkshore]Go via this waypoint
 [OC][G 55.11,33.6,40 Darkshore]Travel to the Cliffspring River Cave
 [G 55.04,33.34,8 Darkshore][G 55.38,36.34 Darkshore]Loot the *Scaber Stalks* and a *Death Cap* on the ground \\ Stay on the upper section. If there is not a *Death Cap* at the end of the top side, drop down and get one from the southern room below \\ Be careful as *Stormscale Wave Riders* cast *Aqua Jet* (Ranged Instant: Deals damage to nearby enemies and knocks them back) - make sure you're not in a position to get knocked off the upper level of the cave \\ [QC947,1 Cave Mushrooms] \\ [QC947,2 Cave Mushrooms]
+[A NightElf,Skyborne][A Druid][O][L 55.11,33.6 Darkshore]If you are on *The Principal Source*, use the *Empty Cliffspring Falls Sampler* at the mouth of the cave \\ [QC6122,1 The Principal Source][UI15844-]
 [OC]Kill *Foreststrider Fledglings*. Loot them for their *Strider Meat* \\ Be careful as they *Flee* at <30% health \\ Collect [CI5469,5] \\ (Skip if you already turned in Easy Strider Living)
 [OC]Travel to Auberdine
 [A NightElf][G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT4762 The Cliffspring River] \\ Turn in [QT97926 Making Do] \\ Accept [QA4763 The Blackwood Corrupted]
 [A !NightElf][G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT4762 The Cliffspring River] \\ Accept [QA4763 The Blackwood Corrupted]
 [A Cooking10][A IT5469>4][G 37.7,40.7 Darkshore]Talk to *Alanndarian Nightsong* \\ Accept [QA2178 Easy Strider Living] \\ Turn in [QT2178 Easy Strider Living]
+[A NightElf,Skyborne][A Druid][OC][L 37.7,40.7 Darkshore]Talk to *Alanndarian Nightsong* \\ Turn in [QT6122 The Principal Source]
 [A Druid][OC][L 37.7,40.7 Darkshore]Talk to *Alanndarian Nightsong* \\ Accept [QA6123 Gathering the Cure]
 [A Human,Dwarf,Gnome,Skyborne][OC][L 37.44,41.84 Darkshore]Talk to *Archaeologist Hollee* \\ Accept [QA729 The Absent Minded Prospector] \\ (Only if Cleansing of the Infected is complete)
 [G 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Turn in [QT982 Deep Ocean, Vast Sea]

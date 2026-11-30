@@ -93,7 +93,7 @@ Guidelime.registerGuide([==[
 [A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Rapport de Farren* \\ *Lettre astucieusement codée* \\ *Granit d'Alterac*[TAR2456-]
 [OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Déposer tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés[TAR2456-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter *Breuvage de respiration aquatique* à l'hôtel des ventes \\ Récupérer [CI5996,1][TAR15659-]
-[A Shaman][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter des *Ecailles de poisson brillantes* à l'hôtel des ventes. Prendre une pile s'ils sont bon marché \\ Récupérer [CI17057,10][TAR15659-]
+[A Shaman][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter des *Ecailles de poisson brillantes* à l'hôtel des ventes. Prendre une pile de 20 s'ils sont bon marché \\ Récupérer [CI17057,10][TAR15659-]
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent
 [A Paladin][G 49.71,48.63,10 Stormwind City][G 49.6,49.83 Stormwind City]Parler à *Arthur le Fidèle* \\ [T]Apprendre vos sorts de classe[TAR5491-]
 [A Priest][G 49.5,45.22 Stormwind City]Parler à *Frère Joshua* \\ [T]Apprendre vos sorts de classe[TAR5489-]

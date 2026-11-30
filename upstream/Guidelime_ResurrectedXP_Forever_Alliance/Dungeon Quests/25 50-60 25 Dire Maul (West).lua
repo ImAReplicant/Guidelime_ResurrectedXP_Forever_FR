@@ -1,5 +1,5 @@
 Guidelime.registerGuide([==[
-[N 56-60 23 Dire Maul (West)][GL OFF]
+[N 56-60 25 Dire Maul (West)][GL OFF]
 [D RestedXP Forever dungeon quest guides: pick up and complete all quests for one dungeon. Converted from the RestedXP guide for Guidelime. Start at level 56 or higher for all required pickups.]
 [GA Alliance]
 [OC]Travel to Feralas

@@ -63,7 +63,7 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][G 42.5,71.7 Ashenvale]Se rendre aux Serres-Rocheuses
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][G 42.5,71.7 Ashenvale]Se rendre aux Serres-Rocheuses
 [O]Tuer *Jeunes Ailes-fière*. Les fouiller pour leurs *Glandes à venins d'Aile-fière* \\ [QC1134,1 Les Ailes-fières des Serres-Rocheuses]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 59.9,66.84 Stonetalon Mountains]Parler à *Kaela Ombrelance* \\ Rendre [QT1070 De garde dans les Serres-Rocheuses] \\ Accepter [QA1085 De garde dans les Serres-Rocheuses]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 59.9,66.84 Stonetalon Mountains]Parler à *Kaela Ombrelance* \\ Rendre [QT1070 De garde dans les Serres-Rocheuses] \\ Accepter [QA1085 De garde dans les Serres-Rocheuses] \\ Tick this step if Kaela does not offer it.
 [A Warlock][G 59.52,67.15 Stonetalon Mountains]Parler à *Gaxim Larguerouille* \\ Rendre [QT1085 De garde dans les Serres-Rocheuses] \\ Accepter [QA1071 Du répit pour un gnome]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 59.52,67.15 Stonetalon Mountains]Parler à *Gaxim Larguerouille* \\ Rendre [QT1085 De garde dans les Serres-Rocheuses] \\ Accepter [QA1071 Du répit pour un gnome]
 [A Warlock][G 58.99,62.6 Stonetalon Mountains]Parler à *Ziz Fizzik* \\ Accepter [QA1093 Super-Découpeur 6000]

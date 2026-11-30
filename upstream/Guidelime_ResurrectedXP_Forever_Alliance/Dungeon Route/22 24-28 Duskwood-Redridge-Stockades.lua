@@ -147,7 +147,7 @@ Guidelime.registerGuide([==[
 [G 52.51,70.27,10 Stormwind City][G 51.48,69.39 Stormwind City]Talk to *Warden Thelwater* \\ Accept [QA387 Quell The Uprising] \\ Turn in [QT389 Bazil Thredd] \\ Accept [QA391 The Stockade Riots]
 [OC][L 50.5,66.5 Stormwind City]Find a group for The Stockades. Zone in once your group is ready
 [O]Kill the *Defias*. Loot them for their *Bandanas* \\ [QC387,1 Quell The Uprising] \\ [QC387,2 Quell The Uprising] \\ [QC387,3 Quell The Uprising] \\ [QC388,1 The Color of Blood]
-Kill *Bazil Thredd* on the east prison wing. Loot him for his *Head* \\ Ensure you have 3 *Silk Cloth* for the follow up of this quest chain \\ [QC391,1 The Stockade Riots] \\ Collect [CI4306,3]
+Kill *Bazil Thredd* on the east prison wing. Loot him for his *Head* \\ Note: you will need 3 *Silk Cloth* later in Stormwind for the follow-up chain (you can buy them from the Auction House later) \\ [QC391,1 The Stockade Riots]
 Finish this before you go on \\ Kill *Targorr the Dread*. Loot him for his *Head*. *Targorr* has a random spawn location \\ Kill *Dextren Ward* on the west prison wing. Loot him for his *Hand* \\ [QC386,1 What Comes Around...] \\ [QC377,1 Crime and Punishment]
 [G 51.48,69.39 Stormwind City]Talk to *Warden Thelwater* \\ Turn in [QT387 Quell The Uprising] \\ Turn in [QT391 The Stockade Riots] \\ Accept [QA392 The Curious Visitor]
 [G 42.53,72.35 Stormwind City]Talk to *Caretaker Folsom* \\ Turn in [QT70 The Legend of Stalvan] \\ Accept [QA72 The Legend of Stalvan]

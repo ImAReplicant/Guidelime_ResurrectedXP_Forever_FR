@@ -8,10 +8,10 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][G 67.48,51.3 Dustwallow Marsh]Aller à l'endroit indiqué
 [A Warlock][OC][L 67.48,51.3 Dustwallow Marsh]Parler à *Baldruc* \\ Prendre le vol vers [F]Cabestan[TAR4321-]
 [A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Taillevide* \\ Rendre [QT4965 Connaissance de l'Orbe d'Orahil]
-[A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Taillevide* \\ Accepter [QA1799 Fragments de l'Orbe d'Orahil]
+[A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Taillevide* \\ Accepter [QA1799 Fragments de l'Orbe d'Orahil] \\ Tick this step if Menara does not offer it.
 [A Warlock][G 62.63,35.5 The Barrens]Parler à *Strahad Farsan* \\ Rendre [QT4487 Invoquer un Palefroi corrompu]
 [A Warlock][G 62.63,35.5 The Barrens]Parler à *Strahad Farsan* \\ Accepter [QA4490 Invoquer un Palefroi corrompu] \\ Rendre [QA4490-][QT4490 Invoquer un Palefroi corrompu]
-[A Warlock][O][L 62.64,35.3 The Barrens]Si vous voulez la voie du chien de gangre, parler à *Acolyte Wytula* et accepter [QA4962 Un éclat de gangrechien]. Cocher cette offre facultative si vous avez choisi une autre voie.
+[A Warlock][O][L 62.64,35.3 The Barrens]Si vous voulez la voie du chien de gangre, parler à *Acolyte Wytula* et accepter [QA4962 Un éclat de gangrechien]. If you prefer the Infernal path instead, speak to *Acolyte Magaz* in the same tower for optional [QA4963 Un éclat d'infernal]. Tick this optional offer if you chose the other path or neither.[TAR6252-]
 [A Warlock][G 67.48,51.3,65 Dustwallow Marsh]Retourner à Theramore. Prendre le vol depuis *Bragok* à Cabestan ou un autre itinéraire si vous n'avez pas le point de vol.
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Parler à *Docteur Gustaf VanHowzen* \\ Accepter [QA6624 Triage]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Canaliser *Bandage de Triage* sur *Alliance Soldiers*. Priorité à *Bandage de Triage* d'abord \\ [QC6624,1 Triage][UI16991-]
@@ -38,7 +38,7 @@ Guidelime.registerGuide([==[
 [OC][L 45.22,24.23 Dustwallow Marsh]Parler à *Dame Jaina Portvaillant* \\ Rendre [QA1267-][QT1267 Un diplomate a disparu]
 [OC][G 35.15,38.26 Dustwallow Marsh]Parler à *Pilebou Piessale* \\ Rendre [QT1177 Faim !]
 [OC][G 35.74,53.99,45 Dustwallow Marsh]Se rendre à la tour de Lost Point
-[OC]Abandonner Faim !
+[OC]Abandonner *Faim !* only if it is unfinished and you are skipping it. Keep a completed *Faim !* in your quest log to turn in to *Pilebou Piessale* (35.15,38.26 Dustwallow Marsh).
 [OC][L 36.09,54.3 Dustwallow Marsh]Si *Balos Jacken* est hostile, le combattre jusqu'à 10% de vie pour qu'il se rende. Lui parler ensuite. \\ Rendre [QT1286 Les déserteurs]
 [O][G 36.09,54.3 Dustwallow Marsh]Accepter [QA1287 Les déserteurs] auprès de *Balos Jacken*.
 [G 46.6,50.9,70 Dustwallow Marsh]Tuer *Limons des marais corrosifs*. Les fouiller pour *Épée d'entraînement de Jameson* \\ [QC98233,1 L'épée dans la vase]

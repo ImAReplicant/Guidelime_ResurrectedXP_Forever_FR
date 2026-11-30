@@ -58,6 +58,7 @@ Guidelime.registerGuide([==[
 [G 42.22,52.69 Badlands]Talk to *Martek the Exiled* \\ Turn in [QT1108 Indurium] \\ Accept [QA1137 News for Fizzle] \\ You may have to wait for the roleplay to finish before accepting *News for Fizzle*.
 [O][L 39.32,18.82 Badlands]If you took *Solution to Doom*, open the *Ancient Chest* outside the Uldaman instance and loot the *Tablet of Ryun'eh*. \\ [QC709,1 Solution to Doom]
 [O][L 51.39,76.87 Badlands]Bring the *Tablet of Ryun'eh* to *Theldurin the Lost*. \\ Turn in [QT709 Solution to Doom]
+[O][L 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Accept [QA727 To Ironforge for Yagyin's Digest]
 [A IT3829][G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA713 Coolant Heads Prevail] \\ Turn in [QT713 Coolant Heads Prevail]
 [A IT4389][O][G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA714 Gyro... What?] \\ Turn in [QT714 Gyro... What?]
 [G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA710 Study of the Elements: Rock]
@@ -100,5 +101,6 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC][L 68.47,62.82 Loch Modan]Die on purpose and respawn at the Thelsamar Spirit Healer[TAR6491-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 33.94,50.95 Loch Modan][TAR1572-]Talk to *Thorgrum Borrelson* \\ Fly to [F Ironforge]
 [A Mage][OC]Teleport to Ironforge
+[O][L 50.83,5.62 Ironforge]Once in Ironforge, visit the Forlorn Cavern and talk to *Gerrig Bonegrip* \\ Turn in [QT727 To Ironforge for Yagyin's Digest]
 [A Mage][G 27.17,8.58 Ironforge]Talk to *Dink* \\ [T]Train your class spells[TAR7312-]
 ]==], "RestedXP Forever Speedrun (A)")

@@ -14,7 +14,8 @@ Guidelime.registerGuide([==[
 [OC][L 34.83,49.28 Loch Modan]If *Thelsamar Blood Sausages* is ready, turn it in to *Vidra Hearthstove* in the *Stoutlager Inn*. If the quest is unfinished, continue and use the later hand-in after collecting the ingredients.
 [OC][G 34.76,48.62 Loch Modan]Talk to *Yanni Stoutheart* \\ [V]Buy up to 2 *Small Brown Pouches* from her if needed[TAR1682-]
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][L 35.53,48.4 Loch Modan]Talk to *Innkeeper Hearthstove* \\ [V]Buy *Ice Cold Milk*. Aim to have about 20[TAR6734-]
-[G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Talk to *Mountaineer Kadrell* \\ *Mountaineer Kadrell* patrols the road through Thelsamar \\ Accept [QA416 Rat Catching] \\ Accept [QA1339 Mountaineer Stormpike's Task] \\ If Kadrell will not offer *Mountaineer Stormpike's Task* and you took *Stormpike's Order* early, abandon the Order if it is still in your log, then accept the Task. You can pick up the Order again after turning in the Task.
+[G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Talk to *Mountaineer Kadrell* \\ *Mountaineer Kadrell* patrols the road through Thelsamar \\ Accept [QA416 Rat Catching]
+[OR][L 36.72,41.97 Loch Modan]Talk to *Mountaineer Kadrell* \\ Accept [QA1339 Mountaineer Stormpike's Task][QT1338-] \\ If Kadrell will not offer *Mountaineer Stormpike's Task* and you took *Stormpike's Order* early, abandon *Stormpike's Order* if it is still in your log, then accept the Task. You can pick up the Order again after turning in the Task.
 [G 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Get the [P Thelsamar] flight path[TAR1572-]
 [OC][G 24.78,70.17,10 Loch Modan]Go via this waypoint
 [OC][G 23.73,75.52,15 Loch Modan]Run up the dirt path then drop down into the bunker
@@ -33,8 +34,9 @@ Guidelime.registerGuide([==[
 [A Human,Paladin][G 35.48,16.82,50 Loch Modan]Kill *Tunnel Rats*. Loot them for their *Ears* \\ Ensure you have 10 *Linen Cloth* for your upcoming Paladin class quest \\ [QC416,1 Rat Catching] \\ Collect 10x *Linen Cloth*
 [A NightElf,Dwarf,Gnome,Skyborne,Paladin][G 35.48,16.82,50 Loch Modan]Kill *Tunnel Rats*. Loot them for their *Ears* \\ Ensure you have 10 *Linen Cloth* for your upcoming Paladin class quest \\ [QC416,1 Rat Catching]
 [OC][G 24.13,18.21 Loch Modan]Talk to *Gothor Brumn* \\ [V]Vendor and repair if needed[TAR1362-]
-[A Human][G 24.77,18.4 Loch Modan]Talk to *Mountaineer Stormpike* \\ Turn in [QT307 Filthy Paws] \\ Turn in [QT1339 Mountaineer Stormpike's Task] \\ Accept [QA1338 Stormpike's Order]
-[A Cooking<10][O][L 70.84,51.78 Dun Morogh][L 73.53,50.85 Dun Morogh][L 75.35,48.53 Dun Morogh][L 79.88,46.81 Dun Morogh][L 81.04,43.46 Dun Morogh][L 80.58,36.04 Dun Morogh]Kill *Mountain Boars*. Loot them for their Chunks of Boar Meat \\ Collect [CI769,10] \\ (Skip if you are already in Thelsamar) \\ (Skip if you are already in Algaz Station)
+[A Human][O][OR][L 24.77,18.4 Loch Modan]Talk to *Mountaineer Stormpike* \\ Turn in [QT1339 Mountaineer Stormpike's Task][QT1338-]
+[A Human][G 24.77,18.4 Loch Modan]Talk to *Mountaineer Stormpike* \\ Turn in [QT307 Filthy Paws] \\ Accept [QA1338 Stormpike's Order]
+[A Cooking<10][O][L 25.27,13.89 Loch Modan][L 30.6,16.56 Loch Modan]Kill *Mountain Boars*. Loot them for their Chunks of Boar Meat \\ Collect [CI769,10] \\ (Skip if you are already in Thelsamar) \\ (Skip if you are already in Algaz Station)
 [G 26.9,10.7,90 Loch Modan]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Collect 3x *Bear Meat* \\ Collect 3x *Boar Intestines* \\ Collect 3x *Spider Ichor* \\ [QC418 Thelsamar Blood Sausages]
 [OC]Return to Thelsamar
 [O][L 34.83,49.28 Loch Modan]Enter the *Stoutlager Inn* and talk to *Vidra Hearthstove* \\ Turn in [QT418 Thelsamar Blood Sausages]

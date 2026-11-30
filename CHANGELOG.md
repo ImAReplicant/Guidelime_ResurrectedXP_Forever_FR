@@ -7,6 +7,10 @@ où la version amont est celle de l'addon anglais (`## Version` de son `.toc`).
 La section d'une version est lue par les joueurs : les détails d'outillage (`glossaire/`, `tools/`, `CI`,
 `RAPPORT-`) vont dans le corps du commit, pas ici.
 
+## [1.9.3-fr.1] — 2026-11-30
+
+Guides anglais mis à jour ; traduction française régénérée sur cette version.
+
 ## [1.8.0-fr.7] — 2026-11-28
 
 ### Corrigé

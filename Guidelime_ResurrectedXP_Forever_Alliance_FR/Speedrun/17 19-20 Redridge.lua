@@ -43,7 +43,7 @@ Guidelime.registerGuide([==[
 [G 66.55,73.35 Stormwind City]Parler à *Elaine Trias* \\ Rendre [QT97222 Livraison au corps de garde]
 [A Human,Dwarf,Gnome][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
 [A Human,Dwarf,Gnome][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers les Carmines [F]Comté-du-Lac[TAR352-]
-[A NightElf][OC][G 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le [P Stormwind] Point de vol \\ Si vous connaissez déjà ce point de vol, continuer à pied jusqu'aux Carmines.[TAR352-]
+[A NightElf,Skyborne][OC][G 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le [P Stormwind] Point de vol \\ Si vous connaissez déjà ce point de vol, continuer à pied jusqu'aux Carmines.[TAR352-]
 [A NightElf,Skyborne][OC][G 33.01,50.99 Elwynn Forest]Sortir de Hurlevent
 [A NightElf,Skyborne][G 16,66,330 Redridge Mountains]Suivre la route à l'est de la forêt d'Elwynn jusqu'aux Carmines. Si vous contournez cette partie des Carmines, cocher cette étape.
 [G 10.37,71.26 Redridge Mountains]Parler à *Garde Parker* \\ Accepter [QA244 Des gnolls encombrants]
@@ -124,10 +124,10 @@ Guidelime.registerGuide([==[
 [A Druid][OC][G 44.15,45.23 Moonglade]Aller à l'endroit indiqué
 [A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus [F]Teldrassil[TAR11800-]
 [A Druid][G 35.34,8.28 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT98397 En route vers Darnassus]
-[A Druid][OC]Retourner à l'auberge [H Lakeshire] si vous y êtes encore lié, puis voler de Comté-du-Lac à Hurlevent. Si votre pierre de foyer est indisponible, aller de Darnassus par le village de Rut'theran, Auberdine et le port de Menethil, puis prendre le tram de Forgefer à Hurlevent.
+[A Druid][G 50,50,500 Stormwind City]Retourner à l'auberge [H Lakeshire] si vous y êtes encore lié, puis voler de Comté-du-Lac à Hurlevent. Si votre pierre de foyer est indisponible, aller de Darnassus par le village de Rut'theran, Auberdine et le port de Menethil, puis prendre le tram de Forgefer à Hurlevent.
 [OC][G 25.5,59.42 Redridge Mountains]Aller à l'endroit indiqué
-[OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le vol vers [F Stormwind][TAR931-]
-[G 50,50,500 Stormwind City]Rejoindre Hurlevent. Si vous passez volontairement cette visite, cocher cette étape.
+[OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le vol vers [F Stormwind] \\ (If you do not know the Stormwind flight path yet, walk west overland through Elwynn Forest to Stormwind City)[TAR931-]
+[G 50,50,500 Stormwind City]Reach Stormwind City (via flight or by walking west overland through Elwynn Forest). If you are deliberately bypassing this visit, tick this step.
 [A Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ Acheter *Epée longue* et l'équiper au niveau 21 \\ Acheter quelque chose à l'hôtel des ventes s'il y a moins cher ou mieux \\ Récupérer [CI923,1] \\ (uniquement si vous avez au moins 87 pièces d'argent et 43 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
 [A Rogue][A IT923][OC]Équiper *Epée longue* \\ (si c'est une amélioration) \\ (à partir du niveau 21)[UI923-]
 [OC][L 62.63,34.11 Stormwind City]Parler à *Shoni la Silencieuse* \\ Rendre [QT2040 Assaut souterrain]

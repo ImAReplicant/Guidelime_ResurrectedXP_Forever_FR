@@ -75,6 +75,6 @@ Guidelime.registerGuide([==[
 [A Druid][G 52.53,40.56 Moonglade]Teleport to Moonglade \\ Talk to *Loganaar* \\ [T]Train your class spells[TAR12042-]
 [A Warrior,Rogue][OC]Hearth to [H Southshore] if you are far away from the Flight Path \\ Buy food if needed
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC]Hearth to [H Southshore] if you are far away from the Flight Path \\ Buy food/water if needed
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 49.34,52.27 Hillsbrad Foothills][L 45.73,46.09 Arathi Highlands][TAR2432-]Talk to *Darla Harris* or *Cedrik Prose* \\ Fly to [F Wetlands]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 49.34,52.27 Hillsbrad Foothills][L 45.73,46.09 Arathi Highlands][TAR2432-][TAR2835-]Talk to *Darla Harris* or *Cedrik Prose* \\ Fly to [F Wetlands]
 [A Hunter][L 45.73,46.09 Arathi Highlands][TAR2835-]Talk to *Cedrik Prose* \\ Fly to [F Wetlands]
 ]==], "RestedXP Forever Speedrun (A)")

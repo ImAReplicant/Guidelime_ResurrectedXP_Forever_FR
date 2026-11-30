@@ -17,7 +17,7 @@ When at the start of the instance, take the first left. Once you reach the Vine 
 Kill *Charlga Razorflank*. Loot her for *Razorflank's Medallion* \\ [QC1101,1 The Crone of the Kraul]
 Talk to *Heralath Fallowbrook* and *Willix the Importer* \\ Accept [QA1142 Mortality Wanes] \\ Accept [QA1144 Willix the Importer]
 [OC]Kill all *Monsters* inside of RFK. Loot them for *Treshala's Pendant* \\ [QC1142,1 Mortality Wanes]
-Escort *Willix the Importer* through Razorfen Krual \\ Ensure you stay close to *Willix* otherwise the quest may not complete! \\ [QC1144,1 Willix the Importer]
+Escort *Willix the Importer* through Razorfen Kraul toward the dungeon exit \\ Stay close to *Willix* until the escort completes, then talk to him to turn in the quest \\ [QC1144,1 Willix the Importer]
 [OC]Kill all *Monsters* inside of RFK. Loot them for *Treshala's Pendant* \\ [QC1142,1 Mortality Wanes]
 Talk to *Willix the Importer* \\ Turn in [QT1144 Willix the Importer]
 Kill all *Monsters* inside of RFK. Loot them for *Treshala's Pendant* \\ [QC1142,1 Mortality Wanes]

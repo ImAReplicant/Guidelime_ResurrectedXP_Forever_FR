@@ -1,5 +1,5 @@
 Guidelime.registerGuide([==[
-[N 57-60 21 Stratholme][GL OFF]
+[N 57-60 23 Stratholme][GL OFF]
 [D RestedXP Forever dungeon quest guides: pick up and complete all quests for one dungeon. Converted from the RestedXP guide for Guidelime. Start at level 57 or higher for all required pickups.]
 [GA Alliance]
 If you have not finished Kirtonos the Herald, run Scholomance first to start the Doctor Theolen Krastinov chain that leads to Stratholme. Tick this step when you are ready for Stratholme.
@@ -55,9 +55,9 @@ Kill *Undead*. Loot them for their *Plagued Flesh Samples* \\ [QC5212,1 The Fles
 [OC]Equip the *Spectral Essence* you received from the previous quest to be able to see *Magistrate Marduke* \\ If you lost it you can ask *Eva Sarkhoff* for another[UI13544-]
 [G 70.54,73.99 Western Plaguelands]Talk to *Magistrate Marduke* \\ Turn in [QT5465 Soulbound Keepsake] \\ Accept [QA5466 The Lich, Ras Frostwhisper][UI13544-]
 [OC]Find a group for Scholomance now if you wish to complete the final quest of the chain "The Lich, Ras Frostwhisper"
-Use the *Soulbound Keepsake* on *Ras Frostwhisper* \\ Kill *Ras Frostwhisper* inside Scholomance. Loot him for his *Head* \\ [QC5466,1 The Lich, Ras Frostwhisper][UI13752-]
-[OC][G 70.22,73.71,50 Western Plaguelands]Return to *Magistrate Marduke* outside the instance
+[O]Use the *Soulbound Keepsake* on *Ras Frostwhisper* \\ Kill *Ras Frostwhisper* inside Scholomance. Loot him for his *Head* \\ Leave or tick this step off if you are deferring the optional Scholomance revisit \\ [QC5466,1 The Lich, Ras Frostwhisper][UI13752-]
+[OC][L 70.22,73.71 Western Plaguelands]Return to *Magistrate Marduke* outside the instance
 [OC]Equip the *Spectral Essence* you received to be able to see *Magistrate Marduke* \\ If you lost it you can ask *Eva Sarkhoff* for another[UI13544-]
-[OC][G 70.54,73.99 Western Plaguelands]Talk to *Magistrate Marduke* \\ Turn in [QT5466 The Lich, Ras Frostwhisper][UI13544-]
+[OC][L 70.54,73.99 Western Plaguelands]Talk to *Magistrate Marduke* \\ Turn in [QT5466 The Lich, Ras Frostwhisper][UI13544-]
 You have completed the Stratholme quest guide. Please select a new guide
 ]==], "RestedXP Forever Dungeon Quests (A)")
