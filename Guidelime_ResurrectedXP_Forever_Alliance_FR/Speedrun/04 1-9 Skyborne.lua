@@ -105,7 +105,7 @@ Cliquer sur *Cristaux* \\ Compter environ 10 pierres cassées, mais il peut en f
 [OC][G 37.04,32.93,20 Zephras Isle]Tuer *Malduko Fracasse-nuage*. \\ [QC92544,3 Voyous al'aketh]
 [OC][G 36.03,33.55,50 Zephras Isle]Se rendre au niveau supérieur du temple
 [G 36.03,33.55 Zephras Isle]Tuer *Malduko Fracasse-nuage* au sommet du temple. \\ [QC92544,3 Voyous al'aketh]
-[OC][L 35.57,33.84 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si Read Ley Line est disponible)
+[OC][L 35.57,33.84 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si Lecture des lignes telluriques est disponible)
 [OC][L 35.33,34.19 Zephras Isle]Faire le tour de cette zone
 [G 35.33,34.19,30 Zephras Isle]Tuer *Brutes al'aketh* et *Néophytes al'aketh*. \\ Renouveler *Lecture des lignes telluriques* près de la ligne tellurique \\ [QC92544,1 Voyous al'aketh] \\ [QC92544,2 Voyous al'aketh]
 [XP5+1740 Farmer jusqu'au niveau 5, 1740+/2800 xp, pour atteindre le niveau 6 après les rendus du village suivant et pouvoir apprendre de nouveaux sorts.]
@@ -155,7 +155,7 @@ Cliquer sur *Cristaux* \\ Compter environ 10 pierres cassées, mais il peut en f
 [OC]Tuer *Bennic « Mauvais vent »*. \\ [QC92517,2 L'élément du crime]
 [OC][G 48.81,36.43,10 Zephras Isle][G 49.35,35.79,15 Zephras Isle]Suivre les points de passage lime dans l'ordre
 [OC][G 49.54,34.33,70 Zephras Isle]Entrer dans la grotte
-[OC][L 50.59,33.51 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si vous êtes dans la cache des bandits) \\ (uniquement si Read Ley Line est disponible)
+[OC][L 50.59,33.51 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si vous êtes dans la cache des bandits) \\ (uniquement si Lecture des lignes telluriques est disponible)
 [G 50.68,34.21 Zephras Isle]Tuer *Bennic « Mauvais vent »*. \\ [QC92517,2 L'élément du crime]
 [G 50.27,33.41,25 Zephras Isle]Tuer *Bandits des hautes-terres*. Les fouiller pour *Pierre de vent chapardée*. \\ [QC92517,1 L'élément du crime] \\ [QC93319,1 Les pierres de vent chapardées]
 [G 50.27,33.41,25 Zephras Isle]Tuer *Bandits des hautes-terres* ici. \\ [QC92517,1 L'élément du crime]
@@ -205,7 +205,7 @@ Rester assis jusqu'à validation. Si bouger ou sauter interrompt votre repos, s'
 [A Leatherworking1][OC][L 41.66,44.78 Zephras Isle]Parler à *Raan Aile-sauvage* \\ Accepter [QA97969 Introduction au camping : le travail du cuir]
 [OC]Si une Tornade est proche, la toucher pour gagner +40% de vitesse de déplacement pendant 5 minutes. Infliger des dégâts annule l'effet.
 [OC]Tuer *Voyant novice des Sculpte-vents tué*. \\ [QC94413,1 Un affront magique]
-[OC][L 39,47.37 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si Read Ley Line est disponible)
+[OC][L 39,47.37 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ (uniquement si Lecture des lignes telluriques est disponible)
 [G 37.96,46.86,40 Zephras Isle]Tuer *Voyant novice des Sculpte-vents tué*. \\ [QC94413,1 Un affront magique]
 [OC][L 36.44,50.93 Zephras Isle]Sauter de la montagne et utiliser *Marche sur l'air* pour voler vers le point de passage. \\ Attention près du point de passage : deux gryphons patrouillent la zone. \\ (uniquement si Marche sur l'air est disponible)
 [OC][L 36.44,50.93 Zephras Isle]Faire le tour de cette zone
@@ -277,7 +277,7 @@ Tuer *Jeunes hippogriffes*, *Protecteurs hippogriffes* et *Matriarche hippogriff
 [O]Tuer *Mandes-foudre al'aketh*. Les fouiller pour *Fournitures de Shen'dar volées*. \\ *Mandes-foudre al'aketh* lancent *Nuage d'éclairs*. Sortir du nuage sans aggro les ennemis proches. \\ Cliquer sur *Caches de fournitures* (petits sacs). \\ [QC92550,1 Malheur dans les hautes-terres] \\ [QC92551,1 Fournitures volées]
 [O]Tuer *Foudre vivante*. \\ Attention : *Foudre vivante* utilisent une capacité similaire à Coup de tonnerre qui inflige trois fois leurs dégâts de mêlée en un seul coup. \\ [QC92550,2 Malheur dans les hautes-terres]
 [OC][L 50.29,56.95 Zephras Isle]Sauter de la tour et utiliser *Marche sur l'air* pour voler vers le point de passage. \\ (uniquement si Fournitures volées n'est pas encore terminée) \\ (uniquement si Marche sur l'air est disponible)
-[OC][L 48.36,58.49 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ Si une Tornade est proche, la toucher pour gagner +40% de vitesse de déplacement pendant 5 minutes. Infliger des dégâts annule l'effet. \\ (uniquement si Read Ley Line est disponible)
+[OC][L 48.36,58.49 Zephras Isle]Utiliser *Lecture des lignes telluriques* pour +100% de régénération passive de mana et de vie. \\ Si une Tornade est proche, la toucher pour gagner +40% de vitesse de déplacement pendant 5 minutes. Infliger des dégâts annule l'effet. \\ (uniquement si Lecture des lignes telluriques est disponible)
 [G 50.38,56.93 Zephras Isle]Tuer *Commandant Cyclas*. Le fouiller pour *Tête du commandant Cyclas*. \\ [QC92550,3 Malheur dans les hautes-terres]
 [OC][L 49.88,56.54 Zephras Isle]Faire le tour de cette zone
 Tuer *Mandes-foudre al'aketh*. Les fouiller pour *Fournitures de Shen'dar volées*. \\ *Mandes-foudre al'aketh* lancent *Nuage d'éclairs*. Sortir du nuage sans aggro les ennemis proches. \\ Cliquer sur *Caches de fournitures*. \\ [QC92550,1 Malheur dans les hautes-terres] \\ [QC92551,1 Fournitures volées]
