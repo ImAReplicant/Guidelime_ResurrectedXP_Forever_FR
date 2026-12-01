@@ -117,6 +117,8 @@ rouge (`release.py --selftest` exige cette section). La section créée est un *
 - **Ne jamais traduire** les noms de zones dans `[G …]`/`[L …]`, les classes/races de `[A …]`/`[GA …]`,
   ni `[F …]`/`[P …]` (clés de recherche de Guidelime). `[S …]`/`[H …]` restent en anglais par choix.
 - Pas de commentaire dans le code Python/Lua produit ; les commentaires existants expliquent un « pourquoi ».
+  Le JSON du glossaire n'en porte pas non plus : la justification d'un nom ajouté à la main va dans
+  `glossaire/PREUVES-noms.md` (table nom → forme composée du client → `type:id`), que la chaîne ne lit pas.
 - `glossaire/trad/` est fusionné **par paliers**, pas par nom de fichier : `manuel/`, puis `machine/`
   (`wowhead.json`, `client.json`, `sv.json`), puis `correction/`. Une clé du palier suivant écrase celle
   du précédent ; le nom d'un fichier ne porte aucune priorité. `merge_trad()` **fait échouer le build**
