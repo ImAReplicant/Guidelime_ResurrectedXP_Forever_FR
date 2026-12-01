@@ -9,7 +9,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | Element | Distincts | Traduits | Reste | Occurrences restantes |
 |---|---|---|---|---|
 | Clauses | 4440 | 4440 | 0 | 0 / 39769 (0.0%) |
-| Noms | 4117 | 3886 | 231 | 567 / 25581 (2.2%) |
+| Noms | 4117 | 3887 | 230 | 562 / 25581 (2.2%) |
 | Titres de quetes | 1507 | 1377 | 130 | 866 / 14622 (5.9%) |
 | Titres de quetes cites dans la prose | 226 | 226 | 0 | 0 / 745 (0.0%) |
 | Descriptions de guides | 4 | 4 | 0 | 0 / 123 (0.0%) |
@@ -20,7 +20,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 ## Clauses restees en anglais (0)
 
 
-## Noms restes en anglais (231)
+## Noms restes en anglais (230)
 
 - `Rudra` (10)
 - `Kaylaena` (8)
@@ -36,7 +36,6 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Scalps` (5)
 - `Shadowforge Dwarves` (5)
 - `Trogg Stone Teeth` (5)
-- `Tusk` (5)
 - `Armbands` (4)
 - `Blackrock Orcs` (4)
 - `Bloodsail` (4)

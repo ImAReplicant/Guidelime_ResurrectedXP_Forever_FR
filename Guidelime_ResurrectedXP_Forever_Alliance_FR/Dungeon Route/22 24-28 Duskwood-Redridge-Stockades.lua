@@ -107,7 +107,7 @@ Guidelime.registerGuide([==[
 [OC][L 79.8,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Rendre [QT177 Les yeux dans les étoiles]
 [OC][L 77.49,44.29 Duskwood]Parler à *Felicia Maline* \\ Prendre le vol vers les Carmines [F]Comté-du-Lac \\ (ignorer si vous êtes au-dessus du niveau 25)[TAR2409-]
 [G 16.76,46.32 Redridge Mountains]Parler à *Martie Jainrose* \\ Accepter [QA34 Un indésirable] \\ (ignorer si vous êtes au-dessus du niveau 25 : cocher l'étape)
-[G 10.59,49.3 Redridge Mountains]Tuer *Fouailleventre*. Le fouiller pour son *Tusk* \\ [QC34,1 Un indésirable]
+[G 10.59,49.3 Redridge Mountains]Tuer *Fouailleventre*. Le fouiller pour son *Défense* \\ [QC34,1 Un indésirable]
 [G 16.76,46.32 Redridge Mountains]Parler à *Martie Jainrose* \\ Rendre [QT34 Un indésirable]
 [G 21.17,46.58 Redridge Mountains]Parler à *Garde Berton* \\ Accepter [QA386 Ce qui se passait ailleurs…]
 [A Priest,Mage,Warlock][OC][L 21.71,44.8 Redridge Mountains]Parler à *Brianna l'aubergiste* \\ Acheter *Nectar sucré* chez elle s'il vous faut de l'eau niveau 25 \\ Récupérer [CI1708,20] \\ (à partir du niveau 25)[TAR6727-]
@@ -234,7 +234,7 @@ Terminer ceci avant de continuer \\ Tuer *Targorr le Terrifiant*. Le fouiller po
 [G 21.66,46.43 Redridge Mountains]Cliquer sur *Avis de recherche* \\ Accepter [QA180 ON RECHERCHE : lieutenant Fangore] \\ (ignorer si vous êtes au-dessus du niveau 27 : cocher l'étape)
 [O][L 21.17,46.58 Redridge Mountains]Parler à *Garde Berton* \\ Rendre [QT386 Ce qui se passait ailleurs…]
 [G 16.76,46.32 Redridge Mountains]Parler à *Martie Jainrose* \\ Accepter [QA34 Un indésirable] \\ (ignorer si vous êtes au-dessus du niveau 27 : cocher l'étape)
-[G 10.59,49.3 Redridge Mountains]Tuer *Fouailleventre*. Le fouiller pour son *Tusk* \\ [QC34,1 Un indésirable]
+[G 10.59,49.3 Redridge Mountains]Tuer *Fouailleventre*. Le fouiller pour son *Défense* \\ [QC34,1 Un indésirable]
 [OC][G 16.76,46.32 Redridge Mountains]Parler à *Martie Jainrose* \\ Rendre [QT34 Un indésirable]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Druid][O][G 75.08,37.05 Redridge Mountains]Tuer *Lieutenant Tripecroc*. Le fouiller pour sa *Patte* \\ *Lieutenant Tripecroc* engage le combat avec 2 *Gnolls* supplémentaires \\ [QC180,1 ON RECHERCHE : lieutenant Fangore]
 [A Priest,Warlock][O][G 75.08,37.05 Redridge Mountains]Tuer *Lieutenant Tripecroc*. Le fouiller pour sa *Patte* \\ *Lieutenant Tripecroc* engage le combat avec 2 *Gnolls* supplémentaires \\ *Lieutenant Tripecroc* est immunisé aux dégâts d'Ombre. S'assurer d'avoir des membres de groupe qui peuvent aider, sinon vous pouvez ignorer cette étape \\ [QC180,1 ON RECHERCHE : lieutenant Fangore]

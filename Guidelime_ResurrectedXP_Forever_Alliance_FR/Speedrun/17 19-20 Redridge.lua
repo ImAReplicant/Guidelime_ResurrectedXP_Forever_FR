@@ -59,7 +59,7 @@ Guidelime.registerGuide([==[
 [G 22.26,44.07,8 Redridge Mountains][G 21.39,45.34 Redridge Mountains]Parler à *Wiley le noir* à l'étage \\ Rendre [QT65 La Confrérie défias]
 [G 17.58,43.83 Redridge Mountains]Parler à *Chef Breanna* \\ Accepter [QA92 Goulash des Carmines]
 [A Warlock][G 16.76,46.32 Redridge Mountains]Parler à *Martie Jainrose* \\ Accepter [QA34 Un indésirable]
-[A Warlock][G 10.59,49.3 Redridge Mountains]Tuer *Fouailleventre*. Le fouiller pour son *Tusk* \\ Kiter *Fouailleventre* jusqu'à Comté-du-Lac pour que les *Guards* vous aident à tuer *Fouailleventre* \\ Cette quête est TRÈS difficile. Vous pouvez ignorer cette étape et revenir plus tard \\ [QC34,1 Un indésirable] \\ Vidéo explicative : https://youtu.be/6JE967OG3CU?t=1845
+[A Warlock][G 10.59,49.3 Redridge Mountains]Tuer *Fouailleventre*. Le fouiller pour son *Défense* \\ Kiter *Fouailleventre* jusqu'à Comté-du-Lac pour que les *Guards* vous aident à tuer *Fouailleventre* \\ Cette quête est TRÈS difficile. Vous pouvez ignorer cette étape et revenir plus tard \\ [QC34,1 Un indésirable] \\ Vidéo explicative : https://youtu.be/6JE967OG3CU?t=1845
 [A Warlock][O][L 16.76,46.32 Redridge Mountains]Si vous avez *Défense de Fouailleventre*, parler à *Martie Jainrose* \\ Rendre [QT34 Un indésirable]
 [A Rogue][G 22.98,52.02 Redridge Mountains]Parler à *Lucius* \\ Rendre [QT2281 Le Rendez-vous des Carmines] \\ Accepter [QA2282 La scierie d'Alther]
 [G 24.22,53.63 Redridge Mountains]Parler à *Shawn* \\ Accepter [QA3741 Le collier d'Hilary]

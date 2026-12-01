@@ -152,7 +152,7 @@ Guidelime.registerGuide([==[
 [OC][L 27.01,48.7 Redridge Mountains]Parler à *Contremaître Oslow* \\ Accepter [QA98386 La scierie d'Alther] \\ (ignorer si vous êtes au-dessus du niveau 25)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 16.76,46.32 Redridge Mountains]Parler à *Martie Jainrose* \\ Accepter [QA34 Un indésirable] \\ (ignorer si vous êtes au-dessus du niveau 25 : cocher l'étape)
 [A Hunter][G 16.76,46.32 Redridge Mountains]Parler à *Martie Jainrose* \\ Accepter [QA34 Un indésirable] \\ (ignorer si vous êtes au-dessus du niveau 26 : cocher l'étape)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 10.59,49.3 Redridge Mountains]Tuer *Fouailleventre*. Le fouiller pour son *Tusk* \\ [QC34,1 Un indésirable]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 10.59,49.3 Redridge Mountains]Tuer *Fouailleventre*. Le fouiller pour son *Défense* \\ [QC34,1 Un indésirable]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 16.76,46.32 Redridge Mountains]Parler à *Martie Jainrose* \\ Rendre [QT34 Un indésirable]
 [A Priest,Mage,Warlock][OC][L 21.71,44.8 Redridge Mountains]Parler à *Brianna l'aubergiste* \\ Acheter *Nectar sucré* chez elle s'il vous faut de l'eau niveau 25 \\ Récupérer [CI1708,20] \\ (uniquement si vous êtes aux Carmines) \\ (à partir du niveau 25)[TAR6727-]
 [A Hunter][G 21.66,46.43 Redridge Mountains]Cliquer sur *Avis de recherche* \\ Accepter [QA180 ON RECHERCHE : lieutenant Fangore] \\ (ignorer si vous êtes au-dessus du niveau 27 : cocher l'étape)
@@ -286,7 +286,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 21.66,46.43 Redridge Mountains]Cliquer sur *Avis de recherche* \\ Accepter [QA180 ON RECHERCHE : lieutenant Fangore] \\ (ignorer si vous êtes au-dessus du niveau 27 : cocher l'étape)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 21.17,46.58 Redridge Mountains]Parler à *Garde Berton* \\ Rendre [QT386 Ce qui se passait ailleurs…] \\ (ignorer si vous êtes au-dessus du niveau 27)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 16.76,46.32 Redridge Mountains]Parler à *Martie Jainrose* \\ Accepter [QA34 Un indésirable] \\ (ignorer si vous êtes au-dessus du niveau 27 : cocher l'étape)
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 10.59,49.3 Redridge Mountains]Tuer *Fouailleventre*. Le fouiller pour son *Tusk* \\ [QC34,1 Un indésirable]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 10.59,49.3 Redridge Mountains]Tuer *Fouailleventre*. Le fouiller pour son *Défense* \\ [QC34,1 Un indésirable]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][G 16.76,46.32 Redridge Mountains]Parler à *Martie Jainrose* \\ Rendre [QT34 Un indésirable]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][L 22.49,21.78 Redridge Mountains]Tuer *Couineur*. Le fouiller pour sa *Patte* \\ N'aggro que *Couineur* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ [QC126,1 Les collines aux hurlements]
 [A Mage][OC][L 22.49,21.78 Redridge Mountains]Tuer *Couineur*. Le fouiller pour sa *Patte* \\ N'aggro que *Couineur* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ Le split pull avec *Blizzard* ou *Choc de flammes* \\ [QC126,1 Les collines aux hurlements]
