@@ -68,8 +68,17 @@ est identique en frFR. Quand seul le prénom est conservé (`Kaylaena Springwhis
 | `Frederick` | Frederick Stover | `npc:1298` | Frederick Stover |
 | `Skolmin` | Skolmin Goldfury | `npc:5122` | Skolmin Goldfury |
 
+## Pluriels adossés au singulier
+
+| Nom du guide | Forme composée vérifiée | Preuve | Nom frFR du client |
+|---|---|---|---|
+| `Scales` | pluriel de `Scale` | voir `Scale` | Écailles |
+| `Shards` | pluriel de `Shard` | voir `Shard` | Éclats |
+| `Cultists` | pluriel de `Cultist` | voir `Cultist` | Sectateurs |
+| `Monsters` | pluriel de `Monster` | voir `Monster` | Monstres |
+
 ## Noms communs sans forme composée
 
-`Hair` → **Cheveux** : aucun composé du client ne porte ce mot seul, la traduction ne prête pas à
-confusion. Les autres fragments non traduits (`Melee`, `Unstealth`, `patrols`, `Increased Aggro
+`Hair` → **Cheveux** et `Feared` → **Effrayé** : aucun composé du client ne porte ces mots seuls, la
+traduction ne prête pas à confusion (état pour `Feared`, comme `Polymorphed`). Les autres fragments non traduits (`Melee`, `Unstealth`, `patrols`, `Increased Aggro
 Range`) sont des libellés techniques ou d'interface, laissés en anglais volontairement.

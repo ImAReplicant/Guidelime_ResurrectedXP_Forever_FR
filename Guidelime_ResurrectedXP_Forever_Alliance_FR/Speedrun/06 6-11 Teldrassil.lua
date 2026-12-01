@@ -139,9 +139,9 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][O][L 33.62,29.82 Teldrassil]Tuer *Harpies Plume-de-sang*. Les fouiller pour leurs *Ceintures* \\ *Matriarches Plumesangs* lancent *Vague de soins* et *Éclair* qui font très mal. Essayer de les burst rapidement \\ Éviter de les combattre autant que possible \\ [QC937,1 La clairière enchantée]
 [A Priest,Druid][L 33.62,29.82 Teldrassil]Tuer *Harpies Plume-de-sang*. Les fouiller pour leurs *Ceintures* \\ *Matriarches Plumesangs* lancent *Vague de soins* et *Éclair* qui font très mal. Essayer de les burst rapidement \\ Éviter de les combattre autant que possible \\ [QC937,1 La clairière enchantée]
 [A Priest,Druid][G 38.3,34.4 Teldrassil]Parler à *Sentinelle Arynia Eclairciel* \\ Rendre [QT937 La clairière enchantée] \\ Accepter [QA98392 Les ténèbres dans la clairière]
-[A Priest,Druid][G 35,39.2 Teldrassil]Tuer *Hurlehaine*. La fouiller pour sa *Amulette* \\ [QC98392,1 Les ténèbres dans la clairière]
-[A Priest,Druid][G 33.6,35.6 Teldrassil]Tuer *Maîtresse des vents Gaedress*. La fouiller pour sa *Amulette* \\ [QC98392,2 Les ténèbres dans la clairière]
-[A Priest,Druid][G 34.8,28.6 Teldrassil]Tuer *Mère sorcière Arysa*. La fouiller pour sa *Amulette* \\ *Mère sorcière Arysa* et *Matriarches Plumesangs* lancent *Vague de soins* et *Éclair*, qui font très mal. Essayer de les burst rapidement \\ Éviter de combattre les matriarches autant que possible \\ [QC98392,3 Les ténèbres dans la clairière]
+[A Priest,Druid][G 35,39.2 Teldrassil]Tuer *Hurlehaine*. La fouiller pour son *Amulette* \\ [QC98392,1 Les ténèbres dans la clairière]
+[A Priest,Druid][G 33.6,35.6 Teldrassil]Tuer *Maîtresse des vents Gaedress*. La fouiller pour son *Amulette* \\ [QC98392,2 Les ténèbres dans la clairière]
+[A Priest,Druid][G 34.8,28.6 Teldrassil]Tuer *Mère sorcière Arysa*. La fouiller pour son *Amulette* \\ *Mère sorcière Arysa* et *Matriarches Plumesangs* lancent *Vague de soins* et *Éclair*, qui font très mal. Essayer de les burst rapidement \\ Éviter de combattre les matriarches autant que possible \\ [QC98392,3 Les ténèbres dans la clairière]
 [G 34.61,28.79 Teldrassil]Cliquer sur *Plantes aux feuilles étranges* \\ Accepter [QA931 Les racines flamboyantes]
 [A Priest,Druid][G 38.3,34.4 Teldrassil]Parler à *Sentinelle Arynia Eclairciel* \\ Rendre [QT98392 Les ténèbres dans la clairière] \\ Accepter [QA98398 L'arbre de l'Oracle]
 [A Priest,Druid][G 36.97,34.11 Teldrassil]Aller vers *Écorce d'arbre oracle* \\ Rendre [QT98398 L'arbre de l'Oracle] \\ Accepter [QA940 Teldrassil]
@@ -250,9 +250,9 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 38.3,34.4 Teldrassil]Parler à *Sentinelle Arynia Eclairciel* \\ Rendre [QT937 La clairière enchantée] \\ Accepter [QA98392 Les ténèbres dans la clairière]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 37.61,36.78 Teldrassil]Parler à *Sentinelle Eralya Feuillombre* \\ Rendre [QT99073 Soulager le mal]
 [A Hunter][G 37.61,36.78 Teldrassil]Parler à *Sentinelle Eralya Feuillombre* \\ Rendre [QT99073 Soulager le mal]
-[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 35,39.2 Teldrassil]Tuer *Hurlehaine*. La fouiller pour sa *Amulette* \\ [QC98392,1 Les ténèbres dans la clairière]
-[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 33.6,35.6 Teldrassil]Tuer *Maîtresse des vents Gaedress*. La fouiller pour sa *Amulette* \\ [QC98392,2 Les ténèbres dans la clairière]
-[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 34.8,28.6 Teldrassil]Tuer *Mère sorcière Arysa*. La fouiller pour sa *Amulette* \\ [QC98392,3 Les ténèbres dans la clairière]
+[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 35,39.2 Teldrassil]Tuer *Hurlehaine*. La fouiller pour son *Amulette* \\ [QC98392,1 Les ténèbres dans la clairière]
+[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 33.6,35.6 Teldrassil]Tuer *Maîtresse des vents Gaedress*. La fouiller pour son *Amulette* \\ [QC98392,2 Les ténèbres dans la clairière]
+[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 34.8,28.6 Teldrassil]Tuer *Mère sorcière Arysa*. La fouiller pour son *Amulette* \\ [QC98392,3 Les ténèbres dans la clairière]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 38.3,34.4 Teldrassil]Parler à *Sentinelle Arynia Eclairciel* \\ Rendre [QT98392 Les ténèbres dans la clairière] \\ Accepter [QA98398 L'arbre de l'Oracle]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 36.97,34.11 Teldrassil]Aller vers *Écorce d'arbre oracle* \\ Rendre [QT98398 L'arbre de l'Oracle] \\ Accepter [QA940 Teldrassil]
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Softcore][OC]Mourir et réapparaître au cimetière de Darnassus[TAR6491-]
@@ -265,7 +265,7 @@ Guidelime.registerGuide([==[
 [A Warrior][G 70.68,45.38 Darnassus]Parler à *Mydrannul* \\ Accepter [QA6344 Nessa Shadowsong]
 [A Warrior][G 87.8,35.67 Darnassus]Aller aux portes de Darnassus et utiliser *Pendentif lunaire* \\ [QC98067,4 Regard des Sentinelles][UI279378-]
 [A Warrior][OC][G 48.7,62.2,18 Teldrassil]Se diriger vers *Vorlus Vilsabot*
-[A Warrior][G 47.2,63.7 Teldrassil]Tuer *Vorlus Vilsabot*. Le fouiller pour son *Corne* \\ [QC1683,1 Vorlus Vilehoof]
+[A Warrior][G 47.2,63.7 Teldrassil]Tuer *Vorlus Vilsabot*. Le fouiller pour sa *Corne* \\ [QC1683,1 Vorlus Vilehoof]
 [A Warrior][A Softcore][OC][G 43.6,54.3 Teldrassil]Aller à l'endroit indiqué
 [A Warrior][A Softcore][OC][L 43.6,54.3 Teldrassil]Mourir volontairement après la zone des furbolgs et réapparaître à Darnassus
 [A Warrior][A Hardcore][OC][G 82.01,36.7,100 Darnassus]Se rendre à Darnassus

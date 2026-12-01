@@ -38,7 +38,7 @@ Guidelime.registerGuide([==[
 [OC][G 52.7,37.76,20 Ashenvale]Monter ici pour un raccourci
 [G 50.49,39.12 Ashenvale]Cliquer sur *Tome de Mel'Thandris* sur la table \\ [QC1022,1 Le Val hurlant]
 [G 78.32,44.82 Ashenvale]Parler à *Anilia* \\ Rendre [QT1021 Vil satyre ! dryades en danger !] \\ Accepter [QA1031 La branche de Cénarius]
-[G 77.99,42.41 Ashenvale]Tuer *Geltharis*. Le fouiller pour ses *Branches* \\ [QC1031,1 La branche de Cénarius]
+[G 77.99,42.41 Ashenvale]Tuer *Geltharis*. Le fouiller pour sa *Branche* \\ [QC1031,1 La branche de Cénarius]
 [G 85.23,44.71 Ashenvale]Parler à *Kayneth Mortebrise* \\ Rendre [QT4581 Kayneth Stillwind] \\ Accepter [QA1011 Les maladies des Réprouvés]
 [L 11.9,77.57 Azshara][TAR12577-]Parler à *Jarrodenus* \\ Prendre le point de vol d'Azshara \\ Prendre le vol vers [F Ashenvale]
 [G 22.23,52.98 Ashenvale]Parler à *Sentinelle Melyria Ombregivre* \\ Rendre [QT1022 Le Val hurlant] \\ Accepter [QA1037 Velinde Starsong]

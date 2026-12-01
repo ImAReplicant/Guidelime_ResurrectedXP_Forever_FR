@@ -176,7 +176,7 @@ Guidelime.registerGuide([==[
 [O]Tuer *Voraces écorcheurs* et *Soldats oubliés* \\ Attention : ils lancent une maladie de 30 minutes qui réduit votre vitesse de déplacement de 20 % \\ [QC92449,2 Le Fléau, c'est fini] \\ [QC92449,1 Le Fléau, c'est fini] \\ Tuer *Factionnaires éternels* \\ Ce sont des *Gargoyles* inertes qui deviennent hostiles dès que vous vous en approchez ! \\ [QC90865,1 Les ruines ont des yeux] \\ Fouiller *Os blanchis par le soleil* au sol \\ [QC96957,1 Reposer ses vieux os]
 [O]Fouiller *Anneau du soldat tombé au combat* et *Goutte de vie volée* chez *Morts-vivants* dans la zone \\ [QC90702,1 Sépulture profanée] \\ [QC92317,1 Vie volée]
 [O][G 22.91,54.96 Mount Hyjal]Parler à *Vétéran de la Troisième guerre* \\ Il apparaîtra après que vous aurez tué *Morts-vivants* \\ Accepter [QA92100 Ne restons pas ici]
-[G 27.42,57.73 Mount Hyjal]Utiliser *Torche de survivant* pour invoquer *Réanimateur du Fléau* \\ Le tuer dès son apparition et le fouiller pour sa *Amulette* \\ [QC92591,1 Mort de chez mort][UI274411-]
+[G 27.42,57.73 Mount Hyjal]Utiliser *Torche de survivant* pour invoquer *Réanimateur du Fléau* \\ Le tuer dès son apparition et le fouiller pour son *Amulette* \\ [QC92591,1 Mort de chez mort][UI274411-]
 [G 27.08,62.2 Mount Hyjal]Parler à *Murmepoil* (chaton) \\ Il apparaîtra quand vous vous approcherez \\ [QC93615,2 Chatons filous et félins chafouins]
 [G 23.2,50.15 Mount Hyjal]Fouiller *Anneau du soldat tombé au combat* et *Goutte de vie volée* chez *Morts-vivants* dans la zone \\ [QC90702,1 Sépulture profanée] \\ [QC92317,1 Vie volée]
 [G 22.91,54.96 Mount Hyjal]Parler à *Vétéran de la Troisième guerre* \\ Il apparaîtra après que vous aurez tué *Morts-vivants* \\ Accepter [QA92100 Ne restons pas ici]

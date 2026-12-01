@@ -55,8 +55,10 @@ FR_PREP = {"de", "du", "des", "d'", "en", "à", "au", "aux", "par", "sur", "sans
 FR_AL = {"bal", "carnaval", "festival", "récital", "recital", "régal", "regal", "chacal",
          "naval", "bancal", "fatal", "final", "glacial", "natal", "tonal", "vocal"}
 # pluriels anglais irreguliers : (terminaison au pluriel, terminaison au singulier)
-IRREGULIERS = (("men", "man"), ("women", "woman"), ("feet", "foot"), ("teeth", "tooth"),
-               ("mice", "mouse"), ("geese", "goose"), ("children", "child"))
+IRREGULIERS = (("women", "woman"), ("children", "child"), ("geese", "goose"), ("teeth", "tooth"),
+               ("feet", "foot"), ("mice", "mouse"), ("men", "man"))
+# mots en « -men » qui ne sont pas des pluriels
+IRREG_SAUF = {"specimen", "regimen", "acumen", "hymen", "abdomen", "stamen", "gravamen", "bitumen"}
 RANK = re.compile(r"^(.*) \(Rank (\d+)\)$")
 ABANDON = re.compile(r"^Abandon (.+)$")
 GROUPS = {
@@ -284,6 +286,8 @@ def singular_candidates(name):
             for fin in ("f", "fe"):
                 out.append(" ".join(words[:i] + [w[:-3] + fin] + words[i + 1:]))
         for fin, remplacement in IRREGULIERS:
+            if low in IRREG_SAUF:
+                break
             if low.endswith(fin) and len(w) >= len(fin):
                 tete = w[:-len(fin)]
                 # la majuscule ne vaut que si le mot commence par l'irregulier (« Feet » -> Foot,
@@ -291,6 +295,7 @@ def singular_candidates(name):
                 mot = remplacement[:1].upper() + remplacement[1:] \
                     if not tete and w[:1].isupper() else remplacement
                 out.append(" ".join(words[:i] + [tete + mot] + words[i + 1:]))
+                break  # la liste va du plus long au plus court : une seule correspondance
     return out
 
 
@@ -520,7 +525,8 @@ def toc_field(name):
     raise SystemExit("## %s introuvable dans %s" % (name, toc))
 
 
-FEMININE = {"tête", "patte", "serre", "griffe", "amulette", "clé", "peau", "main", "dent", "épaule"}
+FEMININE = {"tête", "patte", "serre", "griffe", "amulette", "clé", "peau", "main", "dent", "épaule",
+            "branche", "corne", "oreille", "écaille"}
 POSSESSIVE = re.compile(r"\b(son|sa|ses|leurs?|votre|vos|notre|nos) \*([^*]+)\*")
 # possessif au pluriel : le nom commande le nombre, le possessif suit
 PLURIEL = {"son": "ses", "sa": "ses", "ses": "ses", "leur": "leurs", "leurs": "leurs",
@@ -555,15 +561,21 @@ def _plural(name, head, en):
 def _possessive(poss, name, en):
     """« son *Tête* » -> « sa *Tête* » (genre) ; « son *Documents scellés* » -> « ses … »,
     « leurs *Viande d'ours* » -> « leur … », « vos *Elixir* » -> « votre … » (nombre, sans
-    pluraliser le nom lui-meme)."""
+    pluraliser le nom lui-meme). Devant une voyelle, « sa » redevient « son » (son *Écaille*)."""
     head = name.split()[0].strip("*«»\"'").lower()
     if _plural(name, head, en):
         return PLURIEL[poss] + " *%s*" % name
     if poss in SINGULIER:
-        return (SINGULIER[poss] or ("sa" if head in FEMININE else "son")) + " *%s*" % name
-    if poss in ("son", "sa"):
-        return ("sa" if head in FEMININE else "son") + " *%s*" % name
-    return poss + " *%s*" % name
+        base = SINGULIER[poss]
+        if base is None:
+            base = "sa" if head in FEMININE else "son"
+    elif poss in ("son", "sa"):
+        base = "sa" if head in FEMININE else "son"
+    else:
+        return poss + " *%s*" % name
+    if base == "sa" and head[:1] in "aeiouyâàäéèêëîïôöûüù":
+        base = "son"
+    return base + " *%s*" % name
 
 
 def strip_wow_codes(text):
@@ -600,8 +612,9 @@ def selftest_heuristiques():
     assert "Sack of Oats" in singular_candidates("Sacks of Oats")
     # pluriels irreguliers : « Lost One Fishermen » -> « Lost One Fisherman » (npc 757)
     assert "Lost One Fisherman" in singular_candidates("Lost One Fishermen")
-    assert "Wolf" in singular_candidates("Wolves")
     assert "Foot" in singular_candidates("Feet")
+    # « men » ne doit pas s'appliquer a un mot qui n'est pas un pluriel (« Specimen »)
+    assert "Speciman" not in singular_candidates("Specimen")
     # pluriels en -ves : sans eux « Timber Wolves » restait en anglais
     assert "Wolf" in singular_candidates("Wolves")
     assert "Timber Wolf" in singular_candidates("Timber Wolves")
@@ -760,11 +773,28 @@ def selftest_aucune_ecriture():
         shutil.rmtree(base, ignore_errors=True)
 
 
+def selftest_preuves():
+    """La trace des noms traduits a la main doit couvrir les fichiers qu'elle annonce couvrir :
+    le glossaire JSON ne porte pas de commentaire, c'est PREUVES-noms.md qui justifie chaque
+    entree. Un nom ajoute sans ligne passerait sinon inapercu."""
+    chemin = os.path.join(GL, "PREUVES-noms.md")
+    if not os.path.exists(chemin):
+        return
+    trace = open(chemin, encoding="utf-8").read()
+    for nom in ("noms-49.json", "noms-50.json"):
+        p = os.path.join(GL, "trad", "manuel", nom)
+        if not os.path.exists(p):
+            continue
+        for cle in json.load(open(p, encoding="utf-8"))["noms"]:
+            assert "`%s`" % cle in trace, "%s : %r absent de PREUVES-noms.md" % (nom, cle)
+
+
 def selftest():
     """Auto-controle des heuristiques : python3 tools/build_fr.py --selftest"""
     selftest_heuristiques()
     selftest_merge_trad()
     selftest_aucune_ecriture()
+    selftest_preuves()
     print("selftest : OK")
 
 
