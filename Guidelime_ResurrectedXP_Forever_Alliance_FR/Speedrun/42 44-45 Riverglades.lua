@@ -27,7 +27,7 @@ Guidelime.registerGuide([==[
 [G 81.02,49.77,40 Riverglades]Tuer *Clampants du rivage*. Les fouiller pour *Bave de rampant*, *Chair de clampant des sables* et *Entrailles de bête*. \\ [QC95988,1 Un pur délice] \\ [QC95121,2 Saveurs maritimes] \\ [QC95261,1 Il faut des tripes]
 [G 81.02,49.77,40 Riverglades]Fouiller *Chair de clampant des sables* sur les rampants des rives. [QC95121,2 Saveurs maritimes]
 [G 81.02,49.77,40 Riverglades]Fouiller *Bave de rampant* sur les rampants des rives. [QC95988,1 Un pur délice]
-[G 87.3,37.83,40 Riverglades]Tuer *Musketeers* et *Buccaneers*. Les fouiller pour *Marchandises de contrebande*. \\ [QC95119,1 Concurrence déloyale] \\ [QC95119,2 Concurrence déloyale] \\ [QC95288,1 Le paradis de la contrebande]
+[G 87.3,37.83,40 Riverglades]Tuer *Mousquetaires* et *Boucaniers*. Les fouiller pour *Marchandises de contrebande*. \\ [QC95119,1 Concurrence déloyale] \\ [QC95119,2 Concurrence déloyale] \\ [QC95288,1 Le paradis de la contrebande]
 [G 87.3,37.83,40 Riverglades]Tuer *Mousquetaires des mers de l'Est* et *Boucaniers des mers de l'Est*. [QC95119,1 Concurrence déloyale] \\ [QC95119,2 Concurrence déloyale]
 [G 79.45,52.7 Riverglades]Parler à *Maître de quai Whizzbuzz*. \\ Rendre [QT95119 Concurrence déloyale] \\ Accepter [QA95122 Croissance incontrôlée] \\ Accepter [QA95123 Et boum, chiens galeux !]
 [OC][G 80.85,53.03,40 Riverglades]Tuer *Traquepince*. Le fouiller pour *Pince de Trapclaw*. \\ Ignorer cette étape si *Traquepince* n'est pas là. \\ [QC95254,1 AVIS DE RECHERCHE : Traquepince]

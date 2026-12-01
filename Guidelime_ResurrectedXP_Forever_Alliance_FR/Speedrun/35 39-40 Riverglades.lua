@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [G 61.57,83.57,20 Riverglades][G 61.82,83.08 Riverglades]Entrer dans la chapelle et parler à *Sœur Rowland*. \\ Rendre [QT95603 Des chauves-souris dans le beffroi] \\ Accepter [QA95613 Lumière perpétuelle]
 [OR][G 62.23,86.01 Riverglades]Acheter 5 *Bougie sanctifiée* pour 35 pièces d'argent. Vous en récupérez 30 en terminant la quête. \\ Récupérer [QC95613-][CI17028,5][TAR272437-]
 [G 61.57,83.57,20 Riverglades][G 61.82,83.08 Riverglades]Entrer dans la chapelle et parler à *Sœur Rowland*. \\ Rendre [QT95613 Lumière perpétuelle] \\ Accepter [QA95615 In Memoriam]
-[G 62.11,83.57 Riverglades]Placer 3 *Memorial Candles* sur les tombes du cimetière de la chapelle de Fort-Lointain. \\ [QC95615,1 In Memoriam]
+[G 62.11,83.57 Riverglades]Placer 3 *Bougies mémorielles* sur les tombes du cimetière de la chapelle de Fort-Lointain. \\ [QC95615,1 In Memoriam]
 [G 61.8,83.25 Riverglades]Parler à *Sœur Rowland*. \\ Rendre [QT95615 In Memoriam]
 [G 64.62,83.58,10 Riverglades][G 64.64,84.15 Riverglades]Parler à *Maître de caserne Harlan*. \\ Lier votre pierre de foyer à [S Farholde Keep] \\ (ignorer si votre pierre de foyer est déjà liée au donjon de Fort-Lointain : cocher l'étape)[TAR257595-]
 [G 64.62,82.94 Riverglades]Parler à *Cassandra Charron*. \\ Accepter [QA95330 Âme bienveillante]

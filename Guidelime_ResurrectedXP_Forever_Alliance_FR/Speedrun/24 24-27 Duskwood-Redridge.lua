@@ -106,7 +106,7 @@ Guidelime.registerGuide([==[
 [G 41.51,66.72 Westfall]Cliquer sur *Vieille cantine* au sol \\ Rendre [QT67 La légende de Stalvan] \\ Accepter [QA68 La légende de Stalvan]
 [A IT814>4][OC]Chercher *Vieux Troubloeil* le long de la côte et le kiter vers *Capitaine Grayson* si vous le voyez[TAR391-]
 [A IT814>4][G 30.01,86.02 Westfall]Parler à *Capitaine Grayson* \\ Accepter [QA104 Menace sur la côte] \\ Accepter [QA103 Le gardien de la flamme]
-[OC][L 34.43,83.93 Westfall]Tuer *Vieux Troubloeil*. Le fouiller pour son *Scale* \\ *Vieux Troubloeil* patrouille de long en large sur la côte. Si vous ne le voyez pas, attendre qu'il apparaisse dans le camp *Murloc* le plus au sud \\ [QC104,1 Menace sur la côte]
+[OC][L 34.43,83.93 Westfall]Tuer *Vieux Troubloeil*. Le fouiller pour son *Écaille* \\ *Vieux Troubloeil* patrouille de long en large sur la côte. Si vous ne le voyez pas, attendre qu'il apparaisse dans le camp *Murloc* le plus au sud \\ [QC104,1 Menace sur la côte]
 [A IT814>4][OC][L 30.01,86.02 Westfall]Parler à *Capitaine Grayson* \\ Rendre [QT104 Menace sur la côte] \\ Rendre [QT103 Le gardien de la flamme]
 [A IT814>4][G 30.01,86.02 Westfall]Parler à *Capitaine Grayson* \\ Rendre [QT103 Le gardien de la flamme]
 [OC][L 30.01,86.02 Westfall]Parler à *Capitaine Grayson* \\ Rendre [QT104 Menace sur la côte]
@@ -301,7 +301,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Le détour du donjon de Stonewatch est facultatif. Amener au moins trois joueurs pour les objectifs de groupe. Si vous passez le détour ou laisser ces quêtes inachevées, cocher les objectifs de Stonewatch restants.
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][L 66.31,55.07 Redridge Mountains]Tuer *Tharil'zun*. Le fouiller pour sa *Tête* \\ [QC19,1 Tharil'zun]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 64.51,55.8 Redridge Mountains]Entrer au donjon de Stonewatch \\ Tuer *Gath'Ilzogg*. Le fouiller pour sa *Tête* \\ [QC169,1 Avis de recherche : Gath'Ilzogg] \\ Prévoir au moins cinq joueurs pour ce combat.
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 61.59,56.26 Redridge Mountains]Tuer *Exhalombres Rochenoires*. Les fouiller pour leurs *Orbs* \\ [QC115,1 Magie des Ténèbres]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 61.59,56.26 Redridge Mountains]Tuer *Exhalombres Rochenoires*. Les fouiller pour leurs *Orbes* \\ [QC115,1 Magie des Ténèbres]
 [A Warlock][O][L 66.31,55.07 Redridge Mountains]Tuer *Tharil'zun*. Le fouiller pour sa *Tête* \\ Kiter *Tharil'zun* vers les Steppes ardentes si besoin. Vous pouvez l'aggro depuis le bas avec votre familier \\ Cette quête peut être très difficile, ignorer cette étape si nécessaire \\ Vidéo de référence : https://youtu.be/YACKgdPlSGY \\ [QC19,1 Tharil'zun]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 58.16,49.84 Redridge Mountains]Cliquer sur *Une jarre vide* sur le tonneau au sommet de la tour de Stonewatch \\ Ne pas accepter la suite \\ Rendre [QT248 En regardant plus loin]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 35.21,14.66,40 Redridge Mountains]Passer par ce point de passage

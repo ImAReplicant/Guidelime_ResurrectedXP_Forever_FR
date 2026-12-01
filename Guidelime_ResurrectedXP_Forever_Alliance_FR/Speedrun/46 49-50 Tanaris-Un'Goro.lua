@@ -33,7 +33,7 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes* \\ Vous terminerez plus tard, pas besoin de finir maintenant \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes]
 [G 47.81,64.83,70 Tanaris]Fouiller *Gahz'ridienne* au sol autour des ruines \\ *Gahz'ridienne* apparaîtra sur votre minicarte avec *Détecteur de gahz'ridienne* équipé \\ [QC3161,1 Gahz'ridian][UI9978-]
 [OC][G 54.63,70.75,20 Tanaris]Entrer dans la ruche du gouffre béant
-[OC]Rééquiper votre *Helmet* habituel
+[OC]Rééquiper votre *Casque* habituel
 [G 55.96,71.16 Tanaris]Fouiller *Equipement d'analyse de Scrimshank* au sol \\ *Equipement d'analyse de Scrimshank* est à l'intérieur de la ruche \\ [QC10,1 La rédemption de Scrimshank]
 [A IT8623][G 60.23,64.71 Tanaris]Utiliser *Balise de détresse OOX-17/TN* pour lancer la quête \\ Ignorer cette étape si vous ne l'avez pas \\ Récupérer 1x *Balise de détresse OOX-17/TN* \\ Accepter [QA351 Trouver OOX-17/TN !][UI8623-]
 [OC][L 60.23,64.71 Tanaris]Parler à *Robot guidé OOX-17/TN* \\ Rendre [QT351 Trouver OOX-17/TN !]

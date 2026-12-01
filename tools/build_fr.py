@@ -54,6 +54,9 @@ FR_PREP = {"de", "du", "des", "d'", "en", "à", "au", "aux", "par", "sur", "sans
 # mots en -al qui font leur pluriel en -s, pas en -aux
 FR_AL = {"bal", "carnaval", "festival", "récital", "recital", "régal", "regal", "chacal",
          "naval", "bancal", "fatal", "final", "glacial", "natal", "tonal", "vocal"}
+# pluriels anglais irreguliers : (terminaison au pluriel, terminaison au singulier)
+IRREGULIERS = (("men", "man"), ("women", "woman"), ("feet", "foot"), ("teeth", "tooth"),
+               ("mice", "mouse"), ("geese", "goose"), ("children", "child"))
 RANK = re.compile(r"^(.*) \(Rank (\d+)\)$")
 ABANDON = re.compile(r"^Abandon (.+)$")
 GROUPS = {
@@ -268,16 +271,26 @@ def pluralize_fr(name):
 def singular_candidates(name):
     """Formes singulieres plausibles d'un nom anglais pluriel (tete ou queue de groupe) : les deux
     coupes sont proposees, « -s » d'abord (la plus frequente), puis « -es » (« Boxes » -> Boxe, Box),
-    et les deux formes en « -ves » (« Wolves » -> Wolf, « Thieves » -> Thief), comme racine()."""
+    et les deux formes en « -ves » (« Wolves » -> Wolf, « Thieves » -> Thief), comme racine().
+    Les pluriels irreguliers (« Lost One Fishermen ») sont traites par leur terminaison."""
     words = name.split(" ")
     out = []
     for i, w in enumerate(words):
+        low = w.lower()
         for cut in ("s", "es"):
-            if w.lower().endswith(cut) and len(w) > len(cut) + 1:
+            if low.endswith(cut) and len(w) > len(cut) + 1:
                 out.append(" ".join(words[:i] + [w[:-len(cut)]] + words[i + 1:]))
-        if w.lower().endswith("ves") and len(w) > 4:
+        if low.endswith("ves") and len(w) > 4:
             for fin in ("f", "fe"):
                 out.append(" ".join(words[:i] + [w[:-3] + fin] + words[i + 1:]))
+        for fin, remplacement in IRREGULIERS:
+            if low.endswith(fin) and len(w) >= len(fin):
+                tete = w[:-len(fin)]
+                # la majuscule ne vaut que si le mot commence par l'irregulier (« Feet » -> Foot,
+                # mais « Fishermen » -> Fisherman)
+                mot = remplacement[:1].upper() + remplacement[1:] \
+                    if not tete and w[:1].isupper() else remplacement
+                out.append(" ".join(words[:i] + [tete + mot] + words[i + 1:]))
     return out
 
 
@@ -585,6 +598,10 @@ def selftest_heuristiques():
     assert pluralize_fr("Glande de coursier en bonne santé") == "Glandes de coursier en bonne santé"
     assert "Kobold" in singular_candidates("Kobolds")
     assert "Sack of Oats" in singular_candidates("Sacks of Oats")
+    # pluriels irreguliers : « Lost One Fishermen » -> « Lost One Fisherman » (npc 757)
+    assert "Lost One Fisherman" in singular_candidates("Lost One Fishermen")
+    assert "Wolf" in singular_candidates("Wolves")
+    assert "Foot" in singular_candidates("Feet")
     # pluriels en -ves : sans eux « Timber Wolves » restait en anglais
     assert "Wolf" in singular_candidates("Wolves")
     assert "Timber Wolf" in singular_candidates("Timber Wolves")

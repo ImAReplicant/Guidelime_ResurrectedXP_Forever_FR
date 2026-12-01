@@ -8,7 +8,7 @@ Guidelime.registerGuide([==[
 [A Warrior][G 67.88,48.41 Dustwallow Marsh]Parler à *Capitaine Evencane* à l'étage du donjon \\ [T]Apprendre vos sorts de classe[TAR8141-]
 [A Paladin][G 67.4,47.41 Dustwallow Marsh]Parler à *Frère Karman* \\ [T]Apprendre vos sorts de classe[TAR8140-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Parler à *Docteur Gustaf VanHowzen* \\ Accepter [QA6624 Triage]
-[A First Aid225][G 67.76,48.97 Dustwallow Marsh]Canaliser *Bandage de Triage* sur *Alliance Soldiers*. Priorité à *Bandage de Triage* d'abord \\ [QC6624,1 Triage][UI16991-]
+[A First Aid225][G 67.76,48.97 Dustwallow Marsh]Canaliser *Bandage de Triage* sur *Soldats de l'Alliance*. Priorité à *Bandage de Triage* d'abord \\ [QC6624,1 Triage][UI16991-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Parler à *Docteur Gustaf VanHowzen* \\ Rendre [QT6624 Triage]
 [A First Aid225][A IT16991][O]Après avoir pris votre récompense de Triage, jeter les *Bandages de Triage* restants.
 [OC][L 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1258 ... Et des bestioles]

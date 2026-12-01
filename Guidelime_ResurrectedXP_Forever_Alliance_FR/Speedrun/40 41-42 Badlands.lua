@@ -80,7 +80,7 @@ Guidelime.registerGuide([==[
 [O][L 25.82,44.24 Badlands]Si vous avez rendu *Un Gyro... quoi ?* et possédez à la fois *Potion de soins* et *Potion d'invisibilité inférieure*, accepter *Pierre liquide* auprès de *Lucien Torsaclef*. Cocher ce rappel si vous avez déjà la quête ou voulez la passer.
 [O][L 25.82,44.24 Badlands]Donner les deux potions à *Lucien Torsaclef*. \\ Rendre [QT715 Pierre liquide]
 [OC][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT777 Grandes difficultés] \\ Accepter [QA778 Grandes difficultés]
-[OC][L 26.07,46.69 Badlands]Tuer *Gardien Fam'retor*. Le fouiller pour ses *Shackles* \\ [QC778,1 Grandes difficultés]
+[OC][L 26.07,46.69 Badlands]Tuer *Gardien Fam'retor*. Le fouiller pour ses *Menottes* \\ [QC778,1 Grandes difficultés]
 [OC][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT778 Grandes difficultés]
 [G 42.39,52.93 Badlands]Parler à *Rigglefuzz* \\ Rendre [QT703 Ailes de busard grillées]
 [G 53.8,43.3 Badlands]Parler à *Sigrun Taillefer* \\ Rendre [QT733 Demandes variées]

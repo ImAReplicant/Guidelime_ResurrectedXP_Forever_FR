@@ -33,13 +33,13 @@ Utiliser *Journal d'Henrig Lonebrow* pour lancer la quête \\ Accepter [QA1100 J
 [OC][G 89.5,45.85,50 Feralas][L 8.46,17.95 Thousand Needles]Se rendre à Thalanaar
 [G 89.5,45.85 Feralas]Parler à *Thyssiana* \\ Prendre le [P Thalanaar] point de vol[TAR4319-]
 [G 89.63,46.56 Feralas]Parler à *Falfindel Gardevoie* \\ Rendre [QT1100 Journal de Lonebrow] \\ Rendre [QT1059 À la reconquête du Val calciné]
-[G 11.07,35.59 Thousand Needles]Tuer *Wyvernes de Haut-perchoir*, *Concubines de Haut-perchoir* et *Patriarches de Haut-perchoir*. Les fouiller pour leurs *Venom Sacs* \\ [QC1135,1 Le venin de Haut-perchoir]
+[G 11.07,35.59 Thousand Needles]Tuer *Wyvernes de Haut-perchoir*, *Concubines de Haut-perchoir* et *Patriarches de Haut-perchoir*. Les fouiller pour leurs *Glandes à venin* \\ [QC1135,1 Le venin de Haut-perchoir]
 [OC][G 77.78,77.26,100 Thousand Needles]Se rendre au circuit du Mirage
 [G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Ne pas accepter encore les autres quêtes \\ Accepter [QA1110 Pièces de chariot explosif]
 [G 78.06,77.13 Thousand Needles][G 78.14,77.12 Thousand Needles]Parler à *Féplouf Zéboulon* et *Lachnouf Zéboulon* \\ Accepter [QA1104 Le venin acide des salines] \\ Rendre [QT1179 Les frères Brassbolts] \\ Accepter [QA1105 Les carapaces durcies]
 [G 80.18,75.88 Thousand Needles]Parler à *Pozzik* \\ Accepter [QA1176 Allégement de la structure]
 [G 81.63,77.95 Thousand Needles]Parler à *Maître pisteur Zherin* \\ Accepter [QA1175 Les cahots de la piste]
-[OC]S'il vous reste *Des retrouvailles pour Mauren*, fouiller *Basilics du sel gemme* pour leurs *Scales* pendant cette boucle. \\ [QC1078,1 Des retrouvailles pour Mauren]
+[OC]S'il vous reste *Des retrouvailles pour Mauren*, fouiller *Basilics du sel gemme* pour leurs *Écailles* pendant cette boucle. \\ [QC1078,1 Des retrouvailles pour Mauren]
 [L 87.5,65.6 Thousand Needles][L 82.6,54.8 Thousand Needles][L 73.5,59.9 Thousand Needles][L 71.8,73.4 Thousand Needles][L 77.65,87.34 Thousand Needles]Faire des boucles autour des plaines Chatoyantes jusqu'à valider tous les objectifs \\ Tuer *Charognards des Salines* et *Vautours des Salines*. Les fouiller pour leurs *Os* \\ Tuer *Tortues nacrétoiles*, *Tortues fouisseuses nacrétoiles* et *Mordeuses nacrétoiles*. Les fouiller pour leurs *Shells* \\ Ne pas faire de détour pour réunir tous les *Viande de tortue* \\ Tuer *Scorpides saccageurs* et *Scorpides terrifiants*. Les fouiller pour leur *Venin* \\ Tuer *Basilics du sel gemme*, *Peaux de cristal du sel gemmes* et *Contemplateurs du sel gemme* \\ Ouvrir *Décombres de chariot explosif*. Le fouiller pour *Pièces de chariot explosif* \\ [QC1176,1 Allégement de la structure] \\ [QC1105,1 Les carapaces durcies] \\ [QC1104,1 Le venin acide des salines] \\ [QC1175,1 Les cahots de la piste] \\ [QC1175,2 Les cahots de la piste] \\ [QC1175,3 Les cahots de la piste] \\ [QC1110,1 Pièces de chariot explosif]
 [G 81.63,77.95 Thousand Needles]Parler à *Maître pisteur Zherin* \\ Rendre [QT1175 Les cahots de la piste]
 [G 80.18,75.88 Thousand Needles]Parler à *Pozzik* \\ Rendre [QT1176 Allégement de la structure] \\ Accepter [QA1178 Mécénat gobelin]

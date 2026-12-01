@@ -59,7 +59,7 @@ Guidelime.registerGuide([==[
 [G 22.26,44.07,8 Redridge Mountains][G 21.39,45.34 Redridge Mountains]Parler à *Wiley le noir* à l'étage \\ Rendre [QT65 La Confrérie défias]
 [G 17.58,43.83 Redridge Mountains]Parler à *Chef Breanna* \\ Accepter [QA92 Goulash des Carmines]
 [A Warlock][G 16.76,46.32 Redridge Mountains]Parler à *Martie Jainrose* \\ Accepter [QA34 Un indésirable]
-[A Warlock][G 10.59,49.3 Redridge Mountains]Tuer *Fouailleventre*. Le fouiller pour son *Défense* \\ Kiter *Fouailleventre* jusqu'à Comté-du-Lac pour que les *Guards* vous aident à tuer *Fouailleventre* \\ Cette quête est TRÈS difficile. Vous pouvez ignorer cette étape et revenir plus tard \\ [QC34,1 Un indésirable] \\ Vidéo explicative : https://youtu.be/6JE967OG3CU?t=1845
+[A Warlock][G 10.59,49.3 Redridge Mountains]Tuer *Fouailleventre*. Le fouiller pour son *Défense* \\ Kiter *Fouailleventre* jusqu'à Comté-du-Lac pour que les *Gardes* vous aident à tuer *Fouailleventre* \\ Cette quête est TRÈS difficile. Vous pouvez ignorer cette étape et revenir plus tard \\ [QC34,1 Un indésirable] \\ Vidéo explicative : https://youtu.be/6JE967OG3CU?t=1845
 [A Warlock][O][L 16.76,46.32 Redridge Mountains]Si vous avez *Défense de Fouailleventre*, parler à *Martie Jainrose* \\ Rendre [QT34 Un indésirable]
 [A Rogue][G 22.98,52.02 Redridge Mountains]Parler à *Lucius* \\ Rendre [QT2281 Le Rendez-vous des Carmines] \\ Accepter [QA2282 La scierie d'Alther]
 [G 24.22,53.63 Redridge Mountains]Parler à *Shawn* \\ Accepter [QA3741 Le collier d'Hilary]
@@ -189,11 +189,11 @@ Guidelime.registerGuide([==[
 [G 24.22,45.33,15 Redridge Mountains][G 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT121 Un message pour Hurlevent]
 [G 22.63,47.38 Redridge Mountains]Parler à *Chef des docks Baren* \\ Rendre [QT127 Criée aux poissons] \\ Accepter [QA150 Les braconniers murlocs] \\ Rendre [QT150 Les braconniers murlocs]
 [A IT2296>4][G 17.58,43.83 Redridge Mountains]Parler à *Chef Breanna* \\ Rendre [QT92 Goulash des Carmines] \\ (uniquement si vous avez 5 viandes de condor coriaces : sinon cocher l'étape) \\ (uniquement si vous avez 5 viandes d'araignée croustillantes : sinon cocher l'étape)
-[OC]Tuer *Dragonnets noirs*. Les fouiller pour leurs *Scales* \\ [QC122,1 Les écailles de dragonnet]
+[OC]Tuer *Dragonnets noirs*. Les fouiller pour leurs *Écailles* \\ [QC122,1 Les écailles de dragonnet]
 [OC][L 10.64,52.83 Redridge Mountains]Tuer *Grands Broche-tripes*. Les fouiller pour leurs *Groins de grand Broche-tripes* \\ Garder les Morceaux de viande de sanglier fouillés : ils servent à monter *Cuisine* à 50, requis pour le bois de la Pénombre plus tard \\ Récupérer [CI2296,5] \\ (si vous avez encore du goulash des Carmines)
 [G 16.14,36.17,60 Redridge Mountains][G 29.11,39.7,60 Redridge Mountains][G 34.52,31.46,60 Redridge Mountains][L 17.41,35.7 Redridge Mountains]Tuer *Brutes des Carmines* et *Mystiques des Carmines*. Les fouiller pour leurs *Clous en fer* et *Rivets en fer* \\ [QC124,1 Le hurlement des gnolls] \\ [QC124,2 Le hurlement des gnolls] \\ [QC89,1 Le pont sur le lac] \\ [QC89,2 Le pont sur le lac]
 [G 34.52,31.46,60 Redridge Mountains]Tuer *Brutes des Carmines* et *Mystiques des Carmines* ici. \\ [QC124,1 Le hurlement des gnolls] \\ [QC124,2 Le hurlement des gnolls]
-[G 31.49,73.93 Redridge Mountains]Tuer *Dragonnets noirs*. Les fouiller pour leurs *Scales* \\ [QC122,1 Les écailles de dragonnet]
+[G 31.49,73.93 Redridge Mountains]Tuer *Dragonnets noirs*. Les fouiller pour leurs *Écailles* \\ [QC122,1 Les écailles de dragonnet]
 [A Cooking<50][OC][G 21.43,44.95 Redridge Mountains]Aller à l'endroit indiqué
 [A Cooking<50][OC][L 21.43,44.95 Redridge Mountains][L 10.46,50.06 Redridge Mountains][L 14.15,41.53 Redridge Mountains][L 11.81,55.02 Redridge Mountains]Monter votre *Cuisine* avec les Morceaux de viande de sanglier farmés plus tôt. Il vous faut 50 en *Cuisine* \\ S'il vous faut plus de Morceaux de viande de sanglier, aller à l'ouest près de *Fouailleventre* et tuer d'autres *Grands Broche-tripes*
 [G 25.91,47.3 Redridge Mountains]Parler à *Verner Bongoulot* \\ Rendre [QT124 Le hurlement des gnolls] \\ Rendre [QT122 Les écailles de dragonnet]

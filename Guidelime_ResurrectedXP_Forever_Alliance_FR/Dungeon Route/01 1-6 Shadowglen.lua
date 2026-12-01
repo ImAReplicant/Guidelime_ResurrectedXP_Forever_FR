@@ -50,7 +50,7 @@ Farmer jusqu'au [XP3]
 [A Hunter][G 57.8,40.97,25 Teldrassil][G 58.66,40.45 Teldrassil]Monter dans l'arbre d'Aldrassil \\ Parler à *Ayanna Vassanfin* \\ Rendre [QT3117 Sceau gravé] \\ Apprendre Piqûre de serpent
 [A Druid][OC]Arrêter complètement de lancer *Colère* ! N'utiliser plus que *Melee* et *Éclat lunaire* désormais ! \\ Essayer de ne lancer Éclat lunaire qu'après une attaque de mêlée pour ne pas réinitialiser votre cycle de frappe !
 [G 57.95,38.2,10 Teldrassil]Fouiller *Lys pétale de lune* au sol \\ [QC3521,2 Antidote d'Iverron]
-[G 56.8,31.7 Teldrassil]Tuer *Araignées Tissebois*. Les fouiller pour leur *Ichor* et *Venom Sacs* \\ [QC3521,3 Antidote d'Iverron] \\ [QC916,1 Le venin des Tissebois]
+[G 56.8,31.7 Teldrassil]Tuer *Araignées Tissebois*. Les fouiller pour leur *Ichor* et *Glandes à venin* \\ [QC3521,3 Antidote d'Iverron] \\ [QC916,1 Le venin des Tissebois]
 [G 56.8,31.7 Teldrassil]Fouiller *Ichor d'araignée Tissebois* sur les *Araignées Tissebois*. \\ [QC3521,3 Antidote d'Iverron]
 [OC]Tuer *Sangliers des chardons* en allant vers les grells. Pas besoin de terminer maintenant \\ [QC457,2 L'Equilibre de la nature]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 55,43.7 Teldrassil]Tuer *Grell* et *Grellide*. Les fouiller pour leurs *Mushrooms* et *Gangremousse* \\ Fouiller *Totems pins-tordu* dans les camps de grells \\ [QC3521,1 Antidote d'Iverron] \\ [QC459,1 La Protectrice sylvestre] \\ [QC97977,1 L'appel de la nature]

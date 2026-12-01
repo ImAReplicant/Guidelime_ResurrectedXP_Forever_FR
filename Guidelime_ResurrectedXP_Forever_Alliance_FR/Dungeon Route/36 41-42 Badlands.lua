@@ -45,7 +45,7 @@ Guidelime.registerGuide([==[
 [O][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Tuer *Nains Ombreforge*. Les fouiller pour *Pioche porte-bonheur de Ryedol* et *Artéfacts non étudiés* \\ Vous n'êtes pas obligé de fouiller tous les *Artéfacts non étudiés* maintenant \\ [QC719,1 Un nain et ses outils]
 [O]Tuer *Nains Ombreforge* pour *Artéfacts non étudiés* pendant que vous êtes au camp (vous finirez les artéfacts restants au camp de Murdaloc plus tard). \\ [QC97617,1 Contrôles de sécurité]
 [G 53.03,33.94 Badlands]Cliquer sur *Carte chiffonnée* au sol \\ Accepter [QA720 Un signe d'espoir]
-[G 53.03,34.66 Badlands]Cliquer sur *Explorers' League Supplies* dans la tente. Le fouiller pour *Casque de mineur de la Ligue des explorateurs* \\ [QC97617,2 Contrôles de sécurité]
+[G 53.03,34.66 Badlands]Cliquer sur *Fournitures de la Ligue des explorateurs* dans la tente. Le fouiller pour *Casque de mineur de la Ligue des explorateurs* \\ [QC97617,2 Contrôles de sécurité]
 [G 43.46,30.54,40 Badlands]Tuer *Nains Ombreforge*. Les fouiller pour *Pioche porte-bonheur de Ryedol* et *Artéfacts non étudiés* \\ Vous n'êtes pas obligé de fouiller tous les *Artéfacts non étudiés* maintenant \\ [QC719,1 Un nain et ses outils]
 [OC][G 66.92,23.45,50 Badlands]Se rendre au camp Kosh
 [G 66.92,23.45 Badlands][L 66.6,21.49 Badlands][L 66.6,22.03 Badlands][L 66.16,21.89 Badlands]Fouiller *Caisse de fournitures* au sol \\ Les *Caisse de fournitures* peuvent apparaître à quelques endroits du camp Kosh \\ [QC718,1 Mirages]
@@ -60,8 +60,8 @@ Guidelime.registerGuide([==[
 [O]Tuer *Boss Tho'grun*. Le fouiller pour son *Signe de la Terre* \\ *Boss Tho'grun* patrouille dans toutes les Terres ingrates \\ [QC732,1 Tremblement de terre]
 [G 50.89,62.4 Badlands]Cliquer sur *Squelette de nain décrépi* \\ Rendre [QT738 Trouver Agmond] \\ Accepter [QA739 Murdaloc]
 [OC]Tuer *Troggs Cavepierres*. Les fouiller pour leur *Indurium* \\ Ne pas faire de détour pour réunir tous les *Indurium* maintenant. Vous terminerez bientôt \\ [QC1108,1 Indurium]
-[G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres*. Les fouiller pour leurs *Artéfacts non étudiés* \\ Ils peuvent aussi lâcher un *Primitive Drawing*. L'utiliser pour lancer la quête. Ne pas s'inquiéter si vous ne le trouvez pas maintenant \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc] \\ [QC97617,1 Contrôles de sécurité] \\ Récupérer 1x *Primitive Drawing* \\ Accepter *Terreur des cieux désertiques* (facultatif)
-[G 49.26,68.22 Badlands]Fouiller *Pristine Mattock* au sol \\ [QC97617,3 Contrôles de sécurité]
+[G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres*. Les fouiller pour leurs *Artéfacts non étudiés* \\ Ils peuvent aussi lâcher un *Dessin primitif*. L'utiliser pour lancer la quête. Ne pas s'inquiéter si vous ne le trouvez pas maintenant \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc] \\ [QC97617,1 Contrôles de sécurité] \\ Récupérer 1x *Dessin primitif* \\ Accepter *Terreur des cieux désertiques* (facultatif)
+[G 49.26,68.22 Badlands]Fouiller *Piolet en parfait état* au sol \\ [QC97617,3 Contrôles de sécurité]
 [O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT687 Theldurin l'Egaré] \\ Accepter [QA692 Les fragments perdus] \\ Accepter [QA709 La solution à la malédiction] \\ Prendre La solution à la malédiction même si vous passez Les fragments perdus ; cocher les étapes facultatives de la chaîne passée.
 [O][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragé*. Les fouiller pour leurs *Fragments de parchemin* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus] \\ Si vous avez pris Indurium, tuer aussi *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour *Indurium* en allant des élémentaires aux troggs.
 [O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT692 Les fragments perdus]
@@ -90,7 +90,7 @@ Guidelime.registerGuide([==[
 [O][L 25.82,44.24 Badlands]Si vous avez rendu *Un Gyro... quoi ?* et possédez à la fois *Potion de soins* et *Potion d'invisibilité inférieure*, accepter *Pierre liquide* auprès de *Lucien Torsaclef*. Cocher ce rappel si vous avez déjà la quête ou voulez la passer.
 [O][L 25.82,44.24 Badlands]Donner les deux potions à *Lucien Torsaclef*. \\ Rendre [QT715 Pierre liquide]
 [OC][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT777 Grandes difficultés] \\ Accepter [QA778 Grandes difficultés] \\ (uniquement si vous avez rendu Un Gyro... quoi ?)
-[OC][L 26.07,46.69 Badlands]Tuer *Gardien Fam'retor*. Le fouiller pour ses *Shackles* \\ [QC778,1 Grandes difficultés] \\ (uniquement si vous avez rendu Un Gyro... quoi ?)
+[OC][L 26.07,46.69 Badlands]Tuer *Gardien Fam'retor*. Le fouiller pour ses *Menottes* \\ [QC778,1 Grandes difficultés] \\ (uniquement si vous avez rendu Un Gyro... quoi ?)
 [OC][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT778 Grandes difficultés] \\ (uniquement si vous avez rendu Un Gyro... quoi ?)
 [G 42.39,52.93 Badlands]Parler à *Rigglefuzz* \\ Rendre [QT703 Ailes de busard grillées]
 [G 53.8,43.3 Badlands]Parler à *Sigrun Taillefer* \\ Rendre [QT733 Demandes variées]

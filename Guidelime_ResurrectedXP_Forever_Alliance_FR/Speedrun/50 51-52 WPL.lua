@@ -57,7 +57,7 @@ Guidelime.registerGuide([==[
 [G 38.4,54.05 Western Plaguelands]Parler à *Janice Gangrepierre* à l'étage \\ Accepter [QA5021 Mieux vaut tard que jamais]
 [OC][G 38.05,54.56,8 Western Plaguelands]Sortir de la maison
 [OC][G 38.58,55.33,6 Western Plaguelands]Entrer dans la grange
-[G 38.72,55.24 Western Plaguelands]Cliquer sur *Colis de Janice* au sol \\ Sort de 5 secondes d'incantation \\ Vous pouvez le faire depuis derrière le mur pour éviter d'aggro l'intérieur \\ Éviter d'aggro les *Scarlets* devant la grange. Si ça arrive, fuir \\ Rendre [QT5021 Mieux vaut tard que jamais] \\ Accepter [QA5022 Mieux vaut tard que jamais]
+[G 38.72,55.24 Western Plaguelands]Cliquer sur *Colis de Janice* au sol \\ Sort de 5 secondes d'incantation \\ Vous pouvez le faire depuis derrière le mur pour éviter d'aggro l'intérieur \\ Éviter d'aggro les *Écarlates* devant la grange. Si ça arrive, fuir \\ Rendre [QT5021 Mieux vaut tard que jamais] \\ Accepter [QA5022 Mieux vaut tard que jamais]
 [A Hunter][XP52-16950 Farmer jusqu'à être à 16950 xp du niveau 52] \\ S'il vous manque encore de l'expérience, faire une quête de chaudron de plus pour arriver au bon niveau
 [A Paladin][G 37.19,56.86 Western Plaguelands]Tuer n'importe quel membre du *Fléau*. Les fouiller pour leurs *Pierres du Fléau des serviteurs* \\ [QC8414,1 La dissipation du mal]
 [A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits du camp du Souffle-glacé[TAR6491-]

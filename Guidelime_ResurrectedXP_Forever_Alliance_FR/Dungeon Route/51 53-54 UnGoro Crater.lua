@@ -50,7 +50,7 @@ Guidelime.registerGuide([==[
 [OC][G 48.81,45.94,10 Un'Goro Crater]Monter le sentier de lave de la crête de la Colonne de feu pour un raccourci vers le sommet. Suivre la flèche précisément
 [G 49.63,45.69 Un'Goro Crater]Utiliser *Thermomètre de Krakle* au sommet de la crête de la Colonne de feu, au point chaud \\ [QC974,1 À la recherche de la source][UI12472-]
 [G 30.93,50.44 Un'Goro Crater]Parler à *Krakle* \\ Rendre [QT974 À la recherche de la source] \\ Accepter [QA980 Les nouvelles sources]
-[G 49.8,53.4 Un'Goro Crater]Tuer *Elémentaires de brûlure* et *Brasiers vivants*. Les fouiller pour leur *Ash* \\ [QC4502,1 Activité volcanique]
+[G 49.8,53.4 Un'Goro Crater]Tuer *Elémentaires de brûlure* et *Brasiers vivants*. Les fouiller pour leur *Cendre* \\ [QC4502,1 Activité volcanique]
 [G 51.91,49.87 Un'Goro Crater]Parler à *Ringo* \\ Rendre [QT4492 Perdu !] \\ Accepter [QA4491 Un peu d'aide de mes amis] \\ Cela lancera une quête d'escorte \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 43.62,8.5 Un'Goro Crater]Escorter *Ringo* jusqu'au refuge de Marshal \\ Utiliser *Gourde de Spraggle* sur lui quand il s'évanouit et cesse de vous suivre \\ [QC4491,1 Un peu d'aide de mes amis][UI11804-]
 [G 43.62,8.5 Un'Goro Crater]Parler à *Spraggle Frock* \\ Rendre [QT4491 Un peu d'aide de mes amis] \\ Rendre [QT4501 Attention aux pterreurdactyles]
@@ -64,7 +64,7 @@ Guidelime.registerGuide([==[
 [OC][G 63.66,16.56 Un'Goro Crater]Se rendre à Fungal Rock
 [A IT10561<1][G 67.66,16.76 Un'Goro Crater]Parler à *A-mi 01* \\ Rendre [QT4243 À la poursuite d'A-mi 01]
 [A IT10561][G 67.66,16.76 Un'Goro Crater]Parler à *A-mi 01* \\ Ne pas accepter encore la suite \\ Rendre [QT4243 À la poursuite d'A-mi 01]
-[G 68.49,12.18 Un'Goro Crater]Tuer *U'cha*. Le fouiller pour son *Pelt* \\ [QC4301,1 Le puissant U'cha]
+[G 68.49,12.18 Un'Goro Crater]Tuer *U'cha*. Le fouiller pour sa *Peau* \\ [QC4301,1 Le puissant U'cha]
 [A IT10561][G 67.66,16.76 Un'Goro Crater]Parler à *A-mi 01* \\ Accepter [QA4244 À la poursuite d'A-mi 01] \\ Rendre [QT4244 À la poursuite d'A-mi 01]
 [O][L 67.66,16.76 Un'Goro Crater]Si vous avez réparé *A-mi 01* et que l'escorte est proposée, accepter [QA4245 À la poursuite d'A-mi 01] \\ Cocher cette étape si vous reportez l'escorte.
 [OC][L 46.38,13.44 Un'Goro Crater]Escorter *A-mi 01* jusqu'à *Karna Songerrance* au refuge de Marshal \\ [QC4245,1 À la poursuite d'A-mi 01]

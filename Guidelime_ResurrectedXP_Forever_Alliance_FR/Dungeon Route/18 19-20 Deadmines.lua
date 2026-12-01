@@ -60,7 +60,7 @@ Guidelime.registerGuide([==[
 [OC][G 42.55,71.69 Westfall]Entrer dans la cache des Defias avec votre groupe
 [O]Tuer *Défias*. Les fouiller pour leurs *masques rouges en soie* \\ Vous pouvez aussi valider ceci dans les Mortemines \\ [QC214,1 Les masques rouges en soie]
 [G 42.19,82.82 Westfall]Tuer *Contremaître Crispechardon*. Le fouiller pour son *Badge* \\ Se valide À L'EXTÉRIEUR du donjon \\ [QC167,1 Oh, mon frère…]
-[O][L 42.19,82.82 Westfall]Tuer *Mineurs squelettes*, *Dynamiteurs morts-vivant* et *Excavateurs morts-vivant*. Les fouiller pour leurs *Cards* \\ NOTE : cette quête ne donne PAS d'expérience bonus comme les autres quêtes de donjon et prend bien plus de temps. Envisager de la passer si votre groupe est d'accord \\ Se valide À L'EXTÉRIEUR du donjon \\ [QC168,1 À la recherche de Cartes du Syndicat des Mineurs]
+[O][L 42.19,82.82 Westfall]Tuer *Mineurs squelettes*, *Dynamiteurs morts-vivant* et *Excavateurs morts-vivant*. Les fouiller pour leurs *Cartes* \\ NOTE : cette quête ne donne PAS d'expérience bonus comme les autres quêtes de donjon et prend bien plus de temps. Envisager de la passer si votre groupe est d'accord \\ Se valide À L'EXTÉRIEUR du donjon \\ [QC168,1 À la recherche de Cartes du Syndicat des Mineurs]
 [OC][G 40.79,79.3,25 Westfall][G 39.98,77.89,20 Westfall]Suivre les points de passage lime dans l'ordre
 [OC][G 38.15,77.47 Westfall]Entrer dans le donjon des Mortemines
 Tuer *Déchiqueteur de Sneed*. Le fouiller pour *Indicateur Gnoam* \\ [QC2040,1 Assaut souterrain]
@@ -68,7 +68,7 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* et *Une lettre qui n'a pas é
 [OC][G 30.01,86.02,40 Westfall]Se rendre au phare de la marche de l'Ouest
 [A IT814>4][G 30.01,86.02 Westfall]Parler à *Capitaine Grayson* \\ Accepter [QA104 Menace sur la côte] \\ Accepter [QA103 Le gardien de la flamme] \\ Rendre [QT103 Le gardien de la flamme]
 [G 30.01,86.02 Westfall]Parler à *Capitaine Grayson* \\ Accepter [QA104 Menace sur la côte]
-[G 34.43,83.93 Westfall]Tuer *Vieux Troubloeil*. Le fouiller pour son *Scale* \\ [QC104,1 Menace sur la côte]
+[G 34.43,83.93 Westfall]Tuer *Vieux Troubloeil*. Le fouiller pour son *Écaille* \\ [QC104,1 Menace sur la côte]
 [O][L 30.01,86.02 Westfall]Parler à *Capitaine Grayson* \\ Rendre [QT104 Menace sur la côte]
 [A Druid][G 37.41,50.7 Westfall]Cliquer sur *Restes brûlés* au sol \\ Accepter [QA79008 … et cette note que vous avez trouvée]
 [A Druid][OC][G 17.93,33.1,50 Westfall]Nager vers la mer

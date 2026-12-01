@@ -9,7 +9,7 @@ Guidelime.registerGuide([==[
 [A First Aid225][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Supprimer tous les *Flèches rasoir* que vous avez et remplir votre carquois de *Flèches dentelées* \\ (à partir du niveau 40)[TAR4892-]
 [A First Aid225][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Racheter *Flèches rasoir* si besoin. Acheter deux piles de *Flèches dentelées* si vous approchez du niveau 40 \\ (ignorer si vous êtes déjà niveau 40 ou plus)[TAR4892-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Parler à *Docteur Gustaf VanHowzen* \\ Accepter [QA6624 Triage]
-[A First Aid225][G 67.76,48.97 Dustwallow Marsh]Canaliser *Bandage de Triage* sur *Alliance Soldiers*. Priorité à *Bandage de Triage* d'abord \\ [QC6624,1 Triage][UI16991-]
+[A First Aid225][G 67.76,48.97 Dustwallow Marsh]Canaliser *Bandage de Triage* sur *Soldats de l'Alliance*. Priorité à *Bandage de Triage* d'abord \\ [QC6624,1 Triage][UI16991-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Parler à *Docteur Gustaf VanHowzen* \\ Rendre [QT6624 Triage]
 [A First Aid225][A IT16991][O]Après avoir pris votre récompense de Triage, jeter les *Bandages de Triage* restants.
 [A First Aid<225][OC][G 7.27,62.53,25 Wetlands]Se rendre au quai du port de Menethil

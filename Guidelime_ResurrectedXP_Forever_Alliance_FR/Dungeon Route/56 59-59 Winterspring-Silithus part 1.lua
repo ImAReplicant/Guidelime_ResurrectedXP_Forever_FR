@@ -141,7 +141,7 @@ Guidelime.registerGuide([==[
 [G 49.2,34.18 Silithus]Parler à *Commandant Mar'alith* \\ Accepter [QA8304 Chère Natalia]
 [G 51.15,38.29 Silithus]Parler à *Imploratrice céleste Corne-fière* \\ Rendre [QT8280 Sécuriser les lignes d'approvisionnement] \\ Accepter [QA8281 Améliorer la sécurité]
 [G 51.7,38.5 Silithus]Parler à *Beetix Kalefragile* à l'étage \\ Rendre [QT8277 Venin mortel du désert] \\ Accepter [QA8278 Le dernier espoir de Noggle]
-[O]Tuer *Ecorcheurs Cinglepierres* et *Pinceurs Cinglepierres*. Les fouiller pour leurs *Stingers* \\ Tuer *Traqueuses des rochers*. Les fouiller pour leurs *Crocs* \\ [QC8278,1 Le dernier espoir de Noggle] \\ [QC8278,2 Le dernier espoir de Noggle] \\ [QC8278,3 Le dernier espoir de Noggle]
+[O]Tuer *Ecorcheurs Cinglepierres* et *Pinceurs Cinglepierres*. Les fouiller pour leurs *Aiguillonneurs* \\ Tuer *Traqueuses des rochers*. Les fouiller pour leurs *Crocs* \\ [QC8278,1 Le dernier espoir de Noggle] \\ [QC8278,2 Le dernier espoir de Noggle] \\ [QC8278,3 Le dernier espoir de Noggle]
 [A Cooking285][O]En chassant *Ecraseurs térébrants*, récolter *Viande de ver des sables* pour *Un coup de main à la cuisine* si besoin. \\ Récupérer [CI20424,10]
 [L 48,54.8 Silithus]Tuer 20 *Ecraseurs térébrants*. \\ [QC8281,1 Améliorer la sécurité]
 [A IT20461][G 41.28,88.46 Silithus]Parler à *Rutgar Formeglyphe* \\ Accepter [QA8308 La lettre perdue de Brann Bronzebeard] \\ Rendre [QA8308-][QT8308 La lettre perdue de Brann Bronzebeard][UI20461-]
@@ -149,7 +149,7 @@ Guidelime.registerGuide([==[
 [G 40.81,88.86 Silithus]Parler à *Frankal Pont-de-pierre* \\ [QC8304,1 Chère Natalia]
 [G 44.97,92.48 Silithus]Tuer *Poigne-de-mort*. La fouiller pour son *Pince de scorpok* \\ *Poigne-de-mort* a une capacité de projection et un étourdissement de 8 secondes. Rester toujours hors de sa portée de mêlée. Ignorer cette étape si c'est trop difficile \\ [QC8283,1 ON RECHERCHE : Poigne-de-mort, Terreur des sables]
 [G 67.19,69.76 Silithus]Parler à *Ortell l'ermite* \\ Rendre [QT8285 Le déserteur] \\ Accepter [QA8279 Le Lexique du crépuscule]
-[G 41.4,80.8 Silithus][G 39,56.2 Silithus]Tuer *Ecorcheurs Cinglepierres* et *Pinceurs Cinglepierres*. Les fouiller pour leurs *Stingers* \\ Tuer *Traqueuses des rochers*. Les fouiller pour leurs *Crocs* \\ [QC8278,1 Le dernier espoir de Noggle] \\ [QC8278,2 Le dernier espoir de Noggle] \\ [QC8278,3 Le dernier espoir de Noggle]
+[G 41.4,80.8 Silithus][G 39,56.2 Silithus]Tuer *Ecorcheurs Cinglepierres* et *Pinceurs Cinglepierres*. Les fouiller pour leurs *Aiguillonneurs* \\ Tuer *Traqueuses des rochers*. Les fouiller pour leurs *Crocs* \\ [QC8278,1 Le dernier espoir de Noggle] \\ [QC8278,2 Le dernier espoir de Noggle] \\ [QC8278,3 Le dernier espoir de Noggle]
 [OC]Se rendre au poste du Cercle cenarien
 [G 51.15,38.29 Silithus]Parler à *Imploratrice céleste Corne-fière* \\ Rendre [QT8281 Améliorer la sécurité]
 [A IT20452<10][A Cooking285][OC][L 49.88,36.33 Silithus]Parler à *Mishta* \\ Acheter 10 *Epices apaisantes* chez elle \\ Récupérer [CI3713,10] \\ (uniquement si vous avez rendu Partager la connaissance)[TAR15179-]

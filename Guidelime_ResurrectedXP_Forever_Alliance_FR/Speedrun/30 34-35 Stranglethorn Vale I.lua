@@ -55,9 +55,9 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Panthères* \\ [QC191,1 Maîtrise de la chasse à la panthère]
 [G 31.91,19.93,60 Stranglethorn Vale]Tuer *Anciens tigres de Strangleronce* \\ [QC187,1 Maîtrise de la chasse au tigre]
 [G 29.8,11.2 Stranglethorn Vale]Tuer *Panthères* \\ [QC191,1 Maîtrise de la chasse à la panthère]
-[OC][L 27.35,18.52 Stranglethorn Vale][L 25.53,17.73 Stranglethorn Vale][L 23.25,17.21 Stranglethorn Vale]Tuer *Basilics de cristal*. Les fouiller pour leurs *Shards* \\ *Basilics de cristal* lancent *Regard de cristal*, un étourdissement de 6 secondes. Sortir simplement de leur portée de mêlée quand elles commencent à incanter \\ [QC605,1 Les éclats bleus chantants]
+[OC][L 27.35,18.52 Stranglethorn Vale][L 25.53,17.73 Stranglethorn Vale][L 23.25,17.21 Stranglethorn Vale]Tuer *Basilics de cristal*. Les fouiller pour leurs *Éclats* \\ *Basilics de cristal* lancent *Regard de cristal*, un étourdissement de 6 secondes. Sortir simplement de leur portée de mêlée quand elles commencent à incanter \\ [QC605,1 Les éclats bleus chantants]
 [G 27.16,16.06 Stranglethorn Vale]Tuer *Raptors de Strangleronce* \\ [QC194,1 Contrôler la population des raptors]
-[G 25.53,17.73,50 Stranglethorn Vale]Tuer *Basilics de cristal*. Les fouiller pour leurs *Shards* \\ *Basilics de cristal* lancent *Regard de cristal*, un étourdissement de 6 secondes. Sortir simplement de leur portée de mêlée quand elles commencent à incanter \\ [QC605,1 Les éclats bleus chantants]
+[G 25.53,17.73,50 Stranglethorn Vale]Tuer *Basilics de cristal*. Les fouiller pour leurs *Éclats* \\ *Basilics de cristal* lancent *Regard de cristal*, un étourdissement de 6 secondes. Sortir simplement de leur portée de mêlée quand elles commencent à incanter \\ [QC605,1 Les éclats bleus chantants]
 [G 21.58,21.84 Stranglethorn Vale]Se rendre à l'île hantée \\ [QC578,1 La Pierre des marées]
 [A Softcore][OC]Si vous êtes encore sur l'île hantée et voulez prendre le raccourci, mourir ici et ressusciter auprès de *Gardien des âmes*. Si vous marchez ou avez déjà réapparu, continuer vers le point de passage suivant.[TAR6491-]
 [OC][G 35.66,10.81,80 Stranglethorn Vale]Se rendre à l'expédition de Nesingwary

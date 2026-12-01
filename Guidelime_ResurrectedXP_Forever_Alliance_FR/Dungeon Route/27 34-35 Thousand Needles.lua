@@ -34,7 +34,7 @@ Utiliser *Journal d'Henrig Lonebrow* pour lancer la quête \\ Accepter [QA1100 J
 [OC][G 89.5,45.85,50 Feralas][L 8.46,17.95 Thousand Needles]Se rendre à Thalanaar
 [G 89.5,45.85 Feralas]Parler à *Thyssiana* \\ Prendre le [P Thalanaar] point de vol[TAR4319-]
 [G 89.63,46.56 Feralas]Parler à *Falfindel Gardevoie* \\ Rendre [QT1100 Journal de Lonebrow] \\ Rendre [QT1059 À la reconquête du Val calciné]
-[G 11.07,35.59 Thousand Needles]Tuer *Wyvernes de Haut-perchoir*, *Concubines de Haut-perchoir* et *Patriarches de Haut-perchoir*. Les fouiller pour leurs *Venom Sacs* \\ [QC1135,1 Le venin de Haut-perchoir]
+[G 11.07,35.59 Thousand Needles]Tuer *Wyvernes de Haut-perchoir*, *Concubines de Haut-perchoir* et *Patriarches de Haut-perchoir*. Les fouiller pour leurs *Glandes à venin* \\ [QC1135,1 Le venin de Haut-perchoir]
 [OC][G 77.78,77.26,100 Thousand Needles]Se rendre au circuit du Mirage
 [G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Ne pas accepter encore les autres quêtes \\ Accepter [QA1110 Pièces de chariot explosif]
 [G 78.06,77.13 Thousand Needles][G 78.14,77.12 Thousand Needles]Parler à *Féplouf Zéboulon* et *Lachnouf Zéboulon* \\ Accepter [QA1104 Le venin acide des salines] \\ Rendre [QT1179 Les frères Brassbolts] \\ Accepter [QA1105 Les carapaces durcies]

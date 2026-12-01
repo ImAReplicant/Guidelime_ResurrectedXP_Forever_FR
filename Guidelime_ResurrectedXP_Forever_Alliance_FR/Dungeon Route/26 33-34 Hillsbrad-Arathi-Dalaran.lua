@@ -34,9 +34,9 @@ Guidelime.registerGuide([==[
 [A IT3719][O][L 49.43,55.53 Hillsbrad Foothills]Si vous avez à la fois *Cape d'homme des collines* et *Rouleau d'étoffe de laine*, parler à *Bartolo Ginsetti* et accepter [QA565 La cape en fourrure de yéti de Bartolo]. Sinon cocher cette récupération facultative. Maintenir Maj en parlant à Bartolo pour éviter l'acceptation automatique.
 [OC][L 45.46,31.25 Hillsbrad Foothills]Entrer dans la grotte des yétis de Darrow Hill
 [OC]Commencer à chercher un groupe pour le donjon de Dalaran. Vous le ferez bientôt
-[OC]Tuer *Yétis*. Les fouiller pour leur *Fur* \\ [QC565,4 La cape en fourrure de yéti de Bartolo]
+[OC]Tuer *Yétis*. Les fouiller pour leurs *Fourrures* \\ [QC565,4 La cape en fourrure de yéti de Bartolo]
 [G 44.49,29.74 Hillsbrad Foothills]Fouiller *Granit d'Alterac* au sol \\ *Granit d'Alterac* apparaît dans toute la grotte \\ [QC689,1 Hommage royal]
-[OC][L 44.49,29.74 Hillsbrad Foothills][L 41.6,65 Alterac Mountains][L 36.6,70.6 Alterac Mountains][L 31.2,52.8 Alterac Mountains]Tuer *Yétis*. Les fouiller pour leur *Fur* \\ Si tous les *Yétis* sont morts dans la grotte, vous pouvez aussi tuer les *Yétis* au nord, autour des monts Alterac \\ [QC565,4 La cape en fourrure de yéti de Bartolo]
+[OC][L 44.49,29.74 Hillsbrad Foothills][L 41.6,65 Alterac Mountains][L 36.6,70.6 Alterac Mountains][L 31.2,52.8 Alterac Mountains]Tuer *Yétis*. Les fouiller pour leurs *Fourrures* \\ Si tous les *Yétis* sont morts dans la grotte, vous pouvez aussi tuer les *Yétis* au nord, autour des monts Alterac \\ [QC565,4 La cape en fourrure de yéti de Bartolo]
 [OC][G 17.85,85.1,70 Alterac Mountains][G 11.31,82.74,70 Alterac Mountains]Suivre les points de passage lime dans l'ordre
 [OC][G 67.99,47.36,50 Silverpine Forest]Se rendre au donjon de Dalaran \\ Ne pas entrer dans Dalaran. L'accès se fait par un égout à l'extérieur, du côté ouest
 [G 68.62,45.13 Silverpine Forest]Parler à *Image de l'archimage Modera* \\ Rendre [QT92432 Une requête alarmante] \\ Accepter [QA92458 Cœur de la perturbation] \\ Accepter [QA92457 Arcanes affamées]

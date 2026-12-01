@@ -146,9 +146,9 @@ Guidelime.registerGuide([==[
 [G 73.26,55.1,40 Stormwind City][G 74.83,56.45,40 Stormwind City][G 76.41,59.76,40 Stormwind City][G 75.73,61.34,40 Stormwind City]Parler à *Nikova Raskol* \\ *Nikova Raskol* patrouille dans la vieille ville \\ Accepter [QA388 La couleur du Sang]
 [G 52.51,70.27,10 Stormwind City][G 51.48,69.39 Stormwind City]Parler à *Gardien Thelwater* \\ Accepter [QA387 Écraser la rébellion] \\ Rendre [QT389 Bazil Thredd] \\ Accepter [QA391 Les Emeutes de la Prison]
 [OC][L 50.5,66.5 Stormwind City]Chercher un groupe pour La Prison. Entrer quand votre groupe est prêt
-[O]Tuer *Défias*. Les fouiller pour leurs *Bandanas* \\ [QC387,1 Écraser la rébellion] \\ [QC387,2 Écraser la rébellion] \\ [QC387,3 Écraser la rébellion] \\ [QC388,1 La couleur du Sang]
+[O]Tuer *Défias*. Les fouiller pour leurs *Foulards* \\ [QC387,1 Écraser la rébellion] \\ [QC387,2 Écraser la rébellion] \\ [QC387,3 Écraser la rébellion] \\ [QC388,1 La couleur du Sang]
 Tuer *Bazil Thredd* dans l'aile est de la prison. Le fouiller pour sa *Tête* \\ Remarque : il vous faudra 3 *Etoffe de soie* plus tard à Hurlevent pour la chaîne de suites (vous pourrez les acheter à l'hôtel des ventes plus tard) \\ [QC391,1 Les Emeutes de la Prison]
-Terminer ceci avant de continuer \\ Tuer *Targorr le Terrifiant*. Le fouiller pour sa *Tête*. *Targorr* a un point d'apparition aléatoire \\ Tuer *Dextren Ward* dans l'aile ouest de la prison. Le fouiller pour son *Hand* \\ [QC386,1 Ce qui se passait ailleurs…] \\ [QC377,1 Crime et Châtiments]
+Terminer ceci avant de continuer \\ Tuer *Targorr le Terrifiant*. Le fouiller pour sa *Tête*. *Targorr* a un point d'apparition aléatoire \\ Tuer *Dextren Ward* dans l'aile ouest de la prison. Le fouiller pour sa *Main* \\ [QC386,1 Ce qui se passait ailleurs…] \\ [QC377,1 Crime et Châtiments]
 [G 51.48,69.39 Stormwind City]Parler à *Gardien Thelwater* \\ Rendre [QT387 Écraser la rébellion] \\ Rendre [QT391 Les Emeutes de la Prison] \\ Accepter [QA392 Un curieux visiteur]
 [G 42.53,72.35 Stormwind City]Parler à *Conservateur Folsom* \\ Rendre [QT70 La légende de Stalvan] \\ Accepter [QA72 La légende de Stalvan]
 [G 42.46,72.04 Stormwind City]Cliquer sur *Caisse scellée* au sol \\ Rendre [QT72 La légende de Stalvan] \\ Accepter [QA74 La légende de Stalvan]

@@ -265,7 +265,7 @@ Guidelime.registerGuide([==[
 [A Warrior][G 70.68,45.38 Darnassus]Parler à *Mydrannul* \\ Accepter [QA6344 Nessa Shadowsong]
 [A Warrior][G 87.8,35.67 Darnassus]Aller aux portes de Darnassus et utiliser *Pendentif lunaire* \\ [QC98067,4 Regard des Sentinelles][UI279378-]
 [A Warrior][OC][G 48.7,62.2,18 Teldrassil]Se diriger vers *Vorlus Vilsabot*
-[A Warrior][G 47.2,63.7 Teldrassil]Tuer *Vorlus Vilsabot*. Le fouiller pour son *Horn* \\ [QC1683,1 Vorlus Vilehoof]
+[A Warrior][G 47.2,63.7 Teldrassil]Tuer *Vorlus Vilsabot*. Le fouiller pour son *Corne* \\ [QC1683,1 Vorlus Vilehoof]
 [A Warrior][A Softcore][OC][G 43.6,54.3 Teldrassil]Aller à l'endroit indiqué
 [A Warrior][A Softcore][OC][L 43.6,54.3 Teldrassil]Mourir volontairement après la zone des furbolgs et réapparaître à Darnassus
 [A Warrior][A Hardcore][OC][G 82.01,36.7,100 Darnassus]Se rendre à Darnassus
@@ -289,7 +289,7 @@ Guidelime.registerGuide([==[
 [A Priest][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Consommables de combat facultatifs chez *Commissaire-priseur de Darnassus* : *Huile de sorcier mineure* et *Saugepoisson fumé* apportent un gros gain de dégâts aux bas niveaux ; vérifier aussi les améliorations de *Baguette* à fort apport de dégâts \\ Cocher l'étape si vous la passez \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20][TAR8669-][TAR8723-]
 [A Druid][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Acheter les objets de rendu des quêtes de Sombrivage si souhaité : *Viande de trotteur* et *Mérou de Sombrivage* \\ Cocher l'étape pour continuer après un achat partiel, ou si vous la passez \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6][TAR8669-][TAR8723-]
 [A Druid][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Consommables de combat facultatifs chez *Commissaire-priseur de Darnassus* : *Huile de sorcier mineure* et *Saugepoisson fumé* apportent un gros gain de dégâts aux bas niveaux \\ Cocher l'étape si vous la passez \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20][TAR8669-][TAR8723-]
-[A Hunter][G 64.2,63 Darnassus]Chercher *Jaeana*, elle patrouille autour de la terrasse des Marchands \\ Acheter une pile de *Tough Jerky* chez elle. \\ Il vous en faudra pour nourrir votre chouette : elles ne mangent que de la viande et il n'y a aucun vendeur de viande à Sombrivage \\ Récupérer [CI117,15][TAR4169-]
+[A Hunter][G 64.2,63 Darnassus]Chercher *Jaeana*, elle patrouille autour de la terrasse des Marchands \\ Acheter une pile de *Viande séchée coriace* chez elle. \\ Il vous en faudra pour nourrir votre chouette : elles ne mangent que de la viande et il n'y a aucun vendeur de viande à Sombrivage \\ Récupérer [CI117,15][TAR4169-]
 [A Warrior,Priest][G 57.56,46.73 Darnassus]Parler à *Ilyenia Lunéclat* \\ [T]Apprendre Bâtons[TAR11866-]
 [A Hunter][O][L 57.56,46.73 Darnassus]Parler à *Ilyenia Lunéclat* \\ S'il vous manque Bâtons, l'apprendre maintenant. [SK Staves 1 -] \\ Si vous avez un bâton dans vos sacs, l'équiper[TAR11866-]
 [A Hunter][A IT2495][OC]Équiper *Bâton de marche* \\ (si c'est une amélioration)[UI2495-]

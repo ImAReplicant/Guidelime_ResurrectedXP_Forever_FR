@@ -32,7 +32,7 @@ Guidelime.registerGuide([==[
 [G 74.54,46.08 Duskwood]Parler à *Gardienne Ladimore*, elle patrouille autour de la place principale de Comté-de-Duskwood \\ Rendre [QT229 La fille qui survécut]
 [OC][G 6.59,60.19 Swamp of Sorrows][L 89.75,41.31 Duskwood]Se rendre au marais des Chagrins
 [OC]En quêtant au marais des Chagrins, attention à *Explorateurs de Pierrêche* : on les trouve sur les routes et dans les camps dispersés dans la zone. \\ Bien qu'inoffensifs seuls, toute action hostile envers eux VOUS ACTIVE LE FLAG JcJ[TAR862-]
-[OC][L 13.96,61.67 Swamp of Sorrows]Tuer *Jeunes dragonnets* et *Dragonnets rêveurs*. Les fouiller pour leurs *Grains de poussière de rêve* \\ Vous ne trouverez pas assez de *Whelps* pour finir cette quête en une passe : continuer avec d'autres quêtes \\ [QC1116,1 De la Poussière de rêve dans les marécages]
+[OC][L 13.96,61.67 Swamp of Sorrows]Tuer *Jeunes dragonnets* et *Dragonnets rêveurs*. Les fouiller pour leurs *Grains de poussière de rêve* \\ Vous ne trouverez pas assez de *Dragonnets* pour finir cette quête en une passe : continuer avec d'autres quêtes \\ [QC1116,1 De la Poussière de rêve dans les marécages]
 [G 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Accepter [QA1396 Des créatures sauvages rôdent]
 [O]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Essais de Khadgar* \\ Le taux de chute de cet objet est très faible. Ne pas faire de détour pour cette quête \\ [QC1364,1 Les ordres de Mazen] \\ (ignorer si vous êtes au-dessus du niveau 40)
 [G 22.35,50.44 Swamp of Sorrows]Parler à *Père Tuttle* \\ Cela lancera une quête d'escorte \\ Accepter [QA93585 Ma Lumière à moi]
@@ -45,16 +45,16 @@ Guidelime.registerGuide([==[
 [G 26.6,52.4,70 Swamp of Sorrows][G 26.6,47,70 Swamp of Sorrows][G 44,41.6 Swamp of Sorrows]Tuer *Jeunes crocilisques Dents-de-scie*, *Tisseuses des pleurs* et *Jaguars du marécage* \\ [QC1396,1 Des créatures sauvages rôdent] \\ [QC1396,2 Des créatures sauvages rôdent] \\ [QC1396,3 Des créatures sauvages rôdent]
 [OC][L 14.2,58.8 Swamp of Sorrows][L 61.8,54.6 Swamp of Sorrows]Tuer tous les respawns de *Jeunes dragonnets* et *Dragonnets rêveurs*. Les fouiller pour leurs *Grains de poussière de rêve* \\ [QC1116,1 De la Poussière de rêve dans les marécages]
 [G 26.74,59.82 Swamp of Sorrows]Parler à *Gardien Biggs* \\ Rendre [QT1396 Des créatures sauvages rôdent] \\ Accepter [QA1421 Le chariot perdu]
-[O][L 63.26,22.35 Swamp of Sorrows]Tuer *Perdus* \\ Tuer *Lost One Fishermen*. Les fouiller pour leur *Appât porte-bonheur* \\ [QC93429,1 Le sang de mon sang] \\ [QC93430,1 Récupération de l'appât]
+[O][L 63.26,22.35 Swamp of Sorrows]Tuer *Perdus* \\ Tuer *Pêcheurs Perdus*. Les fouiller pour leur *Appât porte-bonheur* \\ [QC93429,1 Le sang de mon sang] \\ [QC93430,1 Récupération de l'appât]
 [O][L 63.26,22.35 Swamp of Sorrows]Fouiller *Cristaux de draenéthyste* au sol \\ [QC1389,1 Les cristaux de draenéthyste]
 [O][L 65.04,21.98 Swamp of Sorrows][L 60.54,23.18 Swamp of Sorrows]Si vous avez pris *Ongeku* en Désolace, chercher *Ongeku* autour du sanctuaire en friche et fouiller *Fragment de draenéthyste*. \\ [QC1373,1 Ongeku]
 [OC][G 57.29,30.73,200 Swamp of Sorrows]Se rendre au sanctuaire en friche
 [G 64.47,18.31 Swamp of Sorrows]Ouvrir *Coffre de la caravane*. Le fouiller pour *Composants pour les sorciers* \\ [QC1421,1 Le chariot perdu]
 [G 65.47,18.15 Swamp of Sorrows]Parler à *Galen Bonnegarde* \\ Cela lancera une quête d'escorte \\ Accepter [QA1393 L'évasion de Galen]
 [G 53.05,29.64 Swamp of Sorrows]Escorter *Galen* à travers le sanctuaire en friche en lieu sûr \\ [QC1393,1 L'évasion de Galen]
-[OC][L 63.26,22.35 Swamp of Sorrows]Tuer *Perdus* \\ Tuer *Lost One Fishermen*. Les fouiller pour leur *Appât porte-bonheur* \\ [QC93429,1 Le sang de mon sang] \\ [QC93430,1 Récupération de l'appât]
+[OC][L 63.26,22.35 Swamp of Sorrows]Tuer *Perdus* \\ Tuer *Pêcheurs Perdus*. Les fouiller pour leur *Appât porte-bonheur* \\ [QC93429,1 Le sang de mon sang] \\ [QC93430,1 Récupération de l'appât]
 [G 57.43,26.08,70 Swamp of Sorrows]Fouiller *Cristaux de draenéthyste* au sol \\ [QC1389,1 Les cristaux de draenéthyste]
-[G 57.43,26.08,70 Swamp of Sorrows]Tuer *Perdus* \\ Tuer *Lost One Fishermen*. Les fouiller pour leur *Appât porte-bonheur* \\ [QC93429,1 Le sang de mon sang] \\ [QC93430,1 Récupération de l'appât]
+[G 57.43,26.08,70 Swamp of Sorrows]Tuer *Perdus* \\ Tuer *Pêcheurs Perdus*. Les fouiller pour leur *Appât porte-bonheur* \\ [QC93429,1 Le sang de mon sang] \\ [QC93430,1 Récupération de l'appât]
 [G 57.43,26.08,70 Swamp of Sorrows]Tuer *Perdus* dans le sanctuaire en friche. [QC93429,1 Le sang de mon sang]
 [OC][L 55.5,36.75 Swamp of Sorrows]Tuer *Noboru le Gourdin*. Le fouiller pour *Casse-tête de Noboru* \\ Utiliser *Casse-tête de Noboru* pour lancer la quête \\ *Noboru le Gourdin* patrouille sur une grande partie du marais des Chagrins. Le repère de la carte marque le début de sa patrouille à l'est (55.5,36.75) ; l'itinéraire complet est indiqué à l'étape de nettoyage de Noboru plus loin. \\ Accepter [QA1392 Noboru le Gourdin][UI6196-]
 [G 47.81,39.76 Swamp of Sorrows]Cliquer sur *Coffre de Galen* au sol \\ Rendre [QT1393 L'évasion de Galen]

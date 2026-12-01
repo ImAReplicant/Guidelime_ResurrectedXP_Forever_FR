@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT98209 Fleur des cieux]
 [L 36.34,45.57 Darkshore][TAR3841-]Parler à *Caylais Plumelune* \\ Prendre le vol vers [F Stonetalon Peak]
 [G 37.1,8.1 Stonetalon Mountains]Parler à *Gardien Albagorm* \\ Accepter [QA1057 À la reconquête du Val calciné]
-[OC]Tuer *Basilics noircis*, *Basilic brûlé* et *Basilics flamboyants*. Les fouiller pour leurs *Scales* \\ Ne pas faire de détour pour cette quête maintenant. Vous la finirez plus tard aux plaines Chatoyantes \\ [QC1078,1 Des retrouvailles pour Mauren]
+[OC]Tuer *Basilics noircis*, *Basilic brûlé* et *Basilics flamboyants*. Les fouiller pour leurs *Écailles* \\ Ne pas faire de détour pour cette quête maintenant. Vous la finirez plus tard aux plaines Chatoyantes \\ [QC1078,1 Des retrouvailles pour Mauren]
 [G 36.01,72.62,70 Stonetalon Mountains]Tuer *Bloodfury Harpies*, *Embusquées Rougefuries*, *Tueuses Rougefuries* et *Volplumes Rougefuries* \\ [QC1057,1 À la reconquête du Val calciné] \\ [QC1057,2 À la reconquête du Val calciné] \\ [QC1057,3 À la reconquête du Val calciné] \\ [QC1057,4 À la reconquête du Val calciné]
 [OC][G 29.45,78.85 Stonetalon Mountains]Se rendre en Désolace
 [OC][G 67.38,15.54,40 Desolace]Passer par ce point de passage
@@ -38,7 +38,7 @@ Guidelime.registerGuide([==[
 [OC][G 52.7,37.76,20 Ashenvale]Monter ici pour un raccourci
 [G 50.49,39.12 Ashenvale]Cliquer sur *Tome de Mel'Thandris* sur la table \\ [QC1022,1 Le Val hurlant]
 [G 78.32,44.82 Ashenvale]Parler à *Anilia* \\ Rendre [QT1021 Vil satyre ! dryades en danger !] \\ Accepter [QA1031 La branche de Cénarius]
-[G 77.99,42.41 Ashenvale]Tuer *Geltharis*. Le fouiller pour son *Branch* \\ [QC1031,1 La branche de Cénarius]
+[G 77.99,42.41 Ashenvale]Tuer *Geltharis*. Le fouiller pour ses *Branches* \\ [QC1031,1 La branche de Cénarius]
 [G 85.23,44.71 Ashenvale]Parler à *Kayneth Mortebrise* \\ Rendre [QT4581 Kayneth Stillwind] \\ Accepter [QA1011 Les maladies des Réprouvés]
 [L 11.9,77.57 Azshara][TAR12577-]Parler à *Jarrodenus* \\ Prendre le point de vol d'Azshara \\ Prendre le vol vers [F Ashenvale]
 [G 22.23,52.98 Ashenvale]Parler à *Sentinelle Melyria Ombregivre* \\ Rendre [QT1022 Le Val hurlant] \\ Accepter [QA1037 Velinde Starsong]
@@ -58,10 +58,10 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [G 75.29,72 Ashenvale]Fouiller *Bouteille des maladies* sur la table \\ Attention : les *Forsaken* qui le défendent peuvent être à *Camouflage* \\ [QC1011,1 Les maladies des Réprouvés]
 [G 73.6,76.6 Ashenvale]Tuer *Gelées pourrissantes*. Une fois *Gelées pourrissantes* morts, un *Coffre rouillé* apparaîtra sur leur cadavre \\ Ouvrir *Coffres rouillés*. Le fouiller pour *Pommeau en fer* \\ [QC1027,1 Le nettoyage selon Raene]
 [G 85.23,44.71 Ashenvale]Parler à *Kayneth Mortebrise* \\ Rendre [QT1011 Les maladies des Réprouvés]
-[O]Tuer *Satyrs*. Les fouiller pour leurs *Cornes* \\ [QC1032,1 Mort aux satyres !]
+[O]Tuer *Satyres*. Les fouiller pour leurs *Cornes* \\ [QC1032,1 Mort aux satyres !]
 [O][L 81.59,48.57 Ashenvale]Cliquer sur *Cercle d'emprisonnement* à Satyrnaar \\ [QC1140,2 La Tour d'Althalaxx]
 [O][L 66.62,56.99 Ashenvale]Cliquer sur *Cercle d'emprisonnement* à Night Run \\ Se méfier de *Traqueurs des ombres Gangremusc* à *Camouflage* \\ [QC1140,1 La Tour d'Althalaxx]
-[G 81.42,49.87 Ashenvale]Tuer *Satyrs*. Les fouiller pour leurs *Cornes* \\ [QC1032,1 Mort aux satyres !]
+[G 81.42,49.87 Ashenvale]Tuer *Satyres*. Les fouiller pour leurs *Cornes* \\ [QC1032,1 Mort aux satyres !]
 [G 53.53,46.21 Ashenvale]Parler à *Shael'dryn* \\ Rendre [QT1027 Le nettoyage selon Raene] \\ Accepter [QA1028 Le nettoyage selon Raene]
 [OC][G 56.99,51.98,20 Ashenvale]Passer par ce point de passage
 [OC][G 57.37,50.95,20 Ashenvale]Se diriger vers *Autel caché*

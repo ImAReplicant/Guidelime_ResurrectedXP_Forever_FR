@@ -60,7 +60,7 @@ Guidelime.registerGuide([==[
 [G 66.74,10.87 Desolace]Parler à *Caporal Melkins* \\ Rendre [QT1387 La prime aux centaures]
 [G 66.44,11.81 Desolace]Parler à *Vahlarriel Tueur-de-démons* \\ Rendre [QT1465 La recherche de Vahlarriel] \\ Accepter [QA1438 La recherche de Vahlarriel] \\ Accepter [QA97284 La vengeance de Vahlarriel]
 [OC]Tuer *Scorpashis mordeurs* et *Flagellants scorpashis*. Les fouiller pour leur *Venin* \\ Tuer *Vieux kodos*. Les fouiller pour leurs *Peaux* \\ Vous devrez peut-être tuer *Basilics Mâchesables* pour forcer l'apparition de *Scorpashis mordeurs* et *Flagellants scorpashis* \\ [QC1459,1 Des réactifs pour les Récupérateurs] \\ [QC1459,2 Des réactifs pour les Récupérateurs]
-[G 71.6,45.6 Desolace]Tuer *Kolkar*. Les fouiller pour leurs *Charms* \\ [QC1384,1 Raid sur les Kolkar]
+[G 71.6,45.6 Desolace]Tuer *Kolkar*. Les fouiller pour leurs *Charmes* \\ [QC1384,1 Raid sur les Kolkar]
 [G 62.31,38.96 Desolace]Parler à *Bibbly F'ibulleur* \\ Accepter [QA5501 Collectionneur d'os]
 [OC]Tuer *Augures de la Lame ardente*, *Saccageurs de la Lame ardente*, *Adeptes de la Lame ardente* et *Gangreliges de la Lame ardente* \\ [QC97284,1 La vengeance de Vahlarriel] \\ [QC97284,2 La vengeance de Vahlarriel] \\ [QC97284,3 La vengeance de Vahlarriel] \\ [QC97284,4 La vengeance de Vahlarriel]
 [OC][G 55.75,28.88,110 Desolace]Se rendre à la forteresse de la Hache-tonnerre

@@ -118,7 +118,7 @@ Tuer *Fouette-vents hargneux*. Les fouiller pour *Filets de trotteur des trombes
 [OC][G 50.06,72.96,30 Zephras Isle][G 48.83,73.54,30 Zephras Isle][G 47.16,72.34,30 Zephras Isle][G 46.55,71.7,30 Zephras Isle]Cliquer sur *Cristaux* \\ [QC92840,1 Au gré du vent][UI254584-]
 [OC][G 46.52,70.33,30 Zephras Isle]Contourner la montagne. \\ Si une Tornade est proche, la toucher pour gagner +40% de vitesse de déplacement pendant 5 minutes. Infliger des dégâts annule l'effet. \\ Ne pas utiliser *Marche sur l'air* pendant cette étape.
 [G 47.77,70.04,20 Zephras Isle]Cliquer sur *Cristaux* \\ Ne pas utiliser *Marche sur l'air* pendant cette étape. \\ [QC92840,1 Au gré du vent][UI254584-]
-[A Mage][G 48.59,67.77 Zephras Isle]Cliquer sur *Branch*. \\ [QC93797,1 La brise dans les branches]
+[A Mage][G 48.59,67.77 Zephras Isle]Cliquer sur *Branches*. \\ [QC93797,1 La brise dans les branches]
 [A Hunter,Mage][OC]Tuer *Saute-ciels*. \\ Si vous trouvez une Tornade, la toucher pour obtenir son buff de vitesse. \\ Tant que le buff de vitesse Tornade est actif, éviter de les tuer. \\ [QC93949,1 Les insectes ont des oreilles]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 52.35,70.23 Zephras Isle]Sauter de la montagne et utiliser *Marche sur l'air* pour voler vers le point de passage. \\ Attention aux ennemis près du bord. \\ (ignorer si vous êtes déjà à Valanaar) \\ (ignorer si vous êtes déjà dans les basses-terres de Gustberry) \\ (uniquement si Marche sur l'air est disponible)
 [A Hunter][OC][L 52.35,70.23 Zephras Isle]Sauter de la montagne et utiliser *Marche sur l'air* pour voler vers le point de passage. \\ Attention aux ennemis près du bord. \\ (uniquement si Dompter la bête est terminée) \\ (ignorer si vous êtes déjà à Valanaar) \\ (ignorer si vous êtes déjà dans les basses-terres de Gustberry) \\ (uniquement si Marche sur l'air est disponible)
@@ -234,8 +234,8 @@ Tuer *Creux du vent libéré*. \\ [QC93172,1 Libérez les creux]
 [G 63.8,36.03 Zephras Isle]Parler à *Vayn Mirelune*. \\ Accepter [QA93165 La miséricorde tombe dans l'oreille d'un sourd]
 [OC]En chassant dans la forêt de Trombenoire, avancer vos quêtes. Cliquer sur *Mousse de larme* sur les arbres. \\ [QC94485,1 Les larmes de la Dame] \\ Tuer *Criailleuses trombenoire*. Les fouiller pour *Plumes de criailleuse en parfait état*. \\ [QC94486,1 Des plumes pour le bandage]
 [G 63.04,37.12,40 Zephras Isle]Tuer *Fantassins al'aketh* et *Chasse-tempêtes al'aketh*. \\ Les fouiller pour *Héritages ensanglantés*, *Oreilles de sectateur al'akeths* et *Charmes de pierre de vent al'akeths*. \\ [QC94487,1 Indignes même dans la mort] \\ [QC92834,1 Rendre au centuple] \\ [QC93165,1 La miséricorde tombe dans l'oreille d'un sourd]
-[G 63.04,37.12,40 Zephras Isle]Fouiller *Héritages ensanglantés* sur les *Fantassins al'aketh* et *Stormchasers*. \\ [QC94487,1 Indignes même dans la mort]
-[G 63.04,37.12,40 Zephras Isle]Fouiller *Charmes de pierre de vent al'akeths* sur les *Fantassins al'aketh* et *Stormchasers*. \\ [QC92834,1 Rendre au centuple]
+[G 63.04,37.12,40 Zephras Isle]Fouiller *Héritages ensanglantés* sur les *Fantassins al'aketh* et *Chasse-tempêtes*. \\ [QC94487,1 Indignes même dans la mort]
+[G 63.04,37.12,40 Zephras Isle]Fouiller *Charmes de pierre de vent al'akeths* sur les *Fantassins al'aketh* et *Chasse-tempêtes*. \\ [QC92834,1 Rendre au centuple]
 [G 62.83,38.25 Zephras Isle]Cliquer sur *Graine de zéphyr*, surtout autour des arbres ici. \\ [QC93160,1 Les richesses de la forêt]
 [OC]Tuer *Criailleuses trombenoire*. \\ Les fouiller pour *Serres de hurleur* et *Plumes de criailleuse en parfait état*. \\ [QC92741,1 Visiteuses indésirables] \\ [QC94486,1 Des plumes pour le bandage]
 [OC]Cliquer sur *Mousse de larme* sur les arbres. \\ [QC94485,1 Les larmes de la Dame]

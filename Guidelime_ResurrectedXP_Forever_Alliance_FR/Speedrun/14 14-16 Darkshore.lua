@@ -342,7 +342,7 @@ Guidelime.registerGuide([==[
 [OC][G 54.93,32.72,20 Darkshore]Passer par ce point de passage
 [OC][G 55.11,33.6,40 Darkshore]Se rendre à la grotte de la rivière Cliffspring
 [G 55.04,33.34,8 Darkshore][G 55.38,36.34 Darkshore]Fouiller *Pédoncules d'amanite* et *Amanite phalloïde* au sol \\ Rester dans la partie haute. S'il n'y a pas de *Amanite phalloïde* au bout du côté nord, descendre et en prendre un dans la salle sud en dessous \\ Attention : *Chevaucheurs des vagues Tempécaille* lancent *Projection aquatique* (instantané à distance : dégâts aux ennemis proches et projection en arrière) - ne pas se placer de façon à être projeté du niveau supérieur de la grotte \\ [QC947,1 La caverne aux champignons] \\ [QC947,2 La caverne aux champignons]
-[A NightElf,Skyborne][A Druid][O][L 55.11,33.6 Darkshore]Si vous êtes sur *Le principe originel*, utiliser *Empty Cliffspring Falls Sampler* à l'entrée de la grotte \\ [QC6122,1 Le principe originel][UI15844-]
+[A NightElf,Skyborne][A Druid][O][L 55.11,33.6 Darkshore]Si vous êtes sur *Le principe originel*, utiliser *Fiole d'échantillon des Chutes de la Bondissante vide* à l'entrée de la grotte \\ [QC6122,1 Le principe originel][UI15844-]
 [OC]Tuer *Jeunes trotteurs des forêts*. Les fouiller pour leur *Viande de trotteur* \\ Attention : ils lancent *Fuite* sous 30% de vie \\ Récupérer [CI5469,5] \\ (ignorer si vous avez déjà rendu Brouet de trotteur)
 [OC]Se rendre à Auberdine
 [A NightElf][G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4762 La Bondissante] \\ Rendre [QT97926 Faire avec les moyens du bord] \\ Accepter [QA4763 La corruption des Noirbois]
