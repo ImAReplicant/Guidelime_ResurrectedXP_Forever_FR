@@ -31,7 +31,7 @@ Guidelime.registerGuide([==[
 [A Hunter][O][L 11,58.6 Wetlands]Parler à *Edwina Monzor*. Remplir votre carquois de *Flèches aiguisées* sous le niveau 25. Si vous approchez de 25, vous pouvez acheter *Flèches rasoir* pour plus tard. À partir du niveau 25, remplir votre carquois de *Flèches rasoir* et faire clic droit pour les équiper. Cocher cette étape si votre carquois est plein ou si vous quittez Menethil.[TAR1462-]
 [A IT4371<1][C][G 10.4,56,25 Wetlands][G 10.1,56.9,25 Wetlands][G 10.6,57.2,25 Wetlands][G 10.76,56.74 Wetlands]Acheter *Tube en bronze* chez *Neal Allen* pour *Les yeux dans les étoiles*. \\ Cocher cette étape si le vendeur n'a plus de stock. \\ Récupérer [CI4371,1][TAR1448-]
 [A IT4371][O][OR][V]Terminer l'échange avec *Neal Allen* une fois que vous avez le tube pour *Viktori Prism'Antras*.[QC174-][CI4371,1][TAR1448-]
-[A Hunter][O][L 11.46,52.16 Wetlands]Parler à *Tarrel Tisseroche* \\ Rendre [QT98461 Unrequited Love]
+[A Hunter][O][L 11.46,52.16 Wetlands]Parler à *Tarrel Tisseroche* \\ Rendre [QT98461 Amour non partagé]
 [A Hunter][G 11.46,52.16 Wetlands]Parler à *Tarrel Tisseroche* \\ Accepter [QA305 À la recherche de l'équipe de fouilles]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leur *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]
 [A Hunter][OC]Tuer *Jeunes crocilisques des Paluns*. Les fouiller pour leur *Peau de jeune crocilisque* \\ [QC484,1 Les peaux de jeune crocilisque]

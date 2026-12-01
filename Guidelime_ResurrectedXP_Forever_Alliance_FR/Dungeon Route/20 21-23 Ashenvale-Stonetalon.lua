@@ -89,7 +89,7 @@ Guidelime.registerGuide([==[
 [OC][L 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4740 On recherche : Fondeboue !]
 [OC][L 37.44,41.83 Darkshore]Parler à *Archéologue Hollee* \\ Rendre [QT731 Les absences du Prospecteur] \\ Accepter [QA741 Les absences du Prospecteur]
 [O][G 37.44,41.83 Darkshore]Parler à *Archéologue Hollee* \\ Accepter [QA741 Les absences du Prospecteur]
-[A Hunter][O][L 37.44,41.83 Darkshore]Au niveau 18 ou plus, parler à *Archéologue Hollee* \\ Accepter [QA98461 Unrequited Love]
+[A Hunter][O][L 37.44,41.83 Darkshore]Au niveau 18 ou plus, parler à *Archéologue Hollee* \\ Accepter [QA98461 Amour non partagé]
 [OC][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT98042 Rira bien qui rira le dernier]
 [A NightElf][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers Teldrassil[TAR3841-]
 [A Human,Dwarf,Gnome,Skyborne][OC][G 32.75,42.21,60 Darkshore]Se rendre aux quais d'Auberdine. Attendre le bateau pour le village de Rut'theran

@@ -8,6 +8,7 @@ Le nom anglais du tooltip sert de verification (search renvoie aussi des homonym
 
 Usage : python3 tools/wowhead_names.py [--limit N] [--delay S] [--check [--limit N]]
 Sortie : glossaire/trad/machine/wowhead.json (section "noms"), fusionne par build_fr.py.
+         --quetes : glossaire/trad/machine/wowhead-quetes.json (section "quetes")
 """
 import argparse
 import contextlib
@@ -26,6 +27,7 @@ from build_fr import RANK, Translator, meme_nom, pluralize_fr, singular_candidat
 
 GL = os.path.join(ROOT, "glossaire")
 OUT = os.path.join(GL, "trad", "machine", "wowhead.json")
+OUT_QUETES = os.path.join(GL, "trad", "machine", "wowhead-quetes.json")
 SEARCH = "https://www.wowhead.com/forever/search/suggestions-template?q=%s"
 TOOLTIP = "https://nether.wowhead.com/forever/tooltip/%s/%s?locale=%s"
 AGENT = "Mozilla/5.0 (X11; Linux x86_64)"
@@ -109,6 +111,25 @@ def resolve(name, known, keys, en_ids):
     return None
 
 
+def retenus(resultats, titre):
+    """(type, id) des resultats dont le nom anglais est bien le titre cherche : la recherche
+    renvoie aussi des homonymes et des titres voisins, un titre faux vaut mieux qu'un titre
+    invente."""
+    return [(kind, ident) for kind, ident, nom in resultats
+            if kind == "quest" and meme_nom(nom, titre)]
+
+
+def resolve_quest(titre):
+    """Titre de quete FR, ou None. Meme garde-fou que pour les noms : le titre anglais renvoye
+    doit etre celui cherche."""
+    for cand in ([titre] + singular_candidates(titre))[:2]:
+        for kind, ident in retenus(suggest(cand), cand)[:3]:
+            fr = tooltip(kind, ident, "frFR")
+            if fr:
+                return fr
+    return None
+
+
 def suspect(name, fr, keys):
     """Entree client douteuse : un objectif de quete n'est pas un nom propre."""
     if not keys.get(name.lower(), "").startswith("questobj:"):
@@ -150,6 +171,8 @@ def parser():
     p.add_argument("--delay", type=float, default=DELAY, help="pause entre deux requetes (s)")
     p.add_argument("--limit", type=int, default=0, help="nombre de noms a interroger")
     p.add_argument("--check", action="store_true", help="comparer Wowhead au dump client")
+    p.add_argument("--quetes", action="store_true",
+                   help="resoudre les titres de quetes au lieu des noms")
     p.add_argument("--selftest", action="store_true", help="auto-controle hors reseau")
     return p
 
@@ -159,6 +182,16 @@ def selftest():
     p = parser()
     assert p.parse_args(["--limit", "5", "--delay", "0.1"]).limit == 5
     assert p.parse_args(["--check"]).check
+    assert p.parse_args(["--quetes"]).quetes
+    # le titre retenu est celui dont le nom anglais est bien celui cherche : un homonyme, un
+    # titre voisin ou une autre sorte d'entite sont refuses
+    faux = [("quest", "1", "Blight No More"), ("quest", "2", "Something Else"),
+            ("npc", "3", "Blight No More")]
+    assert retenus(faux, "Blight No More") == [("quest", "1")], retenus(faux, "Blight No More")
+    assert retenus(faux, "Blight No") == [], "titre voisin accepte"
+    assert retenus(faux, "Something Else") == [("quest", "2")], "titre exact refuse"
+    # l'URL de recherche encode le titre
+    assert (SEARCH % urllib.parse.quote("Blight No More")).endswith("q=Blight%20No%20More")
     # argparse ecrit son usage sur stderr : on le fait taire, la CI n'a pas a le lire
     with contextlib.redirect_stderr(io.StringIO()):
         for mauvais in (["--bidon"], ["--delay"]):
@@ -169,6 +202,48 @@ def selftest():
             else:
                 raise AssertionError("%s : refus attendu" % mauvais)
     print("selftest : OK")
+
+
+def quetes(limit=0):
+    """Complete les titres de quetes restants via Wowhead frFR : meme garde-fou que les noms,
+    sortie dans le palier machine (wowhead-quetes.json)."""
+    t = Translator()
+    done = {}
+    if os.path.exists(OUT_QUETES):
+        done = json.load(open(OUT_QUETES, encoding="utf-8")).get("quetes", {})
+    todo = [q for q in sorted(t.cles["quetes"], key=lambda q: -t.cles["quetes"][q])
+            if t.resolve_quest(q) is None and q not in done]
+    if limit:
+        todo = todo[:limit]
+    print("titres a interroger :", len(todo), "| deja resolus par Wowhead :", len(done))
+
+    def save():
+        os.makedirs(os.path.dirname(OUT_QUETES), exist_ok=True)
+        json.dump({"quetes": done}, open(OUT_QUETES, "w", encoding="utf-8"),
+                  ensure_ascii=False, indent=0, sort_keys=True)
+
+    trouve = 0
+    for i, titre in enumerate(todo, 1):
+        for _ in range(4):
+            try:
+                fr = resolve_quest(titre)
+                break
+            except Blocked:
+                print("  403 de Wowhead : pause de %d s" % PAUSE)
+                save()
+                time.sleep(PAUSE)
+        else:
+            print("  403 persistant apres %d titres : arret, relancer plus tard" % i)
+            break
+        if fr:
+            done[titre] = fr
+            trouve += 1
+        if i % 25 == 0 or i == len(todo):
+            print("  %d/%d | resolus %d | echecs %d" % (i, len(todo), trouve, i - trouve))
+            save()
+    save()
+    print("titres resolus via Wowhead :", len(done), "->", OUT_QUETES)
+    return 0
 
 
 def main():
@@ -184,6 +259,8 @@ def main():
     if args.check:
         check(keys, en_ids, limit or 100)
         return
+    if args.quetes:
+        return quetes(limit)
     t = Translator()
     done = {}
     if os.path.exists(OUT):

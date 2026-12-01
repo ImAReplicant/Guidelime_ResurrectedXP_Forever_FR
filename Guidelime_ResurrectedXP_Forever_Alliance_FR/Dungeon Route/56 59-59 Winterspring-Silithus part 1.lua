@@ -69,7 +69,7 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 40.84,66.78 Felwood]Aller à l'endroit indiqué
 [A Softcore][OC][L 40.84,66.78 Felwood]Continuer vers le sud jusqu'à la mare de gelée. S'assurer d'être à l'emplacement de la flèche \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [OC][L 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5242 Un coup final]
-[O][L 51.21,82.1 Felwood]Au niveau 55 ou plus, parler à *Greta Sabot-de-mousse* \\ Accepter [QA91952 The Source of the Corruption]
+[O][L 51.21,82.1 Felwood]Au niveau 55 ou plus, parler à *Greta Sabot-de-mousse* \\ Accepter [QA91952 La corruption et sa source]
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 51.35,82.01 Felwood]Parler à *Jessir Arquelune* \\ Rendre [QT5385 Les restes de Trey Lightforge]
 [G 51.14,81.75 Felwood]Parler à *Kelek Gardeciel* \\ Rendre [QT5128 Paroles du Grand Chef]
 [A Softcore][OC][L 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QT4084 Coeur d'argent] \\ Accepter [QA4005 Aquementas]

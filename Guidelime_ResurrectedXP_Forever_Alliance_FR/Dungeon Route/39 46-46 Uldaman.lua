@@ -61,7 +61,7 @@ Cliquer sur *Les disques de Norgannon* \\ Rendre [QT2278 Les Disques de platine]
 [OC][G 21.19,81.87,20 Alterac Mountains]Passer par ce point de passage
 [G 19.45,72.87,25 Alterac Mountains]Se rendre à Dalaran
 [O][G 15.29,73.94 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Rendre [QT96773 L'œil du Porte-froid] \\ Si cette quête est inachevée ou que vous passez ce rendu, cocher cette étape.
-[G 15.29,73.94 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Accepter [QA96770 The Witch Doctor's Head]
+[G 15.29,73.94 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Accepter [QA96770 La tête du féticheur]
 [OC][L 17.79,65.95 Alterac Mountains]Parler à *Ranath Foulenuit*. \\ Rendre [QT96771 La vengeance des Bien-nés]
 [OC][L 49.34,52.27 Hillsbrad Foothills][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* ou *Darla Harris* \\ Prendre le vol vers [F]Les Paluns[TAR1573-][TAR2432-]
 [OC][G 5.08,63.41 Wetlands]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers Theramore

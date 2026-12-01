@@ -71,7 +71,7 @@ Guidelime.registerGuide([==[
 [OC][G 73.37,47.14 Tanaris][G 38.73,19.84 Tanaris]Vous allez faire Zul'Farrak. Farmer les *Pirates* en cherchant un groupe
 [OC][G 38.91,20.78,40 Tanaris]Passer par ce point de passage
 [G 38.73,19.84,15 Tanaris]Entrer à Zul'Farrak
-Tuer *Sorcier-docteur Zum'rah*. Le fouiller pour *Zum'rah's Head* \\ [QC96770,1 The Witch Doctor's Head]
+Tuer *Sorcier-docteur Zum'rah*. Le fouiller pour *Zum'rah's Head* \\ [QC96770,1 La tête du féticheur]
 [OC]Fouiller *Agent durcissant troll* sur les trolls et *Carapaces de scarabée intactes* sur les scarabées au fil de la progression du groupe. [QC3042,1 Agent durcissant troll] [QC2865,1 Les carapaces de Scarabées]
 [OC]Monter la pyramide \\ Tuer *Bourreau Furie-des-sables*. Le fouiller pour *Clé du bourreau* \\ N'importe qui dans le groupe peut fouiller *Clé de Cozzle* \\ Utiliser *Clé du bourreau* sur un des *Cages trolles* pour libérer *Sergent Bly* et sa troupe \\ Récupérer 1x *Clé du bourreau*
 Défendre *Sergent Bly* et sa troupe, puis descendre avec eux après un court moment \\ Tuer *Nekrum Mâchetripes*. Manger et boire, puis parler à *Sergent Bly* pour le combattre \\ Tuer *Sergent Bly*. Le fouiller pour *Bâtonnet divino-matic* \\ [QC2768,1 Le bâtonnet divino-matic]

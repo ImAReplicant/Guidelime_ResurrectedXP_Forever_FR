@@ -72,7 +72,7 @@ Guidelime.registerGuide([==[
 [G 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5155 Les forces de Jaedenar] \\ Accepter [QA5157 Recueillir de l'eau souillée]
 [G 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QT4421 La corruption des Jadefeu] \\ Accepter [QA4906 Plus de corruption]
 [G 35.17,59.78 Felwood]Utiliser *Gourde vide* au puits de lune au centre de Jaedenar \\ [QC5157,1 Recueillir de l'eau souillée][UI12922-]
-[G 42.08,47.29 Felwood]Cliquer sur *Statue of Malorn* dans le bassin \\ Accepter [QA86611 Stag Lord's Bauble]
+[G 42.08,47.29 Felwood]Cliquer sur *Statue of Malorn* dans le bassin \\ Accepter [QA86611 Le colifichet du seigneur cerf]
 [G 41.54,43.01,50 Felwood][G 41.1,41.06 Felwood]Tuer *Bêtes d'entropie* et *Horreurs d'entropie* \\ [QC5156,1 Enquête sur la corruption] \\ [QC5156,2 Enquête sur la corruption] \\ [QC5156,3 Enquête sur la corruption]
 [G 38.98,22.31 Felwood]Tuer *Xavaric*. Le fouiller pour *Flûte de Xavaric* \\ Utiliser *Flûte de Xavaric* pour lancer la quête \\ [QC4906,4 Plus de corruption] \\ Accepter [QA939 Flûte de Xavaric][UI11668-]
 [G 38.98,22.31,70 Felwood]Tuer *Implorateurs de l'enfer Jadefeus*, *Traîtres Jadefeus* et *Entourloupeur Jadefeu*. Les fouiller pour leurs *Liens maudits jadefeus* \\ [QC4906,1 Plus de corruption] \\ [QC4906,2 Plus de corruption] \\ [QC4906,3 Plus de corruption] \\ [QC939,1 Flûte de Xavaric]
@@ -80,7 +80,7 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][L 46.4,24.6 Felwood]Tuer *Arbrefers marteleurs*, *Arbrefers errants* et *Protecteurs flétris*. Les fouiller pour leur *Bois pourri* \\ [QC8421,1 L'anti-étoffe des héros]
 [G 57.3,17.79 Felwood]Tuer *Ecorcheurs Crochebois* et *Déchireurs Crochebois*. Les fouiller pour leurs *Ambres de sang* \\ [QC4101,1 Purifie Gangrebois]
 [G 62.49,24.24 Felwood]Parler à *Mishellena* \\ Prendre le [P Felwood] Point de vol[TAR12578-]
-[G 61.93,24.54 Felwood]Parler à *Golhine l'Encapuchonné* \\ Rendre [QT86611 Stag Lord's Bauble]
+[G 61.93,24.54 Felwood]Parler à *Golhine l'Encapuchonné* \\ Rendre [QT86611 Le colifichet du seigneur cerf]
 [G 64.77,8.13 Felwood]Parler à *Nafien* \\ Rendre [QT8462 Parler à Nafien]
 [OC][G 65.28,7.51,20 Felwood]Passer par ce point de passage
 [OC][G 27.76,34.59 Winterspring]Se rendre à Berceau-de-l'Hiver en passant par le fort des Timbermaw \\ Si votre réputation auprès du fort des Timbermaw est inférieure à peu amical (hostile ou honni), *Furbolgs* vous attaquera

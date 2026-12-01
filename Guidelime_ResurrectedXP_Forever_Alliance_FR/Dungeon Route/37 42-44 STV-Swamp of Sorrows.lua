@@ -75,7 +75,7 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [G 35.56,10.55 Stranglethorn Vale]Parler à *Sire S. J. Erlgadin* \\ Rendre [QT193 Maîtrise de la chasse à la panthère]
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT196 Contrôler la population des raptors]
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Accepter [QA197 Contrôler la population des raptors]
-[G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT78823 Terror of the Desert Skies]
+[G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT78823 Terreur des cieux désertiques]
 [OC][G 21.55,16.57,70 Stranglethorn Vale]Tuer *Ancien crocilisque marin*. Le fouiller pour sa *Peau d'ancien crocilisque* \\ [QC628,1 L'Excelsior de chez Drizzlik]
 [A Warlock][OC]Se buffer avec *Respiration interminable*
 [A Shaman][A IT17057][OC]Se buffer avec *Respiration aquatique*
@@ -98,13 +98,13 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [G 27.78,77.07 Stranglethorn Vale]Parler à *MacKinley "Loup des mers"* \\ Rendre [QT607 De retour chez MacKinley] \\ Accepter [QA609 Gages vaudou]
 [OC][L 28.29,77.59 Stranglethorn Vale]Parler à *Drizzlik* \\ Rendre [QT628 L'Excelsior de chez Drizzlik]
 [A IT213127][G 28.27,76.36 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Notes mystiques partielles* pour lancer la quête \\ Accepter [QA95384 Notes mystiques partielles] \\ Rendre [QT95384 Notes mystiques partielles][UI213127-]
-[A IT217161][G 28.38,76.25 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Parchemin mystique déchiré* pour lancer la quête \\ Accepter [QA95385 Torn Mystical Scroll] \\ Rendre [QT95385 Torn Mystical Scroll][UI217161-]
+[A IT217161][G 28.38,76.25 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Parchemin mystique déchiré* pour lancer la quête \\ Accepter [QA95385 Parchemin mystique déchiré] \\ Rendre [QT95385 Parchemin mystique déchiré][UI217161-]
 [G 28.14,78.11 Stranglethorn Vale]Parler à *Glyx Bonbouilleur* \\ [V]Acheter *Potions de soins supérieures* chez lui s'il en a[TAR2848-]
 [OC][G 27.6,70,50 Stranglethorn Vale]Passer le camp de pirates au nord de la baie du Butin
 [OC][G 26.1,67,50 Stranglethorn Vale]Traverser le pont jusqu'à l'île
 [G 25.99,62.45 Stranglethorn Vale]Tuer *Explorateurs nagas* sur l'île. Les fouiller pour leurs *Roseaux akiris* \\ [QC617,1 De derrière les fagots]
 [G 32.9,74.1,100 Stranglethorn Vale]Se rendre sur la plage à l'est de la baie du Butin
-[O][L 26.99,83.2 Stranglethorn Vale]Tuer *Démonistes de la Voiles sanglantes*. Les fouiller pour *Parchemin mystique déchiré* \\ Utiliser *Parchemin mystique déchiré* pour lancer la quête \\ Accepter [QA95385 Torn Mystical Scroll][UI217161-]
+[O][L 26.99,83.2 Stranglethorn Vale]Tuer *Démonistes de la Voiles sanglantes*. Les fouiller pour *Parchemin mystique déchiré* \\ Utiliser *Parchemin mystique déchiré* pour lancer la quête \\ Accepter [QA95385 Parchemin mystique déchiré][UI217161-]
 [OC]Ouvrir *Bouteilles à moitiés ensevelies* le long de la côte. Les fouiller pour *Une note soigneusement pliée* \\ Ne pas lancer encore la quête associée \\ Récupérer [CI4098,1] \\ (à partir du niveau 45)
 [OC]Tuer *Bloodsail*. Les fouiller pour leur *Tabac à priser* et *Oeil de Dizzy* \\ [QC587,1 Faire un tabac] \\ [QC576,1 Gardez un œil dehors]
 [G 26.99,83.2,70 Stranglethorn Vale]Tuer *Bretteurs de la Voiles sanglantes* \\ Fouiller *Cartes de la Voile sanglante* et *Ordres de la Voile sanglante*. Ils apparaissent aléatoirement dans un des camps ou dans la petite barque \\ [QC604,1 Les boucaniers de la Voile sanglante] \\ [QC604,2 Les boucaniers de la Voile sanglante] \\ [QC604,3 Les boucaniers de la Voile sanglante]
@@ -143,7 +143,7 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Déposer les objets suivants à la banque : \\ *Crocs de gorille* (si vous en avez) \\ *Une note soigneusement pliée* (si vous l'avez)[TAR2625-][TAR8123-]
 [OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Retirer les objets suivants de votre banque : \\ *Lance-hydroglycérine*[TAR2625-][TAR8123-]
 [G 27.78,77.07 Stranglethorn Vale]Parler à *MacKinley "Loup des mers"* \\ Rendre [QT609 Gages vaudou] \\ Accepter [QA2872 Les dettes de Stoley]
-[A IT217161][G 28.38,76.25 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Parchemin mystique déchiré* pour lancer la quête \\ Accepter [QA95385 Torn Mystical Scroll] \\ Rendre [QT95385 Torn Mystical Scroll][UI217161-]
+[A IT217161][G 28.38,76.25 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Parchemin mystique déchiré* pour lancer la quête \\ Accepter [QA95385 Parchemin mystique déchiré] \\ Rendre [QT95385 Parchemin mystique déchiré][UI217161-]
 [G 28.59,75.9 Stranglethorn Vale]Parler à *Dizzy le Borgne* \\ Rendre [QT576 Gardez un œil dehors]
 [OC][G 27.53,77.79 Stranglethorn Vale]Aller à l'endroit indiqué
 [OC][L 27.53,77.79 Stranglethorn Vale]Parler à *Gyll* \\ Prendre le vol vers [F]Bois de la Pénombre[TAR2859-]
