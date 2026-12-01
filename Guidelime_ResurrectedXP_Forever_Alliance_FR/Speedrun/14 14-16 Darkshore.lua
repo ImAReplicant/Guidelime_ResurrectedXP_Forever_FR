@@ -207,7 +207,7 @@ Guidelime.registerGuide([==[
 [A NightElf,Warrior,Hunter][G 63.87,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à deux mains[TAR11867-]
 [A NightElf,Rogue][G 63.87,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à une main[TAR11867-]
 [A NightElf,Warrior,Hunter,Rogue][G 66.43,73.63 Stormwind City]Parler à *Elaine Trias* \\ Rendre [QT97220 La faveur de Philmor] \\ Accepter [QA97222 Livraison au corps de garde]
-[A NightElf,Warrior,Hunter,Rogue][G 66.39,74.63 Stormwind City]Monter à l'étage et utiliser *Cargaison* devant *Cargaison de la Conciergerie* \\ [QC97222,1 Livraison au corps de garde][UI277198-]
+[A NightElf,Warrior,Hunter,Rogue][G 66.39,74.63 Stormwind City]Monter à l'étage et utiliser *Cargaison* devant *porte du corps de garde* \\ [QC97222,1 Livraison au corps de garde][UI277198-]
 [A NightElf,Warrior,Hunter,Rogue][G 66.53,73.55 Stormwind City]Parler à *Elaine Trias* \\ Rendre [QT97222 Livraison au corps de garde]
 [A NightElf,Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe[TAR918-]
 [A NightElf,Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]

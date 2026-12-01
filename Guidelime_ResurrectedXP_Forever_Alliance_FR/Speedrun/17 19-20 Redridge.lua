@@ -39,7 +39,7 @@ Guidelime.registerGuide([==[
 [A Dwarf][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre plus vite vos quêtes aux Carmines \\ Cela vous fera gagner du temps, vous n'aurez pas à courir après les monstres. Ignorer cette étape si vous ne voulez rien acheter \\ *Viande de condor coriace* \\ *Chair croustillante d'araignée* \\ Récupérer [CI1080,5] \\ Récupérer [CI1081,5][TAR15659-]
 [A Human,NightElf,Gnome,Skyborne,Rogue][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter *Anti-venin* pour votre quête *Poisons* plus tard, et le reste pour rendre plus vite vos quêtes aux Carmines \\ Cela vous fera gagner du temps, vous n'aurez pas à courir après les monstres. Ignorer cette étape si vous ne voulez rien acheter \\ *Anti-venin* \\ *Viande de condor coriace* \\ *Chair croustillante d'araignée* \\ Récupérer [CI6452,1] \\ Récupérer [CI1080,5] \\ Récupérer [CI1081,5][TAR15659-]
 [G 66.55,73.35 Stormwind City]Parler à *Elaine Trias* \\ Rendre [QT97220 La faveur de Philmor] \\ Accepter [QA97222 Livraison au corps de garde]
-[G 66.45,74.79 Stormwind City]Utiliser *Cargaison de la Conciergerie* devant *Cargaison de la Conciergerie* à l'étage \\ [QC97222,1 Livraison au corps de garde][UI277198-]
+[G 66.45,74.79 Stormwind City]Utiliser *Cargaison de la Conciergerie* devant *porte du corps de garde* à l'étage \\ [QC97222,1 Livraison au corps de garde][UI277198-]
 [G 66.55,73.35 Stormwind City]Parler à *Elaine Trias* \\ Rendre [QT97222 Livraison au corps de garde]
 [A Human,Dwarf,Gnome][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
 [A Human,Dwarf,Gnome][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers les Carmines [F]Comté-du-Lac[TAR352-]

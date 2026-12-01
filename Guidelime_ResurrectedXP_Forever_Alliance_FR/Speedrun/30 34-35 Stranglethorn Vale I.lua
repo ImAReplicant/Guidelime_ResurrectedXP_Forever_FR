@@ -18,7 +18,7 @@ Guidelime.registerGuide([==[
 [OC][G 17.72,29.07 Duskwood]Se rendre au bois de la Pénombre
 [G 17.72,29.07 Duskwood]Cliquer sur *Un tombeau dégradé par les intempéries* \\ Rendre [QT231 L'amour d'une fille]
 [O]Supprimer *L'histoire de Morgan Ladimore* [CI2154,0-]
-[OC][L 40.34,8.43 Stranglethorn Vale]Guetter l'événement spécial *Soldat Thorsen*. Il patrouille sur la route depuis le camp des rebelles toutes les 30 minutes \\ *Soldat Thorsen* sera attaqué par 2 *Agents de Kurzen*. Si vous ne voyez pas cet événement, ignorer cette étape \\ Tuer les deux *Agents de Kurzen* puis accepter la quête *Soldat Thorsen* qui devient disponible après l'avoir sauvé \\ Accepter [QA215 Les secrets de la jungle]
+[OC][L 40.34,8.43 Stranglethorn Vale]Guetter l'événement spécial *Soldat Thorsen*. Il patrouille sur la route depuis le camp des rebelles toutes les 30 minutes \\ *Soldat Thorsen* sera attaqué par 2 *Agents de Kurzen*. Si vous ne voyez pas cet événement, ignorer cette étape \\ Tuer les deux *Agents de Kurzen* puis accepter la quête de *Soldat Thorsen* qui devient disponible après l'avoir sauvé \\ Accepter [QA215 Les secrets de la jungle]
 [OC][G 44.6,87.57,50 Duskwood]Se rendre au nord de la vallée de Strangleronce
 [G 37.98,3.41 Stranglethorn Vale]Parler à *Soldat Thorsen* au camp des rebelles \\ Si *Soldat Thorsen* n'est pas au camp des rebelles, son événement spécial est peut-être en cours. Ignorer cette étape. Le chercher plus bas sur le sentier si vous n'avez pas encore accepté sa quête \\ Rendre [QT198 Les marchandises du soldat Thorsen]
 [G 38.02,3.33 Stranglethorn Vale]Parler à *Sergent Yohwa* \\ Accepter [QA203 La seconde rébellion] \\ Accepter [QA204 Mauvaise médecine]

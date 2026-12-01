@@ -112,7 +112,7 @@ Guidelime.registerGuide([==[
 [A Druid,Human,Dwarf,Gnome,Skyborne][G 36.52,40.1 Moonglade]Parler à *Tajarri* \\ Rendre [QT29 L'épreuve du lac] \\ Accepter [QA272 L'épreuve du lion de mer]
 [OC]Retourner à l'auberge [H Stormwind] \\ Si vous avez déjà atteint Forgefer ou Dun Morogh, passer ou cocher les visites de Hurlevent et le tram ci-dessous.
 [G 66.55,73.35 Stormwind City]Parler à *Elaine Trias* \\ Rendre [QT97220 La faveur de Philmor] \\ Accepter [QA97222 Livraison au corps de garde]
-[G 66.45,74.79 Stormwind City]Utiliser *Cargaison de la Conciergerie* devant *Cargaison de la Conciergerie* à l'étage \\ [QC97222,1 Livraison au corps de garde][UI277198-]
+[G 66.45,74.79 Stormwind City]Utiliser *Cargaison de la Conciergerie* devant *porte du corps de garde* à l'étage \\ [QC97222,1 Livraison au corps de garde][UI277198-]
 [G 66.55,73.35 Stormwind City]Parler à *Elaine Trias* \\ Rendre [QT97222 Livraison au corps de garde]
 [A Druid][G 36.11,64.39 Stormwind City]Parler à *Theridran* \\ [T]Apprendre vos sorts de classe[TAR5505-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage

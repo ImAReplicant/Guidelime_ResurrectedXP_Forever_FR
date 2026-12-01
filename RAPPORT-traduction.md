@@ -9,7 +9,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | Element | Distincts | Traduits | Reste | Occurrences restantes |
 |---|---|---|---|---|
 | Clauses | 4440 | 4440 | 0 | 0 / 39769 (0.0%) |
-| Noms | 4117 | 3907 | 210 | 508 / 25581 (2.0%) |
+| Noms | 4117 | 3908 | 209 | 504 / 25581 (2.0%) |
 | Titres de quetes | 1507 | 1377 | 130 | 866 / 14622 (5.9%) |
 | Titres de quetes cites dans la prose | 226 | 226 | 0 | 0 / 745 (0.0%) |
 | Descriptions de guides | 4 | 4 | 0 | 0 / 123 (0.0%) |
@@ -20,7 +20,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 ## Clauses restees en anglais (0)
 
 
-## Noms restes en anglais (210)
+## Noms restes en anglais (209)
 
 - `Rudra` (10)
 - `Kaylaena` (8)
@@ -62,7 +62,6 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Stingers` (4)
 - `Stormchasers` (4)
 - `Trelane's Wand` (4)
-- `Twilight's Hammer cultists` (4)
 - `Unstealth` (4)
 - `Unused Scraping Vial` (4)
 - `Venom Sacs` (4)

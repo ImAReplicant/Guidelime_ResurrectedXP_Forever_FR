@@ -130,7 +130,7 @@ Cliquer sur *Cages* pour libérer *Eclaireurs de Fort-Lointain*. \\ [QC94888,1 O
 [OC][G 66.85,79.93,10 Riverglades]Sortir du donjon par l'autre sortie. \\ (uniquement si vous êtes au donjon de Fort-Lointain)
 [O][L 66.15,79.6 Riverglades]Si vous avez vaincu Maître-lame Kaijo, parler à *Amber Murmelame*. \\ Rendre [QT95912 AVIS DE RECHERCHE : maître-lame Kaijo]
 [A IT7964>7][G 66.15,79.6 Riverglades]Parler à *Amber Murmelame*. \\ Rendre [QT95184 Des lames des plus affûtées]
-[O]Tuer *Twilight's Hammer cultists* dans la forteresse de Krol'dok. Les fouiller pour *Bracelet du Crépuscule*. \\ [QC94983,1 Souvenirs du Crépuscule]
+[O]Tuer *cultistes du Marteau du crépuscule* dans la forteresse de Krol'dok. Les fouiller pour *Bracelet du Crépuscule*. \\ [QC94983,1 Souvenirs du Crépuscule]
 [O]Tuer *Zalfan Lunombre*. Regarder à droite en montant la rampe vers *Nar'gurk* : il patrouille juste à côté. \\ [QC96771,1 La vengeance des Bien-nés]
 [OC][G 37.45,37.24 Riverglades]Entrer dans la forteresse de Krol'dok
 [OC]La flèche ne peut pas s'afficher dans les donjons.
