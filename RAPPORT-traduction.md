@@ -10,7 +10,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 |---|---|---|---|---|
 | Clauses | 4440 | 4440 | 0 | 0 / 39769 (0.0%) |
 | Noms | 4117 | 3911 | 206 | 499 / 25581 (2.0%) |
-| Titres de quetes | 1507 | 1506 | 1 | 4 / 14622 (0.0%) |
+| Titres de quetes | 1507 | 1507 | 0 | 0 / 14622 (0.0%) |
 | Titres de quetes cites dans la prose | 229 | 229 | 0 | 0 / 753 (0.0%) |
 | Descriptions de guides | 4 | 4 | 0 | 0 / 123 (0.0%) |
 
@@ -229,9 +229,8 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Quilboars` (1)
 - `Zum'rah's Head` (1)
 
-## Titres de quetes restes en anglais (1)
+## Titres de quetes restes en anglais (0)
 
-- `Kim\'jael\'s "Missing" Equipment` (4)
 
 ## Descriptions de guides restees en anglais (0)
 
