@@ -5,7 +5,7 @@ Guidelime.registerGuide([==[
 [O][L 61.35,38.84 Winterspring]Parler à *Aubergiste Vizzie* \\ Lier votre pierre de foyer à *Long-guet* \\ (ignorer si vous êtes déjà au Mont Hyjal ou si votre pierre de foyer est déjà liée à Everlook : cocher l'étape)[TAR11118-]
 [O][L 60.76,37.79 Winterspring]Parler à *Evie Tourbouillon* \\ Accepter [QA92859 Shroud of the Winter Wilds] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [O][L 52.14,30.43 Winterspring]Parler à *Jaron Sculptepierre* \\ Accepter [QA4861 Les Indomptables enragés] \\ (ignorer si vous êtes déjà au Mont Hyjal)
-[O][L 66.4,47.2 Winterspring][L 61.16,24.29 Winterspring]Tuer et fouiller les *Chimaeras* et *Chouettes* \\ [QC92859,1 Shroud of the Winter Wilds] \\ [QC92859,2 Shroud of the Winter Wilds] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
+[O][L 66.4,47.2 Winterspring][L 61.16,24.29 Winterspring]Tuer et fouiller les *Chimères* et *Chouettes* \\ [QC92859,1 Shroud of the Winter Wilds] \\ [QC92859,2 Shroud of the Winter Wilds] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [O][L 60.78,37.8 Winterspring]Parler à *Evie Tourbouillon* \\ Rendre [QT92859 Shroud of the Winter Wilds] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [O][A IT281234<1][L 60.78,37.8 Winterspring]Parler à *Evie Tourbouillon* si vous avez déjà terminé *Le voile des étendues sauvages hivernales* et qu'il ne vous reste plus *Potion de dissimulation du Berceau-de-l'Hiver* \\ Récolter 5 *Fourrure de chimère noroît* et 5 *Winterspring Owl Feathers* et rendre la quête répétable avant d'entrer dans Darkwhisper Gorge \\ Accepter [QA98462 Shroud of the Winter Wilds] \\ Rendre [QT98462 Shroud of the Winter Wilds] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [OC]Aller au sud jusqu'à Dun Mandarr \\ (si vous avez pris Les Indomptables enragés)
@@ -232,7 +232,7 @@ Guidelime.registerGuide([==[
 [O]Fouiller *Morceaux de métal*, *Excrément calcifié* et *Fils endommagés* au sol en quêtant \\ Fouiller *Fournitures abandonnées*. Ce sont de petites boîtes à outils en métal éparpillées alentour \\ [QC92011,3 Rubble Rummage] \\ [QC92011,2 Rubble Rummage] \\ [QC92011,1 Rubble Rummage] \\ [QC96971,1 To Outfox a Demon]
 [G 54.96,40.07 Mount Hyjal]Cliquer sur *Southeast Bonfire* \\ [QC96959,2 Blademaster's Bonfires]
 [G 49.05,36.21 Mount Hyjal]Cliquer sur *South Bonfire* \\ [QC96959,1 Blademaster's Bonfires]
-[G 49.42,34.48 Mount Hyjal]Cliquer sur *Cadavre d'Azgalor* et le fouiller pour *Ashes* \\ [QC92335,1 Ashes of the Legion Ascent]
+[G 49.42,34.48 Mount Hyjal]Cliquer sur *Cadavre d'Azgalor* et le fouiller pour *Cendres* \\ [QC92335,1 Ashes of the Legion Ascent]
 [G 55.6,37.3,70 Mount Hyjal]Finir de tuer *Gangrechiens* pour *Ephemeral Essence* \\ Attention : ils lancent *Brûlure de mana* et *Dévorer la magie*, qui peuvent dissiper vos améliorations ! \\ [QC92960,1 Siphoned Ephemeral Essence] \\ *Maerion's Misery* (facultatif)
 [OC][L 43.87,32.04 Mount Hyjal]Parler à *Barbe-Flétrie* \\ Rendre [QT95793 Stemming the Demon Tide]
 [G 43.83,32.11 Mount Hyjal]Parler à *Elaena Murmelune* \\ Rendre [QT92960 Siphoned Ephemeral Essence] \\ Accepter [QA96003 Drawing Down the Malevolent]
@@ -244,7 +244,7 @@ Guidelime.registerGuide([==[
 [G 55.6,37.3,70 Mount Hyjal]Finir de tuer *Gangrechiens* pour leurs *Pointes* \\ Attention : ils lancent *Brûlure de mana* et *Dévorer la magie*, qui peuvent dissiper vos améliorations ! \\ [QC97009,1 Maerion's Misery]
 [G 63.25,25.89 Mount Hyjal]Parler à *Maerion Thaelemaches* \\ Rendre [QT97009 Maerion's Misery] \\ Accepter [QA97010 Blind Vengeance]
 [G 53.7,33.44 Mount Hyjal]Entrer dans la tour et monter au dernier étage \\ Jeter *Explosive Runeshards* au sol en contrebas \\ [QC92593,1 Avalanche of Corruption] \\ [QC97010,1 Blind Vengeance][UI276145-]
-[G 51.04,39.36 Mount Hyjal]Utiliser *Œil d'influence infinie* pour affaiblir *Mazzogore*, puis le tuer \\ [QC96003,2 Drawing Down the Malevolent][UI271879-]
+[G 51.04,39.36 Mount Hyjal]Utiliser *Œil d'influence infinie* pour affaiblir *Mazzotripe*, puis le tuer \\ [QC96003,2 Drawing Down the Malevolent][UI271879-]
 [G 55.6,37.3,70 Mount Hyjal]Tuer *Gangregardes sentinelles* \\ [QC95793,1 Stemming the Demon Tide]
 [G 43.79,32.25 Mount Hyjal]Parler à *Elaena Murmelune* \\ Rendre [QT96003 Drawing Down the Malevolent] \\ Accepter [QA96025 As the Crow Flies]
 [G 43.87,32.04 Mount Hyjal]Parler à *Barbe-Flétrie* \\ Rendre [QT95793 Stemming the Demon Tide]
@@ -266,7 +266,7 @@ Guidelime.registerGuide([==[
 [G 60.56,61.13 Mount Hyjal]Cliquer sur *Left Gear* et *Right Gear* du lance-glaives \\ [QC92328,2 Siegecraft]
 [G 60.56,61.13 Mount Hyjal]Cliquer sur *Left and Right Battery* pour brancher les câbles \\ [QC92328,1 Siegecraft]
 [G 60.17,61.34 Mount Hyjal]Parler à *Kaylaena Murmeprintemps* \\ Rendre [QT92328 Siegecraft] \\ Accepter [QA92329 Drum Up Trouble]
-[G 59.13,64.12 Mount Hyjal]Cliquer sur *Barrel* pour invoquer *Ghansurok*. Le combattre jusqu'à ce qu'il fuie \\ [QC92329,1 Drum Up Trouble]
+[G 59.13,64.12 Mount Hyjal]Cliquer sur *Tonneau* pour invoquer *Ghansurok*. Le combattre jusqu'à ce qu'il fuie \\ [QC92329,1 Drum Up Trouble]
 [G 60.12,61.37 Mount Hyjal]Parler à *Kaylaena Murmeprintemps* \\ Rendre [QT92329 Drum Up Trouble]
 [G 73.36,81.83 Mount Hyjal]Parler à *Ketharas* \\ Rendre [QT92317 Stolen Life] \\ Rendre [QT92500 A Bit of the Sky] \\ Rendre [QT92335 Ashes of the Legion Ascent] \\ Accepter [QA90647 The Staff of the Mountain]
 [OC]Retourner à l'auberge [H Summit of Eternity]

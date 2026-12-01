@@ -35,9 +35,9 @@ Guidelime.registerGuide([==[
 [OC][G 46.71,76.9,65 Loch Modan]Passer par ce point de passage
 [OC][G 49.23,7.8 Badlands][L 47.04,79.27 Loch Modan]Se rendre aux Terres ingrates
 [G 53.42,43.39 Badlands][G 53.8,43.3 Badlands]Parler à *Prospecteur Ryedol* et *Sigrun Taillefer* \\ Accepter [QA719 Un nain et ses outils] \\ Accepter [QA718 Mirages]
-[OC][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Tuer *Shadowforge Dwarves*. Les fouiller pour *Pioche porte-bonheur de Ryedol* \\ [QC719,1 Un nain et ses outils]
+[OC][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Tuer *Nains Ombreforge*. Les fouiller pour *Pioche porte-bonheur de Ryedol* \\ [QC719,1 Un nain et ses outils]
 [G 53.03,33.94 Badlands]Cliquer sur *Carte chiffonnée* au sol \\ Accepter [QA720 Un signe d'espoir]
-[G 43.46,30.54,40 Badlands]Tuer *Shadowforge Dwarves*. Les fouiller pour *Pioche porte-bonheur de Ryedol* \\ [QC719,1 Un nain et ses outils]
+[G 43.46,30.54,40 Badlands]Tuer *Nains Ombreforge*. Les fouiller pour *Pioche porte-bonheur de Ryedol* \\ [QC719,1 Un nain et ses outils]
 [OC][G 66.92,23.45,50 Badlands]Se rendre au camp Kosh
 [G 66.92,23.45 Badlands][L 66.6,21.49 Badlands][L 66.6,22.03 Badlands][L 66.16,21.89 Badlands]Fouiller *Caisse de fournitures* au sol \\ Les *Caisse de fournitures* peuvent apparaître à quelques endroits du camp Kosh \\ [QC718,1 Mirages]
 [G 53.8,43.3 Badlands][G 53.42,43.39 Badlands]Parler à *Sigrun Taillefer* et *Prospecteur Ryedol* \\ Rendre [QT718 Mirages] \\ Accepter [QA733 Demandes variées] \\ Rendre [QT719 Un nain et ses outils] \\ Rendre [QT720 Un signe d'espoir]
@@ -52,7 +52,7 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Troggs Cavepierres*. Les fouiller pour leur *Indurium* \\ Ne pas faire de détour pour réunir tous les *Indurium* maintenant. Vous terminerez bientôt \\ [QC1108,1 Indurium]
 [G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres* \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc]
 [OC][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT687 Theldurin l'Egaré] \\ Accepter [QA692 Les fragments perdus] \\ Accepter [QA709 La solution à la malédiction]
-[OC][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragés*. Les fouiller pour leurs *Scroll Fragments* \\ Si vous êtes aussi sur *Indurium*, tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour leur *Indurium*. \\ Faire cette étape en allant de *Elémentaires de roche* à *Troggs* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus]
+[OC][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragés*. Les fouiller pour leurs *Fragments de parchemin* \\ Si vous êtes aussi sur *Indurium*, tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour leur *Indurium*. \\ Faire cette étape en allant de *Elémentaires de roche* à *Troggs* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus]
 [OC][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT692 Les fragments perdus]
 [G 53,72.2,50 Badlands]Tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres*. Les fouiller pour leur *Indurium* \\ [QC1108,1 Indurium]
 [G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Rendre [QT1108 Indurium] \\ Accepter [QA1137 Des nouvelles pour Fizzle] \\ Vous devrez peut-être attendre la fin du roleplay avant d'accepter *Des nouvelles pour Fizzle*.

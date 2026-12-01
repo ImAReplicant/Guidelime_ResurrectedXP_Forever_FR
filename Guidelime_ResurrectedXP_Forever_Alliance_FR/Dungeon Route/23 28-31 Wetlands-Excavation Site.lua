@@ -204,7 +204,7 @@ Tuer *Gardien des reliques*. Le fouiller pour *Relique des Titans* \\ Utiliser *
 [G 11.86,58.84 Wetlands]Parler à *Caitlin Grassman* \\ Rendre [QT95809 Cœur tressé]
 [G 12.1,64.19 Wetlands]Si vous avez rendu *La Flotte perdue*, cliquer sur *Coffre détrempé* pour continuer sa chaîne \\ Rendre [QT321 Le fer de sancteforge] \\ Accepter [QA324 Les lingots perdus]
 [G 12.1,64.03 Wetlands]Fouiller *Nord'el* sur l'épave du navire \\ [QC98208,1 Fleur des cieux]
-[G 12.6,65.2 Wetlands]Tuer *Ecumeurs Branchies-bleue*. Les fouiller pour *Ingots* \\ [QC324,1 Les lingots perdus]
+[G 12.6,65.2 Wetlands]Tuer *Ecumeurs Branchies-bleue*. Les fouiller pour *Lingots* \\ [QC324,1 Les lingots perdus]
 [G 10.58,60.59 Wetlands]Parler à *Glorin Front-d'acier* \\ Rendre [QT324 Les lingots perdus] \\ Accepter [QA322 Béni soit ce bras]
 [G 7.94,55.85 Wetlands]Parler à *Sylessa Murmesoir* \\ Rendre [QT98208 Fleur des cieux] \\ Accepter [QA98209 Fleur des cieux]
 [G 8.54,55.73 Wetlands]Parler à *James Halloran* \\ Rendre [QT98815 Cuir des hautes-terres]

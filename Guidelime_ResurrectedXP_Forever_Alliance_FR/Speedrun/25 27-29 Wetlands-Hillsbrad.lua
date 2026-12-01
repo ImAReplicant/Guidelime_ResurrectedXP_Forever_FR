@@ -199,7 +199,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 11,58.6 Wetlands]Parler à *Edwina Monzor* \\ [V]Racheter *Flèches rasoir* si nécessaire[TAR1462-]
 [OC][L 12.1,64.19 Wetlands]Cliquer sur *Coffre détrempé* \\ Rendre [QT321 Le fer de sancteforge] \\ Accepter [QA324 Les lingots perdus]
 [G 12.1,64.03 Wetlands]Fouiller *Nord'el* sur l'épave du navire \\ [QC98208,1 Fleur des cieux]
-[OC][L 12.6,65.2 Wetlands]Tuer *Ecumeurs Branchies-bleue*. Les fouiller pour *Ingots* \\ [QC324,1 Les lingots perdus]
+[OC][L 12.6,65.2 Wetlands]Tuer *Ecumeurs Branchies-bleue*. Les fouiller pour *Lingots* \\ [QC324,1 Les lingots perdus]
 [A Hunter][OC][L 9.54,69.7 Wetlands][XP29+29000 Farmer les murlocs jusqu'à 29000/44300 xp] \\ (uniquement si Les devoirs de l'apprenti est terminée)
 [A Hunter][A IT3348<6][OC][L 9.54,69.7 Wetlands][XP29+31100 Farmer les murlocs jusqu'à 31100/44300 xp]
 [A Hunter][A IT3625<1][OC][L 9.54,69.7 Wetlands][XP29+31550 Farmer les murlocs jusqu'à 31550/44300 xp] \\ (uniquement si Les devoirs de l'apprenti est terminée)

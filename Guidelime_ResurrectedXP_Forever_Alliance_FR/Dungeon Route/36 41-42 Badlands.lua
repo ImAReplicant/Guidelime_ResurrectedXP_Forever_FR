@@ -42,11 +42,11 @@ Guidelime.registerGuide([==[
 [G 54.62,12.85 Badlands]Parler à *Dorgaron* \\ Accepter [QA97617 Safety Checks]
 [O]Tuer *Busards*. Les fouiller pour leurs *Gésiers* et *Ailes* \\ Tuer *Coyotes*. Les fouiller pour leurs *Crocs* \\ [QC2500,1 Les réactifs des Terres ingrates] \\ Récupérer [CI3404,4] \\ [QC2500,2 Les réactifs des Terres ingrates]
 [G 53.42,43.39 Badlands][G 53.8,43.3 Badlands]Parler à *Prospecteur Ryedol* et *Sigrun Taillefer* \\ Accepter [QA719 Un nain et ses outils] \\ Accepter [QA718 Mirages]
-[O][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Tuer *Shadowforge Dwarves*. Les fouiller pour *Pioche porte-bonheur de Ryedol* et *Artéfacts nons étudiés* \\ Vous n'êtes pas obligé de fouiller tous les *Artéfacts nons étudiés* maintenant \\ [QC719,1 Un nain et ses outils]
-[O]Tuer *Shadowforge Dwarves* pour *Artéfacts nons étudiés* pendant que vous êtes au camp (vous finirez les artéfacts restants au camp de Murdaloc plus tard). \\ [QC97617,1 Safety Checks]
+[O][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Tuer *Nains Ombreforge*. Les fouiller pour *Pioche porte-bonheur de Ryedol* et *Artéfacts nons étudiés* \\ Vous n'êtes pas obligé de fouiller tous les *Artéfacts nons étudiés* maintenant \\ [QC719,1 Un nain et ses outils]
+[O]Tuer *Nains Ombreforge* pour *Artéfacts nons étudiés* pendant que vous êtes au camp (vous finirez les artéfacts restants au camp de Murdaloc plus tard). \\ [QC97617,1 Safety Checks]
 [G 53.03,33.94 Badlands]Cliquer sur *Carte chiffonnée* au sol \\ Accepter [QA720 Un signe d'espoir]
 [G 53.03,34.66 Badlands]Cliquer sur *Explorers' League Supplies* dans la tente. Le fouiller pour *Casque de mineur de la Ligue des explorateurs* \\ [QC97617,2 Safety Checks]
-[G 43.46,30.54,40 Badlands]Tuer *Shadowforge Dwarves*. Les fouiller pour *Pioche porte-bonheur de Ryedol* et *Artéfacts nons étudiés* \\ Vous n'êtes pas obligé de fouiller tous les *Artéfacts nons étudiés* maintenant \\ [QC719,1 Un nain et ses outils]
+[G 43.46,30.54,40 Badlands]Tuer *Nains Ombreforge*. Les fouiller pour *Pioche porte-bonheur de Ryedol* et *Artéfacts nons étudiés* \\ Vous n'êtes pas obligé de fouiller tous les *Artéfacts nons étudiés* maintenant \\ [QC719,1 Un nain et ses outils]
 [OC][G 66.92,23.45,50 Badlands]Se rendre au camp Kosh
 [G 66.92,23.45 Badlands][L 66.6,21.49 Badlands][L 66.6,22.03 Badlands][L 66.16,21.89 Badlands]Fouiller *Caisse de fournitures* au sol \\ Les *Caisse de fournitures* peuvent apparaître à quelques endroits du camp Kosh \\ [QC718,1 Mirages]
 [G 53.8,43.3 Badlands][G 53.42,43.39 Badlands]Parler à *Sigrun Taillefer* et *Prospecteur Ryedol* \\ Rendre [QT718 Mirages] \\ Accepter [QA733 Demandes variées] \\ Rendre [QT719 Un nain et ses outils] \\ Rendre [QT720 Un signe d'espoir]
@@ -63,7 +63,7 @@ Guidelime.registerGuide([==[
 [G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres*. Les fouiller pour leurs *Artéfacts nons étudiés* \\ Ils peuvent aussi lâcher un *Primitive Drawing*. L'utiliser pour lancer la quête. Ne pas s'inquiéter si vous ne le trouvez pas maintenant \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc] \\ [QC97617,1 Safety Checks] \\ Récupérer 1x *Primitive Drawing* \\ Accepter *Terror of the Desert Skies* (facultatif)
 [G 49.26,68.22 Badlands]Fouiller *Pristine Mattock* au sol \\ [QC97617,3 Safety Checks]
 [O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT687 Theldurin l'Egaré] \\ Accepter [QA692 Les fragments perdus] \\ Accepter [QA709 La solution à la malédiction] \\ Prendre La solution à la malédiction même si vous passez Les fragments perdus ; cocher les étapes facultatives de la chaîne passée.
-[O][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragés*. Les fouiller pour leurs *Scroll Fragments* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus] \\ Si vous avez pris Indurium, tuer aussi *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour *Indurium* en allant des élémentaires aux troggs.
+[O][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragés*. Les fouiller pour leurs *Fragments de parchemin* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus] \\ Si vous avez pris Indurium, tuer aussi *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour *Indurium* en allant des élémentaires aux troggs.
 [O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT692 Les fragments perdus]
 [G 53,72.2,50 Badlands]Tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres*. Les fouiller pour leur *Indurium* \\ [QC1108,1 Indurium]
 [G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Rendre [QT1108 Indurium] \\ Accepter [QA1137 Des nouvelles pour Fizzle]

@@ -207,7 +207,7 @@ Guidelime.registerGuide([==[
 [A NightElf,Warrior,Hunter][G 63.87,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à deux mains[TAR11867-]
 [A NightElf,Rogue][G 63.87,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à une main[TAR11867-]
 [A NightElf,Warrior,Hunter,Rogue][G 66.43,73.63 Stormwind City]Parler à *Elaine Trias* \\ Rendre [QT97220 La faveur de Philmor] \\ Accepter [QA97222 Livraison au corps de garde]
-[A NightElf,Warrior,Hunter,Rogue][G 66.39,74.63 Stormwind City]Monter à l'étage et utiliser *Shipment* devant *Cargaison de la Conciergerie* \\ [QC97222,1 Livraison au corps de garde][UI277198-]
+[A NightElf,Warrior,Hunter,Rogue][G 66.39,74.63 Stormwind City]Monter à l'étage et utiliser *Cargaison* devant *Cargaison de la Conciergerie* \\ [QC97222,1 Livraison au corps de garde][UI277198-]
 [A NightElf,Warrior,Hunter,Rogue][G 66.53,73.55 Stormwind City]Parler à *Elaine Trias* \\ Rendre [QT97222 Livraison au corps de garde]
 [A NightElf,Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe[TAR918-]
 [A NightElf,Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]
@@ -240,7 +240,7 @@ Guidelime.registerGuide([==[
 [A NightElf][OC][G 23.27,75.65,12 Loch Modan]Passer par ce point de passage
 [A NightElf][OC][G 23.12,73.93,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
 [A NightElf][G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Accepter [QA267 La menace trogg]
-[A NightElf][G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres*. Les fouiller pour leurs *Trogg Stone Teeth* \\ Attention : *Eclaireurs Brisepierres* lancent *Tir* (sort à distance : 14-20 dégâts) \\ Zone à respawn rapide. Vous ne devriez pas avoir besoin de bouger d'ici \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi] \\ [QC267,1 La menace trogg]
+[A NightElf][G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres*. Les fouiller pour leurs *Dents de pierre de trogg* \\ Attention : *Eclaireurs Brisepierres* lancent *Tir* (sort à distance : 14-20 dégâts) \\ Zone à respawn rapide. Vous ne devriez pas avoir besoin de bouger d'ici \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi] \\ [QC267,1 La menace trogg]
 [A NightElf][G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres* ici. \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi]
 [A NightElf][OC]Se rendre à Thelsamar
 [A NightElf][OC]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat] \\ Accepter [QA1339 La mission du Montagnard Foudrepique]

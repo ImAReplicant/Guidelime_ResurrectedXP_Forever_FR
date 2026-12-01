@@ -21,7 +21,7 @@ Guidelime.registerGuide([==[
 [G 64.8,63.78 Winterspring]Escorter *Ranshalla* à travers le bosquet d'Owl Wing \\ Cliquer sur les *Feu d'Elune* torches dans les grottes quand *Ranshalla* commence à canaliser son sort dessus, puis sur *Autel d'Elune* à la fin \\ [QC4901,1 Les gardiens de l'autel]
 [O][L 61.63,38.61 Winterspring]Parler à *Felnok Ressordacier* \\ Rendre [QT4809 Cornes de Noroît]
 [O][G 60.2,24.6 Winterspring][G 61.63,38.61 Winterspring]Tuer *Petites Noroîts*, *Chimères Noroîts* et *Ravageurs Noroîts*. Les fouiller pour leurs *Cornes intactes de Noroît* \\ [QC4809,1 Cornes de Noroît] \\ Rendre [QT4809 Cornes de Noroît] \\ Parler à *Felnok Ressordacier*
-[O]Passer la quête *Chimaera* et rendre les quêtes que vous avez si vous êtes prêt à passer 60 (cocher les lignes *Cornes de Noroît* facultatives ci-dessus pour les passer) \\ (inclure l'expérience des quêtes encore à rendre)
+[O]Passer la quête *Chimère* et rendre les quêtes que vous avez si vous êtes prêt à passer 60 (cocher les lignes *Cornes de Noroît* facultatives ci-dessus pour les passer) \\ (inclure l'expérience des quêtes encore à rendre)
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 62.33,36.61 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers Reflet-de-Lune[TAR11138-]
 [O][L 44.88,35.6 Moonglade]Parler à *Umber* \\ *Umber* patrouille peut-être à Havrenuit \\ Rendre [QT6844 Umber, Archiviste] \\ Accepter [QA6845 Les secrets du passé]
