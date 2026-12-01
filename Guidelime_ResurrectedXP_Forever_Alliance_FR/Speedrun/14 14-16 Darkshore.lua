@@ -152,7 +152,7 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Hunter,Druid][OC][L 40.3,59.73 Darkshore]Parler à *Sentinelle Tysha Lamelune* \\ Accepter [QA953 La chute d'Ameth'Aran] \\ (ignorer si vous êtes déjà niveau 17 ou plus)
 [A NightElf][OC][L 40.3,59.73 Darkshore]Parler à *Sentinelle Tysha Lamelune* \\ Accepter [QA953 La chute d'Ameth'Aran] \\ (ignorer si vous êtes déjà niveau 17 ou plus)
 [A Human,Dwarf,Gnome,Skyborne,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][A Cooking<10][OC][L 46.92,48.63 Darkshore]Tuer *Sélénien*. Les fouiller pour leurs Petits œufs \\ Servira à monter votre *Cuisine* jusqu'au niveau 10 plus tard \\ Récupérer [CI6889,10] \\ (uniquement si vous connaissez Cuisine)
-[OC][L 43.79,58.96 Darkshore]Tuer *Biens-née maudites*, *Biens-né frémissants* et *Biens-née gémissantes*. Les fouiller pour leurs *Relics* \\ [QC958,1 Les outils des Bien-nés]
+[OC][L 43.79,58.96 Darkshore]Tuer *Biens-née maudites*, *Biens-né frémissants* et *Biens-née gémissantes*. Les fouiller pour leurs *Reliques* \\ [QC958,1 Les outils des Bien-nés]
 [A Human,Dwarf,Gnome,Skyborne,Paladin,Rogue,Priest,Shaman,Mage,Warlock][OC][L 40.3,59.73 Darkshore]Parler à *Sentinelle Tysha Lamelune* \\ Accepter [QA953 La chute d'Ameth'Aran] \\ (ignorer si vous êtes déjà niveau 17 ou plus)
 [OC][L 42.65,63.15 Darkshore]Cliquer sur *La Chute de Ameth'Aran* \\ [QC953,2 La chute d'Ameth'Aran]
 [O][L 42.37,61.81 Darkshore]Cliquer sur *Flamme antique* \\ [QC957,1 Bashal'Aran]

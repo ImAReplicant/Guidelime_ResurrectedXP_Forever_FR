@@ -54,7 +54,7 @@ Guidelime.registerGuide([==[
 [O][L 44.17,36.29 Darkshore]Parler à *Asterion* \\ Rendre [QT956 Bashal'Aran] \\ Accepter [QA957 Bashal'Aran]
 [G 47.31,48.68 Darkshore]Monter jusqu'à *Cristal rouge mystérieux* \\ Attention aux deux groupes de 2 *Séléniens déchaînés* à l'ouest de *Cristal rouge mystérieux* : les duos les plus proches sont liés entre eux \\ [QC4811,1 Le cristal rouge]
 [OC][G 42.02,58.87,50 Darkshore]Tuer *Anaya Coursaurore*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
-[OC][L 43.79,58.96 Darkshore]Tuer *Biens-née maudites*, *Biens-né frémissants* et *Biens-née gémissantes*. Les fouiller pour leurs *Relics* \\ [QC958,1 Les outils des Bien-nés]
+[OC][L 43.79,58.96 Darkshore]Tuer *Biens-née maudites*, *Biens-né frémissants* et *Biens-née gémissantes*. Les fouiller pour leurs *Reliques* \\ [QC958,1 Les outils des Bien-nés]
 [OC][L 40.3,59.73 Darkshore]Parler à *Sentinelle Tysha Lamelune* \\ Accepter [QA953 La chute d'Ameth'Aran] \\ (ignorer si vous êtes déjà niveau 17 ou plus)
 [OC][L 42.65,63.15 Darkshore]Cliquer sur *La Chute de Ameth'Aran* \\ [QC953,2 La chute d'Ameth'Aran]
 [OC][L 42.37,61.81 Darkshore]Cliquer sur *Flamme antique* \\ [QC957,1 Bashal'Aran]

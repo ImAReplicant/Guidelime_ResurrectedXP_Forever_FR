@@ -40,7 +40,7 @@ Guidelime.registerGuide([==[
 [OC][G 46.71,76.9,65 Loch Modan]Passer par ce point de passage
 [OC][G 49.23,7.8 Badlands][L 47.04,79.27 Loch Modan]Se rendre aux Terres ingrates
 [G 54.62,12.85 Badlands]Parler à *Dorgaron* \\ Accepter [QA97617 Safety Checks]
-[O]Tuer *Busards*. Les fouiller pour leurs *Gésiers* et *Wings* \\ Tuer *Coyotes*. Les fouiller pour leurs *Crocs* \\ [QC2500,1 Les réactifs des Terres ingrates] \\ Récupérer [CI3404,4] \\ [QC2500,2 Les réactifs des Terres ingrates]
+[O]Tuer *Busards*. Les fouiller pour leurs *Gésiers* et *Ailes* \\ Tuer *Coyotes*. Les fouiller pour leurs *Crocs* \\ [QC2500,1 Les réactifs des Terres ingrates] \\ Récupérer [CI3404,4] \\ [QC2500,2 Les réactifs des Terres ingrates]
 [G 53.42,43.39 Badlands][G 53.8,43.3 Badlands]Parler à *Prospecteur Ryedol* et *Sigrun Taillefer* \\ Accepter [QA719 Un nain et ses outils] \\ Accepter [QA718 Mirages]
 [O][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Tuer *Shadowforge Dwarves*. Les fouiller pour *Pioche porte-bonheur de Ryedol* et *Artéfacts nons étudiés* \\ Vous n'êtes pas obligé de fouiller tous les *Artéfacts nons étudiés* maintenant \\ [QC719,1 Un nain et ses outils]
 [O]Tuer *Shadowforge Dwarves* pour *Artéfacts nons étudiés* pendant que vous êtes au camp (vous finirez les artéfacts restants au camp de Murdaloc plus tard). \\ [QC97617,1 Safety Checks]
@@ -80,7 +80,7 @@ Guidelime.registerGuide([==[
 [G 2.7,81.25,50 Badlands]Tuer *Elémentaires de roche supérieurs*. Les fouiller pour leurs *Brassards* et *Fragments d'élémentaire de roche* \\ [QC712,1 Étude des éléments : la roche] \\ [QC2500,3 Les réactifs des Terres ingrates]
 [G 2.7,81.25,50 Badlands]Fouiller *Brassards de Liaison de pierre* sur les grands élémentaires de roche. [QC712,1 Étude des éléments : la roche]
 [G 13.6,74.8 Badlands][G 11,80,55 Badlands]Tuer *Ogres Crache-poussières*. Les fouiller pour leur *Morceau de ferraille* \\ [QC733,1 Demandes variées]
-[G 55.8,60.2 Badlands][G 58.8,54 Badlands]Tuer *Busards*. Les fouiller pour leurs *Gésiers* et *Wings* \\ Tuer *Coyotes*. Les fouiller pour leurs *Crocs* \\ [QC2500,1 Les réactifs des Terres ingrates] \\ [QC703,1 Ailes de busard grillées] \\ [QC2500,2 Les réactifs des Terres ingrates]
+[G 55.8,60.2 Badlands][G 58.8,54 Badlands]Tuer *Busards*. Les fouiller pour leurs *Gésiers* et *Ailes* \\ Tuer *Coyotes*. Les fouiller pour leurs *Crocs* \\ [QC2500,1 Les réactifs des Terres ingrates] \\ [QC703,1 Ailes de busard grillées] \\ [QC2500,2 Les réactifs des Terres ingrates]
 [G 55.8,60.2 Badlands]Fouiller *Ailes de busard* sur les vautours ici. [QC703,1 Ailes de busard grillées]
 [G 55.8,60.2 Badlands]Fouiller *Gésiers de busard* sur les vautours et *Crocs de coyote des rochers* sur les coyotes. [QC2500,1 Les réactifs des Terres ingrates] \\ [QC2500,2 Les réactifs des Terres ingrates]
 [G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT712 Étude des éléments : la roche]

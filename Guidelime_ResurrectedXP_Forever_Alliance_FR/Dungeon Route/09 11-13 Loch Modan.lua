@@ -80,7 +80,7 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
-[A Warlock][G 39.54,84.52 Stormwind City]Parler à *Crépi Roncebaie* \\ [V]Acheter *Grimoire de Consumer l'ombre (rang 1)* et *Grimoire of Sacrifice (Rank 1)* si vous en avez les moyens. Sinon, vous pourrez les acheter plus tard[TAR5520-]
+[A Warlock][G 39.54,84.52 Stormwind City]Parler à *Crépi Roncebaie* \\ [V]Acheter *Grimoire de Consumer l'ombre (rang 1)* et *Grimoire de Sacrifice (rang 1)* si vous en avez les moyens. Sinon, vous pourrez les acheter plus tard[TAR5520-]
 [A Mage][OC][G 48.84,87.96,10 Stormwind City]Se rendre à la tour des mages
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Elsharin* \\ [T]Apprendre vos sorts de classe[TAR5498-]
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent

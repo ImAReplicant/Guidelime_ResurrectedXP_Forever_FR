@@ -47,7 +47,7 @@ Fouiller *Héritage nain* au sol dans le Hall of Thanes \\ [QC96403,1 Précieux 
 [A Mage][G 27.18,8.6 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 [A Rogue][G 51.49,15.33 Ironforge]Parler à *Phenwick* \\ [T]Apprendre vos sorts de classe[TAR5167-]
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantin* \\ [T]Apprendre vos sorts de classe[TAR5172-]
-[A Warlock][OC][L 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoire of Sacrifice (Rank 1)* \\ (ignorer si vous connaissez déjà ce rang de Sacrifice)[TAR6382-]
+[A Warlock][OC][L 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoire de Sacrifice (rang 1)* \\ (ignorer si vous connaissez déjà ce rang de Sacrifice)[TAR6382-]
 [A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
 [A Hunter][G 69.87,82.89 Ironforge]Parler à *Regnus Tonnegranit* \\ [T]Apprendre vos sorts de classe[TAR5117-]
 [A Hunter][G 61.18,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre* \\ Apprendre *Armes à feu* [LE Guns 1 -][TAR11865-]

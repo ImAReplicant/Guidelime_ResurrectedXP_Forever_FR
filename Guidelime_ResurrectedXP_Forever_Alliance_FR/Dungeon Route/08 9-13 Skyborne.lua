@@ -210,15 +210,15 @@ Tuer *Fouette-vents hargneux*. Les fouiller pour *Filets de trotteur des trombes
 [A Druid][OC][G 57.25,60.92,50 Zephras Isle]Contourner les montagnes \\ Si une Tornade est présente, l'utiliser pour voyager plus vite.
 [A Druid][G 53.56,59.17,35 Zephras Isle]Tuer *Clampants chantevents*. Les fouiller pour *Viande de clampant chantevent*. \\ [QC93317,1 La saison des crabes]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 54.35,57.87,35 Zephras Isle]Tuer *Clampants chantevents*. Les fouiller pour *Viande de clampant chantevent*. \\ [QC93317,1 La saison des crabes]
-[OC][L 58.61,52.77 Zephras Isle]Passer la cascade et contourner la montagne. \\ Si vous voyez une Tornade, l'utiliser pour voyager plus vite. \\ (ignorer si vous êtes déjà dans la forêt de Shadowgale)
+[OC][L 58.61,52.77 Zephras Isle]Passer la cascade et contourner la montagne. \\ Si vous voyez une Tornade, l'utiliser pour voyager plus vite. \\ (ignorer si vous êtes déjà dans la forêt de Trombenoire)
 [A Warrior][G 56.56,50.36 Zephras Isle]Tuer *Zaal Pare-tempête*. Le fouiller pour *Rempart de Briseciel*. \\ [QC94003,1 Le Rempart de Briseciel]
-[OC]Tuer *Hurleurs de la rafale d'ombre*. \\ Les fouiller pour *Serres de hurleur*. \\ [QC92741,1 Visiteuses indésirables]
+[OC]Tuer *Criailleuses trombenoire*. \\ Les fouiller pour *Serres de hurleur*. \\ [QC92741,1 Visiteuses indésirables]
 [OC][G 58.81,46.74,30 Zephras Isle]Passer par ce point de passage
 [OC][G 58.81,43.57,40 Zephras Isle]Traverser le pont.
 [G 53.95,38.9 Zephras Isle]Parler à *Ermite étrange*. \\ Accepter [QA93159 L'étrange ermite] \\ [QC93159,1 L'étrange ermite] \\ Rendre [QT93159 L'étrange ermite] \\ Accepter [QA93160 Les richesses de la forêt] \\ Accepter [QA93172 Libérez les creux]
 [A Engineering1][G 53.95,38.9 Zephras Isle]Parler à *Ermite étrange*. \\ Accepter [QA98285 Introduction au camping : l'ingénierie]
 [OC]Cliquer sur *Graine de zéphyr* \\ [QC93160,1 Les richesses de la forêt]
-[OC]Tuer *Hurleurs de la rafale d'ombre*. \\ Les fouiller pour *Serres de hurleur*. \\ [QC92741,1 Visiteuses indésirables]
+[OC]Tuer *Criailleuses trombenoire*. \\ Les fouiller pour *Serres de hurleur*. \\ [QC92741,1 Visiteuses indésirables]
 [OC]Tuer *Creux du vent libéré*. \\ [QC93172,1 Libérez les creux]
 [OC]Prendre une caisse de *Effets abandonnés* en allant vers Resaan, puis cocher cette étape. Récupérer le reste plus tard. [QC94896,1 Un coup de main pour les réfugiés]
 [G 57.04,29.36 Zephras Isle]Cliquer sur *Héritage de Resaan* \\ [QC94897,1 Le sort de l'être aimé]
@@ -227,26 +227,26 @@ Tuer *Fouette-vents hargneux*. Les fouiller pour *Filets de trotteur des trombes
 [OC]Tuer *Creux du vent libéré*. \\ [QC93172,1 Libérez les creux]
 Cliquer sur *Caisses* \\ [QC94896,1 Un coup de main pour les réfugiés]
 Tuer *Creux du vent libéré*. \\ [QC93172,1 Libérez les creux]
-[OC]Tuer *Hurleurs de la rafale d'ombre*. \\ Les fouiller pour *Serres de hurleur*. \\ [QC92741,1 Visiteuses indésirables]
+[OC]Tuer *Criailleuses trombenoire*. \\ Les fouiller pour *Serres de hurleur*. \\ [QC92741,1 Visiteuses indésirables]
 [OC]Cliquer sur *Graine de zéphyr*, surtout autour des arbres. \\ [QC93160,1 Les richesses de la forêt]
 [G 61.76,39.14 Zephras Isle]Parler à *Elegael Piquepatte*. \\ Rendre [QT94484 Un silence angoissant] \\ Accepter [QA94485 Les larmes de la Dame] \\ Accepter [QA94486 Des plumes pour le bandage] \\ Accepter [QA94487 Indignes même dans la mort]
-[OC]En approchant de *Vayn Mirelune*, avancer vos quêtes. Cliquer sur *Mousse de larme* sur les arbres. \\ [QC94485,1 Les larmes de la Dame] \\ Tuer *Hurleurs de la rafale d'ombre*. Les fouiller pour *Plumes de criailleuse en parfait état*. \\ [QC94486,1 Des plumes pour le bandage] \\ Tuer *Fantassins al'aketh* et *Chasse-tempêtes al'aketh*. \\ Les fouiller pour *Héritages ensanglantés* et *Charmes de pierre de vent al'akeths*. \\ [QC94487,1 Indignes même dans la mort] \\ [QC92834,1 Rendre au centuple]
+[OC]En approchant de *Vayn Mirelune*, avancer vos quêtes. Cliquer sur *Mousse de larme* sur les arbres. \\ [QC94485,1 Les larmes de la Dame] \\ Tuer *Criailleuses trombenoire*. Les fouiller pour *Plumes de criailleuse en parfait état*. \\ [QC94486,1 Des plumes pour le bandage] \\ Tuer *Fantassins al'aketh* et *Chasse-tempêtes al'aketh*. \\ Les fouiller pour *Héritages ensanglantés* et *Charmes de pierre de vent al'akeths*. \\ [QC94487,1 Indignes même dans la mort] \\ [QC92834,1 Rendre au centuple]
 [G 63.8,36.03 Zephras Isle]Parler à *Vayn Mirelune*. \\ Accepter [QA93165 La miséricorde tombe dans l'oreille d'un sourd]
-[OC]En chassant dans la forêt de Shadowgale, avancer vos quêtes. Cliquer sur *Mousse de larme* sur les arbres. \\ [QC94485,1 Les larmes de la Dame] \\ Tuer *Hurleurs de la rafale d'ombre*. Les fouiller pour *Plumes de criailleuse en parfait état*. \\ [QC94486,1 Des plumes pour le bandage]
+[OC]En chassant dans la forêt de Trombenoire, avancer vos quêtes. Cliquer sur *Mousse de larme* sur les arbres. \\ [QC94485,1 Les larmes de la Dame] \\ Tuer *Criailleuses trombenoire*. Les fouiller pour *Plumes de criailleuse en parfait état*. \\ [QC94486,1 Des plumes pour le bandage]
 [G 63.04,37.12,40 Zephras Isle]Tuer *Fantassins al'aketh* et *Chasse-tempêtes al'aketh*. \\ Les fouiller pour *Héritages ensanglantés*, *Oreilles de sectateur al'akeths* et *Charmes de pierre de vent al'akeths*. \\ [QC94487,1 Indignes même dans la mort] \\ [QC92834,1 Rendre au centuple] \\ [QC93165,1 La miséricorde tombe dans l'oreille d'un sourd]
 [G 63.04,37.12,40 Zephras Isle]Fouiller *Héritages ensanglantés* sur les *Fantassins al'aketh* et *Stormchasers*. \\ [QC94487,1 Indignes même dans la mort]
 [G 63.04,37.12,40 Zephras Isle]Fouiller *Charmes de pierre de vent al'akeths* sur les *Fantassins al'aketh* et *Stormchasers*. \\ [QC92834,1 Rendre au centuple]
 [G 62.83,38.25 Zephras Isle]Cliquer sur *Graine de zéphyr*, surtout autour des arbres ici. \\ [QC93160,1 Les richesses de la forêt]
-[OC]Tuer *Hurleurs de la rafale d'ombre*. \\ Les fouiller pour *Serres de hurleur* et *Plumes de criailleuse en parfait état*. \\ [QC92741,1 Visiteuses indésirables] \\ [QC94486,1 Des plumes pour le bandage]
+[OC]Tuer *Criailleuses trombenoire*. \\ Les fouiller pour *Serres de hurleur* et *Plumes de criailleuse en parfait état*. \\ [QC92741,1 Visiteuses indésirables] \\ [QC94486,1 Des plumes pour le bandage]
 [OC]Cliquer sur *Mousse de larme* sur les arbres. \\ [QC94485,1 Les larmes de la Dame]
 [A Warrior,Paladin][G 53.97,38.9 Zephras Isle]Parler à *Ermite étrange*. \\ Rendre [QT93160 Les richesses de la forêt] \\ Rendre [QT93172 Libérez les creux] (choisir la récompense 3)
 [A Hunter,Rogue,Shaman,Druid][G 53.97,38.9 Zephras Isle]Parler à *Ermite étrange*. \\ Rendre [QT93160 Les richesses de la forêt] \\ Rendre [QT93172 Libérez les creux] (choisir la récompense 1)
 [A Priest,Mage,Warlock][G 53.97,38.9 Zephras Isle]Parler à *Ermite étrange*. \\ Rendre [QT93160 Les richesses de la forêt] \\ Rendre [QT93172 Libérez les creux] (choisir la récompense 2)
 [A Engineering1][OC][L 53.97,38.9 Zephras Isle]Parler à *Ermite étrange*. \\ Rendre [QT98285 Introduction au camping : l'ingénierie]
 [OC][L 54.93,38.11 Zephras Isle]Faire le tour de cette zone
-[OC]Tuer *Hurleurs de la rafale d'ombre*. Les fouiller pour *Serres de hurleur* et *Plumes de criailleuse en parfait état*. \\ [QC92741,1 Visiteuses indésirables] \\ [QC94486,1 Des plumes pour le bandage]
+[OC]Tuer *Criailleuses trombenoire*. Les fouiller pour *Serres de hurleur* et *Plumes de criailleuse en parfait état*. \\ [QC92741,1 Visiteuses indésirables] \\ [QC94486,1 Des plumes pour le bandage]
 Cliquer sur *Mousse de larme* \\ [QC94485,1 Les larmes de la Dame]
-Tuer *Hurleurs de la rafale d'ombre*. Les fouiller pour *Serres de hurleur* et *Plumes de criailleuse en parfait état*. \\ [QC92741,1 Visiteuses indésirables] \\ [QC94486,1 Des plumes pour le bandage]
+Tuer *Criailleuses trombenoire*. Les fouiller pour *Serres de hurleur* et *Plumes de criailleuse en parfait état*. \\ [QC92741,1 Visiteuses indésirables] \\ [QC94486,1 Des plumes pour le bandage]
 [G 61.76,39.13 Zephras Isle]Parler à *Elegael Piquepatte*. \\ Rendre [QT94485 Les larmes de la Dame] \\ Rendre [QT94487 Indignes même dans la mort] \\ Rendre [QT94486 Des plumes pour le bandage] \\ Accepter [QA94488 Ces liens qui nous entravent] \\ Accepter [QA94489 La douleur de la trahison]
 [G 65.54,36.3 Zephras Isle]Tuer *Commandant Haalien*. Le fouiller pour *La tête coupée* et *Missive déchirée*. \\ [QC94488,1 Ces liens qui nous entravent] \\ Récupérer [CI265476,1]
 [A IT265476][OC]Utiliser *Missive déchirée* dans vos sacs pour commencer la quête. \\ Accepter [QA94490 Missive déchirée][UI265476-]

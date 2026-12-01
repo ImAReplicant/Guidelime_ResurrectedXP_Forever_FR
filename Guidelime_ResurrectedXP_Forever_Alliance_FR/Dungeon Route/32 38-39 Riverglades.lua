@@ -25,7 +25,7 @@ Guidelime.registerGuide([==[
 [G 65.93,81.16 Riverglades]Cliquer sur *Avis de recherche*. \\ Accepter [QA95912 AVIS DE RECHERCHE : maître-lame Kaijo]
 [G 63.45,80.56 Riverglades]Parler à *Bertrand Front-de-fer*. \\ Accepter [QA95943 Calvaire de contremaître]
 [G 63.03,79.45,30 Riverglades][G 61.16,79.74,30 Riverglades][G 54.89,72.99 Riverglades]Parler à *Benjy Charron*. \\ Rendre [QT94613 Mon royaume pour un cheval] \\ Accepter [QA94615 Sabot-age] \\ Accepter [QA94614 Démons d'eau douce]
-[G 55.18,75.54 Riverglades]Cliquer sur *Ballot de foin*. \\ Tuer les *Harvest Sentries* proches si besoin pour atteindre le foin. \\ [QC95156,1 Empaillés et embrochés]
+[G 55.18,75.54 Riverglades]Cliquer sur *Ballot de foin*. \\ Tuer les *Factionnaires de la moisson* proches si besoin pour atteindre le foin. \\ [QC95156,1 Empaillés et embrochés]
 [G 54.33,77.88 Riverglades]Cliquer sur *Trouver des indices*. \\ [QC94615,1 Sabot-age]
 [G 54.9,73.05 Riverglades]Parler à *Benjy Charron*. \\ Rendre [QT94615 Sabot-age] \\ Accepter [QA94617 Vils coyotes] \\ Accepter [QA94618 Les montures en fuite de Charron]
 [OC]Tuer *Ecumeur du Crépuscule*. \\ [QC94877,1 Sauver Clairsoleil]
@@ -59,7 +59,7 @@ Placer *Souvenirs des fermiers* sur *Souvenirs enfouis* à l'ouest de Elbrim's F
 [O][L 45.77,51.03 Riverglades]Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. Les fouiller pour *Os de doigt du Crépuscule*. \\ [QC94961,1 Mordre la main] \\ Si vous avez ignoré Mordre la main, cocher les étapes restantes de Fuzzle.
 [O][L 47.31,51.35 Riverglades]Parler à *Fuzzle* dans la cage. \\ Si *Fuzzle* n'est pas là, attendre son retour. \\ Rendre [QT94961 Mordre la main] \\ Accepter [QA94963 Mordre la main]
 [O]Escorter *Fuzzle* jusqu'au trésor. Le laisser prendre le premier coup. \\ À la fin, tuer *Fuzzle* quand il devient hostile, puis s'éloigner des deux *Nervis des Carmines* qu'il invoque. \\ Valider les objectifs du Crépuscule en chemin, en gardant *Fuzzle* en vue. \\ [QC94963,1 Mordre la main]
-[O][L 41.59,47.73 Riverglades]Cliquer sur *Treasure*. \\ Rendre [QT94963 Mordre la main]
+[O][L 41.59,47.73 Riverglades]Cliquer sur *Trésor*. \\ Rendre [QT94963 Mordre la main]
 [OC][L 45,49.44 Riverglades]Faire le tour de cette zone
 Cliquer sur *Page du Crépuscule*. \\ [QC94879,1 Chutes d'informations]
 Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. Récupérer *Charmes du Crépuscule* sur les néophytes et les ombremages. \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux]

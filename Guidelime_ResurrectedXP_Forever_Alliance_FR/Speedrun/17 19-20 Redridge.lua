@@ -76,7 +76,7 @@ Guidelime.registerGuide([==[
 [G 56.28,77.1 Redridge Mountains]Tuer *Condors redoutables*. Les fouiller pour leur *Viande de condor coriace* \\ Ignorer cette étape si vous ne voyez aucun *Condors redoutables* \\ Récupérer [CI1080,5]
 [OC][L 72.79,86.31 Redridge Mountains]Tuer *Incinérateur Gar'im* dans la grotte. Le fouiller pour *Bâton brisé de l'incinérateur Gar'im* \\ Ignorer cette étape si vous ne trouvez pas de groupe pour lui \\ [QC95999,1 AVIS DE RECHERCHE : incinérateur Gar'im] \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)
 [OC]Fouiller *Sacs de grain* et *Cuissots de viande* au sol pour *Fournitures volées* \\ Fouiller *Râteliers d'armes* et *Armes volées* au sol \\ [QC98387,1 Barricade rochenoire] \\ [QC98387,2 Barricade rochenoire]
-[G 68.91,79,60 Redridge Mountains]Tuer *Grunts Rochenoires* et *Estafettes Rochenoires*. Les fouiller pour leurs *Axes* \\ Attention : *Estafettes Rochenoires* vous lanceront *Filet* \\ [QC20,1 La menace des Rochenoires]
+[G 68.91,79,60 Redridge Mountains]Tuer *Grunts Rochenoires* et *Estafettes Rochenoires*. Les fouiller pour leurs *Haches* \\ Attention : *Estafettes Rochenoires* vous lanceront *Filet* \\ [QC20,1 La menace des Rochenoires]
 [G 68.91,79,60 Redridge Mountains]Fouiller *Sacs de grain* et *Cuissots de viande* au sol pour *Fournitures volées* \\ Fouiller *Râteliers d'armes* et *Armes volées* au sol \\ [QC98387,1 Barricade rochenoire] \\ [QC98387,2 Barricade rochenoire]
 [G 56.28,77.1 Redridge Mountains]Tuer *Condors redoutables*. Les fouiller pour leur *Viande de condor coriace* \\ Récupérer [CI1080,5]
 [A Hardcore][G 36.43,54.68 Redridge Mountains]Sauter dans le lac \\ Ouvrir *Coffre englouti*. Le fouiller pour *Boîte d'outils d'Oslow* \\ [QC125,1 Les outils perdus]

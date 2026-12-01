@@ -22,7 +22,7 @@ Guidelime.registerGuide([==[
 [G 59.9,66.84 Stonetalon Mountains]Parler à *Kaela Ombrelance* \\ Rendre [QT1070 De garde dans les Serres-Rocheuses] \\ Accepter [QA1085 De garde dans les Serres-Rocheuses] \\ Cocher cette étape si Kaela ne la propose pas.
 [G 59.52,67.15 Stonetalon Mountains]Parler à *Gaxim Larguerouille* \\ Rendre [QT1085 De garde dans les Serres-Rocheuses]
 [G 59.52,67.15 Stonetalon Mountains]Parler à *Gaxim Larguerouille* \\ Accepter [QA1071 Du répit pour un gnome] \\ (si vous êtes au-dessus du niveau 22, cocher et passer Du répit pour un gnome)
-[O][G 62.36,53,60 Stonetalon Mountains]Tuer *Opérateurs de la KapitalRisks*. Les fouiller pour *Blueprints* \\ [QC1093,1 Super-Découpeur 6000]
+[O][G 62.36,53,60 Stonetalon Mountains]Tuer *Opérateurs de la KapitalRisks*. Les fouiller pour *Plans* \\ [QC1093,1 Super-Découpeur 6000]
 [G 62.36,53,60 Stonetalon Mountains]Tuer *Défricheurs de la KapitalRisks* et *Déboiseurs de la KapitalRisks* \\ [QC1071,1 Du répit pour un gnome] \\ [QC1071,2 Du répit pour un gnome]
 [OC][L 58.99,62.6 Stonetalon Mountains]Parler à *Ziz Fizzik* \\ Rendre [QT1093 Super-Découpeur 6000]
 [OC][G 59.52,67.15 Stonetalon Mountains]Parler à *Gaxim Larguerouille* \\ Rendre [QT1071 Du répit pour un gnome]

@@ -32,7 +32,7 @@ Guidelime.registerGuide([==[
 [O]Supprimer les *Yeux de Sombrebrume* en trop qu'il vous reste [CI5884,0-]
 [A Softcore][OC][L 45.24,24.65 Dustwallow Marsh]Parler à *Soldat Hendel* \\ Rendre [QT1266 Un diplomate a disparu] \\ Accepter [QA1324 Un diplomate a disparu] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [A Hardcore][OC][L 45.24,24.65 Dustwallow Marsh]Parler à *Soldat Hendel* \\ Blizzard a modifié cette quête : elle ne vous active plus le flag JcJ sur les serveurs Hardcore officiels \\ Rendre [QT1266 Un diplomate a disparu] \\ Accepter [QA1324 Un diplomate a disparu] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
-[OC][L 45.24,24.65 Dustwallow Marsh]Vaincre *Soldat Hendel*. Il vous attaquera avec 2 *Theramore Sentries* \\ Les deux se réinitialiseront une fois *Soldat Hendel* maîtrisé \\ [QC1324,1 Un diplomate a disparu]
+[OC][L 45.24,24.65 Dustwallow Marsh]Vaincre *Soldat Hendel*. Il vous attaquera avec 2 *Sentinelles de Theramore* \\ Les deux se réinitialiseront une fois *Soldat Hendel* maîtrisé \\ [QC1324,1 Un diplomate a disparu]
 [OC][L 45.19,24.29 Dustwallow Marsh]Parler à *Archimage Tervosh* \\ Rendre [QT1324 Un diplomate a disparu]
 [OC][L 45.22,24.23 Dustwallow Marsh]Parler à *Dame Jaina Portvaillant* \\ Rendre [QA1267-][QT1267 Un diplomate a disparu]
 [OC][G 35.15,38.26 Dustwallow Marsh]Parler à *Pilebou Piessale* \\ Rendre [QT1177 Faim !]

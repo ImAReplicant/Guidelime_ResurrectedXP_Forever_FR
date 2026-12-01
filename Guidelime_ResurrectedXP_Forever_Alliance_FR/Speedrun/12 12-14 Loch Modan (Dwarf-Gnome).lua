@@ -115,7 +115,7 @@ Guidelime.registerGuide([==[
 [A Rogue][G 51.49,15.33 Ironforge]Parler à *Phenwick* \\ [T]Apprendre vos sorts de classe[TAR5167-]
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantin* \\ [T]Apprendre vos sorts de classe[TAR5172-]
 [A Warlock][OC][G 53.16,7.04,10 Ironforge]Entrer chez *Jubahl Cherchecadavre*
-[A Warlock][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoire de Consumer l'ombre (rang 1)* et *Grimoire of Sacrifice (Rank 1)* si vous en avez les moyens[TAR6382-]
+[A Warlock][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoire de Consumer l'ombre (rang 1)* et *Grimoire de Sacrifice (rang 1)* si vous en avez les moyens[TAR6382-]
 [A Warrior][OC][G 67.4,84.91,15 Ironforge]Passer par ce point de passage
 [A Warrior][OC][G 65.9,88.41,12 Ironforge]Se diriger vers *Bilban Cléamornifles*
 [A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
