@@ -14,12 +14,6 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | Titres de quetes cites dans la prose | 229 | 229 | 0 | 0 / 753 (0.0%) |
 | Descriptions de guides | 4 | 4 | 0 | 0 / 123 (0.0%) |
 
-## Titres de guides (0)
-
-
-## Clauses restees en anglais (0)
-
-
 ## Noms restes en anglais (206)
 
 - `Rudra` (10)
@@ -229,12 +223,6 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Quilboars` (1)
 - `Zum'rah's Head` (1)
 
-## Titres de quetes restes en anglais (0)
-
-
-## Descriptions de guides restees en anglais (0)
-
-
 ## Noms abreges resolus par suffixe (29)
 
 | Nom du guide | Nom des bases | Traduction retenue |
@@ -256,7 +244,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | `Medicine Pouches` | `witherbark medicine pouch` | Bourses-médecine Fânécorces |
 | `Memory Core` | `techbot's memory core` | Mémoire de Techbot |
 | `Monocle` | `ogre's monocle` | Monocle d'ogre |
-| `Owl Feathers` | `strigid owl feather` | Plumes de Hibou Strigids |
+| `Owl Feathers` | `strigid owl feather` | Plumes de Hibou Strigid |
 | `Pirate Hats` | `southsea pirate hat` | Chapeaux de pirate des mers du Sud |
 | `Skitterer Fangs` | `sand skitterer fang` | Crocs de glisseuse du sable |
 | `Slitherblades` | `accursed slitherblade` | Ondulames maudits |
@@ -266,5 +254,5 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | `Strongbox Key` | `intrepid strongbox key` | Clé du coffre de l'Intrépide |
 | `Thistleshrub` | `gnarled thistleshrub` | Chardonnier noueux |
 | `Tigresses` | `stranglethorn tigress` | Tigresses de Strangleronce |
-| `Tribal Necklaces` | `troll tribal necklace` | Colliers tribals trolls |
+| `Tribal Necklaces` | `troll tribal necklace` | Colliers tribaux trolls |
 | `Worm Meat` | `slab of carrion worm meat` | Chair de ver putride |

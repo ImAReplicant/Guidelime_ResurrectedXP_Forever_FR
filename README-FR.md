@@ -112,6 +112,10 @@ SavedVariables y sont fusionnés **après** lui, donc ils restent prioritaires. 
 (les noms déjà résolus ne sont pas réinterrogés) et limitable : `--limit N`, `--delay S` ; sur un 403 de
 Wowhead il patiente puis reprend là où il s'était arrêté.
 
+`--quetes` applique la même mécanique aux **titres de quêtes** et écrit
+`glossaire/trad/machine/wowhead-quetes.json` (même palier, juste après `wowhead.json`) ; `--check` et
+`--quetes` ensemble lancent la comparaison, `--check` passant en premier.
+
 `python3 tools/wowhead_names.py --check` compare, lui, les noms Wowhead aux noms lus dans le client
 (`machine/client.json`) et liste les divergences : écarts de capitalisation (`Une Note chiffonnée` côté
 Wowhead) et entrées client douteuses, où un objectif de quête a été pris pour un nom propre.

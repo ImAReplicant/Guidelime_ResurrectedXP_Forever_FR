@@ -17,7 +17,7 @@ Guidelime.registerGuide([==[
 [A Warlock][L 63.08,37.16 The Barrens][L 67.48,51.3 Dustwallow Marsh][TAR16227-]Parler à *Bragok* ou *Baldruc* \\ Prendre le vol vers [F Thalanaar]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][L 67.48,51.3 Dustwallow Marsh][TAR4321-]Parler à *Baldruc* \\ Prendre le vol vers [F Thalanaar]
 [G 49.01,94.94 The Barrens]Parler à *Myriam Chantelune* \\ Accepter [QA6626 L'hôte du mal]
-[G 48.23,92.31,70 The Barrens]Tuer *Gardes de guerre de Tranchebauge*, *Tisseurs d'épines de Tranchebauge* et *Sectateurs de la Têtes de Mort* \\ Cette quête se valide à l'extérieur de l'instance \\ [QC6626,1 L'hôte du mal] \\ [QC6626,2 L'hôte du mal] \\ [QC6626,3 L'hôte du mal]
+[G 48.23,92.31,70 The Barrens]Tuer *Gardes de guerre de Tranchebauge*, *Tisseurs d'épines de Tranchebauge* et *Sectateurs de la Tête de Mort* \\ Cette quête se valide à l'extérieur de l'instance \\ [QC6626,1 L'hôte du mal] \\ [QC6626,2 L'hôte du mal] \\ [QC6626,3 L'hôte du mal]
 [G 49.01,94.94 The Barrens]Parler à *Myriam Chantelune* \\ Rendre [QT6626 L'hôte du mal]
 [OC][G 49.26,93.08,30 The Barrens]Passer par ce point de passage
 [OC][G 47.72,23.73 Thousand Needles]Entrer dans les Souilles de Tranchebauge

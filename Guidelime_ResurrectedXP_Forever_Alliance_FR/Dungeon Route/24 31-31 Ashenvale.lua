@@ -56,7 +56,7 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [G 85.23,44.71 Ashenvale]Parler à *Kayneth Mortebrise* \\ Rendre [QT1011 Les maladies des Réprouvés]
 [O]Tuer *Satyrs*. Les fouiller pour leurs *Cornes* \\ [QC1032,1 Mort aux satyres !]
 [O][L 81.59,48.57 Ashenvale]Cliquer sur *Cercle d'emprisonnement* à Satyrnaar \\ [QC1140,2 La Tour d'Althalaxx]
-[O][L 66.62,56.99 Ashenvale]Cliquer sur *Cercle d'emprisonnement* à Night Run \\ Se méfier de *Traqueurs des ombres Gangremuscs* à *Camouflage* \\ [QC1140,1 La Tour d'Althalaxx]
+[O][L 66.62,56.99 Ashenvale]Cliquer sur *Cercle d'emprisonnement* à Night Run \\ Se méfier de *Traqueurs des ombres Gangremusc* à *Camouflage* \\ [QC1140,1 La Tour d'Althalaxx]
 [G 81.42,49.87 Ashenvale]Tuer *Satyrs*. Les fouiller pour leurs *Cornes* \\ [QC1032,1 Mort aux satyres !]
 [G 53.53,46.21 Ashenvale]Parler à *Shael'dryn* \\ Rendre [QT1027 Le nettoyage selon Raene] \\ Accepter [QA1028 Le nettoyage selon Raene]
 [OC][G 56.99,51.98,20 Ashenvale]Passer par ce point de passage

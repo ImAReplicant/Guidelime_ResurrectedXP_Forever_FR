@@ -52,7 +52,7 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Troggs Cavepierres*. Les fouiller pour leur *Indurium* \\ Ne pas faire de détour pour réunir tous les *Indurium* maintenant. Vous terminerez bientôt \\ [QC1108,1 Indurium]
 [G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres* \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc]
 [OC][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT687 Theldurin l'Egaré] \\ Accepter [QA692 Les fragments perdus] \\ Accepter [QA709 La solution à la malédiction]
-[OC][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragés*. Les fouiller pour leurs *Fragments de parchemin* \\ Si vous êtes aussi sur *Indurium*, tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour leur *Indurium*. \\ Faire cette étape en allant de *Elémentaires de roche* à *Troggs* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus]
+[OC][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragé*. Les fouiller pour leurs *Fragments de parchemin* \\ Si vous êtes aussi sur *Indurium*, tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour leur *Indurium*. \\ Faire cette étape en allant de *Elémentaires de roche* à *Troggs* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus]
 [OC][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT692 Les fragments perdus]
 [G 53,72.2,50 Badlands]Tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres*. Les fouiller pour leur *Indurium* \\ [QC1108,1 Indurium]
 [G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Rendre [QT1108 Indurium] \\ Accepter [QA1137 Des nouvelles pour Fizzle] \\ Vous devrez peut-être attendre la fin du roleplay avant d'accepter *Des nouvelles pour Fizzle*.
@@ -62,12 +62,12 @@ Guidelime.registerGuide([==[
 [A IT3829][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA713 La tête froide l'emporte toujours] \\ Rendre [QT713 La tête froide l'emporte toujours]
 [A IT4389][O][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA714 Un Gyro... quoi ?] \\ Rendre [QT714 Un Gyro... quoi ?]
 [G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA710 Étude des éléments : la roche]
-[G 18,42.8,60 Badlands]Tuer *Elémentaires de roche inférieurs*. Les fouiller pour leurs *Petits éclats de pierre* et *Fragments d'élémentaire de roche* \\ Pas besoin de réunir tous les *Fragments d'élémentaire de roche* maintenant \\ [QC710,1 Étude des éléments : la roche] \\ *Les réactifs des Terres ingrates* (facultatif)
+[G 18,42.8,60 Badlands]Tuer *Elémentaires de roche inférieur*. Les fouiller pour leurs *Petits éclats de pierre* et *Fragments d'élémentaire de roche* \\ Pas besoin de réunir tous les *Fragments d'élémentaire de roche* maintenant \\ [QC710,1 Étude des éléments : la roche] \\ *Les réactifs des Terres ingrates* (facultatif)
 [G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT710 Étude des éléments : la roche] \\ Accepter [QA711 Étude des éléments : la roche]
 [G 14.7,35.3 Badlands]Tuer *Elémentaires de roche*. Les fouiller pour leurs *Grands blocs de pierre* et *Fragments d'élémentaire de roche* \\ Pas besoin de réunir tous les *Fragments d'élémentaire de roche* maintenant \\ [QC711,1 Étude des éléments : la roche] \\ *Les réactifs des Terres ingrates* (facultatif)
 [G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT711 Étude des éléments : la roche] \\ Accepter [QA712 Étude des éléments : la roche]
 [OC]Tuer *Ogres Crache-poussières*. Les fouiller pour leur *Morceau de ferraille* \\ [QC733,1 Demandes variées]
-[G 2.7,81.25,50 Badlands]Tuer *Elémentaires de roche supérieurs*. Les fouiller pour leurs *Brassards* et *Fragments d'élémentaire de roche* \\ [QC712,1 Étude des éléments : la roche] \\ [QC2500,3 Les réactifs des Terres ingrates]
+[G 2.7,81.25,50 Badlands]Tuer *Elémentaires de roche supérieur*. Les fouiller pour leurs *Brassards* et *Fragments d'élémentaire de roche* \\ [QC712,1 Étude des éléments : la roche] \\ [QC2500,3 Les réactifs des Terres ingrates]
 [G 2.7,81.25,50 Badlands]Fouiller *Brassards de Liaison de pierre* sur les grands élémentaires de roche. [QC712,1 Étude des éléments : la roche]
 [G 13.6,74.8 Badlands][G 11,80,55 Badlands]Tuer *Ogres Crache-poussières*. Les fouiller pour leur *Morceau de ferraille* \\ [QC733,1 Demandes variées]
 [G 55.8,60.2 Badlands][G 58.8,54 Badlands]Tuer *Busards*. Les fouiller pour leurs *Gésiers* et *Ailes* \\ Tuer *Coyotes*. Les fouiller pour leurs *Crocs* \\ [QC2500,1 Les réactifs des Terres ingrates] \\ [QC703,1 Ailes de busard grillées] \\ [QC2500,2 Les réactifs des Terres ingrates]

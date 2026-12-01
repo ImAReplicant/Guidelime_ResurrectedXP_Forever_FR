@@ -42,6 +42,7 @@ retirée sur demande de l'auteur.
 python3 tools/extract.py          # unités à traduire + noms FR des bases Guidelime
 python3 tools/extract.py --selftest    # auto-contrôle de l'appariement nom → identifiant
 python3 tools/wowhead_names.py    # complète les noms restants via Wowhead /forever/ (réseau)
+python3 tools/wowhead_names.py --quetes   # idem pour les titres de quêtes (machine/wowhead-quetes.json)
 python3 tools/wowhead_names.py --selftest  # auto-contrôle hors réseau
 python3 tools/import_dump.py --selftest   # auto-contrôle du garde-fou de l'import du dump client
 python3 tools/bump_version.py <version>   # version FR -fr.1 + section CHANGELOG (fait par la CI)

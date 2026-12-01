@@ -36,13 +36,13 @@ Guidelime.registerGuide([==[
 [O][G 35.72,83.7 Darkshore]Parler à *Prospecteur Songerrance* \\ Vous devrez peut-être attendre son respawn ou que d'autres terminent l'escorte \\ Rendre [QT729 Les absences du Prospecteur]
 [G 35.72,83.69 Darkshore]Parler à *Prospecteur Songerrance*. Cela lancera une escorte \\ Accepter [QA731 Les absences du Prospecteur] \\ Cette quête est TRÈS difficile. Ignorer cette étape si vous ne trouvez pas de groupe ou ne pouvez pas la faire en solo \\ Vidéo explicative : https://www.youtube.com/watch?v=crQAvyRIceU \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quête est TRÈS difficile. Ignorer cette étape si vous ne trouvez pas de groupe ou ne pouvez pas la faire en solo \\ Vidéo explicative : https://www.youtube.com/watch?v=crQAvyRIceU \\ [QC731,1 Les absences du Prospecteur]
-[OC]Tuer *Clampants des marées incrustés* et *Clampants des récifs*. Les fouiller pour leur *Chair de crabe raffinée* \\ [QC1138,1 Fruit de la mer]
+[OC]Tuer *Clampants des marées incrusté* et *Clampants des récifs*. Les fouiller pour leur *Chair de crabe raffinée* \\ [QC1138,1 Fruit de la mer]
 [G 31.25,87.42 Darkshore]Cliquer sur *Créature marine échouée* \\ Accepter [QA4733 La créature marine échouée] \\ Cette quête peut être TRÈS difficile. Engager les *Murlocs* un par un, sinon vous risquez d'en aggro plusieurs à la fois \\ Vidéo explicative : https://youtu.be/lfQM3Q-Ag5A
 [G 31.23,85.56 Darkshore]Cliquer sur *Tortue de mer échouée* \\ Accepter [QA4732 La tortue de mer échouée]
 [G 31.69,83.7 Darkshore]Cliquer sur *Tortue de mer échouée* \\ Accepter [QA4731 La tortue de mer échouée]
 [G 32.64,80.71 Darkshore]Cliquer sur *Créature marine échouée* \\ Accepter [QA4730 La créature marine échouée]
 [G 36.64,76.53 Darkshore]Vérifier si *Fondeboue* n'est pas déjà présent dans l'eau (si quelqu'un a raté l'événement ou a laissé *Chasseur Grisebrume* vivant dans sa vague) \\ Tuer *Guerriers Grisebrumes* et *Chasseurs Grisebrumes* dans le camp \\ Aller au feu de camp au centre du campement pour déclencher l'événement *Fondeboue* : \\ 3 vagues apparaîtront depuis l'eau, chacune après avoir tué la précédente : la vague 1 a 3 *Cours-la-côte Grisebrumes* niveau 12-13, la vague 2 a 2 *Guerriers Grisebrumes* niveau 15-16, et la vague 3 a un *Fondeboue* niveau 19 et un *Chasseur Grisebrume* niveau 16-17. Vous pouvez vous éloigner du feu de camp pour éviter d'aggro la vague suivante \\ [QC4740,1 On recherche : Fondeboue !]
-[G 32.67,81.75,60 Darkshore]Tuer *Clampants des marées incrustés* et *Clampants des récifs*. Les fouiller pour leur *Chair de crabe raffinée* \\ [QC1138,1 Fruit de la mer]
+[G 32.67,81.75,60 Darkshore]Tuer *Clampants des marées incrusté* et *Clampants des récifs*. Les fouiller pour leur *Chair de crabe raffinée* \\ [QC1138,1 Fruit de la mer]
 [G 38,83.55 Darkshore]Tuer *Vieils ours des chardons*. Les fouiller pour leurs *Scalps* \\ Attention : ils lancent *Ravage*, une attaque instantanée infligeant 20-40 dégâts et vous mettant à terre 2 secondes \\ [QC1003,1 Bigobox 525]
 [G 41.39,80.56 Darkshore]Cliquer sur *Bigobox 525* au sol \\ Rendre [QT1003 Bigobox 525]
 [O][G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT951 Les Reliques de Mathystra]
@@ -59,7 +59,7 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quêt
 [G 27.26,35.58 Ashenvale]Parler à *Liladris Ondelune* \\ Rendre [QT5321 Le dormeur s'est éveillé]
 [G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT967 La Tour d'Althalaxx] \\ Accepter [QA970 La Tour d'Althalaxx]
 [G 26.43,38.59 Ashenvale]Parler à *Orendil Largefeuille* \\ Accepter [QA1010 Les Cheveux de Bathran] \\ Si vous avez rejoint cette route sous le niveau 20, atteindre le niveau 20 avant de prendre cette quête.
-[G 31.25,30.7 Ashenvale]Tuer *Sectateurs de la Rives noires* et *Adeptes de la Rives noires*. Les fouiller pour *Gemme d'âme luminescente* \\ [QC970,1 La Tour d'Althalaxx]
+[G 31.25,30.7 Ashenvale]Tuer *Sectateurs de la Rive noire* et *Adeptes de la Rive noire*. Les fouiller pour *Gemme d'âme luminescente* \\ [QC970,1 La Tour d'Althalaxx]
 [A Herbalism1][G 31.89,22.53 Ashenvale]Ouvrir *Bottes de plantes* au sol. Les fouiller pour *Cheveus de Bathran* \\ Ils ressemblent à de petits sacs bruns, parfois à moitié enterrés. Ils sont difficiles à voir \\ S'assurer d'avoir *Découverte d'herbes* activé pour les voir sur la minicarte \\ [QC1010,1 Les Cheveux de Bathran]
 [A Herbalism<1][G 31.89,22.53 Ashenvale]Ouvrir *Bottes de plantes* au sol. Les fouiller pour *Cheveus de Bathran* \\ Ils ressemblent à de petits sacs bruns, parfois à moitié enterrés. Ils sont difficiles à voir \\ [QC1010,1 Les Cheveux de Bathran]
 [G 26.43,38.59 Ashenvale]Parler à *Orendil Largefeuille* \\ Rendre [QT1010 Les Cheveux de Bathran] \\ Accepter [QA1020 Jouvence d'Orendil]

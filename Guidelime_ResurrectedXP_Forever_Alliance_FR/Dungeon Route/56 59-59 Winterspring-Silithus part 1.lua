@@ -132,7 +132,7 @@ Guidelime.registerGuide([==[
 [G 81.87,18.93 Silithus]Parler à *Layo Heurtétoile* \\ Rendre [QT1126 Une ruche dans la tour] \\ Accepter [QA6844 Umber, Archiviste]
 [O]Supprimer *Bave de silithide*. Il ne sert à rien [CI17345,0-]
 [OC]Se rendre au val de Cristal. Éviter les *Hive'Ashi* élites en chemin
-[G 21.8,10.4,70 Silithus]Fouiller *Fragments de la tablettes du Crépuscule* au sol \\ [QC8284,1 Le mystère du Crépuscule]
+[G 21.8,10.4,70 Silithus]Fouiller *Fragments de la tablette du Crépuscule* au sol \\ [QC8284,1 Le mystère du Crépuscule]
 [A Cooking285][G 58.2,23.8 Silithus][L 36.8,33 Silithus]Tuer *Frappeurs térébrants*. Les fouiller pour leur *Viande de ver des sables* \\ Tuer *Glisseuses du sable*. Les fouiller pour leurs *Crocs de glisseuse du sable* \\ Tuer *Scorpides Cinglepierres*. Les fouiller pour leurs *Dards de scorpide* \\ Inutile de réunir tous les *Viande de ver des sables* maintenant \\ [QC8280,1 Sécuriser les lignes d'approvisionnement] \\ Récupérer 10x *Viande de ver des sables* \\ [QC8277,2 Venin mortel du désert] \\ [QC8277,1 Venin mortel du désert]
 [G 58.2,23.8 Silithus][L 36.8,33 Silithus]Tuer *Frappeurs térébrants* \\ Tuer *Glisseuses du sable*. Les fouiller pour leurs *Crocs de glisseuse du sable* \\ Tuer *Scorpides Cinglepierres*. Les fouiller pour leurs *Dards de scorpide* \\ [QC8280,1 Sécuriser les lignes d'approvisionnement] \\ [QC8277,2 Venin mortel du désert] \\ [QC8277,1 Venin mortel du désert]
 [G 58.2,23.8 Silithus]Tuer *Frappeurs térébrants*. [QC8280,1 Sécuriser les lignes d'approvisionnement]
@@ -157,12 +157,12 @@ Guidelime.registerGuide([==[
 [A IT20452>9][A Cooking285][O][L 51.89,39.16 Silithus]Parler à *Calandrath* \\ Rendre [QT8317 Un coup de main à la cuisine]
 [G 51.7,38.5 Silithus][G 51.61,38.52 Silithus]Parler à *Beetix Kalefragile* et *Noggle Kalefragile* à l'étage \\ Rendre [QT8278 Le dernier espoir de Noggle] \\ Accepter [QA8282 La sacoche perdue de Noggle]
 [G 49.2,34.18 Silithus]Parler à *Commandant Mar'alith* \\ Rendre [QT8304 Chère Natalia]
-[O]Tuer n'importe quel membre du *Marteau du crépuscule*. Les fouiller pour leurs *Textes du crépuscule cryptés* \\ Récupérer [CI20404,20]
+[O]Tuer n'importe quel membre du *Marteau du crépuscule*. Les fouiller pour leurs *Textes du crépuscule crypté* \\ Récupérer [CI20404,20]
 [OC][G 50.76,33.65 Silithus]Parler à *Vish Kozus* au sommet de la tour \\ Rendre [QT8283 ON RECHERCHE : Poigne-de-mort, Terreur des sables]
 [G 40.86,42.22 Silithus]Tuer *Gardien du crépuscule Havunth*. Le fouiller pour *Lexique du crépuscule - Chapitre 3* \\ [QC8279,3 Le Lexique du crépuscule]
 [G 26.66,36.08 Silithus]Tuer *Gardienne du crépuscule Mayna*. La fouiller pour *Lexique du crépuscule - Chapitre 1* \\ [QC8279,1 Le Lexique du crépuscule]
 [G 16.13,86.52 Silithus]Tuer *Gardien du crépuscule Exeter*. Le fouiller pour *Lexique du crépuscule - Chapitre 2* \\ [QC8279,2 Le Lexique du crépuscule]
-[G 19.8,87 Silithus]Tuer n'importe quel membre du *Marteau du crépuscule*. Les fouiller pour leurs *Textes du crépuscule cryptés* \\ Récupérer [CI20404,20]
+[G 19.8,87 Silithus]Tuer n'importe quel membre du *Marteau du crépuscule*. Les fouiller pour leurs *Textes du crépuscule crypté* \\ Récupérer [CI20404,20]
 [G 44.56,91.38 Silithus]Fouiller *Sacoche de Noggle* au sol \\ Attendre que *Poigne-de-mort* remonte la colline en patrouille avant de fouiller *Sacoche de Noggle* \\ [QC8282,1 La sacoche perdue de Noggle]
 [G 67.19,69.76 Silithus]Parler à *Ortell l'ermite* \\ Rendre [QT8279 Le Lexique du crépuscule] \\ Accepter [QA8287 Un terrible but] \\ Accepter [QA8323 Les vrais croyants] \\ Rendre [QT8323 Les vrais croyants] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte ces quêtes immédiatement)
 [G 48.57,37.78 Silithus]Parler à *Bor Crin-sauvage* \\ Rendre [QT8318 Communications secrètes]

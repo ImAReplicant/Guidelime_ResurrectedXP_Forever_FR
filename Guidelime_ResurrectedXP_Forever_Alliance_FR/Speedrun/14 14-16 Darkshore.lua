@@ -25,8 +25,8 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Gnome,Skyborne][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Accepter [QA3524 Echouage]
 [A Human,Dwarf,Gnome,Skyborne][G 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le [P Auberdine] point de vol[TAR3841-]
 [A Human,Dwarf,Skyborne,Hunter][O][L 40.75,70.49 Darkshore]Changement de familier facultatif pour apprendre *Griffe (rang 2)* (ignorer et cocher cette étape si vous connaissez déjà *Morsure (rang 2)* ou voulez garder votre familier actuel) : uniquement si vous acceptez, envoyer votre familier attaquer *Ours des chardons*, abandonner votre familier actuel une fois étourdi, et lancer *Apprivoiser une bête* sur *Ours des chardons* pour l'apprivoiser et apprendre *Griffe (rang 2)*[TAR2163-]
-[A Human,Dwarf,Gnome,Skyborne][G 36.09,51.5,60 Darkshore]Tuer *Clampants des marées pygmées* et *Jeunes clampants des récifs*. Les fouiller pour leurs *Pattes de clampant* \\ Vous devrez peut-être aller dans l'eau pour eux \\ Même si certaines sont grises, terminer la quête : elle fait partie d'une chaîne \\ [QC983,1 Bigobox 827]
-[A NightElf][G 36.09,51.5,60 Darkshore]Tuer *Clampants des marées pygmées* et *Jeunes clampants des récifs*. Les fouiller pour leurs *Pattes de clampant* \\ Vous devrez peut-être aller dans l'eau pour eux \\ [QC983,1 Bigobox 827]
+[A Human,Dwarf,Gnome,Skyborne][G 36.09,51.5,60 Darkshore]Tuer *Clampants des marées pygmée* et *Jeunes clampants des récifs*. Les fouiller pour leurs *Pattes de clampant* \\ Vous devrez peut-être aller dans l'eau pour eux \\ Même si certaines sont grises, terminer la quête : elle fait partie d'une chaîne \\ [QC983,1 Bigobox 827]
+[A NightElf][G 36.09,51.5,60 Darkshore]Tuer *Clampants des marées pygmée* et *Jeunes clampants des récifs*. Les fouiller pour leurs *Pattes de clampant* \\ Vous devrez peut-être aller dans l'eau pour eux \\ [QC983,1 Bigobox 827]
 [G 36.37,50.92 Darkshore]Ouvrir *Créature marine échouée*. Le fouiller pour *Os de créature marine* \\ [QC3524,1 Echouage]
 [OC]Utiliser *Espoir de Tharnariun* sur *Ours des chardons enragé* \\ Vous pouvez gâcher le piège et rendre la quête impossible à terminer ! Si ça vous arrive, retourner voir le donneur de quête pour demander un autre piège \\ [QC2118,1 Terres malades][UI7586-]
 [G 38.9,53.59 Darkshore]Courir vers la limite du camp des furbolgs \\ [QC984,1 Quelle est l'ampleur de la menace ?]
@@ -145,7 +145,7 @@ Guidelime.registerGuide([==[
 [A Druid][OC]En allant à Ameth'Aran, tuer *Jeunes trotteurs des forêts*. Les fouiller pour leur *Viande de trotteur* \\ Attention : ils lancent *Fuite* sous 30% de vie \\ Récupérer [CI5469,5] \\ (ignorer si vous avez déjà rendu Brouet de trotteur)
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Druid][G 39.27,53.09,50 Darkshore]Tuer *Guides Noirbois* et *Messagers du Vent Noirbois* \\ [QC985,1 Quelle est l'ampleur de la menace ?] \\ [QC985,2 Quelle est l'ampleur de la menace ?]
 [A NightElf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 39.27,53.09,50 Darkshore]Tuer *Guides Noirbois* et *Messagers du Vent Noirbois* \\ [QC985,1 Quelle est l'ampleur de la menace ?] \\ [QC985,2 Quelle est l'ampleur de la menace ?]
-[O]Tuer *Ours des chardons enragés* quand vous les trouvez à Sombrivage \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
+[O]Tuer *Ours des chardons enragé* quand vous les trouvez à Sombrivage \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Druid][G 37.1,62.17 Darkshore]Cliquer sur *Tortue de mer échouée* \\ Accepter [QA4722 La tortue de mer échouée]
 [A NightElf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 37.1,62.17 Darkshore]Cliquer sur *Tortue de mer échouée* \\ Accepter [QA4722 La tortue de mer échouée]
 [O][G 42.02,58.87,50 Darkshore]Tuer *Anaya Coursaurore*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
@@ -333,7 +333,7 @@ Guidelime.registerGuide([==[
 [A NightElf,Druid][OC][G 51.12,23.67,20 Darkshore][G 51.49,24.37,30 Darkshore]Suivre les points de passage lime dans l'ordre
 [A NightElf,Druid][OC][G 54.97,24.88,15 Darkshore]Se diriger vers *Balthule Frappelombre*
 [A Hunter,Druid][G 54.97,24.88 Darkshore]Parler à *Balthule Frappelombre* \\ Rendre [QT965 La Tour d'Althalaxx] \\ Accepter [QA966 La Tour d'Althalaxx]
-[A Hunter,Druid][G 55.23,26.51,50 Darkshore]Tuer *Fanatiques de la Rives noires*. Les fouiller pour leurs *Parchemins déchirés* \\ [QC966,1 La Tour d'Althalaxx]
+[A Hunter,Druid][G 55.23,26.51,50 Darkshore]Tuer *Fanatiques de la Rive noire*. Les fouiller pour leurs *Parchemins déchirés* \\ [QC966,1 La Tour d'Althalaxx]
 [A Hunter,Druid][G 54.97,24.88 Darkshore]Parler à *Balthule Frappelombre* \\ Rendre [QT966 La Tour d'Althalaxx] \\ Accepter [QA967 La Tour d'Althalaxx]
 [A Hunter,Druid][OC][L 53.63,26.05 Darkshore]Tuer *Trotteurs des forêts*. Les fouiller pour leur *Viande de trotteur* \\ Récupérer [CI5469,5] \\ (ignorer si vous avez déjà rendu Brouet de trotteur)
 [A IT5469>2][OC][L 53.63,26.05 Darkshore]Tuer *Trotteurs des forêts*. Les fouiller pour leur *Viande de trotteur* \\ Récupérer [CI5469,5] \\ (ignorer si vous avez déjà rendu Brouet de trotteur)
@@ -341,7 +341,7 @@ Guidelime.registerGuide([==[
 [OC][L 51.29,24.55 Darkshore]Cliquer sur *Bigobox 323* au sol \\ Rendre [QT1002 Bigobox 323] \\ Accepter [QA1003 Bigobox 525] \\ (uniquement si vous êtes à la rivière Cliffspring)
 [OC][G 54.93,32.72,20 Darkshore]Passer par ce point de passage
 [OC][G 55.11,33.6,40 Darkshore]Se rendre à la grotte de la rivière Cliffspring
-[G 55.04,33.34,8 Darkshore][G 55.38,36.34 Darkshore]Fouiller *Pédoncules d'amanite* et *Amanite phalloïde* au sol \\ Rester dans la partie haute. S'il n'y a pas de *Amanite phalloïde* au bout du côté nord, descendre et en prendre un dans la salle sud en dessous \\ Attention : *Chevaucheurs des vagues Tempécailles* lancent *Projection aquatique* (instantané à distance : dégâts aux ennemis proches et projection en arrière) - ne pas se placer de façon à être projeté du niveau supérieur de la grotte \\ [QC947,1 La caverne aux champignons] \\ [QC947,2 La caverne aux champignons]
+[G 55.04,33.34,8 Darkshore][G 55.38,36.34 Darkshore]Fouiller *Pédoncules d'amanite* et *Amanite phalloïde* au sol \\ Rester dans la partie haute. S'il n'y a pas de *Amanite phalloïde* au bout du côté nord, descendre et en prendre un dans la salle sud en dessous \\ Attention : *Chevaucheurs des vagues Tempécaille* lancent *Projection aquatique* (instantané à distance : dégâts aux ennemis proches et projection en arrière) - ne pas se placer de façon à être projeté du niveau supérieur de la grotte \\ [QC947,1 La caverne aux champignons] \\ [QC947,2 La caverne aux champignons]
 [A NightElf,Skyborne][A Druid][O][L 55.11,33.6 Darkshore]Si vous êtes sur *Le principe originel*, utiliser *Empty Cliffspring Falls Sampler* à l'entrée de la grotte \\ [QC6122,1 Le principe originel][UI15844-]
 [OC]Tuer *Jeunes trotteurs des forêts*. Les fouiller pour leur *Viande de trotteur* \\ Attention : ils lancent *Fuite* sous 30% de vie \\ Récupérer [CI5469,5] \\ (ignorer si vous avez déjà rendu Brouet de trotteur)
 [OC]Se rendre à Auberdine

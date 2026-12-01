@@ -62,23 +62,23 @@ Guidelime.registerGuide([==[
 [A Warlock][G 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Rendre [QT1034 Les ruines de Chimétoile]
 [A Warlock][OC][G 42.5,71.7 Ashenvale]Se rendre aux Serres-Rocheuses
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][G 42.5,71.7 Ashenvale]Se rendre aux Serres-Rocheuses
-[O]Tuer *Jeunes Ailes-fière*. Les fouiller pour leurs *Glandes à venins d'Aile-fière* \\ [QC1134,1 Les Ailes-fières des Serres-Rocheuses]
+[O]Tuer *Jeunes Ailes-fière*. Les fouiller pour leurs *Glandes à venin d'Aile-fière* \\ [QC1134,1 Les Ailes-fières des Serres-Rocheuses]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 59.9,66.84 Stonetalon Mountains]Parler à *Kaela Ombrelance* \\ Rendre [QT1070 De garde dans les Serres-Rocheuses] \\ Accepter [QA1085 De garde dans les Serres-Rocheuses] \\ Cocher cette étape si Kaela ne la propose pas.
 [A Warlock][G 59.52,67.15 Stonetalon Mountains]Parler à *Gaxim Larguerouille* \\ Rendre [QT1085 De garde dans les Serres-Rocheuses] \\ Accepter [QA1071 Du répit pour un gnome]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 59.52,67.15 Stonetalon Mountains]Parler à *Gaxim Larguerouille* \\ Rendre [QT1085 De garde dans les Serres-Rocheuses] \\ Accepter [QA1071 Du répit pour un gnome]
 [A Warlock][G 58.99,62.6 Stonetalon Mountains]Parler à *Ziz Fizzik* \\ Accepter [QA1093 Super-Découpeur 6000]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 58.99,62.6 Stonetalon Mountains]Parler à *Ziz Fizzik* \\ Accepter [QA1093 Super-Découpeur 6000]
-[A Warlock][G 62.36,53,60 Stonetalon Mountains]Tuer *Opérateurs de la KapitalRisks*. Les fouiller pour *Plans* \\ [QC1093,1 Super-Découpeur 6000]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 62.36,53,60 Stonetalon Mountains]Tuer *Opérateurs de la KapitalRisks*. Les fouiller pour *Plans* \\ [QC1093,1 Super-Découpeur 6000]
-[A Warlock][G 62.36,53,60 Stonetalon Mountains]Tuer *Défricheurs de la KapitalRisks* et *Déboiseurs de la KapitalRisks* \\ [QC1071,1 Du répit pour un gnome] \\ [QC1071,2 Du répit pour un gnome]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 62.36,53,60 Stonetalon Mountains]Tuer *Défricheurs de la KapitalRisks* et *Déboiseurs de la KapitalRisks* \\ [QC1071,1 Du répit pour un gnome] \\ [QC1071,2 Du répit pour un gnome]
+[A Warlock][G 62.36,53,60 Stonetalon Mountains]Tuer *Opérateurs de la KapitalRisk*. Les fouiller pour *Plans* \\ [QC1093,1 Super-Découpeur 6000]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 62.36,53,60 Stonetalon Mountains]Tuer *Opérateurs de la KapitalRisk*. Les fouiller pour *Plans* \\ [QC1093,1 Super-Découpeur 6000]
+[A Warlock][G 62.36,53,60 Stonetalon Mountains]Tuer *Défricheurs de la KapitalRisk* et *Déboiseurs de la KapitalRisk* \\ [QC1071,1 Du répit pour un gnome] \\ [QC1071,2 Du répit pour un gnome]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 62.36,53,60 Stonetalon Mountains]Tuer *Défricheurs de la KapitalRisk* et *Déboiseurs de la KapitalRisk* \\ [QC1071,1 Du répit pour un gnome] \\ [QC1071,2 Du répit pour un gnome]
 [A Warlock][G 58.99,62.6 Stonetalon Mountains]Parler à *Ziz Fizzik* \\ Rendre [QT1093 Super-Découpeur 6000] \\ Accepter [QA1094 D'autres instructions]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 58.99,62.6 Stonetalon Mountains]Parler à *Ziz Fizzik* \\ Rendre [QT1093 Super-Découpeur 6000]
 [A Warlock][G 59.52,67.15 Stonetalon Mountains]Parler à *Gaxim Larguerouille* \\ Rendre [QT1071 Du répit pour un gnome] \\ Accepter [QA1072 Un vieux collègue] \\ Accepter [QA1075 Un parchemin de Collin Mauren]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 59.52,67.15 Stonetalon Mountains]Parler à *Gaxim Larguerouille* \\ Rendre [QT1071 Du répit pour un gnome] \\ Accepter [QA1072 Un vieux collègue] \\ Accepter [QA1075 Un parchemin de Collin Mauren]
 [G 48.69,39.89 Stonetalon Mountains]Parler à *Messagère elfe de la nuit* \\ Accepter [QA86574 Ravitaillement des Serres-Rocheuses]
-[G 54.56,38.12 Stonetalon Mountains]Tuer *Wyvernes Ailes-fière* et *Concubines Ailes-fière*. Les fouiller pour leurs *Glandes à venins d'Aile-fière* et *Paquets de fournitures* \\ [QC1134,1 Les Ailes-fières des Serres-Rocheuses] \\ [QC86574,1 Ravitaillement des Serres-Rocheuses]
-[G 54.56,38.12 Stonetalon Mountains]Fouiller *Glandes à venins d'Aile-fière* sur les wyvernes Aile-fière et leurs compagnes. [QC1134,1 Les Ailes-fières des Serres-Rocheuses]
+[G 54.56,38.12 Stonetalon Mountains]Tuer *Wyvernes Ailes-fière* et *Concubines Ailes-fière*. Les fouiller pour leurs *Glandes à venin d'Aile-fière* et *Paquets de fournitures* \\ [QC1134,1 Les Ailes-fières des Serres-Rocheuses] \\ [QC86574,1 Ravitaillement des Serres-Rocheuses]
+[G 54.56,38.12 Stonetalon Mountains]Fouiller *Glandes à venin d'Aile-fière* sur les wyvernes Aile-fière et leurs compagnes. [QC1134,1 Les Ailes-fières des Serres-Rocheuses]
 [OC][L 37.1,8.1 Stonetalon Mountains]Se rendre au pic des Serres-Rocheuses
 [G 37.1,8.1 Stonetalon Mountains]Parler à *Gardien Albagorm* \\ Rendre [QT1056 Voyage au pic des Serres-Rocheuses]
 [G 35.79,5.74 Stonetalon Mountains]Parler à *Aubergiste Faralia* \\ Rendre [QT86574 Ravitaillement des Serres-Rocheuses]
@@ -124,7 +124,7 @@ Guidelime.registerGuide([==[
 [G 50.08,59.94,70 Ashenvale]Tuer *Guerriers Viles-sylve*, *Totémiques Viles-sylve*, *Ursas Viles-sylve* et un *Protecteur Vile-sylve* \\ Attention : les *Ursas Viles-sylve* peuvent *Rosser* en vous touchant 3 fois d'un coup \\ Les *Totémiques Viles-sylve* partagent leurs apparitions avec *Guerriers Viles-sylve*. Vous devrez peut-être revenir en arrière et tuer les respawns si vous n'avez pas eu de chance \\ [QC1025,4 Une défense agressive] \\ [QC1025,3 Une défense agressive] \\ [QC1025,2 Une défense agressive] \\ [QC1025,1 Une défense agressive]
 [OC][L 62.98,71.58 Ashenvale]Cliquer sur *Collier en croissant luisant* dans l'eau \\ Accepter [QA98027 Le collier de lune resplendissante] \\ (à partir du niveau 22)
 [OC]Se rendre à Azshara
-[L 11.9,77.57 Azshara][L 69.92,71.43 Ashenvale][L 71.02,68.69 Ashenvale][TAR12577-]Attention à *Gardes de la Hordes* en allant vers Azshara. Il y a deux camps de gardes (marqués sur votre carte) près de la route à côté du poste de Bois-brisé que vous pouvez bodypull si vous ne faites pas attention \\ Vous pouvez croiser *Voltigeur chanteguerre* qui patrouille sur la route au nord-est du poste de Bois-brisé. Pas besoin de le contourner : il est passif et ne vous attaquera pas si vous ne l'attaquez pas \\ Parler à *Jarrodenus* \\ Prendre le point de vol d'Azshara \\ Prendre le vol vers [F Ashenvale]
+[L 11.9,77.57 Azshara][L 69.92,71.43 Ashenvale][L 71.02,68.69 Ashenvale][TAR12577-]Attention à *Gardes de la Horde* en allant vers Azshara. Il y a deux camps de gardes (marqués sur votre carte) près de la route à côté du poste de Bois-brisé que vous pouvez bodypull si vous ne faites pas attention \\ Vous pouvez croiser *Voltigeur chanteguerre* qui patrouille sur la route au nord-est du poste de Bois-brisé. Pas besoin de le contourner : il est passif et ne vous attaquera pas si vous ne l'attaquez pas \\ Parler à *Jarrodenus* \\ Prendre le point de vol d'Azshara \\ Prendre le vol vers [F Ashenvale]
 [OC][G 34.69,44.3,30 Ashenvale][G 35.43,41.46,30 Ashenvale][G 36.28,38.48,30 Ashenvale]Suivre les points de passage lime dans l'ordre
 [OC][G 36.83,37.56,30 Ashenvale]Se rendre au village de Thistlefur. Suivre la flèche pour un raccourci
 [G 39.59,36.31 Ashenvale]Tuer *Dal Griffe-de-sang*. Le fouiller pour son *Crâne* \\ *Dal Griffe-de-sang* patrouille au village de Thistlefur \\ [QC1054,1 Diminution de la menace]

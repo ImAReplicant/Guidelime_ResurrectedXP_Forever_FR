@@ -59,7 +59,7 @@ Guidelime.registerGuide([==[
 [OC][L 71.63,75.95 Un'Goro Crater]Se rendre au cratère d'Un'Goro \\ (à partir du niveau 50)
 [OC][L 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Accepter [QA4289 Les gorilles d'Un'Goro] \\ Accepter [QA4290 La nourriture de Lar'korwi] \\ Accepter [QA87492 Cristal insolite] \\ (à partir du niveau 50)
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Accepter [QA4289 Les gorilles d'Un'Goro] \\ Accepter [QA4290 La nourriture de Lar'korwi]
-[O]Fouiller *Powers Crystals* au sol en quêtant dans le cratère d'Un'Goro \\ Essayer de terminer ceci maintenant, vous monterez vers le refuge de Marshal plus tard \\ Récupérer [CI11186,7] \\ Récupérer [CI11185,7] \\ Récupérer [CI11184,7] \\ Récupérer [CI11188,7]
+[O]Fouiller *Power Crystals* au sol en quêtant dans le cratère d'Un'Goro \\ Essayer de terminer ceci maintenant, vous monterez vers le refuge de Marshal plus tard \\ Récupérer [CI11186,7] \\ Récupérer [CI11185,7] \\ Récupérer [CI11184,7] \\ Récupérer [CI11188,7]
 [O]Fouiller *Humus d'Un'Goro* au sol en quêtant dans le cratère d'Un'Goro \\ Récupérer [CI11018,25]
 [OC][L 66.17,75.16 Un'Goro Crater]Fouiller *Cristal bleu abîmé* au sol \\ [QC87492,1 Cristal insolite]
 [G 63.02,68.6 Un'Goro Crater]Cliquer sur *Épave de radeau* \\ Accepter [QA3844 C'est un Secret pour tout le monde]

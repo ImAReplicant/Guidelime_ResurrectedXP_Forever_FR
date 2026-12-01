@@ -14,7 +14,7 @@ Guidelime.registerGuide([==[
 [G 44.6,50.8,70 Feralas]Tuer *Elémentaires marins* et *Embruns*. Les fouiller pour leurs *Noyaux d'élémentaire d'eau* \\ [QC7721,1 Du carburant pour la zappette]
 [G 44.81,43.42 Feralas]Parler à *Zorbin Poudrozieu* \\ Rendre [QT7003 Géants rétrécis] \\ Rendre [QT7721 Du carburant pour la zappette]
 [O]Détruire *Ultra-réducteur de Zorbin* [CI18904,0-]
-[G 54.84,32.84 Feralas]Tuer *Yétis Griffes féroces*, *Anciens Griffes féroces* et *Griffes féroces enragés* pour dix *Peaux de yéti griffes féroces*. [QC7733,1 Qualité améliorée] Si un *Peau de yéti en parfait état* tombe, le garder pour Pratt. Vous pouvez partir dès que vous avez les dix peaux ordinaires.
+[G 54.84,32.84 Feralas]Tuer *Yétis Griffes féroces*, *Anciens Griffes féroces* et *Griffes féroces enragés* pour dix *Peaux de yéti griffe féroce*. [QC7733,1 Qualité améliorée] Si un *Peau de yéti en parfait état* tombe, le garder pour Pratt. Vous pouvez partir dès que vous avez les dix peaux ordinaires.
 [A Hunter,Priest,Shaman,Mage,Warlock][G 45.12,25.57 Feralas]Parler à *Gregan Gerbebière* \\ Rendre [QT4142 Visite à Gregan]
 [A IT11242<1][O][OR][QC3909,1-][G 45.12,25.57 Feralas]S'il vous faut encore de la racine d'Evor pour *L'élixir de Videre*, parler à *Gregan Gerbebière*. \\ Acheter *Appât*. Cocher cette étape facultative si vous ignorez l'élixir. Récupérer [CI11141,1][TAR7775-]
 [G 42.39,22 Feralas]Parler à *Croque-roc* \\ Accepter [QA2844 Le garde géant]
@@ -33,16 +33,16 @@ Guidelime.registerGuide([==[
 [A Softcore][A IT11242][O]Si *L'élixir de Videre* est encore inachevée dans votre journal, parler à *Gregan Gerbebière* \\ Accepter [QA4041 L'élixir de Videre] \\ Rendre [QT4041 L'élixir de Videre] \\ [QC3909,1 L'élixir de Videre] \\ Cocher cette étape facultative si vous ignorez l'élixir.
 [OC][L 38.82,13.17 Feralas]Farmer *Harpies* à Feralas en cherchant un groupe pour Maraudon. Aller en Désolace et accepter Les instructions du paria quand votre groupe est prêt
 [G 43.59,84.93,50 Desolace][G 47.01,86.96,70 Desolace][G 50.48,86.66,50 Desolace]Parler à *Paria centaure* \\ *Paria centaure* patrouille un peu dans le sud de la Désolace \\ Accepter [QA7067 Les instructions du paria]
-[OC]Tuer tous les *Monsters* dans Maraudon. Les fouiller pour leurs *Gravures de cristal théradriques* \\ Peut être validée À L'EXTÉRIEUR et À L'INTÉRIEUR de l'instance. Ne pas essayer de la terminer maintenant \\ [QC7028,1 Forces maléfiques retorses]
+[OC]Tuer tous les *Monsters* dans Maraudon. Les fouiller pour leurs *Gravures de cristal théradrique* \\ Peut être validée À L'EXTÉRIEUR et À L'INTÉRIEUR de l'instance. Ne pas essayer de la terminer maintenant \\ [QC7028,1 Forces maléfiques retorses]
 [OC][G 29.11,62.51 Desolace]Se rendre à Maraudon
-[A IT17758<1][OR][QC7067,1 -]Tuer *Le Prophète sans nom*. Le fouiller pour *Amulette des esprits* \\ Se valide À L'EXTÉRIEUR de l'instance. *Le Prophètes sans noms* patrouille peut-être \\ Récupérer [CI17757,1]
+[A IT17758<1][OR][QC7067,1 -]Tuer *Le Prophète sans nom*. Le fouiller pour *Amulette des esprits* \\ Se valide À L'EXTÉRIEUR de l'instance. *Le Prophètes sans nom* patrouille peut-être \\ Récupérer [CI17757,1]
 [A IT17758<1][OR][QC7067,1 -][G 29.43,56.92,20 Desolace]Utiliser *Amulette des esprits* sur *Esprit de Gelk* \\ Tuer *Gelk*. Le fouiller pour *Gemme du deuxième khan* \\ Se valide À L'EXTÉRIEUR de l'instance \\ Récupérer [CI17762,1][UI17757-]
 [A IT17758<1][OR][QC7067,1 -][G 29.66,60.48 Desolace]Utiliser *Amulette des esprits* sur *Esprit de Kolk* \\ Tuer *Kolk*. Le fouiller pour *Gemme du premier khan* \\ Se valide À L'EXTÉRIEUR de l'instance \\ Récupérer [CI17761,1][UI17757-]
 [G 31.9,63.74 Desolace]Parler à *Cavindra* \\ Accepter [QA7044 Légendes de Maraudon]
 [G 33.19,65.66 Desolace]Utiliser *Fiole céruléenne renforcée* dans le bassin orange \\ [QC7041,2 La corruption de Vylelangue][UI17693-]
 [A IT17758<1][OR][QC7067,1 -][G 34.84,60.14,60 Desolace]Utiliser *Amulette des esprits* sur *Esprit de Magra* \\ Tuer *Magra*. Le fouiller pour *Gemme du troisième khan* \\ Se valide À L'EXTÉRIEUR de l'instance \\ Récupérer [CI17763,1][UI17757-]
 [OC][G 35.96,64.44 Desolace]Entrer dans l'instance Maraudon par le côté orange
-[OC]Tuer tous les *Monster* dans Maraudon. Les fouiller pour leurs *Gravures de cristal théradriques* \\ [QC7028,1 Forces maléfiques retorses]
+[OC]Tuer tous les *Monster* dans Maraudon. Les fouiller pour leurs *Gravures de cristal théradrique* \\ [QC7028,1 Forces maléfiques retorses]
 [OC]En approchant de Veng, utiliser *Fiole céruléenne remplie* sur les fleurs de l'aile orange \\ Tuer les *Engeances de Noxxious* invoqués \\ [QC7041,1 La corruption de Vylelangue][UI17696-]
 [A IT17758<1][OR][QC7067,1 -]Utiliser *Amulette des esprits* sur *Esprit de Veng* \\ Tuer *Veng*. Le fouiller pour *Gemme du cinquième khan* \\ *Veng* patrouille À L'INTÉRIEUR de l'instance orange de Maraudon \\ Récupérer [CI17765,1][UI17757-]
 Utiliser *Fiole céruléenne remplie* sur les petites fleurs/plantes dans l'Orange \\ Tuer les *Engeances de Noxxious* invoqués \\ [QC7041,1 La corruption de Vylelangue][UI17696-]
@@ -56,7 +56,7 @@ Tuer *Noxcion*. Le fouiller pour *Bâtonnet de Celebras* \\ Tuer *Seigneur Vylel
 [OC]Parler à *Celebras le Racheté* \\ Rendre [QT7046 Le sceptre de Celebras]
 Tuer *Princesse Theradras* \\ [QC7065,1 Corruption de la terre et de la Graine]
 Parler à *Esprit de Zaetar* \\ Accepter [QA7066 Graine de vie]
-Tuer tous les *Monster* dans Maraudon. Les fouiller pour leurs *Gravures de cristal théradriques* \\ Peut être validée À L'EXTÉRIEUR et À L'INTÉRIEUR de l'instance \\ [QC7028,1 Forces maléfiques retorses]
+Tuer tous les *Monster* dans Maraudon. Les fouiller pour leurs *Gravures de cristal théradrique* \\ Peut être validée À L'EXTÉRIEUR et À L'INTÉRIEUR de l'instance \\ [QC7028,1 Forces maléfiques retorses]
 [A Softcore][OC]Mourir dans Maraudon et réapparaître en Désolace
 [A Softcore][OC][L 50.48,86.66 Desolace]Parler à *Paria centaure* \\ *Paria centaure* patrouille un peu dans le sud de la Désolace \\ Rendre [QT7067 Les instructions du paria]
 [A Softcore][OC][G 62.19,39.62 Desolace]Parler à *Saule* \\ Rendre [QT7028 Forces maléfiques retorses]

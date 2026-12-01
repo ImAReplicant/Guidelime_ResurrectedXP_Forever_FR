@@ -132,9 +132,9 @@ Guidelime.registerGuide([==[
 [A Softcore][G 47.6,62.3 Elwynn Forest]Parler à *Lee Brown* \\ Accepter [QA99143 Appâts de pacotille]
 [G 48.5,58.3,40 Elwynn Forest]Fouiller *Fishing Nets* dans l'eau pour *Poisson à moitié dévoré* \\ Ils sont difficiles à voir \\ [QC99127,1 Filet sans arêtes]
 [G 47.5,62.2 Elwynn Forest]Parler à *Jason Mathers* \\ Rendre [QT99127 Filet sans arêtes] \\ Accepter [QA99128 Menace visqueuse]
-[A Softcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs*. Les fouiller pour *Feuilles de varech cristallins* \\ Fouiller *Tas de camelote* au sol pour *Camelote rutilante*. Si vous ne pouvez pas les fouiller à cause de trop de *Murlocs*, passer cet objectif \\ [QC99128,2 Menace visqueuse] \\ [QC99128,1 Menace visqueuse] \\ [QC112,1 À la recherche du varech] \\ *Appâts de pacotille* (facultatif)
+[A Softcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs*. Les fouiller pour *Feuilles de varech cristallin* \\ Fouiller *Tas de camelote* au sol pour *Camelote rutilante*. Si vous ne pouvez pas les fouiller à cause de trop de *Murlocs*, passer cet objectif \\ [QC99128,2 Menace visqueuse] \\ [QC99128,1 Menace visqueuse] \\ [QC112,1 À la recherche du varech] \\ *Appâts de pacotille* (facultatif)
 [A Softcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs* ici. \\ [QC99128,2 Menace visqueuse] \\ [QC99128,1 Menace visqueuse]
-[A Hardcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs*. Les fouiller pour *Feuilles de varech cristallins* \\ [QC99128,2 Menace visqueuse] \\ [QC99128,1 Menace visqueuse] \\ [QC112,1 À la recherche du varech]
+[A Hardcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs*. Les fouiller pour *Feuilles de varech cristallin* \\ [QC99128,2 Menace visqueuse] \\ [QC99128,1 Menace visqueuse] \\ [QC112,1 À la recherche du varech]
 [A Hardcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs* ici. \\ [QC99128,2 Menace visqueuse] \\ [QC99128,1 Menace visqueuse]
 [A Softcore][G 50.83,65.45,50 Elwynn Forest]Fouiller *Tas de camelote* au sol pour *Camelote rutilante* \\ Si vous ne pouvez pas les fouiller à cause de trop de *Murlocs*, ignorer cette étape \\ [QC99143,1 Appâts de pacotille]
 [OC][L 47.6,62.3 Elwynn Forest]Parler à *Lee Brown* \\ Rendre [QT99143 Appâts de pacotille]

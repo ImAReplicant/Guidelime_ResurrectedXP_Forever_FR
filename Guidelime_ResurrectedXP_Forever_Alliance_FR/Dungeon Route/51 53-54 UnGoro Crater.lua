@@ -15,7 +15,7 @@ Guidelime.registerGuide([==[
 [G 43.53,8.44 Un'Goro Crater]Cliquer sur *Avis de recherche* \\ Accepter [QA4501 Attention aux pterreurdactyles]
 [G 43.61,8.5 Un'Goro Crater]Parler à *Spraggle Frock* \\ Accepter [QA4492 Perdu !]
 [G 44.23,11.58 Un'Goro Crater]Parler à *Shizzle* \\ Accepter [QA4503 La machine volante de Shizzle]
-[OC][L 45.5,24.5 Un'Goro Crater]Fouiller *Powers Crystals* au sol \\ Terminer ceci maintenant si ce n'est pas déjà fait. Ils sont dispersés au sol dans tout Un'Goro \\ Récupérer [CI11186,7] \\ Récupérer [CI11185,7] \\ Récupérer [CI11184,7] \\ Récupérer [CI11188,7] \\ (ignorer si vous avez déjà rendu Cristaux de puissance)
+[OC][L 45.5,24.5 Un'Goro Crater]Fouiller *Power Crystals* au sol \\ Terminer ceci maintenant si ce n'est pas déjà fait. Ils sont dispersés au sol dans tout Un'Goro \\ Récupérer [CI11186,7] \\ Récupérer [CI11185,7] \\ Récupérer [CI11184,7] \\ Récupérer [CI11188,7] \\ (ignorer si vous avez déjà rendu Cristaux de puissance)
 [A IT11186>6][G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ (uniquement si vous avez 7 cristaux de puissance verts : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance bleus : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance jaunes : sinon cocher l'étape)
 [O][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4285 Le Pylône nord] \\ Accepter [QA4287 Le Pylône est] \\ Accepter [QA4288 Le Pylône ouest]
 [OC]En allant au pylône de cristal nord, chasser *Dimeurtrodons* et *Jeunes dimeurtrodons*. Les fouiller pour leurs *Os de dinosaure* et *Écailles de diémétradon membraneuses* \\ [QC3882,1 Faites rouler les os] \\ [QC4503,1 La machine volante de Shizzle] \\ Tuer *Pterreurdactyles* et *Petits pterreurdactyles*. Les fouiller pour leurs *Écailles de ptérodactyle membraneuses* \\ [QC4503,2 La machine volante de Shizzle]
@@ -77,7 +77,7 @@ Guidelime.registerGuide([==[
 [A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits de Gadgetzan une fois à Tanaris[TAR6491-]
 [G 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Rendre [QT4496 Fiasco dans la jungle]
 [OC][G 52.3,28.92 Tanaris]Aller à l'endroit indiqué
-[OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Retirer les objets suivants de votre banque : \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Eau de puits de lune purifiée* \\ *Plumes de chouettard lunaires* (si vous les avez)[TAR7799-]
+[OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Retirer les objets suivants de votre banque : \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Eau de puits de lune purifiée* \\ *Plumes de chouettard lunaire* (si vous les avez)[TAR7799-]
 [A Warrior,Rogue]Retourner à l'auberge [H Ratchet] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Ratchet] \\ Acheter nourriture/eau si nécessaire
 [G 62.45,38.73 The Barrens]Parler à *Liv Rafistolier* \\ Rendre [QT4502 Activité volcanique]

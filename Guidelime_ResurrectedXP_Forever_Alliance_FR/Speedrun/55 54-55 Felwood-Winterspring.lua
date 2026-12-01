@@ -7,7 +7,7 @@ Guidelime.registerGuide([==[
 [G 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QT4441 Anciens corrompus]
 [G 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5159 L'eau purifiée retourne à Gangrebois] \\ Accepter [QA5165 En calmant les flammes de protection]
 [G 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Vous devrez peut-être attendre le roleplay \\ Accepter [QA4442 Purifié !] \\ Rendre [QA4442-][QT4442 Purifié !]
-[OC][G 54.14,86.83 Felwood][L 48.22,93.81 Felwood]Parler à *Arathandris Argeciel* \\ Pour le buff Fleur-de-chanson, rendre 6 *Fragments d'âme corrompues* contre 2 *Baumes végétals cénariens* ici avant de continuer vers le fort des Ombres \\ S'il vous en manque 6, les prendre sur les *Furbolgs* à l'ouest \\ Récupérer 6x *Fragment d'âme corrompue* \\ Accepter [QA5882 Du baume en chassant] \\ Rendre [QT5882 Du baume en chassant]
+[OC][G 54.14,86.83 Felwood][L 48.22,93.81 Felwood]Parler à *Arathandris Argeciel* \\ Pour le buff Fleur-de-chanson, rendre 6 *Fragments d'âme corrompues* contre 2 *Baumes végétaux cénariens* ici avant de continuer vers le fort des Ombres \\ S'il vous en manque 6, les prendre sur les *Furbolgs* à l'ouest \\ Récupérer 6x *Fragment d'âme corrompue* \\ Accepter [QA5882 Du baume en chassant] \\ Rendre [QT5882 Du baume en chassant]
 [A IT11516>1][OC][G 52.89,87.82,25 Felwood][G 45.94,85.22,25 Felwood][G 48.26,75.65,25 Felwood][G 40.14,56.52,25 Felwood][G 40.14,44.35,25 Felwood][G 50.58,13.92,25 Felwood][G 55.81,10.44,25 Felwood]Suivre les points de passage lime dans l'ordre
 [A IT11516>1][OC][G 63.34,22.61,25 Felwood]Suivre la dernière approche vers *Fleur-de-chant corrompue*, puis le chercher au point de passage suivant
 [A IT11516>1][OC][G 62.9,21.8,10 Felwood]Approcher *Fleur-de-chant corrompue*
@@ -47,7 +47,7 @@ Tuer *Winterfall Furbolgs*. Les fouiller pour *Flacon d'eau-de-feu vide* \\ Util
 [OC][G 65.28,7.51,20 Felwood]Passer par ce point de passage
 [OC][G 27.76,34.59 Winterspring]Retourner au Berceau-de-l'Hiver par le fort des Timbermaw
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT5085 Gelée mystère] \\ Accepter [QA5086 Horreurs toxiques]
-[G 60.6,33.7 Winterspring]Fouiller *Plumes de chouettard lunaires* au sol \\ [QC978,1 Les Indomptables lunaires]
+[G 60.6,33.7 Winterspring]Fouiller *Plumes de chouettard lunaire* au sol \\ [QC978,1 Les Indomptables lunaires]
 [A Hunter][A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits à Everlook[TAR6491-]
 [A Hunter][OC][G 62.33,36.61 Winterspring]Aller à l'endroit indiqué
 [A Hunter][OC][L 62.33,36.61 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers [F]Teldrassil[TAR11138-]

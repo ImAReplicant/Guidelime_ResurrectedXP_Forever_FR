@@ -28,7 +28,7 @@ PALIERS = (MANUEL, MACHINE, CORRECTION)
 # ordre des sources machine : la derniere fait foi. Le client voit le jeu, il bat Wowhead ; les
 # titres de quetes memorises par d'autres addons battent le dump du client. Pas de numero dans ces
 # noms : la priorite est ici, pas dans un tri alphabetique.
-MACHINE_ORDRE = ("wowhead.json", "client.json", "sv.json")
+MACHINE_ORDRE = ("wowhead.json", "wowhead-quetes.json", "client.json", "sv.json")
 EN = os.path.join(ROOT, "upstream", "Guidelime_ResurrectedXP_Forever_Alliance")
 SEP = "\\" * 2
 TAG = re.compile(r"\[([^\]]*)\]")
@@ -45,7 +45,15 @@ WAGO_ID = "mKOalZNx"
 FOOTER = re.compile(r'^\]==\], "([^"]*)"\)(\.title = "([^"]*)")?$')
 HEADER = "Guidelime.registerGuide([==["
 FR_STOP = {"de", "du", "des", "d'", "la", "le", "les", "l'", "en", "et", "à", "au", "aux", "the",
-           "santé", "état"}
+           "santé", "état", "par", "sur", "sans", "avec", "pour", "dans", "sous", "vers", "chez",
+           "contre", "près", "non", "ne", "pas", "plus", "moins", "très", "trop", "peu", "bien",
+           "mal"}
+# prepositions : ce qui suit ne s'accorde pas avec le nom qu'on met au pluriel
+FR_PREP = {"de", "du", "des", "d'", "en", "à", "au", "aux", "par", "sur", "sans", "avec", "pour",
+           "dans", "sous", "vers", "chez", "contre", "près"}
+# mots en -al qui font leur pluriel en -s, pas en -aux
+FR_AL = {"bal", "carnaval", "festival", "récital", "recital", "régal", "regal", "chacal",
+         "naval", "bancal", "fatal", "final", "glacial", "natal", "tonal", "vocal"}
 RANK = re.compile(r"^(.*) \(Rank (\d+)\)$")
 ABANDON = re.compile(r"^Abandon (.+)$")
 GROUPS = {
@@ -232,11 +240,12 @@ def meme_nom(a, b):
 def pluralize_fr(name):
     out = []
     prev = None
+    gele = False  # apres une preposition, le complement ne s'accorde plus : « Os blanchi par le soleil »
     for w in name.split(" "):
         low = w.lower()
         if low in ("œil", "oeil", "œils", "oeils"):
             out.append("Yeux" if w[:1].isupper() else "yeux")
-        elif low in FR_STOP or "'" in w or "\u2019" in w \
+        elif gele or low in FR_STOP or "'" in w or "\u2019" in w \
                 or (prev is not None and prev.lower() in ("de", "du", "des", "d'", "en")) \
                 or low.endswith(("s", "x")):
             out.append(w)
@@ -245,8 +254,13 @@ def pluralize_fr(name):
             out.append(head + ("-" if head.lower().endswith(("s", "x")) else "s-") + rest)
         elif low.endswith(("eau", "au")):
             out.append(w + "x")
+        elif low.endswith("al") and low not in FR_AL:
+            # « Cristal » -> « Cristaux », sauf les mots en -al qui prennent un -s
+            out.append(w[:-2] + "aux")
         else:
             out.append(w + "s")
+        if low in FR_PREP:
+            gele = True
         prev = w
     return " ".join(out)
 
@@ -557,7 +571,12 @@ def strip_wow_codes(text):
 def selftest_heuristiques():
     """Pluriels, possessifs et comparaison des noms anglais."""
     t = Translator()
-    assert pluralize_fr("Peau de vieux kodo") == "Peaux de vieux kodos"
+    assert pluralize_fr("Peau de vieux kodo") == "Peaux de vieux kodo"
+    # le complement apres une preposition ne s'accorde pas, et « -al » fait « -aux »
+    assert pluralize_fr("Os blanchi par le soleil") == "Os blanchis par le soleil"
+    assert pluralize_fr("Cristal de gelée gangrenée") == "Cristaux de gelée gangrenée"
+    assert pluralize_fr("Artéfact non étudié") == "Artéfacts non étudiés"
+    assert pluralize_fr("Bal de la fête") == "Bals de la fête"
     assert pluralize_fr("Bottes") == "Bottes"
     # pluriel irregulier, apostrophe typographique, complement apres « en »
     assert pluralize_fr("Œil de Murloc d\u2019eau de mer") == "Yeux de Murloc d\u2019eau de mer"
@@ -840,6 +859,8 @@ def main():
                        ("noms", "Noms restes en anglais"), ("quetes", "Titres de quetes restes en anglais"),
                        ("details", "Descriptions de guides restees en anglais")):
         items = sorted(t.missing[key].items(), key=lambda kv: (-kv[1], kv[0]))
+        if not items:
+            continue  # section vide : rien a lire, et trois titres « (0) » d'affilee ne disent rien
         rep.append("## %s (%d)" % (label, len(items)))
         rep.append("")
         for k, v in items:

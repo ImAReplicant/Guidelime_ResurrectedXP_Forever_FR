@@ -92,7 +92,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 11,58.6 Wetlands]Parler à *Edwina Monzor* \\ [V]Racheter *Flèches rasoir* si nécessaire[TAR1462-]
 [G 8.36,58.53 Wetlands]Parler à *Karl Boran* \\ Rendre [QT286 Rapporter la statuette] \\ Accepter [QA98189 Rapporter la statuette]
 [O][L 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Rendre [QT471 Les devoirs de l'apprenti] \\ Accepter [QA98072 Crocos des cieux]
-[A IT3348>5][OC][G 8.51,55.7 Wetlands]Apporter les six *Peaux de crocilisque géants* à *James Halloran* au port de Menethil.
+[A IT3348>5][OC][G 8.51,55.7 Wetlands]Apporter les six *Peaux de crocilisque géant* à *James Halloran* au port de Menethil.
 [OC][G 10.28,56.33,20 Wetlands]Passer par ce point de passage
 [OC][G 9.74,57.87,15 Wetlands]Monter à l'étage du donjon de Menethil
 [G 9.86,57.49 Wetlands]Parler à *Capitaine Rudepoing* \\ Rendre [QT464 Bannières de guerre] \\ Rendre [QT98221 Tiré des cendres] \\ Rendre [QT98189 Rapporter la statuette] \\ Accepter [QA465 La manœuvre de Nek'rosh]

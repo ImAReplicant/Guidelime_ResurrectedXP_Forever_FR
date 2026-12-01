@@ -96,8 +96,8 @@ Guidelime.registerGuide([==[
 [O][L 37.98,79.9 Duskwood][L 36.81,83.78 Duskwood]Tuer *Zzarc' Vul*. Le fouiller pour son *Monocle d'ogre* \\ *Zzarc' Vul* a 2 points d'apparition dans la grotte \\ [QC181,1 Les yeux dans les étoiles]
 [OC][L 33.63,72.35 Duskwood]Tuer *Guerriers Brisepoings* et *Sous-chef Brisepoings* \\ [QC96138,1 Arc de Merrick] \\ [QC96138,2 Arc de Merrick]
 [OC][L 31.6,59.4 Duskwood][L 34.4,54.6 Duskwood][L 28.6,49.4 Duskwood][L 32.8,35.2 Duskwood][L 23.6,36.6 Duskwood]Tuer *Jeunes veuves noires* et *Solitaires putrides*. Les fouiller pour leur *Venin d'araignée* \\ [QC101,2 Le Totem d'affliction]
-[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][QC79362,1 Bouclier de Grant] \\ Tuer *Démons squelettes* et *Squelettes infernals*. Les fouiller pour *Masse de Grant*
-[G 21.21,47.07 Duskwood]Tuer *Démons squelettes* et *Squelettes infernals*. Les fouiller pour leurs *Doigts de squelette* \\ [QC101,3 Le Totem d'affliction]
+[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][QC79362,1 Bouclier de Grant] \\ Tuer *Démons squelettes* et *Squelettes infernaux*. Les fouiller pour *Masse de Grant*
+[G 21.21,47.07 Duskwood]Tuer *Démons squelettes* et *Squelettes infernaux*. Les fouiller pour leurs *Doigts de squelette* \\ [QC101,3 Le Totem d'affliction]
 [G 23.6,36.6 Duskwood]Tuer *Jeunes veuves noires* et *Solitaires putrides*. Terminer de les fouiller pour leur *Venin d'araignée* \\ [QC101,2 Le Totem d'affliction]
 [G 28.11,31.47 Duskwood]Parler à *Abercrombie* \\ Rendre [QT134 Les ogres voleurs] \\ Accepter [QA160 Une lettre pour le Maire]
 [G 17.72,29.07 Duskwood]Cliquer sur *Un tombeau dégradé par les intempéries* \\ Accepter [QA225 La tombe effritée]

@@ -13,20 +13,20 @@ Guidelime.registerGuide([==[
 [G 53.03,33.94 Badlands]Cliquer sur *Carte chiffonnée* au sol \\ Accepter [QA720 Un signe d'espoir]
 [G 53.42,43.39 Badlands]Parler à *Prospecteur Ryedol* \\ Rendre [QT720 Un signe d'espoir] \\ Accepter [QA721 Un signe d'espoir]
 [G 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Accepter [QA709 La solution à la malédiction]
-[OC][G 4,80.6 Badlands][G 15.4,88.6 Badlands][G 11,88 Badlands][G 44.7,12.09 Badlands]Farmer *Ogres* et *Elémentaires de roche supérieurs* en cherchant un groupe pour Uldaman
+[OC][G 4,80.6 Badlands][G 15.4,88.6 Badlands][G 11,88 Badlands][G 44.7,12.09 Badlands]Farmer *Ogres* et *Elémentaires de roche supérieur* en cherchant un groupe pour Uldaman
 [OC][G 43.85,12.23 Badlands]Se rendre à Uldaman
-[OC]Fouiller *Urnes en pierre gravées* au sol \\ Ne peut être validée qu'À L'EXTÉRIEUR d'Uldaman \\ [QC704,1 Le destin d'Agmond] \\ Fouiller *Champignons magentas* au sol \\ Peut être validée À L'INTÉRIEUR et À L'EXTÉRIEUR d'Uldaman \\ [QC17,1 Rechercher les composants à Uldaman]
+[OC]Fouiller *Urnes en pierre gravée* au sol \\ Ne peut être validée qu'À L'EXTÉRIEUR d'Uldaman \\ [QC704,1 Le destin d'Agmond] \\ Fouiller *Champignons magentas* au sol \\ Peut être validée À L'INTÉRIEUR et À L'EXTÉRIEUR d'Uldaman \\ [QC17,1 Rechercher les composants à Uldaman]
 [G 37.9,10.6 Badlands]Parler à *Martèlorteil Grez* \\ Rendre [QT721 Un signe d'espoir] \\ Accepter [QA722 L'amulette des secrets]
-[OC]Fouiller *Urnes en pierre gravées* au sol \\ Ne peut être validée qu'À L'EXTÉRIEUR d'Uldaman \\ [QC704,1 Le destin d'Agmond] \\ Fouiller *Champignons magentas* au sol \\ Peut être validée À L'INTÉRIEUR et À L'EXTÉRIEUR d'Uldaman \\ [QC17,1 Rechercher les composants à Uldaman]
+[OC]Fouiller *Urnes en pierre gravée* au sol \\ Ne peut être validée qu'À L'EXTÉRIEUR d'Uldaman \\ [QC704,1 Le destin d'Agmond] \\ Fouiller *Champignons magentas* au sol \\ Peut être validée À L'INTÉRIEUR et À L'EXTÉRIEUR d'Uldaman \\ [QC17,1 Rechercher les composants à Uldaman]
 [G 38.61,18.32 Badlands]Tuer *Magregan Fondombre*. Le fouiller pour *Amulette de Martèlorteil* \\ Se valide À L'EXTÉRIEUR d'Uldaman \\ [QC722,1 L'amulette des secrets]
-[OC]Fouiller *Urnes en pierre gravées* au sol \\ Ne peut être validée qu'À L'EXTÉRIEUR d'Uldaman \\ [QC704,1 Le destin d'Agmond] \\ Fouiller *Champignons magentas* au sol \\ Peut être validée À L'INTÉRIEUR et À L'EXTÉRIEUR d'Uldaman \\ [QC17,1 Rechercher les composants à Uldaman]
+[OC]Fouiller *Urnes en pierre gravée* au sol \\ Ne peut être validée qu'À L'EXTÉRIEUR d'Uldaman \\ [QC704,1 Le destin d'Agmond] \\ Fouiller *Champignons magentas* au sol \\ Peut être validée À L'INTÉRIEUR et À L'EXTÉRIEUR d'Uldaman \\ [QC17,1 Rechercher les composants à Uldaman]
 [G 39.32,18.82 Badlands]Ouvrir *Coffre ancien*. Le fouiller pour *Tablette de Ryun'eh* \\ Se valide À L'EXTÉRIEUR d'Uldaman \\ [QC709,1 La solution à la malédiction]
-[OC]Fouiller *Urnes en pierre gravées* au sol \\ Ne peut être validée qu'À L'EXTÉRIEUR d'Uldaman \\ [QC704,1 Le destin d'Agmond] \\ Fouiller *Champignons magentas* au sol \\ Peut être validée À L'INTÉRIEUR et À L'EXTÉRIEUR d'Uldaman \\ [QC17,1 Rechercher les composants à Uldaman]
+[OC]Fouiller *Urnes en pierre gravée* au sol \\ Ne peut être validée qu'À L'EXTÉRIEUR d'Uldaman \\ [QC704,1 Le destin d'Agmond] \\ Fouiller *Champignons magentas* au sol \\ Peut être validée À L'INTÉRIEUR et À L'EXTÉRIEUR d'Uldaman \\ [QC17,1 Rechercher les composants à Uldaman]
 [G 35.55,23.51 Badlands]Fouiller *Trésor de Krom Rudebras* au sol \\ Se valide À L'EXTÉRIEUR d'Uldaman \\ [QC1360,1 Des Trésors à recouvrer]
-[OC]Fouiller *Urnes en pierre gravées* au sol \\ Ne peut être validée qu'À L'EXTÉRIEUR d'Uldaman \\ [QC704,1 Le destin d'Agmond] \\ Fouiller *Champignons magentas* au sol \\ Peut être validée À L'INTÉRIEUR et À L'EXTÉRIEUR d'Uldaman \\ [QC17,1 Rechercher les composants à Uldaman]
+[OC]Fouiller *Urnes en pierre gravée* au sol \\ Ne peut être validée qu'À L'EXTÉRIEUR d'Uldaman \\ [QC704,1 Le destin d'Agmond] \\ Fouiller *Champignons magentas* au sol \\ Peut être validée À L'INTÉRIEUR et À L'EXTÉRIEUR d'Uldaman \\ [QC17,1 Rechercher les composants à Uldaman]
 [G 37.9,10.6 Badlands]Parler à *Martèlorteil Grez* \\ Rendre [QT722 L'amulette des secrets] \\ Accepter [QA723 Espérance en la foi]
 [OC]Fouiller *Champignons magentas* au sol \\ Peut être validée À L'INTÉRIEUR et À L'EXTÉRIEUR d'Uldaman \\ [QC17,1 Rechercher les composants à Uldaman]
-[G 35.22,12.65,55 Badlands]Fouiller *Urnes en pierre gravées* au sol \\ Ne peut être validée qu'À L'EXTÉRIEUR d'Uldaman \\ [QC704,1 Le destin d'Agmond]
+[G 35.22,12.65,55 Badlands]Fouiller *Urnes en pierre gravée* au sol \\ Ne peut être validée qu'À L'EXTÉRIEUR d'Uldaman \\ [QC704,1 Le destin d'Agmond]
 [OC][G 35.22,10.26 Badlands]Entrer dans l'instance Uldaman
 [OC]Fouiller *Champignons magentas* au sol \\ [QC17,1 Rechercher les composants à Uldaman]
 Parler à *Baelog* \\ Rendre [QT2398 Les nains perdus] \\ Accepter [QA2240 La Chambre secrète]

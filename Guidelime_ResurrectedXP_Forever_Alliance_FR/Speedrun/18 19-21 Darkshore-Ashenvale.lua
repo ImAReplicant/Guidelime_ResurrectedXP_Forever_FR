@@ -26,7 +26,7 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quêt
 [G 27.26,35.58 Ashenvale]Parler à *Liladris Ondelune* \\ Rendre [QT5321 Le dormeur s'est éveillé]
 [G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT967 La Tour d'Althalaxx] \\ Accepter [QA970 La Tour d'Althalaxx]
 [OC][L 26.43,38.59 Ashenvale]Parler à *Orendil Largefeuille* \\ Accepter [QA1010 Les Cheveux de Bathran] \\ (à partir du niveau 20)
-[G 31.25,30.7 Ashenvale]Tuer *Sectateurs de la Rives noires*, *Adeptes de la Rives noires*, *Massacreurs de la Rives noires* et *Excavateurs de la Rives noires*. Les fouiller pour *Gemme d'âme luminescente* \\ Être patient, cet objet a un faible taux de chute \\ [QC970,1 La Tour d'Althalaxx]
+[G 31.25,30.7 Ashenvale]Tuer *Sectateurs de la Rive noire*, *Adeptes de la Rive noire*, *Massacreurs de la Rive noire* et *Excavateurs de la Rive noire*. Les fouiller pour *Gemme d'âme luminescente* \\ Être patient, cet objet a un faible taux de chute \\ [QC970,1 La Tour d'Althalaxx]
 [OC][L 31.89,22.53 Ashenvale]Ouvrir *Bottes de plantes* au sol. Les fouiller pour *Cheveus de Bathran* \\ Ils ressemblent à de petits sacs bruns. Ils sont difficiles à voir \\ [QC1010,1 Les Cheveux de Bathran]
 [G 31.25,30.7 Ashenvale][XP20-1650 Continuer à tuer les monstres de la Côte sombre jusqu'à avoir assez d'expérience pour le niveau 20]
 [G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT970 La Tour d'Althalaxx]
