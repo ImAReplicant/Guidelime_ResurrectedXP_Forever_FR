@@ -4,8 +4,8 @@ Addon séparé : `Guidelime_ResurrectedXP_Forever_Alliance_FR/`. Les guides angl
 `upstream/Guidelime_ResurrectedXP_Forever_Alliance/`) servent d'entrée de build et ne sont pas distribués
 ici ; les deux addons peuvent être installés en même temps (groupes de guides distincts, suffixés « FR »).
 
-**Périmètre traduit : `Speedrun/` (60 guides), `Dungeon Route/` (57) et `Riverglades/` (4), soit 121 guides.
-`Dungeon Quests/` (24) et `Mage AoE/` (20) ne sont pas traduits** — ils restent disponibles en anglais
+**Périmètre traduit : `Speedrun/` (61 guides), `Dungeon Route/` (58) et `Riverglades/` (4), soit 123 guides.
+`Dungeon Quests/` (26) et `Mage AoE/` (20) ne sont pas traduits** — ils restent disponibles en anglais
 dans l'addon d'origine. Pour les ajouter : ajouter les deux dossiers à `DIRS` dans `tools/addon.py` (seul
 endroit à éditer : build, extraction, dump et validation le lisent là), relancer la chaîne, puis traduire les
 nouvelles chaînes listées dans `RAPPORT-traduction.md`.
@@ -38,11 +38,12 @@ le tableau ci-dessous indique seulement la source de chaque type de texte.
 | Noms de PNJ / objets / objets interactifs | bases frFR de Guidelime + résolution par identifiant + Wowhead Forever + dump client + glossaire |
 | Titres de guides, détails de guides | glossaire manuel — 100 % |
 
-Ce qui reste en anglais est volontaire : ce sont les noms propres absents des bases frFR de Guidelime —
-contenu ajouté par WoW Forever (que le client français affiche aussi en anglais) **et** quelques PNJ/objets
-classiques que ces bases ne couvrent pas (ex. `Stitches`, « Balafreux » en français). Un nom traduit à la
-main dans `glossaire/trad/correction/noms-verifies.json` est prioritaire. La liste exacte est dans
-`RAPPORT-traduction.md`.
+Tous les textes des guides sont en français : instructions, titres de quêtes, noms de PNJ et d'objets.
+Là où le client français n'a **pas** de nom français — une partie du contenu ajouté par WoW Forever —, le
+guide affiche la chaîne du client, exactement telle qu'elle apparaît en jeu (`Power Crystals`,
+`Skullsplitter`). Les noms viennent des bases frFR de Guidelime, de Wowhead Forever, du dump client et du
+glossaire manuel (`glossaire/trad/manuel/noms-*.json`, chaque entrée justifiée dans
+`glossaire/PREUVES-noms.md`). `RAPPORT-traduction.md` publie le compte exact des restes.
 
 **Ne sont jamais modifiés** : les codes de balises, les identifiants de quêtes/objectifs, les coordonnées,
 les noms de zones dans `[G …]`/`[L …]` (comparés par Guidelime à sa table de noms anglais), les classes/races
@@ -213,13 +214,13 @@ contrôlé : un impératif y passe inaperçu, à corriger à la lecture.
 
 ## Limites connues
 
-- **Toutes les instructions** (texte hors balises, y compris les textes `[XP …]` et `[D …]`) sont traduites.
-  Ce qui reste en anglais, ce sont uniquement des **noms propres** : PNJ, objets et quêtes absents des bases
-  frFR de Guidelime — contenu ajouté par WoW Forever (que le client français affiche aussi en anglais) et
-  quelques entrées classiques que ces bases ne couvrent pas (ex. `Stitches` = « Balafreux »). Dans ce second
-  cas, le joueur voit un nom français en jeu et un nom anglais dans le guide.
-- Les noms propres ne sont pas traduits « à la main » : ils viennent des bases frFR de Guidelime.
-  Pour en corriger un, ajouter une entrée dans `noms` du glossaire.
+- **Toutes les instructions** (texte hors balises, y compris les textes `[XP …]` et `[D …]`) et **tous
+  les noms** (PNJ, objets, quêtes) sont traduits : le rapport ne compte plus aucun reste.
+  Là où le client français n'a pas de nom français pour du contenu Forever, le guide affiche la chaîne
+  du client (`Power Crystals`, `Skullsplitter`), telle que le joueur la voit en jeu.
+- Les noms viennent des bases frFR de Guidelime, de Wowhead Forever, du dump client et du glossaire
+  manuel. Pour en corriger un, ajouter une entrée dans `noms` (palier `manuel/` pour une proposition,
+  `correction/` pour une correction assumée) et la justifier dans `PREUVES-noms.md`.
 - Les **noms de lieux dans les balises** `[S …]` (pierre de foyer) et `[H …]` (auberge) restent en anglais :
   Guidelime les affiche tels quels, ils ne sont pas utilisés comme clé de recherche. `[F …]`/`[P …]` en
   revanche **ne doivent pas** être traduits : Guidelime s'en sert pour retrouver le maître de vol

@@ -7,17 +7,30 @@ où la version amont est celle de l'addon anglais (`## Version` de son `.toc`).
 La section d'une version est lue par les joueurs : les détails d'outillage (`glossaire/`, `tools/`, `CI`,
 `RAPPORT-`) vont dans le corps du commit, pas ici.
 
+## [1.9.3-fr.2] — 2026-12-02
+
+Cette version termine la traduction : **plus aucun texte anglais** dans les guides.
+
+### Traduit
+- Les 414 instructions restées en anglais à la montée en 1.9.3 : consignes, conditions (« ignorer
+  si… »), rappels de trajet.
+- Les 400 noms propres encore en anglais, alignés sur le client français : sorts (« Renvoi de sort »,
+  « Éclair de feu »), PNJ (« Benny Blaanco », « Daewyn Lame-chantante »), lieux (« Halte de
+  Talrendis », « Auberge de la Fortebière »), factions (« Furbolgs Noirbois », « Satyres Fielfurie »,
+  « Orcs Gueules-de-Dragon »).
+- Les 130 titres de quêtes des nouveaux donjons.
+
+### Corrigé
+- Deux sorts étaient confondus : *Firebolt* (« Éclair de feu ») et *Fire Blast* (« Trait de feu »).
+- Les pluriels respectent l'accord : « Sangliers des rochers balafrés », « Golems de guerre lourds »,
+  « Os blanchis par le soleil ».
+- Les consignes disent « utiliser X sur Y » et non plus « à Y ».
+- Deux fautes de l'addon anglais sont corrigées : « Benny Blanco » → *Benny Blaanco*,
+  « Dawwyn Songblade » → *Daewyn Lame-chantante*.
+
 ## [1.9.3-fr.1] — 2026-11-30
 
 Guides anglais mis à jour ; traduction française régénérée sur cette version.
-
-### Traduit
-- Toutes les instructions des guides sont désormais en français : plus aucune consigne laissée en
-  anglais (414 clauses à la montée en 1.9.3).
-- Les titres de quêtes sont entièrement traduits, y compris ceux des nouveaux donjons de la 1.9.3.
-- Les noms propres suivent le client français : sorts, PNJ et objets des nouvelles zones, factions
-  comprises (« Furbolgs Noirbois », « Satyres Fielfurie », « Orcs Gueules-de-Dragon »). Il reste
-  moins de 0,5 % de noms affichés en anglais, faute d'équivalent dans le client.
 
 ## [1.8.0-fr.7] — 2026-11-28
 
