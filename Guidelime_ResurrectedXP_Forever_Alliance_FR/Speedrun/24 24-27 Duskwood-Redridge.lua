@@ -169,7 +169,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 68.91,79,60 Redridge Mountains]Fouiller *Sacs de grain* et *Cuissots de viande* au sol pour *Fournitures volées* \\ Fouiller *Râteliers d'armes* et *Armes volées* au sol \\ [QC98387,1 Barricade rochenoire] \\ [QC98387,2 Barricade rochenoire]
 [A Hunter][O][G 75.08,37.05 Redridge Mountains]Tuer *Lieutenant Tripecroc*. Le fouiller pour sa *Patte* \\ *Lieutenant Tripecroc* engage le combat avec 2 *Gnolls* supplémentaires \\ [QC180,1 ON RECHERCHE : lieutenant Fangore]
 [A Hunter][OC][L 75.83,63.21 Redridge Mountains]Tuer *Maîtres des flots murloc* et *Asticots*. Les fouiller pour leurs *Ailerons* \\ Récupérer [CI1468,8] \\ (si vous avez pris Les braconniers murlocs)
-[A Hunter][G 72.43,36.31 Redridge Mountains]Tuer *Shadowhides*. Les fouiller pour leurs *Pendentifs* \\ [QC91,1 La loi de Solomon]
+[A Hunter][G 72.43,36.31 Redridge Mountains]Tuer *Sombrepoils*. Les fouiller pour leurs *Pendentifs* \\ [QC91,1 La loi de Solomon]
 [A Hunter][G 75.08,37.05 Redridge Mountains]Tuer *Lieutenant Tripecroc*. Le fouiller pour sa *Patte* \\ *Lieutenant Tripecroc* engage le combat avec 2 *Gnolls* supplémentaires \\ [QC180,1 ON RECHERCHE : lieutenant Fangore]
 [A Hunter][OC]Le détour du camp de Render est facultatif. Amener un autre joueur pour *La prime rochenoire* et l'escorte *Keeshan*, sauf si vous êtes sûr de pouvoir les faire en solo. Cocher les objectifs que vous laissez inachevés.
 [A Hunter][OC][L 28.76,7.21 Redridge Mountains]Se rendre au camp de Render, au nord des Carmines
@@ -294,7 +294,7 @@ Guidelime.registerGuide([==[
 [A Priest,Warlock][O][G 75.08,37.05 Redridge Mountains]Tuer *Lieutenant Tripecroc*. Le fouiller pour sa *Patte* \\ *Lieutenant Tripecroc* engage le combat avec 2 *Gnolls* supplémentaires \\ *Lieutenant Tripecroc* est immunisé aux dégâts d'Ombre. S'assurer d'avoir des membres de groupe qui peuvent aider, sinon vous pouvez ignorer cette étape \\ [QC180,1 ON RECHERCHE : lieutenant Fangore]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 79.41,46.8 Redridge Mountains]Cliquer sur *Statue du vieux lion* \\ Rendre [QT94 L'œil attentif] \\ (uniquement si vous êtes aux Carmines)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 79.41,46.8 Redridge Mountains]Cliquer sur *Statue du vieux lion* \\ Accepter [QA248 En regardant plus loin] \\ (quête de groupe : facultative, à ignorer en solo)
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 72.43,36.31 Redridge Mountains]Tuer *Shadowhides*. Les fouiller pour leurs *Pendentifs* \\ [QC91,1 La loi de Solomon]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 72.43,36.31 Redridge Mountains]Tuer *Sombrepoils*. Les fouiller pour leurs *Pendentifs* \\ [QC91,1 La loi de Solomon]
 [A Warrior,Paladin,Rogue,Shaman,Mage,Druid][G 75.08,37.05 Redridge Mountains]Tuer *Lieutenant Tripecroc*. Le fouiller pour sa *Patte* \\ *Lieutenant Tripecroc* engage le combat avec 2 *Gnolls* supplémentaires \\ [QC180,1 ON RECHERCHE : lieutenant Fangore]
 [A Priest,Warlock][G 75.08,37.05 Redridge Mountains]Tuer *Lieutenant Tripecroc*. Le fouiller pour sa *Patte* \\ *Lieutenant Tripecroc* engage le combat avec 2 *Gnolls* supplémentaires \\ *Lieutenant Tripecroc* est immunisé aux dégâts d'Ombre. S'assurer d'avoir des membres de groupe qui peuvent aider, sinon vous pouvez ignorer cette étape \\ [QC180,1 ON RECHERCHE : lieutenant Fangore]
 [A Shaman][G 66.33,62.85 Redridge Mountains]Utiliser *Outre rouge encore vide* aux chutes de Stonewatch \\ [QC94499,1 L'appel de l'eau][UI265747-]

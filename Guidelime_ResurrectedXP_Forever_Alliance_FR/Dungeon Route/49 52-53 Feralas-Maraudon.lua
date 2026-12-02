@@ -48,10 +48,10 @@ Guidelime.registerGuide([==[
 Utiliser *Fiole céruléenne remplie* sur les petites fleurs/plantes dans l'Orange \\ Tuer les *Engeances de Noxxious* invoqués \\ [QC7041,1 La corruption de Vylelangue][UI17696-]
 Tuer *Noxcion*. Le fouiller pour *Bâtonnet de Celebras* \\ Tuer *Seigneur Vylelangue*. Le fouiller pour *Diamant de Celebras* \\ *Noxcion* est dans la section orange et *Seigneur Vylelangue* dans la violette \\ [QC7044,2 Légendes de Maraudon] \\ [QC7044,1 Légendes de Maraudon]
 [A IT17758<1][OR][QC7067,1 -]Utiliser *Amulette des esprits* sur *Esprit de Maraudos* \\ Tuer *Maraudos*. Le fouiller pour *Gemme du quatrième khan* \\ *Maraudos* patrouille À L'INTÉRIEUR de l'instance violette de Maraudon \\ Récupérer [CI17764,1][UI17757-]
-[A IT17761]Canaliser n'importe lequel des *Gems of the Khans* pour créer *Amulette d'union* \\ [QC7067,1 Les instructions du paria] \\ (uniquement si vous avez les cinq gemmes des khans : sinon cocher l'étape)[UI17761-][UI17762-][UI17763-][UI17764-][UI17765-]
+[A IT17761]Canaliser n'importe lequel des *Gemmes des khans* pour créer *Amulette d'union* \\ [QC7067,1 Les instructions du paria] \\ (uniquement si vous avez les cinq gemmes des khans : sinon cocher l'étape)[UI17761-][UI17762-][UI17763-][UI17764-][UI17765-]
 [OC]Tuer *Celebras le Maudit* puis parler à *Celebras le Racheté* \\ Rendre [QT7044 Légendes de Maraudon]
 [OC]Parler à *Celebras le Racheté* \\ Accepter [QA7046 Le sceptre de Celebras]
-[OC]Cliquer sur *Incantation of Celebras* au sol
+[OC]Cliquer sur *Incantation de Celebras* au sol
 [OC]Attendre la fin du roleplay \\ [QC7046,1 Le sceptre de Celebras]
 [OC]Parler à *Celebras le Racheté* \\ Rendre [QT7046 Le sceptre de Celebras]
 Tuer *Princesse Theradras* \\ [QC7065,1 Corruption de la terre et de la Graine]

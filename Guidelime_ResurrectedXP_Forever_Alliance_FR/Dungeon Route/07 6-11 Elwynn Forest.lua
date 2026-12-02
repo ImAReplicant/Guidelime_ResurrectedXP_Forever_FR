@@ -130,7 +130,7 @@ Guidelime.registerGuide([==[
 [A Priest,Shaman,Mage,Warlock,Druid][OC][L 43.77,65.8 Elwynn Forest]Parler à *Aubergiste Farley* \\ Acheter jusqu'à 20 *Lait glacé* chez lui si vous en avez les moyens[TAR295-] Cocher cette étape une fois terminé.
 [G 47.5,62.2 Elwynn Forest]Parler à *Jason Mathers* \\ Accepter [QA99127 Filet sans arêtes]
 [A Softcore][G 47.6,62.3 Elwynn Forest]Parler à *Lee Brown* \\ Accepter [QA99143 Appâts de pacotille]
-[G 48.5,58.3,40 Elwynn Forest]Fouiller *Fishing Nets* dans l'eau pour *Poisson à moitié dévoré* \\ Ils sont difficiles à voir \\ [QC99127,1 Filet sans arêtes]
+[G 48.5,58.3,40 Elwynn Forest]Fouiller *Filets de pêche* dans l'eau pour *Poisson à moitié dévoré* \\ Ils sont difficiles à voir \\ [QC99127,1 Filet sans arêtes]
 [G 47.5,62.2 Elwynn Forest]Parler à *Jason Mathers* \\ Rendre [QT99127 Filet sans arêtes] \\ Accepter [QA99128 Menace visqueuse]
 [A Softcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs*. Les fouiller pour *Feuilles de varech cristallin* \\ Fouiller *Tas de camelote* au sol pour *Camelote rutilante*. Si vous ne pouvez pas les fouiller à cause de trop de *Murlocs*, passer cet objectif \\ [QC99128,2 Menace visqueuse] \\ [QC99128,1 Menace visqueuse] \\ [QC112,1 À la recherche du varech] \\ *Appâts de pacotille* (facultatif)
 [A Softcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs* ici. \\ [QC99128,2 Menace visqueuse] \\ [QC99128,1 Menace visqueuse]
@@ -333,7 +333,7 @@ Guidelime.registerGuide([==[
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1689 Le lien]
 [A Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ N'apprendre que *Double maniement* et *Sprint* \\ [T]Apprendre *Double maniement* \\ Apprendre *Sprint*[TAR918-]
 [A Rogue][A IT2494][OC]Équiper *Stylet* en main gauche \\ (si c'est une amélioration)[UI2494-]
-[A Rogue][OC]Pas d'inquiétude si vous n'êtes pas *Dual Wielding* maintenant, vous achèterez une arme plus tard si nécessaire
+[A Rogue][OC]Pas d'inquiétude si vous n'êtes pas *Double maniement* maintenant, vous achèterez une arme plus tard si nécessaire
 [A Human,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 77.17,60.99 Stormwind City]Parler à *Osric Strang* \\ Rendre [QT6281 Continuer vers Hurlevent] \\ Accepter [QA6261 Dungar Longdrink]
 [A Human,Hunter][G 77.17,60.99 Stormwind City]Parler à *Osric Strang* \\ Rendre [QT6281 Continuer vers Hurlevent]
 [A Warrior][G 77.13,53.25 Stormwind City]Parler à *Harry Burlguard* \\ Rendre [QT1638 L'entraînement du guerrier] \\ Accepter [QA1639 Bartleby le poivrot]

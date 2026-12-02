@@ -71,7 +71,7 @@ Guidelime.registerGuide([==[
 [G 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5155 Les forces de Jaedenar] \\ Accepter [QA5157 Recueillir de l'eau souillée]
 [G 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QT4421 La corruption des Jadefeu] \\ Accepter [QA4906 Plus de corruption]
 [G 35.17,59.78 Felwood]Utiliser *Gourde vide* au puits de lune au centre de Jaedenar \\ [QC5157,1 Recueillir de l'eau souillée][UI12922-]
-[G 42.08,47.29 Felwood]Cliquer sur *Statue of Malorn* dans le bassin \\ Accepter [QA86611 Le colifichet du seigneur cerf]
+[G 42.08,47.29 Felwood]Cliquer sur *Statue de Malorn* dans le bassin \\ Accepter [QA86611 Le colifichet du seigneur cerf]
 [G 41.54,43.01,50 Felwood][G 41.1,41.06 Felwood]Tuer *Bêtes d'entropie* et *Horreurs d'entropie* \\ [QC5156,1 Enquête sur la corruption] \\ [QC5156,2 Enquête sur la corruption] \\ [QC5156,3 Enquête sur la corruption]
 [G 38.98,22.31 Felwood]Tuer *Xavaric*. Le fouiller pour *Flûte de Xavaric* \\ Utiliser *Flûte de Xavaric* pour lancer la quête \\ [QC4906,4 Plus de corruption] \\ Accepter [QA939 Flûte de Xavaric][UI11668-]
 [G 38.98,22.31,70 Felwood]Tuer *Implorateurs de l'enfer Jadefeu*, *Traîtres Jadefeus* et *Entourloupeur Jadefeu*. Les fouiller pour leurs *Liens maudits jadefeus* \\ [QC4906,1 Plus de corruption] \\ [QC4906,2 Plus de corruption] \\ [QC4906,3 Plus de corruption] \\ [QC939,1 Flûte de Xavaric]

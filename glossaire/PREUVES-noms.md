@@ -77,6 +77,74 @@ est identique en frFR. Quand seul le prénom est conservé (`Kaylaena Springwhis
 | `Cultists` | pluriel de `Cultist` | voir `Cultist` | Sectateurs |
 | `Monsters` | pluriel de `Monster` | voir `Monster` | Monstres |
 
+## Factions et entités composées (noms-51, noms-53)
+
+| Nom du guide | Forme composée vérifiée | Preuve | Nom frFR du client |
+|---|---|---|---|
+| `Blackwood Furbolgs` | The Blackwood Corrupted | quest | La corruption des Noirbois |
+| `Hatefury Satyrs` | Vial of Hatefury Blood | item | Fiole de sang de Fielfurie |
+| `Dragonmaw Orcs` | Dragonmaw Rumors | quest | Rumeurs sur les Gueules-de-Dragon |
+| `Saltspittle Murlocs` | Saltspittle Warrior | npc | Guerrier Crache-sel |
+| `Saltscale Murlocs` | Saltscale Oracle | npc | Oracle Selécaille |
+| `Sandfury Trolls` | Sandfury Speaker | npc | Porte-parole Sandfury |
+| `Bloodfury Harpies` | Bloodfury Harpy | npc | Harpie Rougefurie |
+| `Winterfall Furbolgs` | Winterfall Runners | quest | Les messagers des Tombe-hiver |
+| `Shadowhides` | Glowing Shadowhide Pendant | item | Pendentif sombrepoil lumineux |
+| `Mirefins` | Mirefin Murloc | npc | Murloc Aileron boueux |
+| `Kolkar` | Assault on the Kolkar | quest | Assaut sur les Kolkar |
+| `Owl Eggs` | Hyjal Owl Egg | item | Œuf de chouette d’Hyjal |
+| `Raptor Nests` | Blue Raptor Nest | object | Nid de raptor bleu |
+| `Blood Elf` | Blood Elf Reclaimer | npc | Vengeur elfe de sang |
+| `Pillagers` | Defias Pillager | npc | Pilleur défias |
+| `Quilboars` | Bristleback Quilboar Tusk | item | Défense de huran Dos-hirsute |
+| `Andre Firebeard's Head` | Andre Firebeard | npc | Andre Barbe-en-feu |
+| `Pterrordaxes and Fledgling Pterrordaxes` | Pterrordax | npc | Pterreurdactyle |
+| `Diemetradons and Young Diemetradons` | Diemetradon | npc | Dimeurtrodon |
+| `Pesky Cirrusflies` | Cirrusfly Soldier | npc | Soldat mouche-cirrus |
+
+## Compositions et mots communs (noms-53)
+
+| Nom du guide | Retenu | Justification |
+|---|---|---|
+| `16-19 Darkshore` | 16-19 Sombrivage | zone reprise de la section guides |
+| `41-42 Badlands` | 41-42 Terres ingrates | idem |
+| `36-37 Stranglethorn Vale II` | 36-37 Vallée de Strangleronce II | idem |
+| `50-50 Stranglethorn Vale` | 50-50 Vallée de Strangleronce | idem |
+| `40-41 Desolace` | 40-41 Désolace | idem |
+| `11-13 Loch Modan (Hunter)` | 11-13 Loch Modan (Chasseur) | qualificatif de guide |
+| `Rut'theran Village` | village de Rut'theran | forme deja employee par les clauses |
+| `Fishing Nets` | Filets de pêche | mot commun |
+| `Gems of the Khans` | Gemmes des khans | mot commun |
+| `Forsaken` | Réprouvés | nom de faction du client |
+| `Dual Wielding` | Double maniement | terme du client |
+| `Windstone crystals` | Cristaux de pierre de vent | « pierre de vent » deja au glossaire |
+| `Statue of Malorn` | Statue de Malorn | nom propre conserve |
+| `Incantation of Celebras` | Incantation de Celebras | nom propre conserve |
+
+## Titres de guides cités comme noms (noms-53)
+
+| Nom du guide | Retenu | Justification |
+|---|---|---|
+| `11-13 Loch Modan` | 11-13 Loch Modan | composition : niveau + zone de la section guides |
+| `11-13 Loch Modan (Hunter)` | 11-13 Loch Modan (Chasseur) | composition : niveau + zone de la section guides |
+| `16-19 Darkshore` | 16-19 Sombrivage | composition : niveau + zone de la section guides |
+| `17-18 Hall of Thanes` | 17-18 Hall of Thanes | composition : niveau + zone de la section guides |
+| `36-37 Stranglethorn Vale II` | 36-37 Vallée de Strangleronce II | composition : niveau + zone de la section guides |
+| `40-41 Desolace` | 40-41 Désolace | composition : niveau + zone de la section guides |
+| `41-42 Badlands` | 41-42 Terres ingrates | composition : niveau + zone de la section guides |
+| `45-46 Tanaris` | 45-46 Tanaris | composition : niveau + zone de la section guides |
+| `46-47 Feralas/Azshara` | 46-47 Feralas/Azshara | composition : niveau + zone de la section guides |
+| `46-47 Tanaris/Zul'Farrak` | 46-47 Tanaris/Zul'Farrak | composition : niveau + zone de la section guides |
+| `47-48 Feralas` | 47-48 Feralas | composition : niveau + zone de la section guides |
+| `50-50 Stranglethorn Vale` | 50-50 Vallée de Strangleronce | composition : niveau + zone de la section guides |
+
+## Libellés laissés en anglais
+
+Ces fragments ne sont pas des noms de jeu traduisibles : ce sont des libellés techniques,
+des états ou des titres de guides internes. Ils restent en anglais volontairement.
+
+`Increased Aggro Range`, `Melee`, `Unstealth`, `patrols`, `At War`, `Four Flames`, `REFLECT SPELLS`, `Polymorphed`, `Rubbings`, `Totemics`, `Left Gear`, `Right Gear`, `Left and Right Battery`, `Unused Scraping Vial`, ` (Rank 4)`, ` (Rank 5)`
+
 ## Noms communs sans forme composée
 
 `Hair` → **Cheveux** et `Feared` → **Effrayé** : aucun composé du client ne porte ces mots seuls, la

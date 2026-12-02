@@ -65,7 +65,7 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quêt
 [G 14.79,31.29 Ashenvale]Parler à *Talen* \\ Rendre [QT1009 Ruuzel]
 [G 20.31,42.33 Ashenvale]Parler à *Cadavre de Teronis* \\ Rendre [QT991 Le nettoyage selon Raene] \\ Accepter [QA1023 Le nettoyage selon Raene]
 [OC]Garder les *Ailerons de murloc* que vous fouillez. Il vous en faudra 8 pour une quête plus tard \\ Récupérer [CI1468,8]
-[G 20.31,42.33 Ashenvale]Tuer *Saltspittle Murlocs*. Les fouiller pour *Gemme luminescente* \\ Attention : les *Oracles* peuvent se soigner et disposent d'un sort de choc instantané de 90 dégâts toutes les quelques secondes \\ [QC1023,1 Le nettoyage selon Raene]
+[G 20.31,42.33 Ashenvale]Tuer *Murlocs Crache-sel*. Les fouiller pour *Gemme luminescente* \\ Attention : les *Oracles* peuvent se soigner et disposent d'un sort de choc instantané de 90 dégâts toutes les quelques secondes \\ [QC1023,1 Le nettoyage selon Raene]
 [A Human,Dwarf,Skyborne]Retourner à l'auberge [H Auberdine]
 [A NightElf][A Softcore][OC]Mourir à l'est du lac et ressusciter à Astranaar
 [A NightElf][A Hardcore][OC][G 34.4,48,200 Ashenvale]Se rendre à Astranaar

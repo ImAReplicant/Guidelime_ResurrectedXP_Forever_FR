@@ -23,7 +23,7 @@ Guidelime.registerGuide([==[
 [G 7,15.2,70 Ashenvale][G 14.46,17.15,70 Ashenvale][G 14.86,21.06,70 Ashenvale][G 13.13,25.03,70 Ashenvale][G 10.89,30.03,70 Ashenvale]Tuer *Nagas Irequeue*. Les fouiller pour leurs *Têtes* \\ [QC1008,1 La grève de Zoram]
 [G 14.79,31.29 Ashenvale]Parler à *Talen* \\ Rendre [QT1009 Ruuzel]
 [G 20.31,42.33 Ashenvale]Parler à *Cadavre de Teronis* \\ Rendre [QT991 Le nettoyage selon Raene] \\ Accepter [QA1023 Le nettoyage selon Raene]
-[G 20.31,42.33 Ashenvale]Tuer *Saltspittle Murlocs*. Les fouiller pour *Gemme luminescente* \\ [QC1023,1 Le nettoyage selon Raene]
+[G 20.31,42.33 Ashenvale]Tuer *Murlocs Crache-sel*. Les fouiller pour *Gemme luminescente* \\ [QC1023,1 Le nettoyage selon Raene]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][A Softcore][OC]Mourir à l'est du lac et réapparaître auprès du Gardien des esprits[TAR6491-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][A Hardcore][OC][G 34.67,48.83 Ashenvale]Se rendre à Astranaar
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Rendre [QT1034 Les ruines de Chimétoile]
@@ -92,7 +92,7 @@ Guidelime.registerGuide([==[
 [A Warlock][A Softcore][OC][L 50.5,32.5 The Barrens]Une fois aux Tarides, mourir et réapparaître au cimetière de la Croisée[TAR6491-]
 [A Warlock][G 49.31,57.09 The Barrens]Parler à *Takar le Prophète* \\ Rendre [QT1716 La dévoreuse d'âmes] \\ Accepter [QA1738 Le cœur du bois] \\ Accepter [QA65602 Qu'est-ce que l'amour ?]
 [A Warlock][A Softcore][OC][G 56.6,51.6 The Barrens]Aller à l'endroit indiqué
-[A Warlock][A Softcore][OC][L 56.6,51.6 The Barrens]Courir vers le nord-est. Quand le nom de zone passe à « terrain des raptors », mourir et réapparaître à Cabestan \\ Faire tout votre possible pour éviter les *Quilboars*
+[A Warlock][A Softcore][OC][L 56.6,51.6 The Barrens]Courir vers le nord-est. Quand le nom de zone passe à « terrain des raptors », mourir et réapparaître à Cabestan \\ Faire tout votre possible pour éviter les *Hurans*
 [A Warlock][OC][G 62.98,37.21,100 The Barrens]Se rendre à Cabestan
 [A Warlock][G 62.98,37.22 The Barrens]Parler à *Krachevalve* \\ Rendre [QT1094 D'autres instructions]
 [A Warlock][G 63.08,37.16 The Barrens]Parler à *Bragok* \\ Prendre le [P Ratchet] Point de vol[TAR16227-]

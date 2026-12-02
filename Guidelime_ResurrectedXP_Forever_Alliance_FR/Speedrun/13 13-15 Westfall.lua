@@ -42,7 +42,7 @@ Guidelime.registerGuide([==[
 [OC]Récolter trois *Okra* sur *Gardiens des moissons* pour *Le ragoût de la marche de l'Ouest*. [QC38,4-]
 [OC]Tuer *Gardiens des moissons* en traversant les champs. Les fouiller pour cinq *Flasques d'huile*. \\ [QC9,1 Les champs de mort]
 [OC]Ouvrir *Sacs d'avoine* au sol. Les fouiller pour *Poignée d'avoine* \\ On les trouve généralement près des clôtures ou des bâtiments \\ [QC151,1 Pauvre Vieille Blanchy !]
-[G 36.24,54.52 Westfall]Ouvrir *Coffre d'Alexston*. Le fouiller pour *Une simple boussole* \\ Éviter les monstres devant le bâtiment brûlé. Fouiller par derrière, près de la cheminée. Utiliser la cheminée pour LoS les sorts de *Pillagers* si besoin \\ [QC399,1 Débuts modestes]
+[G 36.24,54.52 Westfall]Ouvrir *Coffre d'Alexston*. Le fouiller pour *Une simple boussole* \\ Éviter les monstres devant le bâtiment brûlé. Fouiller par derrière, près de la cheminée. Utiliser la cheminée pour LoS les sorts de *Pilleurs* si besoin \\ [QC399,1 Débuts modestes]
 [G 46.07,38.18 Westfall]Utiliser *Échantillon d'eau du puits* au puits de la ferme Molsen \\ [QC92742,2 Tester les puits][UI254545-]
 [OC]Tuer *Trappeurs défias* et *Contrebandiers défias*. Les fouiller pour leurs *masques en cuir rouge* \\ [QC12,1 La milice du peuple] \\ [QC12,2 La milice du peuple] \\ [QC153,1 Les masques en cuir rouge]
 [OC]Tuer *Jeunes Broche-tripes* et *Jeunes déchireurs*. Les fouiller pour leur *Viande filandreuse de vautour*, *Museaux* et *Foies* \\ Récupérer [CI729,3] \\ Récupérer [CI731,3] \\ Récupérer [CI723,8] \\ S'il vous manque encore *Le ragoût de la marche de l'Ouest*, fouiller la viande et les museaux. S'il vous manque encore *La tourte au foie de Broche-tripes*, fouiller les foies.

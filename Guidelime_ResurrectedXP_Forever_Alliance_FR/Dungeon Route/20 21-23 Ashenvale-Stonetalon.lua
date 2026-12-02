@@ -23,7 +23,7 @@ Guidelime.registerGuide([==[
 [G 7,15.2,70 Ashenvale][G 14.46,17.15,70 Ashenvale][G 14.86,21.06,70 Ashenvale][G 13.13,25.03,70 Ashenvale][G 10.89,30.03,70 Ashenvale]Tuer *Nagas Irequeue*. Les fouiller pour leurs *Têtes* \\ [QC1008,1 La grève de Zoram]
 [G 14.79,31.29 Ashenvale]Parler à *Talen* \\ Rendre [QT1009 Ruuzel]
 [G 20.31,42.33 Ashenvale]Parler à *Cadavre de Teronis* \\ Rendre [QT991 Le nettoyage selon Raene] \\ Accepter [QA1023 Le nettoyage selon Raene]
-[G 20.31,42.33 Ashenvale]Tuer *Saltspittle Murlocs*. Les fouiller pour *Gemme luminescente* \\ [QC1023,1 Le nettoyage selon Raene]
+[G 20.31,42.33 Ashenvale]Tuer *Murlocs Crache-sel*. Les fouiller pour *Gemme luminescente* \\ [QC1023,1 Le nettoyage selon Raene]
 [OC][G 34.67,48.83 Ashenvale]Retourner à Astranaar
 [G 34.67,48.83 Ashenvale]Parler à *Shindrell Prestefeu* \\ Rendre [QT1008 La grève de Zoram] \\ Accepter [QA1134 Les Ailes-fières des Serres-Rocheuses]
 [G 34.89,49.79 Ashenvale]Parler à *Sentinelle Thenysil* \\ Accepter [QA1070 De garde dans les Serres-Rocheuses]

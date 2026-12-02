@@ -39,7 +39,7 @@ Tuer *Massacreurs de Jaedenar*, *Tisseurs d'ombre de Jaedenar*, *Démonistes de 
 [O][L 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Accepter [QA4842 Sources étranges]
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Accepter [QA5082 La menace des Tombe-hiver]
 [O][G 41.6,42.8 Winterspring][L 32.4,37.6 Winterspring]Tuer *Guides Tombes-hiver*, *Protecteurs Tombes-hiver* et *Totémiques Tombes-hiver* \\ [QC5082,1 La menace des Tombe-hiver] \\ [QC5082,2 La menace des Tombe-hiver] \\ [QC5082,3 La menace des Tombe-hiver]
-Tuer *Winterfall Furbolgs*. Les fouiller pour *Flacon d'eau-de-feu vide* \\ Utiliser *Flacon d'eau-de-feu vide* pour lancer la quête \\ Accepter [QA5083 L'eau de feu de Tombe-hiver][UI12771-]
+Tuer *Furbolgs Tombe-hiver*. Les fouiller pour *Flacon d'eau-de-feu vide* \\ Utiliser *Flacon d'eau-de-feu vide* pour lancer la quête \\ Accepter [QA5083 L'eau de feu de Tombe-hiver][UI12771-]
 [G 41.6,42.8 Winterspring][L 32.4,37.6 Winterspring]Terminer ceci avant de continuer \\ Tuer *Guides Tombes-hiver*, *Protecteurs Tombes-hiver* et *Totémiques Tombes-hiver* \\ [QC5082,1 La menace des Tombe-hiver] \\ [QC5082,2 La menace des Tombe-hiver] \\ [QC5082,3 La menace des Tombe-hiver]
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT5082 La menace des Tombe-hiver] \\ Rendre [QT5083 L'eau de feu de Tombe-hiver] \\ Accepter [QA5084 Corrompu]
 [OC][G 68.44,5.89,20 Felwood]Retourner en courant à Gangrebois

@@ -22,7 +22,7 @@ Guidelime.registerGuide([==[
 [G 66.52,7.91 Desolace]Parler à *Frère Anton* \\ Accepter [QA261 Sur le chemin écarlate]
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1453 Les affaires de Récupérateurs SA en Désolace] \\ Accepter [QA1458 Des réactifs pour les Récupérateurs] \\ Accepter [QA1454 L'épave de Karnitol]
 [G 66.74,10.87 Desolace][G 66.66,10.94 Desolace]Parler à *Caporal Melkins* et *Capitaine Pentigast* \\ Accepter [QA1387 La prime aux centaures] \\ Accepter [QA1382 Une étrange alliance]
-[G 72.51,17.93 Desolace]Tuer *Hatefury Satyrs*. Les fouiller pour leurs *Griffes* et *Cornes* \\ [QC1458,1 Des réactifs pour les Récupérateurs] \\ [QC1458,2 Des réactifs pour les Récupérateurs]
+[G 72.51,17.93 Desolace]Tuer *Satyres Fielfurie*. Les fouiller pour leurs *Griffes* et *Cornes* \\ [QC1458,1 Des réactifs pour les Récupérateurs] \\ [QC1458,2 Des réactifs pour les Récupérateurs]
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1458 Des réactifs pour les Récupérateurs] \\ Accepter [QA1459 Des réactifs pour les Récupérateurs]
 [OC]Tuer *Scorpashis mordeurs* et *Flagellants scorpashis*. Les fouiller pour leur *Venin* \\ Tuer *Vieux kodos*. Les fouiller pour leurs *Peaux* \\ Vous devrez peut-être tuer *Basilics Mâchesables* pour forcer l'apparition de *Scorpashis mordeurs* et *Flagellants scorpashis* \\ [QC1459,1 Des réactifs pour les Récupérateurs] \\ [QC1459,2 Des réactifs pour les Récupérateurs]
 [G 56.52,17.84 Desolace]Cliquer sur *Coffre de Malem* au sol \\ Rendre [QT1437 La recherche de Vahlarriel] \\ Accepter [QA1465 La recherche de Vahlarriel]

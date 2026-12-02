@@ -12,7 +12,7 @@ Guidelime.registerGuide([==[
 [L 36.34,45.57 Darkshore][TAR3841-]Parler à *Caylais Plumelune* \\ Prendre le vol vers [F Stonetalon Peak]
 [G 37.1,8.1 Stonetalon Mountains]Parler à *Gardien Albagorm* \\ Accepter [QA1057 À la reconquête du Val calciné]
 [OC]Tuer *Basilics noircis*, *Basilic brûlé* et *Basilics flamboyants*. Les fouiller pour leurs *Écailles* \\ Ne pas faire de détour pour cette quête maintenant. Vous la finirez plus tard aux plaines Chatoyantes \\ [QC1078,1 Des retrouvailles pour Mauren]
-[G 36.01,72.62,70 Stonetalon Mountains]Tuer *Bloodfury Harpies*, *Embusquées Rougefuries*, *Tueuses Rougefuries* et *Volplumes Rougefuries* \\ [QC1057,1 À la reconquête du Val calciné] \\ [QC1057,2 À la reconquête du Val calciné] \\ [QC1057,3 À la reconquête du Val calciné] \\ [QC1057,4 À la reconquête du Val calciné]
+[G 36.01,72.62,70 Stonetalon Mountains]Tuer *Harpies Rougefurie*, *Embusquées Rougefuries*, *Tueuses Rougefuries* et *Volplumes Rougefuries* \\ [QC1057,1 À la reconquête du Val calciné] \\ [QC1057,2 À la reconquête du Val calciné] \\ [QC1057,3 À la reconquête du Val calciné] \\ [QC1057,4 À la reconquête du Val calciné]
 [OC][G 29.45,78.85 Stonetalon Mountains]Se rendre en Désolace
 [OC][G 67.38,15.54,40 Desolace]Passer par ce point de passage
 [L 64.66,10.53 Desolace][TAR6706-]Parler à *Baritanas Ruisseciel* \\ Prendre le point de vol de la Désolace \\ Prendre le vol vers [F Stonetalon Peak]
@@ -55,7 +55,7 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [G 66.65,82.19 Ashenvale]Tuer *Oracle Sombretaillis*. Le fouiller pour *Pierre de lune tombée* \\ [QC1035,1 Le lac Tombeciel]
 [G 62.98,71.58 Ashenvale]Cliquer sur *Collier en croissant luisant* dans l'eau \\ Accepter [QA98027 Le collier de lune resplendissante]
 [OC]Tuer *Gelées pourrissantes*. Une fois *Gelées pourrissantes* morts, un *Coffre rouillé* apparaîtra sur leur cadavre \\ Ouvrir *Coffres rouillés*. Le fouiller pour *Pommeau en fer* \\ [QC1027,1 Le nettoyage selon Raene]
-[G 75.29,72 Ashenvale]Fouiller *Bouteille des maladies* sur la table \\ Attention : les *Forsaken* qui le défendent peuvent être à *Camouflage* \\ [QC1011,1 Les maladies des Réprouvés]
+[G 75.29,72 Ashenvale]Fouiller *Bouteille des maladies* sur la table \\ Attention : les *Réprouvés* qui le défendent peuvent être à *Camouflage* \\ [QC1011,1 Les maladies des Réprouvés]
 [G 73.6,76.6 Ashenvale]Tuer *Gelées pourrissantes*. Une fois *Gelées pourrissantes* morts, un *Coffre rouillé* apparaîtra sur leur cadavre \\ Ouvrir *Coffres rouillés*. Le fouiller pour *Pommeau en fer* \\ [QC1027,1 Le nettoyage selon Raene]
 [G 85.23,44.71 Ashenvale]Parler à *Kayneth Mortebrise* \\ Rendre [QT1011 Les maladies des Réprouvés]
 [O]Tuer *Satyres*. Les fouiller pour leurs *Cornes* \\ [QC1032,1 Mort aux satyres !]

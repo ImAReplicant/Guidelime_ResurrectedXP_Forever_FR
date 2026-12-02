@@ -34,7 +34,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 62.77,10.57 Felwood]Farmer *Furbolgs* au village de Felpaw jusqu'à avoir assez d'expérience pour passer 60, puis prendre le vol vers Darnassus \\ (inclure l'expérience des quêtes encore à rendre)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 48.1,67.35 Moonglade]Parler à *Sindrayl* \\ Prendre le vol vers Teldrassil \\ (uniquement si vous êtes à Reflet-de-Lune)[TAR10897-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 62.49,24.24 Felwood][TAR12578-]Approcher *Mishellena* si vous arrivez en vol depuis Gangrebois \\ Cocher cette approche si vous arrivez en vol depuis Reflet-de-Lune
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 58.4,94,70 Teldrassil]Prendre le vol vers *Rut'theran Village*, à Teldrassil \\ Utiliser *Mishellena* à Gangrebois ou *Sindrayl* si vous êtes encore à Reflet-de-Lune
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 58.4,94,70 Teldrassil]Prendre le vol vers *village de Rut'theran*, à Teldrassil \\ Utiliser *Mishellena* à Gangrebois ou *Sindrayl* si vous êtes encore à Reflet-de-Lune
 [A Mage][OC][G 62.77,10.57 Felwood]Aller à l'endroit indiqué
 [A Mage][OC][L 62.77,10.57 Felwood]Farmer *Furbolgs* au village de Felpaw jusqu'à avoir assez d'expérience pour passer 60, puis se téléporter à Darnassus \\ (inclure l'expérience des quêtes encore à rendre)
 [A Mage][G 38.33,80.95,520 Darnassus]Se téléporter à Darnassus quand vous avez assez d'expérience avec vos rendus restants. Si vous entrez en ville autrement, cocher cette étape en arrivant.
