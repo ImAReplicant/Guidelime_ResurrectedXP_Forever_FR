@@ -5,7 +5,7 @@ quand le nom seul n'existe pas dans les bases, on cherche une entité qui le con
 (« Scalding Whelp ») et son nom français donne le mot (« Dragonnet »). Le JSON du glossaire ne porte
 pas de commentaire, d'où ce fichier : c'est la trace de la vérification.
 
-couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`, `noms-58.json`, `noms-59.json`
+couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`, `noms-58.json`, `noms-59.json`, `noms-60.json`
 
 Les lots antérieurs (`noms-05` à `noms-47`) précèdent cette trace et n'y figurent pas : leurs noms
 viennent des bases Guidelime ou d'un appariement par identifiant, sans forme composée à citer.
@@ -215,6 +215,22 @@ mot gardé est inchangé, l'entrée d'identité est justifiée.
 | `Aamelia Windfield's` | d'Aamelia Champ-des-Vents | nom relevé par le dump (la consigne l'entourant a été rejetée) |
 | `Jorel Windsinger` | Jorel Chantelevent | idem |
 | `Gnomeregan Mobs` | Monstres de Gnomeregan | composition : le type se traduit, le lieu est conservé |
+
+## Choix arbitrés avec le mainteneur (noms-60)
+
+| Nom du guide | Retenu | Preuve |
+|---|---|---|
+| `Elixirs of Water Breathing` | Élixirs de respiration aquatique | nom d'objet classique, aucune entrée Forever |
+| `Left Gear` / `Right Gear` | Engrenage gauche / droit | objets du lance-glaives, Mont Hyjal |
+| `Magrami Spectres` | Spectres de centaure | npc 11560 : Wowhead moderne dit « Spectre Magrami », Forever dit « Spectre de centaure » |
+| `Spirit Stone` | Esprit rocheux | npc 4035 `Esprit rocheux furieux` |
+| `Owlkins` | Chouettides | `Owlkin Adept` → `Adepte chouettide` |
+| `Stoutlager Inn` | Auberge de la Fortebière | wago.tools, `AreaTable` 2101, `locale=frFR` |
+| `Zac` | Zac | nom propre ; le client conserve `Chogg'Zac` |
+
+`wago.tools` expose les tables DB2 en CSV avec la locale :
+`https://wago.tools/db2/AreaTable/csv?filter[ID]=exact:2101&locale=frFR`. C'est la source qui a
+tranché `Stoutlager Inn` ; elle couvre les zones, objets, créatures et quêtes du client.
 
 ## Noms communs sans forme composée
 

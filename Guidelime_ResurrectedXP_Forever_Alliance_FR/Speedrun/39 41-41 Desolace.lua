@@ -16,7 +16,7 @@ Guidelime.registerGuide([==[
 [A Warlock][G 53.6,77.6,70 Desolace]Canaliser *Rubis de Felhas* sur un *Chasseur tellurique*, *Mange-mana* ou *Chasseur de mages* juste avant qu'il meure \\ [QC4962,1 Un éclat de gangrechien][UI12647-]
 [A Warlock][G 55,77.8 Desolace]Tuer *Invocateurs de la Lame ardentes*. Les fouiller pour leur *Orbe infernal* \\ [QC1799,1 Fragments de l'Orbe d'Orahil]
 [OC]Tuer *Ravageurs morts-vivant* \\ [QC261,1 Sur le chemin écarlate]
-[G 64,91.7 Desolace]Utiliser *Caisse d'aimants fantômes* au val des Ossements, entre les deux squelettes géants \\ Tuer les *Magrami Spectres* qui en apparaissent. Les fouiller pour leur *Fantôms-o-plasme* \\ [QC6134,1 Chasse à l'ectoplasme]
+[G 64,91.7 Desolace]Utiliser *Caisse d'aimants fantômes* au val des Ossements, entre les deux squelettes géants \\ Tuer les *Spectres de centaure* qui en apparaissent. Les fouiller pour leur *Fantôms-o-plasme* \\ [QC6134,1 Chasse à l'ectoplasme]
 [G 64,91.7,70 Desolace]Tuer *Ravageurs morts-vivant* \\ [QC261,1 Sur le chemin écarlate]
 [G 65.94,80.4 Desolace]Tuer *Khan Jehn*. Le fouiller pour sa *Tête* \\ [QC1374,1 Khan Jehn]
 [A Softcore][OC][G 47.83,61.82 Desolace]Parler à *Hornizz Razzkankan* \\ Rendre [QT6134 Chasse à l'ectoplasme]

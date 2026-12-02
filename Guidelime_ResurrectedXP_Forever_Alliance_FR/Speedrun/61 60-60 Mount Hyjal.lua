@@ -263,7 +263,7 @@ Guidelime.registerGuide([==[
 [OC][G 63.45,65.94,40 Mount Hyjal][G 65.32,63.94,30 Mount Hyjal]Suivre les points de passage lime dans l'ordre
 [OC][G 62.41,61.46,50 Mount Hyjal]Se diriger vers *Kaylaena*
 [G 60.15,61.37 Mount Hyjal]Parler à *Kaylaena Murmeprintemps* \\ Rendre [QT92011 Fouille de débris] \\ Accepter [QA92328 Ingénierie de siège]
-[G 60.56,61.13 Mount Hyjal]Cliquer sur *Left Gear* et *Right Gear* du lance-glaives \\ [QC92328,2 Ingénierie de siège]
+[G 60.56,61.13 Mount Hyjal]Cliquer sur *Engrenage gauche* et *Engrenage droit* du lance-glaives \\ [QC92328,2 Ingénierie de siège]
 [G 60.56,61.13 Mount Hyjal]Cliquer sur *Câbles de batterie connectés* pour brancher les câbles \\ [QC92328,1 Ingénierie de siège]
 [G 60.17,61.34 Mount Hyjal]Parler à *Kaylaena Murmeprintemps* \\ Rendre [QT92328 Ingénierie de siège] \\ Accepter [QA92329 Tambour de guerre]
 [G 59.13,64.12 Mount Hyjal]Cliquer sur *Tonneau* pour invoquer *Ghansurok*. Le combattre jusqu'à ce qu'il fuie \\ [QC92329,1 Tambour de guerre]

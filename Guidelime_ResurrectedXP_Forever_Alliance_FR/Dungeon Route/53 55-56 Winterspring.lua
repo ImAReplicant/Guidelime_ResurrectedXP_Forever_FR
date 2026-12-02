@@ -18,7 +18,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Chouettards affolés*, *Chouettards lunaires* et *Chouettards berserks*. Les fouiller pour *Amulette de la plume bleue* \\ [QC4864,2 Les Indomptables enragés]
 [A Hunter][O]Tuer *Chouettards affolés*, *Chouettards lunaires* et *Chouettards berserks*. Les fouiller pour *Amulette de la plume bleue* \\ [QC4864,2 Les Indomptables enragés]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 63.07,59.48 Winterspring]Parler à *Ranshalla* \\ Rendre [QT979 Trouver Ranshalla] \\ Passer la quête d'escorte suivante
-[A Hunter][OC]Tuer quelques *Owlkins* avant d'accepter l'escorte
+[A Hunter][OC]Tuer quelques *Chouettides* avant d'accepter l'escorte
 [A Hunter][G 63.07,59.48 Winterspring]Parler à *Ranshalla* \\ Rendre [QT979 Trouver Ranshalla] \\ Accepter [QA4901 Les gardiens de l'autel] \\ Les gardiens de l'autel lancent une quête d'escorte. Si vous êtes en groupe, s'assurer que tout le monde a rendu Trouver Ranshalla d'abord \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [A Hunter][G 64.8,63.78 Winterspring]Escorter *Ranshalla* à travers le bosquet d'Owl Wing \\ Cliquer sur les *Feu d'Elune* torches dans les grottes quand *Ranshalla* commence à canaliser son sort dessus, puis sur *Autel d'Elune* à la fin \\ [QC4901,1 Les gardiens de l'autel]
 [G 65.52,60.29,70 Winterspring]Tuer *Chouettards affolés*, *Chouettards lunaires* et *Chouettards berserks*. Les fouiller pour *Amulette de la plume bleue* \\ [QC4864,2 Les Indomptables enragés]

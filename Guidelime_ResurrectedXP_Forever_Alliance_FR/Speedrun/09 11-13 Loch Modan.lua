@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [OC]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat] \\ Accepter [QA1339 La mission du Montagnard Foudrepique]
 [G 36.6,48.3 Loch Modan]Parler à *Grenhild Sombreserre* \\ Accepter [QA86667 Enneigement]
 [G 34.83,49.28 Loch Modan]Parler à *Vidra Poêlâtre* \\ Accepter [QA418 Les boudins de Thelsamar]
-[OC][L 34.83,49.28 Loch Modan]Si *Les boudins de Thelsamar* est prête, la rendre à *Vidra Poêlâtre* dans *Stoutlager Inn*. Si la quête est inachevée, continuer et utiliser le rendu plus tard, après avoir réuni les composants.
+[OC][L 34.83,49.28 Loch Modan]Si *Les boudins de Thelsamar* est prête, la rendre à *Vidra Poêlâtre* dans *Auberge de la Fortebière*. Si la quête est inachevée, continuer et utiliser le rendu plus tard, après avoir réuni les composants.
 [OC][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ [V]Acheter jusqu'à 2 *Petites bourses brunes* chez elle si besoin[TAR1682-]
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][L 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Lait glacé*. Viser environ 20[TAR6734-]
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat]
@@ -39,7 +39,7 @@ Guidelime.registerGuide([==[
 [A Cooking<10][O][L 25.27,13.89 Loch Modan][L 30.6,16.56 Loch Modan]Tuer *Sangliers des montagnes*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10] \\ (ignorer si vous êtes déjà à Thelsamar) \\ (ignorer si vous êtes déjà au poste d'Algaz)
 [G 26.9,10.7,90 Loch Modan]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer 3x *Viande d'ours* \\ Récupérer 3x *Tripes de sanglier* \\ Récupérer 3x *Ichor d'araignée* \\ [QC418 Les boudins de Thelsamar]
 [OC]Retourner à Thelsamar
-[O][L 34.83,49.28 Loch Modan]Entrer dans *Stoutlager Inn* et parler à *Vidra Poêlâtre* \\ Rendre [QT418 Les boudins de Thelsamar]
+[O][L 34.83,49.28 Loch Modan]Entrer dans *Auberge de la Fortebière* et parler à *Vidra Poêlâtre* \\ Rendre [QT418 Les boudins de Thelsamar]
 [O][G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT416 Chasse au rat]
 [A Warrior,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 27.33,56.7 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres*. Les fouiller pour leurs *Dents* \\ Attention : *Eclaireurs Brisepierres* lancent *Tir* (sort à distance : 14-20 dégâts) \\ Zone à respawn rapide. Vous ne devriez pas avoir besoin de bouger d'ici \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi] \\ [QC267,1 La menace trogg]
 [A Warrior,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 27.33,56.7 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres* ici. \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi]

@@ -20,7 +20,7 @@ Guidelime.registerGuide([==[
 [A Dwarf,Paladin][G 27.62,12.18 Ironforge]Parler à *Tiza Forgeguerre* à l'étage \\ Rendre [QT1778 Le Tome de divinité] \\ Accepter [QA1779 Le Tome de divinité]
 [A Dwarf,Paladin][G 23.54,8.3 Ironforge]Parler à *Muiredon Forgeguerre* à l'étage \\ Rendre [QT1779 Le Tome de divinité] \\ Accepter [QA1783 Le Tome de divinité]
 [A Paladin][OC][L 55.5,47.74 Ironforge]Depuis Forgefer, parler à *Gryth Thurden* \\ Prendre le vol vers [F Loch Modan][TAR1573-]
-[OC][L 34.83,49.28 Loch Modan]Si *Les boudins de Thelsamar* est prête, la rendre à *Vidra Poêlâtre* dans *Stoutlager Inn*. Si la quête est inachevée, continuer et utiliser le rendu plus tard, après avoir réuni les composants.
+[OC][L 34.83,49.28 Loch Modan]Si *Les boudins de Thelsamar* est prête, la rendre à *Vidra Poêlâtre* dans *Auberge de la Fortebière*. Si la quête est inachevée, continuer et utiliser le rendu plus tard, après avoir réuni les composants.
 [G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ [V]Acheter *Petites bourses brunes* chez elle si nécessaire[TAR1682-]
 [A Warrior,Rogue][G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Pain fraîchement cuit* si nécessaire[TAR6734-]
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Pain fraîchement cuit* et *Lait glacé* chez elle si besoin[TAR6734-]

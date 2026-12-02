@@ -117,7 +117,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Rogue,Priest,Shaman,Mage,Druid][OC][G 26.49,68.27,20 Dun Morogh]Passer par ce point de passage
 [A Warrior,Rogue,Priest,Shaman,Mage,Druid][OC][G 27.09,65.05,20 Dun Morogh]Monter vers les collines au nord de la vallée de Coldridge
 [A Warrior,Rogue,Priest,Shaman,Mage,Druid][G 27.5,62.89 Dun Morogh][G 27.28,62.85 Dun Morogh]Tuer *Léopard des neiges rôdeur* \\ Fouiller *Journal de mécano de Gozwin* au sol \\ [QC97277,2 Grund et Gozwin] \\ [QC97277,1 Grund et Gozwin]
-[A Dwarf,Shaman][OC][L 24.77,61.85 Dun Morogh]Utiliser *Le sapta de terre* à *Spirit Stone* pour invoquer *Manifestation de terre mineure*[UI6635-]
+[A Dwarf,Shaman][OC][L 24.77,61.85 Dun Morogh]Utiliser *Le sapta de terre* à *Esprit rocheux* pour invoquer *Manifestation de terre mineure*[UI6635-]
 [A Dwarf,Shaman][G 24.88,61.86 Dun Morogh]Parler à *Manifestation de terre mineure* \\ Rendre [QT94374 L'appel de la terre] \\ Accepter [QA94375 L'appel de la terre]
 [A Dwarf,Shaman][G 28.8,66.19 Dun Morogh]Entrer à Anvilmar [L 28.8,68.73 Dun Morogh] et parler à *Teo Martel-tempête* \\ Rendre [QT94375 L'appel de la terre]
 [A Warrior,Rogue,Priest,Mage,Druid][A Softcore][G 25.07,75.72 Dun Morogh]Parler à *Grelin Blanchebarbe* \\ Rendre [QT218 Le journal volé] \\ Accepter [QA282 Les observations de Senir]
