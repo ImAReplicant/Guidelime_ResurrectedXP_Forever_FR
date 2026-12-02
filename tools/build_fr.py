@@ -60,6 +60,8 @@ IRREGULIERS = (("women", "woman"), ("children", "child"), ("geese", "goose"), ("
 # mots en « -men » qui ne sont pas des pluriels
 IRREG_SAUF = {"specimen", "regimen", "acumen", "hymen", "abdomen", "stamen", "gravamen", "bitumen"}
 RANK = re.compile(r"^(.*) \(Rank (\d+)\)$")
+# titre de guide cite dans la prose : « 16-19 Darkshore » (niveau + titre de la section guides)
+GUIDE_CITE = re.compile(r"^(\d+-\d+ )(.+)$")
 ABANDON = re.compile(r"^Abandon (.+)$")
 GROUPS = {
     "RestedXP Forever Dungeon Route (A)": "RestedXP Forever Donjons (A)",
@@ -341,6 +343,11 @@ class Translator:
             base = self._resolve_name(m.group(1))
             if base is not None:
                 return "%s (rang %s)" % (base, m.group(2))
+        # « 16-19 Darkshore » : un titre de guide cite dans la prose, resolu par la section guides
+        # (une seule source pour le nom de zone, sinon les deux divergent en silence)
+        m = GUIDE_CITE.match(n)
+        if fr is None and m and m.group(2) in self.guides:
+            return m.group(1) + self.guides[m.group(2)]
         return fr
 
     def _resolve_name(self, n):
@@ -776,7 +783,9 @@ def selftest_aucune_ecriture():
 def selftest_preuves():
     """La trace des noms traduits a la main doit couvrir les fichiers qu'elle annonce couvrir :
     le glossaire JSON ne porte pas de commentaire, c'est PREUVES-noms.md qui justifie chaque
-    entree. Un nom ajoute sans ligne passerait sinon inapercu."""
+    entree. Un nom ajoute sans ligne passerait sinon inapercu, et une preuve inventee annulerait
+    la valeur du fichier : les formes presentes dans les bases Guidelime ou dans le dump client
+    sont donc confrontees au nom frFR documente."""
     chemin = os.path.join(GL, "PREUVES-noms.md")
     if not os.path.exists(chemin):
         return
@@ -787,6 +796,27 @@ def selftest_preuves():
             continue
         for cle in json.load(open(p, encoding="utf-8"))["noms"]:
             assert "`%s`" % cle in trace, "%s : %r absent de PREUVES-noms.md" % (nom, cle)
+    # preuves verifiables : forme du client -> nom frFR annonce
+    connus = dict(load("auto_noms.json"))
+    connus.update({k.lower(): v for k, v in load("auto_quetes.json").items()})
+    client = os.path.join(GL, "trad", "machine", "client.json")
+    if os.path.exists(client):
+        for section in ("noms", "quetes"):
+            for k, v in (json.load(open(client, encoding="utf-8")).get(section) or {}).items():
+                connus.setdefault(k.lower(), v)
+    for ligne in trace.splitlines():
+        if not ligne.startswith("| `"):
+            continue
+        cols = [c.strip() for c in ligne.strip().strip("|").split("|")]
+        if len(cols) != 4:
+            continue
+        forme, fr_nom = cols[1], cols[3].split(" (")[0].strip()
+        if "Wowhead" in forme or forme.startswith("pluriel de"):
+            continue  # verifiee sur Wowhead seul, hors depot
+        if forme.lower() in connus:
+            assert connus[forme.lower()] == fr_nom, \
+                "PREUVES-noms.md : %r donne %r, les bases disent %r" % (
+                    forme, fr_nom, connus[forme.lower()])
 
 
 def selftest():

@@ -9,12 +9,12 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | Element | Distincts | Traduits | Reste | Occurrences restantes |
 |---|---|---|---|---|
 | Clauses | 4440 | 4440 | 0 | 0 / 39769 (0.0%) |
-| Noms | 4117 | 4062 | 55 | 123 / 25581 (0.5%) |
+| Noms | 4117 | 4063 | 54 | 121 / 25581 (0.5%) |
 | Titres de quetes | 1507 | 1507 | 0 | 0 / 14622 (0.0%) |
 | Titres de quetes cites dans la prose | 229 | 229 | 0 | 0 / 753 (0.0%) |
 | Descriptions de guides | 4 | 4 | 0 | 0 / 123 (0.0%) |
 
-## Noms restes en anglais (55)
+## Noms restes en anglais (54)
 
 - `Stoutlager Inn` (6)
 - `Blackrock Orcs` (4)
@@ -31,7 +31,6 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Talrendis Point` (3)
 - ` (Rank 4)` (2)
 - `15-30 01 Hall of Thanes` (2)
-- `44-45 Riverglades II (Standalone Dungeon)` (2)
 - `Archmage Tervosh's` (2)
 - `Benny Blanco` (2)
 - `Blackbreath Cronies` (2)
