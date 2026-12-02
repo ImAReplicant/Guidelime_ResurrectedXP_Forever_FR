@@ -179,8 +179,8 @@ Terminer ceci avant de continuer \\ Tuer *Targorr le Terrifiant*. Le fouiller po
 [G 57.74,47.87 Stormwind City]Parler à *Baros Alexston* \\ Rendre [QT395 La fin de la Confrérie] \\ Accepter [QA396 Une audience avec le roi]
 [A Shaman][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
 [A Shaman][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer
-[A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous connaissez déjà Earth Shock (rang 4) : cocher l'étape)[TAR258098-]
-[A Shaman][OC][L 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous connaissez déjà Magma Totem (rang 1)) \\ (à partir du niveau 26)[TAR258098-]
+[A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous connaissez déjà Horion de terre (rang 4) : cocher l'étape)[TAR258098-]
+[A Shaman][OC][L 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous connaissez déjà Totem de Magma (rang 1)) \\ (à partir du niveau 26)[TAR258098-]
 [A Shaman][OC][G 78,52,5 Ironforge]Prendre le tram des profondeurs. Prendre le tram vers Hurlevent
 [OC][L 74.11,45.49 Stormwind City]Se rendre au donjon de Hurlevent
 [G 80.11,38.17 Stormwind City]Parler à *Dame Katrana Prestor* \\ Rendre [QT396 Une audience avec le roi]

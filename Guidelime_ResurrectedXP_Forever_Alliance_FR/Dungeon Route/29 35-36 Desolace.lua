@@ -105,7 +105,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Nijel's Point] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête)
 [A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes* \\ (ignorer si vous êtes déjà au comptoir de Nijel)[TAR6491-]
 [OC]Retourner au comptoir de Nijel
-[A Hunter][OC][G 65.61,7.84 Desolace]Parler à *Shelgrayn* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Flagellant scorpashi* bientôt \\ (ignorer si vous connaissez déjà Claw (rang 5))[TAR11104-]
+[A Hunter][OC][G 65.61,7.84 Desolace]Parler à *Shelgrayn* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Flagellant scorpashi* bientôt \\ (ignorer si vous connaissez déjà Griffe (rang 5))[TAR11104-]
 [A Hunter][OC][L 43.6,62.4 Desolace][L 78.8,15.8 Desolace]Lancer *Apprivoiser une bête* sur un *Flagellant scorpashi* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 5)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php[TAR4697-]
 [A Hunter][OC][L 65.61,7.84 Desolace]Parler à *Shelgrayn* \\ Ignorer cette étape si vous n'avez pas mis votre familier habituel à l'écurie plus tôt \\ Abandonner *Flagellant scorpashi*. Reprendre votre familier habituel[TAR11104-]
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1456 L'épave de Karnitol] \\ Accepter [QA1457 L'épave de Karnitol]

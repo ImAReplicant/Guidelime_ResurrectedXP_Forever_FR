@@ -116,7 +116,7 @@ Guidelime.registerGuide([==[
 [A Paladin][G 41.1,66.04 Elwynn Forest]Parler à *Frère Wilhelm* \\ [T]Apprendre vos sorts de classe[TAR927-]
 [A Warlock][OC][G 44.1,66,10 Elwynn Forest]Descendre au rez-de-chaussée de l'auberge
 [A Warlock][G 44.39,66.24 Elwynn Forest]Parler à *Maximillian Crowe* \\ [T]Apprendre vos sorts de classe[TAR906-]
-[A Warlock][A IT16302<1][OC][L 44.4,65.99 Elwynn Forest]Parler à *Cylina Sombrecoeur* \\ [V]Acheter *Grimoire de Trait de feu (rang 2)* chez elle si vous en avez les moyens. Sinon, vous pourrez l'acheter plus tard \\ (uniquement si vous avez au moins 10 pièces d'argent) \\ (ignorer si vous connaissez déjà ce rang de Trait de feu)[TAR6374-]
+[A Warlock][A IT16302<1][OC][L 44.4,65.99 Elwynn Forest]Parler à *Cylina Sombrecoeur* \\ [V]Acheter *Grimoire d'Éclair de feu (rang 2)* chez elle si vous en avez les moyens. Sinon, vous pourrez l'acheter plus tard \\ (uniquement si vous avez au moins 10 pièces d'argent) \\ (ignorer si vous connaissez déjà ce rang d'Éclair de feu)[TAR6374-]
 [A Warrior,Paladin][OC][L 43.88,66.55 Elwynn Forest]Monter à l'étage de l'auberge \\ (uniquement si vous avez au moins 1 pièce d'argent)
 [A Rogue,Priest,Mage][OC][G 43.88,66.55,9 Elwynn Forest]Monter à l'étage de l'auberge
 [A Mage][G 43.25,66.19 Elwynn Forest]Parler à *Zaldimar Wefhellt* \\ [T]Apprendre vos sorts de classe[TAR328-]

@@ -211,7 +211,7 @@ mot gardé est inchangé, l'entrée d'identité est justifiée.
 | `Zanzils` | Zanzils | identité : le client conserve « Zanzil » (Le toucher de Zanzil) ; le pluriel du guide désigne ses sbires |
 | `Skullsplitter Trolls` | Trolls Skullsplitter | `Skullsplitter Speaker` → Porte-parole Skullsplitter |
 | `Grimtotem` | Totem sinistre | `Grimtotem Spying` → Espionner le Totem sinistre |
-| `Grimoire of Firebolt (Rank 2)` | Grimoire de Trait de feu (rang 2) | aligné sur le glossaire (`clauses-07` : Firebolt → Trait de feu) ; Wowhead dit « Éclair de feu », écart assumé pour ne pas nommer deux fois le même sort |
+| `Grimoire of Firebolt (Rank 2)` | Grimoire d'Éclair de feu (rang 2) | sort 7800 Firebolt → Éclair de feu ; « Trait de feu » est le sort 10199 (Fire Blast), un autre sort — la clause de `clauses-07` qui les confondait est corrigée |
 | `Aamelia Windfield's` | d'Aamelia Champ-des-Vents | nom relevé par le dump (la consigne l'entourant a été rejetée) |
 | `Jorel Windsinger` | Jorel Chantelevent | idem |
 | `Gnomeregan Mobs` | Monstres de Gnomeregan | composition : le type se traduit, le lieu est conservé |

@@ -106,7 +106,7 @@ Guidelime.registerGuide([==[
 [A Priest][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent
 [A Human,Paladin][G 50.48,47.48 Stormwind City]Parler à *Duthorian Rall* \\ Rendre [QT1780 Le Tome de divinité]
 [A Paladin][G 49.71,48.63,10 Stormwind City][G 49.6,49.83 Stormwind City]Parler à *Arthur le Fidèle* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous connaissez déjà Bénédiction de sagesse : cocher l'étape)[TAR5491-]
-[A Priest][G 49.5,45.22 Stormwind City]Parler à *Frère Joshua* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous connaissez déjà Psychic Scream : cocher l'étape)[TAR5489-]
+[A Priest][G 49.5,45.22 Stormwind City]Parler à *Frère Joshua* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous connaissez déjà Cri psychique : cocher l'étape)[TAR5489-]
 [G 55.09,69.77 Stormwind City]Parler à *Catherine Leland* \\ Acheter un *Verroterie brillante* et trois *Asticots* chez elle. C'est pour une quête à 900 xp \\ Récupérer [CI6529,1] \\ Récupérer [CI6530,3][TAR5494-]
 [A Shaman][G 30.49,28.75 Stormwind City]Parler à *Responsable des manifestes Philmor* \\ Accepter [QA97220 La faveur de Philmor]
 [G 26.12,47.03 Stormwind City]Parler à *Gilbert Gray* \\ Accepter [QA95065 L'heure de la pêche] \\ Rendre [QT95065 L'heure de la pêche]

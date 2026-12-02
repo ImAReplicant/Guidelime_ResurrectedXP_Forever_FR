@@ -98,7 +98,7 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* et *Une lettre qui n'a pas é
 [XP20 Farmer jusqu'au niveau 20]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][OR][OC][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Parler à *Ariena Plumorage* ou *Thor* \\ Prendre le vol vers [F Stormwind] \\ Ou, si le vol n'est pas disponible et que votre pierre de foyer est prête et liée à Hurlevent, revenir à [H Stormwind] à la place. Cocher cette étape si vous êtes déjà à Hurlevent.[TAR931-][TAR523-]
 [A Rogue,Druid][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Parler à *Ariena Plumorage* ou *Thor* \\ Prendre le vol vers [F Stormwind] \\ Cocher cette étape si vous êtes déjà à Hurlevent.[TAR931-][TAR523-]
-[A Rogue][OC][L 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe \\ (uniquement si vous n'êtes pas sur Mathias et les Défias) \\ (ignorer si vous connaissez déjà Stealth Rank 2) \\ (niveaux 20-21 uniquement)[TAR918-]
+[A Rogue][OC][L 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe \\ (uniquement si vous n'êtes pas sur Mathias et les Défias) \\ (ignorer si vous connaissez déjà Camouflage (rang 2)) \\ (niveaux 20-21 uniquement)[TAR918-]
 [A Rogue][G 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Accepter [QA2360 Mathias et les Défias]
 [A IT6452<1][A Rogue][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
 [A IT6452<1][A Rogue][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Westfall][TAR352-]
