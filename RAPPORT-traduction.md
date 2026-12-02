@@ -9,12 +9,12 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | Element | Distincts | Traduits | Reste | Occurrences restantes |
 |---|---|---|---|---|
 | Clauses | 4440 | 4440 | 0 | 0 / 39769 (0.0%) |
-| Noms | 4117 | 4066 | 51 | 114 / 25581 (0.4%) |
+| Noms | 4117 | 4080 | 37 | 93 / 25581 (0.4%) |
 | Titres de quetes | 1507 | 1507 | 0 | 0 / 14622 (0.0%) |
 | Titres de quetes cites dans la prose | 229 | 229 | 0 | 0 / 753 (0.0%) |
 | Descriptions de guides | 4 | 4 | 0 | 0 / 123 (0.0%) |
 
-## Noms restes en anglais (51)
+## Noms restes en anglais (37)
 
 - `Stoutlager Inn` (6)
 - `Blackrock Orcs` (4)
@@ -29,10 +29,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Four Flames` (3)
 - `Talrendis Point` (3)
 - ` (Rank 4)` (2)
-- `15-30 01 Hall of Thanes` (2)
-- `Archmage Tervosh's` (2)
 - `Benny Blanco` (2)
-- `Blackbreath Cronies` (2)
 - `Elixirs of Water Breathing` (2)
 - `Grabbing Branch` (2)
 - `Grimoire of Firebolt (Rank 2)` (2)
@@ -45,10 +42,6 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Owlkins` (2)
 - `Polymorphed` (2)
 - `REFLECT SPELLS` (2)
-- `RestedXP Forever Dungeon Quests (A)` (2)
-- `RestedXP Forever Dungeon Route (A)` (2)
-- `RestedXP Forever Riverglades (A)` (2)
-- `RestedXP Forever Speedrun (A)` (2)
 - `Right Gear` (2)
 - `Shells` (2)
 - `Skullsplitter Trolls` (2)
@@ -56,16 +49,9 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Ve'han` (2)
 - `Zac` (2)
 - ` (Rank 5)` (1)
-- `Cronies` (1)
 - `Dawwyn Songblade` (1)
-- `Diemetradons and Elder Diemetradons` (1)
-- `Furlbog` (1)
-- `Furlbogs` (1)
 - `Gnomeregan Mobs` (1)
-- `Green Hills of Stranglethorn - Chapters` (1)
-- `Hall of Thanes` (1)
 - `Keeshan` (1)
-- `King Magni's` (1)
 - `Menara` (1)
 
 ## Noms abreges resolus par suffixe (29)

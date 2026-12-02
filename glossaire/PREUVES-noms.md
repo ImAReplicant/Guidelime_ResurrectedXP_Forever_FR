@@ -5,7 +5,7 @@ quand le nom seul n'existe pas dans les bases, on cherche une entité qui le con
 (« Scalding Whelp ») et son nom français donne le mot (« Dragonnet »). Le JSON du glossaire ne porte
 pas de commentaire, d'où ce fichier : c'est la trace de la vérification.
 
-couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`
+couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`
 
 Les lots antérieurs (`noms-05` à `noms-47`) précèdent cette trace et n'y figurent pas : leurs noms
 viennent des bases Guidelime ou d'un appariement par identifiant, sans forme composée à citer.
@@ -13,6 +13,10 @@ viennent des bases Guidelime ou d'un appariement par identifiant, sans forme com
 La colonne « Forme composée vérifiée » donne l'entité du client ; celles qui portent la mention
 « Wowhead » ne sont ni dans les bases Guidelime ni dans le dump client et ne se contrôlent que sur
 Wowhead. Les autres sont vérifiées au build par `selftest_preuves`, qui lit ce fichier.
+
+`Furlbog` et `Furlbogs` sont une coquille du guide amont : le guide ecrit `*Furlbog*` la ou le
+client a `Furbolg`. L'entree rend `Furbolg`/`Furbolgs`, sans preuve a citer puisque ce n'est pas
+un nom a traduire mais une faute a corriger.
 
 Les noms propres ne sont **pas** traduits : l'entrée d'identité ne vaut que si le nom complet du PNJ
 est identique en frFR. Quand seul le prénom est conservé (`Kaylaena Springwhisper` →
@@ -106,6 +110,12 @@ est identique en frFR. Quand seul le prénom est conservé (`Kaylaena Springwhis
 | `Pillagers` | Defias Pillager | npc | Pilleur défias |
 | `Quilboars` | Bristleback Quilboar Tusk | item | Défense de huran Dos-hirsute |
 | `Totemics` | Blackwood Totemic | npc | Totémique Noirbois |
+| `King Magni's` | King Magni Bronzebeard | npc | Roi Magni Barbe-de-bronze |
+| `Archmage Tervosh's` | Archmage Tervosh | npc | Archimage Tervosh |
+| `Cronies` | Blackbreath Crony | npc | Compère de Blackbreath |
+| `Blackbreath Cronies` | voir `Cronies` | npc | Compères Blackbreath |
+| `Green Hills of Stranglethorn - Chapters` | Green Hills of Stranglethorn | item | Les vertes collines de Strangleronce |
+| `Diemetradons and Elder Diemetradons` | Diemetradon | npc | Dimeurtrodon |
 | `Rubbings` | Hive'Regal Rubbing | item | Reproduction de la Ruche'Regal |
 | `Andre Firebeard's Head` | Andre Firebeard | npc | André Barbe-en-feu |
 | `Pterrordaxes and Fledgling Pterrordaxes` | Pterrordax | npc | Pterreurdactyle |

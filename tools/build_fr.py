@@ -61,10 +61,15 @@ IRREGULIERS = (("women", "woman"), ("children", "child"), ("geese", "goose"), ("
 IRREG_SAUF = {"specimen", "regimen", "acumen", "hymen", "abdomen", "stamen", "gravamen", "bitumen"}
 RANK = re.compile(r"^(.*) \(Rank (\d+)\)$")
 # titre de guide cite dans la prose : « 16-19 Darkshore » (niveau + titre de la section guides)
-GUIDE_CITE = re.compile(r"^(\d+-\d+ )(.+)$")
+GUIDE_CITE = re.compile(r"^(\d+-\d+(?: [0-9]+)? )(.+)$")
 ABANDON = re.compile(r"^Abandon (.+)$")
+# titres des groupes de guides, utilises au footer de l'addon et cites dans la prose ; une seule
+# source, sinon les deux divergent en silence
 GROUPS = {
     "RestedXP Forever Dungeon Route (A)": "RestedXP Forever Donjons (A)",
+    "RestedXP Forever Dungeon Quests (A)": "RestedXP Forever Quêtes de donjons (A)",
+    "RestedXP Forever Speedrun (A)": "RestedXP Forever Speedrun (A)",
+    "RestedXP Forever Riverglades (A)": "RestedXP Forever Riverglades (A)",
 }
 
 PATTERNS = [
@@ -348,6 +353,11 @@ class Translator:
         m = GUIDE_CITE.match(n)
         if fr is None and m and m.group(2) in self.guides:
             return m.group(1) + self.guides[m.group(2)]
+        # titre de guide ou de groupe cite seul (« Hall of Thanes », « RestedXP Forever … (A) »)
+        if fr is None and n in self.guides:
+            return self.guides[n]
+        if fr is None and n in GROUPS:
+            return GROUPS[n]
         return fr
 
     def _resolve_name(self, n):

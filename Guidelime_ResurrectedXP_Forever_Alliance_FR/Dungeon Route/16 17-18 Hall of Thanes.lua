@@ -15,7 +15,7 @@ Guidelime.registerGuide([==[
 [A Gnome,Hunter][OC][L 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96390 Étouffer le mal dans l'œuf]
 [A Skyborne][OC][L 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96390 Étouffer le mal dans l'œuf]
 [OC][G 43.09,51.93,10 Ironforge][G 46.58,53.23,10 Ironforge][G 46.7,60.04,10 Ironforge][G 47.32,47.89,10 Ironforge]Suivre les points de passage lime dans l'ordre
-[OC][G 37.53,53.38,10 Ironforge]Descendre dans le vieux Forgefer par la salle *King Magni's*
+[OC][G 37.53,53.38,10 Ironforge]Descendre dans le vieux Forgefer par la salle *du roi Magni*
 [OC]Commencer à chercher un groupe pour le Hall of Thanes
 [OC]Se rendre à Forgefer
 [G 32.66,47.66 Ironforge]Parler à *Afadra Mur-de-Dun* \\ Accepter [QA96394 Les morts sans repos]

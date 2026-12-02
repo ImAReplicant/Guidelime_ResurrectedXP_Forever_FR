@@ -16,7 +16,7 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quêt
 [G 38,83.55 Darkshore]Tuer *Vieils ours des chardons*. Les fouiller pour leurs *Scalps* \\ Attention : ils lancent *Ravage*, une attaque instantanée infligeant 20-40 dégâts et vous mettant à terre 2 secondes \\ [QC1003,1 Bigobox 525]
 [G 41.39,80.56 Darkshore]Cliquer sur *Bigobox 525* au sol \\ Rendre [QT1003 Bigobox 525]
 [G 45,85.3 Darkshore]Parler à *Volcor* \\ Nettoyer les furbolgs près de la grotte avant de lui parler \\ Rendre [QT993 Un maître perdu] \\ Accepter [QA994 Évasion par la force]
-[G 42,81.69 Darkshore]Escorter *Volcor* \\ Après avoir passé la 3e torche en sortant de la grotte, un *Furlbog* apparaîtra des deux côtés et attaquera *Volcor* \\ À mi-chemin de la route, un *Furlbogs* apparaîtra des deux côtés et attaquera *Volcor* \\ [QC994,1 Évasion par la force]
+[G 42,81.69 Darkshore]Escorter *Volcor* \\ Après avoir passé la 3e torche en sortant de la grotte, un *Furbolg* apparaîtra des deux côtés et attaquera *Volcor* \\ À mi-chemin de la route, un *Furbolgs* apparaîtra des deux côtés et attaquera *Volcor* \\ [QC994,1 Évasion par la force]
 [G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT951 Les Reliques de Mathystra]
 [A IT13536<1][G 44.4,76.42 Darkshore]Parler à *Kerlonian Eternombre* pour lancer l'escorte \\ Ignorer cette étape s'il n'est pas là. Son respawn peut prendre jusqu'à 25 minutes \\ Quête à durée limitée : vous devez l'escorter jusqu'à son sac en 20 minutes \\ Accepter [QA5321 Le dormeur s'est éveillé]
 [A IT13536<1][G 44.38,76.3 Darkshore]Ouvrir *Coffre de Kerlonian*. Le fouiller pour *Corne de l'éveil* \\ [QC5321,1 Le dormeur s'est éveillé]

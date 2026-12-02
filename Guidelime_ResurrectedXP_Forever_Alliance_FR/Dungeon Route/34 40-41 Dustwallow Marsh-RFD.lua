@@ -77,5 +77,5 @@ Fouiller *L'Œil du Porte-froid* à côté du feu de camp \\ [QC96773,1 L'œil d
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1204 Soupe de Rochefange aux insectes]
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Accepter [QA1258 ... Et des bestioles]
 [OC][L 68.21,48.62 Dustwallow Marsh]Parler à *Capitaine Garran Vimaire* \\ Rendre [QT1287 Les déserteurs]
-[A Warlock][A IT12647][O]Si vous transportez *Un éclat de gangrechien*, finir vos rendus à Theramore et sélectionner *40-41 Désolace* sous *RestedXP Forever Dungeon Route (A)* avant *41-42 Terres ingrates*. Le guide Désolace couvre la chasse au chien de gangre et le retour vers Menara. \\ Si vous passez le détour, continuer vers *41-42 Terres ingrates*.
+[A Warlock][A IT12647][O]Si vous transportez *Un éclat de gangrechien*, finir vos rendus à Theramore et sélectionner *40-41 Désolace* sous *RestedXP Forever Donjons (A)* avant *41-42 Terres ingrates*. Le guide Désolace couvre la chasse au chien de gangre et le retour vers Menara. \\ Si vous passez le détour, continuer vers *41-42 Terres ingrates*.
 ]==], "RestedXP Forever Donjons (A) FR")
