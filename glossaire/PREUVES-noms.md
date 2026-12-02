@@ -1,18 +1,18 @@
 # Preuves des noms traduits à la main
 
-Chaque nom ajouté dans `glossaire/trad/manuel/noms-49.json` et `noms-50.json` est adossé à une
-**forme composée** du client frFR : quand le nom seul n'existe pas dans les bases, on cherche une
-entité qui le contient (« Scalding Whelp ») et son nom français donne le mot (« Dragonnet »). Le JSON
-du glossaire ne porte pas de commentaire, d'où ce fichier : il est la trace de la vérification, pas
-une entrée de la chaîne (aucun outil ne le lit).
+Chaque nom ajouté dans les lots ci-dessous est adossé à une **forme composée** du client frFR :
+quand le nom seul n'existe pas dans les bases, on cherche une entité qui le contient
+(« Scalding Whelp ») et son nom français donne le mot (« Dragonnet »). Le JSON du glossaire ne porte
+pas de commentaire, d'où ce fichier : c'est la trace de la vérification.
+
+couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`
+
+Les lots antérieurs (`noms-05` à `noms-47`) précèdent cette trace et n'y figurent pas : leurs noms
+viennent des bases Guidelime ou d'un appariement par identifiant, sans forme composée à citer.
 
 La colonne « Forme composée vérifiée » donne l'entité du client ; celles qui portent la mention
-« Wowhead » ne sont pas dans les bases Guidelime ni dans le dump client et ne peuvent être
-contrôlées que sur Wowhead. Les autres sont vérifiées au build par `selftest_preuves`.
-
-La colonne « Forme composée vérifiée » donne l'entité du client ; celles qui portent la mention
-« Wowhead » ne sont ni dans les bases Guidelime ni dans le dump client et ne se contrôlent que
-sur Wowhead. Les autres sont vérifiées au build par `selftest_preuves`.
+« Wowhead » ne sont ni dans les bases Guidelime ni dans le dump client et ne se contrôlent que sur
+Wowhead. Les autres sont vérifiées au build par `selftest_preuves`, qui lit ce fichier.
 
 Les noms propres ne sont **pas** traduits : l'entrée d'identité ne vaut que si le nom complet du PNJ
 est identique en frFR. Quand seul le prénom est conservé (`Kaylaena Springwhisper` →
@@ -105,6 +105,8 @@ est identique en frFR. Quand seul le prénom est conservé (`Kaylaena Springwhis
 | `Blood Elf` | Blood Elf Reclaimer | npc | Vengeur elfe de sang |
 | `Pillagers` | Defias Pillager | npc | Pilleur défias |
 | `Quilboars` | Bristleback Quilboar Tusk | item | Défense de huran Dos-hirsute |
+| `Totemics` | Blackwood Totemic | npc | Totémique Noirbois |
+| `Rubbings` | Hive'Regal Rubbing | item | Reproduction de la Ruche'Regal |
 | `Andre Firebeard's Head` | Andre Firebeard | npc | André Barbe-en-feu |
 | `Pterrordaxes and Fledgling Pterrordaxes` | Pterrordax | npc | Pterreurdactyle |
 | `Diemetradons and Young Diemetradons` | Diemetradon | npc | Dimeurtrodon |
@@ -151,11 +153,10 @@ Les mots ci-dessous sont de la prose : ils restent en anglais faute de forme vé
 | `Unused Scraping Vial` | objet Forever sans entrée Wowhead |
 | ` (Rank 4)`, ` (Rank 5)` | fragment de suffixe de rang, traité par la règle `RANK` quand le nom est complet |
 
-Déjà traduits après vérification : `Totemics` → **Totémiques** (`Deadwood Totemic`), `Rubbings` →
-**Reproductions** (`Hive'Regal Rubbing`), `At War` → **En guerre** (case du panneau de réputation).
+`At War` → **En guerre** : libellé d'interface du client (case du panneau de réputation), aucune
+entité à citer en preuve ; il est donc hors tableau.
 
 ## Noms communs sans forme composée
 
 `Hair` → **Cheveux** et `Feared` → **Effrayé** : aucun composé du client ne porte ces mots seuls, la
-traduction ne prête pas à confusion (état pour `Feared`, comme `Polymorphed`). Les autres fragments non traduits (`Melee`, `Unstealth`, `patrols`, `Increased Aggro
-Range`) sont des libellés techniques ou d'interface, laissés en anglais volontairement.
+traduction ne prête pas à confusion (état pour `Feared`, comme `Polymorphed`).

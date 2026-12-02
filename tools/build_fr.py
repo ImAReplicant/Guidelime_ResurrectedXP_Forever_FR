@@ -790,10 +790,14 @@ def selftest_preuves():
     if not os.path.exists(chemin):
         return
     trace = open(chemin, encoding="utf-8").read()
-    for nom in ("noms-49.json", "noms-50.json", "noms-51.json", "noms-53.json", "noms-54.json"):
+    # la liste des lots couverts est dans la trace, pas dans le code : ajouter un lot ne demande
+    # plus de toucher a build_fr.py, et les lots anterieurs a la trace sont declares une fois
+    m = re.search(r"^couvre les lots : (.+)$", trace, re.M)
+    assert m, "PREUVES-noms.md : ligne « couvre les lots : … » absente"
+    lots = [x.strip().strip("`") for x in m.group(1).split(",")]
+    for nom in lots:
         p = os.path.join(GL, "trad", "manuel", nom)
-        if not os.path.exists(p):
-            continue
+        assert os.path.exists(p), "PREUVES-noms.md annonce %r, absent de manuel/" % nom
         for cle in json.load(open(p, encoding="utf-8"))["noms"]:
             assert "`%s`" % cle in trace, "%s : %r absent de PREUVES-noms.md" % (nom, cle)
     # preuves verifiables : forme du client -> nom frFR annonce
