@@ -5,7 +5,7 @@ quand le nom seul n'existe pas dans les bases, on cherche une entité qui le con
 (« Scalding Whelp ») et son nom français donne le mot (« Dragonnet »). Le JSON du glossaire ne porte
 pas de commentaire, d'où ce fichier : c'est la trace de la vérification.
 
-couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`, `noms-58.json`, `noms-59.json`, `noms-60.json`
+couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`, `noms-58.json`, `noms-59.json`, `noms-60.json`, `noms-61.json`
 
 Les lots antérieurs (`noms-05` à `noms-47`) précèdent cette trace et n'y figurent pas : leurs noms
 viennent des bases Guidelime ou d'un appariement par identifiant, sans forme composée à citer.
@@ -231,6 +231,21 @@ mot gardé est inchangé, l'entrée d'identité est justifiée.
 `wago.tools` expose les tables DB2 en CSV avec la locale :
 `https://wago.tools/db2/AreaTable/csv?filter[ID]=exact:2101&locale=frFR`. C'est la source qui a
 tranché `Stoutlager Inn` ; elle couvre les zones, objets, créatures et quêtes du client.
+
+## Derniers noms, tous vérifiés (noms-61)
+
+| Nom du guide | Retenu | Preuve |
+|---|---|---|
+| `Increased Aggro Range` | Portée d'aggro accrue | texte d'infobulle, rendu en groupe nominal (« ont une *Portée d'aggro accrue* ») |
+| `Unstealth` | Sortir du camouflage | `Stealth` → Camouflage (sort 1787) |
+| `Four Flames` | Quatre Flammes | objet de Feralas, butin des Essences |
+| `Talrendis Point` | Halte de Talrendis | wago.tools `AreaTable` 3137, locale frFR |
+| ` (Rank 4)` / ` (Rank 5)` | (rang 4) / (rang 5) | balisage amont cassé (`Bite* (Rank 4)*`), aligné sur « rang » du reste du guide |
+| `Benny Blanco` | Benny Blaanco | npc 502 ; le guide écrit « Blanco » |
+| `REFLECT SPELLS` | Renvoi de sort | sort 23920 `Spell Reflection` |
+| `Dawwyn Songblade` | Daewyn Lame-chantante | npc 262465 ; le guide écrit « Dawwyn » |
+
+Deux fautes du guide amont sont donc corrigées au passage (`Blanco` → Blaanco, `Dawwyn` → Daewyn).
 
 ## Noms communs sans forme composée
 

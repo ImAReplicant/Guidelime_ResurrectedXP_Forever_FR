@@ -46,7 +46,7 @@ Guidelime.registerGuide([==[
 [A NightElf,Druid][XP12 Farmer jusqu'au niveau 12]
 [A NightElf,Druid][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Accepter [QA4811 Le cristal rouge]
 [A NightElf,Druid][OC][G 43.13,45.59,15 Darkshore]Entrer dans la grotte *Pierre des séléniens*
-[A NightElf,Druid][OC][L 43.5,45.97 Darkshore]Utiliser *Poussière de lune cénarienne* à *Pierre des séléniens* dans la grotte pour invoquer *Poussière de lune cénarienne* à l'entrée de la grotte[UI15208-]
+[A NightElf,Druid][OC][L 43.5,45.97 Darkshore]Utiliser *Poussière de lune cénarienne* sur *Pierre des séléniens* dans la grotte pour invoquer *Poussière de lune cénarienne* à l'entrée de la grotte[UI15208-]
 [A NightElf,Druid][G 43.09,45.55 Darkshore]Tuer *Poussière de lune cénarienne* \\ [QC6001,1 Corps et cœur][UI15208-]
 [A NightElf,Druid][G 47.31,48.68 Darkshore]Monter jusqu'à *Cristal rouge mystérieux* \\ Attention aux deux groupes de 2 *Séléniens déchaînés* à l'ouest de *Cristal rouge mystérieux* : les duos les plus proches sont liés entre eux \\ [QC4811,1 Le cristal rouge]
 [A NightElf,Druid][OC]Lancer Téléportation : Reflet-de-Lune

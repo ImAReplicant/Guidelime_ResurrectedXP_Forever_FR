@@ -49,7 +49,7 @@ Guidelime.registerGuide([==[
 [A Paladin][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter 7 *Remède tropical* à l'hôtel des ventes pour une quête plus tard dans la vallée de Strangleronce \\ Vous pourrez farmer les remèdes sur les hommes-médecine Kurzen plus tard \\ Récupérer [CI2633,7][TAR15659-]
 [A Shaman][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F]Marche de l'Ouest[TAR352-]
 [A Shaman][OC]Se rendre à l'étang de Stendel
-[A Shaman][OC]Utiliser *Sapta d'eau* à *Sanctuaire oublié* pour invoquer *Manifestation d'eau corrompue mineure*[UI6637-]
+[A Shaman][OC]Utiliser *Sapta d'eau* sur *Sanctuaire oublié* pour invoquer *Manifestation d'eau corrompue mineure*[UI6637-]
 [A Shaman][G 45.54,59.93 Westfall]Tuer *Manifestation d'eau corrompue mineure*. Le fouiller pour *Bracelets de manifestation corrompue* \\ [QC94502,1 L'appel de l'eau]
 [A Shaman,Dwarf,Skyborne][O][L 45.54,59.93 Westfall]Cliquer sur *Sanctuaire oublié* \\ Rendre [QT94502 L'appel de l'eau] \\ Accepter [QA94503 L'appel de l'eau]
 [A Shaman,Dwarf,Skyborne][O][L 46.42,59.16 Westfall]Parler à *Manifestation d'eau mineure* dans l'eau \\ Rendre [QT94503 L'appel de l'eau] \\ Accepter [QA94505 L'appel de l'eau]

@@ -9,22 +9,10 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | Element | Distincts | Traduits | Reste | Occurrences restantes |
 |---|---|---|---|---|
 | Clauses | 4440 | 4440 | 0 | 0 / 39769 (0.0%) |
-| Noms | 4117 | 4108 | 9 | 22 / 25581 (0.1%) |
+| Noms | 4117 | 4117 | 0 | 0 / 25581 (0.0%) |
 | Titres de quetes | 1507 | 1507 | 0 | 0 / 14622 (0.0%) |
 | Titres de quetes cites dans la prose | 229 | 229 | 0 | 0 / 753 (0.0%) |
 | Descriptions de guides | 4 | 4 | 0 | 0 / 123 (0.0%) |
-
-## Noms restes en anglais (9)
-
-- `Increased Aggro Range` (4)
-- `Unstealth` (4)
-- `Four Flames` (3)
-- `Talrendis Point` (3)
-- ` (Rank 4)` (2)
-- `Benny Blanco` (2)
-- `REFLECT SPELLS` (2)
-- ` (Rank 5)` (1)
-- `Dawwyn Songblade` (1)
 
 ## Noms abreges resolus par suffixe (29)
 

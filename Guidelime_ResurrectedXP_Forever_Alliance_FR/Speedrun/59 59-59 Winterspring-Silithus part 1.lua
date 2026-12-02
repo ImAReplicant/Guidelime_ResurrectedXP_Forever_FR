@@ -102,7 +102,7 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][L 49.4,49.31 Un'Goro Crater]Utiliser *Totem en argent d'Aquementas* sur *Coursembrase* pour dissiper son aura \\ Tuer *Coursembrase* \\ [QC3962,1 C'est dangereux d'y aller seul][UI11522-]
 [A Hardcore][OC][L 50.28,49.97 Un'Goro Crater]Ouvrir *Coffre orné*. Le fouiller pour *Flamme dorée* \\ [QC3962,2 C'est dangereux d'y aller seul]
 [OC][L 49.93,81.7 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante
-[OC]Utiliser *Appât de Reine Gorishi* à *Cristal de silithide Gorishi* dans la Cicatrice glissante. Vous devrez vaincre 3 vagues de *Gorishi* attaquants. Si vous tuez le dernier monstre de chaque vague À L'EXTÉRIEUR de la salle principale, vous pourrez boire/manger entre les vagues[UI11833-]
+[OC]Utiliser *Appât de Reine Gorishi* sur *Cristal de silithide Gorishi* dans la Cicatrice glissante. Vous devrez vaincre 3 vagues de *Gorishi* attaquants. Si vous tuez le dernier monstre de chaque vague À L'EXTÉRIEUR de la salle principale, vous pourrez boire/manger entre les vagues[UI11833-]
 [OC][L 43.52,81.08 Un'Goro Crater]Vaincre les 3 vagues de *Gorishi* attaquants. Utiliser la salle extérieure comme point de repli pour manger/boire entre les vagues si besoin \\ Tuer *Reine Gorishi*. La fouiller pour son *Cerveau de reine gorishi* \\ [QC4507,1 Le pion prend la reine][UI11833-]
 [A Mage][G 28.4,60.8 Un'Goro Crater]Tuer *Limons de mucus* et *Limons gluants* \\ Utiliser *Sacoche de pots à Limon vides* sur leurs cadavres \\ [QC4513,1 Un grand périple pour une petite gelée][UI11953-][UI11955-]
 [OC][G 28.71,21.43,40 Un'Goro Crater][G 29.78,10.25,40 Un'Goro Crater]Suivre les points de passage lime dans l'ordre

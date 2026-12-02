@@ -70,7 +70,7 @@ Tuer *Furbolgs Tombe-hiver*. Les fouiller pour *Flacon d'eau-de-feu vide* \\ Uti
 [A Softcore][O][L 44.66,8.1 Un'Goro Crater]Si vous avez poursuivi la chaîne facultative de Linken, parler à *Linken* \\ Rendre [QT3914 L'épée de Linken] \\ Accepter [QA3941 Un gnome dans le besoin]
 [A Softcore][O][L 41.92,2.7 Un'Goro Crater]Si vous avez poursuivi la chaîne facultative de Linken, parler à *J.D. Collie* \\ Rendre [QT3941 Un gnome dans le besoin] \\ Accepter [QA3942 Les souvenirs de Linken]
 [OC][L 45.23,5.83 Un'Goro Crater]Parler à *Gryfe* \\ Prendre le vol vers Azshara \\ (uniquement si vous êtes dans le cratère d'Un'Goro)[TAR10583-]
-[OC][L 63.08,37.16 The Barrens]Parler à *Bragok* \\ Prendre le vol vers *Talrendis Point*, à Azshara, si vous connaissez son point de vol \\ (si vous êtes à Cabestan. Si le point de vol est inconnu, suivre la route au nord en Orneval puis à l'est vers Azshara.)[TAR16227-]
+[OC][L 63.08,37.16 The Barrens]Parler à *Bragok* \\ Prendre le vol vers *Halte de Talrendis*, à Azshara, si vous connaissez son point de vol \\ (si vous êtes à Cabestan. Si le point de vol est inconnu, suivre la route au nord en Orneval puis à l'est vers Azshara.)[TAR16227-]
 [A IT11445][O][G 85.28,44.72 Ashenvale]Si l'escorte est terminée, parler à *Kayneth Mortebrise* \\ Rendre [QT4261 Esprit d'un ancien] \\ Cocher cette visite facultative si l'escorte est inachevée ou si vous la laissez pour plus tard.
 [A IT11445<1][O][L 85.28,44.72 Ashenvale]Si vous avez déjà terminé l'escorte, parler à *Kayneth Mortebrise* \\ Rendre [QT4261 Esprit d'un ancien]
 [OC][G 54.14,86.83 Felwood][L 55.97,31.97 Ashenvale]Se rendre à Gangrebois
