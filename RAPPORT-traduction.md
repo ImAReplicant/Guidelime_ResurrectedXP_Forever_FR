@@ -9,16 +9,15 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | Element | Distincts | Traduits | Reste | Occurrences restantes |
 |---|---|---|---|---|
 | Clauses | 4440 | 4440 | 0 | 0 / 39769 (0.0%) |
-| Noms | 4117 | 4080 | 37 | 95 / 25581 (0.4%) |
+| Noms | 4117 | 4086 | 31 | 83 / 25581 (0.3%) |
 | Titres de quetes | 1507 | 1507 | 0 | 0 / 14622 (0.0%) |
 | Titres de quetes cites dans la prose | 229 | 229 | 0 | 0 / 753 (0.0%) |
 | Descriptions de guides | 4 | 4 | 0 | 0 / 123 (0.0%) |
 
-## Noms restes en anglais (37)
+## Noms restes en anglais (31)
 
 - `Stoutlager Inn` (6)
 - `Blackrock Orcs` (4)
-- `Bloodsail` (4)
 - `Clue` (4)
 - `Graves` (4)
 - `Grimtotem` (4)
@@ -34,12 +33,9 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Benny Blanco` (2)
 - `Elixirs of Water Breathing` (2)
 - `Grimoire of Firebolt (Rank 2)` (2)
-- `Hive'Ashi` (2)
-- `Hornizz` (2)
 - `Jorel Windsinger` (2)
 - `Left Gear` (2)
 - `Magrami Spectres` (2)
-- `Muiredon` (2)
 - `Owlkins` (2)
 - `Polymorphed` (2)
 - `REFLECT SPELLS` (2)
@@ -51,8 +47,6 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - ` (Rank 5)` (1)
 - `Dawwyn Songblade` (1)
 - `Gnomeregan Mobs` (1)
-- `Keeshan` (1)
-- `Menara` (1)
 
 ## Noms abreges resolus par suffixe (29)
 

@@ -5,7 +5,7 @@ quand le nom seul n'existe pas dans les bases, on cherche une entité qui le con
 (« Scalding Whelp ») et son nom français donne le mot (« Dragonnet »). Le JSON du glossaire ne porte
 pas de commentaire, d'où ce fichier : c'est la trace de la vérification.
 
-couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`
+couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`, `noms-58.json`
 
 Les lots antérieurs (`noms-05` à `noms-47`) précèdent cette trace et n'y figurent pas : leurs noms
 viennent des bases Guidelime ou d'un appariement par identifiant, sans forme composée à citer.
@@ -181,6 +181,21 @@ frFR. `Graves` a été écarté : l'ancienne valeur (« Souvenirs enfouis ») es
 | `Stolen Shipments` | Cargaison volée |
 | `Moonpetal Lilies` | Lys pétale de lune |
 | `Lunar Fungi` | Champignon lunaire |
+
+## Formes courtes résolues par la forme longue (noms-58)
+
+Le guide cite parfois le PNJ sous une forme courte (`*Hornizz*`) et sous sa forme complète
+(`*Hornizz Brimbuzzle*`). Les bases Guidelime connaissent la forme complète en français : quand le
+mot gardé est inchangé, l'entrée d'identité est justifiée.
+
+| Nom du guide | Retenu | Forme longue et nom frFR des bases |
+|---|---|---|
+| `Hornizz` | Hornizz | Hornizz Brimbuzzle → Hornizz Razzkankan |
+| `Muiredon` | Muiredon | Muiredon Battleforge → Muiredon Forgeguerre |
+| `Menara` | Menara | Menara Voidrender → Menara Taillevide |
+| `Keeshan` | Keeshan | Corporal Keeshan → Caporal Keeshan |
+| `Hive'Ashi` | Ruche'Ashi | Hive'Ashi Pod → Alvéole de la Ruche'Ashi |
+| `Bloodsail` | Voile sanglante | Bloodsail Correspondence → Correspondance de la Voile sanglante |
 
 ## Noms communs sans forme composée
 
