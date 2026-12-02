@@ -90,7 +90,7 @@ Guidelime.registerGuide([==[
 [G 56.14,61.71 Teldrassil]Parler à *Corithras Ragelune* \\ Rendre [QT929 La couronne de la Terre]
 [G 56.14,61.71 Teldrassil]Parler à *Corithras Ragelune* \\ Accepter [QA933 La couronne de la Terre]
 [OC][G 42.41,67.07,50 Teldrassil]Se rendre aux bassins d'Arlithrien
-[G 42.41,67.07 Teldrassil]Utiliser *Fiole de tourmaline* au puits de lune des bassins d'Arlithrien \\ [QC933,1 La couronne de la Terre][UI5621-]
+[G 42.41,67.07 Teldrassil]Utiliser *Fiole de tourmaline remplie* au puits de lune des bassins d'Arlithrien \\ [QC933,1 La couronne de la Terre][UI5621-]
 [G 44.88,73.83 Teldrassil]Tuer *Rôdeuses Tissebois* et *Crocs-venin Tissebois*. Les fouiller pour leurs *Petites pattes d'araignée* \\ Récupérer [CI5465,7]
 [OC][G 42.61,76.18,50 Teldrassil]Se rendre au sud-ouest de Teldrassil
 [G 42.61,76.18 Teldrassil]Cliquer sur *Plante aux fruits étranges* \\ Accepter [QA930 Le fruit luminescent]

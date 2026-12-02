@@ -9,7 +9,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | Element | Distincts | Traduits | Reste | Occurrences restantes |
 |---|---|---|---|---|
 | Clauses | 4440 | 4440 | 0 | 0 / 39769 (0.0%) |
-| Noms | 4117 | 4080 | 37 | 93 / 25581 (0.4%) |
+| Noms | 4117 | 4080 | 37 | 95 / 25581 (0.4%) |
 | Titres de quetes | 1507 | 1507 | 0 | 0 / 14622 (0.0%) |
 | Titres de quetes cites dans la prose | 229 | 229 | 0 | 0 / 753 (0.0%) |
 | Descriptions de guides | 4 | 4 | 0 | 0 / 123 (0.0%) |
@@ -19,24 +19,25 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Stoutlager Inn` (6)
 - `Blackrock Orcs` (4)
 - `Bloodsail` (4)
+- `Clue` (4)
+- `Graves` (4)
 - `Grimtotem` (4)
 - `Increased Aggro Range` (4)
 - `Melee` (4)
 - `Unstealth` (4)
-- `Unused Scraping Vial` (4)
 - `Zanzils` (4)
 - `patrols` (4)
 - `Four Flames` (3)
 - `Talrendis Point` (3)
 - ` (Rank 4)` (2)
+- `Aamelia Windfield's` (2)
 - `Benny Blanco` (2)
 - `Elixirs of Water Breathing` (2)
-- `Grabbing Branch` (2)
 - `Grimoire of Firebolt (Rank 2)` (2)
 - `Hive'Ashi` (2)
 - `Hornizz` (2)
+- `Jorel Windsinger` (2)
 - `Left Gear` (2)
-- `Left and Right Battery` (2)
 - `Magrami Spectres` (2)
 - `Muiredon` (2)
 - `Owlkins` (2)
@@ -46,7 +47,6 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Shells` (2)
 - `Skullsplitter Trolls` (2)
 - `Spirit Stone` (2)
-- `Ve'han` (2)
 - `Zac` (2)
 - ` (Rank 5)` (1)
 - `Dawwyn Songblade` (1)

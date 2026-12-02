@@ -39,7 +39,7 @@ Tuer *Archaedas* \\ Cliquer sur *Les disques de Norgannon* \\ Accepter [QA2278 L
 Parler à *Gardien du savoir de Norgannon* \\ [QC2278,1 Les Disques de platine]
 Cliquer sur *Les disques de Norgannon* \\ Rendre [QT2278 Les Disques de platine] \\ Accepter [QA2279 Les Disques de platine] \\ Après avoir reçu les disques, remercier votre groupe et le quitter. La téléportation d'instance d'une minute vous emmène au cimetière des Terres ingrates.
 [O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT709 La solution à la malédiction]
-[O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Accepter [QA727 L'Abrégé de Yagyin à Forgefer]
+[O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Accepter [QA727 Aller à Forgefer chercher le « Sommaire de Yagyin »]
 [G 53.42,43.39 Badlands]Parler à *Prospecteur Ryedol* \\ Rendre [QT723 Espérance en la foi] \\ Accepter [QA724 Espérance en la foi]
 [OC][G 46.78,78.09 Loch Modan][L 49.52,9.83 Badlands]Se rendre à Loch Modan
 [O][G 65.93,65.62 Loch Modan]Parler à *Prospecteur Baguefer* \\ Rendre [QT704 Le destin d'Agmond]
@@ -50,7 +50,7 @@ Cliquer sur *Les disques de Norgannon* \\ Rendre [QT2278 Les Disques de platine]
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Rendre [QT2240 La Chambre secrète]
 [O][L 74.18,9.37 Ironforge]Parler à *Krom Rudebras* \\ Rendre [QT1360 Des Trésors à recouvrer]
 [G 77.54,11.83 Ironforge][G 77.34,9.71 Ironforge]Parler à *Historien Karnik* et *Conseiller Belgrum* \\ Rendre [QT724 Espérance en la foi] \\ Accepter [QA725 Avertir de la menace] \\ Rendre [QT725 Avertir de la menace] \\ Accepter [QA726 Avertir de la menace] \\ Rendre [QT726 Avertir de la menace]
-[O][L 50.83,5.62 Ironforge]Dans Forlorn Cavern, parler à *Gerrig Poigne-d'os* \\ Rendre [QT727 L'Abrégé de Yagyin à Forgefer]
+[O][L 50.83,5.62 Ironforge]Dans Forlorn Cavern, parler à *Gerrig Poigne-d'os* \\ Rendre [QT727 Aller à Forgefer chercher le « Sommaire de Yagyin »]
 [G 33.87,59.14 Ironforge]Parler à *Dinita Mantepierre* \\ Rendre [QT2439 Les Disques de platine]
 [O][L 36.38,3.61 Ironforge]Parler à *Talvash del Kissel* \\ (suite du Collier brisé 3/3 — s'active après avoir accepté *Le Prix de la Connaissance*) \\ Apporter 5 *Barres d'argent* à *Talvash del Kissel* \\ Si vous ne pouvez pas les obtenir, abandonner cette quête \\ [QC2199,1 Le Prix de la Connaissance] \\ Rendre [QT2199 Le Prix de la Connaissance] \\ Cocher cette étape si vous reportez cette visite.
 [O][L 36.38,3.61 Ironforge]Parler à *Talvash del Kissel* \\ (suite du Collier brisé 2/3 — s'active après avoir rendu *Le Collier brisé*) \\ Accepter [QA2199 Le Prix de la Connaissance] \\ Cocher cette étape si vous reportez cette visite.

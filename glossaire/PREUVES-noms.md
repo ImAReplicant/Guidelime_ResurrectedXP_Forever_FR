@@ -5,7 +5,7 @@ quand le nom seul n'existe pas dans les bases, on cherche une entité qui le con
 (« Scalding Whelp ») et son nom français donne le mot (« Dragonnet »). Le JSON du glossaire ne porte
 pas de commentaire, d'où ce fichier : c'est la trace de la vérification.
 
-couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`
+couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`
 
 Les lots antérieurs (`noms-05` à `noms-47`) précèdent cette trace et n'y figurent pas : leurs noms
 viennent des bases Guidelime ou d'un appariement par identifiant, sans forme composée à citer.
@@ -166,6 +166,21 @@ Les mots ci-dessous sont de la prose : ils restent en anglais faute de forme vé
 
 `At War` → **En guerre** : libellé d'interface du client (case du panneau de réputation), aucune
 entité à citer en preuve ; il est donc hors tableau.
+
+## Noms relevés par un dump client antérieur (noms-57)
+
+Ces six noms viennent du dump client précédent : leurs identifiants ne sont pas revenus lors du
+dernier relevé (331 créatures non chargées par le client), mais les valeurs sont celles du client
+frFR. `Graves` a été écarté : l'ancienne valeur (« Souvenirs enfouis ») est un objectif de quête.
+
+| Nom du guide | Retenu |
+|---|---|
+| `Enchanted Agate` | Agate enchantée |
+| `Gyromast's Key` | Clé de Gyromast |
+| `Wood Bundle` | Tas de bois |
+| `Stolen Shipments` | Cargaison volée |
+| `Moonpetal Lilies` | Lys pétale de lune |
+| `Lunar Fungi` | Champignon lunaire |
 
 ## Noms communs sans forme composée
 

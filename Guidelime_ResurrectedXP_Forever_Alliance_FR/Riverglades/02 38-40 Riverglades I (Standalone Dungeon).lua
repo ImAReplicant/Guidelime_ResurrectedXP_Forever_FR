@@ -28,7 +28,7 @@ Guidelime.registerGuide([==[
 [G 63.45,80.56 Riverglades]Parler à *Bertrand Front-de-fer*. \\ Accepter [QA95943 Calvaire de contremaître]
 [G 63.03,79.45,30 Riverglades][G 61.16,79.74,30 Riverglades][G 54.89,72.99 Riverglades]Parler à *Benjy Charron*. \\ Rendre [QT94613 Mon royaume pour un cheval] \\ Accepter [QA94615 Sabot-age] \\ Accepter [QA94614 Démons d'eau douce]
 [G 55.18,75.54 Riverglades]Cliquer sur *Ballot de foin*. \\ Tuer les *Factionnaires de la moisson* proches si besoin pour atteindre le foin. \\ [QC95156,1 Empaillés et embrochés]
-[G 54.33,77.88 Riverglades]Cliquer sur *Trouver des indices*. \\ [QC94615,1 Sabot-age]
+[G 54.33,77.88 Riverglades]Cliquer sur *Clue*. \\ [QC94615,1 Sabot-age]
 [G 54.9,73.05 Riverglades]Parler à *Benjy Charron*. \\ Rendre [QT94615 Sabot-age] \\ Accepter [QA94617 Vils coyotes] \\ Accepter [QA94618 Les montures en fuite de Charron]
 [OC]Tuer *Ecumeur du Crépuscule*. \\ [QC94877,1 Sauver Clairsoleil]
 [G 51.08,57.23 Riverglades]Cliquer sur *Caisse de contremaître* dans la brouette cassée. \\ [QC95943,1 Calvaire de contremaître]
@@ -38,7 +38,7 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. Récupérer *Charmes du Crépuscule* sur les néophytes et les ombremages. \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ Garder *Journal du maréchal de camp* s'il tombe.
 [G 52.77,42.36 Riverglades]Parler à *Fermier Elbrim*. \\ Accepter [QA94829 Nos pertes]
 [OC][L 46.79,47.34 Riverglades]Tuer *Pillards du Crépuscule*. Les fouiller pour *Souvenirs des fermiers*. \\ Récupérer [CI266148,5] \\ (moins si certains comptent déjà pour Nos pertes)
-Placer *Souvenirs des fermiers* sur *Souvenirs enfouis* à l'ouest de Elbrim's Farm \\ [QC94829,1 Nos pertes]
+Placer *Souvenirs des fermiers* sur *Graves* à l'ouest de Elbrim's Farm \\ [QC94829,1 Nos pertes]
 [G 52.78,42.34 Riverglades]Parler à *Fermier Elbrim*. \\ Rendre [QT94829 Nos pertes] \\ Accepter [QA94858 Tout ce qu'il reste]
 [G 53.61,44.89 Riverglades]Tuer *Fermières converties* dans la hutte. Les fouiller pour *Médaillon endommagé*. \\ [QC94858,2 Tout ce qu'il reste]
 [G 53.73,44.81 Riverglades]Cliquer sur *Poupée abandonnée* \\ [QC94858,1 Tout ce qu'il reste]

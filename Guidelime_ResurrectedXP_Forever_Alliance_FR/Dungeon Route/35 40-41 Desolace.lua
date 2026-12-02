@@ -61,7 +61,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 71.46,56.3 Dustwallow Marsh]Prendre le bateau vers le port de Menethil
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
-[A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter *Rune de téléportation* si nécessaire \\ Récupérer [CI17031,10][TAR5151-]
+[A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter *Runes de téléportation* si nécessaire \\ Récupérer [CI17031,10][TAR5151-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Aller à l'endroit indiqué
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers Forgefer[TAR1571-]
 ]==], "RestedXP Forever Donjons (A) FR")

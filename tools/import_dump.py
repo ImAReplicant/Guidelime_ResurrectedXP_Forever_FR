@@ -98,6 +98,11 @@ def main():
     for en, fr in auto_noms.items():
         rev.setdefault(fr, set()).add(en)
     dirty = re.compile(r"[0-9:/|;]")
+    # un objectif de quete rend parfois une consigne (« Parler a l'ouvrier ») la ou le guide
+    # attend un nom : on la refuse plutot que de l'afficher a la place du nom
+    verbe = re.compile(r"^(Parler|Tuer|Utiliser|Récupérer|Recuperer|Apporter|Rendre|Aller|"
+                       r"Chercher|Trouver|Détruire|Detruire|Ouvrir|Cliquer|Collecter|Récolter|"
+                       r"Lire|Suivre|Escorter|Sauver|Aider|Ramener|Livrer|Attendre|Voir)\b")
     claims = rivaux(name_ids)
     # un compteur par cause : un nom reste en anglais pour trois raisons differentes, et la
     # correction n'est pas la meme
@@ -113,10 +118,17 @@ def main():
         fr = dump.get(key)
         if not fr:
             continue
+        # le client prefixe les objets inutilises par « [INUTILISÉ] » : le crochet ouvrirait une
+        # balise dans le guide (« utiliser *[INUTILISÉ] Fiole rayée* » casse le fichier Lua)
+        fr = re.sub(r"^\s*\[[^\]]*\]\s*", "", fr).strip()
+        if "[" in fr or "]" in fr:
+            continue
         # un objectif de quete ne doit fournir qu'un nom propre, pas "Tuer X: 20/20" ni
-        # une phrase entiere ("Aider le Puant a recolter les Feuilles de Haricots des marais")
+        # une phrase entiere ("Aider le Puant a recolter les Feuilles de Haricots des marais"),
+        # ni une consigne ("Parler a l'ouvrier" pour « Peasant »)
         if key.startswith("questobj:"):
-            if dirty.search(fr) or abs(len(fr.split()) - len(name.split())) > 2:
+            if dirty.search(fr) or verbe.search(fr) \
+                    or abs(len(fr.split()) - len(name.split())) > 2:
                 continue
         # l'identifiant porte un autre nom anglais dans les bases : la paire est fausse
         known = en_ids.get(key)

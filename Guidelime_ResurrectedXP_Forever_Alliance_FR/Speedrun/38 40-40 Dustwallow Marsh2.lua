@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Taillevide* \\ Accepter [QA1799 Fragments de l'Orbe d'Orahil] \\ Cocher cette étape si Menara ne la propose pas.
 [A Warlock][G 62.63,35.5 The Barrens]Parler à *Strahad Farsan* \\ Rendre [QT4487 Invoquer un Palefroi corrompu]
 [A Warlock][G 62.63,35.5 The Barrens]Parler à *Strahad Farsan* \\ Accepter [QA4490 Invoquer un Palefroi corrompu] \\ Rendre [QA4490-][QT4490 Invoquer un Palefroi corrompu]
-[A Warlock][O][L 62.64,35.3 The Barrens]Si vous voulez la voie du chien de gangre, parler à *Acolyte Wytula* et accepter [QA4962 Un éclat de gangrechien]. Si vous préférez la voie infernale, parler à *Acolyte Magaz* dans la même tour pour la partie facultative [QA4963 Un éclat d'infernal]. Cocher cette offre facultative si vous avez choisi l'autre voie ou aucune.[TAR6252-]
+[A Warlock][O][L 62.64,35.3 The Barrens]Si vous voulez la voie du chien de gangre, parler à *Acolyte Wytula* et accepter [QA4962 Un éclat de gangrechien]. Si vous préférez la voie infernale, parler à *Acolyte Magaz* dans la même tour pour la partie facultative [QA4963 Eclat d'Infernal]. Cocher cette offre facultative si vous avez choisi l'autre voie ou aucune.[TAR6252-]
 [A Warlock][G 67.48,51.3,65 Dustwallow Marsh]Retourner à Theramore. Prendre le vol depuis *Bragok* à Cabestan ou un autre itinéraire si vous n'avez pas le point de vol.
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Parler à *Docteur Gustaf VanHowzen* \\ Accepter [QA6624 Triage]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Canaliser *Bandage de Triage* sur *Soldats de l'Alliance*. Priorité à *Bandage de Triage* d'abord \\ [QC6624,1 Triage][UI16991-]

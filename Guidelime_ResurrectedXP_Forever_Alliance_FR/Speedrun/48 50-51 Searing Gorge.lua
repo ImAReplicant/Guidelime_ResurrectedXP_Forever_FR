@@ -77,7 +77,7 @@ Guidelime.registerGuide([==[
 [OC][L 18.19,84.03 Loch Modan]Parler à *Montagnarde Minigravillon* \\ Accepter [QA3182 Titre de propriété]
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
-[A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter 10 *Rune de téléportation* chez elle \\ Récupérer [CI17031,10][TAR5151-]
+[A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter 10 *Runes de téléportation* chez elle \\ Récupérer [CI17031,10][TAR5151-]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][OC][L 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 52)[TAR12042-]
 [A Warrior,Rogue]Retourner à l'auberge [H Stormwind] \\ Acheter de la nourriture si nécessaire
