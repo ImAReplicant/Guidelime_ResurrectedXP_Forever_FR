@@ -790,7 +790,7 @@ def selftest_preuves():
     if not os.path.exists(chemin):
         return
     trace = open(chemin, encoding="utf-8").read()
-    for nom in ("noms-49.json", "noms-50.json", "noms-51.json", "noms-53.json"):
+    for nom in ("noms-49.json", "noms-50.json", "noms-51.json", "noms-53.json", "noms-54.json"):
         p = os.path.join(GL, "trad", "manuel", nom)
         if not os.path.exists(p):
             continue

@@ -135,12 +135,24 @@ est identique en frFR. Quand seul le prénom est conservé (`Kaylaena Springwhis
 niveau et reprend la section `guides`. Une seule source pour le nom de zone, donc
 aucune dérive possible entre la prose et les balises `[N]`.
 
-## Libellés laissés en anglais
+## Noms restés en anglais
 
-Ces fragments ne sont pas des noms de jeu traduisibles : ce sont des libellés techniques,
-des états ou des titres de guides internes. Ils restent en anglais volontairement.
+Ce ne sont pas des libellés techniques : aucune contrainte du guide n'impose l'anglais. Ce qui ne doit
+jamais être traduit, c'est le **contenu des balises** (`[G]`, `[L]`, `[A]`, `[GA]`, `[F]`, `[P]`,
+`[S]`, `[H]`, `[N]`, `[NX]`, `[LI]`, `[QA]`, `[QT]`, `[QC]`, `[QO]`), que `validate.py` contrôle.
+Les mots ci-dessous sont de la prose : ils restent en anglais faute de forme vérifiée.
 
-`Increased Aggro Range`, `Melee`, `Unstealth`, `patrols`, `At War`, `Four Flames`, `REFLECT SPELLS`, `Polymorphed`, `Rubbings`, `Totemics`, `Left Gear`, `Right Gear`, `Left and Right Battery`, `Unused Scraping Vial`, ` (Rank 4)`, ` (Rank 5)`
+| Nom | Raison |
+|---|---|
+| `Increased Aggro Range` | texte d'infobulle d'une capacité, pas une entité : absent de Wowhead comme des bases |
+| `REFLECT SPELLS` | texte d'aura affiché par le client, non référencé comme entité |
+| `Melee`, `Unstealth`, `patrols`, `Polymorphed` | verbes et états employés en prose, aucune forme client à citer |
+| `Four Flames`, `Left Gear`, `Right Gear`, `Left and Right Battery` | objets Forever sans entrée Wowhead |
+| `Unused Scraping Vial` | objet Forever sans entrée Wowhead |
+| ` (Rank 4)`, ` (Rank 5)` | fragment de suffixe de rang, traité par la règle `RANK` quand le nom est complet |
+
+Déjà traduits après vérification : `Totemics` → **Totémiques** (`Deadwood Totemic`), `Rubbings` →
+**Reproductions** (`Hive'Regal Rubbing`), `At War` → **En guerre** (case du panneau de réputation).
 
 ## Noms communs sans forme composée
 

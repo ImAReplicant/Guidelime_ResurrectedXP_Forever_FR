@@ -60,7 +60,7 @@ Guidelime.registerGuide([==[
 [G 51.68,45.1 Moonglade]Parler à *Rabine Saturna* \\ Rendre [QT6762 Rabine Saturna] \\ Accepter [QA1124 La dévastation]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][G 48.1,67.35 Moonglade]Parler à *Sindrayl* \\ Prendre le [P Moonglade] Point de vol[TAR10897-]
 [A Hardcore][L 48.1,67.35 Moonglade][TAR10897-]Parler à *Sindrayl* \\ Prendre le vol vers Gangrebois [F Talonbranch Glade]
-[A Softcore][OC][L 49.4,31 Felwood]Retourner dans la grotte *Furbolg* \\ Ouvrir votre panneau de réputation et cocher « *At War* » avec le fort des Timbermaw \\ Dès que le canal Général passe à Gangrebois, mourir volontairement sur les *Furbolgs* \\ Mourir et réapparaître auprès du Gardien des esprits à Gangrebois[TAR6491-]
+[A Softcore][OC][L 49.4,31 Felwood]Retourner dans la grotte *Furbolg* \\ Ouvrir votre panneau de réputation et cocher « *En guerre* » avec le fort des Timbermaw \\ Dès que le canal Général passe à Gangrebois, mourir volontairement sur les *Furbolgs* \\ Mourir et réapparaître auprès du Gardien des esprits à Gangrebois[TAR6491-]
 [A Softcore][OC][G 40.84,66.78 Felwood]Aller à l'endroit indiqué
 [A Softcore][OC][L 40.84,66.78 Felwood]Continuer vers le sud jusqu'à la mare de gelée. S'assurer d'être à l'emplacement de la flèche \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [OC][L 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5242 Un coup final]

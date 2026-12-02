@@ -9,12 +9,12 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | Element | Distincts | Traduits | Reste | Occurrences restantes |
 |---|---|---|---|---|
 | Clauses | 4440 | 4440 | 0 | 0 / 39769 (0.0%) |
-| Noms | 4117 | 4063 | 54 | 121 / 25581 (0.5%) |
+| Noms | 4117 | 4066 | 51 | 114 / 25581 (0.4%) |
 | Titres de quetes | 1507 | 1507 | 0 | 0 / 14622 (0.0%) |
 | Titres de quetes cites dans la prose | 229 | 229 | 0 | 0 / 753 (0.0%) |
 | Descriptions de guides | 4 | 4 | 0 | 0 / 123 (0.0%) |
 
-## Noms restes en anglais (54)
+## Noms restes en anglais (51)
 
 - `Stoutlager Inn` (6)
 - `Blackrock Orcs` (4)
@@ -26,7 +26,6 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `Unused Scraping Vial` (4)
 - `Zanzils` (4)
 - `patrols` (4)
-- `At War` (3)
 - `Four Flames` (3)
 - `Talrendis Point` (3)
 - ` (Rank 4)` (2)
@@ -51,11 +50,9 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 - `RestedXP Forever Riverglades (A)` (2)
 - `RestedXP Forever Speedrun (A)` (2)
 - `Right Gear` (2)
-- `Rubbings` (2)
 - `Shells` (2)
 - `Skullsplitter Trolls` (2)
 - `Spirit Stone` (2)
-- `Totemics` (2)
 - `Ve'han` (2)
 - `Zac` (2)
 - ` (Rank 5)` (1)

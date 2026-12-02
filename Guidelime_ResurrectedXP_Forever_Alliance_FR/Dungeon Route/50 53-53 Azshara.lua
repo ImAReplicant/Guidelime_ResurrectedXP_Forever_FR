@@ -18,7 +18,7 @@ Guidelime.registerGuide([==[
 [G 56.55,28.36,30 Azshara]Ouvrir *Equipement de Kim'jael*. Le fouiller pour *Boussole de Kim'Jael*, *Lunette de Kim'Jael*, *Poulet farci de Kim'Jael* et *Wizzlegoober de Kim'Jael* \\ Les caisses de *Equipement de Kim'jael* sont dispersées dans le camp *Elfe de sang* \\ [QC3601,1 Kim'jael évidemment !] \\ [QC3601,2 Kim'jael évidemment !] \\ [QC3601,3 Kim'jael évidemment !] \\ [QC3601,4 Kim'jael évidemment !]
 [G 53.45,21.82 Azshara]Parler à *Kim'jael* \\ Rendre [QT3601 Kim'jael évidemment !] \\ Accepter [QA5534 L'équipement "manquant" de Kim'jael]
 [O]Tuer *Myrmidons Fouettes-bile* et *Sirènes Fouettes-bile*. Les fouiller pour *Une rune* \\ [QC5534,1 L'équipement "manquant" de Kim'jael]
-[G 39.57,50.32 Azshara][G 36.95,53.18 Azshara][G 39.33,55.42 Azshara][G 42.34,64.14 Azshara]Cliquer sur *Runes*. Les fouiller pour *Rubbings* \\ [QC3449,2 Les runes des arcanes] \\ [QC3449,1 Les runes des arcanes] \\ [QC3449,3 Les runes des arcanes] \\ [QC3449,4 Les runes des arcanes]
+[G 39.57,50.32 Azshara][G 36.95,53.18 Azshara][G 39.33,55.42 Azshara][G 42.34,64.14 Azshara]Cliquer sur *Runes*. Les fouiller pour *Reproductions* \\ [QC3449,2 Les runes des arcanes] \\ [QC3449,1 Les runes des arcanes] \\ [QC3449,3 Les runes des arcanes] \\ [QC3449,4 Les runes des arcanes]
 [G 46,52.8 Azshara]Tuer *Myrmidons Fouettes-bile* et *Sirènes Fouettes-bile*. Les fouiller pour *Une rune* \\ [QC5534,1 L'équipement "manquant" de Kim'jael]
 [G 53.45,21.82 Azshara]Parler à *Kim'jael* \\ Rendre [QT5534 L'équipement "manquant" de Kim'jael]
 [A Hunter][G 57.2,21.2,80 Azshara]Tuer *Coursiers Sabots-de-mousse*. Les fouiller pour leurs *Ramures de coursier parfaite* \\ [QC8153,1 La ramure de coursier]

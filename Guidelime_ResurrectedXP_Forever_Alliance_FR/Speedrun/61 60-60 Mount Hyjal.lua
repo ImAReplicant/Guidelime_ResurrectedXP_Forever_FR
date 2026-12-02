@@ -149,7 +149,7 @@ Guidelime.registerGuide([==[
 [O]Fouiller *Mousse voile-de-lune* dans les arbres en allant vers les furbolgs Deadwood \\ [QC93825,1 Bénédictions liées par l'écorce]
 [OC][G 20.74,77.58,20 Mount Hyjal]Passer par ce point de passage
 [OC][G 21.02,74.28,20 Mount Hyjal]Sortir de la grotte
-[G 30.1,78.4,50 Mount Hyjal]Tuer *Soignes-gangrène mort-bois* et *Totemics* \\ [QC93826,2 Semer la mort au bois] \\ [QC93826,1 Semer la mort au bois]
+[G 30.1,78.4,50 Mount Hyjal]Tuer *Soignes-gangrène mort-bois* et *Totémiques* \\ [QC93826,2 Semer la mort au bois] \\ [QC93826,1 Semer la mort au bois]
 [G 35.3,74.2,30 Mount Hyjal]Tuer *Chouettes d'Hyjal*. Les fouiller pour leurs *Plumes* \\ Fouiller tous les *Nids de chouette d'Hyjal* que vous voyez pour *Plumes* \\ Les *Nids de chouette d'Hyjal* se trouvent dans les arbres courts à feuilles jaunes \\ [QC95027,1 Vol de plumes]
 [G 35.26,77.62 Mount Hyjal]Fouiller *Mousse voile-de-lune* dans les arbres en revenant vers la tanière \\ [QC93825,1 Bénédictions liées par l'écorce]
 [OC][G 21.02,74.28,20 Mount Hyjal]Passer par ce point de passage
