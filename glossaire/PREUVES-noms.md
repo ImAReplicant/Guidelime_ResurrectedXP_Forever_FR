@@ -201,17 +201,17 @@ mot gardé est inchangé, l'entrée d'identité est justifiée.
 
 | Nom du guide | Retenu | Justification |
 |---|---|---|
-| `Clue` | Indice | mot commun |
-| `patrols` | patrouilles | mot commun |
-| `Graves` | Tombes | `Yuriv's Tombstone` → Tombe de Yuriv |
+| `Clue` | Indice | mot commun, objet Forever absent des bases et du dump : à confirmer en jeu |
+| `patrols` | les patrouilles | mot commun, avec l'article pour que la consigne se lise |
+| `Graves` | Tombes | client : « Rendez-vous à la tombe », « La tombe effritée » |
 | `Melee` | Corps à corps | terme du client (école de dégâts) |
 | `Polymorphed` | Métamorphosé | état |
 | `Shells` | Carapaces | `Hardened Shells` → Les carapaces durcies |
 | `Blackrock Orcs` | Orcs Blackrock | « Profondeurs de Blackrock » déjà au glossaire |
-| `Zanzils` | Zanzils | `The Touch of Zanzil` → Le toucher de Zanzil |
+| `Zanzils` | Zanzils | identité : le client conserve « Zanzil » (Le toucher de Zanzil) ; le pluriel du guide désigne ses sbires |
 | `Skullsplitter Trolls` | Trolls Skullsplitter | `Skullsplitter Speaker` → Porte-parole Skullsplitter |
 | `Grimtotem` | Totem sinistre | `Grimtotem Spying` → Espionner le Totem sinistre |
-| `Grimoire of Firebolt (Rank 2)` | Grimoire d'Éclair de feu (rang 2) | Wowhead : `Firebolt` → Éclair de feu |
+| `Grimoire of Firebolt (Rank 2)` | Grimoire de Trait de feu (rang 2) | aligné sur le glossaire (`clauses-07` : Firebolt → Trait de feu) ; Wowhead dit « Éclair de feu », écart assumé pour ne pas nommer deux fois le même sort |
 | `Aamelia Windfield's` | d'Aamelia Champ-des-Vents | nom relevé par le dump (la consigne l'entourant a été rejetée) |
 | `Jorel Windsinger` | Jorel Chantelevent | idem |
 | `Gnomeregan Mobs` | Monstres de Gnomeregan | composition : le type se traduit, le lieu est conservé |
