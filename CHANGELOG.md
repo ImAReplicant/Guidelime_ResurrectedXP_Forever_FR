@@ -11,6 +11,14 @@ La section d'une version est lue par les joueurs : les détails d'outillage (`gl
 
 Guides anglais mis à jour ; traduction française régénérée sur cette version.
 
+### Traduit
+- Toutes les instructions des guides sont désormais en français : plus aucune consigne laissée en
+  anglais (414 clauses à la montée en 1.9.3).
+- Les titres de quêtes sont entièrement traduits, y compris ceux des nouveaux donjons de la 1.9.3.
+- Les noms propres suivent le client français : sorts, PNJ et objets des nouvelles zones, factions
+  comprises (« Furbolgs Noirbois », « Satyres Fielfurie », « Orcs Gueules-de-Dragon »). Il reste
+  moins de 0,5 % de noms affichés en anglais, faute d'équivalent dans le client.
+
 ## [1.8.0-fr.7] — 2026-11-28
 
 ### Corrigé

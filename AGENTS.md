@@ -118,9 +118,11 @@ rouge (`release.py --selftest` exige cette section). La section créée est un *
   ni `[F …]`/`[P …]` (clés de recherche de Guidelime). `[S …]`/`[H …]` restent en anglais par choix.
 - Pas de commentaire dans le code Python/Lua produit ; les commentaires existants expliquent un « pourquoi ».
   Le JSON du glossaire n'en porte pas non plus : la justification d'un nom ajouté à la main va dans
-  `glossaire/PREUVES-noms.md` (table nom → forme composée du client → `type:id`), que la chaîne ne lit pas.
+  `glossaire/PREUVES-noms.md` (nom → forme composée du client → preuve → nom frFR). Le fichier est lu par
+  `build_fr.py --selftest` : un lot de noms absent de sa ligne « couvre les lots », ou une preuve qui
+  contredit les bases, fait échouer le build.
 - `glossaire/trad/` est fusionné **par paliers**, pas par nom de fichier : `manuel/`, puis `machine/`
-  (`wowhead.json`, `client.json`, `sv.json`), puis `correction/`. Une clé du palier suivant écrase celle
+  (`wowhead.json`, `wowhead-quetes.json`, `client.json`, `sv.json`), puis `correction/`. Une clé du palier suivant écrase celle
   du précédent ; le nom d'un fichier ne porte aucune priorité. `merge_trad()` **fait échouer le build**
   dès que deux fichiers du palier `manuel/` donnent des valeurs différentes pour la même clé (une clé
   recopiée à l'identique passe). Une source machine qui écrase une entrée de `manuel/` est annoncée sans

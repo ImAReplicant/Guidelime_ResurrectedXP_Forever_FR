@@ -9,6 +9,7 @@ couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`
 
 Les lots antérieurs (`noms-05` à `noms-47`) précèdent cette trace et n'y figurent pas : leurs noms
 viennent des bases Guidelime ou d'un appariement par identifiant, sans forme composée à citer.
+anterieurs a la trace : `noms-05.json`, `noms-11.json`, `noms-28.json`, `noms-40.json`, `noms-43.json`, `noms-44.json`, `noms-45.json`, `noms-46.json`, `noms-47.json`
 
 La colonne « Forme composée vérifiée » donne l'entité du client ; celles qui portent la mention
 « Wowhead » ne sont ni dans les bases Guidelime ni dans le dump client et ne se contrôlent que sur

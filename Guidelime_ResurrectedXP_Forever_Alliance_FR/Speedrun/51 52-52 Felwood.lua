@@ -56,7 +56,7 @@ Guidelime.registerGuide([==[
 [G 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Accepter [QA5155 Les forces de Jaedenar]
 [G 50.89,81.62 Felwood]Parler à *Taronn Plume-rouge* \\ Accepter [QA5156 Enquête sur la corruption]
 [G 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Accepter [QA4421 La corruption des Jadefeu]
-[G 37.34,66.91,60 Felwood][G 32.23,67.1,60 Felwood]Tuer *Gangreliges Jadefeus*, *Traqueurs des ombres Jadefeu*, *Voleurs Jadefeus* et *Xavathras* \\ [QC4421,1 La corruption des Jadefeu] \\ [QC4421,2 La corruption des Jadefeu] \\ [QC4421,3 La corruption des Jadefeu] \\ [QC4421,4 La corruption des Jadefeu]
+[G 37.34,66.91,60 Felwood][G 32.23,67.1,60 Felwood]Tuer *Gangreliges Jadefeus*, *Traqueurs des ombres Jadefeus*, *Voleurs Jadefeus* et *Xavathras* \\ [QC4421,1 La corruption des Jadefeu] \\ [QC4421,2 La corruption des Jadefeu] \\ [QC4421,3 La corruption des Jadefeu] \\ [QC4421,4 La corruption des Jadefeu]
 [A Warlock][OR][O][L 39.45,84.55 Felwood]Tuer *Satyres Jadefeus* et *Gangreliges Jadefeus*. Les fouiller pour du tissu gangrené \\ Récupérer [QC8419-][QC8420-][CI14256,1] Cocher ce rappel si vous quittez Gangrebois sans la quête de classe.
 [OC]Ouvrir *Caisse de pots de Limon vides* \\ Récupérer [CI11914,6] \\ Récupérer [CI11948,6][UI11912-]
 [G 40.77,66.86 Felwood]Tuer *Limons maudits* \\ Utiliser *Pot de Limon maudit vide* sur leurs cadavres \\ [QC4512,1 Un grand périple pour une petite gelée][UI11912-][UI11914-]
@@ -74,8 +74,8 @@ Guidelime.registerGuide([==[
 [G 42.08,47.29 Felwood]Cliquer sur *Statue de Malorn* dans le bassin \\ Accepter [QA86611 Le colifichet du seigneur cerf]
 [G 41.54,43.01,50 Felwood][G 41.1,41.06 Felwood]Tuer *Bêtes d'entropie* et *Horreurs d'entropie* \\ [QC5156,1 Enquête sur la corruption] \\ [QC5156,2 Enquête sur la corruption] \\ [QC5156,3 Enquête sur la corruption]
 [G 38.98,22.31 Felwood]Tuer *Xavaric*. Le fouiller pour *Flûte de Xavaric* \\ Utiliser *Flûte de Xavaric* pour lancer la quête \\ [QC4906,4 Plus de corruption] \\ Accepter [QA939 Flûte de Xavaric][UI11668-]
-[G 38.98,22.31,70 Felwood]Tuer *Implorateurs de l'enfer Jadefeu*, *Traîtres Jadefeus* et *Entourloupeur Jadefeu*. Les fouiller pour leurs *Liens maudits jadefeus* \\ [QC4906,1 Plus de corruption] \\ [QC4906,2 Plus de corruption] \\ [QC4906,3 Plus de corruption] \\ [QC939,1 Flûte de Xavaric]
-[G 38.98,22.31,70 Felwood]Tuer *Implorateurs de l'enfer Jadefeu*, *Traîtres Jadefeus* et *Entourloupeurs Jadefeus*. [QC4906,1 Plus de corruption] \\ [QC4906,2 Plus de corruption] \\ [QC4906,3 Plus de corruption]
+[G 38.98,22.31,70 Felwood]Tuer *Implorateurs de l'enfer Jadefeus*, *Traîtres Jadefeus* et *Entourloupeur Jadefeu*. Les fouiller pour leurs *Liens maudits jadefeus* \\ [QC4906,1 Plus de corruption] \\ [QC4906,2 Plus de corruption] \\ [QC4906,3 Plus de corruption] \\ [QC939,1 Flûte de Xavaric]
+[G 38.98,22.31,70 Felwood]Tuer *Implorateurs de l'enfer Jadefeus*, *Traîtres Jadefeus* et *Entourloupeurs Jadefeus*. [QC4906,1 Plus de corruption] \\ [QC4906,2 Plus de corruption] \\ [QC4906,3 Plus de corruption]
 [A Warlock][OC][L 46.4,24.6 Felwood]Tuer *Arbrefers marteleurs*, *Arbrefers errants* et *Protecteurs flétris*. Les fouiller pour leur *Bois pourri* \\ [QC8421,1 L'anti-étoffe des héros]
 [G 57.3,17.79 Felwood]Tuer *Ecorcheurs Crochebois* et *Déchireurs Crochebois*. Les fouiller pour leurs *Ambres de sang* \\ [QC4101,1 Purifie Gangrebois]
 [G 62.49,24.24 Felwood]Parler à *Mishellena* \\ Prendre le [P Felwood] Point de vol[TAR12578-]
@@ -86,7 +86,7 @@ Guidelime.registerGuide([==[
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT3908 C'est un Secret pour tout le monde]
 [A Hardcore][G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Blizzard a modifié la quête *L'élixir de Videre* : elle ne vous tue plus sur les serveurs Hardcore officiels \\ Accepter [QA3909 L'élixir de Videre]
 [A Softcore][G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Accepter [QA3909 L'élixir de Videre]
-[OC][L 60.6,33.7 Winterspring]Fouiller *Plumes de chouettard lunaire* au sol \\ [QC978,1 Les Indomptables lunaires]
+[OC][L 60.6,33.7 Winterspring]Fouiller *Plumes de chouettard lunaires* au sol \\ [QC978,1 Les Indomptables lunaires]
 [A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits à Everlook[TAR6491-]
 [A Hunter][OC][G 60.39,37.92 Winterspring]Aller à l'endroit indiqué
 [A Hunter][OC][L 60.39,37.92 Winterspring]Parler à *Azzleby* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Ravageur Gangrepatte* bientôt[TAR11119-]

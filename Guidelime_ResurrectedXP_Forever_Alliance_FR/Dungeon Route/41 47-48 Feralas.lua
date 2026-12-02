@@ -23,7 +23,7 @@ Guidelime.registerGuide([==[
 [G 32.14,45.46,10 Feralas][G 31.86,45.13 Feralas]Parler à *Ginro Attisâtre* à l'étage \\ Rendre [QT4124 Le messager disparu] \\ Accepter [QA4125 Le messager disparu]
 [G 26.32,52.34 Feralas]Cliquer sur *Belvédère de Solarsal* \\ Rendre [QT2866 Les ruines de Solarsal] \\ Accepter [QA2867 Retourner au bastion de Feathermoon]
 [G 30.28,46.17 Feralas][G 30.38,46.17 Feralas]Parler à *Shandris Pennelune* et *Latronicus Lancelune* \\ Rendre [QT2867 Retourner au bastion de Feathermoon] \\ Accepter [QA3130 Contre les Hainecrête] \\ Rendre [QT3130 Contre les Hainecrête] \\ Accepter [QA2869 Contre les Hainecrête]
-[G 26.6,53.4 Feralas]Tuer *Hurleuses Hainecrêtes*, *Chevaucheurs des vagues Hainecrête*, *Guerriers Hainecrêtes* et *Sirènes Hainecrêtes*. Les fouiller pour leurs *Ecailles de naga* \\ [QC2869,1 Contre les Hainecrête]
+[G 26.6,53.4 Feralas]Tuer *Hurleuses Hainecrêtes*, *Chevaucheurs des vagues Hainecrêtes*, *Guerriers Hainecrêtes* et *Sirènes Hainecrêtes*. Les fouiller pour leurs *Ecailles de naga* \\ [QC2869,1 Contre les Hainecrête]
 [G 30.38,46.17 Feralas]Parler à *Latronicus Lancelune* \\ Rendre [QT2869 Contre les Hainecrête] \\ Accepter [QA2870 Contre le Seigneur Shalzaru]
 [OC][G 25.49,64.92,40 Feralas]Passer par ce point de passage
 [OC][G 26.13,67.41,30 Feralas]Se rendre à l'île de l'Effroi. Entrer dans l'antre de Shalzaru

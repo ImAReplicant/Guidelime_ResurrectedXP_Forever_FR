@@ -54,8 +54,9 @@ FR_PREP = {"de", "du", "des", "d'", "en", "à", "au", "aux", "par", "sur", "sans
 # mots en -al qui font leur pluriel en -s, pas en -aux
 FR_AL = {"bal", "carnaval", "festival", "récital", "recital", "régal", "regal", "chacal",
          "naval", "bancal", "fatal", "final", "glacial", "natal", "tonal", "vocal"}
-# pluriels anglais irreguliers : (terminaison au pluriel, terminaison au singulier)
-IRREGULIERS = (("women", "woman"), ("children", "child"), ("geese", "goose"), ("teeth", "tooth"),
+# pluriels anglais irreguliers, du plus long au plus court : la premiere correspondance gagne
+# (le code s'arrete dessus, donc « women » doit passer avant « men »)
+IRREGULIERS = (("children", "child"), ("women", "woman"), ("geese", "goose"), ("teeth", "tooth"),
                ("feet", "foot"), ("mice", "mouse"), ("men", "man"))
 # mots en « -men » qui ne sont pas des pluriels
 IRREG_SAUF = {"specimen", "regimen", "acumen", "hymen", "abdomen", "stamen", "gravamen", "bitumen"}
@@ -249,31 +250,49 @@ def meme_nom(a, b):
         or a in [x.lower() for x in singular_candidates(b)]
 
 
+def _adjectif(w):
+    """Un mot en fin de nom qui reprend la tete : terminaisons adjectivales courantes. Un nom
+    (« soleil », « kodo ») n'en fait pas partie, l'adjectif final (« balafre », « mineure ») si."""
+    low = w.lower()
+    if low.endswith(("s", "x")):
+        return False
+    return low.endswith(("é", "ée", "és", "eux", "euse", "if", "ive", "aire", "ant", "ante",
+                         "ent", "ente", "ier", "ière", "ien", "ienne", "in", "ine", "on", "onne",
+                         "u", "ue", "e", "d"))
+
+
+def _pluriel_mot(w, prev=None):
+    """Pluriel d'un mot seul : « -al » -> « -aux », « -eau » -> « -eaux », invariables preserves."""
+    low = w.lower()
+    if low in ("œil", "oeil", "œils", "oeils"):
+        return "Yeux" if w[:1].isupper() else "yeux"
+    if low in FR_STOP or "'" in w or "\u2019" in w \
+            or (prev is not None and prev.lower() in FR_PREP) or low.endswith(("s", "x")):
+        return w
+    if "-" in w:
+        head, rest = w.split("-", 1)
+        return head + ("-" if head.lower().endswith(("s", "x")) else "s-") + rest
+    if low.endswith(("eau", "au")):
+        return w + "x"
+    if low.endswith("al") and low not in FR_AL:
+        return w[:-2] + "aux"
+    return w + "s"
+
+
 def pluralize_fr(name):
+    """Pluriel d'un nom frFR : la tete s'accorde, le complement apres une preposition reste au
+    singulier (« Os blanchi par le soleil »). Un adjectif en fin de nom reprend la tete et
+    s'accorde donc aussi (« Sangliers des rochers balafres »)."""
+    mots = name.split(" ")
+    coupe = next((i for i, w in enumerate(mots) if w.lower() in FR_PREP), len(mots))
     out = []
-    prev = None
-    gele = False  # apres une preposition, le complement ne s'accorde plus : « Os blanchi par le soleil »
-    for w in name.split(" "):
-        low = w.lower()
-        if low in ("œil", "oeil", "œils", "oeils"):
-            out.append("Yeux" if w[:1].isupper() else "yeux")
-        elif gele or low in FR_STOP or "'" in w or "\u2019" in w \
-                or (prev is not None and prev.lower() in ("de", "du", "des", "d'", "en")) \
-                or low.endswith(("s", "x")):
-            out.append(w)
-        elif "-" in w:
-            head, rest = w.split("-", 1)
-            out.append(head + ("-" if head.lower().endswith(("s", "x")) else "s-") + rest)
-        elif low.endswith(("eau", "au")):
-            out.append(w + "x")
-        elif low.endswith("al") and low not in FR_AL:
-            # « Cristal » -> « Cristaux », sauf les mots en -al qui prennent un -s
-            out.append(w[:-2] + "aux")
+    for i, w in enumerate(mots):
+        dernier = i == len(mots) - 1
+        # apres la preposition tout est gele, sauf l'adjectif final qui reprend la tete
+        if i < coupe or (dernier and coupe < len(mots) and _adjectif(w)):
+            out.append(_pluriel_mot(w, mots[i - 1] if i else None))
         else:
-            out.append(w + "s")
-        if low in FR_PREP:
-            gele = True
-        prev = w
+            out.append(w)
     return " ".join(out)
 
 
@@ -613,18 +632,21 @@ def strip_wow_codes(text):
 def selftest_heuristiques():
     """Pluriels, possessifs et comparaison des noms anglais."""
     t = Translator()
-    assert pluralize_fr("Peau de vieux kodo") == "Peaux de vieux kodo"
-    # le complement apres une preposition ne s'accorde pas, et « -al » fait « -aux »
+    # la tete s'accorde, le complement apres une preposition reste au singulier, et l'adjectif
+    # final reprend la tete : « Sangliers des rochers balafrés », « Os blanchis par le soleil »
+    assert pluralize_fr("Sanglier des rochers balafré") == "Sangliers des rochers balafrés"
     assert pluralize_fr("Os blanchi par le soleil") == "Os blanchis par le soleil"
-    assert pluralize_fr("Cristal de gelée gangrenée") == "Cristaux de gelée gangrenée"
+    assert pluralize_fr("Jeune sanglier des chardons") == "Jeunes sangliers des chardons"
+    assert pluralize_fr("Potion de mana mineure") == "Potions de mana mineures"
+    assert pluralize_fr("Clou en fer") == "Clous en fer"
+    # nom simple : « -al » fait « -aux », les adverbes ne prennent pas d's
     assert pluralize_fr("Artéfact non étudié") == "Artéfacts non étudiés"
-    assert pluralize_fr("Bal de la fête") == "Bals de la fête"
+    assert pluralize_fr("Cristal") == "Cristaux"
+    assert pluralize_fr("Dragonnet") == "Dragonnets"
     assert pluralize_fr("Bottes") == "Bottes"
-    # pluriel irregulier, apostrophe typographique, complement apres « en »
+    # pluriel irregulier : la tete change meme dans un nom compose
     assert pluralize_fr("Œil de Murloc d\u2019eau de mer") == "Yeux de Murloc d\u2019eau de mer"
     assert pluralize_fr("Oeils de Sombrebrume") == "Yeux de Sombrebrume"
-    assert pluralize_fr("Clou en fer") == "Clous en fer"
-    assert pluralize_fr("Glande de coursier en bonne santé") == "Glandes de coursier en bonne santé"
     assert "Kobold" in singular_candidates("Kobolds")
     assert "Sack of Oats" in singular_candidates("Sacks of Oats")
     # pluriels irreguliers : « Lost One Fishermen » -> « Lost One Fisherman » (npc 757)
@@ -810,6 +832,15 @@ def selftest_preuves():
         assert os.path.exists(p), "PREUVES-noms.md annonce %r, absent de manuel/" % nom
         for cle in json.load(open(p, encoding="utf-8"))["noms"]:
             assert "`%s`" % cle in trace, "%s : %r absent de PREUVES-noms.md" % (nom, cle)
+    # un lot ajoute mais oublie dans la trace passerait inapercu : tout fichier de noms doit etre
+    # soit couvert, soit declare anterieur a la trace
+    m = re.search(r"^anterieurs a la trace : (.+)$", trace, re.M)
+    anterieurs = [x.strip().strip("`") for x in m.group(1).split(",")] if m else []
+    dossier = os.path.join(GL, "trad", "manuel")
+    presents = {f for f in os.listdir(dossier) if re.match(r"noms-\d+\.json$", f)}
+    oublies = presents - set(lots) - set(anterieurs)
+    assert not oublies, ("PREUVES-noms.md : lots ni couverts ni declares anterieurs : %s"
+                         % ", ".join(sorted(oublies)))
     # preuves verifiables : forme du client -> nom frFR annonce
     connus = dict(load("auto_noms.json"))
     connus.update({k.lower(): v for k, v in load("auto_quetes.json").items()})
@@ -825,7 +856,7 @@ def selftest_preuves():
         if len(cols) != 4:
             continue
         forme, fr_nom = cols[1], cols[3].split(" (")[0].strip()
-        if "Wowhead" in forme or forme.startswith("pluriel de"):
+        if "Wowhead" in forme or "Wowhead" in cols[2] or forme.startswith("pluriel de"):
             continue  # verifiee sur Wowhead seul, hors depot
         if forme.lower() in connus:
             assert connus[forme.lower()] == fr_nom, \

@@ -15,7 +15,7 @@ Guidelime.registerGuide([==[
 [G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Accepter [QA3524 Echouage]
 [G 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le [P Auberdine] point de vol[TAR3841-]
 [A Human,Dwarf,Skyborne,Hunter][O][L 40.75,70.49 Darkshore]Changement de familier facultatif pour apprendre *Griffe (rang 2)* (ignorer et cocher cette étape si vous connaissez déjà *Morsure (rang 2)* ou voulez garder votre familier actuel) : uniquement si vous acceptez, envoyer votre familier attaquer *Ours des chardons*, abandonner votre familier actuel une fois étourdi, et lancer *Apprivoiser une bête* sur *Ours des chardons* pour l'apprivoiser et apprendre *Griffe (rang 2)*[TAR2163-]
-[G 36.09,51.5,60 Darkshore]Tuer *Clampants des marées pygmée* et *Jeunes clampants des récifs*. Les fouiller pour leurs *Pattes de clampant* \\ Vous devrez peut-être aller dans l'eau pour eux \\ Même si certaines sont grises, terminer la quête : elle fait partie d'une chaîne \\ [QC983,1 Bigobox 827]
+[G 36.09,51.5,60 Darkshore]Tuer *Clampants des marées pygmées* et *Jeunes clampants des récifs*. Les fouiller pour leurs *Pattes de clampant* \\ Vous devrez peut-être aller dans l'eau pour eux \\ Même si certaines sont grises, terminer la quête : elle fait partie d'une chaîne \\ [QC983,1 Bigobox 827]
 [G 36.37,50.92 Darkshore]Ouvrir *Créature marine échouée*. Le fouiller pour *Os de créature marine* \\ [QC3524,1 Echouage]
 [OC]Utiliser *Espoir de Tharnariun* sur *Ours des chardons enragé* \\ Vous pouvez gâcher le piège et rendre la quête impossible à terminer ! Si ça vous arrive, retourner voir le donneur de quête pour demander un autre piège \\ [QC2118,1 Terres malades][UI7586-]
 [G 38.9,53.59 Darkshore]Courir vers la limite du camp des furbolgs \\ [QC984,1 Quelle est l'ampleur de la menace ?]
@@ -61,7 +61,7 @@ Guidelime.registerGuide([==[
 [OC][L 43.3,58.7 Darkshore]Cliquer sur *Le Lai d'Ameth'Aran* \\ [QC953,1 La chute d'Ameth'Aran]
 [G 45.19,58.48 Darkshore]Tuer *Jai'vhanel*. Le fouiller pour *Plume de Jai'vhanel* \\ [QC98025,1 ON RECHERCHE : Jai'vhanel]
 [G 42.02,58.87,50 Darkshore]Tuer *Anaya Coursaurore*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
-[OC]Tuer *Ours des chardons enragé* \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
+[OC]Tuer *Ours des chardons enragés* \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
 [OC][L 40.3,59.73 Darkshore]Parler à *Sentinelle Tysha Lamelune* \\ Rendre [QT953 La chute d'Ameth'Aran]
 [G 37.1,62.17 Darkshore]Cliquer sur *Tortue de mer échouée* \\ Accepter [QA4722 La tortue de mer échouée]
 [G 39.27,53.09,50 Darkshore]Tuer *Guides Noirbois* et *Messagers du Vent Noirbois* \\ [QC985,1 Quelle est l'ampleur de la menace ?] \\ [QC985,2 Quelle est l'ampleur de la menace ?]
@@ -82,14 +82,14 @@ Guidelime.registerGuide([==[
 [OC][G 39.16,43.19,6 Darkshore]Monter à l'étage
 [G 39.04,43.56 Darkshore]Parler à *Sentinelle Elissa Brise-stellaire* à l'étage \\ Accepter [QA965 La Tour d'Althalaxx]
 [G 47.31,48.68 Darkshore]Cliquer sur *Cristal rouge mystérieux* \\ Attention aux 2 groupes de 2 *Séléniens déchaînés* à l'ouest de *Cristal rouge mystérieux* : les duos les plus proches sont liés entre eux \\ Rendre [QT4812 Comme l'eau tombe en cascade] \\ Accepter [QA4813 Les fragments à l'intérieur]
-[OC]Tuer *Ours des chardons enragé* \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
+[OC]Tuer *Ours des chardons enragés* \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
 [OC][L 44.17,36.29 Darkshore]Parler à *Asterion* \\ Rendre [QT957 Bashal'Aran]
 [G 44.18,20.6 Darkshore]Cliquer sur *Tortue de mer échouée* \\ Accepter [QA4725 La tortue de mer échouée]
 [G 50.81,25.5 Darkshore]Utiliser *Tube de prélèvement vide* au pied de la rivière Cliffspring \\ [QC4762,1 La Bondissante][UI12350-]
-[G 48.02,27.2,60 Darkshore]Tuer *Ours des chardons enragé* \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
+[G 48.02,27.2,60 Darkshore]Tuer *Ours des chardons enragés* \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
 [OC][G 54.93,32.72,20 Darkshore]Passer par ce point de passage
 [OC][G 55.11,33.6,40 Darkshore]Se rendre à la grotte de la rivière Cliffspring
-[G 55.04,33.34,8 Darkshore][G 55.38,36.34 Darkshore]Fouiller *Pédoncules d'amanite* et *Amanite phalloïde* au sol \\ Rester dans la partie haute. S'il n'y a pas de *Amanite phalloïde* au bout du côté nord, descendre et en prendre un dans la salle sud en dessous \\ Attention : *Chevaucheurs des vagues Tempécaille* lancent *Projection aquatique* (instantané à distance : dégâts aux ennemis proches et projection en arrière) - ne pas se placer de façon à être projeté du niveau supérieur de la grotte \\ [QC947,1 La caverne aux champignons] \\ [QC947,2 La caverne aux champignons]
+[G 55.04,33.34,8 Darkshore][G 55.38,36.34 Darkshore]Fouiller *Pédoncules d'amanite* et *Amanite phalloïde* au sol \\ Rester dans la partie haute. S'il n'y a pas de *Amanite phalloïde* au bout du côté nord, descendre et en prendre un dans la salle sud en dessous \\ Attention : *Chevaucheurs des vagues Tempécailles* lancent *Projection aquatique* (instantané à distance : dégâts aux ennemis proches et projection en arrière) - ne pas se placer de façon à être projeté du niveau supérieur de la grotte \\ [QC947,1 La caverne aux champignons] \\ [QC947,2 La caverne aux champignons]
 [A Softcore][OC]Mourir et réapparaître au cimetière d'Auberdine[TAR6491-]
 [OC]Se rendre à Auberdine
 [G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4762 La Bondissante]

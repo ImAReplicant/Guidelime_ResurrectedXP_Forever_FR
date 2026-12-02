@@ -17,7 +17,7 @@ Guidelime.registerGuide([==[
 [G 37.23,44.23 Darkshore]Cliquer sur *Avis de recherche* \\ Accepter [QA98025 ON RECHERCHE : Jai'vhanel]
 [A IT12238>5][G 36.1,44.93 Darkshore]Parler à *Gubber Blump* \\ Accepter [QA1141 La famille à la canne à pêche] \\ Rendre [QT1141 La famille à la canne à pêche]
 [O][L 43.51,33.21 Darkshore]Tuer *Jeunes trotteurs des forêts*. Les fouiller pour leur *Viande de trotteur* \\ Attention : ils lancent *Fuite* sous 30% de vie \\ Récupérer [CI5469,5]
-[G 36.09,51.5,60 Darkshore]Tuer *Clampants des marées pygmée* et *Jeunes clampants des récifs*. Les fouiller pour leurs *Pattes de clampant* \\ Vous devrez peut-être aller dans l'eau pour eux \\ [QC983,1 Bigobox 827]
+[G 36.09,51.5,60 Darkshore]Tuer *Clampants des marées pygmées* et *Jeunes clampants des récifs*. Les fouiller pour leurs *Pattes de clampant* \\ Vous devrez peut-être aller dans l'eau pour eux \\ [QC983,1 Bigobox 827]
 [G 36.37,50.92 Darkshore]Ouvrir *Créature marine échouée*. Le fouiller pour *Os de créature marine* \\ [QC3524,1 Echouage]
 [A Druid][O]Monter votre *Herboristerie* à 15 pour pouvoir cueillir *Terrestrine* pour une quête de classe importante bientôt. Vous pourrez l'oublier ensuite [SK Herbalism 15] \\ Si vous préférez acheter 5 *Terrestrine* à l'hôtel des ventes plus tard, ignorer cette étape \\ Récupérer 5x *Terrestrine*
 [A Druid][A Herbalism15][O]Récolter 5 *Terrestrine* via *Herboristerie* et rarement *Coffres endommagés* pour une future quête de classe \\ Récupérer [CI2449,5]
@@ -110,7 +110,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Druid][A IT15397][OC]Équiper *Bâton de chêne-grive* \\ (si c'est une amélioration)[UI15397-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Rendre [QT982 Océan profond, mer immense]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 39.27,53.09,50 Darkshore]Tuer *Guides Noirbois* et *Messagers du Vent Noirbois* \\ [QC985,1 Quelle est l'ampleur de la menace ?] \\ [QC985,2 Quelle est l'ampleur de la menace ?]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Ours des chardons enragé* \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection] \\ (ignorer si vous êtes déjà à Ameth'Aran)
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Ours des chardons enragés* \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection] \\ (ignorer si vous êtes déjà à Ameth'Aran)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 37.1,62.17 Darkshore]Cliquer sur *Tortue de mer échouée* \\ Accepter [QA4722 La tortue de mer échouée]
 [OC][G 42.02,58.87,50 Darkshore]Tuer *Anaya Coursaurore*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
 [OC][L 40.3,59.73 Darkshore]Parler à *Sentinelle Tysha Lamelune* \\ Accepter [QA953 La chute d'Ameth'Aran] \\ (ignorer si vous êtes déjà niveau 17 ou plus)
@@ -121,7 +121,7 @@ Guidelime.registerGuide([==[
 [G 45.19,58.48 Darkshore]Tuer *Jai'vhanel*. Le fouiller pour *Plume de Jai'vhanel* \\ [QC98025,1 ON RECHERCHE : Jai'vhanel]
 [G 42.02,58.87,50 Darkshore]Tuer *Anaya Coursaurore*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
 [OC][L 40.3,59.73 Darkshore]Parler à *Sentinelle Tysha Lamelune* \\ Rendre [QT953 La chute d'Ameth'Aran]
-[O]Tuer *Ours des chardons enragé* \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
+[O]Tuer *Ours des chardons enragés* \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
 [A Hunter][G 37.1,62.17 Darkshore]Cliquer sur *Tortue de mer échouée* \\ Accepter [QA4722 La tortue de mer échouée]
 [A Hunter][G 39.27,53.09,50 Darkshore]Tuer *Guides Noirbois* et *Messagers du Vent Noirbois* \\ [QC985,1 Quelle est l'ampleur de la menace ?] \\ [QC985,2 Quelle est l'ampleur de la menace ?]
 [OC][L 36.7,45.12 Darkshore]Retourner à Auberdine

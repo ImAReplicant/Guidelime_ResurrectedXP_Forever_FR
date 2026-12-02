@@ -52,7 +52,7 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Troggs Cavepierres*. Les fouiller pour leur *Indurium* \\ Ne pas faire de détour pour réunir tous les *Indurium* maintenant. Vous terminerez bientôt \\ [QC1108,1 Indurium]
 [G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres* \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc]
 [OC][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT687 Theldurin l'Egaré] \\ Accepter [QA692 Les fragments perdus] \\ Accepter [QA709 La solution à la malédiction]
-[OC][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragé*. Les fouiller pour leurs *Fragments de parchemin* \\ Si vous êtes aussi sur *Indurium*, tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour leur *Indurium*. \\ Faire cette étape en allant de *Elémentaires de roche* à *Troggs* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus]
+[OC][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragés*. Les fouiller pour leurs *Fragments de parchemin* \\ Si vous êtes aussi sur *Indurium*, tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour leur *Indurium*. \\ Faire cette étape en allant de *Elémentaires de roche* à *Troggs* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus]
 [OC][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT692 Les fragments perdus]
 [G 53,72.2,50 Badlands]Tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres*. Les fouiller pour leur *Indurium* \\ [QC1108,1 Indurium]
 [G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Rendre [QT1108 Indurium] \\ Accepter [QA1137 Des nouvelles pour Fizzle] \\ Vous devrez peut-être attendre la fin du roleplay avant d'accepter *Des nouvelles pour Fizzle*.

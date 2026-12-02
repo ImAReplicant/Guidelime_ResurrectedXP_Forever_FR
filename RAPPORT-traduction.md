@@ -75,7 +75,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | `Medicine Pouches` | `witherbark medicine pouch` | Bourses-médecine Fânécorces |
 | `Memory Core` | `techbot's memory core` | Mémoire de Techbot |
 | `Monocle` | `ogre's monocle` | Monocle d'ogre |
-| `Owl Feathers` | `strigid owl feather` | Plumes de Hibou Strigid |
+| `Owl Feathers` | `strigid owl feather` | Plumes de Hibou Strigids |
 | `Pirate Hats` | `southsea pirate hat` | Chapeaux de pirate des mers du Sud |
 | `Skitterer Fangs` | `sand skitterer fang` | Crocs de glisseuse du sable |
 | `Slitherblades` | `accursed slitherblade` | Ondulames maudits |

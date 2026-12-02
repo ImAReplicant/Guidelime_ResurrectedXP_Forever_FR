@@ -175,7 +175,7 @@ celle du précédent :
 | Palier | Contenu | Fusionné |
 |---|---|---|
 | `manuel/` | traductions écrites à la main (`clauses-00.json`, `noms-05.json`…) | en premier |
-| `machine/` | `wowhead.json`, puis `client.json`, puis `sv.json` : la référence d'affichage | au milieu |
+| `machine/` | `wowhead.json`, `wowhead-quetes.json`, puis `client.json`, puis `sv.json` : la référence d'affichage | au milieu |
 | `correction/` | `noms-verifies.json` : corrections assumées — écrase **tout**, machine comme manuel | en dernier |
 
 Le nom d'un fichier ne porte donc **aucune priorité** : `<section>-<lot>.json` sert seulement à retrouver

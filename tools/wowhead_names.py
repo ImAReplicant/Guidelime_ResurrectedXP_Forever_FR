@@ -258,7 +258,10 @@ def main():
     en_ids = json.load(open(os.path.join(GL, "en_ids.json"), encoding="utf-8"))
     if args.check:
         check(keys, en_ids, limit or 100)
-        return
+        # « --check --quetes » : la comparaison d'abord, puis les titres, comme le documente
+        # README-FR.md ; sans --quetes on s'arrete la
+        if not args.quetes:
+            return
     if args.quetes:
         return quetes(limit)
     t = Translator()

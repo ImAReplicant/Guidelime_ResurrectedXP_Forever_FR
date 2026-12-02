@@ -80,7 +80,7 @@ Guidelime.registerGuide([==[
 [G 11.35,26.6 Eastern Plaguelands]Parler à *Egan* \\ Rendre [QT5281 Âmes tourmentées]
 [OC][L 52.88,57.81 Eastern Plaguelands][L 59.27,33.59 Eastern Plaguelands][L 66.29,42.32 Eastern Plaguelands][L 35.96,23.59 Eastern Plaguelands][L 23.86,21.87 Eastern Plaguelands][L 57.74,31.52 Eastern Plaguelands]Tuer *Ecorcheurs maladifs*, *Goules bredouillantes* et *Goules cannibales*. Parler aux *Esprits de Darrowshire* qui apparaissent sur leurs cadavres \\ [QC5211,1 Défenseurs de Darrowshire]
 [G 44.15,30.71 Eastern Plaguelands]Tuer *Chiens pestiférés frénétiques* \\ [QC5542,3 Chiens-démons]
-[L 40.3,31.9 Eastern Plaguelands]Avant de retourner vers *Tirion Fordring*, finir de récolter 15 *Chairs de ver putride* sur les *rves putrides* et *Dévoreurs putrides*. \\ [QC5544,1 Larve putride]
+[L 40.3,31.9 Eastern Plaguelands]Avant de retourner vers *Tirion Fordring*, finir de récolter 15 *Chairs de ver putrides* sur les *rves putrides* et *Dévoreurs putrides*. \\ [QC5544,1 Larve putride]
 [G 5.18,35.45 Eastern Plaguelands]Parler à *Tirion Fordring* \\ Rendre [QT5542 Chiens-démons] \\ Rendre [QT5543 Ciel couleur de sang] \\ Rendre [QT5544 Larve putride] \\ Accepter [QA5742 Rédemption]
 [G 5.18,35.45 Eastern Plaguelands]Parler à *Tirion Fordring* \\ [QC5742,1 Rédemption]
 [G 5.18,35.45 Eastern Plaguelands]Parler à *Tirion Fordring* \\ Rendre [QT5742 Rédemption] \\ Accepter [QA5781 Aux mémoires perdues]

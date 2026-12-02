@@ -123,7 +123,7 @@ Parler à *Maréchal Windsor* \\ Accepter [QA4242 Espoir abandonné]
 [G 85.41,70.06 Burning Steppes]Parler à *Jalinda Brindille* \\ Rendre [QT4262 Grand seigneur Pyron] \\ Accepter [QA4263 Incendius !]
 [OC]Entrer dans les Profondeurs de Blackrock
 [OC]Terminer l'événement de boss de l'anneau de la Loi, puis prendre la sortie en haut du tunnel et tourner immédiatement à droite, en passant par-dessus l'anneau de la Loi pour rejoindre la chambre forte
-Ouvrir *Portes de coffre relique* avec *Clés du coffret à reliques*. Votre groupe peut aussi le faire \\ Tuer *Sentinelle Doomgrip* et les quatre *Assemblages porteguerres* pour ouvrir le coffre, puis cliquer sur l'objet *Coeur de la montagne* révélé à l'intérieur et le fouiller avant de partir \\ [QC4123,1 Le Coeur de la montagne]
+Ouvrir *Portes de coffre reliques* avec *Clés du coffret à reliques*. Votre groupe peut aussi le faire \\ Tuer *Sentinelle Doomgrip* et les quatre *Assemblages porteguerres* pour ouvrir le coffre, puis cliquer sur l'objet *Coeur de la montagne* révélé à l'intérieur et le fouiller avant de partir \\ [QC4123,1 Le Coeur de la montagne]
 [OC]Tuer *Fineous Sombrevire*. Le fouiller pour *Souillefer* \\ [QC3802,1 Héritage Sombrefer]
 Tuer *Seigneur Incendius* \\ [QC4263,1 Incendius !]
 [OC]Revenir en courant près de l'endroit au-dessus de l'anneau de la Loi \\ Cliquer sur *Monument de Franclorn Le Forgebusier* \\ Rendre [QT3802 Héritage Sombrefer]

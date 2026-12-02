@@ -47,7 +47,7 @@ Tuer *Furbolgs Tombe-hiver*. Les fouiller pour *Flacon d'eau-de-feu vide* \\ Uti
 [OC][G 65.28,7.51,20 Felwood]Passer par ce point de passage
 [OC][G 27.76,34.59 Winterspring]Retourner au Berceau-de-l'Hiver par le fort des Timbermaw
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT5085 Gelée mystère] \\ Accepter [QA5086 Horreurs toxiques]
-[G 60.6,33.7 Winterspring]Fouiller *Plumes de chouettard lunaire* au sol \\ [QC978,1 Les Indomptables lunaires]
+[G 60.6,33.7 Winterspring]Fouiller *Plumes de chouettard lunaires* au sol \\ [QC978,1 Les Indomptables lunaires]
 [A Hunter][A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits à Everlook[TAR6491-]
 [A Hunter][OC][G 62.33,36.61 Winterspring]Aller à l'endroit indiqué
 [A Hunter][OC][L 62.33,36.61 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers [F]Teldrassil[TAR11138-]
