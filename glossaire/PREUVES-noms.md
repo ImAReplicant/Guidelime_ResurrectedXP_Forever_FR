@@ -5,7 +5,7 @@ quand le nom seul n'existe pas dans les bases, on cherche une entité qui le con
 (« Scalding Whelp ») et son nom français donne le mot (« Dragonnet »). Le JSON du glossaire ne porte
 pas de commentaire, d'où ce fichier : c'est la trace de la vérification.
 
-couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`, `noms-58.json`
+couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`, `noms-58.json`, `noms-59.json`
 
 Les lots antérieurs (`noms-05` à `noms-47`) précèdent cette trace et n'y figurent pas : leurs noms
 viennent des bases Guidelime ou d'un appariement par identifiant, sans forme composée à citer.
@@ -196,6 +196,25 @@ mot gardé est inchangé, l'entrée d'identité est justifiée.
 | `Keeshan` | Keeshan | Corporal Keeshan → Caporal Keeshan |
 | `Hive'Ashi` | Ruche'Ashi | Hive'Ashi Pod → Alvéole de la Ruche'Ashi |
 | `Bloodsail` | Voile sanglante | Bloodsail Correspondence → Correspondance de la Voile sanglante |
+
+## Mots communs et formes vérifiées (noms-59)
+
+| Nom du guide | Retenu | Justification |
+|---|---|---|
+| `Clue` | Indice | mot commun |
+| `patrols` | patrouilles | mot commun |
+| `Graves` | Tombes | `Yuriv's Tombstone` → Tombe de Yuriv |
+| `Melee` | Corps à corps | terme du client (école de dégâts) |
+| `Polymorphed` | Métamorphosé | état |
+| `Shells` | Carapaces | `Hardened Shells` → Les carapaces durcies |
+| `Blackrock Orcs` | Orcs Blackrock | « Profondeurs de Blackrock » déjà au glossaire |
+| `Zanzils` | Zanzils | `The Touch of Zanzil` → Le toucher de Zanzil |
+| `Skullsplitter Trolls` | Trolls Skullsplitter | `Skullsplitter Speaker` → Porte-parole Skullsplitter |
+| `Grimtotem` | Totem sinistre | `Grimtotem Spying` → Espionner le Totem sinistre |
+| `Grimoire of Firebolt (Rank 2)` | Grimoire d'Éclair de feu (rang 2) | Wowhead : `Firebolt` → Éclair de feu |
+| `Aamelia Windfield's` | d'Aamelia Champ-des-Vents | nom relevé par le dump (la consigne l'entourant a été rejetée) |
+| `Jorel Windsinger` | Jorel Chantelevent | idem |
+| `Gnomeregan Mobs` | Monstres de Gnomeregan | composition : le type se traduit, le lieu est conservé |
 
 ## Noms communs sans forme composée
 

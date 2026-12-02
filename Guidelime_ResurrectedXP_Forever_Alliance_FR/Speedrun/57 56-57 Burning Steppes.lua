@@ -45,9 +45,9 @@ Guidelime.registerGuide([==[
 [OC]Cliquer sur *Reliques de Thaurissan* au sol \\ [QC3701,1 Les ruines fumantes de Thaurissan]
 [G 54.12,40.76 Burning Steppes]Cliquer sur *Tablette des Sept*. Le fouiller pour *Transcription de la tablette* \\ [QC4296,1 Tablette des Sept]
 [G 57.4,36.4 Burning Steppes]Cliquer sur *Reliques de Thaurissan* au sol \\ [QC3701,1 Les ruines fumantes de Thaurissan]
-[OC]Tuer *Blackrock Orcs* et *Worgs*. Les fouiller pour leurs *Médaillons de Rochenoire* \\ [QC4283,1 CINQUANTE ! OUI !]
+[OC]Tuer *Orcs Blackrock* et *Worgs*. Les fouiller pour leurs *Médaillons de Rochenoire* \\ [QC4283,1 CINQUANTE ! OUI !]
 [G 39.21,55.27 Burning Steppes]Tuer *Gor'tesh*. Le fouiller pour sa *Tête* \\ *Gor'tesh* frappe très fort et a une attaque de coups multiples, attention \\ [QC3824,1 Le seigneur-brute Gor'tesh]
-[G 48.8,59.6 Burning Steppes][L 41.8,35.4 Burning Steppes][L 49.6,55.4 Burning Steppes][L 50.6,61.8 Burning Steppes][L 55.4,54.6 Burning Steppes]Tuer *Blackrock Orcs* et *Worgs*. Les fouiller pour leurs *Médaillons de Rochenoire* \\ [QC4283,1 CINQUANTE ! OUI !]
+[G 48.8,59.6 Burning Steppes][L 41.8,35.4 Burning Steppes][L 49.6,55.4 Burning Steppes][L 50.6,61.8 Burning Steppes][L 55.4,54.6 Burning Steppes]Tuer *Orcs Blackrock* et *Worgs*. Les fouiller pour leurs *Médaillons de Rochenoire* \\ [QC4283,1 CINQUANTE ! OUI !]
 [G 84.55,68.68 Burning Steppes]Parler à *Oralius* \\ Rendre [QT4283 CINQUANTE ! OUI !] \\ Rendre [QT3824 Le seigneur-brute Gor'tesh] \\ Accepter [QA3825 Une tête d'ogre au bout d'une pique = une fête]
 [O]Supprimer les *Médaillons de Rochenoire* restants [CI11467,0-]
 [G 85.82,68.95 Burning Steppes]Parler à *Helendis Ruissecorne*. \\ Pour faire le détour d'attunement d'Onyxia, finir la chasse aux draconiens, rendre [QT4182 La menace des draconiens] et accepter [QA4183 Les véritables maîtres]. \\ Si vous passez ce détour, cocher cette étape, même si La menace des draconiens est encore dans votre journal.

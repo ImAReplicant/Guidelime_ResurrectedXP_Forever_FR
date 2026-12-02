@@ -72,7 +72,7 @@ Tuer *Fouette-vents hargneux*. Les fouiller pour *Filets de trotteur des trombes
 [OC]Parler à *Aamelia Champ-des-Vents*. \\ Elle peut se déplacer entre plusieurs endroits pendant une séquence de roleplay. \\ La chercher de loin ou suivre son dialogue ; la flèche n'indique qu'un emplacement approximatif. \\ Rendre [QT92685 Les collines ont des yeux] \\ Accepter [QA92693 Tenir bon sans mollir]
 [OC][L 47.51,78.49 Zephras Isle]Sauter de la montagne et utiliser *Marche sur l'air* en plein vol pour aller vers le point de passage. \\ (si vous avez encore Les collines ont des yeux) \\ (uniquement si Marche sur l'air est disponible)
 [G 46.71,81.94,30 Zephras Isle][L 47.51,78.49 Zephras Isle]Parler à *Aamelia Champ-des-Vents*. \\ Elle peut se déplacer entre plusieurs endroits pendant une séquence de roleplay. \\ La chercher de loin ou suivre son dialogue ; la flèche n'indique qu'un emplacement approximatif. \\ Vous pouvez sauter de la montagne et utiliser *Marche sur l'air* en plein vol pour aller vers le point de passage. \\ Attention aux bandits camouflés en chemin. \\ Rendre [QT92685 Les collines ont des yeux] \\ Accepter [QA92693 Tenir bon sans mollir]
-[G 46.71,81.94 Zephras Isle]Retourner à l'emplacement principal de *Aamelia Windfield's* et lui parler. \\ [QC92693,1 Tenir bon sans mollir]
+[G 46.71,81.94 Zephras Isle]Retourner à l'emplacement principal de *d'Aamelia Champ-des-Vents* et lui parler. \\ [QC92693,1 Tenir bon sans mollir]
 [G 47.51,78.44 Zephras Isle]Suivre *Aamelia Champ-des-Vents*. Attendre la fin du roleplay. \\ Quand Aamelia s'arrête, poser un feu de camp si vous en avez et qu'il n'y en a pas à proximité. Commencer à cuisiner pour monter la compétence. \\ [QC92693,2 Tenir bon sans mollir][UI279981-]
 [G 47.51,78.44 Zephras Isle]Parler à *Aamelia Champ-des-Vents*. \\ Rendre la quête immédiatement ; Aamelia retournera bientôt à son emplacement d'origine. \\ Rendre [QT92693 Tenir bon sans mollir] \\ Accepter [QA92703 Apporter la nouvelle]
 [OC]Retourner à l'auberge [H Valanaar] \\ (uniquement si votre pierre de foyer est prête)
@@ -257,7 +257,7 @@ Tuer *Criailleuses trombenoire*. Les fouiller pour *Serres de hurleur* et *Plume
 [OC][L 64.7,30.07 Zephras Isle]Se rendre dans cette zone
 [OC][L 65.93,33.55 Zephras Isle]Cliquer sur *Druides blessés soignés*. \\ [QC94489,1 La douleur de la trahison] (4 suffisent pour le moment) \\ (le reste se fera plus tard)
 [G 64.98,34.96,10 Zephras Isle]Cliquer sur *Druides blessés soignés* \\ [QC94489,1 La douleur de la trahison]
-[G 64.49,34.74 Zephras Isle]Cliquer sur *Jorel Windsinger* dans la grotte. \\ [QC94489,2 La douleur de la trahison]
+[G 64.49,34.74 Zephras Isle]Cliquer sur *Jorel Chantelevent* dans la grotte. \\ [QC94489,2 La douleur de la trahison]
 [OC][G 63.93,34.5,15 Zephras Isle]Parler à *Elegael Piquepatte*. \\ Rendre [QT94489 La douleur de la trahison]
 [OC][G 61.77,39.14,150 Zephras Isle]Sortir de la grotte
 [G 61.77,39.14 Zephras Isle]Parler à *Elegael Piquepatte*. \\ Rendre [QT94489 La douleur de la trahison] \\ Rendre [QT94490 Missive déchirée] \\ Rendre [QT94488 Ces liens qui nous entravent] \\ Accepter [QA94491 Le sort des druides]

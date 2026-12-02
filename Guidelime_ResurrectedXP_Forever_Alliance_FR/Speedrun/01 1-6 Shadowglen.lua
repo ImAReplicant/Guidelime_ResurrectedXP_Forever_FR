@@ -30,7 +30,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 57.9,45.1 Teldrassil]Parler à *Tarindrella* \\ Rendre [QT458 La Protectrice sylvestre] \\ Accepter [QA459 La Protectrice sylvestre] \\ Accepter [QA97977 L'appel de la nature]
 [A Rogue][G 58.69,44.27 Teldrassil]Parler à *Conservateur Ilthalaine* \\ Rendre [QT456 L'Equilibre de la nature] \\ Accepter [QA457 L'Equilibre de la nature]
 [A Priest][G 58.69,44.27 Teldrassil]Parler à *Conservateur Ilthalaine* \\ Rendre [QT456 L'Equilibre de la nature] \\ Accepter [QA457 L'Equilibre de la nature] \\ Accepter [QA3119 Sceau béni]
-[A Druid][OC]Lancer *Colère* jusqu'à épuisement du mana, repasser en *Melee* jusqu'à être à fond, puis recommencer
+[A Druid][OC]Lancer *Colère* jusqu'à épuisement du mana, repasser en *Corps à corps* jusqu'à être à fond, puis recommencer
 [A Druid][G 54.69,43.95 Teldrassil]Tuer *Grell* et *Grellide*. Les fouiller pour leur *Gangremousse* \\ Fouiller *Totems pins-tordu* dans les camps de grells \\ [QC459,1 La Protectrice sylvestre] \\ [QC97977,1 L'appel de la nature]
 [A NightElf,Druid][G 54.69,43.95 Teldrassil]Fouiller *Gangremousse* sur les *Grell* et *Grellide* ici. \\ [QC459,1 La Protectrice sylvestre]
 [A Druid][OC]Tuer *Sangliers des chardons* en allant vers Iverron. Pas besoin de terminer maintenant \\ [QC457,2 L'Equilibre de la nature]
@@ -48,7 +48,7 @@ Farmer jusqu'au [XP3]
 [A Hunter,Druid]Farmer jusqu'au [XP4-40]
 [A Druid][G 57.8,40.97,25 Teldrassil][G 58.63,40.29 Teldrassil]Monter dans l'arbre d'Aldrassil \\ Parler à *Mardant Chênefort* \\ Rendre [QT3120 Sceau verdoyant] \\ Apprendre *Éclat lunaire*
 [A Hunter][G 57.8,40.97,25 Teldrassil][G 58.66,40.45 Teldrassil]Monter dans l'arbre d'Aldrassil \\ Parler à *Ayanna Vassanfin* \\ Rendre [QT3117 Sceau gravé] \\ Apprendre Piqûre de serpent
-[A Druid][OC]Arrêter complètement de lancer *Colère* ! N'utiliser plus que *Melee* et *Éclat lunaire* désormais ! \\ Essayer de ne lancer Éclat lunaire qu'après une attaque de mêlée pour ne pas réinitialiser votre cycle de frappe !
+[A Druid][OC]Arrêter complètement de lancer *Colère* ! N'utiliser plus que *Corps à corps* et *Éclat lunaire* désormais ! \\ Essayer de ne lancer Éclat lunaire qu'après une attaque de mêlée pour ne pas réinitialiser votre cycle de frappe !
 [G 57.95,38.2,10 Teldrassil]Fouiller *Lys pétale de lune* au sol \\ [QC3521,2 Antidote d'Iverron]
 [G 56.8,31.7 Teldrassil]Tuer *Araignées Tissebois*. Les fouiller pour leur *Ichor* et *Glandes à venin* \\ [QC3521,3 Antidote d'Iverron] \\ [QC916,1 Le venin des Tissebois]
 [G 56.8,31.7 Teldrassil]Fouiller *Ichor d'araignée Tissebois* sur les *Araignées Tissebois*. \\ [QC3521,3 Antidote d'Iverron]

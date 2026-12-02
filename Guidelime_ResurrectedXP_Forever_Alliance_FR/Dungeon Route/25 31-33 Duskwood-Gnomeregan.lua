@@ -224,7 +224,7 @@ Guidelime.registerGuide([==[
 [G 19.76,31.95 Dun Morogh]Tuer *Troggs* et *Gnomes*. Les fouiller pour *Carte perforée blanche* \\ Récupérer 1x *Carte perforée blanche* \\ Tuer *Techbot*. Le fouiller pour son *Mémoire de Techbot* \\ Cette quête se valide À L'EXTÉRIEUR du donjon \\ [QC2922,1 Sauver le cerveau de Techbot !]
 [G 21.91,36.24,50 Dun Morogh]Tuer *Troggs* et *Gnomes*. Les fouiller pour *Carte perforée blanche* \\ Récupérer [CI9279,1] \\ Cette quête se valide À L'EXTÉRIEUR du donjon
 [G 21.98,32.58 Dun Morogh][L 21.65,32.54 Dun Morogh][L 21.92,30.96 Dun Morogh][L 22.12,30.99 Dun Morogh]Utiliser *Carte perforée blanche* sur *Matrice d'encodage 3005-A* \\ Cette quête se valide À L'EXTÉRIEUR du donjon \\ Récupérer [CI9280,1]
-[O]Tuer tous les *Gnomeregan Mobs*. Les fouiller pour leurs *Entrailles mécaniques de robot* \\ [QC2928,1 Excavateurs gyrodrilmatiques]
+[O]Tuer tous les *Monstres de Gnomeregan*. Les fouiller pour leurs *Entrailles mécaniques de robot* \\ [QC2928,1 Excavateurs gyrodrilmatiques]
 [OC][G 20.26,35.88,40 Dun Morogh]Passer par ce point de passage
 [OC][G 17.47,39.1 Dun Morogh]Entrer par le portail de l'instance Gnomeregan
 Utiliser *Carte perforée jaune* sur *Matrice d'encodage 3005-B* \\ La machine ressemblant à une console se trouve dans la zone sûre gnome au niveau inférieur, à côté de la grande salle circulaire des gelées \\ Récupérer [CI9282,1]
