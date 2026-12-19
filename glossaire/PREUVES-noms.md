@@ -134,7 +134,7 @@ est identique en frFR. Quand seul le prénom est conservé (`Kaylaena Springwhis
 | `40-41 Desolace` | 40-41 Désolace | idem |
 | `11-13 Loch Modan (Hunter)` | 11-13 Loch Modan (Chasseur) | qualificatif de guide |
 | `Rut'theran Village` | village de Rut'theran | forme deja employee par les clauses |
-| `Fishing Nets` | Filets de pêche | mot commun |
+| `Fishing Nets` | Pièges à poissons | nom de l'objet en jeu (infobulle) |
 | `Gems of the Khans` | Gemmes des khans | mot commun |
 | `Forsaken` | Réprouvés | nom de faction du client |
 | `Dual Wielding` | Double maniement | terme du client |
@@ -246,6 +246,22 @@ tranché `Stoutlager Inn` ; elle couvre les zones, objets, créatures et quêtes
 | `Dawwyn Songblade` | Daewyn Lame-chantante | npc 262465 ; le guide écrit « Dawwyn » |
 
 Deux fautes du guide amont sont donc corrigées au passage (`Blanco` → Blaanco, `Dawwyn` → Daewyn).
+
+## Formes du client tranchées par le mainteneur (noms-05, noms-28)
+
+| Nom du guide | Retenu | Preuve |
+|---|---|---|
+| `Farmer Furlbrow` | Froncebouille le fermier | plaque de nom en jeu ; les bases Guidelime et Wowhead FR disent encore « Fermier Froncebouille », mais le client écrit « … le fermier » pour les autres fermiers (`Kent le fermier`, `Saldean le fermier`) |
+| `Small Brown Pouch` | Petite sacoche marron | wago.tools `ItemSparse` 4496, locale frFR (vendu par Brog Hamfist) |
+
+## Noms de lieux corrigés dans les clauses
+
+| Nom du guide | Retenu | Preuve |
+|---|---|---|
+| `Silver Stream Mine` | mine du Ru d'argent | libellé de la carte du client frFR (Loch Modan) ; absent des bases Guidelime et des instantanés `machine/` |
+| `Jasperlode Mine` | mine de Veine-de-jaspe | `machine/client.json` : « La mine Veine-de-jaspe » |
+| `Westbrook Garrison` | garnison du ruisseau de l'ouest | `auto_noms.json` : « Garnison du ruisseau de l'ouest » |
+| `Darkshire` | Sombre-Comté | `auto_noms.json` : « Sombre-comté » ; la majuscule suit le style des clauses voisines (`Comté-du-Lac`, `Comté-de-l'Or`) |
 
 ## Noms communs sans forme composée
 

@@ -15,7 +15,7 @@ Guidelime.registerGuide([==[
 [A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Westfall]
 [A Dwarf,Hunter][G 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le [P Stormwind] Point de vol[TAR352-]
 [OC][G 19,81 Elwynn Forest]Se rendre à la marche de l'Ouest
-[G 59.95,19.35 Westfall]Parler à *Fermier Froncebouille* \\ Accepter [QA64 Le cadeau oublié]
+[G 59.95,19.35 Westfall]Parler à *Froncebouille le fermier* \\ Accepter [QA64 Le cadeau oublié]
 [G 59.92,19.42 Westfall]Parler à *Verna Froncebouille* \\ Accepter [QA36 Le ragoût de la marche de l'Ouest] \\ Accepter [QA151 Pauvre Vieille Blanchy !]
 [OC][G 56.04,31.23,65 Westfall]Se rendre à la ferme de Saldean
 [A Human][G 56.04,31.23 Westfall]Parler à *Saldean le fermier* \\ Accepter [QA9 Les champs de mort]
@@ -55,10 +55,10 @@ Guidelime.registerGuide([==[
 [A Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 52.13,10.36 Westfall]Fouiller trois *Yeux de murloc* sur les *Ecumeurs murlocs* et *Cours-la-côte murlocs* proches. [QC38,2 Le ragoût de la marche de l'Ouest]
 [A Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 52.13,10.36 Westfall]Tuer *Ecumeurs murlocs* et *Cours-la-côte murlocs*. Les fouiller pour leurs *Yeux* et *Branchies* \\ S'il vous manque des *Branchies* quand vous avez fini *Yeux*, ignorer cette étape \\ [QC92744,1 Des branchies de Murloc]
 [G 57.23,19.78,60 Westfall]Ouvrir *Sacs d'avoine* au sol. Les fouiller pour *Poignée d'avoine* \\ On les trouve généralement près des clôtures ou des bâtiments \\ [QC151,1 Pauvre Vieille Blanchy !]
-[A Human,Warlock][O][L 59.95,19.35 Westfall]Donner son acte à *Fermier Froncebouille* si vous l'avez. Cocher cette étape si vous partez sans le rendre. \\ Rendre [QT184 Titre de propriété de Froncebouille]
-[A Human,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Parler à *Fermier Froncebouille* et *Verna Froncebouille* \\ Rendre [QT64 Le cadeau oublié] \\ Rendre [QT151 Pauvre Vieille Blanchy !]
-[A Dwarf,Gnome,Skyborne][G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Parler à *Fermier Froncebouille* et *Verna Froncebouille* \\ Rendre [QT64 Le cadeau oublié] \\ Rendre [QT151 Pauvre Vieille Blanchy !]
-[A Human,Warlock][G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Parler à *Fermier Froncebouille* et *Verna Froncebouille* \\ Rendre [QT64 Le cadeau oublié] \\ Rendre [QT151 Pauvre Vieille Blanchy !]
+[A Human,Warlock][O][L 59.95,19.35 Westfall]Donner son acte à *Froncebouille le fermier* si vous l'avez. Cocher cette étape si vous partez sans le rendre. \\ Rendre [QT184 Titre de propriété de Froncebouille]
+[A Human,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Parler à *Froncebouille le fermier* et *Verna Froncebouille* \\ Rendre [QT64 Le cadeau oublié] \\ Rendre [QT151 Pauvre Vieille Blanchy !]
+[A Dwarf,Gnome,Skyborne][G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Parler à *Froncebouille le fermier* et *Verna Froncebouille* \\ Rendre [QT64 Le cadeau oublié] \\ Rendre [QT151 Pauvre Vieille Blanchy !]
+[A Human,Warlock][G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Parler à *Froncebouille le fermier* et *Verna Froncebouille* \\ Rendre [QT64 Le cadeau oublié] \\ Rendre [QT151 Pauvre Vieille Blanchy !]
 [OC][G 56.04,31.23 Westfall]Parler à *Saldean le fermier* \\ [V]Vendre les objets inutiles \\ Ne PAS vendre *Yeux de murloc*, *Groins de broche-tripes*, *Foies de broche-tripes* ni *Viande filandreuse de vautour*[TAR233-]
 [OC][L 56.4,30.5 Westfall]Parler à *Salma Saldean* \\ Rendre [QT22 La tourte au foie de Broche-tripes] \\ Rendre [QT38 Le ragoût de la marche de l'Ouest]
 [A IT732<3][OC][L 50.8,21.76 Westfall]Récolter trois *Okra* dans les champs s'il vous en faut encore pour *Le ragoût de la marche de l'Ouest*.

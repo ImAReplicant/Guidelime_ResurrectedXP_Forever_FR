@@ -1,6 +1,6 @@
 {
 "clauses": {
-"Travel to Darkshire. From Lars in western Duskwood, follow the road east. From Stormwind, follow the road through Goldshire and east through Elwynn to Three Corners in Redridge. From Lakeshire or Three Corners, take the road south into Duskwood.": "Se rendre à Comté-de-Duskwood. Depuis Lars à l'ouest du bois de la Pénombre, suivre la route à l'est. Depuis Hurlevent, suivre la route par Comté-de-l'Or puis à l'est par Elwynn jusqu'à Trois-Chemins aux Carmines. Depuis Comté-du-Lac ou Trois-Chemins, prendre la route au sud vers le bois de la Pénombre.",
+"Travel to Darkshire. From Lars in western Duskwood, follow the road east. From Stormwind, follow the road through Goldshire and east through Elwynn to Three Corners in Redridge. From Lakeshire or Three Corners, take the road south into Duskwood.": "Se rendre à Sombre-Comté. Depuis Lars à l'ouest du bois de la Pénombre, suivre la route à l'est. Depuis Hurlevent, suivre la route par Comté-de-l'Or puis à l'est par Elwynn jusqu'à Trois-Chemins aux Carmines. Depuis Comté-du-Lac ou Trois-Chemins, prendre la route au sud vers le bois de la Pénombre.",
 "Travel to Lakeshire": "Se rendre à Comté-du-Lac",
 "Travel to Loch Modan via the Dun Algaz path": "Se rendre à Loch Modan par le sentier de Dun Algaz",
 "Travel to Maraudon": "Se rendre à Maraudon",
@@ -8,7 +8,7 @@
 "Travel to Ratchet": "Se rendre à Cabestan",
 "Travel to Redridge": "Se rendre aux Carmines",
 "Travel to Sentinel Hill": "Se rendre à la colline des Sentinelles",
-"Travel to Stormwind City. From Darkshire, talk to {N}": "Se rendre à Hurlevent. Depuis Comté-de-Duskwood, parler à {N}",
+"Travel to Stormwind City. From Darkshire, talk to {N}": "Se rendre à Hurlevent. Depuis Sombre-Comté, parler à {N}",
 "Travel to The Barrens": "Se rendre aux Tarides",
 "Travel to The Barrens. Follow the Arrow to avoid {N}": "Se rendre aux Tarides. Suivre la flèche pour éviter {N}",
 "Travel to Theramore": "Se rendre à Theramore",

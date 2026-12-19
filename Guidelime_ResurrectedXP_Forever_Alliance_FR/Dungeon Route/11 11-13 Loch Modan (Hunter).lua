@@ -27,8 +27,8 @@ Guidelime.registerGuide([==[
 [A IT2511][OC]Équiper *Espingole de chasseur*[UI2511-]
 [OC][G 23.85,17.92,100 Loch Modan]Aller au nord jusqu'au poste d'Algaz
 [G 24.77,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Rendre [QT1339 La mission du Montagnard Foudrepique] \\ Accepter [QA1338 La mission de Foudrepique] \\ Accepter [QA307 Bas les pattes !]
-[OC]En allant à la mine de Silver Stream, chasser *Anciens ours noirs*, *Sangliers des montagnes* et *Rôdeuses des forêts* pour les ingrédients de saucisse qu'il vous manque. [QC418 Les boudins de Thelsamar]
-[OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine de Silver Stream
+[OC]En allant à la mine du Ru d'argent, chasser *Anciens ours noirs*, *Sangliers des montagnes* et *Rôdeuses des forêts* pour les ingrédients de saucisse qu'il vous manque. [QC418 Les boudins de Thelsamar]
+[OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine du Ru d'argent
 [G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs*. Les fouiller pour *Equipement de mineur* \\ Les *Caisses de la Ligue des mineurs* se trouvent partout dans la mine \\ Vous pourrez faire cette quête à un niveau supérieur si vous préférez l'ignorer pour l'instant \\ [QC307,1 Bas les pattes !]
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ En récolter trois de chaque pour [QC418 Les boudins de Thelsamar].
 [G 24.77,18.4 Loch Modan]Parler à *Montagnard Foudrepique* \\ Rendre [QT307 Bas les pattes !]

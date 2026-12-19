@@ -1,7 +1,7 @@
 {
 "clauses": {
 "Do not assist {N} in combat while inside the Keep. If you do so there is a high chance you may die. Stay back at the arrow location and let the event finish on its own. It will take a few minutes": "N'aider pas {N} au combat à l'intérieur du donjon : vous risqueriez fortement de mourir. Rester en arrière à l'emplacement de la flèche et laisser l'événement se terminer seul. Cela prend quelques minutes",
-"If Kadrell will not offer {N} and you took {N} early, abandon the Order if it is still in your log, then accept the Task. You can pick up the Order again after turning in the Task.": "Si Kadrell ne propose pas {N} et que vous avez pris {N} tôt, abandonner l'Order si elle est encore dans votre journal, puis accepter la Task. Vous pourrez reprendre l'Order après avoir rendu la Task.",
+"If Kadrell will not offer {N} and you took {N} early, abandon the Order if it is still in your log, then accept the Task. You can pick up the Order again after turning in the Task.": "Si Kadrell ne propose pas {N} et que vous avez pris {N} tôt, abandonner la mission de Foudrepique si elle est encore dans votre journal, puis accepter la mission du Montagnard Foudrepique. Vous pourrez reprendre la mission de Foudrepique après avoir rendu celle-ci.",
 "Playing with only {N} plays the same as having both damage spells but provides less damage and burst threat so is not recommended unless your pet can't train {N}": "Jouer avec seulement {N} revient à avoir les deux sorts de dégâts, mais apporte moins de dégâts et de menace initiale : non recommandé sauf si votre familier ne peut pas apprendre {N}",
 "Run to the base of the mountain southwest of the big tower and die then respawn back at Astranaar": "Courir au pied de la montagne au sud-ouest de la grande tour, mourir puis réapparaître à Astranaar",
 "Save an {N} for your Sunken Temple class quest later if you get one from them, if not you'll get one later": "Garder un {N} pour votre quête de classe du temple englouti si l'un d'eux en lâche un, sinon vous en obtiendrez un plus tard",
@@ -36,7 +36,7 @@
 "Take the tram and enter Ironforge": "Prendre le tram et entrer à Forgefer",
 "Take the tube to {N} east of Herble. This is a limited supply item. Skip this step if {N} doesn't have one": "Porter le tube à {N} à l'est de Herble. C'est un objet à stock limité. Ignorer cette étape si {N} n'en a pas",
 "Talk to {N} and choose the option to view Farsight. Once the objective completes, press Escape to close the view.": "Parler à {N} et choisir l'option de vision lointaine. Une fois l'objectif validé, appuyer sur Échap pour fermer.",
-"Talk to {N} as she patrols the Darkshire main square.": "Parler à {N}, elle patrouille sur la place principale de Comté-de-Duskwood.",
+"Talk to {N} as she patrols the Darkshire main square.": "Parler à {N}, elle patrouille sur la place principale de Sombre-Comté.",
 "Talk to {N} at Steamwheedle Port": "Parler à {N} au port de Steamwheedle",
 "Talk to {N} at the top": "Parler à {N} au sommet",
 "Talk to {N} atop the tower": "Parler à {N} au sommet de la tour",

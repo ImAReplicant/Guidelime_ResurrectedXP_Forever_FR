@@ -63,7 +63,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC][G 24.28,17.96,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
 [G 24.76,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Rendre [QT1339 La mission du Montagnard Foudrepique] \\ Rendre [QT353 Livraison pour Foudrepique] \\ Accepter [QA307 Bas les pattes !]
 [OC][G 37.71,16.84,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
-[OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine de Silver Stream
+[OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine du Ru d'argent
 [G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs* dans la mine. Les fouiller pour *Equipement de mineur* \\ [QC307,1 Bas les pattes !]
 [A Warrior][OR][G 42.87,9.88 Loch Modan]Parler à *Nillen Andemar* \\ Acheter *Masse lourde à pointes* OU *Maillet en bois de fer* chez lui (s'ils sont dispo) \\ Si vous n'avez pas les moyens, farmer l'argent sur les *Rats des tunnels* proches jusqu'à avoir assez \\ Faire vite, un autre joueur pourrait l'acheter avant vous \\ Si vous ne voulez pas faire ça ou préférez acheter une arme moins chère/meilleure à l'HV bientôt, ignorer cette étape \\ Récupérer [CI4778,1] \\ Récupérer [CI4777,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR222-]
 [A Warrior][A IT4778][OC]Équiper *Masse lourde à pointes* \\ (si c'est une amélioration)[UI4778-]

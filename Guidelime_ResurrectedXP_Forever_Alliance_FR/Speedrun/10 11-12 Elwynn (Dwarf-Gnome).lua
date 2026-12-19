@@ -78,8 +78,8 @@ Guidelime.registerGuide([==[
 [G 34.66,84.48 Elwynn Forest]Parler à *Maman Champierreux* \\ Rendre [QT88 Princesse doit mourir !]
 [A Dwarf,Paladin][G 27,86.7,70 Elwynn Forest]Tuer *Rivepattes chétifs* et *Estafettes Rivepattes*. Les fouiller pour *Etoffe de lin* \\ S'assurer d'avoir 10 *Etoffe de lin* pour votre prochaine quête de classe Paladin \\ Récupérer [CI2589,10]
 [OC][G 59.95,19.35 Westfall]Se rendre à la marche de l'Ouest
-[G 59.95,19.35 Westfall]Parler à *Fermier Froncebouille* \\ Rendre [QT184 Titre de propriété de Froncebouille]
-[G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Parler à *Fermier Froncebouille* et *Verna Froncebouille* \\ Accepter [QA64 Le cadeau oublié] \\ Accepter [QA151 Pauvre Vieille Blanchy !] \\ Accepter [QA36 Le ragoût de la marche de l'Ouest]
+[G 59.95,19.35 Westfall]Parler à *Froncebouille le fermier* \\ Rendre [QT184 Titre de propriété de Froncebouille]
+[G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Parler à *Froncebouille le fermier* et *Verna Froncebouille* \\ Accepter [QA64 Le cadeau oublié] \\ Accepter [QA151 Pauvre Vieille Blanchy !] \\ Accepter [QA36 Le ragoût de la marche de l'Ouest]
 [G 56.04,31.23 Westfall]Parler à *Saldean le fermier* \\ Accepter [QA9 Les champs de mort]
 [G 56.4,30.5 Westfall]Parler à *Salma Saldean* \\ Rendre [QT36 Le ragoût de la marche de l'Ouest] \\ Accepter [QA38 Le ragoût de la marche de l'Ouest] \\ Accepter [QA22 La tourte au foie de Broche-tripes]
 [OC][L 56.4,30.5 Westfall]Parler à *Salma Saldean* \\ Rendre [QT38 Le ragoût de la marche de l'Ouest]

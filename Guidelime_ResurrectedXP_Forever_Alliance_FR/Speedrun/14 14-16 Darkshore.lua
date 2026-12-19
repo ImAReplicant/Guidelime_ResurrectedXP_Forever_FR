@@ -73,8 +73,8 @@ Guidelime.registerGuide([==[
 [A NightElf,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Accepter [QA982 Océan profond, mer immense] \\ (à partir du niveau 13)
 [A IT5469>4][A Cooking10][G 37.7,40.7 Darkshore]Parler à *Alanndarian Chantenuit* \\ Accepter [QA2178 Brouet de trotteur] \\ Rendre [QT2178 Brouet de trotteur]
 [A NightElf,Rogue][OC][L 37.58,40.35 Darkshore]Parler à *Naram Longuegriffe* \\ [V]Acheter *Jambiya* chez lui si vous en avez les moyens \\ Récupérer 1x *Jambiya* \\ (si c'est une amélioration)[TAR4183-]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ [V]Acheter autant de *Petites bourses brunes* ou *Sacoches marrons en cuirs* que nécessaire chez lui[TAR4182-]
-[A Hunter][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ [V]Acheter autant de *Petites bourses brunes* ou *Sacoches marrons en cuirs* que nécessaire chez lui \\ Acheter *Flèches aiguisées* ou *Balles lourdes* chez lui jusqu'à ce que votre carquois/sacoche à munitions soit plein[TAR4182-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ [V]Acheter autant de *Petites sacoches marron* ou *Sacoches marrons en cuirs* que nécessaire chez lui[TAR4182-]
+[A Hunter][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ [V]Acheter autant de *Petites sacoches marron* ou *Sacoches marrons en cuirs* que nécessaire chez lui \\ Acheter *Flèches aiguisées* ou *Balles lourdes* chez lui jusqu'à ce que votre carquois/sacoche à munitions soit plein[TAR4182-]
 [OC][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4761 Thundris Windweaver] \\ Accepter [QA4762 La Bondissante] \\ Accepter [QA954 Bashal'Aran] \\ Accepter [QA958 Les outils des Bien-nés] \\ (ignorer si vous êtes déjà niveau 16 ou plus)
 [OC][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4761 Thundris Windweaver] \\ Accepter [QA4762 La Bondissante] \\ Accepter [QA954 Bashal'Aran] \\ (ignorer si vous êtes déjà niveau 18 ou plus)
 [G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4761 Thundris Windweaver] \\ Accepter [QA4762 La Bondissante]
@@ -257,7 +257,7 @@ Guidelime.registerGuide([==[
 [A NightElf][OC][G 24.28,17.96,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
 [A NightElf][G 24.76,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Rendre [QT1339 La mission du Montagnard Foudrepique] \\ Rendre [QT353 Livraison pour Foudrepique] \\ Accepter [QA307 Bas les pattes !]
 [A NightElf][O][G 37.71,16.84,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
-[A NightElf][OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine de Silver Stream
+[A NightElf][OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine du Ru d'argent
 [A NightElf][G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs* dans la mine. Les fouiller pour *Equipement de mineur* \\ [QC307,1 Bas les pattes !]
 [A NightElf,Warrior][OR][G 42.87,9.88 Loch Modan]Parler à *Nillen Andemar* \\ Acheter *Masse lourde à pointes* OU *Maillet en bois de fer* chez lui (s'ils sont dispo) \\ Si vous n'avez pas les moyens, farmer l'argent sur les *Rats des tunnels* proches jusqu'à avoir assez \\ Faire vite, un autre joueur pourrait l'acheter avant vous \\ Si vous ne voulez pas faire ça ou préférez acheter une arme moins chère/meilleure à l'HV bientôt, ignorer cette étape \\ Récupérer [CI4778,1] \\ Récupérer [CI4777,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR222-]
 [A NightElf,Warrior][A IT4778][OC]Équiper *Masse lourde à pointes* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI4778-]

@@ -20,7 +20,7 @@ Guidelime.registerGuide([==[
 [A Dwarf,Paladin][G 23.54,8.3 Ironforge]Parler à *Muiredon Forgeguerre* à l'étage \\ Rendre [QT1779 Le Tome de divinité] \\ Accepter [QA1783 Le Tome de divinité]
 [A Paladin][OC][L 55.5,47.74 Ironforge]Depuis Forgefer, parler à *Gryth Thurden* \\ Prendre le vol vers [F Loch Modan][TAR1573-]
 [OC][L 34.83,49.28 Loch Modan]Si *Les boudins de Thelsamar* est prête, la rendre à *Vidra Poêlâtre* dans *Auberge de la Fortebière*. Si la quête est inachevée, continuer et utiliser le rendu plus tard, après avoir réuni les composants.
-[G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ [V]Acheter *Petites bourses brunes* chez elle si nécessaire[TAR1682-]
+[G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ [V]Acheter *Petites sacoches marron* chez elle si nécessaire[TAR1682-]
 [A Warrior,Rogue][G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Pain fraîchement cuit* si nécessaire[TAR6734-]
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Pain fraîchement cuit* et *Lait glacé* chez elle si besoin[TAR6734-]
 [A Dwarf,Gnome][G 37.02,47.81 Loch Modan]Parler à *Brock Cherchepierre* \\ Rendre [QT6392 Retourner vers Brock]
@@ -37,14 +37,14 @@ Guidelime.registerGuide([==[
 [A Shaman][OC][G 33.42,59.2,20 Loch Modan][G 31.93,60.94,20 Loch Modan]Suivre les points de passage lime dans l'ordre
 [A Shaman][OC][G 30.9,63.61,15 Loch Modan]Monter le sentier vers *Braldir Houppecendre*
 [A Shaman][G 32.16,65.99 Loch Modan]Parler à *Braldir Houppecendre* \\ Rendre [QT94465 L'appel du feu] \\ Accepter [QA94466 L'appel du feu]
-[A Cooking<10][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10] \\ (ignorer si vous êtes déjà au barrage de Stonewrought) \\ (ignorer si vous êtes déjà dans la mine de Silver Stream)
-[A Cooking<50][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50] \\ (ignorer si vous êtes déjà au barrage de Stonewrought) \\ (ignorer si vous êtes déjà dans la mine de Silver Stream)
+[A Cooking<10][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10] \\ (ignorer si vous êtes déjà au barrage de Stonewrought) \\ (ignorer si vous êtes déjà dans la mine du Ru d'argent)
+[A Cooking<50][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50] \\ (ignorer si vous êtes déjà au barrage de Stonewrought) \\ (ignorer si vous êtes déjà dans la mine du Ru d'argent)
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ (ignorer si vous avez déjà rendu Les boudins de Thelsamar)
 [G 41.8,19 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT86667 Enneigement]
 [A Shaman][G 46.9,20.68,45 Loch Modan]Tuer *Prophètes Brisepierres*. Les fouiller pour leur *Bourse de réactifs* \\ [QC94466,2 L'appel du feu]
 [A Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][OC][G 37.71,16.84,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
 [A Shaman][OC][G 37.71,16.84,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ Tuer *Géomanciens Rats des tunnels*. Les fouiller pour leur *Goudron de feu* \\ Les *Géomanciens Rats des tunnels* ne se trouvent que dans la mine \\ [QC416,1 Chasse au rat] \\ [QC94466,1 L'appel du feu]
-[OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine de Silver Stream
+[OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine du Ru d'argent
 [A Warrior,Paladin][G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs* dans la mine. Les fouiller pour *Equipement de mineur* \\ [QC307,1 Bas les pattes !]
 [A Rogue,Priest,Shaman,Mage,Warlock,Druid][G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs* dans la mine. Les fouiller pour *Equipement de mineur* \\ [QC307,1 Bas les pattes !]
 [A Warrior,Paladin][OR][G 42.87,9.88 Loch Modan]Parler à *Nillen Andemar* \\ Acheter *Masse lourde à pointes* OU *Maillet en bois de fer* chez lui (s'ils sont dispo) \\ Si vous n'avez pas les moyens, farmer l'argent sur les *Rats des tunnels* proches jusqu'à avoir assez \\ Faire vite, un autre joueur pourrait l'acheter avant vous \\ Si vous ne voulez pas faire ça ou préférez acheter une arme moins chère/meilleure à l'HV bientôt, ignorer cette étape \\ Récupérer [CI4778,1] \\ Récupérer [CI4777,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR222-]

@@ -101,7 +101,7 @@ rouge (`release.py --selftest` exige cette section). La section créée est un *
 
 - **Ne jamais éditer un fichier généré** : `Guidelime_ResurrectedXP_Forever_Alliance_FR/`,
   `RAPPORT-traduction.md`, `glossaire/{cles,name_ids,quest_ids,en_ids,auto_*}.json`,
-  `glossaire/trad/{machine,correction}/`, `Guidelime_FR_Dump/`. On édite la source, puis on relance la
+  `glossaire/trad/machine/`, `Guidelime_FR_Dump/`. On édite la source, puis on relance la
   chaîne.
 - **Toute modification d'un guide sous `upstream/` exige `build_fr.py` + `validate.py` dans le même
   commit** : la CI échoue sinon (« fichiers générés non à jour »).

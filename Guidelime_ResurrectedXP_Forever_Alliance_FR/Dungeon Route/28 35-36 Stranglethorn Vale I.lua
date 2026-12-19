@@ -69,7 +69,7 @@ Guidelime.registerGuide([==[
 [OC][L 75.2,48.8 Duskwood]Parler à *Jonathan Carevin* \\ Rendre [QT1042 La famille Carevin] \\ Accepter [QA1043 La Faux d'Elune]
 [OC][L 73.2,76.19 Duskwood]Se rendre à Roland's Doom
 [OC][L 73.53,79.14 Duskwood]Cliquer sur *Monticule de poussière* au fond de la grotte \\ [QC1043,1 La Faux d'Elune]
-[OC][L 75.2,48.8 Duskwood]Se rendre à Comté-de-Duskwood
+[OC][L 75.2,48.8 Duskwood]Se rendre à Sombre-Comté
 [OC][L 75.2,48.8 Duskwood]Parler à *Jonathan Carevin* \\ Rendre [QT1043 La Faux d'Elune]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 77.49,44.29 Duskwood][TAR2409-]Parler à *Felicia Maline* \\ Prendre le vol vers [F Stormwind]
 [A Mage][OC][G 53.01,86.64 Stormwind City]Se téléporter à Hurlevent

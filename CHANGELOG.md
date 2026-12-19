@@ -7,6 +7,22 @@ où la version amont est celle de l'addon anglais (`## Version` de son `.toc`).
 La section d'une version est lue par les joueurs : les détails d'outillage (`glossaire/`, `tools/`, `CI`,
 `RAPPORT-`) vont dans le corps du commit, pas ici.
 
+## [1.9.3-fr.3] — 2026-12-19
+
+### Corrigé
+- Le village de Darkshire était appelé « Comté-de-Duskwood » dans les guides : il porte désormais son
+  nom du jeu, **Sombre-Comté**.
+- Raven Hill s'écrit **Colline-aux-Corbeaux**, et non plus « Colline-des-Corbeaux ».
+- Objets et lieux portent leur nom du jeu : la *Petite sacoche marron* (au lieu de « Petite bourse
+  brune »), les *Pièges à poissons* (au lieu de « Filets de pêche »), la **mine de Veine-de-jaspe**
+  (au lieu de « mine de Jasperlode »), la **garnison du ruisseau de l'ouest** (au lieu de « garnison
+  de Westbrook »).
+- Le PNJ **Froncebouille le fermier** n'est plus appelé « Fermier Froncebouille ».
+- La **mine du Ru d'argent** (Loch Modan) n'est plus appelée « mine de Silver Stream ».
+- La consigne de Montagnard Kadrell ne mélange plus le français et l'anglais : elle nomme les deux
+  quêtes, *La mission du Montagnard Foudrepique* et *La mission de Foudrepique*, au lieu de « la
+  Task » et « l'Order ».
+
 ## [1.9.3-fr.2] — 2026-12-02
 
 Cette version termine la traduction : **plus aucun texte anglais** dans les guides.

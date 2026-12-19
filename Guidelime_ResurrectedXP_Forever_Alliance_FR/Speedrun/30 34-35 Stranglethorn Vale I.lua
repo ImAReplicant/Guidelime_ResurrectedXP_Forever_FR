@@ -81,7 +81,7 @@ Guidelime.registerGuide([==[
 [OC][L 73.2,76.19 Duskwood]Se rendre à Roland's Doom
 [OC][L 73.53,79.14 Duskwood]Cliquer sur *Monticule de poussière* au fond de la grotte \\ [QC1043,1 La Faux d'Elune]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
-[OC][L 75.2,48.8 Duskwood]Se rendre à Comté-de-Duskwood
+[OC][L 75.2,48.8 Duskwood]Se rendre à Sombre-Comté
 [OC][L 75.2,48.8 Duskwood]Parler à *Jonathan Carevin* \\ Rendre [QT1043 La Faux d'Elune]
 [A Mage][OC][G 53.01,86.64 Stormwind City]Se téléporter à Hurlevent
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe[TAR5498-][TAR5497-]

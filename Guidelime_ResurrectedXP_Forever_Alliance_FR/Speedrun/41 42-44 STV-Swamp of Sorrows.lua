@@ -123,7 +123,7 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [A IT4852][OC]Utiliser *Bombe aveuglante* sur *Roi Bangalash* quand il est à 55%[UI4852-]
 [G 38.2,35.57 Stranglethorn Vale]Tuer *Roi Bangalash*. Le fouiller pour *Tête de Bangalash* \\ *Roi Bangalash* fait apparaître 2 *Panthères* à 50% de vie. Essayer de le contrôler juste avant 50% pour l'empêcher d'en invoquer \\ Si vous avez gardé *Bombe aveuglante* des Terres ingrates, vous pouvez l'utiliser pour le *Peur*. Cette peur NE se rompt PAS aux dégâts, ce qui est très utile pour le descendre sous 50% pendant qu'il est contrôlé \\ [QC208,1 La chasse au gros gibier] \\ (uniquement si vous êtes sur La chasse au gros gibier : sinon cocher l'étape)[UI4852-]
 [OC][G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT208 La chasse au gros gibier]
-[OC][G 44.6,86.4 Duskwood]Aller au nord dans le bois de la Pénombre et rejoindre Comté-de-Duskwood
+[OC][G 44.6,86.4 Duskwood]Aller au nord dans le bois de la Pénombre et rejoindre Sombre-Comté
 [G 75.78,46.16 Duskwood]Parler à *Maître de guet Sorigal* \\ Rendre [QT1477 Fournitures vitales] \\ Accepter [QA1395 Fournitures pour Rempart-du-Néant]
 [OC][G 88.47,41,50 Duskwood][G 48.02,34.6,60 Deadwind Pass]Suivre les points de passage lime dans l'ordre
 [OC][G 58.43,41.51,50 Deadwind Pass]Se rendre au marais des Chagrins
