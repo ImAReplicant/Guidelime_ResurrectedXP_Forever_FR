@@ -75,7 +75,7 @@ Guidelime.registerGuide([==[
 [G 32.14,45.46,10 Feralas][G 31.86,45.13 Feralas]Parler à *Ginro Attisâtre* à l'étage \\ Rendre [QT4265 L'évasion de la ruche] \\ Accepter [QA4266 Accueil d'un héros]
 [G 30.28,46.17 Feralas]Parler à *Shandris Pennelune* \\ Rendre [QT4266 Accueil d'un héros] \\ Accepter [QA4267 L'ascension des silithides]
 [A Hunter][OC][L 30.64,43.43 Feralas]Parler à *Faralorn* \\ [V]Acheter des munitions si nécessaire[TAR7942-]
-[L 30.24,43.25 Feralas][TAR8019-]Parler à *Fyldren Plumelune* \\ Prendre le vol vers [F Azshara]
+[L 30.24,43.25 Feralas][TAR8019-]Parler à *Fyldren Plumelune* \\ Prendre le vol vers [F Halte de Talrendis]
 [G 11.37,78.17 Azshara]Parler à *Loh'atu* \\ Accepter [QA5535 Agitation spirituelle] \\ Accepter [QA5536 Un pays plein de haine]
 [G 11.78,78.3 Azshara]Parler à *Commandante Chantevrai* \\ Accepter [QA88807 Tuer les Nagas fouette-bile]
 [G 12.58,77.33 Azshara]Parler à *Berdun Brasse-Falaise* \\ Accepter [QA89001 Foyer en chantier]
@@ -95,7 +95,7 @@ Guidelime.registerGuide([==[
 [G 11.8,78.31 Azshara]Parler à *Commandante Chantevrai* \\ Rendre [QT88807 Tuer les Nagas fouette-bile]
 [G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Chercher un nid de guêpes violet/brun accroché aux troncs, clic droit dessus pour invoquer un *Guêpe à miel*. Le tuer et le fouiller pour son *Miel sauvage* \\ [QC89013,1 En faire son miel]
 [G 12.63,77.3 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89013 En faire son miel]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 11.9,77.57 Azshara][TAR12577-]Parler à *Jarrodenus* \\ Prendre le vol vers [F Teldrassil]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 11.9,77.57 Azshara][TAR12577-]Parler à *Jarrodenus* \\ Prendre le vol vers [F Rut'theran]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][OC][L 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ Ignorer cette étape si vous avez déjà appris vos sorts \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers [F]Teldrassil[TAR11800-]

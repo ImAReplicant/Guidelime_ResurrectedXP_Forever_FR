@@ -23,7 +23,7 @@ Guidelime.registerGuide([==[
 [A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter *Runes de téléportation* si nécessaire \\ Récupérer [CI17031,10][TAR5151-]
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Theramore] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Theramore] \\ Acheter nourriture/eau si nécessaire
-[L 67.48,51.3 Dustwallow Marsh][TAR4321-]Parler à *Baldruc* \\ Prendre le vol vers [F Tanaris]
+[L 67.48,51.3 Dustwallow Marsh][TAR4321-]Parler à *Baldruc* \\ Prendre le vol vers [F Gadgetzan]
 [G 52.46,28.51 Tanaris][G 52.49,28.45 Tanaris]Parler à *Ingénieur en chef Vizisanie* et *Opérateur du robinet Trimballot* \\ Accepter [QA1690 Châtier les Bat-le-désert] \\ Accepter [QA1707 Prime de la poche à eau]
 [A Hunter][OC][G 52.25,28 Tanaris]Aller à l'endroit indiqué
 [A Hunter][OC][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Brûlepatte affamée* bientôt[TAR9985-]

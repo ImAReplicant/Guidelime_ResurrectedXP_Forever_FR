@@ -137,7 +137,7 @@ def merge_trad(directory=None, auto=None):
     comme manuel — c'est le chemin documente pour un nom faux (correction/noms-verifies.json).
     `auto` : noms deja couverts par les bases Guidelime (par defaut auto_noms.json ; le test en
     fournit un)."""
-    merged = {"clauses": {}, "noms": {}, "quetes": {}, "guides": {}, "details": {}}
+    merged = {"clauses": {}, "noms": {}, "quetes": {}, "guides": {}, "details": {}, "vols": {}}
     auto = load("auto_noms.json") if auto is None else auto
     d = directory or os.path.join(GL, "trad")
     origin = {}
@@ -339,10 +339,13 @@ class Translator:
         self.quetes = trad["quetes"]
         self.guides = trad["guides"]
         self.details = trad.get("details", {})
+        self.vols = trad.get("vols", {})
         self.details_occ = 0  # occurrences de [D …] rencontrees, traduites ou non
         self.details_seen = set()  # descriptions distinctes effectivement utilisees
         self.cles = cles
-        self.missing = {"clauses": {}, "noms": {}, "quetes": {}, "guides": {}, "details": {}}
+        self.missing = {"clauses": {}, "noms": {}, "quetes": {}, "guides": {}, "details": {}, "vols": {}}
+        self.vols_seen = set()  # noms de vols [F …] rencontres
+        self.vols_occ = 0
         self.prose_quetes = {}  # titres de quetes cites dans la prose (Abandonner …)
         # titres de quetes laisses en anglais dans une clause traduite (glossaire manuel) :
         # bases Guidelime + dictionnaires importes du client (meme ordre que resolve_quest)
@@ -538,6 +541,15 @@ class Translator:
                 prefix = tm.group(1) + "-" + tm.group(2) + " "
                 title = tm.group(3).strip()
                 return code + sp + prefix + self.guide(title)
+        if content[:2] == "F ":
+            name = content[2:].strip()
+            self.vols_occ += 1
+            self.vols_seen.add(name)
+            fr = self.vols.get(name)
+            if fr is None:
+                self.missing["vols"][name] = self.missing["vols"].get(name, 0) + 1
+                return content
+            return "F " + fr
         return content
 
     def line(self, line):
@@ -716,6 +728,13 @@ def selftest_heuristiques():
     assert suffixe_unique("ash", index) is None, "suffixe ambigu accepte"
     # un pluriel du guide ne doit pas masquer les bases au singulier
     assert suffixe_unique("wings", index) is None, "singulier/pluriel non rapproches"
+    # balises de vol : seul [F …] est traduit, par la section vols ; [P …] reste tel quel
+    vols, t.vols = t.vols, {"Westfall": "Colline des sentinelles"}
+    assert t.tag("F Westfall") == "F Colline des sentinelles", "vol non traduit"
+    assert t.tag("F Stormwind") == "F Stormwind", "vol inconnu modifie"
+    assert t.tag("P Westfall") == "P Westfall", "balise [P] traduite"
+    assert t.missing["vols"] == {"Stormwind": 1}, t.missing["vols"]
+    t.vols = vols
 
 
 def selftest_merge_trad():
@@ -769,6 +788,10 @@ def selftest_merge_trad():
         fusion, sortie = fusionne()
         assert fusion["noms"]["Zzz Src Name"] == "Dump client"
         assert "ecrase la source machine machine/wowhead.json" in sortie, sortie
+        # une balise de vol traduite se range dans la section vols, fusionnee comme les autres
+        ecrire(MANUEL, "vols.json", {"vols": {"Westfall": "Marche de l'Ouest"}})
+        fusion, sortie = fusionne()
+        assert fusion["vols"]["Westfall"] == "Marche de l'Ouest", "section vols non fusionnee"
         # un json laisse a la racine du glossaire n'est pas ignore en silence
         ecrire("", "99.json", {"clauses": {"Orphan": "Orphelin"}})
         fusion, sortie = fusionne()
@@ -832,6 +855,11 @@ def selftest_preuves():
         assert os.path.exists(p), "PREUVES-noms.md annonce %r, absent de manuel/" % nom
         for cle in json.load(open(p, encoding="utf-8"))["noms"]:
             assert "`%s`" % cle in trace, "%s : %r absent de PREUVES-noms.md" % (nom, cle)
+    # la section vols ne vit pas dans un lot de noms : ses cles doivent aussi etre tracees
+    vols = os.path.join(GL, "trad", "manuel", "vols.json")
+    if os.path.exists(vols):
+        for cle in json.load(open(vols, encoding="utf-8"))["vols"]:
+            assert "`%s`" % cle in trace, "vols.json : %r absent de PREUVES-noms.md" % cle
     # un lot ajoute mais oublie dans la trace passerait inapercu : tout fichier de noms doit etre
     # soit couvert, soit declare anterieur a la trace
     m = re.search(r"^anterieurs a la trace : (.+)$", trace, re.M)
@@ -974,12 +1002,17 @@ def main():
                len(t.details_seen), len(t.details_seen) - len(t.missing["details"]),
                len(t.missing["details"]), sum(t.missing["details"].values()), t.details_occ,
                100.0 * sum(t.missing["details"].values()) / t.details_occ if t.details_occ else 0.0),
+           "| Vols | %d | %d | %d | %d / %d (%.1f%%) |" % (
+               len(t.vols_seen), len(t.vols_seen) - len(t.missing["vols"]),
+               len(t.missing["vols"]), sum(t.missing["vols"].values()), t.vols_occ,
+               100.0 * sum(t.missing["vols"].values()) / t.vols_occ if t.vols_occ else 0.0),
            ""]
     t.missing["noms"] = miss_names
     t.missing["quetes"] = dict(miss_quests, **miss_prose)
     for key, label in (("guides", "Titres de guides"), ("clauses", "Clauses restees en anglais"),
                        ("noms", "Noms restes en anglais"), ("quetes", "Titres de quetes restes en anglais"),
-                       ("details", "Descriptions de guides restees en anglais")):
+                       ("details", "Descriptions de guides restees en anglais"),
+                       ("vols", "Vols restes en anglais")):
         items = sorted(t.missing[key].items(), key=lambda kv: (-kv[1], kv[0]))
         if not items:
             continue  # section vide : rien a lire, et trois titres « (0) » d'affilee ne disent rien

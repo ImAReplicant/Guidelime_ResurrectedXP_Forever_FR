@@ -96,7 +96,7 @@ Guidelime.registerGuide([==[
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1459 Des réactifs pour les Récupérateurs]
 [G 66.74,10.87 Desolace]Parler à *Caporal Melkins* \\ Rendre [QT1387 La prime aux centaures]
 [G 66.44,11.81 Desolace]Parler à *Vahlarriel Tueur-de-démons* \\ Rendre [QT1440 Le retour vers Vahlarriel] \\ Rendre [QT97284 La vengeance de Vahlarriel]
-[L 64.66,10.54 Desolace][TAR6706-]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F Tanaris]
+[L 64.66,10.54 Desolace][TAR6706-]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F Gadgetzan]
 [OC][G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes
 [G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Rendre [QT1112 Les pièces détachées de Kravel]
 [G 80.18,75.88 Thousand Needles]Parler à *Pozzik* \\ Rendre [QT1183 Mécénat gobelin] \\ Accepter [QA1186 Le dix-huitième pilote]

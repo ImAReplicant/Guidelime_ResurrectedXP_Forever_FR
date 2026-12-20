@@ -13,6 +13,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | Titres de quetes | 1507 | 1507 | 0 | 0 / 14622 (0.0%) |
 | Titres de quetes cites dans la prose | 229 | 229 | 0 | 0 / 753 (0.0%) |
 | Descriptions de guides | 4 | 4 | 0 | 0 / 123 (0.0%) |
+| Vols | 35 | 35 | 0 | 0 / 222 (0.0%) |
 
 ## Noms abreges resolus par suffixe (29)
 

@@ -14,12 +14,12 @@ Guidelime.registerGuide([==[
 [OC][L 35.53,48.4 Loch Modan]Lors de votre première visite, parler à *Poêlâtre l'aubergiste* et lier votre pierre de foyer à [S Thelsamar].[TAR6734-]
 [G 37.02,47.81 Loch Modan]Parler à *Brock Cherchepierre* \\ Accepter [QA6387 L'honneur des étudiants]
 [G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Rendre [QT6387 L'honneur des étudiants] \\ Accepter [QA6391 Voyage vers Forgefer]
-[OC][G 33.94,50.95 Loch Modan][G 55.5,47.74,100 Ironforge]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Ironforge][TAR1572-]
+[OC][G 33.94,50.95 Loch Modan][G 55.5,47.74,100 Ironforge]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
 [G 51.52,26.31 Ironforge]Parler à *Golnir Rochorteil* \\ Rendre [QT6391 Voyage vers Forgefer] \\ Accepter [QA6388 Gryth Thurden]
 [A Human,NightElf,Gnome,Skyborne][G 43.64,50.63,20 Ironforge][G 39.55,57.49 Ironforge]Parler à *Sénateur Barin Rougepierre* \\ Rendre [QT291 Les rapports]
 [G 70.86,85.83 Ironforge]Parler à *Belia Tonnegranit* \\ Rendre [QT6086 Entraîner la bête]
 [G 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Rendre [QT6388 Gryth Thurden] \\ Accepter [QA6392 Retourner vers Brock]
-[OC][G 55.5,47.74 Ironforge][G 33.94,50.95,100 Loch Modan]Si vous êtes à Forgefer, parler à *Gryth Thurden* \\ Prendre le vol vers [F Loch Modan][TAR1573-]
+[OC][G 55.5,47.74 Ironforge][G 33.94,50.95,100 Loch Modan]Si vous êtes à Forgefer, parler à *Gryth Thurden* \\ Prendre le vol vers [F Thelsamar][TAR1573-]
 [G 37.02,47.81,150 Loch Modan]Retrouver *Brock Cherchepierre* à Thelsamar.
 [G 37.02,47.81 Loch Modan]Parler à *Brock Cherchepierre* \\ Rendre [QT6392 Retourner vers Brock]
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ En récolter trois de chaque pour [QC418 Les boudins de Thelsamar].
@@ -58,7 +58,7 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC]Retourner à l'auberge [H Thelsamar] \\ (uniquement si votre pierre de foyer est prête et liée à Thelsamar ; sinon revenir à pied à Thelsamar pour *Jern Casque-à-cornes* et cocher cette étape)
 [A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes*[TAR6491-]
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Parler à *Jern Casque-à-cornes* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
-[L 33.94,50.95 Loch Modan][TAR1572-]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Ironforge]
+[L 33.94,50.95 Loch Modan][TAR1572-]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer]
 [A Cooking<1][OC][G 60.07,36.42 Ironforge]Parler à *Daryl Riknussun* \\ Apprendre *Cuisine* [LE Cooking 1 -][TAR5159-]
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Rendre [QT301 Rapport à Forgefer]
 [OC][G 78,51.4 Ironforge]Prendre le tram des profondeurs

@@ -19,6 +19,10 @@ La section d'une version est lue par les joueurs : les détails d'outillage (`gl
   de Westbrook »).
 - Le PNJ **Froncebouille le fermier** n'est plus appelé « Fermier Froncebouille ».
 - La **mine du Ru d'argent** (Loch Modan) n'est plus appelée « mine de Silver Stream ».
+- Tous les vols annoncent le nom du point de vol tel que le jeu le montre : « Prendre le vol vers
+  Forgefer », « vers Port de Menethil », « vers Colline des sentinelles » au lieu d'Ironforge, de
+  Wetlands ou de Westfall — et la destination se coche de nouveau toute seule dans la fenêtre de
+  taxi.
 - La consigne de Montagnard Kadrell ne mélange plus le français et l'anglais : elle nomme les deux
   quêtes, *La mission du Montagnard Foudrepique* et *La mission de Foudrepique*, au lieu de « la
   Task » et « l'Order ».

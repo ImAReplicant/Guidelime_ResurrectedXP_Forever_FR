@@ -36,7 +36,7 @@ Guidelime.registerGuide([==[
 [A Mage][OC][L 69.2,30.7 Stormwind City]Si vous prenez le tram, entrer dans le tram des profondeurs à Hurlevent. Le prendre jusqu'à Forgefer.
 [A Mage][G 50,50,480 Ironforge]Arriver à Forgefer.
 [G 69.54,50.33 Ironforge]Parler à *Maître-bricoleur Suprétincelle* \\ Rendre [QT2923 Maître-artisan Overspark]
-[L 55.51,47.75 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Wetlands]
+[L 55.51,47.75 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Port de Menethil]
 [G 10.59,60.59 Wetlands]Parler à *Glorin Front-d'acier* \\ Rendre [QT270 La Flotte perdue]
 [G 10.69,60.95 Wetlands]Parler à *Helbrek l'aubergiste* \\ Lier votre pierre de foyer à [S Wetlands][TAR1464-]
 [OC][L 10.37,61.02 Wetlands]Monter vers *Archéologue Outrepanse* \\ (uniquement si vous avez rendu Les absences du Prospecteur)
@@ -174,7 +174,7 @@ Guidelime.registerGuide([==[
 [OC][G 45.83,47.55,150 Arathi Highlands]Se rendre à Refuge Pointe
 [G 45.83,47.55 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT634 L'appel à l'Alliance]
 [G 45.73,46.09 Arathi Highlands]Parler à *Cedrik Prose* pour obtenir le [P Refuge Pointe] point de vol. Si vous connaissez déjà ce point de vol ou êtes déjà à Austrivage, cocher cette étape.[TAR2835-]
-[OC][L 45.73,46.09 Arathi Highlands]Si *Cedrik Prose* propose la route, prendre le vol vers [F Southshore].
+[OC][L 45.73,46.09 Arathi Highlands]Si *Cedrik Prose* propose la route, prendre le vol vers [F Austrivage].
 [G 50.71,58.76,350 Hillsbrad Foothills]Rejoindre Austrivage. Si vous ne pouvez pas y voler, suivre la route à l'ouest depuis Refuge Pointe vers Hillsbrad, puis la route au sud jusqu'à Austrivage.
 [OC]Attention à ne pas croiser *Messagère des Réprouvés* qui patrouille parfois la route de la ferme de Go'Shek à Moulin-de-Tarren[TAR2714-][TAR2721-]
 [OC]Attention en entrant à Austrivage ! Des *Camouflé* niveau 37-38 *Assassins ténébreux* tendent régulièrement une embuscade en ville ! \\ Si vous arrivez à en tuer un, vous pourrez fouiller un objet qui lance une quête : *Contrat de l'assassin*. L'événement est rare et les monstres sont difficiles à ce niveau, ne faire pas de détour pour l'obtenir \\ Récupérer [CI3668,1][TAR2434-]
@@ -188,7 +188,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Parler à *Wesley* \\ Reprendre votre familier à l'écurie. Penser à utiliser *Dressage des bêtes* pour lui apprendre Morsure *(rang 4)*[TAR9978-]
 [A Hunter][L 65.43,39.35 Hillsbrad Foothills]Farmer *Gueules d'acier* le long de la rivière au nord jusqu'à ce que votre pierre de foyer soit rechargée \\ Retourner à l'auberge [H Menethil Harbor] \\ Les fouiller pour *Viande de tortue*. Il vous en faudra 10 pour une quête plus tard. Ne pas faire de détour pour farmer maintenant (10x *Viande de tortue*)
 [A Shaman][OC][L 50.57,69.7 Hillsbrad Foothills]Se rendre au quai d'Austrivage. Prendre le bateau pour Sombrivage \\ Monter votre *Secourisme* en attendant \\ (uniquement si vous êtes niveau 29.8 ou plus)
-[A Shaman][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* à Auberdine \\ Prendre le vol vers [F Ashenvale] (nécessite le point de vol d'Astranaar ; si vous ne le connaissez pas encore, descendre au sud par la route depuis Auberdine jusqu'en Orneval ou reporter cette étape d'outre à eau au chapitre Orneval) \\ (uniquement si vous êtes niveau 29.8 ou plus)[TAR3841-]
+[A Shaman][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* à Auberdine \\ Prendre le vol vers [F Astranaar] (nécessite le point de vol d'Astranaar ; si vous ne le connaissez pas encore, descendre au sud par la route depuis Auberdine jusqu'en Orneval ou reporter cette étape d'outre à eau au chapitre Orneval) \\ (uniquement si vous êtes niveau 29.8 ou plus)[TAR3841-]
 [A Shaman][OC][L 34.17,47.79 Ashenvale][QC94500,1 L'appel de l'eau] \\ Utiliser *Outre bleue encore vide* dans le lac autour d'Astranaar \\ (uniquement si vous êtes niveau 29.8 ou plus)[UI265772-]
 [A Warrior,Rogue]Retourner à l'auberge [H Menethil Harbor] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Menethil Harbor] \\ Acheter nourriture/eau si nécessaire

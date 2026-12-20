@@ -227,7 +227,7 @@ Terminer ceci avant de continuer \\ Tuer *Targorr le Terrifiant*. Le fouiller po
 [G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT57 Les Veilleurs] \\ Accepter [QA58 Les Veilleurs]
 [OC][G 72.63,47.64 Duskwood]Parler à *Sirra Von'Indi* \\ Rendre [QT96137 Dague d'Ira]
 [A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 72.63,47.64 Duskwood]Parler à *Sirra Von'Indi* \\ Rendre [QT79362 Bouclier de Grant]
-[O][L 77.49,44.29 Duskwood]Parler à *Felicia Maline* \\ Prendre le vol vers les Carmines [F Lakeshire] \\ (ignorer si vous êtes déjà aux Carmines)[TAR2409-]
+[O][L 77.49,44.29 Duskwood]Parler à *Felicia Maline* \\ Prendre le vol vers les Carmines [F Comté-du-Lac] \\ (ignorer si vous êtes déjà aux Carmines)[TAR2409-]
 [A Softcore][A IT4371<1][OR][OC]S'il vous reste *Tube en bronze* à livrer pour *Les yeux dans les étoiles*, lier votre pierre de foyer à [S Redridge] pour le détour du tube. Si vous y êtes déjà lié ou passer le détour, cocher cette étape. \\ (ignorer si vous êtes au-dessus du niveau 27) [QC174-]
 [G 26.44,57.85 Redridge Mountains]Parler à *Garde Howe* \\ Accepter [QA128 La prime rochenoire] \\ (ignorer si vous êtes au-dessus du niveau 27 : cocher l'étape)
 [G 24.62,44.26 Redridge Mountains]Parler à *Bailli Conacher* \\ Accepter [QA91 La loi de Solomon] \\ (ignorer si vous êtes au-dessus du niveau 27 : cocher l'étape)

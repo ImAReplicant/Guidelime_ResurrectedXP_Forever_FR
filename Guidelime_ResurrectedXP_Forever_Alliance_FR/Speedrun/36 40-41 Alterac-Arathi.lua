@@ -218,7 +218,7 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [OC][L 50.34,59.04 Hillsbrad Foothills]Parler à *Phin Odelic* \\ Rendre [QT661 Les indices d'une Peste nouvelle ?]
 [OC][L 50.57,57.09 Hillsbrad Foothills]Parler à *Maître des traditions Dibbs* \\ Accepter [QA542 Les livres de Milton]
 [A Paladin,Warlock][A Softcore][L 49.34,52.27 Hillsbrad Foothills][TAR2432-]Parler à *Darla Harris* \\ Prendre le vol vers [F]Forgefer \\ Si vous êtes déjà à Forgefer, cocher ce vol.
-[A Hardcore][L 49.34,52.27 Hillsbrad Foothills][TAR2432-]Parler à *Darla Harris* \\ Prendre le vol vers les Hautes-terres Arathies [F Refuge Pointe]
+[A Hardcore][L 49.34,52.27 Hillsbrad Foothills][TAR2432-]Parler à *Darla Harris* \\ Prendre le vol vers les Hautes-terres Arathies [F Refuge de l'Ornière]
 [A Hunter,Rogue,Druid][A Hardcore][OC][G 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT684 On recherche : Marez Capuche]
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock][A Hardcore][OC][L 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT684 On recherche : Marez Capuche]
 [A Hardcore][OC][L 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT685 ON RECHERCHE : Otto et Lépervier]
@@ -226,7 +226,7 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [A Hardcore][OC][L 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Accepter [QA695 Enchantement d'Apprenti]
 [A Hardcore][OC][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Rendre [QT695 Enchantement d'Apprenti]
 [A Hardcore][O]GARDER *Agate enchantée* si vous comptez poursuivre *Attaque sur la tour* (696). Supprimer *Agate enchantée* de vos sacs UNIQUEMENT si vous refusez délibérément *Attaque sur la tour* (696), sinon cocher cette étape pour le garder. [CI4529,0-]
-[A Paladin,Warlock][A Hardcore][L 45.6,46 Arathi Highlands][TAR2835-]Parler à *Cedrik Prose* \\ Prendre le vol vers [F Ironforge] \\ Si vous êtes déjà à Forgefer, cocher ce vol.
+[A Paladin,Warlock][A Hardcore][L 45.6,46 Arathi Highlands][TAR2835-]Parler à *Cedrik Prose* \\ Prendre le vol vers [F Forgefer] \\ Si vous êtes déjà à Forgefer, cocher ce vol.
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock][A Hardcore][OC]Abandonner On recherche : Marez Capuche
 [A Hunter,Rogue,Druid][A Hardcore][OC]Abandonner On recherche : Marez Capuche \\ (si Guidelime réaffiche la ligne précédente qui accepte *On recherche : Marez Capuche* après que vous l'ayez abandonnée : cocher cette ligne)
 [A Hardcore][OC]Abandonner Les défenses de Trelane

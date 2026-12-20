@@ -6,14 +6,14 @@ Guidelime.registerGuide([==[
 [OC][G 5.43,57.49,25 Wetlands]Se rendre au quai du port de Menethil
 [OC][G 4.56,57.16 Wetlands]Prendre le bateau pour Sombrivage \\ Monter votre *Secourisme* en attendant
 [G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT98209 Fleur des cieux]
-[L 36.34,45.57 Darkshore][TAR3841-]Parler à *Caylais Plumelune* \\ Prendre le vol vers les Serres-Rocheuses [F Stonetalon Peak]
+[L 36.34,45.57 Darkshore][TAR3841-]Parler à *Caylais Plumelune* \\ Prendre le vol vers les Serres-Rocheuses [F Pic des Serres-Rocheuses]
 [G 37.1,8.1 Stonetalon Mountains]Parler à *Gardien Albagorm* \\ Accepter [QA1057 À la reconquête du Val calciné]
 [G 36.01,72.62,70 Stonetalon Mountains]Tuer *Harpies Rougefurie*, *Embusquées Rougefuries*, *Tueuses Rougefuries* et *Volplumes Rougefuries* \\ [QC1057,1 À la reconquête du Val calciné] \\ [QC1057,2 À la reconquête du Val calciné] \\ [QC1057,3 À la reconquête du Val calciné] \\ [QC1057,4 À la reconquête du Val calciné]
 [OC][G 29.45,78.85 Stonetalon Mountains]Se rendre en Désolace
 [OC][G 67.38,15.54,40 Desolace]Passer par ce point de passage
-[L 64.66,10.53 Desolace][TAR6706-]Parler à *Baritanas Ruisseciel* \\ Prendre le point de vol de la Désolace \\ Prendre le vol vers les Serres-Rocheuses [F Stonetalon Peak]
+[L 64.66,10.53 Desolace][TAR6706-]Parler à *Baritanas Ruisseciel* \\ Prendre le point de vol de la Désolace \\ Prendre le vol vers les Serres-Rocheuses [F Pic des Serres-Rocheuses]
 [G 37.1,8.1 Stonetalon Mountains]Parler à *Gardien Albagorm* \\ Rendre [QT1057 À la reconquête du Val calciné] \\ Accepter [QA1059 À la reconquête du Val calciné]
-[L 36.44,7.18 Stonetalon Mountains][TAR4407-]Parler à *Teloren* \\ Prendre le vol vers [F Ashenvale]
+[L 36.44,7.18 Stonetalon Mountains][TAR4407-]Parler à *Teloren* \\ Prendre le vol vers [F Astranaar]
 [A Shaman][G 34.17,47.79 Ashenvale][QC94500,1 L'appel de l'eau] \\ Utiliser *Outre bleue encore vide* dans le lac autour d'Astranaar[UI265772-]
 [G 34.67,48.83 Ashenvale]Parler à *Shindrell Prestefeu* \\ Accepter [QA4581 Kayneth Stillwind]
 [G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Accepter [QA1054 Diminution de la menace]
@@ -36,7 +36,7 @@ Guidelime.registerGuide([==[
 [G 78.32,44.82 Ashenvale]Parler à *Anilia* \\ Rendre [QT1021 Vil satyre ! dryades en danger !] \\ Accepter [QA1031 La branche de Cénarius]
 [G 77.99,42.41 Ashenvale]Tuer *Geltharis*. Le fouiller pour sa *Branche* \\ [QC1031,1 La branche de Cénarius]
 [G 85.23,44.71 Ashenvale]Parler à *Kayneth Mortebrise* \\ Rendre [QT4581 Kayneth Stillwind] \\ Accepter [QA1011 Les maladies des Réprouvés]
-[L 11.9,77.57 Azshara][TAR12577-]Parler à *Jarrodenus* \\ Prendre le point de vol d'Azshara \\ Prendre le vol vers [F Ashenvale]
+[L 11.9,77.57 Azshara][TAR12577-]Parler à *Jarrodenus* \\ Prendre le point de vol d'Azshara \\ Prendre le vol vers [F Astranaar]
 [G 22.23,52.98 Ashenvale]Parler à *Sentinelle Melyria Ombregivre* \\ Rendre [QT1022 Le Val hurlant] \\ Accepter [QA1037 Velinde Starsong]
 [G 21.73,53.34 Ashenvale]Parler à *Illiyana* \\ Rendre [QT1031 La branche de Cénarius] \\ Accepter [QA1032 Mort aux satyres !]
 [G 53.53,46.21 Ashenvale]Parler à *Shael'dryn* \\ Rendre [QT1026 Le nettoyage selon Raene] \\ Accepter [QA1027 Le nettoyage selon Raene]
@@ -76,7 +76,7 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1046 Le nettoyage selon Raene] \\ Ce rendu donne 3050 xp et consomme *Bâtonnet de transformation de Dartol*. Si vous gardez la baguette, abandonner cette dernière partie puis cocher la récupération de *Krolg* réapparue pour Le nettoyage selon Raene. Continuer vers *Illiyana*.
 [G 21.73,53.34 Ashenvale]Parler à *Illiyana* \\ Rendre [QT1032 Mort aux satyres !]
 [O][L 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT1140 La Tour d'Althalaxx]
-[L 34.41,47.98 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Teldrassil]
+[L 34.41,47.98 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Rut'theran]
 [OC][G 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus
 [A Mage][OC][L 40.6,82.13 Darnassus]Parler à *Elissa Dumas* \\ [T]Apprendre Téléportation : Darnassus \\ (à partir du niveau 30)[TAR4165-]
 [A Priest][OC][L 37.9,82.74 Darnassus]Parler à *Jandria* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 30)[TAR4091-]

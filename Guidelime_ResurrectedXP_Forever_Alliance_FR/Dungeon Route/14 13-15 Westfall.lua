@@ -11,8 +11,8 @@ Guidelime.registerGuide([==[
 [A Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 61.16,70.68 Stormwind City]Pour *Le ragoût de la marche de l'Ouest*, acheter ici les ingrédients manquants s'il vous reste le rendu à faire \\ Récupérer [CI729,3], [CI730,3], [CI731,3] et [CI732,3].
 [A Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre les quêtes plus vite à la marche de l'Ouest : \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ *Isoressort de golem* \\ Récupérer [CI255007,14][TAR15659-]
 [A Human][G 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Rendre [QT6261 Dungar Longdrink] \\ Accepter [QA6285 Aller voir Lewis]
-[A Human,Gnome][L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Westfall]
-[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Westfall]
+[A Human,Gnome][L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles]
+[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles]
 [A Dwarf,Hunter][G 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le [P Stormwind] Point de vol[TAR352-]
 [OC][G 19,81 Elwynn Forest]Se rendre à la marche de l'Ouest
 [G 59.95,19.35 Westfall]Parler à *Froncebouille le fermier* \\ Accepter [QA64 Le cadeau oublié]

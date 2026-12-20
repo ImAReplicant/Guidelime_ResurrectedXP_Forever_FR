@@ -14,7 +14,7 @@ Guidelime.registerGuide([==[
 [G 28.29,77.59 Stranglethorn Vale]Parler à *Drizzlik* \\ Accepter [QA575 L'offre et la demande]
 [G 28.14,78.11 Stranglethorn Vale]Parler à *Glyx Bonbouilleur* \\ [V]Acheter *Potions de soins supérieures* chez lui s'il en a[TAR2848-]
 [O]Jeter *Titre du bibliothécaire* [CI3898,0-]
-[L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Westfall]
+[L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Colline des sentinelles]
 [OC][G 17.72,29.07 Duskwood]Se rendre au bois de la Pénombre
 [G 17.72,29.07 Duskwood]Cliquer sur *Un tombeau dégradé par les intempéries* \\ Rendre [QT231 L'amour d'une fille]
 [O]Supprimer *L'histoire de Morgan Ladimore* [CI2154,0-]

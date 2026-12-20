@@ -49,7 +49,7 @@ Guidelime.registerGuide([==[
 [A Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT6001 Corps et cœur] \\ Apprendre vos sorts de classe
 [A Druid][OC][G 28.52,39.89 Darnassus]Traverser le portail violet vers le village de Rut'theran
 [A Druid][OC][G 58.4,94.02 Teldrassil]Aller à l'endroit indiqué
-[A Druid][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore][TAR3838-]
+[A Druid][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Auberdine][TAR3838-]
 [A Druid][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade]
 [A Druid][G 37.77,44 Darkshore]Utiliser *Tube d'eau vide* au puits de lune d'Auberdine \\ [QC4812,1 Comme l'eau tombe en cascade][UI14338-]
 [G 37.32,43.64 Darkshore]Parler à *Barithras Lunombrage* \\ Accepter [QA947 La caverne aux champignons]
@@ -260,7 +260,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Parler à *Jern Casque-à-cornes* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
 [G 40.28,39.28,5 Loch Modan][G 39.62,39.64 Loch Modan]Parler à *Khara Eau-profonde* \\ Rendre [QT86614 L'argent des vagues]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
-[A Druid][L 44.15,45.23 Moonglade][TAR11800-]Parler à *Silva Fil'naveth* \\ Prendre le vol vers le village de Rut'theran [F Teldrassil]
+[A Druid][L 44.15,45.23 Moonglade][TAR11800-]Parler à *Silva Fil'naveth* \\ Prendre le vol vers le village de Rut'theran [F Rut'theran]
 [A Druid][OC][G 55.95,89.88 Teldrassil]Prendre le portail violet vers Darnassus
 [A Druid,NightElf][G 35.38,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Accepter [QA26 Une leçon à apprendre] \\ Apprendre vos sorts de classe
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune

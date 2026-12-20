@@ -62,5 +62,5 @@ Guidelime.registerGuide([==[
 [OC][G 80.33,76.1 Thousand Needles]Parler à *Razzeric* \\ Rendre [QT1187 Les trucs de Razzeric]
 [OC][L 80.33,76.1 Thousand Needles]Parler à *Razzeric* \\ Accepter [QA1188 La sécurité d'abord]
 [OC]Retourner à l'auberge [H Menethil] \\ Acheter nourriture/eau si nécessaire
-[L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Ironforge]
+[L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer]
 ]==], "RestedXP Forever Speedrun (A) FR")

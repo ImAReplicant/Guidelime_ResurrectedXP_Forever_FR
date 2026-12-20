@@ -88,12 +88,12 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][L 65.61,7.84 Desolace]Parler à *Shelgrayn* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Flagellant scorpashi* bientôt[TAR11104-]
 [A Hardcore][OC][L 73.6,12.2 Desolace][L 79.6,17.6 Desolace][L 43.6,62.4 Desolace][L 78.8,15.8 Desolace]Lancer *Apprivoiser une bête* sur un *Flagellant scorpashi* pour l'apprivoiser \\ Utiliser *Œil d'aigle* pour repérer les points d'apparition au nord de Sargeron (marqués sur votre carte) : ils sont bien plus proches que ceux du sud \\ Attaquer des monstres avec pour apprendre *Griffe (rang 5)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php[TAR4697-]
 [A Hardcore][OC][L 65.61,7.84 Desolace]Parler à *Shelgrayn* \\ Sortir votre familier[TAR11104-]
-[A Hardcore][L 64.66,10.53 Desolace][TAR6706-]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F Tanaris]
+[A Hardcore][L 64.66,10.53 Desolace][TAR6706-]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F Gadgetzan]
 [A Softcore][OC][G 45.44,3.07 Feralas][L 41.13,91.72 Desolace]Se rendre à Feralas
 [A Softcore][OC][G 40.6,8.6 Feralas]Aller à l'endroit indiqué
 [A Softcore][OC][L 40.6,8.6 Feralas]Arrivé à Feralas, longer les montagnes à l'ouest pour éviter d'aggro les monstres, puis mourir près des obélisques de pierre \\ Mourir et réapparaître auprès du Gardien des esprits de Fort Plume-de-lune[TAR6491-]
 [A Softcore,Hunter][OC][L 31.47,43.15 Feralas]À Fort Plume-de-lune, parler à *Antarius*. Si vous avez mis votre familier habituel à l'écurie, abandonner *Flagellant scorpashi* après avoir appris *Griffe (rang 5)* et reprendre votre familier avant de voler.[TAR10059-]
-[A Softcore][L 30.24,43.25 Feralas][TAR8019-]Parler à *Fyldren Plumelune* \\ Prendre le point de vol de Fort Plume-de-lune \\ Prendre le vol vers [F Tanaris]
+[A Softcore][L 30.24,43.25 Feralas][TAR8019-]Parler à *Fyldren Plumelune* \\ Prendre le point de vol de Fort Plume-de-lune \\ Prendre le vol vers [F Gadgetzan]
 [OC][G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes
 [G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Rendre [QT1112 Les pièces détachées de Kravel]
 [G 78.14,77.12 Thousand Needles]Parler à *Lachnouf Zéboulon* \\ Accepter [QA1107 Les nageoires incrustées]

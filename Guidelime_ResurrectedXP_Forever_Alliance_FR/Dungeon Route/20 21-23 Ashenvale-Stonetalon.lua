@@ -73,7 +73,7 @@ Guidelime.registerGuide([==[
 [OC][L 37.1,8.1 Stonetalon Mountains]Se rendre au pic des Serres-Rocheuses
 [G 37.1,8.1 Stonetalon Mountains]Parler à *Gardien Albagorm* \\ Rendre [QT1056 Voyage au pic des Serres-Rocheuses]
 [G 35.79,5.74 Stonetalon Mountains]Parler à *Aubergiste Faralia* \\ Rendre [QT86574 Ravitaillement des Serres-Rocheuses]
-[L 36.44,7.18 Stonetalon Mountains][TAR4407-]Parler à *Teloren* \\ Prendre le point de vol du pic des Serres-Rocheuses \\ Prendre le vol vers [F Ashenvale]
+[L 36.44,7.18 Stonetalon Mountains][TAR4407-]Parler à *Teloren* \\ Prendre le point de vol du pic des Serres-Rocheuses \\ Prendre le vol vers [F Astranaar]
 [G 34.67,48.83 Ashenvale]Parler à *Shindrell Prestefeu* \\ Rendre [QT1134 Les Ailes-fières des Serres-Rocheuses]
 [G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1054 Diminution de la menace]
 [G 49.79,67.21 Ashenvale]Parler à *Sentinelle Velene Heurtétoile* \\ Rendre [QT1017 Mage invocateur] \\ Cette quête vous récompensera avec *Lumière d'Elune* \\ *Lumière d'Elune* - Rend immunisé à tous les dégâts et sorts pendant 10 s. \\ Usage UNIQUE. À utiliser en urgence
@@ -106,8 +106,8 @@ Guidelime.registerGuide([==[
 [A Hunter][G 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe[TAR4146-]
 [G 29.47,41.4,20 Darnassus]Traverser le portail violet vers le village de Rut'theran \\ Cocher cette étape si vous êtes déjà au village de Rut'theran ou à Sombrivage.
 [A Warrior,Hunter,Rogue,Priest,Druid][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué
-[A Warrior,Hunter,Rogue,Priest,Druid][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore][TAR3838-]
-[A Paladin,Shaman,Mage,Warlock][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore][TAR3838-]
+[A Warrior,Hunter,Rogue,Priest,Druid][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Auberdine][TAR3838-]
+[A Paladin,Shaman,Mage,Warlock][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Auberdine][TAR3838-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][G 32.44,43.71 Darkshore]Prendre le bateau vers le port de Menethil
 [A Warlock][OC][G 30.73,40.99 Darkshore]Prendre le bateau vers Hurlevent
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
@@ -125,5 +125,5 @@ Guidelime.registerGuide([==[
 [A Warlock][G 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre la reliure de *Succube* [QT1739 Le lien] \\ Après ce rendu, utiliser *Succube* pour les dégâts ou *Marcheur du Vide* pour la survie.
 [A Warlock][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer
-[A Warlock][L 55.51,47.75 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Wetlands]
+[A Warlock][L 55.51,47.75 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Port de Menethil]
 ]==], "RestedXP Forever Donjons (A) FR")

@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 59-59 Berceau-de-l'Hiver/Silithus partie 1]
-[L 55.49,47.73 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Southshore]
+[L 55.49,47.73 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Austrivage]
 [G 51.17,58.93 Hillsbrad Foothills]Parler à *Anderson l'aubergiste* \\ Lier votre pierre de foyer à [S Southshore][TAR2352-]
 [A Hardcore][OC][G 49.34,52.27 Hillsbrad Foothills]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)
 [A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F]Maleterres de l'Ouest \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)[TAR2432-]
@@ -115,7 +115,7 @@ Guidelime.registerGuide([==[
 [OC][L 39.46,66.76 Western Plaguelands]Parler à *Chromie* \\ Rendre [QT4972 Arrêt du temps]
 [G 39.8,67.4 Western Plaguelands]Tuer *Bourreaux Squelettes* et *Acolytes Squelettes*. Les fouiller pour leurs *Fragments de squelette* \\ [QC5537,1 Fragments de squelette]
 [G 42.67,83.77 Western Plaguelands]Parler à *Alchimiste Arbington* \\ Rendre [QT5537 Fragments de squelette]
-[L 42.92,85.06 Western Plaguelands][TAR12596-]Parler à *Bibilfaz Siffleplume* \\ Prendre le vol vers [F Eastern Plaguelands]
+[L 42.92,85.06 Western Plaguelands][TAR12596-]Parler à *Bibilfaz Siffleplume* \\ Prendre le vol vers [F Chapelle de l'Espoir de Lumière]
 [G 71.7,50.04 Eastern Plaguelands]Parler à *Carlin Senterouge* \\ Rendre [QT5210 Frère Carlin] \\ Accepter [QA5181 Vilains de Darrowshire]
 [O][L 71.7,50.04 Eastern Plaguelands]Si vous prévoyez d'aller à Âtreval, accepter [QA5168 Héros du Darrowshire] auprès de *Carlin Senterouge*. Cocher cette récupération si vous passez la quête.
 [G 69.8,53.83 Eastern Plaguelands]Parler à *Conservateur Alen* \\ Rendre [QT6021 Zaeldarr le Banni]
@@ -155,14 +155,14 @@ Guidelime.registerGuide([==[
 [A Alliance][G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5237 Mission accomplie !] \\ Rendre [QA5237-][QT5237 Mission accomplie !]
 [G 43.42,84.83 Western Plaguelands]Parler à *Nathaniel Dumah* \\ Rendre [QT6389 Une Plaie sur la Croisade]
 [OC][L 65.7,75.4 Western Plaguelands]Parler à *Artiste Renfray* \\ Rendre [QT5846 L'amour et la famille]
-[L 42.92,85.06 Western Plaguelands][TAR12596-]Parler à *Bibilfaz Siffleplume* \\ Prendre le vol vers [F Eastern Plaguelands]
+[L 42.92,85.06 Western Plaguelands][TAR12596-]Parler à *Bibilfaz Siffleplume* \\ Prendre le vol vers [F Chapelle de l'Espoir de Lumière]
 [G 71.7,50.04 Eastern Plaguelands]Parler à *Carlin Senterouge* \\ Rendre [QT5211 Défenseurs de Darrowshire]
 [O][L 71.7,50.04 Eastern Plaguelands]Parler à *Carlin Senterouge* \\ Rendre [QT5168 Héros du Darrowshire] si c'est prêt. Vous pouvez la garder pour un groupe plus tard. Si vous devez l'abandonner, cocher la récupération *Héros du Darrowshire* séparée avant d'abandonner la quête, puis cocher ce rappel.
 [G 71.7,50.04 Eastern Plaguelands]Parler à *Carlin Senterouge* \\ Rendre [QT5181 Vilains de Darrowshire]
 [A Mage][A IT11954>9][G 75.77,23.39 Ironforge]Si vous avez déjà dix *Pots d'échantillon purs pleins*, se téléporter à Forgefer et parler à *Laris Bringuefourbi* pour rendre [QT4513 Un grand périple pour une petite gelée]. Cocher cette étape pour reporter la livraison.
 [A Mage][OC]Se téléporter à Hurlevent
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe[TAR5498-][TAR5497-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 71.81,49.6 Eastern Plaguelands][L 42.92,85.06 Western Plaguelands][G 55.5,47.74,100 Ironforge]Prendre le vol vers [F Ironforge]. Depuis la chapelle de l'Espoir de la Lumière, parler à *Khaelyn Aile-d'acier*. Depuis le camp du Souffle-glacé, parler à *Bibilfaz Siffleplume*. Cocher cette étape si vous arrivez autrement ou êtes déjà à Hurlevent.
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 71.81,49.6 Eastern Plaguelands][L 42.92,85.06 Western Plaguelands][G 55.5,47.74,100 Ironforge]Prendre le vol vers [F Forgefer]. Depuis la chapelle de l'Espoir de la Lumière, parler à *Khaelyn Aile-d'acier*. Depuis le camp du Souffle-glacé, parler à *Bibilfaz Siffleplume*. Cocher cette étape si vous arrivez autrement ou êtes déjà à Hurlevent.
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A IT11954>9][G 75.77,23.39 Ironforge]Si vous avez déjà dix *Pots d'échantillon purs pleins*, parler à *Laris Bringuefourbi* et rendre [QT4513 Un grand périple pour une petite gelée]. Cocher cette étape pour reporter la livraison.
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 78,52,8 Ironforge][G 66.3,34,420 Stormwind City]Prendre le tram des profondeurs à Forgefer et aller jusqu'au quartier des nains à Hurlevent. Cocher cette étape si vous arrivez autrement.

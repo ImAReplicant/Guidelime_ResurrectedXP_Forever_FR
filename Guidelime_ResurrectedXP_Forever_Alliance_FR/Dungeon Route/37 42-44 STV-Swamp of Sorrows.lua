@@ -31,7 +31,7 @@ Guidelime.registerGuide([==[
 [A Hunter][A IT11307<1][G 58.52,69.01 Stormwind City]Parler à *Frederick Stover* à l'intérieur, au niveau supérieur \\ Vérifier si *Frederick* a *Arc long massif* en stock (objet à stock limité, il n'en a pas toujours). Si oui, l'acheter. C'est une arme TRÈS PUISSANTE niveau 42+ \\ Racheter *Flèches dentelées* si nécessaire \\ Ignorer cette étape s'il n'en a pas \\ Récupérer [CI11307,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR1298-]
 [OC][G 63.83,80.96 Stormwind City][G 61.16,70.68 Stormwind City]Aller à l'endroit indiqué \\ (hôtel des ventes)
 [L 63.83,80.96 Stormwind City][L 61.16,70.68 Stormwind City]Vérifier votre banque pour les *Collines vertes de Strangleronce - Pages* manquants et acheter ceux qu'il vous faut à l'hôtel des ventes \\ Chapitre 1 : pages 1,4,6,8 \\ Chapitre 2 : pages 10,11,14,16 \\ Chapitre 3 : pages 18,20,21,24 \\ Chapitre 4 : pages 25,26,27 \\ Déposer les pages nouvellement achetées à la banque. Ignorer cette étape si vous ne pouvez pas les obtenir[TAR2456-][TAR15659-]
-[L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Booty Bay]
+[L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Baie-du-Butin]
 [A IT5803>9][O][L 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* à l'étage \\ Rendre [QT1116 De la Poussière de rêve dans les marécages]
 [A IT4278>3][G 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* \\ Accepter [QA627 Un service pour Krazek] \\ Rendre [QT627 Un service pour Krazek] \\ Accepter [QA622 La cocotte du caporal Kaleb]
 [O][G 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* \\ Accepter [QA622 La cocotte du caporal Kaleb]
@@ -164,5 +164,5 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [O][L 66.52,21.39 Blasted Lands]Si vous avez la livraison, parler à *Intendant Lungertz* et rendre [QT1425 Livrer la première cargaison]. Cocher cette étape facultative si vous partez sans la rendre.
 [G 66.52,21.39 Blasted Lands]Parler à *Intendant Lungertz* \\ Rendre [QT1395 Fournitures pour Rempart-du-Néant]
 [OC][L 65.54,24.34 Blasted Lands]Abandonner Les ordres de Mazen
-[L 65.54,24.34 Blasted Lands][TAR8609-]Parler à *Alexandra Constantine* \\ Prendre le point de vol des Terres foudroyées \\ Prendre le vol vers Riverglades [F Farholde Keep]
+[L 65.54,24.34 Blasted Lands][TAR8609-]Parler à *Alexandra Constantine* \\ Prendre le point de vol des Terres foudroyées \\ Prendre le vol vers Riverglades [F Donjon de Fort-Lointain]
 ]==], "RestedXP Forever Donjons (A) FR")

@@ -63,7 +63,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 36.18,41.8 Moonglade]Parler à *Gardien Remulos* \\ Rendre [QT7066 Graine de vie]
 [G 51.68,45.1 Moonglade]Parler à *Rabine Saturna* \\ Rendre [QT6762 Rabine Saturna] \\ Accepter [QA1124 La dévastation]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][G 48.1,67.35 Moonglade]Parler à *Sindrayl* \\ Prendre le [P Moonglade] Point de vol[TAR10897-]
-[A Hardcore][L 48.1,67.35 Moonglade][TAR10897-]Parler à *Sindrayl* \\ Prendre le vol vers Gangrebois [F Talonbranch Glade]
+[A Hardcore][L 48.1,67.35 Moonglade][TAR10897-]Parler à *Sindrayl* \\ Prendre le vol vers Gangrebois [F Clairière de Griffebranche]
 [A Softcore][OC][L 49.4,31 Felwood]Retourner dans la grotte *Furbolg* \\ Ouvrir votre panneau de réputation et cocher « *En guerre* » avec le fort des Timbermaw \\ Dès que le canal Général passe à Gangrebois, mourir volontairement sur les *Furbolgs* \\ Mourir et réapparaître auprès du Gardien des esprits à Gangrebois[TAR6491-]
 [A Softcore][OC]Après avoir réapparu à Gangrebois, ouvrir votre panneau de réputation et décocher « *En guerre* » avec le fort des Timbermaw si vous l'aviez coché pour ce raccourci et qu'il l'est encore
 [A Softcore][OC][G 40.84,66.78 Felwood]Aller à l'endroit indiqué
@@ -78,7 +78,7 @@ Guidelime.registerGuide([==[
 [A IT11516>1][OC][G 63.34,22.61,25 Felwood]Aller à l'endroit indiqué
 [A IT11516>1][OC][L 63.34,22.61 Felwood][L 55.81,10.44 Felwood][L 50.58,13.92 Felwood][L 40.14,44.35 Felwood][L 40.14,56.52 Felwood][L 48.26,75.65 Felwood][L 45.94,85.22 Felwood][L 52.89,87.82 Felwood]Chercher un *Fleur-de-chant corrompue*. Cliquer dessus pour le purifier. Cliquer sur *Fleur-de-chant purifiée* pour recevoir le buff *Sérénade de fleur-de-chant* d'une heure \\ Leurs emplacements sont marqués sur votre carte. Ne pas faire un gros détour pour en trouver un
 [A Softcore][OC]Aggro un monstre à Gangrebois et l'emmener en Orneval pour deathskip jusqu'à Astranaar \\ Mourir et réapparaître auprès du Gardien des esprits \\ Ignorer cette étape si vous avez le buff *Sérénade de fleur-de-chant*[TAR6491-]
-[L 34.41,47.99 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Tanaris]
+[L 34.41,47.99 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Gadgetzan]
 [OC][G 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Accepter [QA4507 Le pion prend la reine]
 [G 51.06,26.87 Tanaris]Utiliser *Yéti mécanique d'Umi* sur *Saupoudr* \\ [QC5163,2 Yéti ? Y es-tu ?][UI12928-]
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Accepter [QA4504 Ultra collant]
@@ -91,7 +91,7 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][L 70.43,49.9 Tanaris]Utiliser *Livre d'Aquor* pour invoquer *Aquementas* au cercle d'invocation de pierre de la crique des Rigger perdus \\ (uniquement si vous avez rendu Coeur d'argent)[UI11617-][UI11169-]
 [A Hardcore][OC][L 70.43,49.9 Tanaris]Tuer *Aquementas* \\ [QC4005,1 Aquementas][UI11617-][UI11169-]
 [OC]Se rendre à Gadgetzan
-[L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers le cratère d'Un'Goro [F Marshal's Refuge]
+[L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers le cratère d'Un'Goro [F Refuge des Marshal]
 [A Softcore][OC][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Rendre [QT4005 Aquementas] \\ Accepter [QA3961 L'aventure de Linken]
 [A Hardcore][OC][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Rendre [QT4005 Aquementas] \\ Accepter [QA3961 L'aventure de Linken]
 [A Softcore][OC][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3961 L'aventure de Linken] \\ Accepter [QA3962 C'est dangereux d'y aller seul]
@@ -168,12 +168,12 @@ Guidelime.registerGuide([==[
 [G 48.57,37.78 Silithus]Parler à *Bor Crin-sauvage* \\ Rendre [QT8318 Communications secrètes]
 [G 49.2,34.18 Silithus]Parler à *Commandant Mar'alith* \\ Rendre [QT8287 Un terrible but]
 [G 51.61,38.52 Silithus]Parler à *Noggle Kalefragile* à l'étage \\ Rendre [QT8282 La sacoche perdue de Noggle]
-[A Hardcore][A IT11179][OC][L 50.58,34.45 Silithus]Si *C'est dangereux d'y aller seul* est terminée, parler à *Nébul Danseciel* \\ Prendre le vol vers le cratère d'Un'Goro [F Marshal's Refuge][TAR15177-]
+[A Hardcore][A IT11179][OC][L 50.58,34.45 Silithus]Si *C'est dangereux d'y aller seul* est terminée, parler à *Nébul Danseciel* \\ Prendre le vol vers le cratère d'Un'Goro [F Refuge des Marshal][TAR15177-]
 [A Hardcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
-[A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]Si *C'est dangereux d'y aller seul* est terminée, parler à *Nébul Danseciel* \\ Prendre le vol vers le cratère d'Un'Goro [F Marshal's Refuge][TAR15177-]
+[A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]Si *C'est dangereux d'y aller seul* est terminée, parler à *Nébul Danseciel* \\ Prendre le vol vers le cratère d'Un'Goro [F Refuge des Marshal][TAR15177-]
 [A Softcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
 [OC]Abandonner *C'est dangereux d'y aller seul* UNIQUEMENT si elle est encore incomplète et que vous l'ignorez — si elle est terminée, la garder pour le rendu facultatif de *Linken*
-[A IT11179<1][O][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Nébul Danseciel* ou *Gryfe* \\ Prendre le vol vers [F Tanaris][TAR15177-][TAR10583-]
+[A IT11179<1][O][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Nébul Danseciel* ou *Gryfe* \\ Prendre le vol vers [F Gadgetzan][TAR15177-][TAR10583-]
 [O][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* si *Le pion prend la reine* est prête ou s'il vous manque sa suite \\ Rendre [QT4507 Le pion prend la reine] \\ Accepter [QA4508 Le calme avant la tempête]
 [OC]Abandonner *Le pion prend la reine* uniquement si elle est incomplète et que vous l'ignorez.
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Rendre [QT4504 Ultra collant]

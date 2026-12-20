@@ -8,7 +8,7 @@ Guidelime.registerGuide([==[
 [OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Plipluche* ou *Zikkel* \\ Retirer les objets suivants de votre banque : \\ *Lance-fusée standard* \\ *Trousse de dessin*[TAR3496-][TAR8119-]
 [A Human,NightElf,Dwarf,Gnome][OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Retirer les *Elixirs Noggenfoggers* de votre banque si vous en avez. Idéalement 15 à 20. Ils serviront pour une quête plus tard. Ce n'est pas grave si vous n'en avez pas \\ Récupérer [CI8529,20][TAR3496-][TAR8119-]
 [G 62.05,39.41 The Barrens]Parler à *Wiley l'aubergiste* \\ Lier votre pierre de foyer à [S Ratchet][TAR6791-]
-[L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Azshara]
+[L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Halte de Talrendis]
 [A Hunter][G 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Rendre [QT8151 Le charme du chasseur]
 [A Hunter][G 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Accepter [QA8153 La ramure de coursier]
 [A Priest][G 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Rendre [QT8254 Aider le Cercle] \\ Accepter [QA8255 Courser les coursiers]
@@ -47,5 +47,5 @@ Guidelime.registerGuide([==[
 [OC][G 62.64,37.42 The Barrens]Aller à l'endroit indiqué
 [OC][L 62.64,37.42 The Barrens][L 62.68,37.39 The Barrens]Parler à *Plipluche* ou *Zikkel* \\ Retirer les objets suivants de votre banque : \\ *Sacoche de Torwa* \\ *Humus d'Un'Goro*[TAR3496-][TAR8119-]
 [OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Plipluche* ou *Zikkel* \\ Déposer les objets suivants à la banque : \\ *Eau de puits de lune purifiée* \\ *Trousse de dessin*[TAR3496-][TAR8119-]
-[L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Tanaris]
+[L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Gadgetzan]
 ]==], "RestedXP Forever Donjons (A) FR")

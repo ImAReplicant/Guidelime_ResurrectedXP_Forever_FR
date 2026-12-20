@@ -7,7 +7,7 @@ Guidelime.registerGuide([==[
 [G 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Rendre [QT4493 La marche des silithides] \\ Accepter [QA4496 Fiasco dans la jungle]
 [G 51.81,28.66 Tanaris]Parler à *Marin Brouillecaboche* \\ Rendre [QT2661 Livraison pour Marin] \\ Accepter [QA2662 Elixir Noggenfogger] \\ Rendre [QA2662-][QT2662 Elixir Noggenfogger]
 [G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3444 Le Cercle de pierres]
-[L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers Un'Goro [F Marshal's Refuge]
+[L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers Un'Goro [F Refuge des Marshal]
 [G 43.95,7.14 Un'Goro Crater][G 43.89,7.24 Un'Goro Crater]Parler à *Williden Marshal* et *Hol'anyee Marshal* \\ Accepter [QA3881 Le sauvetage de l'expédition] \\ Accepter [QA3883 Ecologie étrangère]
 [A IT11186>6][G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ (uniquement si vous avez 7 cristaux de puissance verts : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance bleus : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance jaunes : sinon cocher l'étape)
 [O][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4285 Le Pylône nord] \\ Accepter [QA4287 Le Pylône est] \\ Accepter [QA4288 Le Pylône ouest]
@@ -92,9 +92,9 @@ Guidelime.registerGuide([==[
 [A Druid][OC][G 44.15,45.22 Moonglade]Aller à l'endroit indiqué
 [A Druid][OC][L 44.15,45.22 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Teldrassil[TAR11800-]
 [A Mage][A Teleport: Darnassus][A IT17031][OC]Se téléporter à Darnassus
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Teldrassil]
-[A Mage][A Teleport: Darnassus<1][L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Teldrassil]
-[A Mage][A Teleport: Darnassus][A IT17031<1][L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Teldrassil]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Rut'theran]
+[A Mage][A Teleport: Darnassus<1][L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Rut'theran]
+[A Mage][A Teleport: Darnassus][A IT17031<1][L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Rut'theran]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus. Ne pas rendre encore les quêtes du village de Rut'theran
 [A Mage][A Teleport: Darnassus<1][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus. Ne pas rendre encore les quêtes du village de Rut'theran
 [A Mage][A Teleport: Darnassus][A IT17031<1][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus. Ne pas rendre encore les quêtes du village de Rut'theran
@@ -121,5 +121,5 @@ Guidelime.registerGuide([==[
 [G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Accepter [QA978 Les Indomptables lunaires]
 [OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Accepter [QA979 Trouver Ranshalla]
 [G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Calmevent* à l'étage \\ Accepter [QA5250 Pluie-d'Etoiles]
-[L 58.4,94.02 Teldrassil][TAR3838-]Parler à *Vesprystus* \\ Prendre le vol vers [F Felwood]
+[L 58.4,94.02 Teldrassil][TAR3838-]Parler à *Vesprystus* \\ Prendre le vol vers [F Clairière de Griffebranche]
 ]==], "RestedXP Forever Speedrun (A) FR")

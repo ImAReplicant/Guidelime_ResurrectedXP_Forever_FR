@@ -59,5 +59,5 @@ Guidelime.registerGuide([==[
 [A Druid][OC][G 58.4,94.02 Teldrassil]Aller à l'endroit indiqué
 [A Druid][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers Sombrivage[TAR3838-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 32.4,43.8,20 Darkshore]Prendre le bateau vers les Paluns
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Ironforge]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer]
 ]==], "RestedXP Forever Speedrun (A) FR")

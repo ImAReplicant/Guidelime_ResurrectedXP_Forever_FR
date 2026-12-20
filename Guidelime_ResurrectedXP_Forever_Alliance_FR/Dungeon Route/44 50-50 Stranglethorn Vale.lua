@@ -42,7 +42,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Abandonner Message dans une bouteille
 [A Hunter][OC]Abandonner Message dans une bouteille \\ (si Guidelime réaffiche la ligne précédente qui accepte *Message dans une bouteille* après que vous l'ayez abandonnée : cocher cette ligne)
 [OC][L 27.17,77.01 Stranglethorn Vale]Parler à *Amiral Corne-de-mer* \\ Rendre [QT608 Les boucaniers de la Voile sanglante]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 27.53,77.79 Stranglethorn Vale][G 70.95,72.5,100 Stormwind City]Parler à *Gyll* \\ Prendre le vol vers [F Stormwind][TAR2859-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 27.53,77.79 Stranglethorn Vale][G 70.95,72.5,100 Stormwind City]Parler à *Gyll* \\ Prendre le vol vers [F Hurlevent][TAR2859-]
 [A Mage][OC]Se téléporter à Hurlevent
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe[TAR5498-][TAR5497-]
 [OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
@@ -64,9 +64,9 @@ Guidelime.registerGuide([==[
 [A Mage][OC]Se téléporter à Forgefer
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoires* pour vos familiers[TAR6382-]
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantin* \\ [T]Apprendre vos sorts de classe[TAR5172-]
-[A Hardcore][L 55.5,47.74 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Loch Modan]
+[A Hardcore][L 55.5,47.74 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Thelsamar]
 [A Hardcore][G 31.16,56.48,50 Loch Modan]Aller vers le sud jusqu'au tunnel menant aux Gorges des Sillons de feu
 [A Hardcore][G 78.6,16.4,15 Searing Gorge]Traverser le tunnel jusqu'aux Gorges des Sillons de feu \\ ==ATTENTION À LA SECTION SUIVANTE== \\ Appuyer sur Échap, puis aller dans -> Options -> Commandes \\ Cocher « Activer la touche d'interaction » et assigner l'option « Interagir avec la cible » à une touche \\ Traverser le tunnel de Loch Modan vers les Gorges des Sillons de feu. L'ouvrir avec le bouton d'interaction. Vous n'avez PAS besoin de la clé \\ Ouvrir « Modifier le guide » et copier l'URL complète de la vidéo : https://youtu.be/m_7xE_T2Zes
 [A Hardcore][G 32.6,32.6,40 Searing Gorge][G 37.93,30.86 Searing Gorge]Parler à *Lanie Roseau* \\ Prendre le [P Searing Gorge] Point de vol[TAR2941-]
-[A Softcore][L 55.5,47.74 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers les Gorges des Sillons de feu [F Thorium Point]
+[A Softcore][L 55.5,47.74 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers les Gorges des Sillons de feu [F Halte du Thorium]
 ]==], "RestedXP Forever Donjons (A) FR")

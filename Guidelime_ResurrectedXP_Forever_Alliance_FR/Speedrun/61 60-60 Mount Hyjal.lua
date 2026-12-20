@@ -259,7 +259,7 @@ Guidelime.registerGuide([==[
 [G 68.85,50.59 Mount Hyjal]Parler à *Tiala Blanchetête* \\ Accepter [QA93407 Une épine dans la patte]
 [G 70.85,51.45 Mount Hyjal]Parler à *Sebelia* \\ Accepter [QA93197 Rétablissement des communications]
 [G 70.85,51.45 Mount Hyjal]Parler à *Sebelia* \\ Lier votre pierre de foyer à [S Summit of Eternity] \\ (ignorer si votre pierre de foyer est déjà liée au Summit of Eternity : cocher l'étape)[TAR243815-]
-[L 68.69,44.16 Mount Hyjal][TAR41861-]Parler à *Fayran Elthas* \\ Prendre le vol vers [F Tainted Foothills]
+[L 68.69,44.16 Mount Hyjal][TAR41861-]Parler à *Fayran Elthas* \\ Prendre le vol vers [F Contreforts Souillés]
 [OC][G 63.45,65.94,40 Mount Hyjal][G 65.32,63.94,30 Mount Hyjal]Suivre les points de passage lime dans l'ordre
 [OC][G 62.41,61.46,50 Mount Hyjal]Se diriger vers *Kaylaena*
 [G 60.15,61.37 Mount Hyjal]Parler à *Kaylaena Murmeprintemps* \\ Rendre [QT92011 Fouille de débris] \\ Accepter [QA92328 Ingénierie de siège]
@@ -309,14 +309,14 @@ Guidelime.registerGuide([==[
 [O][L 70.69,51.23 Mount Hyjal]Parler à *Rhylin Pierrépine* \\ Rendre [QT93422 Obscurcissement noirépine]
 [OC][L 73.62,39.25 Mount Hyjal]Entrer dans le Puits d'Éternité pour purifier le cœur \\ [QC96301,1 Expurgation et conséquences]
 [OC][L 68.42,46.7 Mount Hyjal]Parler à *Marn Eucorne* \\ Rendre [QT96301 Expurgation et conséquences]
-[L 68.69,44.16 Mount Hyjal][TAR41861-]Parler à *Fayran Elthas* \\ Prendre le vol vers [F Tainted Foothills]
+[L 68.69,44.16 Mount Hyjal][TAR41861-]Parler à *Fayran Elthas* \\ Prendre le vol vers [F Contreforts Souillés]
 [G 73.31,81.69 Mount Hyjal]Parler à *Ketharas* \\ Rendre [QT93848 Un excellent travail]
 [OC][G 21.02,74.28,20 Mount Hyjal]Passer par ce point de passage
 [OC][G 20.74,77.58,20 Mount Hyjal]Entrer dans la grotte
 [G 20.61,78.8 Mount Hyjal]Parler à *Thobon Griffesève* \\ Rendre [QT93827 Protections balayées par le vent]
 [G 41.65,45.63 Mount Hyjal]Cliquer sur l'effigie de corbeau sur la rambarde du pont pour faire descendre Jereman vers vous \\ Parler à *Jereman* \\ Rendre [QT99670 Retournez voir Jereman]
 [G 43.82,37.82 Mount Hyjal]Parler à *Johun « Uppercut » Dillas* \\ Rendre [QT96494 Tempête en formation] \\ Accepter [QA96529 L'offre de Shaw]
-[L 68.66,44.15 Mount Hyjal][TAR41861-]Parler à *Fayran Elthas* \\ Prendre le vol vers [F Everlook]
+[L 68.66,44.15 Mount Hyjal][TAR41861-]Parler à *Fayran Elthas* \\ Prendre le vol vers [F Long-guet]
 [G 61.33,38.87 Winterspring]Parler à *Aubergiste Vizzie* \\ Rendre [QT93197 Rétablissement des communications] \\ Accepter [QA93406 Livraison décongelée]
 [G 66.17,44.89 Winterspring]Tuer *Yétis Chardons de glace*. Les fouiller pour *Courrier manquant* \\ [QC93406,1 Livraison décongelée]
 [G 61.33,38.82 Winterspring]Parler à *Aubergiste Vizzie* \\ Rendre [QT93406 Livraison décongelée] \\ Accepter [QA93269 Des lettres au sommet]

@@ -114,8 +114,11 @@ rouge (`release.py --selftest` exige cette section). La section créée est un *
   `FEMININE`, `INVARIABLES`, `PLURIEL`/`SINGULIER` dans `build_fr.py`).
 - Dans le glossaire, une clé et sa valeur doivent avoir **le même nombre de `{N}`** (sinon la traduction
   est ignorée et le build échoue).
-- **Ne jamais traduire** les noms de zones dans `[G …]`/`[L …]`, les classes/races de `[A …]`/`[GA …]`,
-  ni `[F …]`/`[P …]` (clés de recherche de Guidelime). `[S …]`/`[H …]` restent en anglais par choix.
+- **Ne jamais traduire** les noms de zones dans `[G …]`/`[L …]`, ni les classes/races de
+  `[A …]`/`[GA …]` (clés de recherche de Guidelime). Le nom des balises `[F …]` s'affiche tel quel en
+  jeu : il se traduit par la section `vols` du glossaire, et seulement quand le nom est vérifié.
+  `[P …]` reste en anglais (le nom s'insère dans une phrase : « Prendre le [P …] point de vol »).
+  `[S …]`/`[H …]` restent en anglais par choix.
 - Pas de commentaire dans le code Python/Lua produit ; les commentaires existants expliquent un « pourquoi ».
   Le JSON du glossaire n'en porte pas non plus : la justification d'un nom ajouté à la main va dans
   `glossaire/PREUVES-noms.md` (nom → forme composée du client → preuve → nom frFR). Le fichier est lu par

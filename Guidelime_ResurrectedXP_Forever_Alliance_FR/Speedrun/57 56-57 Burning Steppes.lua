@@ -51,9 +51,9 @@ Guidelime.registerGuide([==[
 [G 84.55,68.68 Burning Steppes]Parler à *Oralius* \\ Rendre [QT4283 CINQUANTE ! OUI !] \\ Rendre [QT3824 Le seigneur-brute Gor'tesh] \\ Accepter [QA3825 Une tête d'ogre au bout d'une pique = une fête]
 [O]Supprimer les *Médaillons de Rochenoire* restants [CI11467,0-]
 [G 85.82,68.95 Burning Steppes]Parler à *Helendis Ruissecorne*. \\ Pour faire le détour d'attunement d'Onyxia, finir la chasse aux draconiens, rendre [QT4182 La menace des draconiens] et accepter [QA4183 Les véritables maîtres]. \\ Si vous passez ce détour, cocher cette étape, même si La menace des draconiens est encore dans votre journal.
-[A IT11366][G 84.33,68.33 Burning Steppes][G 25.5,59.42,100 Redridge Mountains]Parler à *Borgus Rudebras* \\ Prendre le vol vers [F Lakeshire][TAR2299-]
+[A IT11366][G 84.33,68.33 Burning Steppes][G 25.5,59.42,100 Redridge Mountains]Parler à *Borgus Rudebras* \\ Prendre le vol vers [F Comté-du-Lac][TAR2299-]
 [G 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT4183 Les véritables maîtres] \\ Accepter [QA4184 Les véritables maîtres]
-[A IT11367][A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 25.5,59.42 Redridge Mountains][G 70.95,72.5,100 Stormwind City]Parler à *Ariena Plumorage* \\ Prendre le vol vers [F Stormwind][TAR931-]
+[A IT11367][A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 25.5,59.42 Redridge Mountains][G 70.95,72.5,100 Stormwind City]Parler à *Ariena Plumorage* \\ Prendre le vol vers [F Hurlevent][TAR931-]
 [A IT11367][A Mage][OC]Se téléporter à Hurlevent
 [A IT11367][OC][L 53.93,81.68 Stormwind City]Parler à *Clavicus Knavingham* à l'étage \\ Faire les quêtes de tissu à Hurlevent. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7791-][QT7791 Un don de laine] \\ Rendre [QA7793-][QT7793 Un don de soie] \\ Rendre [QA7794-][QT7794 Un don de tisse-mage] \\ Rendre [QA7795-][QT7795 Un don d'étoffe runique]
 [A IT11367][OC][L 56.72,48.66 Stormwind City]Se diriger vers *Facteur royal Bathrilor* à l'étage
@@ -65,7 +65,7 @@ Guidelime.registerGuide([==[
 [A IT11368][OC][L 80.19,38.35 Stormwind City]Parler à *Généralissime Bolvar Fordragon* \\ Accepter [QA6182 Le premier et le dernier] \\ (à partir du niveau 56)
 [A IT11368][OC][L 80.55,70.96 Stormwind City]Entrer au QG du SI:7. Monter vers *Maître Mathias Shaw*
 [A IT11368][OC][L 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Rendre [QT6182 Le premier et le dernier] \\ Accepter [QA6183 Honorer la mort] \\ Rendre [QA6183-][QT6183 Honorer la mort] \\ Accepter [QA6184 Flint Shadowmore] \\ (à partir du niveau 56)
-[A IT11368][G 71.29,72.23 Stormwind City][G 25.5,59.42,100 Redridge Mountains]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Lakeshire][TAR352-]
+[A IT11368][G 71.29,72.23 Stormwind City][G 25.5,59.42,100 Redridge Mountains]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Comté-du-Lac][TAR352-]
 [G 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT4186 Les véritables maîtres] \\ Accepter [QA4223 Les véritables maîtres]
 [G 25.5,59.42 Redridge Mountains][G 84.74,69.02 Burning Steppes]Voler avec *Ariena Plumorage* de Comté-du-Lac à Morgan's Vigil. Parler à *Maréchal Maxwell* \\ Rendre [QT4223 Les véritables maîtres] \\ Accepter [QA4224 Les véritables maîtres]
 [OC][G 65.24,24.01 Burning Steppes]Se rendre à Crête-de-Flammes

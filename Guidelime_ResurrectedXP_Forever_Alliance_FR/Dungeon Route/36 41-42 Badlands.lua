@@ -109,7 +109,7 @@ Guidelime.registerGuide([==[
 [G 65.93,65.62 Loch Modan]Parler à *Prospecteur Baguefer* \\ Rendre [QT739 Murdaloc]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC][G 68.47,62.82 Loch Modan]Aller à l'endroit indiqué
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC][L 68.47,62.82 Loch Modan]Mourir volontairement et réapparaître auprès du Gardien des esprits de Thelsamar[TAR6491-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 33.94,50.95 Loch Modan][TAR1572-]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Ironforge]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 33.94,50.95 Loch Modan][TAR1572-]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer]
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 ]==], "RestedXP Forever Donjons (A) FR")

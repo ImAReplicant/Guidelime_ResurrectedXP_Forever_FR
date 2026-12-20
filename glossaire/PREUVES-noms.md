@@ -263,6 +263,76 @@ Deux fautes du guide amont sont donc corrigées au passage (`Blanco` → Blaanco
 | `Westbrook Garrison` | garnison du ruisseau de l'ouest | `auto_noms.json` : « Garnison du ruisseau de l'ouest » |
 | `Darkshire` | Sombre-Comté | `auto_noms.json` : « Sombre-comté » ; la majuscule suit le style des clauses voisines (`Comté-du-Lac`, `Comté-de-l'Or`) |
 
+## Noms de vols (section `vols`)
+
+Le nom d'une balise `[F …]` s'affiche tel quel en jeu. Il sert aussi de clé de recherche du maître
+de vol (`FM.getFlightmasterByPlace`) : le nom retenu doit donc résoudre vers le bon maître, sinon
+l'auto-sélection de la destination dans la fenêtre de taxi retombe. Le nom du lieu tel que le client
+l'affiche (`FlightmasterDB_Locales` frFR) satisfait les deux : il s'affiche juste et résout. Le client
+Forever (interface 16001) charge `Guidelime-Camelot.toc`, donc la table `-Camelot` — c'est elle qui
+fait foi, pas `-Vanilla` (qui garde « Stormwind, Elwynn » là où Camelot dit « Hurlevent, Elwynn »).
+
+| Nom du guide | Retenu | Preuve |
+|---|---|---|
+| `Aerie Peak` | Nid-de-l'Aigle | `FlightmasterDB_Locales-Camelot.lua` frFR[43] : « Nid-de-l'Aigle, Les Hinterlands » |
+| `Ashenvale` | Astranaar | `FlightmasterDB_Locales-Camelot.lua` frFR[28] : « Astranaar, Ashenvale » |
+| `Auberdine` | Auberdine | `FlightmasterDB_Locales-Camelot.lua` frFR[26] : « Auberdine, Sombrivage » |
+| `Azshara` | Halte de Talrendis | `FlightmasterDB_Locales-Camelot.lua` frFR[64] : « Halte de Talrendis, Azshara » |
+| `Blasted Lands` | Rempart-du-Néant | `FlightmasterDB_Locales-Camelot.lua` frFR[45] : « Rempart-du-Néant, Terres foudroyées » |
+| `Booty Bay` | Baie-du-Butin | `FlightmasterDB_Locales-Camelot.lua` frFR[19] : « Baie-du-Butin, Strangleronce » |
+| `Burning Steppes` | Veille de Morgan | `FlightmasterDB_Locales-Camelot.lua` frFR[71] : « Veille de Morgan, Steppes ardentes » |
+| `Darkshire` | Darkshire | `FlightmasterDB_Locales-Camelot.lua` frFR[12] : « Darkshire, bois de la Pénombre » |
+| `Darkshore` | Auberdine | `FlightmasterDB_Locales-Camelot.lua` frFR[26] : « Auberdine, Sombrivage » |
+| `Desolace` | Combe de Nijel | `FlightmasterDB_Locales-Camelot.lua` frFR[37] : « Combe de Nijel, Désolace » |
+| `Duskwood` | Darkshire | `FlightmasterDB_Locales-Camelot.lua` frFR[12] : « Darkshire, bois de la Pénombre » |
+| `Eastern Plaguelands` | Chapelle de l'Espoir de Lumière | `FlightmasterDB_Locales-Camelot.lua` frFR[67] : « Chapelle de l'Espoir de Lumière, Maleterres de l'est » |
+| `Everlook` | Long-guet | `FlightmasterDB_Locales-Camelot.lua` frFR[52] : « Long-guet, Berceau-de-l'Hiver » |
+| `Farholde Keep` | Donjon de Fort-Lointain | `FlightmasterDB_Locales-Camelot.lua` frFR[3276] : « Donjon de Fort-Lointain, rives Claires » |
+| `Feathermoon` | Feathermoon | `FlightmasterDB_Locales-Camelot.lua` frFR[41] : « Feathermoon, Feralas » |
+| `Felwood` | Clairière de Griffebranche | `FlightmasterDB_Locales-Camelot.lua` frFR[65] : « Clairière de Griffebranche, Gangrebois » |
+| `Gadgetzan` | Gadgetzan | `FlightmasterDB_Locales-Camelot.lua` frFR[39] : « Gadgetzan, Tanaris » |
+| `Ironforge` | Forgefer | `FlightmasterDB_Locales-Camelot.lua` frFR[6] : « Forgefer, Dun Morogh » |
+| `Lakeshire` | Comté-du-Lac | `FlightmasterDB_Locales-Camelot.lua` frFR[5] : « Comté-du-Lac, les Carmines » |
+| `Loch Modan` | Thelsamar | `FlightmasterDB_Locales-Camelot.lua` frFR[8] : « Thelsamar, Loch Modan » |
+| `Marshal's Refuge` | Refuge des Marshal | `FlightmasterDB_Locales-Camelot.lua` frFR[79] : « Refuge des Marshal, cratère d'Un'Goro » |
+| `Ratchet` | Ratchet | `FlightmasterDB_Locales-Camelot.lua` frFR[80] : « Ratchet, les Tarides » |
+| `Refuge Pointe` | Refuge de l'Ornière | `FlightmasterDB_Locales-Camelot.lua` frFR[16] : « Refuge de l'Ornière, Arathi » |
+| `Southshore` | Austrivage | `FlightmasterDB_Locales-Camelot.lua` frFR[14] : « Austrivage, Hillsbrad » |
+| `Stonetalon Peak` | Pic des Serres-Rocheuses | `FlightmasterDB_Locales-Camelot.lua` frFR[33] : « Pic des Serres-Rocheuses, Serres-Rocheuses » |
+| `Stormwind` | Hurlevent | `FlightmasterDB_Locales-Camelot.lua` frFR[2] : « Hurlevent, Elwynn » |
+| `Tainted Foothills` | Contreforts Souillés | `FlightmasterDB_Locales-Camelot.lua` frFR[3242] : « Contreforts Souillés, mont Hyjal » |
+| `Talonbranch Glade` | Clairière de Griffebranche | `FlightmasterDB_Locales-Camelot.lua` frFR[65] : « Clairière de Griffebranche, Gangrebois » |
+| `Tanaris` | Gadgetzan | `FlightmasterDB_Locales-Camelot.lua` frFR[39] : « Gadgetzan, Tanaris » |
+| `Teldrassil` | Rut'theran | `FlightmasterDB_Locales-Camelot.lua` frFR[27] : « Rut'theran, Teldrassil » |
+| `Thalanaar` | Thalanaar | `FlightmasterDB_Locales-Camelot.lua` frFR[31] : « Thalanaar, Feralas » |
+| `Theramore` | Theramore | `FlightmasterDB_Locales-Camelot.lua` frFR[32] : « Theramore, marécage d'Âprefange » |
+| `Thorium Point` | Halte du Thorium | `FlightmasterDB_Locales-Camelot.lua` frFR[74] : « Halte du Thorium, Gorge des Vents brûlants » |
+| `Westfall` | Colline des sentinelles | `FlightmasterDB_Locales-Camelot.lua` frFR[4] : « Colline des sentinelles, marche de l'Ouest » |
+| `Wetlands` | Port de Menethil | `FlightmasterDB_Locales-Camelot.lua` frFR[7] : « Port de Menethil, les Paluns » |
+
+Les 35 noms sont vérifiés de la même façon : chacun résout vers le maître de vol Alliance que la
+balise anglaise visait, ou vers le seul maître de la zone pour les balises qui nomment une zone.
+Les entrées d'identité (`Ratchet`, `Darkshire`, `Theramore`…) sont listées pour que la couverture
+soit lisible dans `RAPPORT-traduction.md` : le client les nomme déjà en anglais.
+`Westfall` est le cas à part : « Westfall » tombait sur le maître 255 « Westfall Brigade »
+(Grizzly Hills) par correspondance de préfixe, d'où la Colline des sentinelles.
+
+Le client lui-même nomme quatre de ces points autrement sur la carte que dans la fenêtre de vol
+(`TaxiNodes` frFR du client Forever, build `1.60.1.71542` — identique à
+`FlightmasterDB_Locales-Camelot.lua` sur 101 entrées sur 101) :
+
+| Balise | TaxiNodes (fenêtre de vol) | AreaTable (carte) |
+|---|---|---|
+| `Darkshire`, `Duskwood` | Darkshire, bois de la Pénombre | Sombre-Comté |
+| `Ratchet` | Ratchet, les Tarides | Cabestan |
+| `Feathermoon` | Feathermoon, Feralas | Bastion de Pennelune |
+| `Everlook` | Long-guet, Berceau-de-l'Hiver | Long-Guet |
+
+C'est le nom du taxi qui est retenu : c'est celui que le joueur lit et clique dans la fenêtre de vol,
+et lui seul résout vers le maître de vol (`getFlightmasterByPlace`, puis `isFlightmasterMatch`
+comparé au nom du nœud du client). « Sombre-Comté » ne résout rien et ferait retomber l'auto-sélection
+de la destination. La prose du guide, elle, garde le nom de la carte (« Sombre-Comté »).
+
 ## Noms communs sans forme composée
 
 `Hair` → **Cheveux** et `Feared` → **Effrayé** : aucun composé du client ne porte ces mots seuls, la

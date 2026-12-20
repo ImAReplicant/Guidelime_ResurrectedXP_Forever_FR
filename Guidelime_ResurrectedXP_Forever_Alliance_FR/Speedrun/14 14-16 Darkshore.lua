@@ -57,7 +57,7 @@ Guidelime.registerGuide([==[
 [A NightElf,Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT6001 Corps et cœur] \\ Apprendre vos sorts de classe
 [A NightElf,Druid][OC][G 28.52,39.89 Darnassus]Traverser le portail violet vers le village de Rut'theran \\ (ignorer si vous êtes déjà à Sombrivage)
 [A NightElf,Druid][OC][G 58.4,94.02 Teldrassil]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Sombrivage)
-[A NightElf,Druid][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore][TAR3838-]
+[A NightElf,Druid][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Auberdine][TAR3838-]
 [A NightElf,Druid][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade]
 [A NightElf,Druid][G 37.77,44 Darkshore]Utiliser *Tube d'eau vide* au puits de lune d'Auberdine \\ [QC4812,1 Comme l'eau tombe en cascade][UI14338-]
 [G 37.32,43.64 Darkshore]Parler à *Barithras Lunombrage* \\ Accepter [QA947 La caverne aux champignons]

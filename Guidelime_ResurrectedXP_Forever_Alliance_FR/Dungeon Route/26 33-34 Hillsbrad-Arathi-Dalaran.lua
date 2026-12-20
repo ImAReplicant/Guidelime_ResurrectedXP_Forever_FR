@@ -68,7 +68,7 @@ Tuer *Ancien gangrené*. Cliquer ensuite sur *Plante gangrenée* au sol \\ [QC92
 [A IT3712>9][G 51.88,58.68 Hillsbrad Foothills]Parler à *Chef Jessen* \\ Accepter [QA555 Bisque de tortue apaisante] \\ Rendre [QT555 Bisque de tortue apaisante]
 [G 48.14,59.12 Hillsbrad Foothills]Parler à *Magistrat Henry Maleb* \\ Rendre [QT505 Syndicat d'assassins] \\ Rendre [QT510 Documents d'annonce d'attaque]
 [G 52.42,55.96 Hillsbrad Foothills]Parler à *Darren Malvew* \\ Rendre [QT564 Un problème très coûteux]
-[OC][L 49.34,52.27 Hillsbrad Foothills]À Austrivage, parler à *Darla Harris* pour prendre le vol vers [F Refuge Pointe] si vous connaissez le point de vol. Sinon prendre la route à l'est par le mur de Thoradin. \\ Repérer *Messagère des Réprouvés* en survolant ou en parcourant la route entre la ferme de Go'Shek et Moulin-de-Tarren — savoir où il est servira pour une quête bientôt.
+[OC][L 49.34,52.27 Hillsbrad Foothills]À Austrivage, parler à *Darla Harris* pour prendre le vol vers [F Refuge de l'Ornière] si vous connaissez le point de vol. Sinon prendre la route à l'est par le mur de Thoradin. \\ Repérer *Messagère des Réprouvés* en survolant ou en parcourant la route entre la ferme de Go'Shek et Moulin-de-Tarren — savoir où il est servira pour une quête bientôt.
 [G 45.73,46.09,40 Arathi Highlands]Se rendre à *Cedrik Prose* à Refuge Pointe. Si vous venez par la route, tourner au nord au panneau de Refuge Pointe.
 [G 45.73,46.09 Arathi Highlands]Parler à *Cedrik Prose* et prendre le [P Refuge Pointe] point de vol. Si vous le connaissez déjà, ouvrir sa carte de vol ou cocher cette étape.[TAR2835-]
 [G 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Accepter [QA681 Le manoir de Nordclos]
@@ -82,7 +82,7 @@ Tuer *Ancien gangrené*. Cliquer ensuite sur *Plante gangrenée* au sol \\ [QC92
 [A Hunter][OC]Retourner à l'auberge [H Southshore] \\ Acheter nourriture/eau si nécessaire
 [A Hunter][OC][G 50.41,58.8 Hillsbrad Foothills]Aller à l'endroit indiqué
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Parler à *Wesley* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Rampant des plaines* bientôt[TAR9978-]
-[A Hunter][L 49.34,52.27 Hillsbrad Foothills][TAR2432-]Parler à *Darla Harris* \\ Prendre le vol vers les Hautes-terres Arathies [F Refuge Pointe]
+[A Hunter][L 49.34,52.27 Hillsbrad Foothills][TAR2432-]Parler à *Darla Harris* \\ Prendre le vol vers les Hautes-terres Arathies [F Refuge de l'Ornière]
 [A Hunter][G 46.4,45.6 Arathi Highlands]Parler à *Primono Tintinnabourse* \\ [V]Acheter jusqu'à une pile de *Jarret de cochon sauvage* comme nourriture de familier[TAR15124-]
 [G 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT681 Le manoir de Nordclos]
 [A Hunter][G 41.6,47.8,40 Arathi Highlands][G 41.8,58.6,40 Arathi Highlands][G 49,50.2,40 Arathi Highlands][G 48,58.6 Arathi Highlands]Lancer *Œil d'aigle* pour chercher *Rampant des plaines*. Certains emplacements sont marqués sur votre carte \\ Lancer *Apprivoiser une bête* sur un *Rampant des plaines* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 5)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php[TAR2563-]
@@ -91,6 +91,6 @@ Tuer *Ancien gangrené*. Cliquer ensuite sur *Plante gangrenée* au sol \\ [QC92
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Southshore] si vous êtes loin du point de vol \\ Acheter de la nourriture si nécessaire
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Southshore] si vous êtes loin du point de vol \\ Acheter nourriture/eau si nécessaire
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 49.34,52.27 Hillsbrad Foothills][L 45.73,46.09 Arathi Highlands][TAR2432-]Parler à *Darla Harris* ou *Cedrik Prose* \\ Prendre le vol vers [F Wetlands]
-[A Hunter][L 45.73,46.09 Arathi Highlands][TAR2835-]Parler à *Cedrik Prose* \\ Prendre le vol vers [F Wetlands]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 49.34,52.27 Hillsbrad Foothills][L 45.73,46.09 Arathi Highlands][TAR2432-]Parler à *Darla Harris* ou *Cedrik Prose* \\ Prendre le vol vers [F Port de Menethil]
+[A Hunter][L 45.73,46.09 Arathi Highlands][TAR2835-]Parler à *Cedrik Prose* \\ Prendre le vol vers [F Port de Menethil]
 ]==], "RestedXP Forever Donjons (A) FR")

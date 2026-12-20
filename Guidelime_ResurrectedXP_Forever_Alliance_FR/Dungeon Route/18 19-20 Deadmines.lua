@@ -5,16 +5,16 @@ Guidelime.registerGuide([==[
 [NX 20-21 Sombrivage/Orneval]
 [G 60.39,75.27 Stormwind City]Parler à *Aubergiste Allison* \\ Lier votre pierre de foyer à [S Stormwind City] \\ (ignorer si votre pierre de foyer est déjà liée à Hurlevent : cocher l'étape)[TAR6740-]
 [A Human,Gnome,Skyborne][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A Human,Gnome,Skyborne][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Westfall][TAR352-]
+[A Human,Gnome,Skyborne][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
 [A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Westfall][TAR352-]
+[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
 [A NightElf][OC]Sortir de Hurlevent. Se rendre à la marche de l'Ouest
 [A Dwarf,Hunter][OC]Sortir de Hurlevent. Se rendre à la marche de l'Ouest
 [G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Accepter [QA65 La Confrérie défias]
 [A Human,Gnome][OC][G 56.55,52.64 Westfall]Aller à l'endroit indiqué
-[A Human,Gnome][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F Lakeshire]. Si Comté-du-Lac est indisponible, cocher ce vol et suivre la route à l'est à travers la forêt d'Elwynn jusqu'aux Carmines.[TAR523-]
+[A Human,Gnome][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F Comté-du-Lac]. Si Comté-du-Lac est indisponible, cocher ce vol et suivre la route à l'est à travers la forêt d'Elwynn jusqu'aux Carmines.[TAR523-]
 [A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 56.55,52.64 Westfall]Aller à l'endroit indiqué
-[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F Lakeshire]. Si Comté-du-Lac est indisponible, cocher ce vol et suivre la route à l'est à travers la forêt d'Elwynn jusqu'aux Carmines.[TAR523-]
+[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F Comté-du-Lac]. Si Comté-du-Lac est indisponible, cocher ce vol et suivre la route à l'est à travers la forêt d'Elwynn jusqu'aux Carmines.[TAR523-]
 [A NightElf][OC][G 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le [P Westfall] point de vol[TAR523-]
 [A Dwarf,Hunter][OC][G 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le [P Westfall] point de vol[TAR523-]
 [OC][L 10.37,71.26 Redridge Mountains]Se rendre aux Carmines
@@ -36,17 +36,17 @@ Guidelime.registerGuide([==[
 [G 24.15,53.63 Redridge Mountains]Parler à *Hilary* \\ Rendre [QT3741 Le collier d'Hilary]
 [A Rogue][O]Détruire *Certificat des voleurs*. Vous n'en avez pas besoin [CI7907,0-]
 [OC][G 25.5,59.42 Redridge Mountains]Aller à l'endroit indiqué
-[OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le vol vers [F Westfall][TAR931-]
+[OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le vol vers [F Colline des sentinelles][TAR931-]
 [G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Rendre [QT132 La Confrérie défias] \\ Accepter [QA135 La Confrérie défias]
 [OC][G 56.55,52.64 Westfall]Aller à l'endroit indiqué
-[OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F Stormwind][TAR523-]
+[OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F Hurlevent][TAR523-]
 [OC][G 77.63,66.22,20 Stormwind City][G 80.36,70.98,20 Stormwind City]Suivre les points de passage lime dans l'ordre
 [OC][G 80.55,70.96,10 Stormwind City]Entrer au QG du SI:7. Monter vers *Maître Mathias Shaw*
 [G 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Rendre [QT135 La Confrérie défias] \\ Accepter [QA141 La Confrérie défias]
 [A Rogue][OC][L 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Accepter [QA2360 Mathias et les Défias] \\ (à partir du niveau 20)
 [O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre les quêtes plus vite à la marche de l'Ouest : \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ *Flasque d'huile* \\ Récupérer [CI814,5][TAR15659-]
 [OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Westfall][TAR352-]
+[OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
 [G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Rendre [QT141 La Confrérie défias] \\ Accepter [QA142 La Confrérie défias]
 [A Druid][G 52.86,53.71 Westfall]Parler à *Aubergiste Heather* \\ Lier votre pierre de foyer à [S Westfall][TAR8931-]
 [OC][G 44.5,69.62,55 Westfall]Se rendre à Moonbrook
@@ -81,7 +81,7 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* et *Une lettre qui n'a pas é
 [G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Rendre [QT166 La Confrérie défias]
 [O][L 56.67,47.35 Westfall]Parler à *Eclaireur Riell* au sommet de la tour \\ Rendre [QT214 Les masques rouges en soie]
 [OC](si vous êtes au-dessus du niveau 19, passer directement à : Parler à Ariena Stormfeather ou Thor)
-[L 56.55,52.64 Westfall][TAR523-]Parler à *Thor* \\ Prendre le vol vers les Carmines [F Lakeshire]
+[L 56.55,52.64 Westfall][TAR523-]Parler à *Thor* \\ Prendre le vol vers les Carmines [F Comté-du-Lac]
 [A Human,Gnome][G 10.37,71.26 Redridge Mountains]Parler à *Garde Parker* \\ Accepter [QA244 Des gnolls encombrants]
 [A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 10.37,71.26 Redridge Mountains]Parler à *Garde Parker* \\ Accepter [QA244 Des gnolls encombrants]
 [G 25.64,59.99 Redridge Mountains]Parler à *Adjoint Feldon* \\ Rendre [QT244 Des gnolls encombrants] \\ Accepter [QA246 L'appréciation du danger] \\ Accepter [QA98407 Démonstration de force]
@@ -96,15 +96,15 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* et *Une lettre qui n'a pas é
 [G 28.41,48.97 Redridge Mountains]Parler à *Maréchal Marris* \\ Rendre [QT20 La menace des Rochenoires] \\ Rendre [QT98387 Barricade rochenoire]
 [OC][L 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT95999 AVIS DE RECHERCHE : incinérateur Gar'im]
 [XP20 Farmer jusqu'au niveau 20]
-[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][OR][OC][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Parler à *Ariena Plumorage* ou *Thor* \\ Prendre le vol vers [F Stormwind] \\ Ou, si le vol n'est pas disponible et que votre pierre de foyer est prête et liée à Hurlevent, revenir à [H Stormwind] à la place. Cocher cette étape si vous êtes déjà à Hurlevent.[TAR931-][TAR523-]
-[A Rogue,Druid][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Parler à *Ariena Plumorage* ou *Thor* \\ Prendre le vol vers [F Stormwind] \\ Cocher cette étape si vous êtes déjà à Hurlevent.[TAR931-][TAR523-]
+[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][OR][OC][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Parler à *Ariena Plumorage* ou *Thor* \\ Prendre le vol vers [F Hurlevent] \\ Ou, si le vol n'est pas disponible et que votre pierre de foyer est prête et liée à Hurlevent, revenir à [H Stormwind] à la place. Cocher cette étape si vous êtes déjà à Hurlevent.[TAR931-][TAR523-]
+[A Rogue,Druid][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Parler à *Ariena Plumorage* ou *Thor* \\ Prendre le vol vers [F Hurlevent] \\ Cocher cette étape si vous êtes déjà à Hurlevent.[TAR931-][TAR523-]
 [A Rogue][OC][L 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe \\ (uniquement si vous n'êtes pas sur Mathias et les Défias) \\ (ignorer si vous connaissez déjà Camouflage (rang 2)) \\ (niveaux 20-21 uniquement)[TAR918-]
 [A Rogue][G 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Accepter [QA2360 Mathias et les Défias]
 [A IT6452<1][A Rogue][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A IT6452<1][A Rogue][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Westfall][TAR352-]
+[A IT6452<1][A Rogue][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][G 10.43,53.97 Duskwood]Tuer *Araignées Tisses-venin pygmées* et *Araignées Tisses-venin*. Les fouiller pour *Petite glande à venin* et leurs *Pattes d'araignée fondantes* \\ Il vous faut *Petite glande à venin* pour fabriquer ensuite *Anti-venin* et retirer le malus *Toucher de Zanzil* \\ Garder *Pattes d'araignée fondantes* pour plus tard \\ Si vous avez un ami paladin, druide ou chaman, vous pouvez ignorer cette étape et lui demander de le retirer \\ Récupérer [CI1475,1] \\ Récupérer 6x *Patte d'araignée fondante*
 [A IT6452>0][A Rogue][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A IT6452>0][A Rogue][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Westfall][TAR352-]
+[A IT6452>0][A Rogue][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
 [A Rogue][OC]==ATTENTION À LA SECTION SUIVANTE== \\ Appuyer sur Échap, puis aller dans -> Options -> Commandes \\ Cocher « Activer la touche d'interaction » et assigner l'option « Interagir avec la cible » à une touche \\ Il est aussi recommandé d'activer les barres de nom ennemies (touche par défaut : V) pour voir les ennemis derrière certains angles dans la tour
 [A Rogue][G 68.5,70.08 Westfall]Parler à *Agent Kearnen* \\ Vous DEVEZ terminer cette quête pour débloquer *Poisons*. \\ Rendre [QT2360 Mathias et les Défias] \\ Accepter [QA2359 La Tour de Klaven]
 [A Rogue][G 71.49,73.49,30 Westfall]*Vol à la tire* *Pantin défias déformé*. Le fouiller pour *Clé de la tour défias* \\ Vous devez être dans *Camouflage* pour utiliser *Vol à la tire* \\ *Pantin défias déformé* apparaît à l'entrée de la tour, puis patrouille à l'extérieur \\ Attention : il inflige BEAUCOUP de dégâts. Si votre *Camouflage* se brise, utiliser vite *Sprint* et fuir \\ [QC2359,2 La Tour de Klaven] \\ Vidéo explicative ICI : https://www.youtube.com/watch?v=5sIew15IcG0
@@ -113,7 +113,7 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* et *Une lettre qui n'a pas é
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][OC]Fabriquer *Anti-venin* [CI6452,1] \\ (uniquement tant que vous avez Toucher de Zanzil) \\ (uniquement si vous connaissez Anti-venin)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452][OC]Utiliser *Anti-venin* dans vos sacs pour retirer le malus *Toucher de Zanzil* \\ (uniquement tant que vous avez Toucher de Zanzil)[UI6452-]
 [A Dwarf,Rogue][OC]Lancer *Forme de pierre* pour retirer le malus *Toucher de Zanzil* \\ (uniquement tant que vous avez Toucher de Zanzil)
-[A Rogue][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F Stormwind][TAR523-]
+[A Rogue][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F Hurlevent][TAR523-]
 [A Human,NightElf,Gnome,Skyborne,Rogue][OC][G 52.9,50.65,20 Stormwind City][G 51.82,48.68,20 Stormwind City][G 51.93,46.14,20 Stormwind City]Suivre les points de passage lime dans l'ordre
 [A Human,NightElf,Gnome,Skyborne,Rogue][OC][G 53,44.67,15 Stormwind City]Se diriger vers *Shaina Fuller* \\ (uniquement tant que vous avez Toucher de Zanzil)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][G 53,44.67 Stormwind City]Parler à *Shaina Fuller* \\ Si vous avez un ami paladin, druide ou chaman, lui demander de retirer *Toucher de Zanzil* à votre place \\ Monter votre *Secourisme* jusqu'à 80 [SK First Aid 80] \\ (uniquement tant que vous avez Toucher de Zanzil)

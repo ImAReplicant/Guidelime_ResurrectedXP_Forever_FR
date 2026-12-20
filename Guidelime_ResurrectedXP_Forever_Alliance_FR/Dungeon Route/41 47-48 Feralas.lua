@@ -81,7 +81,7 @@ Guidelime.registerGuide([==[
 [A Mage][L 26.19,67.51 Feralas]Farmer *Nagas* jusqu'à ce que la recharge de votre pierre de foyer soit sous 10 min ; ne partir pas pour Teldrassil sans pouvoir revenir \\ Cocher cette étape pour partir quand la recharge de votre pierre de foyer est sous 10 minutes, ou si vous avez déjà quitté Feralas.
 [A Druid][OC][G 26.19,67.51 Feralas]S'il vous faut attendre votre pierre de foyer, aller à la grotte des nagas.
 [A Druid][L 26.19,67.51 Feralas]Farmer *Nagas* jusqu'à ce que la recharge de votre pierre de foyer soit sous 10 min ; ne partir pas pour Teldrassil sans pouvoir revenir \\ Cocher cette étape pour partir quand la recharge de votre pierre de foyer est sous 10 minutes, ou si vous avez déjà quitté Feralas.
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 30.24,43.25 Feralas][TAR8019-]Si vous farmiez des nagas sur l'île de l'Effroi, revenir à la nage à Fort Plume-de-lune. Parler à *Fyldren Plumelune* \\ Prendre le vol vers [F Teldrassil]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 30.24,43.25 Feralas][TAR8019-]Si vous farmiez des nagas sur l'île de l'Effroi, revenir à la nage à Fort Plume-de-lune. Parler à *Fyldren Plumelune* \\ Prendre le vol vers [F Rut'theran]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][OC][L 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ Ignorer cette étape si vous avez déjà appris vos sorts \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus [F]Teldrassil[TAR11800-]

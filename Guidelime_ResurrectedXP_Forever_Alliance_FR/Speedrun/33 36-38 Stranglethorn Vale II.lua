@@ -15,7 +15,7 @@ Guidelime.registerGuide([==[
 [G 27.23,76.87 Stranglethorn Vale]Parler à *Baron Revilgaz* \\ Accepter [QA601 Les élémentaires d'eau]
 [G 28.29,77.59 Stranglethorn Vale]Parler à *Drizzlik* \\ Accepter [QA577 Un peu d'assemblage est nécessaire]
 [G 28.14,78.11 Stranglethorn Vale]Parler à *Glyx Bonbouilleur* \\ [V]Acheter *Potions de soins supérieures* chez lui s'il en a[TAR2848-]
-[L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Westfall]
+[L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Colline des sentinelles]
 [G 7.78,34.06 Duskwood]Parler à *Sven Yorgen* \\ Rendre [QT325 En armes et prêt] \\ Accepter [QA55 Morbent Fel]
 [G 19.59,37.28 Duskwood]Tuer *Mor'Ladim*. Le fouiller pour son *Crâne* \\ *Mor'Ladim* frappe très fort mais se déplace lentement. Le kiter autour des grands arbres si besoin \\ [QC228,1 Mor'Ladim]
 [OC]S'ouvrir un chemin jusqu'au 2e étage de la maison \\ Équiper *Fléau de Morbent* en main gauche \\ Utiliser *Fléau de Morbent* sur *Morbent Lagangrène* pour l'affaiblir \\ Penser à rééquiper votre arme et votre main gauche après l'avoir affaibli[UI7297-]
@@ -119,7 +119,7 @@ Escorter *Zimmix Krachétincelle* hors des ruines de Zul'Kunda \\ [QC97331,1 La 
 [G 26.35,73.56 Stranglethorn Vale]Parler à *Maître des quais Lozouïe* \\ Rendre [QT97331 La grande évasion de Zimmix] \\ Accepter [QA97332 Une confiance deux fois mal placée]
 [G 28.14,78.11 Stranglethorn Vale]Parler à *Glyx Bonbouilleur* \\ [V]Acheter *Potions de soins supérieures* chez lui s'il en a[TAR2848-]
 [XP38 S'assurer d'être niveau 38 avant de commencer le segment suivant]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Stormwind]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Hurlevent]
 [A Warrior][G 64.83,72.16 Stormwind City]Parler à *Thurman Mullby* \\ Acheter *Dague de lancer corrompue* \\ Récupérer [CI15327,1][TAR1285-]
 [A Mage][OC]Se téléporter à Hurlevent
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe[TAR5498-][TAR5497-]

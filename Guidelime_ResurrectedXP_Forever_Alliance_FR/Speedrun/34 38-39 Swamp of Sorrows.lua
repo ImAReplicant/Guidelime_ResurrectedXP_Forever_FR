@@ -25,7 +25,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier[TAR2879-]
 [A Mage][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
 [A Mage][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard[TAR2456-]
-[L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Duskwood]
+[L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Darkshire]
 [G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT228 Mor'Ladim] \\ Accepter [QA229 La fille qui survécut]
 [G 74.54,46.08 Duskwood]Parler à *Gardienne Ladimore*, elle patrouille autour de la place principale de Sombre-Comté \\ Rendre [QT229 La fille qui survécut]
 [OC][G 6.59,60.19 Swamp of Sorrows][L 89.75,41.31 Duskwood]Se rendre au marais des Chagrins

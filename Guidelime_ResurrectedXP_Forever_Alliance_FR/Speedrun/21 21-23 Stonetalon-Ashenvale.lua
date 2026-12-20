@@ -82,7 +82,7 @@ Guidelime.registerGuide([==[
 [OC][L 37.1,8.1 Stonetalon Mountains]Se rendre au pic des Serres-Rocheuses
 [G 37.1,8.1 Stonetalon Mountains]Parler à *Gardien Albagorm* \\ Rendre [QT1056 Voyage au pic des Serres-Rocheuses]
 [G 35.79,5.74 Stonetalon Mountains]Parler à *Aubergiste Faralia* \\ Rendre [QT86574 Ravitaillement des Serres-Rocheuses]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][L 36.44,7.18 Stonetalon Mountains][TAR4407-]Parler à *Teloren* \\ Prendre le point de vol du pic des Serres-Rocheuses \\ Prendre le vol vers [F Ashenvale]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][L 36.44,7.18 Stonetalon Mountains][TAR4407-]Parler à *Teloren* \\ Prendre le point de vol du pic des Serres-Rocheuses \\ Prendre le vol vers [F Astranaar]
 [A Warlock][G 36.44,7.18 Stonetalon Mountains]Parler à *Teloren* \\ Prendre le point de vol des Serres-Rocheuses [P Stonetalon Peak][TAR4407-]
 [A Warlock][G 35.6,7.35 Stonetalon Mountains]Parler à *Illyanie* \\ [V]Vendre les objets inutiles[TAR4188-]
 [A Warlock][A Hardcore][OC][G 35.05,27.03 The Barrens][L 75.47,91.42 Stonetalon Mountains][L 81.29,96.12 Stonetalon Mountains]Se rendre aux Tarides
@@ -124,7 +124,7 @@ Guidelime.registerGuide([==[
 [G 50.08,59.94,70 Ashenvale]Tuer *Guerriers Viles-sylve*, *Totémiques Viles-sylve*, *Ursas Viles-sylve* et un *Protecteur Vile-sylve* \\ Attention : les *Ursas Viles-sylve* peuvent *Rosser* en vous touchant 3 fois d'un coup \\ Les *Totémiques Viles-sylve* partagent leurs apparitions avec *Guerriers Viles-sylve*. Vous devrez peut-être revenir en arrière et tuer les respawns si vous n'avez pas eu de chance \\ [QC1025,4 Une défense agressive] \\ [QC1025,3 Une défense agressive] \\ [QC1025,2 Une défense agressive] \\ [QC1025,1 Une défense agressive]
 [OC][L 62.98,71.58 Ashenvale]Cliquer sur *Collier en croissant luisant* dans l'eau \\ Accepter [QA98027 Le collier de lune resplendissante] \\ (à partir du niveau 22)
 [OC]Se rendre à Azshara
-[L 11.9,77.57 Azshara][L 69.92,71.43 Ashenvale][L 71.02,68.69 Ashenvale][TAR12577-]Attention à *Gardes de la Hordes* en allant vers Azshara. Il y a deux camps de gardes (marqués sur votre carte) près de la route à côté du poste de Bois-brisé que vous pouvez bodypull si vous ne faites pas attention \\ Vous pouvez croiser *Voltigeur chanteguerre* qui patrouille sur la route au nord-est du poste de Bois-brisé. Pas besoin de le contourner : il est passif et ne vous attaquera pas si vous ne l'attaquez pas \\ Parler à *Jarrodenus* \\ Prendre le point de vol d'Azshara \\ Prendre le vol vers [F Ashenvale]
+[L 11.9,77.57 Azshara][L 69.92,71.43 Ashenvale][L 71.02,68.69 Ashenvale][TAR12577-]Attention à *Gardes de la Hordes* en allant vers Azshara. Il y a deux camps de gardes (marqués sur votre carte) près de la route à côté du poste de Bois-brisé que vous pouvez bodypull si vous ne faites pas attention \\ Vous pouvez croiser *Voltigeur chanteguerre* qui patrouille sur la route au nord-est du poste de Bois-brisé. Pas besoin de le contourner : il est passif et ne vous attaquera pas si vous ne l'attaquez pas \\ Parler à *Jarrodenus* \\ Prendre le point de vol d'Azshara \\ Prendre le vol vers [F Astranaar]
 [OC][G 34.69,44.3,30 Ashenvale][G 35.43,41.46,30 Ashenvale][G 36.28,38.48,30 Ashenvale]Suivre les points de passage lime dans l'ordre
 [OC][G 36.83,37.56,30 Ashenvale]Se rendre au village de Thistlefur. Suivre la flèche pour un raccourci
 [G 39.59,36.31 Ashenvale]Tuer *Dal Griffe-de-sang*. Le fouiller pour son *Crâne* \\ *Dal Griffe-de-sang* patrouille au village de Thistlefur \\ [QC1054,1 Diminution de la menace]
@@ -141,7 +141,7 @@ Guidelime.registerGuide([==[
 [G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1025 Une défense agressive] \\ Rendre [QT1054 Diminution de la menace]
 [OC][L 36.62,49.98 Ashenvale]Parler à *Maliynn* \\ Rendre [QT98027 Le collier de lune resplendissante]
 [O][L 34.98,48.47 Ashenvale]Parler à *Llana* \\ Accepter [QA95737 À la recherche de Caitlin] \\ (niveau 24 ou plus. La prendre avant le vol vers Sombrivage ou cocher cette étape.)
-[L 34.41,47.98 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Darkshore]
+[L 34.41,47.98 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Auberdine]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][G 32.44,43.71 Darkshore]Monter votre *Secourisme* et *Cuisine* en attendant le bateau du port de Menethil \\ Prendre le bateau vers le port de Menethil
 [A Warlock][OC][G 30.73,40.99 Darkshore]Prendre le bateau vers Hurlevent \\ Monter votre *Secourisme* et *Cuisine* en attendant le bateau pour Hurlevent
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage

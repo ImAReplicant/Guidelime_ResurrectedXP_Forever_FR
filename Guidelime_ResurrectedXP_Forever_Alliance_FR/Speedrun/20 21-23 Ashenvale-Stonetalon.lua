@@ -35,7 +35,7 @@ Guidelime.registerGuide([==[
 [OC][G 37.1,8.1,100 Stonetalon Mountains]Se rendre au pic des Serres-Rocheuses
 [G 37.1,8.1 Stonetalon Mountains]Parler à *Gardien Albagorm* \\ Rendre [QT1056 Voyage au pic des Serres-Rocheuses]
 [G 35.79,5.74 Stonetalon Mountains]Parler à *Aubergiste Faralia* \\ Rendre [QT86574 Ravitaillement des Serres-Rocheuses]
-[L 36.44,7.18 Stonetalon Mountains][TAR4407-]Parler à *Teloren* \\ Prendre le point de vol du pic des Serres-Rocheuses \\ Prendre le vol vers [F Ashenvale]
+[L 36.44,7.18 Stonetalon Mountains][TAR4407-]Parler à *Teloren* \\ Prendre le point de vol du pic des Serres-Rocheuses \\ Prendre le vol vers [F Astranaar]
 [G 34.67,48.83 Ashenvale]Parler à *Shindrell Prestefeu* \\ Rendre [QT1134 Les Ailes-fières des Serres-Rocheuses]
 [G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Accepter [QA1025 Une défense agressive]
 [G 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Accepter [QA1035 Le lac Tombeciel]
@@ -66,6 +66,6 @@ Guidelime.registerGuide([==[
 [G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1054 Diminution de la menace]
 [O][A Cooking<50][L 34.85,50.87 Ashenvale]Parler à *Haljan Chênecoeur* \\ Acheter *Pierre à feu et amadou* et *Bois simple* \\ N'acheter ceci que si vous avez de la viande à cuisiner en attendant le bateau des Paluns. Sinon cocher cette étape. Une quête du bois de la Pénombre exige 50 en *Cuisine* \\ Récupérer [CI4471,1] \\ Récupérer [CI4470,1][TAR3962-]
 [O][L 34.98,48.47 Ashenvale]Parler à *Llana* \\ Accepter [QA95737 À la recherche de Caitlin] \\ (niveau 24 ou plus. La prendre avant le vol vers Sombrivage ou cocher cette étape.)
-[L 34.41,47.98 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Darkshore]
+[L 34.41,47.98 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Auberdine]
 [OC][G 32.44,43.71 Darkshore]Monter votre *Secourisme* et *Cuisine* en attendant le bateau du port de Menethil \\ Prendre le bateau vers le port de Menethil
 ]==], "RestedXP Forever Speedrun (A) FR")

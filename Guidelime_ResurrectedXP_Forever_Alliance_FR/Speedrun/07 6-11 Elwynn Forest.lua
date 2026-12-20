@@ -281,7 +281,7 @@ Guidelime.registerGuide([==[
 [A Human][XP10 Farmer près de la colline des Sentinelles jusqu'au niveau 10]
 [A Human][G 57,47.17 Westfall]Parler à *Intendant Lewis* \\ Accepter [QA6181 Un message rapide]
 [A Human][G 56.55,52.64 Westfall]Parler à *Thor* \\ Rendre [QT6181 Un message rapide] \\ Accepter [QA6281 Continuer vers Hurlevent]
-[L 56.55,52.64 Westfall][TAR523-]Parler à *Thor* \\ Prendre le vol vers [F Stormwind]
+[L 56.55,52.64 Westfall][TAR523-]Parler à *Thor* \\ Prendre le vol vers [F Hurlevent]
 [G 63.16,74.41 Stormwind City]Parler à *Morgan Pilon* \\ Rendre [QT61 Une cargaison pour Hurlevent] \\ On choisit *Roquettes explosives* en récompense. Il fait de bons dégâts et permet le « split pulling », très utile \\ Vidéo sur l'usage des roquettes pour séparer les ennemis : https://www.youtube.com/watch?v=H-IwZ6P-ldY
 [A Mining1][O][L 59.29,37.83 Stormwind City]Parler à *Gelman Main-de-pierre* \\ Rendre [QT97923 Introduction au camping : le minage] \\ Si vous reportez cette visite de métier, cocher cette étape.
 [A Rogue][OC][L 64.83,72.16 Stormwind City]Parler à *Thurman Mullby* \\ Acheter *Couteaux de lancer aiguisés* chez lui \\ Récupérer [CI3107,1] \\ (niveau 10 avec au moins 5 890 xp, ou niveau 11 ou plus) \\ (si c'est une amélioration)[TAR1285-]
@@ -323,7 +323,7 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][G 13.49,69.21,15 Redridge Mountains][G 18.24,71.37,25 Redridge Mountains][G 24.48,67.93,25 Redridge Mountains]Suivre les points de passage lime dans l'ordre
 [A Warlock][G 25.65,60,25 Redridge Mountains]Se diriger vers Comté-du-Lac \\ Rester SUR LA ROUTE PRINCIPALE ET ÉVITER LES MONSTRES PROCHES EN CHEMIN[TAR1070-]
 [A Warlock][G 25.65,60 Redridge Mountains]Parler à *Adjoint Feldon* \\ Rendre [QT244 Des gnolls encombrants]
-[A Warlock][L 25.5,59.42 Redridge Mountains][TAR931-]Parler à *Ariena Plumorage* \\ Prendre le point de vol des Carmines \\ Prendre le vol vers [F Stormwind]
+[A Warlock][L 25.5,59.42 Redridge Mountains][TAR931-]Parler à *Ariena Plumorage* \\ Prendre le point de vol des Carmines \\ Prendre le vol vers [F Hurlevent]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][OC][L 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 12)[TAR5495-]

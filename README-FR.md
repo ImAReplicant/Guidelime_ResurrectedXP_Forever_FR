@@ -190,9 +190,14 @@ sections :
   "noms":    { "Small Eggs": "Petits œufs" },
   "quetes":  { "The Balance of Nature": "L'équilibre de la nature" },
   "guides":  { "Westfall": "Marche de l'Ouest" },
-  "details": { "<texte [D …] anglais>": "<texte français>" }
+  "details": { "<texte [D …] anglais>": "<texte français>" },
+  "vols":    { "Ironforge": "Forgefer" }
 }
 ```
+
+`vols` traduit le nom des balises de vol `[F …]` : la valeur doit être le nom du point de vol tel que
+le client l'affiche, sinon la destination ne se coche plus toute seule dans la fenêtre de taxi (voir
+`glossaire/PREUVES-noms.md`, section « Noms de vols »).
 
 `{N}` = emplacement d'un nom mis en évidence dans le guide ; le nombre de `{N}` doit être identique
 dans la clé et la valeur (sinon la traduction est ignorée et signalée par `build_fr.py`).
@@ -222,9 +227,12 @@ contrôlé : un impératif y passe inaperçu, à corriger à la lecture.
   manuel. Pour en corriger un, ajouter une entrée dans `noms` (palier `manuel/` pour une proposition,
   `correction/` pour une correction assumée) et la justifier dans `PREUVES-noms.md`.
 - Les **noms de lieux dans les balises** `[S …]` (pierre de foyer) et `[H …]` (auberge) restent en anglais :
-  Guidelime les affiche tels quels, ils ne sont pas utilisés comme clé de recherche. `[F …]`/`[P …]` en
-  revanche **ne doivent pas** être traduits : Guidelime s'en sert pour retrouver le maître de vol
-  (`FM.getFlightmasterByPlace`). `[SK Blacksmithing 1 -]` est correct
+  Guidelime les affiche tels quels, ils ne sont pas utilisés comme clé de recherche. Les noms des
+  balises `[F …]` (vol) portent le nom du point de vol du client, via la section `vols` du glossaire :
+  Guidelime les affiche tels quels **et** s'en sert pour retrouver le maître de vol
+  (`FM.getFlightmasterByPlace`) — un nom qui ne résout pas fait retomber l'auto-sélection de la
+  destination dans la fenêtre de taxi. `[P …]` (point de vol) reste en anglais : le nom s'insère dans
+  une phrase (« Prendre le [P …] point de vol »). `[SK Blacksmithing 1 -]` est correct
   tel quel : Guidelime affiche le nom localisé de la compétence (« Forge »).
 - Les **titres de quêtes** cités dans la prose (`Abandonner …`) sont résolus dans les bases de quêtes ;
   ceux absents de ces bases restent en anglais et sont listés dans `RAPPORT-traduction.md`

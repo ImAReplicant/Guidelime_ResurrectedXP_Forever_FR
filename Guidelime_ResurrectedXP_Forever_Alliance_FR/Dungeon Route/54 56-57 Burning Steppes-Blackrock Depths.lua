@@ -144,7 +144,7 @@ Parler à *Princesse Moira Barbe-de-bronze* \\ Rendre [QT4362 Le destin du Royau
 [OC]Se rendre à Kharanos
 [G 46.83,52.36 Dun Morogh]Parler à *Ragnar Tonnebière* \\ Rendre [QT4126 Hurley Blackbreath]
 [OC]Si votre pierre de foyer est liée à Comté-du-Lac et prête, retourner à l'auberge vers [H Lakeshire]. Sinon, retourner voir *Gryth Thurden* à Forgefer pour le vol.
-[OC][G 84.33,68.33 Burning Steppes][L 55.49,47.73 Ironforge][L 25.5,59.42 Redridge Mountains][TAR1573-][TAR931-]Parler à *Gryth Thurden* ou *Ariena Plumorage* \\ Prendre le vol vers [F Burning Steppes]
+[OC][G 84.33,68.33 Burning Steppes][L 55.49,47.73 Ironforge][L 25.5,59.42 Redridge Mountains][TAR1573-][TAR931-]Parler à *Gryth Thurden* ou *Ariena Plumorage* \\ Prendre le vol vers [F Veille de Morgan]
 [G 84.33,68.33,65 Burning Steppes]Arriver à Morgan's Vigil, dans les Steppes ardentes.
 [OC][L 84.55,68.68 Burning Steppes]Parler à *Oralius* \\ Rendre [QT4286 Du beau matériel]
 [OC][G 84.74,69.02 Burning Steppes]Parler à *Maréchal Maxwell* \\ Rendre [QT4322 Evasion !] \\ Accepter [QA6402 Le rendez-vous à Hurlevent]

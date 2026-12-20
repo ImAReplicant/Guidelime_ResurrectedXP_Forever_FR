@@ -18,12 +18,15 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from addon import OUT, TOC, DIRS  # noqa: E402
+from build_fr import merge_trad  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "upstream", "Guidelime_ResurrectedXP_Forever_Alliance")
+GL = os.path.join(ROOT, "glossaire")
 # dossiers de l'amont : ceux qu'on construit + ceux qui restent en anglais
 EN_DIRS = DIRS + ["Dungeon Quests", "Mage AoE"]
 SEP = "\\" * 2
@@ -52,6 +55,8 @@ def norm_tag(content):
     """Cle de comparaison d'une balise : ignore les titres traduisibles."""
     if content.startswith("D "):
         return "DETAILS"
+    if content[:2] == "F ":
+        return "F :nom"
     m = XP_TAG.match(content)
     if m:
         return "XP:%s%s%s" % (m.group(2), m.group(3), m.group(4))
@@ -65,6 +70,7 @@ def norm_tag(content):
 
 
 def check_file(src_path, out_path):
+    vols = load_vols()
     src = open(src_path, encoding="utf-8").read().split("\n")
     out = open(out_path, encoding="utf-8").read().split("\n")
     rel = os.path.relpath(out_path, OUT)
@@ -88,6 +94,13 @@ def check_file(src_path, out_path):
         if na != nb:
             errors.append("%s:%d : balises differentes\n  EN %s\n  FR %s" % (rel, i, na, nb))
             continue
+        # un nom de vol ne change que s'il vient de la section vols du glossaire
+        for t_src, t_fr in zip(ta, tb):
+            if t_src.startswith("F "):
+                src_name, fr_name = t_src[2:].strip(), t_fr[2:].strip()
+                if fr_name != src_name and vols.get(src_name) != fr_name:
+                    errors.append("%s:%d : nom de vol hors glossaire (%s -> %s)"
+                                  % (rel, i, src_name, fr_name))
         # une description [D …] identique a l'anglaise n'a pas ete traduite
         for t in tb:
             if t.startswith("D ") and t in ta:
@@ -104,6 +117,33 @@ def check_file(src_path, out_path):
         if "{N}" in b:
             errors.append("%s:%d : placeholder {N} non substitue" % (rel, i))
     return guides
+
+
+_VOLS = None
+
+
+def load_vols():
+    """Noms de vols traduits, fusionnes par merge_trad (meme ordre de paliers que le build)."""
+    global _VOLS
+    if _VOLS is None:
+        _VOLS = merge_trad()["vols"]
+    return _VOLS
+
+
+def load_vols_names():
+    """Noms de points de vol frFR de la table que charge le client (Camelot, interface 16001)."""
+    base = os.environ.get("GUIDELIME_DIR", "/tmp/gl/Guidelime")
+    p = os.path.join(base, "Data", "FlightmasterDB_Locales-Camelot.lua")
+    if not os.path.exists(p):
+        return set()
+    src = open(p, encoding="utf-8").read()
+    i = src.find('["frFR"]')
+    if i < 0:
+        return set()
+    j = src.find("\n}", i)
+    blk = src[i:j] if j >= 0 else src[i:]
+    return {m.group(2).split(",")[0].strip()
+            for m in re.finditer(r'\[(\d+)\] = "([^"]*)"', blk)}
 
 
 def load_guidelime():
@@ -161,6 +201,25 @@ def selftest():
     assert VOUVOIEMENT.match("Si vous avez fini") is None
     assert SEGMENT.split("Tuer X et Parlez à Y")[2] == "Parlez à Y"
     assert SEGMENT.split("Acheter puis Parlez à Y")[2] == "Parlez à Y"
+    # noms de points de vol : la table du client est lue par locale, et un bloc sans fin ne
+    # deborde pas sur le reste du fichier
+    tmp = tempfile.mkdtemp(prefix="vols-")
+    try:
+        os.makedirs(os.path.join(tmp, "Data"))
+        with open(os.path.join(tmp, "Data", "FlightmasterDB_Locales-Camelot.lua"), "w",
+                  encoding="utf-8") as f:
+            f.write('addon.FM.flightmasterDB_Locales = {\n["deDE"] = {\n\t[4] = "Wächterhügel, Westfall",\n}\n'
+                    '["frFR"] = {\n\t[4] = "Colline des sentinelles, marche de l\'Ouest",\n}\n}\n'
+                    'autre = {\n\t[9] = "Pas un point de vol",\n}\n')
+        old = os.environ.get("GUIDELIME_DIR")
+        os.environ["GUIDELIME_DIR"] = tmp
+        assert load_vols_names() == {"Colline des sentinelles"}, load_vols_names()
+        if old is None:
+            del os.environ["GUIDELIME_DIR"]
+        else:
+            os.environ["GUIDELIME_DIR"] = old
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
     print("selftest : OK")
 
 
@@ -276,6 +335,17 @@ def main():
                         if m and m.group(2) and zones and not zone_ok(m.group(2), zones):
                             errors.append("%s:%d : zone inconnue de Guidelime [%s]" % (
                                 os.path.relpath(path, OUT), i, t[:40]))
+
+    # un nom de vols doit exister dans la table des points de vol du client : une faute de
+    # frappe passerait sinon le build en silence (le nom s'afficherait sans jamais resoudre)
+    noms_vols = load_vols_names()
+    if not noms_vols:
+        print("AVERTISSEMENT : noms de points de vol introuvables (GUIDELIME_DIR ou /tmp/gl/Guidelime).")
+        print("                Controle des noms de vols ignore.")
+    if noms_vols:
+        for cle, valeur in sorted(load_vols().items()):
+            if valeur not in noms_vols:
+                errors.append("glossaire vols : %r -> %r absent des points de vol frFR" % (cle, valeur))
 
     print("fichiers verifies :", len(glob.glob(os.path.join(OUT, "*", "*.lua"))))
     print("codes de balises Guidelime :", len(codes), "| zones connues :", len(zones))

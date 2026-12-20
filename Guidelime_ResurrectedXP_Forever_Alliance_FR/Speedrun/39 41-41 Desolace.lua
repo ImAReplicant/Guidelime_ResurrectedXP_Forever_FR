@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D Route speedrun RestedXP Forever (sans donjons), 1-60. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]
 [NX 41-42 Terres ingrates]
-[L 67.48,51.3 Dustwallow Marsh][TAR4321-]Parler à *Baldruc* \\ Prendre le vol vers [F Desolace]
+[L 67.48,51.3 Dustwallow Marsh][TAR4321-]Parler à *Baldruc* \\ Prendre le vol vers [F Combe de Nijel]
 [G 66.27,6.55 Desolace]Parler à *Aubergiste Lyshaerya* \\ Lier votre pierre de foyer à [S Desolace][TAR11103-]
 [G 66.52,7.91 Desolace]Parler à *Frère Anton* \\ Accepter [QA261 Sur le chemin écarlate]
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Accepter [QA1466 Des réactifs pour les Récupérateurs]
@@ -48,5 +48,5 @@ Guidelime.registerGuide([==[
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 [A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter *Runes de téléportation* si nécessaire \\ Récupérer [CI17031,10][TAR5151-]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Ironforge]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer]
 ]==], "RestedXP Forever Speedrun (A) FR")

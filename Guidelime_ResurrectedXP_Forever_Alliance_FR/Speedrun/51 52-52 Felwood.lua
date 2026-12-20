@@ -38,7 +38,7 @@ Guidelime.registerGuide([==[
 [A Mage][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT3661 Dans les faveurs d'Elune ?]
 [A Mage][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Ignorer cette étape si vous êtes sous le niveau 52. Vous le ferez plus tard \\ Accepter [QA978 Les Indomptables lunaires] \\ (à partir du niveau 52)
 [A Mage][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Calmevent* à l'étage \\ Rendre [QT2944 Le Preneur d'images FX] \\ Accepter [QA2943 Troyas]
-[A Mage,Druid][L 58.39,94.01 Teldrassil][TAR3838-]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore]
+[A Mage,Druid][L 58.39,94.01 Teldrassil][TAR3838-]Parler à *Vesprystus* \\ Prendre le vol vers [F Auberdine]
 [A Mage,Druid][G 37.04,44.13 Darkshore]Parler à *Shaussiy l'aubergiste* \\ Lier votre pierre de foyer à [S Auberdine][TAR6737-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara[TAR3838-]
 [G 11.37,78.17 Azshara]Parler à *Loh'atu* \\ Accepter [QA5535 Agitation spirituelle] \\ Accepter [QA5536 Un pays plein de haine] \\ Depuis Auberdine, prendre *Caylais Plumelune* pour *Halte de Talrendis* si vous connaissez son point de vol. Sinon suivre la route au sud par Sombrivage, puis à l'est par Orneval jusqu'à Azshara
@@ -90,7 +90,7 @@ Guidelime.registerGuide([==[
 [A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits à Everlook[TAR6491-]
 [A Hunter][OC][G 60.39,37.92 Winterspring]Aller à l'endroit indiqué
 [A Hunter][OC][L 60.39,37.92 Winterspring]Parler à *Azzleby* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Ravageur Gangrepatte* bientôt[TAR11119-]
-[L 62.33,36.61 Winterspring][TAR11138-]Parler à *Maethrya* \\ Prendre le point de vol de Berceau-de-l'Hiver \\ Prendre le vol vers [F Felwood]
+[L 62.33,36.61 Winterspring][TAR11138-]Parler à *Maethrya* \\ Prendre le point de vol de Berceau-de-l'Hiver \\ Prendre le vol vers [F Clairière de Griffebranche]
 [A Hunter][OC][G 62.19,17.11 Felwood]Aller dans la zone de *Ravageur Gangrepatte*
 [A Hunter][O][L 62.19,17.11 Felwood]Lancer *Apprivoiser une bête* sur un *Ravageur Gangrepatte* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 7)* \\ Cocher cette étape une fois appris, ou si vous passez le détour \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [A Hunter][OC][G 51.22,29.61,70 Felwood][G 49.66,34.65,70 Felwood][G 39.23,36.84,70 Felwood][G 38.38,41.71,70 Felwood]Suivre les points de passage lime dans l'ordre

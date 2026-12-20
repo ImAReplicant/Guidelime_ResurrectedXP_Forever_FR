@@ -5,7 +5,7 @@ Guidelime.registerGuide([==[
 [NX 46-47 Tanaris/Zul'Farrak]
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Accepter [QA2398 Les nains perdus]
 [G 74.18,9.37 Ironforge]Parler à *Krom Rudebras* \\ Accepter [QA1360 Des Trésors à recouvrer]
-[L 55.5,47.74 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Loch Modan]
+[L 55.5,47.74 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Thelsamar]
 [G 37.07,49.38 Loch Modan]Parler à *Ghak Touchesoins* \\ Accepter [QA17 Rechercher les composants à Uldaman]
 [G 65.93,65.62 Loch Modan]Parler à *Prospecteur Baguefer* \\ Accepter [QA704 Le destin d'Agmond]
 [OC][G 46.71,76.9,65 Loch Modan]Passer par ce point de passage

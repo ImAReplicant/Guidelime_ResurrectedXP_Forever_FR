@@ -66,7 +66,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC]Retourner à l'auberge [H Southshore] \\ Acheter nourriture/eau si nécessaire
 [A Hunter][OC][G 50.41,58.8 Hillsbrad Foothills]Aller à l'endroit indiqué
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Parler à *Wesley* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Rampant des plaines* bientôt[TAR9978-]
-[A Hunter][L 49.34,52.27 Hillsbrad Foothills][TAR2432-]Parler à *Darla Harris* \\ Prendre le vol vers les Hautes-terres Arathies [F Refuge Pointe]
+[A Hunter][L 49.34,52.27 Hillsbrad Foothills][TAR2432-]Parler à *Darla Harris* \\ Prendre le vol vers les Hautes-terres Arathies [F Refuge de l'Ornière]
 [A Hunter][G 46.4,45.6 Arathi Highlands]Parler à *Primono Tintinnabourse* \\ [V]Acheter jusqu'à une pile de *Jarret de cochon sauvage* comme nourriture de familier[TAR15124-]
 [G 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT681 Le manoir de Nordclos]
 [A Hunter][G 41.6,47.8,40 Arathi Highlands][G 41.8,58.6,40 Arathi Highlands][G 49,50.2,40 Arathi Highlands][G 48,58.6 Arathi Highlands]Lancer *Œil d'aigle* pour chercher *Rampant des plaines*. Certains emplacements sont marqués sur votre carte \\ Lancer *Apprivoiser une bête* sur un *Rampant des plaines* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 5)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php[TAR2563-]
@@ -75,6 +75,6 @@ Guidelime.registerGuide([==[
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Southshore] si vous êtes loin du point de vol \\ Acheter de la nourriture si nécessaire
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Southshore] si vous êtes loin du point de vol \\ Acheter nourriture/eau si nécessaire
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 49.34,52.27 Hillsbrad Foothills][L 45.73,46.09 Arathi Highlands][TAR2432-][TAR2835-]Parler à *Darla Harris* ou *Cedrik Prose* \\ Prendre le vol vers [F Wetlands]
-[A Hunter][L 45.73,46.09 Arathi Highlands][TAR2835-]Parler à *Cedrik Prose* \\ Prendre le vol vers [F Wetlands]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 49.34,52.27 Hillsbrad Foothills][L 45.73,46.09 Arathi Highlands][TAR2432-][TAR2835-]Parler à *Darla Harris* ou *Cedrik Prose* \\ Prendre le vol vers [F Port de Menethil]
+[A Hunter][L 45.73,46.09 Arathi Highlands][TAR2835-]Parler à *Cedrik Prose* \\ Prendre le vol vers [F Port de Menethil]
 ]==], "RestedXP Forever Speedrun (A) FR")

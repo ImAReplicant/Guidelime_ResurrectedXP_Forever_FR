@@ -165,7 +165,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A IT6889][A Cooking<50][OC]En attendant le bateau sur le quai : \\ Créer *Feu de camp basique* (onglet Général de votre grimoire)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A IT6889][A Cooking<50][OC]Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ *Cook* les Petits œufs et *Épices douces* en *Œufs cuits aux herbes*
 [A Shaman][OC][L 10.76,56.72 Wetlands]Parler à *Neal Allen* \\ [V]Acheter *Tube en bronze* \\ Objet à stock limité. Ignorer cette étape si *Neal Allen* n'en a pas \\ (uniquement si vous avez au moins 8 pièces d'argent)[TAR1448-]
-[A Shaman][L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Ironforge]
+[A Shaman][L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
 [A Shaman][OC][L 50.83,5.61 Ironforge]Parler à *Gerrig Poigne-d'os* \\ Rendre [QT968 Les puissances d'en-bas]
 [A Shaman][OC][G 67.84,42.5 Ironforge]Parler à *Coupebraquet Tournepignon* \\ [V]Acheter *Tube en bronze* \\ Objet à stock limité. Ignorer cette étape si *Coupebraquet Tournepignon* n'en a pas[TAR5175-]

@@ -52,7 +52,7 @@ Guidelime.registerGuide([==[
 [OC][G 12.31,69.6 Redridge Mountains]Se rendre aux Carmines
 [G 10.37,71.26 Redridge Mountains]Parler à *Garde Parker* \\ Accepter [QA244 Des gnolls encombrants]
 [G 25.65,60 Redridge Mountains]Parler à *Adjoint Feldon* \\ Attention aux monstres de haut niveau en chemin \\ Rendre [QT244 Des gnolls encombrants]
-[L 25.5,59.42 Redridge Mountains][TAR931-]Parler à *Ariena Plumorage* \\ Prendre le point de vol des Carmines \\ Prendre le vol vers [F Stormwind]
+[L 25.5,59.42 Redridge Mountains][TAR931-]Parler à *Ariena Plumorage* \\ Prendre le point de vol des Carmines \\ Prendre le vol vers [F Hurlevent]
 [G 63.16,74.41 Stormwind City]Parler à *Morgan Pilon* \\ Rendre [QT61 Une cargaison pour Hurlevent] (choisir la récompense 1) \\ On choisit *Roquettes explosives* en récompense. Il fait de bons dégâts et permet le « split pulling », très utile \\ Vidéo de référence sur le « split pulling ». Courte et indispensable : https://www.youtube.com/watch?v=H-IwZ6P-ldY
 [G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre plus vite vos quêtes à la marche de l'Ouest : \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ *Viande filandreuse de vautour* \\ *Oeil de murloc* \\ *Groin de broche-tripes* \\ *Okra* \\ *Foie de broche-tripes* \\ Récupérer [CI729,3] \\ Récupérer [CI730,3] \\ Récupérer [CI731,3] \\ Récupérer [CI732,3] \\ Récupérer [CI723,8][TAR15659-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
@@ -89,8 +89,8 @@ Guidelime.registerGuide([==[
 [G 54,53 Westfall]Parler à *Eclaireur Galiaan* \\ Accepter [QA153 Les masques en cuir rouge]
 [G 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le [P Sentinel Hill] point de vol[TAR523-]
 [A Dwarf,Paladin][OC]Retourner à l'auberge [H Ironforge] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête et liée à Forgefer)
-[A Dwarf,Paladin][OC][L 56.55,52.64 Westfall]Si vous êtes encore à la colline des Sentinelles, parler à *Thor* \\ Prendre le vol vers [F Ironforge][TAR523-]
+[A Dwarf,Paladin][OC][L 56.55,52.64 Westfall]Si vous êtes encore à la colline des Sentinelles, parler à *Thor* \\ Prendre le vol vers [F Forgefer][TAR523-]
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Thelsamar] \\ Acheter de la nourriture si nécessaire \\ (uniquement si votre pierre de foyer est prête et liée à Thelsamar)
 [A Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Thelsamar] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête et liée à Thelsamar)
-[A Warrior,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 56.55,52.64 Westfall]Si vous êtes encore à la colline des Sentinelles, parler à *Thor* \\ Prendre le vol vers [F Loch Modan][TAR523-]
+[A Warrior,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 56.55,52.64 Westfall]Si vous êtes encore à la colline des Sentinelles, parler à *Thor* \\ Prendre le vol vers [F Thelsamar][TAR523-]
 ]==], "RestedXP Forever Donjons (A) FR")

@@ -306,5 +306,5 @@ Guidelime.registerGuide([==[
 [OC][G 28.52,39.89 Darnassus]Traverser le portail violet vers le village de Rut'theran \\ (ignorer si vous êtes déjà à Sombrivage)
 [G 56.25,92.44 Teldrassil]Parler à *Nessa Chantelombre* \\ Rendre [QT6344 Nessa Shadowsong] \\ Accepter [QA6341 Le don de Teldrassil]
 [G 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Rendre [QT6341 Le don de Teldrassil] \\ Accepter [QA6342 Vol vers Auberdine]
-[L 58.4,94.02 Teldrassil][TAR3838-]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore]
+[L 58.4,94.02 Teldrassil][TAR3838-]Parler à *Vesprystus* \\ Prendre le vol vers [F Auberdine]
 ]==], "RestedXP Forever Donjons (A) FR")

@@ -14,7 +14,7 @@ Guidelime.registerGuide([==[
 [G 28.29,77.59 Stranglethorn Vale]Parler à *Drizzlik* \\ Accepter [QA575 L'offre et la demande]
 [G 28.14,78.11 Stranglethorn Vale]Parler à *Glyx Bonbouilleur* \\ [V]Acheter *Potions de soins supérieures* chez lui s'il en a[TAR2848-]
 [O]Jeter *Titre du bibliothécaire* [CI3898,0-]
-[L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Westfall]
+[L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Colline des sentinelles]
 [OC][G 17.72,29.07 Duskwood]Se rendre au bois de la Pénombre
 [G 17.72,29.07 Duskwood]Cliquer sur *Un tombeau dégradé par les intempéries* \\ Rendre [QT231 L'amour d'une fille]
 [O]Supprimer *L'histoire de Morgan Ladimore* [CI2154,0-]
@@ -71,7 +71,7 @@ Guidelime.registerGuide([==[
 [OC][L 73.53,79.14 Duskwood]Cliquer sur *Monticule de poussière* au fond de la grotte \\ [QC1043,1 La Faux d'Elune]
 [OC][L 75.2,48.8 Duskwood]Se rendre à Sombre-Comté
 [OC][L 75.2,48.8 Duskwood]Parler à *Jonathan Carevin* \\ Rendre [QT1043 La Faux d'Elune]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 77.49,44.29 Duskwood][TAR2409-]Parler à *Felicia Maline* \\ Prendre le vol vers [F Stormwind]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 77.49,44.29 Duskwood][TAR2409-]Parler à *Felicia Maline* \\ Prendre le vol vers [F Hurlevent]
 [A Mage][OC][G 53.01,86.64 Stormwind City]Se téléporter à Hurlevent
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe[TAR5498-][TAR5497-]
 [A Mage][O][L 31.24,62.82 Stormwind City]Parler à *Shylamiir* \\ Rendre [QT92456 Un échantillon vert]
@@ -127,6 +127,6 @@ Guidelime.registerGuide([==[
 [A IT213127][G 28.27,76.36 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Notes mystiques partielles* pour lancer la quête \\ Accepter [QA95384 Notes mystiques partielles] \\ Rendre [QT95384 Notes mystiques partielles][UI213127-]
 [G 28.29,77.59 Stranglethorn Vale]Parler à *Drizzlik* \\ Rendre [QT575 L'offre et la demande] \\ Accepter [QA577 Un peu d'assemblage est nécessaire]
 [G 28.14,78.11 Stranglethorn Vale]Parler à *Glyx Bonbouilleur* \\ [V]Acheter *Potions de soins supérieures* chez lui s'il en a[TAR2848-]
-[L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Westfall]
+[L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Colline des sentinelles]
 [OC]Abandonner les quêtes de Dalaran suivantes que vous n'avez pas terminées \\ Abandonner Arcanes affamées \\ Abandonner Un échantillon vert \\ Abandonner Cœur de la perturbation \\ Abandonner Puissance accablante
 ]==], "RestedXP Forever Donjons (A) FR")

@@ -39,7 +39,7 @@ Guidelime.registerGuide([==[
 [A Mage][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Ignorer cette étape si vous êtes sous le niveau 52. Vous le ferez plus tard \\ Accepter [QA978 Les Indomptables lunaires] \\ (à partir du niveau 52) \\ (uniquement si vous avez rendu Favored of Elune ?)
 [A Mage][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Calmevent* à l'étage \\ Rendre [QT2944 Le Preneur d'images FX] \\ Accepter [QA2943 Troyas]
 [A Mage][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Calmevent* à l'étage \\ Accepter [QA2943 Troyas]
-[A Mage,Druid][L 58.39,94.01 Teldrassil][TAR3838-]Parler à *Vesprystus* \\ Prendre le vol vers [F Darkshore]
+[A Mage,Druid][L 58.39,94.01 Teldrassil][TAR3838-]Parler à *Vesprystus* \\ Prendre le vol vers [F Auberdine]
 [A Mage,Druid][G 37.04,44.13 Darkshore]Parler à *Shaussiy l'aubergiste* \\ Lier votre pierre de foyer à [S Auberdine] \\ (ignorer si votre pierre de foyer est déjà liée à Auberdine : cocher l'étape)[TAR6737-]
 [OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ (uniquement si vous êtes à Teldrassil)[TAR3838-]
 [G 11.37,78.17 Azshara]Parler à *Loh'atu* \\ Accepter [QA5535 Agitation spirituelle] \\ Accepter [QA5536 Un pays plein de haine] \\ Depuis Auberdine, prendre *Caylais Plumelune* pour *Halte de Talrendis* si vous connaissez son point de vol. Sinon suivre la route au sud par Sombrivage, puis à l'est par Orneval jusqu'à Azshara
@@ -91,7 +91,7 @@ Guidelime.registerGuide([==[
 [A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits à Everlook[TAR6491-]
 [A Hunter][OC][G 60.39,37.92 Winterspring]Aller à l'endroit indiqué
 [A Hunter][OC][L 60.39,37.92 Winterspring]Parler à *Azzleby* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Ravageur Gangrepatte* bientôt[TAR11119-]
-[L 62.33,36.61 Winterspring][TAR11138-]Parler à *Maethrya* \\ Prendre le point de vol de Berceau-de-l'Hiver \\ Prendre le vol vers [F Felwood]
+[L 62.33,36.61 Winterspring][TAR11138-]Parler à *Maethrya* \\ Prendre le point de vol de Berceau-de-l'Hiver \\ Prendre le vol vers [F Clairière de Griffebranche]
 [A Hunter][OC][G 62.19,17.11 Felwood]Aller dans la zone de *Ravageur Gangrepatte*
 [A Hunter][O][L 62.19,17.11 Felwood]Lancer *Apprivoiser une bête* sur un *Ravageur Gangrepatte* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 7)* \\ Cocher cette étape une fois appris, ou si vous passez le détour \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [A Hunter][OC][G 51.22,29.61,70 Felwood][G 49.66,34.65,70 Felwood][G 39.23,36.84,70 Felwood][G 38.38,41.71,70 Felwood]Suivre les points de passage lime dans l'ordre
@@ -110,7 +110,7 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][L 54.14,86.83 Felwood]Parler à *Arathandris Argeciel* \\ Sélectionner l'option : « J'ai besoin d'une balise du Cercle cenarien. » \\ Récupérer [CI11511,1][TAR9528-]
 [A Warrior,Rogue]Retourner à l'auberge [H Darkshore] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Darkshore] \\ Acheter nourriture/eau si nécessaire
-[L 36.34,45.57 Darkshore][TAR3841-]Parler à *Caylais Plumelune* \\ Prendre le vol vers [F Desolace]
+[L 36.34,45.57 Darkshore][TAR3841-]Parler à *Caylais Plumelune* \\ Prendre le vol vers [F Combe de Nijel]
 [G 64.64,9.25,15 Desolace][G 63.83,10.67 Desolace]Parler à *Gardien Marandis* \\ Accepter [QA7065 Corruption de la terre et de la Graine]
 [G 66.27,6.55 Desolace]Parler à *Aubergiste Lyshaerya* \\ Lier votre pierre de foyer à [S Desolace][TAR11103-]
 [G 68.5,8.88 Desolace]Parler à *Talendria* \\ Accepter [QA7041 La corruption de Vylelangue]

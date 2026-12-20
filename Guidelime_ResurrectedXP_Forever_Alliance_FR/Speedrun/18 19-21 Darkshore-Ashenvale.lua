@@ -70,12 +70,12 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quêt
 [A NightElf][A Softcore][OC]Mourir à l'est du lac et ressusciter à Astranaar
 [A NightElf][A Hardcore][OC][G 34.4,48,200 Ashenvale]Se rendre à Astranaar
 [A NightElf][G 34.67,48.83 Ashenvale]Parler à *Shindrell Prestefeu* \\ Rendre [QT1008 La grève de Zoram] \\ Accepter [QA1134 Les Ailes-fières des Serres-Rocheuses]
-[A NightElf][L 34.41,47.98 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Darkshore]
+[A NightElf][L 34.41,47.98 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Auberdine]
 [G 37.44,41.83 Darkshore]Parler à *Archéologue Hollee* \\ Rendre [QT731 Les absences du Prospecteur] \\ Accepter [QA741 Les absences du Prospecteur]
 [OC][V]Racheter/Ravitailler
 [G 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT994 Évasion par la force]
 [G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4730 La créature marine échouée] \\ Rendre [QT4731 La tortue de mer échouée] \\ Rendre [QT4732 La tortue de mer échouée] \\ Rendre [QT4733 La créature marine échouée]
-[L 36.34,45.57 Darkshore][TAR3841-]Parler à *Caylais Plumelune* \\ Prendre le vol vers [F Teldrassil]
+[L 36.34,45.57 Darkshore][TAR3841-]Parler à *Caylais Plumelune* \\ Prendre le vol vers [F Rut'theran]
 [OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus
 [OC][L 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 22)[TAR4146-]
 [OC][G 40,42.2 Darnassus]Aller à l'endroit indiqué
