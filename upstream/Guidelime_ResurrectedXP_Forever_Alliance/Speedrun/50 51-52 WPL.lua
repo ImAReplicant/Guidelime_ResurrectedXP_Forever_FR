@@ -2,7 +2,7 @@ Guidelime.registerGuide([==[
 [N 51-52 WPL][GL OFF]
 [D RestedXP Forever speedrun route (no dungeons), 1-60. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
-[NX 52-52 Felwood]
+[NX 52-52 Azshara]
 [O]Talk to *Courier Hammerfall* \\ *Courier Hammerfall* patrols through all of Ironforge \\ Accept [QA5090 A Call to Arms: The Plaguelands!] \\ (Skip if you already accepted or turned in the exclusive Stormwind or Darnassus *A Call to Arms: The Plaguelands!* breadcrumb)
 [OC]Head to Ironforge
 [G 75.77,23.39 Ironforge]Talk to *Laris Geardawdle* \\ Accept [QA4512 A Little Slime Goes a Long Way]
@@ -18,9 +18,9 @@ Guidelime.registerGuide([==[
 [A Priest][G 24.73,8.14 Ironforge]Talk to *High Priest Rohan* \\ Train your class spells \\ Accept [QA8254 Cenarion Aid]
 [G 18.1,51.6 Ironforge]Talk to *Innkeeper Firebrew* \\ Set your Hearthstone to [S Ironforge][TAR5111-]
 [OC][G 35.9,60.17 Ironforge]Go to the marked location
-[OC][L 35.9,60.17 Ironforge]Talk to *Bailey Stonemantle* \\ Withdraw the following items from your bank: \\ *Wildkin Feather* \\ *Super Snapper FX* \\ *Snapshot of Gammerita*[TAR2461-]
-[OC][L 74.08,48.21 Ironforge]Talk to *Bubulo Acerbus* \\ Do the Gnomeregan cloth turn ins. You'll need 3 stacks of each cloth. Skip this step if you're unable to complete all of them \\ Turn in [QA7807-][QT7807 A Donation of Wool] \\ Turn in [QA7808-][QT7808 A Donation of Silk] \\ Turn in [QA7809-][QT7809 A Donation of Mageweave] \\ Turn in [QA7811-][QT7811 A Donation of Runecloth]
-[OC][L 43.22,31.57 Ironforge]Talk to *Mistina Steelshield* \\ Do the Ironforge cloth turn ins. You'll need 3 stacks of each cloth. Skip this step if you're unable to complete all of them \\ Turn in [QA7802-][QT7802 A Donation of Wool] \\ Turn in [QA7803-][QT7803 A Donation of Silk] \\ Turn in [QA7804-][QT7804 A Donation of Mageweave] \\ Turn in [QA7805-][QT7805 A Donation of Runecloth]
+[O][L 35.9,60.17 Ironforge]Talk to *Bailey Stonemantle* \\ Withdraw the following items from your bank: \\ *Wildkin Feather* \\ *Super Snapper FX* \\ *Snapshot of Gammerita*[TAR2461-]
+[O][L 74.08,48.21 Ironforge]Talk to *Bubulo Acerbus* \\ Do the Gnomeregan cloth turn ins. You'll need 3 stacks of each cloth. Skip this step if you're unable to complete all of them \\ Turn in [QA7807-][QT7807 A Donation of Wool] \\ Turn in [QA7808-][QT7808 A Donation of Silk] \\ Turn in [QA7809-][QT7809 A Donation of Mageweave] \\ Turn in [QA7811-][QT7811 A Donation of Runecloth]
+[O][L 43.22,31.57 Ironforge]Talk to *Mistina Steelshield* \\ Do the Ironforge cloth turn ins. You'll need 3 stacks of each cloth. Skip this step if you're unable to complete all of them \\ Turn in [QA7802-][QT7802 A Donation of Wool] \\ Turn in [QA7803-][QT7803 A Donation of Silk] \\ Turn in [QA7804-][QT7804 A Donation of Mageweave] \\ Turn in [QA7805-][QT7805 A Donation of Runecloth]
 [O][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy a *Mithril Casing* from the Auction House. You will need this later for a quest in Un'Goro Crater \\ Skip this step if you can't acquire one \\ Collect [CI10561,1][TAR9859-][TAR8720-][TAR8671-]
 [A Warrior][G 65.9,88.41 Ironforge]Talk to *Bilban Tosslespanner* \\ [T]Train your class spells[TAR5114-]
 [A Hunter][G 70.89,83.62 Ironforge]Talk to *Olmin Burningbeard* \\ [T]Train your class spells[TAR5116-]
@@ -34,12 +34,11 @@ Guidelime.registerGuide([==[
 [OC][L 55.49,47.75 Ironforge]Talk to *Gryth Thurden* \\ Fly to The Hinterlands Aerie Peak \\ (Only if you are in Ironforge)[TAR1573-]
 [G 9.75,44.47 The Hinterlands]Talk to *Gryphon Master Talonaxe* \\ Turn in [QT2989 The Altar of Zul]
 [G 14.83,44.57 The Hinterlands]Talk to *Fraggar Thundermantle* \\ Turn in [QT2877 Skulk Rock Clean-up]
+[OC][G 14.32,42.59 The Hinterlands]Talk to *Farseer Maret Firetend* \\ Turn in [QT86616 Repurposed Totems]
 [G 40.63,59.65 The Hinterlands]Loot the *Violet Tragan* underwater \\ [QC2641,1 Sprinkle's Secret Ingredient]
 [OC][G 11.07,46.15 The Hinterlands]Go to the marked location
 [OC][L 11.07,46.15 The Hinterlands]Talk to *Guthrum Thunderfist* \\ Fly to [F]Western Plaguelands[TAR8018-]
-[O][L 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Turn in [QT5066 A Call to Arms: The Plaguelands!]
-[O][L 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Turn in [QT5091 A Call to Arms: The Plaguelands!]
-[O][L 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Turn in [QT5090 A Call to Arms: The Plaguelands!]
+[OR][G 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Turn in [QT5090 A Call to Arms: The Plaguelands!][QT5066-][QT5091-]
 [G 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Accept [QA5092 Clear the Way] \\ (Requires turning in one of the three capital *A Call to Arms: The Plaguelands!* breadcrumbs — Stormwind, Ironforge, or Darnassus — first)
 [A Paladin][G 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Turn in [QT8415 Chillwind Point] \\ Accept [QA8414 Dispelling Evil]
 [G 42.97,83.55 Western Plaguelands]Talk to *Argent Officer Pureheart* \\ Accept [QA5401 Argent Dawn Commission] \\ Turn in [QA5401-][QT5401 Argent Dawn Commission]

@@ -1,9 +1,8 @@
 Guidelime.registerGuide([==[
 [N 28-31 Les Paluns/Site de fouilles][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
-[NX 31-31 Orneval]
-[OC]Abandonner L'œil attentif
+[NX 31-33 Bois de la Pénombre/Gnomeregan]
 [A Mage][OC][L 48.21,87.22 Stormwind City]Parler à *Elsharin* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR5498-]
 [A Mage][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Mage][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
@@ -30,11 +29,11 @@ Guidelime.registerGuide([==[
 [A IT2794][G 77.07,30.21 Stormwind City]Parler à *Milton Sheaf* \\ Si vous avez trouvé *Un vieux livre d'histoire*, vous pouvez le rendre \\ Rendre [QA337-][QT337 Un vieux livre d'histoire] \\ Accepter [QA538 Austrivage][UI2794-]
 [A Hunter][OC][L 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR5515-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer \\ (ignorer si vous êtes déjà aux Paluns)
 [A Mage][A IT17031][OC]Se téléporter à Forgefer
-[G 69.54,50.33 Ironforge]Parler à *Maître-bricoleur Suprétincelle* \\ Rendre [QT2923 Maître-artisan Overspark]
+[OC][L 69.54,50.33 Ironforge]Parler à *Maître-bricoleur Suprétincelle* \\ Rendre [QT2923 Maître-artisan Overspark] \\ (uniquement si vous êtes à Forgefer)
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe. Si vous n'en avez pas les moyens, cocher cette étape et continuer.[TAR258098-]
-[L 55.51,47.75 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Port de Menethil]
+[OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Les Paluns[TAR1573-]
 [G 10.59,60.59 Wetlands]Parler à *Glorin Front-d'acier* \\ Rendre [QT270 La Flotte perdue]
 [G 10.69,60.95 Wetlands]Parler à *Helbrek l'aubergiste* \\ Lier votre pierre de foyer à [S Wetlands][TAR1464-]
 [OC][L 10.37,61.02 Wetlands]Monter vers *Archéologue Outrepanse*
@@ -120,9 +119,9 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 35.05,52.55 Wetlands]Utiliser *Pierre de Goaz* près de *Gardien de Goaz* pour l'activer, puis le tuer et le fouiller pour *Pierre-clé titanesque* \\ Il se trouve sur le rebord inférieur, derrière l'endroit où se tient normalement *Grondecroc* \\ Ignorer cette étape si vous ne trouvez pas de groupe pour le tuer \\ [QC98216,1 Comprendre notre présent] \\ (uniquement si vous êtes au site de fouilles de Whelgar) \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)[UI279996-]
 [A Hunter][OC][L 38.81,52.39 Wetlands]Parler à *Prospecteur Whelgar* \\ Rendre [QT98216 Comprendre notre présent]
 [G 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Accepter [QA98245 Travail d'aiguille tranchegueule] \\ Accepter [QA98246 Période de disette]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Druid][G 47.45,47.01 Wetlands]Cliquer sur *Catapulte des Gueules-de-dragon* \\ Rendre [QT465 La manœuvre de Nek'rosh]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Druid][G 47.45,47.01 Wetlands]Clear nearby mobs first so they don't interrupt the cast. \\ Click on the *Dragonmaw Catapult* and finish the cast to turn in the quest. \\ Rendre [QT465 La manœuvre de Nek'rosh]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Druid][O][L 47.45,47.01 Wetlands]Accepter [QA474 Vaincre Nek'rosh] à la catapulte si vous êtes en groupe.
-[A Hunter,Mage,Warlock][G 47.45,47.01 Wetlands]Cliquer sur *Catapulte des Gueules-de-dragon* \\ Rendre [QT465 La manœuvre de Nek'rosh] \\ Accepter [QA474 Vaincre Nek'rosh]
+[A Hunter,Mage,Warlock][G 47.45,47.01 Wetlands]Clear nearby mobs first so they don't interrupt the cast. \\ Click on the *Dragonmaw Catapult* and finish the cast to turn in the quest. \\ Rendre [QT465 La manœuvre de Nek'rosh] \\ Accepter [QA474 Vaincre Nek'rosh]
 [A Hunter][G 53.2,56,40 Wetlands]Tuer *Chef Nek'rosh*. Le fouiller pour sa *Tête* \\ N'aggro que *Chef Nek'rosh* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ *Chef Nek'rosh* peut être ralenti \\ [QC474,1 Vaincre Nek'rosh] \\ Vidéo explicative : https://youtu.be/8PkbHJr4oH0
 [A Mage][G 53.2,56,40 Wetlands]Tuer *Chef Nek'rosh*. Le fouiller pour sa *Tête* \\ N'aggro que *Chef Nek'rosh* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ Vous pouvez split pull Nek'Rosh en l'isolant des monstres autour de lui avec *Blizzard* \\ *Chef Nek'rosh* peut être ralenti \\ *Chef Nek'rosh* est immunisé aux dégâts de Feu \\ [QC474,1 Vaincre Nek'rosh]
 [A Warlock][G 53.2,56,40 Wetlands]Tuer *Chef Nek'rosh*. Le fouiller pour sa *Tête* \\ N'aggro que *Chef Nek'rosh* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ Vous pouvez split pull Nek'Rosh en l'isolant des monstres autour de lui avec *Pluie de feu* \\ *Chef Nek'rosh* peut être ralenti \\ *Chef Nek'rosh* peut être *Effrayé* \\ *Chef Nek'rosh* est immunisé aux dégâts de Feu \\ [QC474,1 Vaincre Nek'rosh] \\ Vidéo explicative : https://youtu.be/MG-n3xRq-oo
@@ -133,17 +132,18 @@ Guidelime.registerGuide([==[
 [OC][L 54.8,37.8 Wetlands][L 56.08,46.94 Wetlands][L 54.63,44.27 Wetlands][L 52.84,35.64 Wetlands][L 53.44,31.77 Wetlands][L 51.06,32.72 Wetlands]Finir de tuer *Rampants des tourbières*, il devrait y en avoir dans les mares au nord et au sud de *Le Gouverneur vert* (marqué sur votre carte) \\ *Rampants des tourbières* sont à *Camouflage* \\ Ignorer cette quête si vous n'en trouvez pas et êtes loin de la terminer \\ [QC275,1 Fièvre sur le pays]
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT275 Fièvre sur le pays] \\ Accepter [QA95646 Horreurs dans les hautes-terres]
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Accepter [QA98283 Carnage] \\ (quête de groupe : facultative, à ignorer en solo)
-[OC]Tuer *Dragonnets*. Les fouiller pour leurs *Écailles cramoisies immaculées* \\ [QC98072,1 Crocos des cieux]
+[O]Tuer *Dragonnets*. Les fouiller pour leurs *Écailles cramoisies immaculées* \\ [QC98072,1 Crocos des cieux]
 [OC][L 61.93,37.41 Wetlands]Tuer *Griffe pourrie affolée*. Le fouiller pour *Chair de griffe pourrie malveillante* \\ Chercher au moins un membre de groupe de plus pour tuer *Chair de griffe pourrie malveillante* bientôt, pendant que vous trouvez *Chair de griffe pourrie malveillante* \\ [QC98283,1 Carnage] \\ (quête de groupe : facultative, à ignorer en solo)
 [OC][G 69.43,34.67,20 Wetlands]Entrer dans la grotte de la crête des raptors
 [G 69.8,28.92,60 Wetlands]Tuer *Tranchegueules des hautes-terres* et *Anciens tranchegueules*. Les fouiller pour leurs *Incisives de tranchegueule* \\ Fouiller *Œufs de tranchegueule* au sol \\ [QC98245,1 Travail d'aiguille tranchegueule] \\ [QC98246,1 Période de disette]
 [OC][L 69.8,28.92 Wetlands]Utiliser *Chair de griffe pourrie malveillante* sur *Pierre à offrandes* pour invoquer *Chair de griffe pourrie malveillante* dans la grotte de la crête des raptors \\ (si vous avez pris Carnage) \\ (route groupe (2+ joueurs) : uniquement si vous êtes en groupe)[UI280331-]
 [OC][L 69.8,28.92 Wetlands]Tuer *Chair de griffe pourrie malveillante*. Le fouiller pour *Tête de Carnage* \\ *Chair de griffe pourrie malveillante* est un élite niveau 30 avec 4300 pv. Il appelle à l'aide à 50% et dispose d'un étourdissement qui vous met à terre \\ [QC98283,2 Carnage] \\ (quête de groupe (2+ joueurs) : facultative, à ignorer en solo)
-[OC][L 61.93,37.41 Wetlands]Tuer *Dragonnets*. Les fouiller pour leurs *Écailles cramoisies immaculées* \\ [QC98072,1 Crocos des cieux]
+[O][L 61.93,37.41 Wetlands]Tuer *Dragonnets*. Les fouiller pour leurs *Écailles cramoisies immaculées* \\ [QC98072,1 Crocos des cieux]
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT98283 Carnage] \\ (quête de groupe : facultative, à ignorer en solo)
 [G 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Rendre [QT98246 Période de disette]
 [G 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Rendre [QT98245 Travail d'aiguille tranchegueule]
-[OC][L 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Accepter [QA98291 Mort aux Gueules-de-Dragon] \\ (quête de groupe : facultative, à ignorer en solo)
+[OC][L 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* after the roleplay. \\ Accepter [QA98291 Mort aux Gueules-de-Dragon] \\ (quête de groupe : facultative, à ignorer en solo)
+[OC]Tuer *Récupérateurs gueules-de-dragon*, *Lieurs d'âme gueules-de-dragon* et *Infitrateur gueule-de-dragon* \\ Fouiller *Armement gueule-de-dragon* au sol \\ [QC98291,1 Mort aux Gueules-de-Dragon] \\ [QC98291,2 Mort aux Gueules-de-Dragon] \\ [QC98291,3 Mort aux Gueules-de-Dragon] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
 [OC][L 58.91,45.13 Wetlands]Cliquer sur *Armement gueule-de-dragon* au sol \\ Accepter [QA98293 Désarmement forcé] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
 [OC][L 60.62,44.79 Wetlands]Tuer *Récupérateurs gueules-de-dragon*, *Lieurs d'âme gueules-de-dragon* et *Infitrateur gueule-de-dragon* \\ Fouiller *Armement gueule-de-dragon* au sol \\ [QC98291,1 Mort aux Gueules-de-Dragon] \\ [QC98291,2 Mort aux Gueules-de-Dragon] \\ [QC98291,3 Mort aux Gueules-de-Dragon] \\ [QC98293,1 Désarmement forcé] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
 [OC][L 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Passer la suite. C'est difficile et long \\ Rendre [QT98291 Mort aux Gueules-de-Dragon] \\ (quête de groupe : facultative, à ignorer en solo)
@@ -151,10 +151,10 @@ Guidelime.registerGuide([==[
 [G 47.95,56.55,30 Wetlands]Chercher un groupe pour le donjon du site de fouilles des Paluns. Farmer les *Raptors* proches en attendant. Entrer quand vous êtes prêt
 Tuer *Raptors*. Les fouiller pour leurs *Peaux de raptor* \\ S'il en manque encore à votre groupe après le donjon, courir dans les hautes herbes pour faire apparaître plus de *Raptors* \\ [QC98815,1 Cuir des hautes-terres]
 [OC]Tuer *Horreur des hautes-terres*. Le fouiller pour *Cœur-racine horrible* \\ [QC95646,1 Horreurs dans les hautes-terres]
-Parler à *Daewyn Lame-chantante* \\ Rendre [QT95772 À la recherche de Lame-chantante] \\ Accepter [QA95795 Chute dans les marais]
-Parler à *Ardin Grassman* \\ Rendre [QT95647 Perdu dans les fourrés] \\ Accepter [QA95809 Cœur tressé]
-Tuer *Gardien des reliques*. Le fouiller pour *Relique des Titans* \\ Utiliser *Relique des Titans* pour lancer la quête \\ Récupérer [CI270865,1] \\ Accepter [QA95810 La relique égarée][UI270865-]
-[OC]Remercier votre groupe, puis le quitter pour être téléporté au cimetière des Paluns après 1 minute. C'est plus rapide que de ressortir du donjon
+Parler à *Daewyn Songblade* \\ Rendre [QT95772 À la recherche de Lame-chantante] \\ Accepter [QA95795 Chute dans les marais]
+Parler à *Ardin Grassman* \\ [QC95647,1 Perdu dans les fourrés] \\ Rendre [QT95647 Perdu dans les fourrés] \\ Accepter [QA95809 Cœur tressé]
+[O]Tuer *Gardien des reliques*. Le fouiller pour *Relique des Titans* \\ Utiliser *Relique des Titans* pour lancer la quête \\ Récupérer [CI270865,1] \\ Accepter [QA95810 La relique égarée][UI270865-]
+[OC]Thank your party for the run, then leave the group to be teleported to the graveyard in Wetlands after 1 minute. This is faster than running out of the dungeon
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT95646 Horreurs dans les hautes-terres]
 [OC]Se rendre au site de fouilles de Whelgar, dans les Paluns
 [A IT270865][G 38.81,52.39 Wetlands]Parler à *Prospecteur Whelgar* \\ Rendre [QT95810 La relique égarée] \\ Accepter [QA98824 Prisme préhistorique]
@@ -206,7 +206,7 @@ Tuer *Gardien des reliques*. Le fouiller pour *Relique des Titans* \\ Utiliser *
 [G 12.1,64.03 Wetlands]Fouiller *Nord'el* sur l'épave du navire \\ [QC98208,1 Fleur des cieux]
 [G 12.6,65.2 Wetlands]Tuer *Ecumeurs Branchies-bleue*. Les fouiller pour *Lingots* \\ [QC324,1 Les lingots perdus]
 [G 10.58,60.59 Wetlands]Parler à *Glorin Front-d'acier* \\ Rendre [QT324 Les lingots perdus] \\ Accepter [QA322 Béni soit ce bras]
-[G 7.94,55.85 Wetlands]Parler à *Sylessa Murmesoir* \\ Rendre [QT98208 Fleur des cieux] \\ Accepter [QA98209 Fleur des cieux]
+[G 7.94,55.85 Wetlands]Parler à *Sylessa Murmesoir* à l'étage \\ Rendre [QT98208 Fleur des cieux] \\ Accepter [QA98209 Fleur des cieux]
 [G 8.54,55.73 Wetlands]Parler à *James Halloran* \\ Rendre [QT98815 Cuir des hautes-terres]
 [OC][L 8.54,55.73 Wetlands]Parler à *James Halloran* \\ Rendre [QT98072 Crocos des cieux]
 [OC][L 8.54,55.73 Wetlands]Parler à *James Halloran* \\ Rendre [QT471 Les devoirs de l'apprenti]
@@ -214,4 +214,9 @@ Tuer *Gardien des reliques*. Le fouiller pour *Relique des Titans* \\ Utiliser *
 [G 9.86,57.48 Wetlands]Parler à *Capitaine Rudepoing* au dernier niveau du donjon \\ Rendre [QT98223 Vieilles habitudes]
 [OC][L 9.86,57.48 Wetlands]Parler à *Capitaine Rudepoing* au dernier niveau du donjon \\ Rendre [QT98293 Désarmement forcé]
 [A Shaman][OC][L 9.54,69.7 Wetlands][XP30 Farmer les murlocs jusqu'au niveau 30] \\ (uniquement si L'appel de l'eau est terminée)
+[A Shaman][OC][L 65.5,76 Wetlands]Monter la rampe vers *Hervdana Saegrund* dans la grotte \\ (Only if you turned in Call of Water)
+[A Shaman,Dwarf,Gnome,Skyborne][OC][L 65.77,76.54 Wetlands]Parler à *Hervdana Saegrund* \\ Rendre [QT94500 L'appel de l'eau] \\ Accepter [QA94501 L'appel de l'eau] \\ (uniquement si vous avez rendu la partie précédente)
+[A Shaman][OC][L 41.77,19.03 Loch Modan]Retourner à *Norric Lochthane*, à Loch Modan, par le sentier de Dun Algaz \\ (Only if you turned in Call of Water)
+[A Shaman,Dwarf,Skyborne][OC][L 41.77,19.03 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT94501 L'appel de l'eau] \\ Accepter [QA94502 L'appel de l'eau] \\ (uniquement si vous avez rendu la partie précédente)
+[A Shaman][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers Forgefer \\ (uniquement si vous êtes à Loch Modan)[TAR1572-]
 ]==], "RestedXP Forever Donjons (A) FR")

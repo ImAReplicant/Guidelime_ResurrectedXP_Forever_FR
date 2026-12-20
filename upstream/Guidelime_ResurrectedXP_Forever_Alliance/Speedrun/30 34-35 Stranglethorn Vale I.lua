@@ -114,10 +114,10 @@ Guidelime.registerGuide([==[
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Talk to *Jubahl Corpseseeker* \\ [V]Buy *Grimoires* for your *Succubus* or *Voidwalker*[TAR6382-]
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Talk to *Briarthorn* \\ [T]Train your class spells[TAR5172-]
 [A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells[TAR258098-]
-[OC][L 39.03,88.05 Ironforge]Talk to *Grand Mason Marblesten* \\ Turn in [QT689 A King's Tribute]
+[OC][G 39.03,88.05 Ironforge]Talk to *Grand Mason Marblesten* \\ Turn in [QT689 A King's Tribute]
 [OC]Abandon the quest "A King's Tribute" if you haven't collected the granite chunks in Alterac previously
-[OC][L 39.03,88.05 Ironforge]If you just turned in the granite chunks, wait for the roleplay to finish \\ Talk to *Grand Mason Marblesten* \\ Accept [QA700 A King's Tribute]
-[OC][L 39.09,56.19 Ironforge]Talk to *King Magni Bronzebeard* \\ Turn in [QT700 A King's Tribute]
+[OC][L 39.03,88.05 Ironforge]Wait for the roleplay to finish before accepting the quest. \\ Talk to *Grand Mason Marblesten* \\ Accept [QA700 A King's Tribute]
+[OC][L 39.09,56.19 Ironforge]Talk to *King Magni Bronzebeard* in the throne room. \\ Turn in [QT700 A King's Tribute]
 [A Hunter]Continue with [LI 35-36 Desolace]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Continue with [LI 35-37 Desolace]
 ]==], "RestedXP Forever Speedrun (A)")

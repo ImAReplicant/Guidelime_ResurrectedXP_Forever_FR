@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 11-12 Elwynn (Nain/Gnome)][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance,Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]
 [NX 12-14 Loch Modan (Nain/Gnome)]
 [A Warlock][A Softcore][OC]Lancer *Connexion vitale* plusieurs fois jusqu'à être sous 10% de vie en allant vers *Dungar Grangodet*
@@ -47,13 +47,12 @@ Guidelime.registerGuide([==[
 [G 77.5,74.52,55 Elwynn Forest]Tuer *Rôdeurs* et *Jeunes ours des forêts* \\ [QC52,1 Protéger la frontière] \\ [QC52,2 Protéger la frontière]
 [G 73.97,72.18 Elwynn Forest]Parler à *Garde Thomas* \\ Rendre [QT52 Protéger la frontière] \\ Rendre [QT71 Faire son rapport au garde Thomas] \\ Accepter [QA39 Remettre le rapport de Thomas] \\ Accepter [QA109 Aller voir Gryan Stoutmantle]
 [G 76.5,71.9 Elwynn Forest]Parler à *Ormin Pelford* \\ Rendre [QT91733 En aval]
-[O]Si vous avez fouillé *Tête de Croaky*, se rendre à la tour de Ridgepoint
-[O][L 84.75,79.32 Elwynn Forest]Parler à *Merell Ross* \\ Rendre [QT91740 La tête de Coassie]
+[OC]Si vous avez fouillé *Tête de Croaky*, se rendre à la tour de Ridgepoint
+[OC][L 84.75,79.32 Elwynn Forest]Parler à *Merell Ross* \\ Rendre [QT91740 La tête de Coassie]
 [OC][G 12.31,69.6 Redridge Mountains]Se rendre aux Carmines
 [G 10.37,71.26 Redridge Mountains]Parler à *Garde Parker* \\ Accepter [QA244 Des gnolls encombrants]
 [G 25.65,60 Redridge Mountains]Parler à *Adjoint Feldon* \\ Attention aux monstres de haut niveau en chemin \\ Rendre [QT244 Des gnolls encombrants]
 [L 25.5,59.42 Redridge Mountains][TAR931-]Parler à *Ariena Plumorage* \\ Prendre le point de vol des Carmines \\ Prendre le vol vers [F Hurlevent]
-[G 63.16,74.41 Stormwind City]Parler à *Morgan Pilon* \\ Rendre [QT61 Une cargaison pour Hurlevent] (choisir la récompense 1) \\ On choisit *Roquettes explosives* en récompense. Il fait de bons dégâts et permet le « split pulling », très utile \\ Vidéo de référence sur le « split pulling ». Courte et indispensable : https://www.youtube.com/watch?v=H-IwZ6P-ldY
 [G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre plus vite vos quêtes à la marche de l'Ouest : \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ *Viande filandreuse de vautour* \\ *Oeil de murloc* \\ *Groin de broche-tripes* \\ *Okra* \\ *Foie de broche-tripes* \\ Récupérer [CI729,3] \\ Récupérer [CI730,3] \\ Récupérer [CI731,3] \\ Récupérer [CI732,3] \\ Récupérer [CI723,8][TAR15659-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
@@ -78,8 +77,8 @@ Guidelime.registerGuide([==[
 [G 34.66,84.48 Elwynn Forest]Parler à *Maman Champierreux* \\ Rendre [QT88 Princesse doit mourir !]
 [A Dwarf,Paladin][G 27,86.7,70 Elwynn Forest]Tuer *Rivepattes chétifs* et *Estafettes Rivepattes*. Les fouiller pour *Etoffe de lin* \\ S'assurer d'avoir 10 *Etoffe de lin* pour votre prochaine quête de classe Paladin \\ Récupérer [CI2589,10]
 [OC][G 59.95,19.35 Westfall]Se rendre à la marche de l'Ouest
-[G 59.95,19.35 Westfall]Parler à *Froncebouille le fermier* \\ Rendre [QT184 Titre de propriété de Froncebouille]
 [G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Parler à *Froncebouille le fermier* et *Verna Froncebouille* \\ Accepter [QA64 Le cadeau oublié] \\ Accepter [QA151 Pauvre Vieille Blanchy !] \\ Accepter [QA36 Le ragoût de la marche de l'Ouest]
+[O][L 59.95,19.35 Westfall]Parler à *Froncebouille le fermier* \\ Rendre [QT184 Titre de propriété de Froncebouille]
 [G 56.04,31.23 Westfall]Parler à *Saldean le fermier* \\ Accepter [QA9 Les champs de mort]
 [G 56.4,30.5 Westfall]Parler à *Salma Saldean* \\ Rendre [QT36 Le ragoût de la marche de l'Ouest] \\ Accepter [QA38 Le ragoût de la marche de l'Ouest] \\ Accepter [QA22 La tourte au foie de Broche-tripes]
 [OC][L 56.4,30.5 Westfall]Parler à *Salma Saldean* \\ Rendre [QT38 Le ragoût de la marche de l'Ouest]

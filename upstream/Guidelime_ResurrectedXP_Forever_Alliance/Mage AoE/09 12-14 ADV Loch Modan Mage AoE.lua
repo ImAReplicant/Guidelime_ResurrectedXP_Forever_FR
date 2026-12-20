@@ -3,17 +3,14 @@ Guidelime.registerGuide([==[
 [D RestedXP Forever advanced AoE-farming route for Human and Gnome Mages, 1-22; continue with RestedXP Forever Mage AoE (A). Converted from the RestedXP guide for Guidelime.]
 [GA Alliance,Mage]
 [NX 14-16 ADV Darkshore 2 Mage AoE]
-[A Human,NightElf,Dwarf,Skyborne][OC]As you quest through Loch Modan, save ALL of the Chunks of Boar Meat you loot for later
-[A Gnome][OC]As you quest through Loch Modan, save ALL of the Chunks of Boar Meat you loot for later
-[A Human,NightElf,Dwarf,Skyborne][OC]Travel to Loch Modan
-[A Gnome][OC]Travel to Loch Modan
+[OC]As you quest through Loch Modan, save ALL of the Chunks of Boar Meat you loot for later
+[OC]Travel to Loch Modan
 [G 22.07,73.13 Loch Modan]Talk to *Cobbleflint* \\ Accept [QA224 In Defense of the King's Lands]
 [OC][G 23.27,75.65,12 Loch Modan]Go via this waypoint
 [OC][G 23.12,73.93,12 Loch Modan]Enter the Bunker. Go to the top floor
 [G 23.23,73.67 Loch Modan]Talk to *Rugelfuss* \\ Accept [QA267 The Trogg Threat]
 [OC]Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Remember to kite them to *Mountaineers* if needed \\ Be careful as *Mountain Boars* cast *Charge* (Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range) \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3]
 [G 26.67,56.94 Loch Modan]Kill *Stonesplinter Troggs* and *Stonesplinter Scouts*. Loot them for their *Trogg Stone Teeth* \\ Be careful as *Stonesplinter Scouts* cast *Shoot* (Ranged Cast: Deals 14-20 damage) \\ This is a hyperspawn area. You should not need to move from here \\ [QC224,1 In Defense of the King's Lands] \\ [QC224,2 In Defense of the King's Lands] \\ [QC267,1 The Trogg Threat]
-[G 26.67,56.94 Loch Modan]Kill *Stonesplinter Troggs* and *Stonesplinter Scouts* here. \\ [QC224,1 In Defense of the King's Lands] \\ [QC224,2 In Defense of the King's Lands]
 [G 22.07,73.13 Loch Modan]Talk to *Cobbleflint* \\ Turn in [QT224 In Defense of the King's Lands]
 [OC][G 23.27,75.65,12 Loch Modan]Go via this waypoint
 [OC][G 23.12,73.93,12 Loch Modan]Enter the Bunker. Go to the top floor
@@ -33,21 +30,19 @@ Guidelime.registerGuide([==[
 [OC][L 24.13,18.2 Loch Modan]Talk to *Gothor* \\ [V]Vendor Trash[TAR1362-]
 [G 24.76,18.4 Loch Modan]Go Upstairs \\ Talk to *Stormpike* \\ Turn in [QT307 Filthy Paws] (choose reward 2)
 [A Human,NightElf,Dwarf,Skyborne][G 31.01,24.84,35 Loch Modan]Kill *Mangy Mountain Boars* and *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Grizzled Black Bears* and *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Cliff Lurkers* and *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Remember to kite them to *Mountaineers* if needed \\ Be careful as *Mountain Boars* cast *Charge* (Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range) \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3]
-[A Human,NightElf,Dwarf,Skyborne][O][L 37.23,47.37 Loch Modan]Talk to *Jern* \\ He can be inside or outside the building \\ Accept [QA436 Ironband's Excavation] \\ (Requires level 13 — skip/tick this step if you are level 12 or skipping the excavation detour)
-[A Gnome][O][L 37.02,47.8 Loch Modan][L 37.23,47.37 Loch Modan]Talk to *Brock* and *Jern* \\ They can be inside or outside the building \\ Turn in [QT6392 Return to Brock] \\ Accept [QA436 Ironband's Excavation] \\ If you still have *Return to Brock*, skip this visit at level 14 or higher, or at level 13 with at least 5,500 XP. If you already handed it in, you can take the excavation while below level 13, or at level 13 with less than 6,550 XP. If you skipped *Return to Brock*, skip this excavation trip. \\ If you skip this excavation trip, tick off its remaining optional steps.
+[A Gnome][O][L 37.02,47.8 Loch Modan][L 37.23,47.37 Loch Modan]Talk to *Brock* and *Jern* \\ They can be inside or outside the building \\ Turn in [QT6392 Return to Brock] \\ Accept [QA436 Ironband's Excavation] \\ If you still have *Return to Brock*, skip this visit at level 14 or higher, or at level 13 with at least 5,500 XP. If you already handed it in, you can take the excavation at level 13 if you have less than 6,550 XP (requires level 13). If you skipped *Return to Brock*, skip this excavation trip. \\ If you skip this excavation trip, tick off its remaining optional steps.
 [A Human][G 31.01,24.84,50 Loch Modan][XP13+8675 Grind to 8675+/11400xp]
 [A Gnome][OC][L 31.01,24.84 Loch Modan][XP13+6545 Grind to 6545+/11400xp] \\ Do this grind only while *Return to Brock* is in your log. You must be level 14 or higher, or level 13 with at least 5,500 XP.
 [A Gnome][OC][L 64.83,66.05 Loch Modan]Travel toward *Aldren*
 [A Gnome][OC][L 64.83,66.05 Loch Modan]Talk to *Aldren* \\ Buy the *Wise Man's Belt* from him (if it's up)
 [A Gnome][O][L 65.94,65.62 Loch Modan][L 64.89,66.66 Loch Modan]Talk to *Ironband* and *Magmar* \\ If you're following the excavation trip, turn in [QT436 Ironband's Excavation] when carried, then accept [QA298 Excavation Progress Report]. Tick this if you are skipping the trip.
-[A Human,NightElf,Dwarf,Skyborne][O][L 64.89,66.66 Loch Modan]If you accepted *Ironband's Excavation* at level 13+, talk to *Magmar* \\ Turn in [QT436 Ironband's Excavation] \\ (Skip/tick this step if you did not take the excavation detour)
 [A Gnome][OC][L 83.48,65.62 Loch Modan]Travel to *Daryl* \\ (If you took Excavation Progress Report)
 [A Gnome][O][L 83.48,65.62 Loch Modan]Talk to *Daryl* \\ Accept [QA257 A Hunter's Boast]
 [A Gnome][O][L 79.89,65.91 Loch Modan]Kill *Mountain Buzzards* \\ [QC257,1 A Hunter's Boast]
 [A Gnome][OC][L 83.48,65.62 Loch Modan]Travel to *Daryl* \\ (Only if A Hunter's Boast is complete)
 [A Gnome][O][L 83.48,65.62 Loch Modan]Talk to *Daryl* \\ Turn in [QT257 A Hunter's Boast] (choose reward 2)
 [A Gnome][G 31.01,24.84,50 Loch Modan]Kill *Mangy Mountain Boars* and *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Grizzled Black Bears* and *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Cliff Lurkers* and *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Remember to kite them to *Mountaineers* if needed \\ Be careful as *Mountain Boars* cast *Charge* (Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range) \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3]
-[A Gnome][OC][L 31.01,24.84 Loch Modan][XP13+6780 Grind to 6780+/11400xp] \\ (If you took Excavation Progress Report)
+[A Gnome][O][L 31.01,24.84 Loch Modan][XP13+6780 Grind to 6780+/11400xp] \\ (If you took Excavation Progress Report)
 [OC][L 37.12,42.79 Loch Modan]Talk to *Kadrell* \\ *Kadrell* patrols along the main Thelsamar road \\ Turn in [QT416 Rat Catching] (choose reward 2)
 [A Gnome][O][L 37.23,47.37 Loch Modan]If you took the excavation trip, talk to *Jern* to turn in [QT298 Excavation Progress Report] and accept [QA301 Report to Ironforge] when offered. He may be inside or outside.
 [A Gnome][G 37.18,47.13,10 Loch Modan][G 37.02,47.8 Loch Modan]Talk to *Brock* \\ He can be inside or outside the building \\ Turn in [QT6392 Return to Brock]
@@ -59,13 +54,13 @@ Guidelime.registerGuide([==[
 [G 37.12,42.79 Loch Modan]Talk to *Kadrell* \\ *Kadrell* patrols along the main Thelsamar road \\ Turn in [QT416 Rat Catching] (choose reward 2)
 [OC]Start spam casting *Conjure Water r2* to conjure as much water as possible before taking the flight
 [A Gnome][L 33.94,50.96 Loch Modan]Talk to *Thorgrum* \\ Fly to [F Ironforge] \\ (If you are already in Ironforge, tick off this step)[TAR1572-]
-[A Human,NightElf,Dwarf,Skyborne][OC][L 33.94,50.96 Loch Modan]Talk to *Thorgrum* \\ Fly to [F]Ironforge[TAR1572-]
+[A Human,NightElf,Dwarf,Skyborne][L 33.94,50.96 Loch Modan]Talk to *Thorgrum* \\ Fly to [F Ironforge] \\ (If you are already in Ironforge, tick off this step)[TAR1572-]
 [A Gnome][O][L 74.64,11.72 Ironforge]Talk to *Stormpike* \\ Turn in [QT301 Report to Ironforge]
 [A IT4371<1][G 67.83,42.47 Ironforge]Talk to *Cogspinner* \\ [V]Buy a *Bronze Tube* from him if its up[TAR5175-]
-[A Gnome][G 76.41,51.22,30 Ironforge]Go inside the Deeprun Tram \\ Talk to *Monty* \\ Accept [QA6661 Deeprun Rat Roundup]
-[A Gnome]Use the *Rat Catcher's Flute* on the *Deeprun Rats* in the Deeprun Tram \\ [QC6661,1 Deeprun Rat Roundup][UI17117-]
-[A Human,NightElf,Dwarf,Skyborne][G 76.41,51.22,30 Ironforge]Go inside the Deeprun Tram \\ Talk to *Monty* \\ Accept [QA6662 Me Brother, Nipsy]
-[A Gnome]Talk to *Monty* \\ Wait out the RP \\ Turn in [QT6661 Deeprun Rat Roundup] \\ Accept [QA6662 Me Brother, Nipsy]
+[A Gnome,Skyborne][G 76.41,51.22,30 Ironforge]Go inside the Deeprun Tram \\ Talk to *Monty* \\ Accept [QA6661 Deeprun Rat Roundup]
+[A Gnome,Skyborne]Use the *Rat Catcher's Flute* on the *Deeprun Rats* in the Deeprun Tram \\ [QC6661,1 Deeprun Rat Roundup][UI17117-]
+[A Human][G 76.41,51.22,30 Ironforge]Go inside the Deeprun Tram \\ Talk to *Monty* \\ Accept [QA6662 Me Brother, Nipsy]
+[A Gnome,Skyborne]Talk to *Monty* \\ Wait out the RP \\ Turn in [QT6661 Deeprun Rat Roundup] \\ Accept [QA6662 Me Brother, Nipsy]
 Ride the Deeprun Tram whilst spam casting *Conjure Water r2* \\ Talk to *Nipsy* on the other side of the Deeprun Tram \\ Turn in [QT6662 Me Brother, Nipsy]
 [OC]Enter Stormwind City
 [OC][G 66.07,33.88,20 Stormwind City][G 63.8,33.23,20 Stormwind City]Follow the lime waypoints in order

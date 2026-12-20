@@ -62,8 +62,10 @@ Hearth to [H Menethil Harbor]
 [L 9.49,59.69 Wetlands][TAR1571-]Talk to *Shellei Brondir* \\ Fly to [F Ironforge] \\ (If you do not know the Ironforge flight path yet, travel south overland from Wetlands through Loch Modan and Dun Morogh to Ironforge and tick this step off upon arrival)
 [A IT5352][O]Use the *Book: The Powers Below* to start the quest \\ Accept [QA968 The Powers Below][UI5352-]
 [A Human,NightElf,Gnome,Skyborne][A Guns<1][G 61.18,89.51 Ironforge]Talk to *Buliwyf Stonehand* inside \\ Train Guns [SK Guns 1 -][TAR11865-]
-[A Alchemy1][OC][L 24.94,73.66 Ironforge]Gather 4 *Minor Mana Potions* and 2 *Elixir of Minor Fortitudes* \\ You can buy these from the Auction House, trade players for them or use *Alchemy* if you have it to make them \\ If you are unable to acquire them, skip this step \\ Collect [CI2455,4] \\ Collect [CI2458,2] \\ (Only if you are on An Old Colleague)
-[O][L 50.83,5.61 Ironforge]Talk to *Gerrig Bonegrip* \\ Turn in [QT968 The Powers Below] \\ Tick this step if you are leaving without the optional reward.
+[A IT5352<1][OC][L 24.94,73.66 Ironforge]Gather 4 *Minor Mana Potions* and 2 *Elixir of Minor Fortitudes* \\ You can buy these from the Auction House, trade players for them or use *Alchemy* if you have it to make them \\ If you are unable to acquire them, skip this step \\ Collect [CI2455,4] \\ Collect [CI2458,2] \\ (Only if you are on An Old Colleague)
+[A IT5352<1][O][L 50.83,5.61 Ironforge]Talk to *Gerrig Bonegrip* \\ Turn in [QT968 The Powers Below] \\ Tick this step if you are leaving without the optional reward.
+[A IT5352>0][OC][L 24.94,73.66 Ironforge]Gather 4 *Minor Mana Potions* and 2 *Elixir of Minor Fortitudes* \\ You can buy these from the Auction House, trade players for them or use *Alchemy* if you have it to make them \\ If you are unable to acquire them, skip this step \\ Collect [CI2455,4] \\ Collect [CI2458,2] \\ (Only if you are on An Old Colleague)
+[A IT5352>0][O][L 50.83,5.61 Ironforge]Talk to *Gerrig Bonegrip* \\ Turn in [QT968 The Powers Below] \\ Tick this step if you are leaving without the optional reward.
 [A IT4371<1][C][G 67.84,42.5 Ironforge]Buy a *Bronze Tube* from *Gearcutter Cogspinner* for *Look To The Stars*. \\ Tick this step if the vendor is sold out. \\ Collect [CI4371,1][TAR5175-]
 [A IT4371][O][OR][V]Finish trading with *Gearcutter Cogspinner* once you have the tube for *Viktori Prism'Antras*.[QC174-][CI4371,1][TAR5175-]
 [G 72.08,51.87 Ironforge]Talk to *Lomac Gearstrip* \\ Turn in [QT1072 An Old Colleague]

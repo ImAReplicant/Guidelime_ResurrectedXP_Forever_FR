@@ -1,11 +1,11 @@
 Guidelime.registerGuide([==[
 [N 20-21 Sombrivage/Orneval][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 21-23 Orneval/Serres-Rocheuses]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][OC][G 44.15,45.23 Moonglade]Aller à l'endroit indiqué
-[A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus [F]Teldrassil[TAR11800-]
+[A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus[TAR11800-]
 [A Druid][G 35.32,8.29 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Accepter [QA98393 L'esprit du Grand félin]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Human,NightElf,Dwarf,Gnome,Druid][G 56.22,30.64 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT98393 L'esprit du Grand félin] \\ Accepter [QA98394 L'esprit du Grand félin]
@@ -25,17 +25,17 @@ Guidelime.registerGuide([==[
 [A Human,NightElf,Dwarf,Gnome,Druid][G 56.19,30.54 Moonglade]Se téléporter à Reflet-de-Lune et parler à *Dendrite Brasétoile* \\ Rendre [QT98731 Bénédiction de l'esprit du Grand félin] \\ Accepter [QA98397 En route vers Darnassus]
 [A Skyborne,Druid][G 56.19,30.54 Moonglade]Se téléporter à Reflet-de-Lune et parler à *Dendrite Brasétoile* \\ Rendre [QT98738 Bénédiction de l'esprit du Grand félin du vent] \\ Accepter [QA98397 En route vers Darnassus]
 [A Druid][OC][G 44.15,45.23 Moonglade]Aller à l'endroit indiqué
-[A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus [F]Teldrassil[TAR11800-]
+[A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus[TAR11800-]
 [A Druid][G 35.34,8.28 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT98397 En route vers Darnassus]
-[A Druid][OC][G 29.47,41.4 Darnassus]Traverser le portail violet vers le village de Rut'theran
-[A Druid][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué
-[A Druid][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Sombrivage[TAR3838-]
+[A Druid][OC][G 29.47,41.4,20 Darnassus]Traverser le portail violet vers le village de Rut'theran \\ Cocher cette étape si vous êtes déjà au village de Rut'theran ou à Sombrivage.
+[A Druid][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué \\ Tick this step if you are already in Darkshore.
+[A Druid][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Auberdine][TAR3838-]
 [G 37.04,44.13 Darkshore]Parler à *Shaussiy l'aubergiste* en bas \\ Lier votre pierre de foyer à [S Auberdine] \\ (ignorer si votre pierre de foyer est déjà liée à Auberdine : cocher l'étape)[TAR6737-]
 [G 37.32,43.64 Darkshore]Parler à *Barithras Lunombrage* \\ Accepter [QA947 La caverne aux champignons] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [G 37.44,41.84 Darkshore]Parler à *Archéologue Hollee* \\ Accepter [QA729 Les absences du Prospecteur]
 [A IT279048][O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT97926 Faire avec les moyens du bord] \\ Pour reporter cette visite facultative, cocher cette étape.
 [A Human,Dwarf,Gnome,Skyborne][O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Accepter [QA4763 La corruption des Noirbois] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
-[A IT12349][O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4762 La Bondissante] \\ Pour reporter cette visite facultative, cocher cette étape.
+[A IT12349][O][L 37.39,40.13 Darkshore]Talk to *Thundris Windweaver*. At level 21 or below, take his follow-up before leaving, after handing in the river sample. \\ Rendre [QT4762 La Bondissante] \\ Accepter [QA4763 La corruption des Noirbois] \\ (Skip the accept if you are above level 21) \\ Pour reporter cette visite facultative, cocher cette étape.
 [G 38.33,43.04 Darkshore]Parler à *Gershala Murmenuit* \\ Rendre [QT3765 La dépravation au loin]
 [A IT5386>4][O][L 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT986 Un maître perdu] \\ Pour reporter cette visite facultative, cocher cette étape.
 [G 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Accepter [QA2139 Espoir de Tharnariun]
@@ -85,13 +85,13 @@ Guidelime.registerGuide([==[
 [G 37.32,43.64 Darkshore]Parler à *Barithras Lunombrage* \\ Rendre [QT947 La caverne aux champignons] \\ Accepter [QA948 Onu]
 [A IT7442][O]Ne supprimer *La vengeance de Gyromast* de vos sacs qu'après avoir rendu ou définitivement abandonné *Clé de Gyromast*. Le garder et cocher cette étape si *La vengeance de Gyromast* est encore dans votre journal. [CI7442,0-]
 [G 37.21,44.22 Darkshore]Cliquer sur *Avis de recherche* \\ Accepter [QA4740 On recherche : Fondeboue !] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
-[OC][L 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4727 La tortue de mer échouée]
+[G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4727 La tortue de mer échouée]
 [G 35.97,70.81 Darkshore]Cliquer sur *Créature marine échouée* \\ Accepter [QA4728 La créature marine échouée]
 [OC]Si *La corruption des Noirbois* est encore incomplète dans votre journal, l'abandonner \\ (si Guidelime réaffiche la ligne d'acceptation antérieure pour *La corruption des Noirbois*, cocher cette ligne)
 [G 36.64,76.53 Darkshore]Vérifier si *Fondeboue* n'est pas déjà présent dans l'eau (si quelqu'un a raté l'événement ou a laissé *Chasseur Grisebrume* vivant dans sa vague) \\ Tuer *Guerriers Grisebrumes* et *Chasseurs Grisebrumes* dans le camp \\ Aller au feu de camp au centre du campement pour déclencher l'événement *Fondeboue* : \\ 3 vagues apparaîtront depuis l'eau, chacune après avoir tué la précédente : la vague 1 a 3 *Cours-la-côte Grisebrumes* niveau 12-13, la vague 2 a 2 *Guerriers Grisebrumes* niveau 15-16, et la vague 3 a un *Fondeboue* niveau 19 et un *Chasseur Grisebrume* niveau 16-17. Vous pouvez vous éloigner du feu de camp pour éviter d'aggro la vague suivante \\ [QC4740,1 On recherche : Fondeboue !] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT952 Bosquet des Anciens]
 [G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT948 Onu]
-[G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT948 Onu] \\ Accepter [QA944 Le Glaive du Maître] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
+[G 43.56,76.29 Darkshore]Parler à *Onu* \\ Accepter [QA944 Le Glaive du Maître] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [A IT5352][O]Utiliser *Livre : Les puissances d'en-bas* pour lancer la quête \\ Accepter [QA968 Les puissances d'en-bas][UI5352-]
 [OC][OR][QT968 -][A Warrior,Paladin,Rogue,Shaman]Tuer *Disciples du Crépuscule* et *Nervis du crépuscule*. Les fouiller pour *Livre : Les puissances d'en-bas* \\ Attention : *Nervis du crépuscule* peuvent lancer *Désarmement* sur vous pendant 6 secondes \\ Attention : *Disciples du Crépuscule* lancent *Rénovation* et *Soins* de 3 secondes \\ Récupérer [CI5352,1] \\ (ignorer si vous êtes au-dessus du niveau 21)
 [OC][OR][QT968 -][A Hunter,Priest,Mage,Warlock,Druid]Tuer *Disciples du Crépuscule* et *Nervis du crépuscule*. Les fouiller pour *Livre : Les puissances d'en-bas* \\ Attention : *Disciples du Crépuscule* lancent *Rénovation* et *Soins* de 3 secondes \\ Récupérer [CI5352,1] \\ (ignorer si vous êtes au-dessus du niveau 21)
@@ -118,8 +118,7 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ [QC731,1 Le
 [G 31.25,87.42 Darkshore]Cliquer sur *Créature marine échouée* \\ Accepter [QA4733 La créature marine échouée] \\ Attention aux dégâts de *Oracles Grisebrumes* infligés par *Éclair*, ils peuvent aussi se soigner avec *Vague de soins* \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT950 La page qui rend fou]
 [G 44.4,76.42 Darkshore]Parler à *Kerlonian Eternombre* pour lancer l'escorte \\ Ignorer cette étape s'il n'est pas là. Son respawn peut prendre jusqu'à 25 minutes \\ Quête à durée limitée : vous devez l'escorter jusqu'à son sac en 20 minutes \\ Accepter [QA5321 Le dormeur s'est éveillé] \\ (uniquement si vous avez rendu La page qui rend fou : sinon cocher l'étape)
-[G 44.38,76.3 Darkshore]Ouvrir *Coffre de Kerlonian*. Le fouiller pour *Corne de l'éveil* \\ [QC5321,1 Le dormeur s'est éveillé]
-[G 41.76,90.02 Darkshore]Escorter *Kerlonian* jusqu'à son sac à Sombrivage \\ Utiliser *Corne de l'éveil* dès que *Kerlonian* s'endort à côté de lui \\ Éviter de courir sur la route principale autant que possible. Les ennemis n'apparaissent que si vous êtes sur la route \\ [QC5321,2 Le dormeur s'est éveillé][UI13536-]
+[G 41.76,90.02 Darkshore]Escorter *Kerlonian* jusqu'à son sac à Sombrivage \\ Utiliser *Corne de l'éveil* dès que *Kerlonian* s'endort à côté de lui \\ Éviter de courir sur la route principale autant que possible. Les ennemis n'apparaissent que si vous êtes sur la route \\ [QC5321,1 Le dormeur s'est éveillé][UI13536-]
 [OC][G 29.7,13.6 Ashenvale]Partir vers le sud en Orneval
 [OC]Abandonner Nettoyage de l'infection \\ Abandonner Bigobox 323
 [G 27.26,35.58 Ashenvale]Parler à *Liladris Ondelune* \\ Rendre [QT5321 Le dormeur s'est éveillé]
@@ -129,8 +128,8 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ [QC731,1 Le
 [A Herbalism1][G 31.89,22.53 Ashenvale]Ouvrir *Bottes de plantes* au sol. Les fouiller pour *Cheveus de Bathran* \\ Ils ressemblent à de petits sacs bruns, parfois à moitié enterrés. Ils sont difficiles à voir \\ S'assurer d'avoir *Découverte d'herbes* activé pour les voir sur la minicarte \\ [QC1010,1 Les Cheveux de Bathran]
 [A Herbalism<1][G 31.89,22.53 Ashenvale]Ouvrir *Bottes de plantes* au sol. Les fouiller pour *Cheveus de Bathran* \\ Ils ressemblent à de petits sacs bruns, parfois à moitié enterrés. Ils sont difficiles à voir \\ [QC1010,1 Les Cheveux de Bathran]
 [G 26.43,38.59 Ashenvale]Parler à *Orendil Largefeuille* \\ Rendre [QT1010 Les Cheveux de Bathran] \\ Accepter [QA1020 Jouvence d'Orendil]
-[G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT970 La Tour d'Althalaxx] \\ Accepter [QA973 La Tour d'Althalaxx] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
-[OC][QT970 -]Abandonner *La tour d'Althalaxx* (seulement la partie *Gemme d'âme luminescente* — NE PAS abandonner la suite *Tome d'Ilkrud Magthrull*) \\ (si Guidelime réaffiche la ligne précédente qui accepte *La tour d'Althalaxx* après que vous l'ayez abandonnée : cocher cette ligne)
+[G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT970 La Tour d'Althalaxx] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
+[OC][QT970 -]Abandonner *La tour d'Althalaxx* (if you skipped collecting the *Gemme d'âme luminescente* above) \\ (si Guidelime réaffiche la ligne précédente qui accepte *La tour d'Althalaxx* après que vous l'ayez abandonnée : cocher cette ligne)
 [OC]Se rendre à Astranaar
 [G 34.4,48 Ashenvale]Parler à *Daelyshia* \\ Prendre le [P Astranaar] Point de vol[TAR4267-]
 [G 34.67,48.83 Ashenvale]Parler à *Shindrell Prestefeu* \\ Accepter [QA1008 La grève de Zoram]

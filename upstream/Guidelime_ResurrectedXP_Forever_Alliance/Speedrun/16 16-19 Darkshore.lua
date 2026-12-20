@@ -4,18 +4,86 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 19-20 Redridge]
 [NX 19-21 Darkshore/Ashenvale]
+[A NightElf][G 36.1,44.93 Darkshore]Talk to *Gubber Blump* \\ Accept [QA1138 Fruit of the Sea]
+[OC]Press Escape, then go into -> Options -> Controls \\ Check "Enable Interact Key" and bind the "Interact with Target" option to a key
+[G 38.21,28.75 Darkshore]==BE AWARE OF YOUR BREATH METER== \\ Swim underwater to the outside of the back of the boat \\ On the arrow location, press your "Interact with Target" keybind to loot the *Silver Dawning's Lockbox* from outside the boat \\ If you don't want to do this, swim underwater into the bottom floor of the boat then loot the *Silver Dawning's Lockbox* inside \\ [QC982,1 Deep Ocean, Vast Sea]
+[G 39.58,27.49 Darkshore]==BE AWARE OF YOUR BREATH METER== \\ Swim underwater to the outside of the back of the boat \\ On the arrow location, press your "Interact with Target" keybind to loot the *Mist Veil's Lockbox* from outside the boat \\ If you don't want to do this, swim underwater into the bottom floor of the boat then loot the *Mist Veil's Lockbox* inside \\ [QC982,2 Deep Ocean, Vast Sea]
+[OC][L 41.9,31.34 Darkshore]Click the *Beached Sea Creature* \\ Accept [QA4723 Beached Sea Creature] \\ (Only if you are on Deep Ocean, Vast Sea)
+[O][L 44.19,33.7 Darkshore]Kill *Moonstalker Runts* and *Moonstalkers*. Loot them for their *Moonstalker Fangs* \\ [QC1002,1 Buzzbox 323]
+[A Cooking<50][OC][L 43.51,33.21 Darkshore]Kill *Foreststrider Fledglings*. Loot them for their *Strider Meat* \\ Be careful as they *Flee* at <30% health \\ Collect [CI5469,5] \\ (Skip if you already turned in Easy Strider Living)
+[A Cooking<50][O]Kill *Moonkin*. Loot them for their Small Eggs \\ This will be used to level your *Cooking* to 50 later \\ Don't go out of your way to farm this now. Just remember to hold onto the eggs and start thinking how many skillups you still need to reach 50 cooking \\ Collect [CI6889,50] \\ (Skip if you are already in Bashal'Aran) \\ (Skip if you are already in Mist's Edge)
+[A Cooking50][OC][L 43.51,33.21 Darkshore]Kill *Foreststrider Fledglings*. Loot them for their *Strider Meat* \\ Be careful as they *Flee* at <30% health \\ Collect [CI5469,5] \\ (Skip if you already turned in Easy Strider Living)
+[G 47.31,48.68 Darkshore]Click the *Mysterious Red Crystal* \\ Be careful of the 2 groups of 2 *Raging Moonkins* west of the *Mysterious Red Crystal* as the duos closest to each other are leashed together \\ Turn in [QT4812 As Water Cascades] \\ Accept [QA4813 The Fragments Within]
+[G 44.17,36.29 Darkshore]Talk to *Asterion* \\ Turn in [QT957 Bashal'Aran]
+[O]Kill *Rabid Thistle Bears* \\ Be careful as they cast *Rabies* if you dont kill them fast enough (Instant Melee: Reduces ALL health regen by 50% for 10 Minutes) \\ [QC2138,1 Cleansing of the Infected]
+[G 41.9,31.34 Darkshore]Click the *Beached Sea Creature* \\ Accept [QA4723 Beached Sea Creature]
+[OC]Kill *Foreststrider Fledglings* and *Foreststriders*. Loot them for their *Strider Meat* \\ Be careful *Foreststrider Fledglings* *Flee* at <30% health \\ Collect [CI5469,5] \\ (Skip if you already turned in Easy Strider Living)
+[G 44.18,20.6 Darkshore]Click the *Beached Sea Turtle* \\ Accept [QA4725 Beached Sea Turtle]
+[OC][G 45,21.34,70 Darkshore][G 47.36,20.56,70 Darkshore][G 48.61,20.74,70 Darkshore][G 49.68,22.47,70 Darkshore][G 49.31,24.27,70 Darkshore]Kill *Reef Crawlers*. Loot them for their *Fine Crab Chunks* \\ Consider skipping some of the level 17 *Reef Crawlers* if you get decent drops. You don't have to complete this quest now \\ Be careful as they can cast *Muscle Tear* an instant attack dealing 30-55 damage \\ [QC1138,1 Fruit of the Sea]
+[G 50.81,25.5 Darkshore]Use the *Empty Sampling Tube* at the base of the Cliffspring River \\ [QC4762,1 The Cliffspring River][UI12350-]
+[OC][L 51.29,24.55 Darkshore]Travel up the ramp toward the *Buzzbox 323* \\ (Only if Buzzbox 323 is complete)
+[O][L 51.29,24.55 Darkshore]Click the *Buzzbox 323* on the ground \\ Turn in [QT1002 Buzzbox 323] \\ Accept [QA1003 Buzzbox 525]
+[A Hunter,Druid][OC]Kill *Foreststriders*. Loot them for their *Strider Meat* \\ Collect [CI5469,5] \\ (Skip if you already turned in Easy Strider Living)
+[A Hunter][G 53.11,18.1 Darkshore]Click the *Beached Sea Turtle* \\ Accept [QA4727 Beached Sea Turtle]
+[A Human,Dwarf,Gnome,Skyborne,Hunter,Druid][OC][L 54.97,24.88 Darkshore]Travel toward *Balthule Shadowstrike* \\ (Only if you have not done Buzzbox 323)
+[A NightElf,Hunter][OC][L 54.97,24.88 Darkshore]Travel toward *Balthule Shadowstrike* \\ (Only if you have not done Buzzbox 323)
+[A NightElf,Druid][OC][G 51.12,23.67,20 Darkshore][G 51.49,24.37,30 Darkshore]Follow the lime waypoints in order
+[A NightElf,Druid][OC][G 54.97,24.88,15 Darkshore]Travel toward *Balthule Shadowstrike*
+[A Hunter,Druid][G 54.97,24.88 Darkshore]Talk to *Balthule Shadowstrike* \\ Turn in [QT965 The Tower of Althalaxx] \\ Accept [QA966 The Tower of Althalaxx]
+[A Hunter,Druid][G 55.23,26.51,50 Darkshore]Kill *Dark Strand Fanatics*. Loot them for their *Worn Parchments* \\ [QC966,1 The Tower of Althalaxx]
+[A Hunter,Druid][G 54.97,24.88 Darkshore]Talk to *Balthule Shadowstrike* \\ Turn in [QT966 The Tower of Althalaxx] \\ Accept [QA967 The Tower of Althalaxx]
+[A Hunter,Druid][OC][L 53.63,26.05 Darkshore]Kill *Foreststriders*. Loot them for their *Strider Meat* \\ Collect [CI5469,5] \\ (Skip if you already turned in Easy Strider Living)
+[A IT5469>2][OC][L 53.63,26.05 Darkshore]Kill *Foreststriders*. Loot them for their *Strider Meat* \\ Collect [CI5469,5] \\ (Skip if you already turned in Easy Strider Living)
+[OC][L 48.02,27.2 Darkshore]Kill *Foreststriders*. Loot them for their *Strider Meat* \\ Collect [CI5469,5] \\ (Skip if you already turned in Easy Strider Living)
+[OC][L 51.29,24.55 Darkshore]Click the *Buzzbox 323* on the ground \\ Turn in [QT1002 Buzzbox 323] \\ Accept [QA1003 Buzzbox 525] \\ (Only if you are in Cliffspring River)
+[OC][G 54.93,32.72,20 Darkshore]Go via this waypoint
+[OC][G 55.11,33.6,40 Darkshore]Travel to the Cliffspring River Cave
+[G 55.04,33.34,8 Darkshore][G 55.38,36.34 Darkshore]Loot the *Scaber Stalks* and a *Death Cap* on the ground \\ Stay on the upper section. If there is not a *Death Cap* at the end of the top side, drop down and get one from the southern room below \\ Be careful as *Stormscale Wave Riders* cast *Aqua Jet* (Ranged Instant: Deals damage to nearby enemies and knocks them back) - make sure you're not in a position to get knocked off the upper level of the cave \\ [QC947,1 Cave Mushrooms] \\ [QC947,2 Cave Mushrooms]
+[A NightElf,Skyborne][A Druid][O][L 55.11,33.6 Darkshore]If you are on *The Principal Source*, use the *Empty Cliffspring Falls Sampler* at the mouth of the cave \\ [QC6122,1 The Principal Source][UI15844-]
+[OC]Kill *Foreststrider Fledglings*. Loot them for their *Strider Meat* \\ Be careful as they *Flee* at <30% health \\ Collect [CI5469,5] \\ (Skip if you already turned in Easy Strider Living)
+[OC]Travel to Auberdine
+[G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT4762 The Cliffspring River] \\ Accept [QA4763 The Blackwood Corrupted]
+[G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT97926 Making Do]
+[A Cooking10][A IT5469>4][G 37.7,40.7 Darkshore]Talk to *Alanndarian Nightsong* \\ Accept [QA2178 Easy Strider Living] \\ Turn in [QT2178 Easy Strider Living]
+[A NightElf,Skyborne][A Druid][OC][L 37.7,40.7 Darkshore]Talk to *Alanndarian Nightsong* \\ Turn in [QT6122 The Principal Source]
+[A Druid][OC][L 37.7,40.7 Darkshore]Talk to *Alanndarian Nightsong* \\ Accept [QA6123 Gathering the Cure]
+[A Human,Dwarf,Gnome,Skyborne][OC][L 37.44,41.84 Darkshore]Talk to *Archaeologist Hollee* \\ Accept [QA729 The Absent Minded Prospector] \\ (Only if Cleansing of the Infected is complete)
+[G 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Turn in [QT982 Deep Ocean, Vast Sea]
+[A Human,Dwarf,Gnome,Skyborne][G 37.44,41.84 Darkshore]Talk to *Archaeologist Hollee* \\ Accept [QA729 The Absent Minded Prospector]
+[O][L 38.84,43.42 Darkshore]Talk to *Tharnariun Treetender* \\ Turn in [QT2138 Cleansing of the Infected] \\ Accept [QA2139 Tharnariun's Hope]
+[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4813 The Fragments Within]
+[A Rogue][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Choose the *Curvewood Dagger* as you should try to save a *Dagger* for your *Poisons* quest later \\ Turn in [QT4813 The Fragments Within]
+[A IT12355<1][OR][QC4763,1-][G 37.78,44.06 Darkshore]Use the *Empty Cleansing Bowl* at the Auberdine moonwell. Collect [CI12347,1][UI12346-]
+[G 37.32,43.64 Darkshore]Talk to *Barithras Moonshade* \\ Turn in [QT947 Cave Mushrooms] \\ Accept [QA948 Onu]
 [G 37.21,44.22 Darkshore]Click the *Wanted Poster* \\ Accept [QA4740 WANTED: Murkdeep!]
-[A NightElf][G 37.44,41.84 Darkshore]Talk to *Archaeologist Hollee* \\ Turn in [QT730 Trouble In Darkshore?] \\ Accept [QA729 The Absent Minded Prospector]
-[A NightElf][G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT4762 The Cliffspring River] \\ Turn in [QT97926 Making Do] \\ Accept [QA4763 The Blackwood Corrupted]
-[A !NightElf][G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT4762 The Cliffspring River] \\ Accept [QA4763 The Blackwood Corrupted]
-[A !NightElf][O][L 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT97926 Making Do]
-[OC][L 37.78,44.06 Darkshore]Use the *Empty Cleansing Bowl* at the *Auberdine Moonwell* \\ Collect [CI12347,1][UI12346-]
+[O][L 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4723 Beached Sea Creature]
+[OC][L 36.1,44.93 Darkshore]Talk to *Gubber Blump* \\ Turn in [QT1138 Fruit of the Sea]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4725 Beached Sea Turtle]
+[A Hunter][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4725 Beached Sea Turtle] \\ Turn in [QT4727 Beached Sea Turtle]
+[A Druid][G 39.27,53.09,50 Darkshore][G 40.23,54.33,50 Darkshore][G 40.18,56.23,50 Darkshore][G 39.39,56.67,50 Darkshore][G 39.96,55.3,50 Darkshore][G 39.33,54.08,50 Darkshore][XP16 Grind to level 16]
+[A Skyborne,Druid][OC][G 33.21,39.88 Darkshore]Take the boat to Darnassus
+[A Skyborne,Druid][G 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Get the [P Teldrassil] Flight Path[TAR3838-]
+[A NightElf,Druid][OC][G 36.34,45.57 Darkshore]Go to the marked location
+[A NightElf,Druid][L 36.34,45.57 Darkshore][TAR3841-]Talk to *Caylais Moonfeather* \\ Fly to [F Teldrassil]
+[A NightElf,Druid][G 56.25,92.44 Teldrassil]Talk to *Nessa Shadowsong* \\ Turn in [QT6343 Return to Nessa]
+[A Druid][OC][G 55.95,89.88 Teldrassil]Take the purple portal into Darnassus
+[A Druid,Human,NightElf,Dwarf,Gnome,Skyborne][G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ Accept [QA26 A Lesson to Learn] \\ Train your class spells
+[A NightElf,Druid][G 31.24,84.51 Darnassus]Talk to *Chief Archaeologist Greywhisker* \\ Accept [QA730 Trouble In Darkshore?] \\ If you already accepted *The Absent Minded Prospector* on your own, abandon it before taking this quest.
+[A Druid][OC]Cast Teleport: Moonglade
+[A Druid,Human,NightElf,Dwarf,Gnome,Skyborne][G 56.1,30.7 Moonglade]Talk to *Dendrite Starblaze* \\ Turn in [QT26 A Lesson to Learn] \\ Accept [QA29 Trial of the Lake]
+[A Skyborne,Druid][O][L 56.1,30.7 Moonglade]Talk to *Dendrite Starblaze* \\ Turn in [QT94914 Moonglade]
+[A Druid][G 52.6,51.6 Moonglade]Swim into Lake Elune'Ara \\ Open a *Bauble Container*. Loot it for a *Shrine Bauble* \\ It may spawn in different locations underwater \\ Collect [CI15877,1]
+[A Druid][A IT15877][OC]Cast Teleport: Moonglade
+[A Druid,NightElf,Skyborne][G 36.03,41.37 Moonglade]Use the *Shrine Bauble* at the Shrine of Remulos tree \\ [QC29,1 Trial of the Lake][UI15877-]
+[A Druid,NightElf,Skyborne][G 36.52,40.1 Moonglade]Talk to *Tajarri* \\ Turn in [QT29 Trial of the Lake] \\ Accept [QA272 Trial of the Sea Lion]
+[A Druid][OC]Hearth to [H Darkshore]
+[A NightElf,Druid][G 37.44,41.84 Darkshore]Talk to *Archaeologist Hollee* \\ Turn in [QT730 Trouble In Darkshore?] \\ Accept [QA729 The Absent Minded Prospector]
+[A NightElf][G 37.44,41.84 Darkshore]Talk to *Archaeologist Hollee* \\ Accept [QA729 The Absent Minded Prospector]
 [OC][G 42.02,58.87,50 Darkshore][G 43.22,59.69,50 Darkshore][G 43.07,62.45,50 Darkshore][G 42.49,60.68,50 Darkshore]Follow the waypoints to the area where Anaya patrols.
 [L 42.49,60.68 Darkshore]Kill *Anaya Dawnrunner*. Loot her for her *Pendant* \\ [QC963,1 For Love Eternal]
-[O]Kill *Moonstalker Runts* and *Moonstalkers*. Loot them for their *Moonstalker Fangs* \\ [QC1002,1 Buzzbox 323]
 [G 39.03,67.32,70 Darkshore]Kill *Rabid Thistle Bears* in southern Darkshore \\ Be careful as they cast *Rabies* if you dont kill them fast enough (Instant Melee: Reduces all health regeneration by 50% for 10 minutes) \\ [QC2138,1 Cleansing of the Infected]
 [A Druid][O]Collect 5 *Earthroot* as you quest \\ [QC6123,1 Gathering the Cure]
-[A Druid][G 45.3,53.3 Darkshore]Loot *Lunar Fungi* on the ground throughout caves \\ [QC6123,2 Gathering the Cure]
+[A Druid][O][L 45.3,53.3 Darkshore]Loot *Lunar Fungi* on the ground throughout caves \\ [QC6123,2 Gathering the Cure]
 [OC][G 43.56,76.29,80 Darkshore]Travel to the Grove of the Ancients
 [A Human,Dwarf,Gnome,Skyborne][G 43.56,76.29 Darkshore]Talk to *Onu* \\ Turn in [QT948 Onu] \\ Accept [QA944 The Master's Glaive]
 [A NightElf][G 43.56,76.29 Darkshore]Talk to *Onu* \\ Turn in [QT952 Grove of the Ancients] \\ Turn in [QT948 Onu] \\ Accept [QA944 The Master's Glaive]
@@ -51,10 +119,9 @@ Guidelime.registerGuide([==[
 [G 31.69,83.7 Darkshore]Be aware of *Greymist Oracles*' *Lightning Bolt* damage, they can also heal with *Healing Wave* \\ Care as *Greymist Tidehunters* can cast *Poison* while in melee leaving a dot dealing 13 damage per 3 seconds for 30 seconds \\ Click the *Beached Sea Turtle* \\ Accept [QA4731 Beached Sea Turtle]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 32.64,80.71 Darkshore]Click the *Beached Sea Creature* \\ Accept [QA4730 Beached Sea Creature]
 [A Hunter][G 32.64,80.71 Darkshore]Click the *Beached Sea Creature* \\ Accept [QA4730 Beached Sea Creature]
-[A Druid][A Herbalism15]Finish collecting the *Earthroot* via *Herbalism* and rarely *Battered Chests* \\ If you give up and can't find enough, skip this step \\ [QC6123,1 Gathering the Cure]
+[A Druid][A Herbalism15][O]Finish collecting the *Earthroot* via *Herbalism* and rarely *Battered Chests* \\ If you give up and can't find enough, skip this step \\ [QC6123,1 Gathering the Cure]
 [G 36.64,76.53 Darkshore]Make sure you check if *Murkdeep* is already up in the water (if someone has previously failed the encounter or left the *Greymist Hunter* in the wave that he spawns with alive) \\ Kill the *Greymist Warriors* and *Greymist Hunters* in the camp \\ Move to the Bonfire in the center of the camp to start the *Murkdeep* encounter: \\ 3 waves will spawn from the water, each after killing the previous wave: Wave 1 has 3 level 12-13 *Greymist Coastrunners*, Wave 2 has 2 level 15-16 *Greymist Warriors*, and Wave 3 has a level 19 *Murkdeep* and a level 16-17 *Greymist Hunter*. You can move away from the Bonfire to avoid aggroing the next wave \\ [QC4740,1 WANTED: Murkdeep!]
 [G 35.97,70.81 Darkshore]Click the *Beached Sea Creature* \\ Accept [QA4728 Beached Sea Creature]
-[A Druid][A Herbalism15]If you decide to stop gathering, tick this step to continue \\ Collect 5 *Earthroot* as you quest \\ [QC6123,1 Gathering the Cure]
 [A Druid][OC]Cast Teleport: Moonglade
 [A Druid][OC][L 52.53,40.57 Moonglade]Go to Moonglade \\ Talk to *Loganaar* \\ [T]Train your class spells \\ (From level 18)[TAR12042-]
 [A Druid][OC][L 48.11,67.35 Moonglade]Talk to *Sindrayl* \\ Fly to Darkshore [F]Auberdine \\ (Skip if you are already in Darkshore)[TAR10897-]
@@ -65,7 +132,7 @@ Guidelime.registerGuide([==[
 [OC][G 35.74,43.71 Darkshore]Talk to *Cerellean Whiteclaw* \\ Turn in [QT963 For Love Eternal]
 [OC]Abandon For Love Eternal
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4728 Beached Sea Creature] \\ Turn in [QT4730 Beached Sea Creature] \\ Turn in [QT4731 Beached Sea Turtle]
-[A Hunter][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4728 Beached Sea Creature] \\ Turn in [QT4730 Beached Sea Creature] \\ Turn in [QT4731 Beached Sea Turtle] \\ Turn in [QT4732 Beached Sea Turtle] \\ Turn in [QT4733 Beached Sea Creature]
+[A Hunter][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4728 Beached Sea Creature] \\ Turn in [QT4730 Beached Sea Creature] \\ Turn in [QT4731 Beached Sea Turtle] \\ Turn in [QT4732 Beached Sea Turtle] \\ Turn in [QT4733 Beached Sea Creature] \\ Accept [QA87760 Holy Diver]
 [OC][L 36.1,44.93 Darkshore]Talk to *Gubber Blump* \\ Turn in [QT1138 Fruit of the Sea]
 [G 36.8,44.2 Darkshore]Talk to *Laird* and *Allyndia* \\ [V]Vendor and restock on Food and Water[TAR4200-][TAR4191-]
 [G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4740 WANTED: Murkdeep!]
@@ -102,7 +169,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Shaman][OC][L 55.8,18.29 Darkshore]Talk to *The Threshwackonator 4100* to start the escort \\ This quest is VERY difficult[TAR6669-]
 [A Hunter,Priest,Mage,Warlock,Druid][OC][G 55.8,18.29 Darkshore]Go to the marked location
 [A Hunter,Priest,Mage,Warlock,Druid][OC][L 55.8,18.29 Darkshore]Talk to *The Threshwackonator 4100* to start the escort \\ This quest is VERY difficult[TAR6669-]
-[G 53.11,18.1 Darkshore]Click the *Beached Sea Turtle* \\ Accept [QA4727 Beached Sea Turtle]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 53.11,18.1 Darkshore]Click the *Beached Sea Turtle* \\ Accept [QA4727 Beached Sea Turtle]
 [A Warrior,Paladin,Rogue][G 56.65,13.48 Darkshore]Escort *The Threshwackonator 4100* to *Gelkak Gyromast* \\ Kill *The Threshwackonator 4100* once it turns hostile \\ This quest is VERY difficult \\ Try to do this quest if you can as it'll save you time later as it rewards *Draught of Water Breathing* for underwater quests later \\ If you are unable to kill the *The Threshwackonator 4100*, skip this step \\ [QC2078,1 Gyromast's Revenge] \\ Click here for a video guide: https://youtu.be/1WRRmKYBr9s
 [A Hunter,Priest,Mage][G 56.65,13.48 Darkshore]Escort *The Threshwackonator 4100* to *Gelkak Gyromast* \\ Kill *The Threshwackonator 4100* once it turns hostile \\ This quest is VERY difficult \\ Try to do this quest if you can as it'll save you time later as it rewards *Draught of Water Breathing* for underwater quests later \\ If you are unable to kill the *The Threshwackonator 4100*, skip this step \\ [QC2078,1 Gyromast's Revenge] \\ Click here for a video guide: https://youtu.be/1WRRmKYBr9s
 [A Shaman][G 56.65,13.48 Darkshore]Escort *The Threshwackonator 4100* to *Gelkak Gyromast* \\ Kill *The Threshwackonator 4100* once it turns hostile \\ This quest is VERY difficult \\ If you are unable to kill the *The Threshwackonator 4100*, skip this step \\ [QC2078,1 Gyromast's Revenge] \\ Click here for a video guide: https://youtu.be/1WRRmKYBr9s
@@ -112,13 +179,15 @@ Guidelime.registerGuide([==[
 [A Hunter,Priest,Mage,Warlock,Druid][OC][G 56.65,13.48 Darkshore]Talk to *Gelkak Gyromast* \\ Turn in [QT2078 Gyromast's Revenge]
 [OC]Abandon Gyromast's Revenge \\ (If Guidelime brings back the earlier line that accepts *Gyromast's Revenge* once you abandon it: tick that line off)
 [A Druid][O]Kill *Encrusted Tide Crawlers*. Loot them for their *Fine Crab Chunks* \\ [QC1138,1 Fruit of the Sea]
+[A IT7442][O]Only after turning in or permanently abandoning *Gyromast's Revenge*, delete *Gyromast's Key* from your bags. Keep it and tick/skip this step if *Gyromast's Revenge* is still in your quest log. [CI7442,0-]
+[A Hunter][G 48.5,12.3 Darkshore]Swim out into the Sea and look for the *Stormscale Beastmistress*. Kill her and loot for her *Rod of Deep Dominion* \\ [QC87760,1 Holy Diver]
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][OC][L 36.09,44.92 Darkshore]Travel to Auberdine \\ (Only if your Hearthstone is on cooldown)
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][OC]Hearth to [H Auberdine] \\ (Only if your Hearthstone is ready)
 [A Druid][G 53.11,18.1 Darkshore]Click the *Beached Sea Turtle* \\ Accept [QA4727 Beached Sea Turtle]
 [A Druid][G 48.87,11.32 Darkshore]Swim out in the water \\ Open the *Strange Lockbox*. Loot it for the *Half Pendant of Aquatic Agility* \\ Collect [CI15883,1]
 [A Human,Dwarf,Skyborne,Hunter][A Softcore][OC]Grind until your HS cooldown is <6 minutes. Die and respawn at the *Spirit Healer*
 [A Human,Dwarf,Skyborne,Hunter][A Hardcore][OC]Grind until your HS cooldown is <9 minutes then run back to Auberdine
-[A Human,Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Softcore][OC]Die and respawn at the *Spirit Healer*[TAR6491-]
+[A Human,Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Softcore][OC]Die and respawn at the *Spirit Healer* \\ (Skip if you are already in Auberdine)[TAR6491-]
 [A Human,Dwarf,Gnome,Skyborne][G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT4763 The Blackwood Corrupted]
 [A Human,Dwarf,Gnome,Skyborne][O]Delete the Blackwood Grain Sample from your bags, as it's no longer needed [CI12342,0-]
 [A Human,Dwarf,Gnome,Skyborne][O]Delete the Blackwood Nut Sample from your bags, as it's no longer needed [CI12343,0-]
@@ -135,7 +204,7 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Skyborne,Hunter][G 40.38,8.54 Darnassus]Talk to *Jocaste* \\ [T]Train your class spells[TAR4146-]
 [A Human,Dwarf,Skyborne,Hunter][G 57.56,46.72 Darnassus]Talk to *Ilyenia Moonfire* \\ [T]Train Bows \\ Train Staves[TAR11866-]
 [A Human,Dwarf,Skyborne,Hunter][OC][L 63.27,66.27 Darnassus]Talk to *Landria* \\ Buy a *Heavy Recurve Bow* for level 20 and a *Medium Quiver* from her \\ Collect [CI3027,1] \\ Collect [CI11362,1] \\ (Only if you have at least 73s 49c) \\ (If it is an upgrade)[TAR4173-]
-[A Human,Dwarf,Skyborne,Hunter][O][G 23.7,64.51 Teldrassil]Talk to *Chief Archaeologist Greywhisker* \\ Turn in [QT741 The Absent Minded Prospector] \\ Accept [QA942 The Absent Minded Prospector]
+[A Human,Dwarf,Skyborne,Hunter][O][G 31.24,84.51 Darnassus]Talk to *Chief Archaeologist Greywhisker* \\ Turn in [QT741 The Absent Minded Prospector] \\ Accept [QA942 The Absent Minded Prospector]
 [A Druid][OC]Cast Teleport: Moonglade
 [A Druid][G 52.53,40.57 Moonglade]Talk to *Loganaar* \\ [T]Train your class spells[TAR12042-]
 [A Human,Dwarf,Hunter][OC][L 36.09,44.92 Darkshore]Travel to Auberdine \\ (Only if your Hearthstone is on cooldown)
@@ -144,8 +213,8 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Hunter][OC]Hearth to [H Auberdine] \\ (Only if your Hearthstone is ready)
 [A NightElf][OC]Hearth to [H Auberdine] \\ (Only if your Hearthstone is ready)
 [A Skyborne,Hunter,Druid][OC]Hearth to [H Auberdine] \\ (Only if your Hearthstone is ready)
-[G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4727 Beached Sea Turtle]
-[O]Delete *Gyromast's Key* from your bags, as it's no longer needed [CI7442,0-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4727 Beached Sea Turtle]
+[A Hunter][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT87760 Holy Diver]
 [OC][L 36.1,44.93 Darkshore]Talk to *Gubber Blump* \\ Turn in [QT1138 Fruit of the Sea]
 [A NightElf][G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT4763 The Blackwood Corrupted]
 [A NightElf][O]Delete the Blackwood Grain Sample from your bags, as it's no longer needed [CI12342,0-]

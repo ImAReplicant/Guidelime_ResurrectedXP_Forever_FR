@@ -8,7 +8,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][OC][G 63.83,80.96 Stormwind City]Go to the marked location
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Withdraw the following items from your bank: \\ *Draught of Water Breathing* \\ *Decrypted Letter* \\ *Letter of Commendation* \\ *Karnitol's Satchel* \\ *Bag of Water Elemental Bracers* \\ *Encrusted Tail Fins* \\ *Mirefin Head*[TAR2456-]
 [A Shaman][OC][G 63.83,80.96 Stormwind City]Go to the marked location
-[A Shaman][OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Withdraw the following items from your bank: \\ *Draught of Water Breathing* \\ *Decrypted Letter* \\ *Letter of Commendation* \\ *Karnitol's Satchel* \\ *Bag of Water Elemental Bracers* \\ *Encrusted Tail Fins* \\ *Mirefin Head*[TAR2456-]
+[A Shaman][OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Withdraw the following items from your bank: \\ *Decrypted Letter* \\ *Letter of Commendation* \\ *Karnitol's Satchel* \\ *Bag of Water Elemental Bracers* \\ *Encrusted Tail Fins* \\ *Mirefin Head*[TAR2456-]
 [A Warlock][OC][G 63.83,80.96 Stormwind City]Go to the marked location
 [A Warlock][OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Withdraw the following items from your bank: \\ *Decrypted Letter* \\ *Letter of Commendation* \\ *Karnitol's Satchel* \\ *Bag of Water Elemental Bracers* \\ *Encrusted Tail Fins* \\ *Mirefin Head*[TAR2456-]
 [OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Deposit the following items into your bank: \\ *Blue Pearls* (if you have any) \\ *Silk Cloth* (if you have any) \\ *Khadgar's Essays on Dimensional Convergence* (if you have it)[TAR2456-]

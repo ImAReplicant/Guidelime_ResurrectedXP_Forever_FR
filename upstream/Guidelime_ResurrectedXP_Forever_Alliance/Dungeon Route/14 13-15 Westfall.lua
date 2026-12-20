@@ -1,16 +1,16 @@
 Guidelime.registerGuide([==[
 [N 13-15 Westfall][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance,Human,Dwarf,Gnome,Skyborne]
 [NX 15-17 Darkshore]
 [OC]If you are above level 14, skip the Westfall section. If you still need bait for *Fishin' Time*, visit *Catherine Leland* in Stormwind. Resume at *Manifest Clerk Philmor*.
 [G 60.39,75.27 Stormwind City]Talk to *Innkeeper Allison* \\ Set your Hearthstone to [S Stormwind City] \\ (Skip this if your Hearthstone is already set to Stormwind City: tick it off)[TAR6740-]
-[A Human,Skyborne][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Westfall shortly: \\ If you don't want to or can't do this, skip this step \\ *Stringy Vulture Meat* \\ *Murloc Eye* \\ *Goretusk Snout* \\ *Okra* \\ *Goretusk Liver* \\ *Golem Isospring* \\ Collect [CI729,3] \\ Collect [CI730,3] \\ Collect [CI731,3] \\ Collect [CI732,3] \\ Collect [CI723,8] \\ Collect [CI255007,14][TAR15659-]
-[A Dwarf,Gnome,Hunter][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Westfall shortly: \\ If you don't want to or can't do this, skip this step \\ *Stringy Vulture Meat* \\ *Murloc Eye* \\ *Goretusk Snout* \\ *Okra* \\ *Goretusk Liver* \\ *Golem Isospring* \\ Collect [CI729,3] \\ Collect [CI730,3] \\ Collect [CI731,3] \\ Collect [CI732,3] \\ Collect [CI723,8] \\ Collect [CI255007,14][TAR15659-]
+[A Human,Skyborne][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Westfall shortly: \\ If you don't want to or can't do this, skip this step \\ *Stringy Vulture Meat* \\ *Murloc Eye* \\ *Goretusk Snout* \\ *Okra* \\ *Goretusk Liver* \\ *Golem Isospring* \\ Collect [CI729,3] \\ Collect [CI730,3] \\ Collect [CI731,3] \\ Collect [CI732,3] \\ Collect [CI723,8] \\ Collect [CI255007,14][TAR15659-]
+[A Dwarf,Gnome,Hunter][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Westfall shortly: \\ If you don't want to or can't do this, skip this step \\ *Stringy Vulture Meat* \\ *Murloc Eye* \\ *Goretusk Snout* \\ *Okra* \\ *Goretusk Liver* \\ *Golem Isospring* \\ Collect [CI729,3] \\ Collect [CI730,3] \\ Collect [CI731,3] \\ Collect [CI732,3] \\ Collect [CI723,8] \\ Collect [CI255007,14][TAR15659-]
 [A Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 61.16,70.68 Stormwind City]For *Goretusk Liver Pie*, buy any missing *Goretusk Livers* [CI723,8] if you still need the turn-in. Tick if you are leaving without them.
 [A Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 61.16,70.68 Stormwind City]For *Westfall Stew*, buy any missing ingredients here if you still need the turn-in \\ Collect [CI729,3], [CI730,3], [CI731,3] and [CI732,3].
-[A Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Westfall shortly: \\ If you don't want to or can't do this, skip this step \\ *Golem Isospring* \\ Collect [CI255007,14][TAR15659-]
-[A Human][G 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Turn in [QT6261 Dungar Longdrink] \\ Accept [QA6285 Return to Lewis]
+[A Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Westfall shortly: \\ If you don't want to or can't do this, skip this step \\ *Golem Isospring* \\ Collect [CI255007,14][TAR15659-]
+[A Human,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Turn in [QT6261 Dungar Longdrink] \\ Accept [QA6285 Return to Lewis]
 [A Human,Gnome][L 71.29,72.23 Stormwind City][TAR352-]Talk to *Dungar Longdrink* \\ Fly to [F Westfall]
 [A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 71.29,72.23 Stormwind City][TAR352-]Talk to *Dungar Longdrink* \\ Fly to [F Westfall]
 [A Dwarf,Hunter][G 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Get the [P Stormwind] Flight Path[TAR352-]
@@ -21,18 +21,23 @@ Guidelime.registerGuide([==[
 [A Human][G 56.04,31.23 Westfall]Talk to *Farmer Saldean* \\ Accept [QA9 The Killing Fields]
 [A Dwarf,Gnome,Skyborne][G 56.04,31.23 Westfall]Talk to *Farmer Saldean* \\ Accept [QA9 The Killing Fields] \\ Accept [QA109 Report to Gryan Stoutmantle]
 [G 56.4,30.5 Westfall]Talk to *Salma Saldean* \\ Turn in [QT36 Westfall Stew] \\ Accept [QA38 Westfall Stew] \\ Accept [QA22 Goretusk Liver Pie]
-[A Human][G 57,47.17 Westfall]Talk to *Quartermaster Lewis* \\ Turn in [QT6285 Return to Lewis]
+[A Human,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 57,47.17 Westfall]Talk to *Quartermaster Lewis* \\ Turn in [QT6285 Return to Lewis]
 [A Dwarf,Gnome,Hunter][OC][G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Turn in [QT109 Report to Gryan Stoutmantle]
 [A Skyborne][OC][G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Turn in [QT109 Report to Gryan Stoutmantle]
 [A Human,Dwarf,Gnome][G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Accept [QA12 The People's Militia]
 [A Skyborne][G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Accept [QA12 The People's Militia] \\ Turn in [QT98021 Journey to Sentinel Hill]
+[OC][L 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Accept [QA65 The Defias Brotherhood] \\ (From level 14)
 [A Human][G 54,53 Westfall]Talk to *Scout Galiaan* \\ Accept [QA153 Red Leather Bandanas]
 [A Dwarf,Gnome,Skyborne][G 54,53 Westfall]Talk to *Scout Galiaan* \\ Accept [QA153 Red Leather Bandanas]
 [G 52.86,53.71 Westfall]Talk to *Innkeeper Heather* \\ [V]Buy food/water if needed[TAR8931-]
 [OC]Kill *Young Goretusks* and *Young Fleshrippers*. Loot them for their *Vulture Meat*, *Snouts* and *Livers* \\ Collect [CI729,3] \\ Collect [CI731,3] \\ Collect [CI723,8] \\ If you still owe *Westfall Stew*, loot the meat and snouts. If you still owe *Goretusk Liver Pie*, loot the livers.
 [G 52.48,52.95 Westfall]Talk to *Alba Fairmoon* \\ Accept [QA92742 Testing the Wells] \\ Accept [QA92744 Murloc Gills]
-[OC]Kill *Defias Trappers* and *Defias Smugglers*. Loot them for their *Red Leather Bandanas* \\ [QC12,1 The People's Militia] \\ [QC12,2 The People's Militia] \\ [QC153,1 Red Leather Bandanas]
+[O]Open the *Sacks of Oats* on the ground. Loot them for the *Handful of Oats* \\ You can usually find them near Farm Fences or Buildings \\ [QC151,1 Poor Old Blanchy]
+[O]Kill *Defias Trappers* and *Defias Smugglers*. Loot them for their *Red Leather Bandanas* \\ [QC12,1 The People's Militia] \\ [QC12,2 The People's Militia] \\ [QC153,1 Red Leather Bandanas]
 [OC][L 40.4,52.7 Westfall]Travel to the Alexston's Farmstead \\ Work on completing the other quest objectives as you move there \\ (Only if you are on Humble Beginnings)
+[G 36.24,54.52 Westfall]Open *Alexston's Chest*. Loot it for *A Simple Compass* \\ Avoid the mobs in front of the burnt building. Loot it from the back, beside the chimney. Use the chimney to LoS the casts of *Pillagers* if required \\ [QC399,1 Humble Beginnings]
+[OC][L 37.41,50.7 Westfall]Click the *Burned-Out Remains* on the ground \\ Accept [QA79008 ...and that note you found] \\ (Only if you are in Alexston Farmstead)
+[G 46.07,38.18 Westfall]Use the *Well Water Sample Kit* at the Molsen Farm well \\ [QC92742,2 Testing the Wells][UI254545-]
 [A IT255007>9][G 51.52,32.31 Westfall]Talk to *Ozwin Ironsprocket* in the barn \\ Accept [QA92909 Harvesting the Harvesters]
 [O]If you accepted *Harvesting the Harvesters*, loot Harvest Watchers, Golems and Reapers for 14 *Golem Isosprings* and 5 *Harvester Gyrostabilizers*. Tick this reminder if you leave the collection for later. [QC92909,1 Harvesting the Harvesters][QC92909,2-]
 [A IT255007>13][O][L 51.52,32.31 Westfall]Talk to *Ozwin Ironsprocket* \\ Turn in [QT92909 Harvesting the Harvesters] \\ (Only if you have 5 Harvester Gyrostabilizers)
@@ -40,9 +45,6 @@ Guidelime.registerGuide([==[
 [A Dwarf,Gnome,Hunter][OC]Kill *Harvest Watchers* located on any of the fields as you run by them \\ Loot them for their *Okra* and *Flasks of Oil* \\ [QC9,1 The Killing Fields] \\ Collect [CI732,3] \\ Collect 5x *Flask of Oil*
 [A Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Collect [CI732,3] \\ (Skip if you already turned in Westfall Stew)
 [A Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Kill *Harvest Watchers* located on any of the fields as you run by them \\ Loot them for their *Okra* and *Flasks of Oil* \\ [QC9,1 The Killing Fields] \\ Collect 5x *Flask of Oil*
-[OC]Open the *Sacks of Oats* on the ground. Loot them for the *Handful of Oats* \\ You can usually find them near Farm Fences or Buildings \\ [QC151,1 Poor Old Blanchy]
-[G 36.24,54.52 Westfall]Open *Alexston's Chest*. Loot it for *A Simple Compass* \\ Avoid the mobs in front of the burnt building. Loot it from the back, beside the chimney. Use the chimney to LoS the casts of *Pillagers* if required \\ [QC399,1 Humble Beginnings]
-[OC]Kill *Defias Trappers* and *Defias Smugglers*. Loot them for their *Red Leather Bandanas* \\ [QC12,1 The People's Militia] \\ [QC12,2 The People's Militia] \\ [QC153,1 Red Leather Bandanas]
 [OC]Kill *Young Goretusks* and *Young Fleshrippers*. Loot them for their *Vulture Meat*, *Snouts* and *Livers* \\ Collect [CI729,3] \\ Collect [CI731,3] \\ Collect [CI723,8] \\ If you still owe *Westfall Stew*, loot the meat and snouts. If you still owe *Goretusk Liver Pie*, loot the livers.
 [G 50,22.6,75 Westfall]Travel to the Jansen Stead, work on the other quest objectives as you move there
 [OC]Kill *Young Goretusks* and *Young Fleshrippers*. Loot them for their *Vulture Meat*, *Snouts* and *Livers* \\ Collect [CI729,3] \\ Collect [CI731,3] \\ Collect [CI723,8] \\ If you still owe *Westfall Stew*, loot the meat and snouts. If you still owe *Goretusk Liver Pie*, loot the livers.
@@ -66,12 +68,10 @@ Guidelime.registerGuide([==[
 [G 54.42,40.38 Westfall]Finish gathering any remaining ingredients for *Westfall Stew* and *Goretusk Liver Pie* \\ [QC38,1 Westfall Stew] \\ [QC38,2 Westfall Stew] \\ [QC38,3 Westfall Stew] \\ [QC38,4 Westfall Stew] \\ [QC22,1 Goretusk Liver Pie]
 [G 56.04,31.23 Westfall]Talk to *Farmer Saldean* \\ Turn in [QT9 The Killing Fields]
 [G 56.4,30.5 Westfall]Talk to *Salma Saldean* \\ Turn in [QT38 Westfall Stew] \\ Turn in [QT22 Goretusk Liver Pie]
-[OC]Kill *Defias Trappers* and *Defias Smugglers*. Loot them for their *Red Leather Bandanas* \\ It is a dynamic respawn area meaning if you kill enough they will keep respawning \\ [QC12,1 The People's Militia] \\ [QC12,2 The People's Militia] \\ [QC153,1 Red Leather Bandanas]
-[G 46.07,38.18 Westfall]Use the *Well Water Sample Kit* at the Molsen Farm well \\ [QC92742,2 Testing the Wells][UI254545-]
 [OC][L 48.36,46.73 Westfall]Kill *Defias Trappers* and *Defias Smugglers*. Loot them for their *Red Leather Bandanas* \\ It is a dynamic respawn area meaning if you kill enough they will keep respawning \\ If you are still far behind on *Red Leather Bandanas* and have killed all required *Defias*, abandon the quest *Red Leather Bandanas* \\ [QC153,1 Red Leather Bandanas]
 [G 48.36,46.73 Westfall]Kill *Defias Trappers* and *Defias Smugglers*. Loot them for their *Red Leather Bandanas* \\ It is a dynamic respawn area meaning if you kill enough they will keep respawning \\ [QC12,1 The People's Militia] \\ [QC12,2 The People's Militia]
 [G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Turn in [QT12 The People's Militia]
-[OC][L 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Accept [QA65 The Defias Brotherhood] \\ (From level 14)
+[O][L 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Accept [QA65 The Defias Brotherhood] \\ (From level 14)
 [A Skyborne][G 56.55,52.64 Westfall]Talk to *Thor* \\ Get the [P Westfall] flight path[TAR523-]
 [O][L 56.42,47.62 Westfall]Talk to *Captain Danuvin* \\ Turn in [QT102 Patrolling Westfall]
 [OC][L 54,53 Westfall]Talk to *Scout Galiaan* \\ Turn in [QT153 Red Leather Bandanas]
@@ -97,8 +97,8 @@ Guidelime.registerGuide([==[
 [A Cooking1][OC]Abandon Red Leather Bandanas if you did not finish it \\ (If Guidelime brings back the earlier line that accepts *Red Leather Bandanas* once you abandon it: tick that line off)
 [A Cooking1][OC]Abandon Murloc Gills if you did not finish it \\ (If Guidelime brings back the earlier line that accepts *Murloc Gills* once you abandon it: tick that line off)
 [A Cooking1][OC][L 60.39,75.27 Stormwind City]Talk to *Innkeeper Allison* \\ Set your Hearthstone to [S Stormwind City] \\ (Skip if your Hearthstone is already set to Stormwind City)[TAR6740-]
-[A Cooking1][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy Chunks of Boar Meat and/or Stringy Wolf Meat to level your *Cooking* with later \\ Your *Cooking* skill must be 10 for the turn in at Darkshore for *Strider Meat* \\ If you don't want to or can't do this, skip this step \\ Buy the following items for faster turn ins at Darkshore shortly: \\ *Strider Meat* \\ Chunks of Boar Meat \\ Stringy Wolf Meat \\ Collect [CI5469,5] \\ Collect 50x *Chunk of Boar Meat* \\ Collect 50x *Stringy Wolf Meat*[TAR15659-]
-[O][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ If you don't want to or can't do this, skip this step \\ Buy the following items for faster turn ins at Darkshore shortly: \\ *Darkshore Grouper* \\ Collect [CI12238,6][TAR15659-]
+[A Cooking1][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy Chunks of Boar Meat and/or Stringy Wolf Meat to level your *Cooking* with later \\ Your *Cooking* skill must be 10 for the turn in at Darkshore for *Strider Meat* \\ If you don't want to or can't do this, skip this step \\ Buy the following items for faster turn ins at Darkshore shortly: \\ *Strider Meat* \\ Chunks of Boar Meat \\ Stringy Wolf Meat \\ Collect [CI5469,5] \\ Collect 50x *Chunk of Boar Meat* \\ Collect 50x *Stringy Wolf Meat*[TAR15659-]
+[O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ If you don't want to or can't do this, skip this step \\ Buy the following items for faster turn ins at Darkshore shortly: \\ *Darkshore Grouper* \\ Collect [CI12238,6][TAR15659-]
 [A Cooking<1][OC]Abandon Red Leather Bandanas if you did not finish it \\ (If Guidelime brings back the earlier line that accepts *Red Leather Bandanas* once you abandon it: tick that line off)
 [A Cooking<1][OC]Abandon Murloc Gills if you did not finish it \\ (If Guidelime brings back the earlier line that accepts *Murloc Gills* once you abandon it: tick that line off)
 [A Cooking<1][OC][L 60.39,75.27 Stormwind City]Talk to *Innkeeper Allison* \\ Set your Hearthstone to [S Stormwind City] \\ (Skip if your Hearthstone is already set to Stormwind City)[TAR6740-]

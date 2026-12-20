@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 11-13 Loch Modan (Hunter)][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance,Hunter]
 [NX 13-15 Westfall]
 [OC][G 86.2,51.26,15 Dun Morogh]Go via this waypoint
@@ -23,8 +23,8 @@ Guidelime.registerGuide([==[
 [G 37.02,47.81,150 Loch Modan]Meet *Brock Stoneseeker* in Thelsamar.
 [G 37.02,47.81 Loch Modan]Talk to *Brock Stoneseeker* \\ Turn in [QT6392 Return to Brock]
 [OC]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Ichor* \\ Gather three of each for [QC418 Thelsamar Blood Sausages].
-[A IT2511<1][OC][L 35.83,43.46 Loch Modan]Talk to *Vrok Blunderblast* \\ Buy a *Hunter's Boomstick* if you have at least 13s and it upgrades your weapon.[TAR1469-]
-[A IT2511][OC]Equip the *Hunter's Boomstick*[UI2511-]
+[A IT2511<1][O][L 35.83,43.46 Loch Modan]Talk to *Vrok Blunderblast* \\ Buy a *Hunter's Boomstick* if you have at least 13s and it upgrades your weapon.[TAR1469-]
+[A IT2511][O]Equip the *Hunter's Boomstick*[UI2511-]
 [OC][G 23.85,17.92,100 Loch Modan]Travel north to the Algaz Station
 [G 24.77,18.4 Loch Modan]Talk to *Mountaineer Stormpike* inside the bunker \\ Turn in [QT1339 Mountaineer Stormpike's Task] \\ Accept [QA1338 Stormpike's Order] \\ Accept [QA307 Filthy Paws]
 [OC]On the way to the Silver Stream Mine, hunt *Elder Black Bears*, *Mountain Boars* and *Forest Lurkers* for any sausage ingredients you still need. [QC418 Thelsamar Blood Sausages]

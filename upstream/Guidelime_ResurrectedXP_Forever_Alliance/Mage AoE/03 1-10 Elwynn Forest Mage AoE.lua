@@ -91,8 +91,8 @@ Finish this before you go on \\ Get some Gold Dust from nearby Kobolds \\ [QC47,
 [G 79.46,68.79 Elwynn Forest]Talk to *Sara Timberlain* \\ Accept [QA83 Red Linen Goods]
 [G 76.7,75.6,40 Elwynn Forest][G 79.7,83.7,40 Elwynn Forest][G 82,76.8,40 Elwynn Forest]Kill the last mobs for Protect the Frontier \\ [QC52,1 Protect the Frontier] \\ [QC52,2 Protect the Frontier]
 [G 73.97,72.18 Elwynn Forest]Talk to *Guard Thomas* \\ Turn in [QT52 Protect the Frontier] \\ Turn in [QT71 Report to Thomas] \\ Accept [QA39 Deliver Thomas' Report] \\ Accept [QA109 Report to Gryan Stoutmantle]
-[O]Keep an eye out for Westfall Deed from the Defias (lucky drop) \\ Collect 1x *Westfall Deed* \\ Accept [QA184 Furlbrow's Deed]
-[G 70.5,77.6,60 Elwynn Forest][G 68.1,77.5,60 Elwynn Forest][G 68.2,81.4,60 Elwynn Forest][G 70.8,80.9,60 Elwynn Forest]Start circling the farm, killing Defias and looting them for Bandanas \\ [QC83,1 Red Linen Goods]
+[A IT1972][O]Use the *Westfall Deed* to start the quest \\ Accept [QA184 Furlbrow's Deed]
+[G 70.5,77.6,60 Elwynn Forest][G 68.1,77.5,60 Elwynn Forest][G 68.2,81.4,60 Elwynn Forest][G 70.8,80.9,60 Elwynn Forest]Start circling the farm, killing Defias and looting them for Bandanas \\ Keep an eye out for a *Westfall Deed* (lucky drop) \\ [QC83,1 Red Linen Goods]
 [G 69.4,79.2 Elwynn Forest]Kill Princess. Use a Lesser Heal Potion from before if needed. Loot her for the Collar \\ You can also jump back and forth between the fences on the edge of the farm to kill Princess and her guards \\ [QC88,1 Princess Must Die!]
 [A Softcore][OC][G 83.6,69.7,120 Elwynn Forest]Die and respawn at the Spirit Healer if you're low health, otherwise just run back and handin
 [G 79.5,68.9 Elwynn Forest]Talk to *Sara Timberlain* \\ Turn in [QT83 Red Linen Goods]
@@ -111,14 +111,15 @@ Hearth to [H Goldshire]
 [G 43.2,89.6 Elwynn Forest]Run out of the inn and go south \\ Talk to *Maybell Maclure* \\ Turn in [QT114 The Escape]
 [G 34.66,84.48 Elwynn Forest]Talk to *Ma Stonefield* \\ Turn in [QT88 Princess Must Die!]
 [G 24.2,74.5 Elwynn Forest]Talk to *Deputy Rainer* \\ Turn in [QT239 Westbrook Garrison Needs Help!]
-[OC][L 60,19.4 Westfall]Talk to *Farmer Furlbrow* \\ Turn in [QT184 Furlbrow's Deed]
+[A IT1971][OC][L 60,19.4 Westfall]Talk to *Farmer Furlbrow* \\ Turn in [QT184 Furlbrow's Deed]
 [G 59.92,19.42 Westfall]Talk to *Verna Furlbrow* \\ Accept [QA36 Westfall Stew]
 [G 56.42,30.52 Westfall]Talk to *Salma Saldean* \\ Turn in [QT36 Westfall Stew]
 [A Softcore][OC][G 51.7,49.4,150 Westfall]Die and respawn at the Spirit Healer, or run to Sentinel Hill
 [G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Turn in [QT109 Report to Gryan Stoutmantle]
 [G 57,47.17 Westfall]vendor trash \\ Talk to *Quartermaster Lewis* \\ Accept [QA6181 A Swift Message]
 [G 56.42,30.52 Westfall][XP9+3750 Grind to 3750+/6500xp]
-[G 56.6,52.6 Westfall]Get the Sentinel Hill flight path \\ Talk to *Thor* \\ Turn in [QT6181 A Swift Message] \\ Accept [QA6281 Continue to Stormwind] \\ Fly to [F Stormwind]
+[G 56.6,52.6 Westfall]Get the Sentinel Hill flight path \\ Talk to *Thor* \\ Turn in [QT6181 A Swift Message] \\ Accept [QA6281 Continue to Stormwind]
+[G 56.6,52.6 Westfall][G 70.95,72.5,100 Stormwind City]Talk to *Thor* \\ Fly to [F Stormwind][TAR523-] \\ Tick this step if you already reached Stormwind.
 [G 63.16,74.42 Stormwind City]Choose rockets. These have very good damage, and can be used for splitpulling \\ Talk to *Morgan Pestle* \\ Turn in [QT61 Shipment to Stormwind]
 [G 63.86,69.08 Stormwind City][T]Train 1h Swords
 [G 77.16,60.96 Stormwind City]Talk to *Osric Strang* \\ Turn in [QT6281 Continue to Stormwind] \\ Vendor and Repair
@@ -141,7 +142,6 @@ Talk to *Monty* \\ Turn in [QT6661 Deeprun Rat Roundup]
 [G 68.7,56 Dun Morogh]Talk to *Senator Mehr Stonehallow* \\ Accept [QA433 The Public Servant]
 [G 69.08,56.33 Dun Morogh]Talk to *Foreman Stonebrow* \\ Accept [QA432 Those Blasted Troggs!]
 [G 70.6,56.6,30 Dun Morogh][G 70.8,53.3,30 Dun Morogh][G 71.9,50.7,30 Dun Morogh][G 72.9,53.1,30 Dun Morogh]Kill Troggs in the cave \\ [QC432,1 Those Blasted Troggs!] \\ [QC433,1 The Public Servant]
-[G 72.9,53.1,30 Dun Morogh]Kill *Rockjaw Skullthumpers* inside the cave. \\ [QC432,1 Those Blasted Troggs!]
 [XP10+6350 Grind until 6350+/7600]
 [G 69.08,56.33 Dun Morogh]Talk to *Foreman Stonebrow* \\ Turn in [QT432 Those Blasted Troggs!]
 [OC][G 68.9,55.9 Dun Morogh][V]vendor trash, repair

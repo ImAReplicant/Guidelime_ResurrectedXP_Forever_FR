@@ -38,9 +38,9 @@ Guidelime.registerGuide([==[
 [G 48.17,42.94 Elwynn Forest]Talk to *Willem* \\ Accept [QA18 Brotherhood of Thieves]
 [G 52.55,48.79,30 Elwynn Forest]Kill *Defias Thugs*. Loot them for *Red Burlap Bandanas* \\ [QC18,1 Brotherhood of Thieves]
 [G 48.17,42.94 Elwynn Forest]Talk to *Willem* \\ Turn in [QT18 Brotherhood of Thieves] (choose reward 5) \\ Accept [QA6 Bounty on Garrick Padfoot] \\ Accept [QA3903 Milly Osworth]
-[A IT1159][OC]Equip the *Militia Quarterstaff* \\ (If it is an upgrade)[UI1159-]
 [G 47.48,41.46 Elwynn Forest]Talk to *Danil* \\ Buy 10 *Refreshing Spring Water* from him \\ Vendor Trash \\ Collect [CI159,10][TAR152-]
 [OC][G 47.76,31.62,40 Elwynn Forest]Go inside the mine
+[A IT1159][OC]Equip the *Militia Quarterstaff* \\ (If it is an upgrade)[UI1159-]
 [G 50.27,26.83 Elwynn Forest]Kill *Kobold Laborers* \\ [QC21,1 Skirmish at Echo Ridge]
 [G 50.7,39.35 Elwynn Forest]Talk to *Milly* \\ Turn in [QT3903 Milly Osworth] \\ Accept [QA3904 Milly's Harvest]
 [OC][G 53.68,47.29,35 Elwynn Forest][XP5+1175 Grind to 1175+/2800xp]
@@ -81,7 +81,6 @@ Guidelime.registerGuide([==[
 [OC][G 41.73,78.03,40 Elwynn Forest]Travel toward *Goldtooth*
 [G 41.73,78.03 Elwynn Forest]Kill *Goldtooth*. Loot him for *Bernice's Necklace* \\ [QC87,1 Goldtooth]
 [G 39.14,82.87,35 Elwynn Forest]Kill *Kobold Tunnelers* and *Kobold Miners*. Loot them for *Gold Dust* and *Kobold Candles* \\ [QC47,1 Gold Dust Exchange] \\ [QC60,1 Kobold Candles]
-[G 39.14,82.87,35 Elwynn Forest]Loot *Gold Dust* from the *Kobold Tunnelers* and *Kobold Miners*. \\ [QC47,1 Gold Dust Exchange]
 [OC]Return to Goldshire
 [G 42.14,67.26 Elwynn Forest]Talk to *Remy* \\ Turn in [QT47 Gold Dust Exchange] \\ Accept [QA40 A Fishy Peril]
 [G 42.11,65.93 Elwynn Forest]Talk to *Dughan* \\ Turn in [QT40 A Fishy Peril] \\ Accept [QA35 Further Concerns] \\ Turn in [QT62 The Fargodeep Mine] \\ Accept [QA76 The Jasperlode Mine]

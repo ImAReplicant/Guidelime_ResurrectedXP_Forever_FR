@@ -57,7 +57,6 @@ Guidelime.registerGuide([==[
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Talk to *Wu* or *Ilsa* \\ [T]Train your class spells[TAR5479-][TAR5480-]
 [A Rogue][G 77.44,65.31 Stormwind City]Talk to *Osborne* \\ [T]Train your class spells[TAR918-]
 [G 80.19,38.36 Stormwind City]Talk to *Highlord Bolvar Fordragon*. \\ Turn in [QT94894 The Twilight Threat]
-[A Skyborne][O][L 80.19,38.36 Stormwind City]After completing the visits listed in your quest log, talk to *Highlord Bolvar Fordragon* in Stormwind Keep \\ Turn in [QT93963 Exploring the Alliance] \\ To postpone this optional return, tick this step off.
 [G 69.45,40.39 Stormwind City]Talk to *Brohann Caskbelly* \\ Turn in [QT1469 Rhapsody's Tale]
 [A Hunter][G 67.35,36.25 Stormwind City]Talk to *Einris Brightspear* \\ [T]Train your class spells[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* \\ [T]Retrain your pet. Learn Fire Resistance (Rank 4) and Shadow Resistance (Rank 3)[TAR2879-]

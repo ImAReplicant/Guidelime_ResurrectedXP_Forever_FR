@@ -11,8 +11,8 @@ Guidelime.registerGuide([==[
 [G 66.27,6.55 Desolace]Talk to *Innkeeper Lyshaerya* \\ This is so you can Hearth after completing the dungeon \\ Set your Hearthstone to [S Desolace][TAR11103-]
 [G 62.19,39.62 Desolace]Talk to *Willow* \\ Accept [QA7028 Twisted Evils]
 [G 43.59,84.93,50 Desolace][G 47.01,86.96,70 Desolace][G 50.48,86.66,50 Desolace]Talk to the *Centaur Pariah* \\ The *Centaur Pariah* patrols slightly around southern Desolace \\ Accept [QA7067 The Pariah's Instructions]
-[O]Kill all *Monsters* in Maraudon. Loot them for their *Theradric Crystal Carvings* \\ This can be completed OUTSIDE and INSIDE of the Instance. Don't attempt to complete this now \\ [QC7028,1 Twisted Evils]
-[OC][G 29.11,62.51 Desolace]Travel to Maraudon
+[O]Kill *Monsters* in Maraudon and loot their *Theradric Crystal Carvings* (drops both outside and inside the instance; finish any remaining carvings before leaving) \\ [QC7028,1 Twisted Evils]
+[G 29.11,62.51,20 Desolace]Travel to Maraudon
 [A IT17758<1][OR][QC7067,1 -]Kill *The Nameless Prophet*. Loot it for the *Amulet of Spirits* \\ This is completed OUTSIDE of the Instance. *The Nameless Prophets* may be patrolling \\ Collect [CI17757,1]
 [OC]Kill *Shadowshard Smashers* and *Shadowshard Rumblers*. Loot them for their *Shadowshard Fragments* \\ These are only found in the Purple section outside of the Instance \\ [QC7070,1 Shadowshard Fragments]
 [A IT17758<1][OR][QC7067,1 -][G 29.43,56.92,20 Desolace]Use the *Amulet of Spirits* on the *Spirit of Gelk* \\ Kill *Gelk*. Loot him for the *Gem of the Second Khan* \\ This is completed OUTSIDE of the Instance \\ Collect [CI17762,1][UI17757-]
@@ -21,8 +21,7 @@ Guidelime.registerGuide([==[
 [G 31.9,63.74 Desolace]Talk to *Cavindra* \\ Accept [QA7044 Legends of Maraudon]
 [G 33.19,65.66 Desolace]Use the *Coated Cerulean Vial* in the Orange pool \\ [QC7041,2 Vyletongue Corruption][UI17693-]
 [A IT17758<1][OR][QC7067,1 -][G 34.84,60.14,60 Desolace]Use the *Amulet of Spirits* on the *Spirit of Magra* \\ Kill *Magra*. Loot him for the *Gem of the Third Khan* \\ This is completed OUTSIDE of the Instance \\ Collect [CI17763,1][UI17757-]
-[O]Kill any *Monster* in Maraudon. Loot them for their *Theradric Crystal Carvings* \\ [QC7028,1 Twisted Evils]
-[OC][G 35.96,64.44 Desolace]Enter the Maraudon Instance through the Orange side
+[G 35.96,64.44,15 Desolace]Enter the Maraudon Instance through the Orange side
 [OC]Use the *Filled Cerulean Vial* on small flowers/plants inside Orange \\ Kill the *Noxxious Scions* that are summoned \\ [QC7041,1 Vyletongue Corruption][UI17696-]
 [A IT17758<1][OR][QC7067,1 -]Use the *Amulet of Spirits* on the *Spirit of Veng* \\ Kill *Veng*. Loot him for the *Gem of the Fifth Khan* \\ *Veng* patrols around INSIDE the Maraudon Orange Instance \\ Collect [CI17765,1][UI17757-]
 Use the *Filled Cerulean Vial* on small flowers/plants inside Orange \\ Kill the *Noxxious Scions* that are summoned \\ [QC7041,1 Vyletongue Corruption][UI17696-]

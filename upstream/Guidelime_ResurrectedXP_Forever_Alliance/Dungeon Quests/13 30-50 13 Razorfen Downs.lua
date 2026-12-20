@@ -9,7 +9,7 @@ Guidelime.registerGuide([==[
 [G 48.23,92.31,70 The Barrens]Kill *Razorfen Battleguards*, *Razorfen Thornweavers* and *Death's Head Cultists* \\ This quest is completed outside of the Instance \\ [QC6626,1 A Host of Evil] \\ [QC6626,2 A Host of Evil] \\ [QC6626,3 A Host of Evil]
 [G 49.01,94.94 The Barrens]Talk to *Myriam Moonsinger* \\ Turn in [QT6626 A Host of Evil]
 [OC][G 49.26,93.08,30 The Barrens]Go via this waypoint
-[OC][G 47.72,23.73 Thousand Needles]Enter Razorfen Downs
+[OC][G 50.88,92.88 The Barrens]Enter Razorfen Downs
 Talk to *Belnistrasz* \\ Take the left path and stick left the entire way until you reach The Murder Pens to get to *Belnistrasz* \\ Do not accept Extinguishing the Idol until the rest of your party is ready as this begins the escort. \\ Accept [QA3523 Scourge of the Downs] \\ Turn in [QT3523 Scourge of the Downs] \\ Accept [QA3525 Extinguishing the Idol] \\ (Hold Shift at the NPC, or Guidelime accepts these quests at once)
 Follow and protect *Belnistrasz* during his ritual \\ [QC3525,1 Extinguishing the Idol]
 Click *Belnistrasz's Brazier* \\ Turn in [QT3525 Extinguishing the Idol]

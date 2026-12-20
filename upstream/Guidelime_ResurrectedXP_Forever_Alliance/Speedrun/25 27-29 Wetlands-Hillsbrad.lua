@@ -122,9 +122,9 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 35.05,52.55 Wetlands]Use the *Goaz Stone* near the *Goaz Warder* to activate it, then kill it and loot the *Titanic Keystone* \\ It is located on the lower ledge behind where *Sarltooth* normally is \\ Skip this step if you cannot find a group to kill him \\ [QC98216,1 Understanding Our Present] \\ (Only if you are in Whelgar's Excavation Site) \\ (Group quest (4+ players): optional, skip it when solo)[UI279996-]
 [A Hunter][OC][L 38.81,52.39 Wetlands]Talk to *Prospector Whelgar* \\ Turn in [QT98216 Understanding Our Present]
 [G 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* \\ Accept [QA98245 Razormaw Needling] \\ Accept [QA98246 Trying Times]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Druid][G 47.45,47.01 Wetlands]Click the *Dragonmaw Catapult* \\ Turn in [QT465 Nek'rosh's Gambit]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Druid][G 47.45,47.01 Wetlands]Clear nearby mobs first so they don't interrupt the cast. \\ Click on the *Dragonmaw Catapult* and finish the cast to turn in the quest. \\ Turn in [QT465 Nek'rosh's Gambit]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Druid][O][L 47.45,47.01 Wetlands]Accept [QA474 Defeat Nek'rosh] at the catapult if you have a group.
-[A Hunter,Mage,Warlock][G 47.45,47.01 Wetlands]Click the *Dragonmaw Catapult* \\ Turn in [QT465 Nek'rosh's Gambit] \\ Accept [QA474 Defeat Nek'rosh]
+[A Hunter,Mage,Warlock][G 47.45,47.01 Wetlands]Clear nearby mobs first so they don't interrupt the cast. \\ Click on the *Dragonmaw Catapult* and finish the cast to turn in the quest. \\ Turn in [QT465 Nek'rosh's Gambit] \\ Accept [QA474 Defeat Nek'rosh]
 [A Hunter][G 53.2,56,40 Wetlands]Kill *Chieftain Nek'rosh*. Loot him for his *Head* \\ Pull only *Chieftain Nek'rosh* and run away until the adds have reset if needed to fight him alone \\ *Chieftain Nek'rosh* is snareable \\ [QC474,1 Defeat Nek'rosh] \\ Click here for a video guide: https://youtu.be/8PkbHJr4oH0
 [A Mage][G 53.2,56,40 Wetlands]Kill *Chieftain Nek'rosh*. Loot him for his *Head* \\ Pull only *Chieftain Nek'rosh* and run away until the adds have reset if needed to fight him alone \\ You can split pull Nek'Rosh from the mobs around him by using *Blizzard* \\ *Chieftain Nek'rosh* is snareable \\ *Chieftain Nek'rosh* is immune to Fire damage \\ [QC474,1 Defeat Nek'rosh]
 [A Warlock][G 53.2,56,40 Wetlands]Kill *Chieftain Nek'rosh*. Loot him for his *Head* \\ Pull only *Chieftain Nek'rosh* and run away until the adds have reset if needed to fight him alone \\ You can split pull Nek'Rosh from the mobs around him by using *Rain of Fire* \\ *Chieftain Nek'rosh* is snareable \\ *Chieftain Nek'rosh* can be *Feared* \\ *Chieftain Nek'rosh* is immune to Fire damage \\ [QC474,1 Defeat Nek'rosh] \\ Click here for a video guide: https://youtu.be/MG-n3xRq-oo
@@ -136,17 +136,18 @@ Guidelime.registerGuide([==[
 [OC][L 56.37,40.4 Wetlands]Talk to *Rethiel the Greenwarden* \\ Turn in [QT275 Blisters on The Land]
 [OC][L 56.37,40.4 Wetlands]Talk to *Rethiel the Greenwarden* \\ Accept [QA95646 Horrors in the Highland] \\ (Only if you turned in Blisters on The Land)
 [OC][L 56.37,40.4 Wetlands]Talk to *Rethiel the Greenwarden* \\ Accept [QA98283 Carnage] \\ (Group quest: optional, skip it when solo)
-[OC]Kill *Whelps*. Loot them for their *Pristine Crimson Scales* \\ [QC98072,1 Crocs of the Sky]
+[O]Kill *Whelps*. Loot them for their *Pristine Crimson Scales* \\ [QC98072,1 Crocs of the Sky]
 [OC][L 61.93,37.41 Wetlands]Kill the *Maddened Rotclaw*. Loot it for the *Malignant Rotclaw Flesh* \\ Start looking for at least one more party member for killing *Carnage* soon while you find the *Malignant Rotclaw Flesh* \\ [QC98283,1 Carnage] \\ (Group quest: optional, skip it when solo)
 [OC][G 69.43,34.67,20 Wetlands]Enter the Raptor Ridge cave
 [G 69.8,28.92,60 Wetlands]Kill *Highland Razormaws* and *Elder Razormaws*. Loot them for their *Razormaw Incisors* \\ Loot the *Razormaw Eggs* on the ground \\ [QC98245,1 Razormaw Needling] \\ [QC98246,1 Trying Times]
 [OC][L 69.8,28.92 Wetlands]Use the *Malignant Rotclaw Flesh* at the *Offering Stone* to summon *Carnage* inside the Raptor Ridge cave \\ (If you took Carnage) \\ (Group route (2+ players): only if you are in a group)[UI280331-]
 [OC][L 69.8,28.92 Wetlands]Kill *Carnage*. Loot it for *Carnage's Head* \\ *Carnage* is a level 30 elite with 4300 HP. He calls for help at 50% and has a Knockdown stun \\ [QC98283,2 Carnage] \\ (Group quest (2+ players): optional, skip it when solo)
-[OC][G 61.93,37.41,70 Wetlands]Kill *Whelps*. Loot them for their *Pristine Crimson Scales* \\ [QC98072,1 Crocs of the Sky]
+[O][G 61.93,37.41,70 Wetlands]Kill *Whelps*. Loot them for their *Pristine Crimson Scales* \\ [QC98072,1 Crocs of the Sky]
 [OC][L 56.37,40.4 Wetlands]Talk to *Rethiel the Greenwarden* \\ Turn in [QT98283 Carnage] \\ (Group quest: optional, skip it when solo)
 [G 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* \\ Turn in [QT98246 Trying Times]
 [G 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* \\ Turn in [QT98245 Razormaw Needling]
-[OC][L 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* \\ Accept [QA98291 Death to the Dragonmaw] \\ (Group quest: optional, skip it when solo)
+[OC][L 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* after the roleplay. \\ Accept [QA98291 Death to the Dragonmaw] \\ (Group quest: optional, skip it when solo)
+[OC]Kill *Dragonmaw Reclaimers*, *Dragonmaw Soulbinders* and *Dragonmaw Infiltrator* \\ Loot the *Dragonmaw Armaments* on the ground \\ [QC98291,1 Death to the Dragonmaw] \\ [QC98291,2 Death to the Dragonmaw] \\ [QC98291,3 Death to the Dragonmaw] \\ (Group quest (3+ players): optional, skip it when solo)
 [OC][L 58.91,45.13 Wetlands]Click the *Dragonmaw Armaments* on the ground \\ Accept [QA98293 Forced Disarmament] \\ (Group quest (3+ players): optional, skip it when solo)
 [OC][L 60.62,44.79 Wetlands]Kill *Dragonmaw Reclaimers*, *Dragonmaw Soulbinders* and *Dragonmaw Infiltrator* \\ Loot the *Dragonmaw Armaments* on the ground \\ [QC98291,1 Death to the Dragonmaw] \\ [QC98291,2 Death to the Dragonmaw] \\ [QC98291,3 Death to the Dragonmaw] \\ [QC98293,1 Forced Disarmament] \\ (Group quest (3+ players): optional, skip it when solo)
 [OC][L 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* \\ Skip the follow up. It is difficult and takes a long time \\ Turn in [QT98291 Death to the Dragonmaw] \\ (Group quest: optional, skip it when solo)
@@ -163,6 +164,7 @@ Guidelime.registerGuide([==[
 [OC][L 50.05,18.17 Wetlands]Talk to *Ashlan Stonesmirk* \\ Turn in [QT88756 Bring Back a Bang] \\ (Group quest: optional, skip it when solo)
 [OC][L 49.67,18.23 Wetlands]Talk to *Motley Garmason* \\ Turn in [QT303 The Dark Iron War] \\ (Group quest: optional, skip it when solo)
 [OC][L 49.8,18.26 Wetlands]Talk to *Longbraid the Grim* \\ Turn in [QT304 A Grim Task] \\ (Group quest: optional, skip it when solo)
+[G 51.29,7.95 Wetlands]Click on *Ebenezer Rustlocke's Corpse* \\ Ensure you are on full HP before going down the Spiral Staircase. There are two Elite *Dark Iron Saboteurs*. Cast any crowd-control abilities on them when once you go down and then run past them \\ Turn in [QT631 The Thandol Span] \\ Accept [QA632 The Thandol Span] \\ Click here for a video guide: https://youtu.be/awe7f-iI-ic
 [G 49.91,18.23 Wetlands]Talk to *Rhag Garmason* \\ Turn in [QT632 The Thandol Span] \\ Accept [QA633 The Thandol Span]
 [G 43.24,92.64 Arathi Highlands]Talk to *Foggy MacKreel* \\ Jump down onto the invisible chain first, then onto the broken beam on the bridge. All classes are able to do this jump. If you are unable to do it, skip this step \\ Accept [QA647 MacKreel's Moonshine] \\ Click here for a video guide: https://youtu.be/YZn1Uy47cb8
 [OC]Keep in mind that MacKreel's Moonshine is a timed quest. You only have 15 minutes to deliver it so do not take breaks during this segment!
@@ -207,9 +209,9 @@ Guidelime.registerGuide([==[
 [OC][L 10.58,60.59 Wetlands]Talk to *Glorin Steelbrow* \\ Turn in [QT324 The Lost Ingots] \\ Accept [QA322 Blessed Arm]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 7.94,55.85 Wetlands]Talk to *Sylessa Duskwhisper* \\ Turn in [QT98208 Bloom of the Heavens] \\ Accept [QA98209 Bloom of the Heavens]
 [A Hunter][G 7.94,55.85 Wetlands]Talk to *Sylessa Duskwhisper* \\ Turn in [QT98208 Bloom of the Heavens]
-[OC][L 8.54,55.73 Wetlands]Talk to *James Halloran* \\ Turn in [QT98815 Highland Hides]
-[OC][L 8.54,55.73 Wetlands]Talk to *James Halloran* \\ Turn in [QT98072 Crocs of the Sky]
-[OC][G 8.54,55.73 Wetlands]Talk to *James Halloran* \\ Turn in [QT471 Apprentice's Duties]
+[O][L 8.54,55.73 Wetlands]Talk to *James Halloran* \\ Turn in [QT98815 Highland Hides]
+[O][L 8.54,55.73 Wetlands]Talk to *James Halloran* \\ Turn in [QT98072 Crocs of the Sky]
+[O][G 8.54,55.73 Wetlands]Talk to *James Halloran* \\ Turn in [QT471 Apprentice's Duties]
 [O][L 9.86,57.48 Wetlands]Turn in [QT474 Defeat Nek'rosh] if you completed it.
 [G 9.86,57.48 Wetlands]Talk to *Captain Stoutfist* on the top level of the keep \\ Turn in [QT98223 Old Habits]
 [OC][L 9.86,57.48 Wetlands]Talk to *Captain Stoutfist* on the top level of the keep \\ Turn in [QT98293 Forced Disarmament]

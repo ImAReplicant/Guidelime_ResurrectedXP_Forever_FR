@@ -57,7 +57,6 @@ Guidelime.registerGuide([==[
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe[TAR5479-][TAR5480-]
 [A Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe[TAR918-]
 [G 80.19,38.36 Stormwind City]Parler à *Généralissime Bolvar Fordragon*. \\ Rendre [QT94894 La menace du Crépuscule]
-[A Skyborne][O][L 80.19,38.36 Stormwind City]Après les visites listées dans votre journal, parler à *Généralissime Bolvar Fordragon* au donjon de Hurlevent \\ Rendre [QT93963 À la découverte de l'Alliance] \\ Pour reporter ce retour facultatif, cocher cette étape.
 [G 69.45,40.39 Stormwind City]Parler à *Brohann Ventrabière* \\ Rendre [QT1469 L'histoire de Rhapsody]
 [A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Réapprendre les sorts de votre familier. Apprendre Résistance au Feu (rang 4) et Résistance à l'Ombre (rang 3)[TAR2879-]

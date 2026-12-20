@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: Guidelime |cff2a9df4ResurrectedXP Forever FR|r (Alliance)
 ## Author: RestedXP (route), converted for Guidelime, traduction FR non officielle
-## Version: 1.9.3-fr.3
+## Version: 1.10.2-fr.1
 ## Dependencies: Guidelime, Questie, QuestieDB
 ## Notes: Traduction francaise du guide RestedXP Forever (Alliance) pour Guidelime.
 ## IconTexture: Interface\AddOns\Guidelime_ResurrectedXP_Forever_Alliance_FR\Media\Icon.tga
@@ -23,7 +23,7 @@ Speedrun\11 11-13 Loch Modan (Hunter).lua
 Speedrun\12 12-14 Loch Modan (Dwarf-Gnome).lua
 Speedrun\13 13-15 Westfall.lua
 Speedrun\14 14-16 Darkshore.lua
-Speedrun\15 15-16 Loch Modan.lua
+Speedrun\15 14-16 Loch Modan.lua
 Speedrun\16 16-19 Darkshore.lua
 Speedrun\17 19-20 Redridge.lua
 Speedrun\18 19-21 Darkshore-Ashenvale.lua
@@ -59,17 +59,19 @@ Speedrun\47 50-50 Stranglethorn Vale.lua
 Speedrun\48 50-51 Searing Gorge.lua
 Speedrun\49 51-51 Blasted Lands.lua
 Speedrun\50 51-52 WPL.lua
-Speedrun\51 52-52 Felwood.lua
-Speedrun\52 52-53 Feralas.lua
-Speedrun\53 53-53 Azshara.lua
-Speedrun\54 53-54 UnGoro Crater.lua
-Speedrun\55 54-55 Felwood-Winterspring.lua
-Speedrun\56 55-56 Winterspring.lua
-Speedrun\57 56-57 Burning Steppes.lua
-Speedrun\58 57-59 Western-Eastern Plaguelands.lua
-Speedrun\59 59-59 Winterspring-Silithus part 1.lua
-Speedrun\60 59-60 Winterspring-Silithus part 2.lua
-Speedrun\61 60-60 Mount Hyjal.lua
+Speedrun\51 52-52 Azshara.lua
+Speedrun\52 52-53 Felwood.lua
+Speedrun\53 52-53 Feralas.lua
+Speedrun\54 53-53 Azshara-Felwood.lua
+Speedrun\55 53-54 UnGoro Crater.lua
+Speedrun\56 54-55 Felwood-Winterspring.lua
+Speedrun\57 55-56 Winterspring.lua
+Speedrun\58 55-56 Burning Steppes.lua
+Speedrun\59 56-57 Western Plaguelands.lua
+Speedrun\60 57-59 Western-Eastern Plaguelands.lua
+Speedrun\61 57-60 Mount Hyjal.lua
+Speedrun\62 59-59 Winterspring-Silithus part 1.lua
+Speedrun\63 59-60 Winterspring-Silithus part 2.lua
 Dungeon Route\01 1-6 Shadowglen.lua
 Dungeon Route\02 1-6 Northshire.lua
 Dungeon Route\03 1-5 Coldridge Valley.lua
@@ -101,33 +103,33 @@ Dungeon Route\28 35-36 Stranglethorn Vale I.lua
 Dungeon Route\29 35-36 Desolace.lua
 Dungeon Route\30 36-37 Stranglethorn Vale II.lua
 Dungeon Route\31 37-38 Swamp of Sorrows.lua
-Dungeon Route\32 38-39 Riverglades.lua
-Dungeon Route\33 39-40 Alterac-Arathi.lua
+Dungeon Route\32 38-40 Riverglades.lua
+Dungeon Route\33 40-40 Alterac-Arathi.lua
 Dungeon Route\34 40-41 Dustwallow Marsh-RFD.lua
 Dungeon Route\35 40-41 Desolace.lua
 Dungeon Route\36 41-42 Badlands.lua
 Dungeon Route\37 42-44 STV-Swamp of Sorrows.lua
 Dungeon Route\38 44-46 Riverglades-Krol'dok.lua
 Dungeon Route\39 46-46 Uldaman.lua
-Dungeon Route\40 46-47 Tanaris-Zul'Farrak.lua
-Dungeon Route\41 47-48 Feralas.lua
-Dungeon Route\42 48-49 Tanaris-Hinterlands.lua
-Dungeon Route\43 49-50 Tanaris-Un'Goro.lua
-Dungeon Route\44 50-50 Stranglethorn Vale.lua
-Dungeon Route\45 50-51 Searing Gorge.lua
-Dungeon Route\46 51-51 Blasted Lands.lua
-Dungeon Route\47 51-52 WPL.lua
-Dungeon Route\48 52-52 Felwood.lua
-Dungeon Route\49 52-53 Feralas-Maraudon.lua
-Dungeon Route\50 53-53 Azshara.lua
-Dungeon Route\51 53-54 UnGoro Crater.lua
-Dungeon Route\52 54-55 Felwood-Winterspring.lua
-Dungeon Route\53 55-56 Winterspring.lua
-Dungeon Route\54 56-57 Burning Steppes-Blackrock Depths.lua
+Dungeon Route\40 46-48 Feralas-Zul'Farrak.lua
+Dungeon Route\41 48-49 Tanaris-Hinterlands.lua
+Dungeon Route\42 49-51 Tanaris-Un'Goro-Maraudon.lua
+Dungeon Route\43 51-51 Stranglethorn Vale.lua
+Dungeon Route\44 51-52 Searing Gorge.lua
+Dungeon Route\45 51-51 Blasted Lands.lua
+Dungeon Route\46 52-52 Western Plaguelands.lua
+Dungeon Route\47 52-53 Felwood.lua
+Dungeon Route\48 52-53 Feralas.lua
+Dungeon Route\49 53-54 Azshara-Alcaz Prison.lua
+Dungeon Route\50 54-55 Un'Goro Crater.lua
+Dungeon Route\51 55-56 Felwood-Winterspring.lua
+Dungeon Route\52 55-56 Winterspring.lua
+Dungeon Route\53 56-57 Burning Steppes-Blackrock Depths.lua
+Dungeon Route\54 57-58 Western Plaguelands.lua
 Dungeon Route\55 57-59 Western-Eastern Plaguelands.lua
-Dungeon Route\56 59-59 Winterspring-Silithus part 1.lua
-Dungeon Route\57 59-60 Winterspring-Silithus part 2.lua
-Dungeon Route\58 60-60 Mount Hyjal.lua
+Dungeon Route\56 58-60 Mount Hyjal.lua
+Dungeon Route\57 59-59 Winterspring-Silithus part 1.lua
+Dungeon Route\58 59-60 Winterspring-Silithus part 2.lua
 Riverglades\01 38-40 Riverglades I (Standalone Speedrun).lua
 Riverglades\02 38-40 Riverglades I (Standalone Dungeon).lua
 Riverglades\03 44-45 Riverglades II (Standalone Speedrun).lua

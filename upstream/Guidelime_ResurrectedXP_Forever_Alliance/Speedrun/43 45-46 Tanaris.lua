@@ -28,6 +28,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][G 52.25,28 Tanaris]Go to the marked location
 [A Hunter][OC][L 52.25,28 Tanaris]Talk to *Laziphus* \\ Stable your pet. You will tame a *Starving Blisterpaw* shortly[TAR9985-]
 [G 52.36,26.9 Tanaris]Talk to *Curgle Cranklehop* \\ Accept [QA3022 Handle With Care]
+[G 52.3,26.9 Tanaris]Talk to *Jhordy Lapforge* \\ Accept [QA97536 Gnomish Garbage]
 [G 51.57,26.76 Tanaris]Talk to *Tran'rek* \\ Turn in [QT2864 Tran'rek]
 [A IT5862<1][OC][L 52.3,28.92 Tanaris][G 52.3,28.92 Tanaris]Talk to *Gimblethorn* and withdraw the *Seaforium Booster* for *Safety First* if you banked it. \\ If the booster is not in your bank, tick this step to continue without the hand-in. \\ Withdraw [CI5862,1][TAR7799-]
 [G 50.96,27.24 Tanaris]Talk to *Shreev* \\ Turn in [QT1188 Safety First] \\ If you are postponing the hand-in because the booster is missing, tick this step.
@@ -54,16 +55,19 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 52.25,28 Tanaris]Talk to *Laziphus* \\ Withdraw your main pet from the stable \\ Tick the Dash training reminder when you retrieve your pet.[TAR9985-]
 [G 66.56,22.26 Tanaris]Talk to *Haughty Modiste* \\ Accept [QA8365 Pirate Hats Ahoy!]
 [G 66.99,22.35 Tanaris]Talk to *Yeh'kinya* \\ Accept [QA3520 Screecher Spirits]
-[G 67.06,23.89 Tanaris][G 67.11,23.98 Tanaris]Talk to *Security Chief Bilgewhizzle* and *Stoley* \\ Accept [QA8366 Southsea Shakedown] \\ Turn in [QT2872 Stoley's Debt] \\ Accept [QA2873 Stoley's Shipment]
+[G 67.06,23.89 Tanaris][G 67.11,23.98 Tanaris]Talk to *Security Chief Bilgewhizzle* and *Stoley* \\ Accept [QA8366 Southsea Shakedown] \\ Accept [QA97530 Dunemaul Dues] \\ Turn in [QT2872 Stoley's Debt] \\ Accept [QA2873 Stoley's Shipment]
 [G 67.59,23.15 Tanaris]Talk to *Wharfmaster Steamfizzle*. \\ Turn in [QT95296 Shipping and Handling] \\ Accept [QA95383 Shipping and Handling 2]
 [G 67.37,23.98 Tanaris]Talk to *Tazzik*. \\ Turn in [QT95383 Shipping and Handling 2] \\ Accept [QA95312 Coming to Collect]
 [G 51.65,27.83 Tanaris]Talk to *Fizbuz Mithril*. \\ Turn in [QT95312 Coming to Collect] \\ Accept [QA95321 Tazzik's Dues]
 [G 67.36,23.98 Tanaris]Defeat *Tazzik*. Talk to him first if he's not hostile \\ [QC95321,1 Tazzik's Dues]
 [G 67.36,23.98 Tanaris]Talk to *Tazzik*. \\ Turn in [QT95321 Tazzik's Dues]
+[OC]Use the *Crate of Radioactive Refuse* every 30 seconds as you complete the next quest \\ [QC97536,1 Gnomish Garbage][UI278194-]
 [OC]Kill passing *Rocs* for *Roc Gizzards* while hunting the Wastewander bandits. Do not make a separate trip. [QC1452,1 Rhapsody's Kalimdor Kocktail]
 [G 63.93,31.6 Tanaris][L 60.14,23.42 Tanaris]Kill *Wastewander Bandits* and *Wastewander Thieves*. Loot them for their *Wastewander Water Pouches* \\ [QC1690,1 Wastewander Justice] \\ [QC1690,2 Wastewander Justice] \\ [QC1707,1 Water Pouch Bounty]
 [G 63.93,31.6 Tanaris]Kill *Wastewander Bandits* and *Wastewander Thieves*. [QC1690,1 Wastewander Justice] \\ [QC1690,2 Wastewander Justice]
+[G 52.46,28.51 Tanaris]Use the *Crate of Radioactive Refuse* every 30 seconds \\ Complete this as you head back towards Gadgetzan. You must place them a little bit away from Gadgetzan \\ [QC97536,1 Gnomish Garbage][UI278194-]
 [OC][G 52.3,28.92 Tanaris]Go to the marked location
 [OC][L 52.3,28.92 Tanaris]Talk to *Gimblethorn* \\ Deposit the following items into your bank: \\ *Fool's Stout Report* \\ *Roc Gizzard* (If you have any)[TAR7799-]
 [G 52.46,28.51 Tanaris][G 52.49,28.45 Tanaris]Talk to *Chief Engineer Bilgewhizzle* and *Spigot Operator Luglunket* \\ Turn in [QT1690 Wastewander Justice] \\ Turn in [QT1707 Water Pouch Bounty]
+[G 52.3,26.9 Tanaris]Talk to *Jhordy Lapforge* \\ Turn in [QT97536 Gnomish Garbage]
 ]==], "RestedXP Forever Speedrun (A)")

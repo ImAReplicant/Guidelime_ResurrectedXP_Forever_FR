@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D RestedXP Forever dungeon quest guides: pick up and complete all quests for one dungeon. Converted from the RestedXP guide for Guidelime. Start at level 57 or higher for all required pickups.]
 [GA Alliance]
 [OC]You will now be directed to pick up all available quests for Scholomance
-[A IT13704<1][OC]You or somebody in your party must have the *Skeleton Key* to enter Scholomance (a Rogue with 300 lockpicking can also open the door) \\ To earn your own key, follow Commander Ashlam Valorfist's quests at Chillwind Camp in the Western Plaguelands. The optional RestedXP guide is called "Scholomance Key".
+[A IT13704<1][OC]You or somebody in your party must have the *Skeleton Key* to enter Scholomance (a Rogue with 300 lockpicking can also open the door) \\ To earn your own key, follow Commander Ashlam Valorfist's quests at Chillwind Camp in the Western Plaguelands.
 [OC]Travel to Light's Hope Chapel in Eastern Plaguelands
 [G 71.66,49.94 Eastern Plaguelands]Talk to *Betina Bigglezink* \\ Accept [QA5529 Plagued Hatchlings]
 [OC][L 71.8,48.52 Eastern Plaguelands]Talk to *Jessica Chambers* \\ Set your Hearthstone to [S Light's Hope Chapel] \\ (Skip this if your Hearthstone is already set to Light's Hope Chapel)[TAR16256-]
@@ -37,7 +37,7 @@ Loot the *Deeds* throughout Scholomance \\ *The Deed to Southshore* is located i
 [OC]Hearth to [H Light's Hope Chapel] \\ (Only if your Hearthstone is ready)
 [OC]Travel to Light's Hope Chapel in Eastern Plaguelands
 [G 71.66,49.94 Eastern Plaguelands]Talk to *Betina Bigglezink* \\ Turn in [QT5529 Plagued Hatchlings]
-[A IT13920][OC]Use the *Healthy Dragon Scale* to accept [QA5582 Healthy Dragon Scale] \\ Talk to *Betina Bigglezink* \\ Turn in [QT5582 Healthy Dragon Scale]
+[A IT13920]Use the *Healthy Dragon Scale* to accept [QA5582 Healthy Dragon Scale] \\ Talk to *Betina Bigglezink* \\ Turn in [QT5582 Healthy Dragon Scale]
 [OC]Optional: continue with [LI 57-60 23 Stratholme] to finish the *The Human, Ras Frostwhisper* quest chain
 You have completed the Scholomance quest guide. Please select a new guide
 ]==], "RestedXP Forever Dungeon Quests (A)")

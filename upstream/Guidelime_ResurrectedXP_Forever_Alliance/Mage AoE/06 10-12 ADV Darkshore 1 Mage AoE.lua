@@ -24,16 +24,12 @@ Guidelime.registerGuide([==[
 [OC][G 36.71,43.87,10 Darkshore]Go via this waypoint
 [OC][G 36.98,44.14,8 Darkshore]Go upstairs to the top floor \\ Travel toward *Wizbang*
 [G 36.98,44.14 Darkshore]Talk to *Wizbang* \\ Accept [QA983 Buzzbox 827]
-[A Cooking<10][OC]Kill the *Pygmy Tide Crawlers* you kited. Loot them for their *Crawler Legs* \\ [QC983,1 Buzzbox 827]
-[A Cooking<10][OC][G 37.44,43.12,20 Darkshore][G 37.73,41.4,20 Darkshore]Follow the lime waypoints in order
-[A Cooking<10][OC][G 37.39,40.13,10 Darkshore]Travel toward *Thundris*
-[A Cooking<10][OC][L 37.45,40.5 Darkshore]Talk to *Dalmond* \\ [V]Buy as many *Small Brown Pouches* as you need/can \\ (Only if you have at least 5s)[TAR4182-]
-[A Cooking<10][G 37.39,40.13 Darkshore]Talk to *Thundris* \\ Accept [QA954 Bashal'Aran] \\ Accept [QA958 Tools of the Highborne]
-[A Cooking10][OC]Kill the *Pygmy Tide Crawlers* you kited. Loot them for their *Crawler Legs* \\ [QC983,1 Buzzbox 827]
-[A Cooking10][OC][G 37.44,43.12,20 Darkshore][G 37.73,41.4,20 Darkshore]Follow the lime waypoints in order
-[A Cooking10][OC][G 37.39,40.13,10 Darkshore]Travel toward *Thundris*
-[A Cooking10][OC][L 37.45,40.5 Darkshore]Talk to *Dalmond* \\ [V]Buy as many *Small Brown Pouches* as you need/can \\ (Only if you have at least 5s)[TAR4182-]
-[A Cooking10][G 37.39,40.13 Darkshore][G 37.69,40.66 Darkshore]Talk to *Thundris* and *Alanndarian* \\ Accept [QA954 Bashal'Aran] \\ Accept [QA958 Tools of the Highborne] \\ Accept [QA2178 Easy Strider Living]
+[OC]Kill the *Pygmy Tide Crawlers* you kited. Loot them for their *Crawler Legs* \\ [QC983,1 Buzzbox 827]
+[OC][G 37.44,43.12,20 Darkshore][G 37.73,41.4,20 Darkshore]Follow the lime waypoints in order
+[OC][G 37.39,40.13,10 Darkshore]Travel toward *Thundris*
+[OC][L 37.45,40.5 Darkshore]Talk to *Dalmond* \\ [V]Buy as many *Small Brown Pouches* as you need/can \\ (Only if you have at least 5s)[TAR4182-]
+[G 37.39,40.13 Darkshore]Talk to *Thundris* \\ Accept [QA954 Bashal'Aran] \\ Accept [QA958 Tools of the Highborne]
+[A Cooking10][G 37.69,40.66 Darkshore]Talk to *Alanndarian* \\ Accept [QA2178 Easy Strider Living]
 [OC][G 37.85,41.39,20 Darkshore][G 38.58,42.61,20 Darkshore][G 39.05,43.23,20 Darkshore]Follow the lime waypoints in order
 [OC][G 39.37,43.49,12 Darkshore]Travel toward *Terenthis*
 [G 39.37,43.49 Darkshore][G 38.84,43.41 Darkshore]Talk to *Terenthis* and *Tharnariun* \\ Accept [QA984 How Big a Threat?] \\ Accept [QA2118 Plagued Lands]

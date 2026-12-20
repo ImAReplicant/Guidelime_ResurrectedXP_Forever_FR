@@ -83,13 +83,12 @@ Guidelime.registerGuide([==[
 [A Rogue,Warlock][G 48.17,42.94 Elwynn Forest]Talk to *Deputy Willem* \\ Turn in [QT18 Brotherhood of Thieves] (choose reward 1) \\ Accept [QA3903 Milly Osworth] \\ Accept [QA6 Bounty on Garrick Padfoot]
 [A Priest][G 48.17,42.94 Elwynn Forest]Talk to *Deputy Willem* \\ Turn in [QT18 Brotherhood of Thieves] (choose reward 2) \\ Accept [QA3903 Milly Osworth] \\ Accept [QA6 Bounty on Garrick Padfoot]
 [A Mage][G 48.17,42.94 Elwynn Forest]Talk to *Deputy Willem* \\ Turn in [QT18 Brotherhood of Thieves] (choose reward 5) \\ Accept [QA3903 Milly Osworth] \\ Accept [QA6 Bounty on Garrick Padfoot]
+[OC][L 47.19,32.18 Elwynn Forest]Talk to *Kelsey Fargo* \\ Turn in [QT91745 Mining Consultant] \\ Accept [QA91752 The Big Picture]
+[OC][L 49.21,28 Elwynn Forest]Kill *Shinyfinder Narf*. Loot him for the *Sack of "Picture" Books* \\ [QC91752,1 The Big Picture]
 [A Paladin][A IT5579][OC]Equip the *Militia Warhammer*[UI5579-]
 [A Rogue][A IT2224][OC]Equip the *Militia Dagger* \\ (If it is an upgrade)[UI2224-]
 [A Warrior][A IT1161][OC]Equip the *Militia Shortsword*[UI1161-]
-[OC][G 47.63,32.07,20 Elwynn Forest]Enter the Echo Ridge Mine
-[OC][L 47.19,32.18 Elwynn Forest]Talk to *Kelsey Fargo* \\ Turn in [QT91745 Mining Consultant] \\ Accept [QA91752 The Big Picture]
-[OC][L 49.21,28 Elwynn Forest]Kill *Shinyfinder Narf*. Loot him for the *Sack of "Picture" Books* \\ [QC91752,1 The Big Picture]
-[OC]Kill *Kobold Laborers* and *Kobold Workers*. Loot them for their *Stolen Books* \\ [QC91743,1 Rascally Rodents]
+[OC][G 47.63,32.07,10 Elwynn Forest]Enter the Echo Ridge Mine
 [G 47.78,31.54,30 Elwynn Forest]Kill *Kobold Laborers* inside Echo Ridge Mine \\ [QC21,1 Skirmish at Echo Ridge]
 [G 47.78,31.54,30 Elwynn Forest]Kill *Kobold Laborers* and *Kobold Workers*. Loot them for their *Stolen Books* \\ [QC91743,1 Rascally Rodents]
 [OC][L 49.21,28 Elwynn Forest]Kill *Shinyfinder Narf*. Loot him for the *Sack of "Picture" Books* \\ [QC91752,1 The Big Picture]
@@ -111,13 +110,13 @@ Guidelime.registerGuide([==[
 [A Dwarf,Gnome,NightElf,Skyborne,Hunter,Rogue][G 48.92,41.61 Elwynn Forest]Talk to *Marshal McBride* inside \\ Turn in [QT21 Skirmish at Echo Ridge] (choose reward 1)
 [A Human,Priest,Shaman,Mage,Warlock,Druid][G 48.92,41.61 Elwynn Forest]Talk to *Marshal McBride* inside \\ Turn in [QT21 Skirmish at Echo Ridge] (choose reward 3) \\ Accept [QA54 Report to Goldshire] \\ Accept [QA96627 The Adventurer]
 [A Dwarf,Gnome,NightElf,Skyborne,Priest,Shaman,Mage,Warlock,Druid][G 48.92,41.61 Elwynn Forest]Talk to *Marshal McBride* inside \\ Turn in [QT21 Skirmish at Echo Ridge] (choose reward 3)
-[O][L 49.6,40.41 Elwynn Forest]Talk to *Brother Paxton* \\ Turn in [QT91743 Rascally Rodents] \\ Accept [QA91745 Mining Consultant]
+[O][G 49.6,40.41 Elwynn Forest]Talk to *Brother Paxton* \\ Turn in [QT91743 Rascally Rodents] \\ Accept [QA91745 Mining Consultant] \\ If you are skipping the Mining Consultant chain, tick this step.
 [A Priest,Mage][OC][G 49.6,41.6,15 Elwynn Forest]Go via this waypoint
 [A Priest,Mage][OC][G 48.9,41.3,10 Elwynn Forest]Travel upstairs
 [A Priest,Mage][G 49.47,41.59 Elwynn Forest]Talk to *Brother Neals* upstairs \\ Turn in [QT3905 Grape Manifest] (choose reward 1)
 [A Human,Priest][G 49.81,39.49 Elwynn Forest]Talk to *Priestess Anetta* inside \\ Accept [QA5623 In Favor of the Light]
-[OC][G 47.63,32.07,20 Elwynn Forest]Enter the Echo Ridge Mine
 [OC][G 47.19,32.18 Elwynn Forest]Talk to *Kelsey Fargo* \\ Turn in [QT91745 Mining Consultant] \\ Accept [QA91752 The Big Picture]
+[OC][G 47.63,32.07,10 Elwynn Forest]Enter the Echo Ridge Mine
 [OC][L 49.21,28 Elwynn Forest]Kill *Shinyfinder Narf*. Loot him for the *Sack of "Picture" Books* \\ [QC91752,1 The Big Picture]
 [A Softcore][OC]Die and respawn at the *Spirit Healer* \\ (Only if you are on The Big Picture)[TAR6491-]
 [OC][G 48.92,41.61 Elwynn Forest]Talk to *Marshal McBride* inside \\ Turn in [QT91752 The Big Picture] \\ Accept [QA91758 Follow That Kobold!]

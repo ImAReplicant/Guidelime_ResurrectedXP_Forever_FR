@@ -39,7 +39,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][G 37.44,41.83 Darkshore]Parler à *Archéologue Hollee* \\ Accepter [QA741 Les absences du Prospecteur]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][L 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* si vous avez vaincu Murkdeep. \\ Rendre [QT4740 On recherche : Fondeboue !]
 [A !Warlock][O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT98042 Rira bien qui rira le dernier]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][L 23.7,64.51 Teldrassil]À Darnassus, parler à *Chef archéologue Grisemoustache* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][L 31.24,84.51 Darnassus]À Darnassus, parler à *Chef archéologue Grisemoustache* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
 [A NightElf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers Teldrassil[TAR3841-]
 [A NightElf,Warlock][OC][G 36.34,45.57 Darkshore]Aller à l'endroit indiqué
 [A NightElf,Warlock][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers [F]Teldrassil[TAR3841-]
@@ -106,15 +106,14 @@ Guidelime.registerGuide([==[
 [A Warlock][O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT98042 Rira bien qui rira le dernier]
 [A Warlock][OC][G 32.75,42.21,60 Darkshore]Se rendre aux quais d'Auberdine. Attendre le bateau pour le village de Rut'theran
 [A Warlock][OC][G 33.17,40.21 Darkshore]Prendre le bateau vers le village de Rut'theran
-[A Warlock][OC][L 23.7,64.51 Teldrassil]Parler à *Chef archéologue Grisemoustache* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
-[A Warlock][O][G 23.7,64.51 Teldrassil]Parler à *Chef archéologue Grisemoustache* \\ Accepter [QA942 Les absences du Prospecteur]
+[A Warlock][OC][L 31.24,84.51 Darnassus]Parler à *Chef archéologue Grisemoustache* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
+[A Warlock][O][G 31.24,84.51 Darnassus]Parler à *Chef archéologue Grisemoustache* \\ Accepter [QA942 Les absences du Prospecteur]
 [A Warlock][OC][G 29.47,41.4 Darnassus]Traverser le portail violet vers le village de Rut'theran
 [A Warlock][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué
 [A Warlock][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le point de vol du village de Rut'theran \\ Prendre le vol vers [F]Orneval[TAR3838-]
 [G 34.67,48.83 Ashenvale]Parler à *Shindrell Prestefeu* \\ Rendre [QT1134 Les Ailes-fières des Serres-Rocheuses]
 [G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Accepter [QA1054 Diminution de la menace]
-[OC][G 53.75,63.49,70 Ashenvale][G 54.17,61.69,70 Ashenvale]Suivre les points de passage lime dans l'ordre
-[OC][G 50.08,59.94,70 Ashenvale]Aller à l'endroit indiqué
+[A Warlock][A IT279981<1][OC][L 34.85,50.87 Ashenvale]Parler à *Haljan Chênecoeur* \\ Acheter *Pierre à feu et amadou* et *Bois simple* \\ You will need this for your Warlock quest soon \\ Récupérer [CI4471,1] \\ Récupérer [CI4470,1][TAR3962-]
 [OC][L 50.08,59.94 Ashenvale]Tuer quelques *Guerriers Viles-sylve* et *Totémiques Viles-sylve* avant de descendre vers *Les élémentaires d'eau* \\ Attention : les *Ursas Viles-sylve* peuvent *Rosser* en vous touchant 3 fois d'un coup \\ Vous tuerez le reste après avoir terminé la quête des brassards élémentaires \\ [QC1025,4 Une défense agressive] (5 suffisent pour le moment) \\ [QC1025,3 Une défense agressive] (4 suffisent pour le moment) \\ (cocher cette ligne à ce compte : le reste se fera plus tard)
 [G 49.79,67.21 Ashenvale]Parler à *Sentinelle Velene Heurtétoile* \\ Accepter [QA1016 Les bracelets d'élémentaire]
 [A IT5996][OC]Utiliser *Breuvage de respiration aquatique*[UI5996-]

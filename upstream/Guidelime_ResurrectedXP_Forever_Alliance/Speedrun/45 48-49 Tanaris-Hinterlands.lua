@@ -35,17 +35,22 @@ Guidelime.registerGuide([==[
 [OC][L 71.4,56.1 Dustwallow Marsh]Take the boat to Menethil Harbor
 [OC][G 9.49,59.69 Wetlands]Go to the marked location
 [OC][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to Hinterlands [F]Aerie Peak[TAR1571-]
-[G 9.75,44.47 The Hinterlands]Talk to *Gryphon Master Talonaxe* \\ Accept [QA2988 Witherbark Cages]
+[G 9.75,44.47 The Hinterlands]Talk to *Gryphon Master Talonaxe* \\ Accept [QA2988 Witherbark Cages] \\ Accept [QA86620 Fledgling Rescue]
 [O]Loot the *Wildkin Feathers* on the ground \\ These are scattered on the ground throughout all of The Hinterlands \\ [QC3661,1 Favored of Elune?]
+[O]Loot the *Lost Gryphon Eggs* on the ground \\ [QC86620,1 Fledgling Rescue]
 [G 26.94,48.59 The Hinterlands]Talk to *Rhapsody Shindigger* \\ After the turn-in, allow about 35 seconds for the roleplay before accepting Rhapsody's Tale \\ Turn in [QT1452 Rhapsody's Kalimdor Kocktail] \\ Accept [QA1469 Rhapsody's Tale]
 [O]Kill *Witherbark Trolls*. Loot them for their *Tribal Necklaces* \\ Collect [CI9259,5]
 [G 31.98,57.31 The Hinterlands]Click the *Third Witherbark Cage* \\ [QC2988,3 Witherbark Cages]
 [G 23.28,58.81 The Hinterlands][G 23.12,58.82 The Hinterlands]Click the *First Witherbark Cage* and *Second Witherbark Cage* \\ [QC2988,1 Witherbark Cages] \\ [QC2988,2 Witherbark Cages]
 [G 32.23,58.21 The Hinterlands]Kill *Witherbark Trolls*. Loot them for their *Tribal Necklaces* \\ Collect [CI9259,5]
+[G 21.5,53.7,70 The Hinterlands]Loot the *Lost Gryphon Eggs* on the ground \\ [QC86620,1 Fledgling Rescue]
 [G 14.17,45.33,25 The Hinterlands][G 14.83,44.57 The Hinterlands]Talk to *Fraggar Thundermantle* \\ Accept [QA2880 Troll Necklace Bounty] \\ Turn in [QT2880 Troll Necklace Bounty] \\ Accept [QA2877 Skulk Rock Clean-up]
-[G 9.75,44.47 The Hinterlands]Talk to *Gryphon Master Talonaxe* \\ Turn in [QT2988 Witherbark Cages] \\ Accept [QA2989 The Altar of Zul]
+[G 14.32,42.59 The Hinterlands]Talk to *Farseer Maret Firetend* \\ Accept [QA86616 Repurposed Totems]
+[G 9.75,44.47 The Hinterlands]Talk to *Gryphon Master Talonaxe* \\ Turn in [QT2988 Witherbark Cages] \\ Accept [QA2989 The Altar of Zul] \\ Turn in [QT86620 Fledgling Rescue]
 [G 40.63,59.65 The Hinterlands]Loot a *purple mushroom* underwater \\ [QC2641,1 Sprinkle's Secret Ingredient]
+[OC]Kill *Vilebranch Soothsayers*. Loot them for their *Vilebranch Totems* \\ *Vilebranch Totems* can also be looted from the ground \\ [QC86616,1 Repurposed Totems]
 [G 48.81,68.39 The Hinterlands]Clear your way to the top of The Altar of Zul. Ensure you are on full HP before you reach the top! \\ Run to the exploration location, then jump off to the side to evade the Elites at the top. Wait on the ledge until you have dropped Combat. Watch the video below for an example \\ [QC2989,1 The Altar of Zul] \\ Click here for video reference: https://youtu.be/Z4gDpWTXaFY
+[G 44.5,65.6,65 The Hinterlands]Kill *Vilebranch Soothsayers*. Loot them for their *Vilebranch Totems* \\ *Vilebranch Totems* can also be looted from the ground \\ [QC86616,1 Repurposed Totems]
 [G 57.65,42.83 The Hinterlands]Kill *Green Sludges* and *Jade Oozes* \\ [QC2877,1 Skulk Rock Clean-up] \\ [QC2877,2 Skulk Rock Clean-up]
 [G 28.1,58.1 The Hinterlands]Loot the *Wildkin Feathers* on the ground \\ These are scattered on the ground throughout all of The Hinterlands \\ [QC3661,1 Favored of Elune?]
 [A IT8704]Use the *OOX-09/HL Distress Beacon* to start the quest \\ Accept [QA485 Find OOX-09/HL!][UI8704-]
@@ -54,7 +59,7 @@ Guidelime.registerGuide([==[
 [OC][L 79.33,61.26 The Hinterlands]Escort the *Homing Robot OOX-09/HL* to safety \\ This quest can be hard. You have to fight waves of 3/4 mobs along the way. Skip this step if its too difficult \\ [QC836,1 Rescue OOX-09/HL!]
 [OC]Grind until your Hearthstone cooldown is <6min
 [OC]Loot the *Pupellyverbos Ports* on the ground \\ [QC580,1 Whiskey Slim's Lost Grog]
-[G 75.91,63.81,70 The Hinterlands]Use the *Super Snapper FX* on *Gammerita* \\ This will cause *Gammerita* to aggro you. Be ready to run away after using it \\ [QC2944,1 The Super Snapper FX][UI9328-]
+[G 75.91,63.81,70 The Hinterlands]Use the *Super Snapper FX* on *Gammerita* \\ This will cause *Gammerita* to aggro you. Be ready to run away after using it \\ If *Gammerita* is dead you can still complete this \\ [QC2944,1 The Super Snapper FX][UI9328-]
 [G 77.9,65.5 The Hinterlands]Loot the *Pupellyverbos Ports* on the ground \\ [QC580,1 Whiskey Slim's Lost Grog]
 [G 80.78,46.82 The Hinterlands]Click on *Cortello's Treasure* underwater \\ Turn in [QT626 Cortello's Riddle]
 [OC][L 47.2,65.95 The Hinterlands]Grind until your Hearthstone is off cooldown

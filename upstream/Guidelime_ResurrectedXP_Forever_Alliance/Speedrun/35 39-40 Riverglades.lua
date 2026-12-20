@@ -3,22 +3,24 @@ Guidelime.registerGuide([==[
 [D RestedXP Forever speedrun route (no dungeons), 1-60. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 40-41 Alterac/Arathi]
-[OC][G 62.71,84.21 Riverglades]Enter Farholde Keep
-[G 62.98,82.65,30 Riverglades][G 62.71,84.21,30 Riverglades][G 61.57,83.57,20 Riverglades][G 61.82,83.2 Riverglades]Talk to *Sister Rowland*. \\ Accept [QA95603 Bats in the Belfry]
+[G 61.55,80.78,30 Riverglades][G 62.98,82.65,30 Riverglades][G 62.71,84.21,30 Riverglades][G 61.57,83.57,20 Riverglades][G 61.82,83.2 Riverglades]Talk to *Sister Rowland*. \\ Accept [QA95603 Bats in the Belfry]
 [OC][G 61.28,84.83,10 Riverglades]Kill *Roosting Duskbat*. \\ [QC95603,1 Bats in the Belfry]
 [OC][G 60.63,84.98,40 Riverglades]Enter the keep
 [G 60.44,84.56,10 Riverglades]Kill *Roosting Duskbat*. \\ [QC95603,1 Bats in the Belfry]
 [G 61.57,83.57,20 Riverglades][G 61.82,83.08 Riverglades]Enter the chapel and talk to *Sister Rowland*. \\ Turn in [QT95603 Bats in the Belfry] \\ Accept [QA95613 Keeping the Light On]
-[OR][G 62.23,86.01 Riverglades]Buy 5 *Holy Candle* for 35 silver. You receive 30 silver back when you complete the quest. \\ Collect [QC95613-][CI17028,5][TAR272437-]
-[G 61.57,83.57,20 Riverglades][G 61.82,83.08 Riverglades]Enter the chapel and talk to *Sister Rowland*. \\ Turn in [QT95613 Keeping the Light On] \\ Accept [QA95615 In Memoriam]
-[G 62.11,83.57 Riverglades]Place 3 *Memorial Candles* on graves in the Farholde Keep chapel graveyard. \\ [QC95615,1 In Memoriam]
-[G 61.8,83.25 Riverglades]Talk to *Sister Rowland*. \\ Turn in [QT95615 In Memoriam]
-[G 64.62,83.58,10 Riverglades][G 64.64,84.15 Riverglades]Talk to *Barracks Master Harlan*. \\ Set your Hearthstone to [S Farholde Keep] \\ (Skip this if your Hearthstone is already set to Farholde Keep: tick it off)[TAR257595-]
-[G 64.62,82.94 Riverglades]Talk to *Cassandra Wheeler*. \\ Accept [QA95330 Love Thy Neighbor]
-[OC][G 64.57,83.5,8 Riverglades][G 66.58,83.06,30 Riverglades]Follow the lime waypoints in order
-[OC][G 66.89,81.76,10 Riverglades]Climb onto the castle walls and enter the keep through the first side entrance.
-[G 66.68,81.11 Riverglades]Talk to *Ashe Amberhall*. \\ Accept [QA94881 Curious Trinkets] \\ Accept [QA94879 Scraps of Knowledge]
-[G 66.65,81.11 Riverglades]Talk to *Demar Brant* upstairs. \\ Accept [QA94613 My Kingdom for a Horse] \\ Accept [QA94877 Saving Sunnyglade]
+[A IT17028<5][OC][L 62.23,86.01 Riverglades]Sell spare loot to *Marla Bell* until you have 35 silver for the *Holy Candle*. \\ This quest and its follow-up give quick XP. Completing them is recommended, but you can skip them. \\ (Only if you have less than 35s)[TAR272437-]
+[O][L 62.23,86.01 Riverglades]Buy 5 *Holy Candle* for 35 silver total. \\ Turning in the quest rewards 30 silver, bringing the net cost to 5 silver. \\ This quest and its follow-up give quick XP. Completing them is recommended, but you can skip them. \\ Collect [CI17028,5] \\ (Only if you have at least 35s)[TAR272437-]
+[O][L 61.82,83.08 Riverglades]Enter the chapel and talk to *Sister Rowland*. \\ Turn in [QT95613 Keeping the Light On] \\ Accept [QA95615 In Memoriam]
+[O][L 62.11,83.57 Riverglades]Place 3 *Memorial Candles* on graves in the Farholde Keep chapel graveyard. \\ [QC95615,1 In Memoriam]
+[O][L 61.8,83.25 Riverglades]Talk to *Sister Rowland*. \\ Turn in [QT95615 In Memoriam]
+[G 64.62,83.58,10 Riverglades][G 64.59,84.17 Riverglades]Talk to *Barracks Master Harlan*. \\ Set your Hearthstone to [S Farholde Keep] \\ (Skip this if your Hearthstone is already set to Farholde Keep: tick it off)[TAR257595-]
+[G 64.62,82.94 Riverglades]Talk to *Cassandra Wheeler*. \\ Restock on food and water if needed. \\ Accept [QA95330 Love Thy Neighbor]
+[OC][L 64.29,81.99 Riverglades][V]Repair your gear at *Paige Armstrong* if needed.[TAR259861-]
+[OC][G 66.62,83.12,15 Riverglades][G 66.4,83.99,15 Riverglades][G 66.89,82.6,20 Riverglades]Follow the lime waypoints in order
+[OC][G 66.89,81.76,10 Riverglades]Climb onto the castle walls and enter the keep through the upper entrance.
+[G 66.76,81.11 Riverglades]Talk to *Ashe Amberhall*. \\ Accept [QA94881 Curious Trinkets] \\ Accept [QA94879 Scraps of Knowledge]
+[OC][L 66.67,81.01 Riverglades]Talk to *Demar Brant* upstairs. \\ Turn in [QT95315 The Riverglades Report]
+[G 66.67,81.01 Riverglades]Talk to *Demar Brant* upstairs. \\ Accept [QA94613 My Kingdom for a Horse] \\ Accept [QA94877 Saving Sunnyglade]
 [OC][L 66.85,79.93 Riverglades]Leave the throne room through the upstairs exit. \\ Avoid the main entrance.
 [G 66.13,79.6 Riverglades]Talk to *Ember Bladewhisper*. \\ Accept [QA95156 Stuff 'Em and Stick 'Em]
 [G 65.63,80.76 Riverglades]Click on the *Wanted Poster*. \\ Accept [QA95991 WANTED: Ghostmaw]
@@ -28,75 +30,101 @@ Guidelime.registerGuide([==[
 [G 55.18,75.54 Riverglades]Click on the *Bundle of Hay*. \\ Kill nearby *Harvest Sentries* if needed to reach the hay. \\ [QC95156,1 Stuff 'Em and Stick 'Em]
 [G 54.33,77.88 Riverglades]Click on the *Clue*. \\ [QC94615,1 Foal Play]
 [G 54.9,73.05 Riverglades]Talk to *Benjy Wheeler*. \\ Turn in [QT94615 Foal Play] \\ Accept [QA94617 Coyote Huntin'] \\ Accept [QA94618 Wheeler's Fleeing Steeds]
+[OC]Don't do the quest at the horse yet. It's faster to do it later.
 [OC]Kill *Twilight Raider*. \\ [QC94877,1 Saving Sunnyglade]
-[G 51.08,57.23 Riverglades]Click on the *Foreman's Crate* inside the broken wheelbarrow. \\ [QC95943,1 Foreman's Plight]
-[O][L 47.31,51.31 Riverglades]Go through the water and talk to *Fuzzle*. \\ If *Fuzzle* is away, continue. You can try again later. \\ Accept [QA94961 Biting the Hand]
-[OC]If you are doing *Biting the Hand*, collect *Twilight Finger Bones* from the local Twilight mobs on the way. \\ [QC94961,1 Biting the Hand]
+[G 51.14,57.22 Riverglades]Click on the *Foreman's Crate* inside the broken wheelbarrow. \\ [QC95943,1 Foreman's Plight]
 [OC]Click on the *Twilight Pages*. \\ [QC94879,1 Scraps of Knowledge]
 [OC]Kill *Twilight Neophytes*, *Twilight Shadowmancers* and *Twilight Raiders*. Loot *Twilight Charms* from the Neophytes and Shadowmancers. \\ [QC94877,1 Saving Sunnyglade] \\ [QC94877,2 Saving Sunnyglade] \\ [QC94877,3 Saving Sunnyglade] \\ [QC94881,1 Curious Trinkets] \\ Keep the *Field Marshal's Log* if it drops.
+[O][L 47.32,51.42 Riverglades]Go through the water and talk to *Fuzzle*. \\ If *Fuzzle* is away, continue. You can try again later. \\ Accept [QA94961 Biting the Hand]
+[O]If you are doing *Biting the Hand*, collect *Twilight Finger Bones* from the local Twilight mobs on the way. \\ [QC94961,1 Biting the Hand]
+[OC]Kill *Twilight Neophytes*, *Twilight Shadowmancers* and *Twilight Raiders*. \\ Loot them for *Twilight Charm* and *Field Marshal's Log*. \\ [QC94877,3 Saving Sunnyglade] \\ [QC94877,2 Saving Sunnyglade] \\ [QC94877,1 Saving Sunnyglade] \\ [QC94881,1 Curious Trinkets] \\ Collect [CI266427,1] \\ (Only if you are not on Biting the Hand)
 [G 52.77,42.36 Riverglades]Talk to *Farmer Elbrim*. \\ Accept [QA94829 What We Lost]
-[OC][L 46.79,47.34 Riverglades]Kill *Twilight Raiders*. Loot them for *Farmers' Mementos*. \\ Collect [CI266148,5] \\ (Fewer if some already count for What We Lost)
-Place the *Farmers' Mementos* on the *Graves* west of Elbrim's Farm \\ [QC94829,1 What We Lost]
+[OC]Kill *Twilight Neophytes* and *Twilight Shadowmancers*. \\ Loot them for *Twilight Charm* and *Field Marshal's Log*. \\ [QC94877,3 Saving Sunnyglade] \\ [QC94877,2 Saving Sunnyglade] \\ [QC94881,1 Curious Trinkets] \\ Collect [CI266427,1] \\ (Only if you are not on Biting the Hand)
+[OC]Kill *Twilight Neophytes* and *Twilight Shadowmancers*. \\ Loot them for *Twilight Charm*, *Twilight Finger Bone*, and *Field Marshal's Log*. \\ [QC94877,3 Saving Sunnyglade] \\ [QC94877,2 Saving Sunnyglade] \\ [QC94881,1 Curious Trinkets] \\ [QC94961,1 Biting the Hand] \\ Collect [CI266427,1] \\ (If you took Biting the Hand)
+[OC][L 53.22,45.62 Riverglades]Kill *Twilight Raiders*. Loot them for *Farmers' Mementos*. \\ *Saving Sunnyglade* (optional) \\ Collect [CI266148,5] \\ (Fewer if some already count for What We Lost)
+[G 47.12,44.49,30 Riverglades]Place the *Farmers' Mementos* on the *Graves* west of Elbrim's Farm \\ [QC94829,1 What We Lost]
 [G 52.78,42.34 Riverglades]Talk to *Farmer Elbrim*. \\ Turn in [QT94829 What We Lost] \\ Accept [QA94858 All That's Left]
-[G 53.61,44.89 Riverglades]Kill *Converted Farmers* inside the hut. Loot them for *Damaged Locket*. \\ [QC94858,2 All That's Left]
+[G 53.61,44.89 Riverglades]Kill *Converted Farmer* inside the hut. Loot them for *Damaged Locket*. \\ [QC94858,2 All That's Left]
 [G 53.73,44.81 Riverglades]Click on the *Doll* \\ [QC94858,1 All That's Left]
 [G 52.78,42.36 Riverglades]Talk to *Farmer Elbrim*. \\ Turn in [QT94858 All That's Left]
+[OC]Kill *Twilight Neophytes*, *Twilight Shadowmancers* and *Twilight Raiders*. \\ Loot them for *Twilight Charm* and *Field Marshal's Log*. \\ [QC94877,3 Saving Sunnyglade] \\ [QC94877,2 Saving Sunnyglade] \\ [QC94877,1 Saving Sunnyglade] \\ [QC94881,1 Curious Trinkets] \\ Collect [CI266427,1] \\ (Only if you are not on Biting the Hand)
 [OC][L 49.88,46.15 Riverglades]Enter and navigate the Crypts
-[G 49.65,47.53,15 Riverglades][G 48.68,47.06,20 Riverglades][G 47.57,49.63,20 Riverglades][G 47.7,47.37 Riverglades]Drop down through the hole. \\ Talk to *Apprentice Claire*. \\ Do not attack *Clubtoe*. Attacking him flags you for PvP. \\ Accept [QA95643 Indiscriminate Purge] \\ Accept [QA95642 Abominable Magics]
-[OC][G 47.22,51.41,40 Riverglades]Go to the Twilight Ritualists and Empowered Brutes.
-[L 47.22,51.41 Riverglades]Kill *Twilight Ritualists* and *Empowered Brutes*. If you have the *Crystal Catalyst*, use it as described in the next step while working on these kills. \\ [QC95643,2 Indiscriminate Purge] \\ [QC95643,1 Indiscriminate Purge]
-[L 47.22,51.41 Riverglades]Use *Crystal Catalyst* on *Twilight Ritualists*, *Empowered Brutes*, and *Ritual Circles* to absorb their magic. \\ Using the Crystal Catalyst puts you in combat. Prioritize *Ritual Circles* over enemies, as they grant more quest progress. \\ [QC95642,1 Abominable Magics][UI269990-]
-[G 47.53,49.74,20 Riverglades][G 47.7,47.36 Riverglades]Drop down through the hole. \\ Talk to *Apprentice Claire* inside the cage. \\ Turn in [QT95643 Indiscriminate Purge] \\ Turn in [QT95642 Abominable Magics] \\ Accept [QA95562 Cut Off the Heads]
-[O][L 44.64,51.07 Riverglades]Kill *Chogg'Zac* and *Zac*. \\ *Chogg'Zac* is an elite. Group up or skip this quest if you cannot defeat him. Skipping it also skips *An Unsettling Discovery*. \\ Loot them for *Chogg's Head* and *Zac's Head*. \\ Carefully pull the *ogres* in front of him to fight them separately. \\ [QC95562,1 Cut Off the Heads] \\ [QC95562,2 Cut Off the Heads]
+[OC]Talk to *Apprentice Claire*. \\ Accept [QA95643 Indiscriminate Purge] \\ Accept [QA95642 Abominable Magics]
+[OC][L 47.57,49.63 Riverglades]Drop down through the hole. \\ Drop down slowly to avoid the *Twilight Ritualist*. \\ (Only if you are not on Indiscriminate Purge or Abominable Magics)
+[G 47.71,49.15,10 Riverglades][G 47.7,47.37 Riverglades]Keep right to avoid the *Twilight Ritualist*. \\ Talk to *Apprentice Claire*. \\ Accept [QA95643 Indiscriminate Purge] \\ Accept [QA95642 Abominable Magics]
+[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][OC][G 47.22,51.41,40 Riverglades]Go to the Twilight Ritualists and Empowered Brutes.
+[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][L 47.22,51.41 Riverglades]Kill *Twilight Ritualists* and *Empowered Brutes*. If you have the *Crystal Catalyst*, use it as described in the next step while working on these kills. \\ [QC95643,2 Indiscriminate Purge] \\ [QC95643,1 Indiscriminate Purge]
+[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][L 47.22,51.41 Riverglades]Use *Crystal Catalyst* on *Twilight Ritualists*, *Empowered Brutes*, and *Ritual Circles* to absorb their magic. \\ Using the Crystal Catalyst puts you in combat. Prioritize *Ritual Circles* over enemies, as they grant more quest progress. \\ [QC95642,1 Abominable Magics][UI269990-]
+[A Rogue,Druid][OC][G 47.22,51.41,40 Riverglades]Go to the Twilight Ritualists and Empowered Brutes. \\ Avoid fall damage when dropping down to stay stealthed.
+[A Rogue,Druid][L 47.22,51.41 Riverglades]Kill *Twilight Ritualists* and *Empowered Brutes*. If you have the *Crystal Catalyst*, use it as described in the next step while working on these kills. \\ [QC95643,2 Indiscriminate Purge] \\ [QC95643,1 Indiscriminate Purge]
+[A Rogue,Druid][L 47.22,51.41 Riverglades]Use *Crystal Catalyst* on *Twilight Ritualists*, *Empowered Brutes*, and *Ritual Circles* to absorb their magic. \\ Using the Crystal Catalyst puts you in combat. Prioritize *Ritual Circles* over enemies, as they grant more quest progress. \\ [QC95642,1 Abominable Magics][UI269990-]
+[G 47.7,47.36 Riverglades][L 47.52,49.88 Riverglades]Talk to *Apprentice Claire* inside the cage. \\ Turn in [QT95643 Indiscriminate Purge] \\ Turn in [QT95642 Abominable Magics] \\ Accept [QA95562 Cut Off the Heads]
+[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][O][L 44.64,51.07 Riverglades]Kill *Chogg'Zac*. \\ *Chogg'Zac* is an elite. Group up or skip this quest if you cannot defeat him. Skipping it also skips *An Unsettling Discovery*. \\ Loot them for *Chogg's Head* and *Zac's Head*. \\ Clear the area in front of him, then carefully pull the *ogres* one at a time. \\ [QC95562,1 Cut Off the Heads] \\ [QC95562,2 Cut Off the Heads]
+[A Rogue,Druid][O][L 44.64,51.07 Riverglades]Kill *Chogg'Zac*. \\ *Chogg'Zac* is an elite. Group up or skip this quest if you cannot defeat him. Skipping it also skips *An Unsettling Discovery*. \\ Loot them for *Chogg's Head* and *Zac's Head*. \\ Clear the area in front of him, then carefully pull the *ogres* one at a time. \\ Avoid fall damage when dropping down to stay stealthed. \\ [QC95562,1 Cut Off the Heads] \\ [QC95562,2 Cut Off the Heads]
+[OC]Talk to *Apprentice Claire*. \\ Turn in [QT95562 Cut Off the Heads] \\ Accept *An Unsettling Discovery* (optional)
+[OC][G 48.49,50.75,30 Riverglades][G 48.96,49.27,30 Riverglades][G 48.21,49,30 Riverglades]Follow the lime waypoints in order
+[OC][G 47.55,49.75,15 Riverglades]Drop down through the hole. \\ Drop down slowly to avoid the *Twilight Ritualist*.
 [O][L 47.64,47.29 Riverglades]If you obtained both heads, return to the Crypts and drop down through the hole. \\ Talk to *Apprentice Claire*. \\ Turn in [QT95562 Cut Off the Heads] \\ Accept [QA94884 An Unsettling Discovery]
-[OC][L 49.9,46.02 Riverglades]Leave the Crypts
+[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][OC][L 49.9,46.02 Riverglades]Leave the Crypts \\ (Only if you are in Sunnyglade)
+[A Rogue,Druid][OC][L 49.9,46.02 Riverglades]Leave the Crypts \\ Avoid fall damage when dropping down to stay stealthed. \\ (Only if you are in Sunnyglade)
 [O][L 49.4,44.31 Riverglades]If you took *Biting the Hand*, collect *Twilight Finger Bones* in this area. \\ [QC94961,1 Biting the Hand]
-[OC][L 47.31,51.31 Riverglades]Talk to *Fuzzle*. \\ Try accepting the quest from *Fuzzle* again. If he is still away, skip this step for now. You will have one more chance to accept it later. \\ Accept [QA94961 Biting the Hand]
+[OC][L 47.32,51.42 Riverglades]Talk to *Fuzzle*. \\ Try accepting the quest from *Fuzzle* again. If he is still away, skip this step for now. You will have one more chance to accept it later. \\ Accept [QA94961 Biting the Hand]
 [O][L 45.77,51.03 Riverglades]If you took *Biting the Hand*, collect *Twilight Finger Bones* in this area. \\ [QC94961,1 Biting the Hand]
-[OC][G 47.31,51.35 Riverglades]Talk to *Fuzzle* inside the cage. \\ Turn in [QT94961 Biting the Hand] \\ Accept [QA94963 Biting the Hand 2]
-[OC][L 45.77,51.03 Riverglades]Loop through this area \\ (Only if you are not on Biting the Hand) \\ (Only if you have not done Biting the Hand)
-[G 47.31,51.31 Riverglades]Talk to *Fuzzle*. \\ This is your final chance to accept the quest from *Fuzzle* along this route. If he is still away, wait for him to return, or tick this step off to skip the *Biting the Hand* chain and continue. \\ Accept [QA94961 Biting the Hand]
+[OC][L 45.77,51.03 Riverglades]Loop through this area \\ (Only if you are not on Biting the Hand)
+[O][L 47.32,51.42 Riverglades]Talk to *Fuzzle*. \\ This is your final chance to accept the quest from *Fuzzle* along this route. If he is still away, wait for him to return, or tick this step off to skip the *Biting the Hand* chain and continue. \\ Accept [QA94961 Biting the Hand]
 [O][L 45.77,51.03 Riverglades]Kill *Twilight Neophytes*, *Twilight Shadowmancers* and *Twilight Raiders*. Loot them for *Twilight Finger Bone*. \\ [QC94961,1 Biting the Hand] \\ If you skipped Biting the Hand, tick off the remaining Fuzzle steps.
-[O][L 47.31,51.35 Riverglades]Talk to *Fuzzle* inside the cage. \\ If *Fuzzle* is not here, wait for him to return. \\ Turn in [QT94961 Biting the Hand] \\ Accept [QA94963 Biting the Hand 2]
-[O]Escort *Fuzzle* to the treasure. Let him take the first hit. \\ At the end, kill *Fuzzle* when he turns hostile, then move out of range of the two *Redridge Thugs* he summons. \\ Complete Twilight objectives along the way, keeping *Fuzzle* in sight. \\ [QC94963,1 Biting the Hand 2]
-[O][L 41.59,47.73 Riverglades]Click on the *Treasure*. \\ Turn in [QT94963 Biting the Hand 2]
+[OC]Click on *Twilight Pages*. \\ [QC94879,1 Scraps of Knowledge] \\ (Only if Biting the Hand is complete)
+[OC]Kill *Twilight Neophytes*, *Twilight Shadowmancers* and *Twilight Raiders*. \\ Loot them for *Twilight Charm* and *Field Marshal's Log*. \\ [QC94877,3 Saving Sunnyglade] \\ [QC94877,2 Saving Sunnyglade] \\ [QC94877,1 Saving Sunnyglade] \\ [QC94881,1 Curious Trinkets] \\ Collect [CI266427,1] \\ (Only if Biting the Hand is complete)
+[OC][L 47.31,51.35 Riverglades]Talk to *Fuzzle* inside the cage. \\ If *Fuzzle* is away, skip this step for now. \\ Turn in [QT94961 Biting the Hand]
+[O][L 47.31,51.35 Riverglades]Talk to *Fuzzle* inside the cage. \\ Accept this quest manually when you are ready to escort *Fuzzle*. \\ If *Fuzzle* is away, skip this step for now. \\ Accept [QA94963 Biting the Hand 2] \\ (Only if you turned in Biting the Hand) \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
+[OC][L 45.77,51.03 Riverglades]Loop through this area \\ (Only if Biting the Hand is complete)
+[OC]Kill *Twilight Neophytes*, *Twilight Shadowmancers* and *Twilight Raiders*. \\ Loot them for *Twilight Charm* and *Field Marshal's Log*. \\ [QC94877,3 Saving Sunnyglade] \\ [QC94877,2 Saving Sunnyglade] \\ [QC94877,1 Saving Sunnyglade] \\ [QC94881,1 Curious Trinkets] \\ Collect [CI266427,1] \\ (Only if Biting the Hand is complete)
+[OC]Click on *Twilight Pages*. \\ [QC94879,1 Scraps of Knowledge] \\ (Only if Biting the Hand is complete)
+[OC]Kill *Twilight Neophytes*, *Twilight Shadowmancers* and *Twilight Raiders*. \\ Loot them for *Twilight Charm* and *Field Marshal's Log*. \\ [QC94877,3 Saving Sunnyglade] \\ [QC94877,2 Saving Sunnyglade] \\ [QC94877,1 Saving Sunnyglade] \\ [QC94881,1 Curious Trinkets] \\ Collect [CI266427,1] \\ (Only if Biting the Hand is complete)
+[OC][L 45.77,51.03 Riverglades]Loop through this area \\ (Only if you turned in Biting the Hand) \\ (Only if you are not on Biting the Hand 2)
+[OC]Kill *Twilight Neophytes*, *Twilight Shadowmancers* and *Twilight Raiders*. \\ Loot them for *Twilight Charm* and *Field Marshal's Log*. \\ [QC94877,3 Saving Sunnyglade] \\ [QC94877,2 Saving Sunnyglade] \\ [QC94877,1 Saving Sunnyglade] \\ [QC94881,1 Curious Trinkets] \\ Collect [CI266427,1] \\ (Only if you turned in Biting the Hand) \\ (Only if you are not on Biting the Hand 2)
+[OC]Click on *Twilight Pages*. \\ [QC94879,1 Scraps of Knowledge] \\ (Only if you turned in Biting the Hand) \\ (Only if you are not on Biting the Hand 2)
+[OC]Kill *Twilight Neophytes*, *Twilight Shadowmancers* and *Twilight Raiders*. \\ Loot them for *Twilight Charm* and *Field Marshal's Log*. \\ [QC94877,3 Saving Sunnyglade] \\ [QC94877,2 Saving Sunnyglade] \\ [QC94877,1 Saving Sunnyglade] \\ [QC94881,1 Curious Trinkets] \\ Collect [CI266427,1] \\ (Only if you turned in Biting the Hand) \\ (Only if you are not on Biting the Hand 2)
+[O][L 47.31,51.35 Riverglades]Talk to *Fuzzle* inside the cage. \\ If *Fuzzle* is not here, wait for him to return. \\ Turn in [QT94961 Biting the Hand] \\ Accept [QA94963 Biting the Hand 2] \\ (Accept manually when ready to escort; hold Shift at the NPC, or Guidelime accepts this quest at once)
+[O][L 41.59,47.73 Riverglades]Escort and stay with *Fuzzle* to the treasure. Let him take the first hit. \\ At the end of the escort, kill *Fuzzle* when he turns hostile. Kill the two *Redridge Thugs* he summons or move out of their range. \\ Complete Twilight objectives along the way, keeping *Fuzzle* in sight. \\ [QC94963,1 Biting the Hand 2]
+[O][L 41.59,47.73 Riverglades]Kill *Fuzzle* when he turns hostile. Kill the two *Redridge Thugs* he summons or move out of their range. \\ Click on the *Treasure*. \\ If you skipped the escort, skip this step. \\ Turn in [QT94963 Biting the Hand 2]
 [OC][L 45,49.44 Riverglades]Loop through this area
-Click on the *Twilight Pages*. \\ [QC94879,1 Scraps of Knowledge]
+Click on *Twilight Pages*. \\ [QC94879,1 Scraps of Knowledge]
 Kill *Twilight Neophytes*, *Twilight Shadowmancers* and *Twilight Raiders*. Loot *Twilight Charms* from the Neophytes and Shadowmancers. \\ [QC94877,1 Saving Sunnyglade] \\ [QC94877,2 Saving Sunnyglade] \\ [QC94877,3 Saving Sunnyglade] \\ [QC94881,1 Curious Trinkets]
 [A IT266427]Click on the *Field Marshal's Log*. \\ Accept [QA94885 Field Marshal's Log][UI266427-]
 [OR]If you still need the *Field Marshal's Log*, loot one from the Twilight mobs here. \\ [QC94885 -] \\ [CI266427,1]
 [O]Kill *Ghostmaw*. Loot it for *Ghostmaw's Fang*. \\ Ghostmaw is an elite crocodile that can be anywhere along the riverbank. Group up or skip this quest if he is too difficult. \\ You'll have more chances to kill him later. \\ [QC95991,1 WANTED: Ghostmaw]
-[OC]Kill *Mudfin Oracles* and *Mudfin Warriors* along the way. \\ [QC94614,2 Freshwater Fiends] \\ [QC94614,1 Freshwater Fiends]
+[OC]Kill *Mudfin Oracles* and *Mudfin Warriors* along the way. \\ It's faster to finish the quest later. \\ [QC94614,2 Freshwater Fiends] \\ [QC94614,1 Freshwater Fiends]
 [G 41.13,62.91 Riverglades]Talk to *Halligan Turner*. \\ Turn in [QT95330 Love Thy Neighbor] \\ Accept [QA94842 Unsavory Plant Food] \\ Accept [QA94931 Stolen Saws]
 [OC][G 42.58,62.9,40 Riverglades][G 42.51,66.4,40 Riverglades][G 44.42,68.37,40 Riverglades]Kill *Jumbo Crawfish* along the way. Loot them for *Jumbo Crawfish Shell*. \\ You'll have more chances to kill them later. \\ [QC94842,1 Unsavory Plant Food]
 [G 46.08,71.02 Riverglades]Talk to *Curly*. \\ Accept [QA94857 If a Tree Falls, and No One Hears...]
-[OC]Hearth to [H Farholde Keep] \\ (Only if your Hearthstone is ready)
-[G 64.67,82.92 Riverglades]Talk to *Christina Von Stavern*. \\ [V]Buy food and water as needed.[TAR271006-]
-[OC][G 64.57,83.5,8 Riverglades][G 66.58,83.06,30 Riverglades]Follow the lime waypoints in order
+[OC]Hearth to [H Farholde Keep] \\ (Only if Curious Trinkets is complete) \\ (Only if your Hearthstone is ready)
+[OC][L 64.67,82.92 Riverglades]Talk to *Cassandra Wheeler*. \\ [V]Buy food and water as needed. \\ (Only if you are in Farholde Keep)[TAR259863-]
+[OC][G 66.62,83.12,15 Riverglades][G 66.4,83.99,15 Riverglades][G 66.89,82.6,20 Riverglades]Follow the lime waypoints in order
 [OC][G 66.89,81.76,10 Riverglades]Climb onto the castle walls and enter the keep through the upper entrance.
-[G 66.76,81.1 Riverglades]Talk to *Ashe Amberhall*. \\ Turn in [QT94881 Curious Trinkets] \\ Accept [QA94907 A Small Favor] \\ Turn in [QT94879 Scraps of Knowledge]
-[O][L 66.76,81.1 Riverglades]If you brought *An Unsettling Discovery*, talk to *Ashe Amberhall*. \\ Turn in [QT94884 An Unsettling Discovery]
-[G 66.76,81.1 Riverglades]Talk to *Demar Brant*. \\ Turn in [QT94877 Saving Sunnyglade] \\ Accept [QA95329 Out in the Field] \\ Turn in [QT94885 Field Marshal's Log] \\ Accept [QA94887 Saving Marshal Ryan] \\ Accept [QA94886 The Western Front]
+[G 66.76,81.11 Riverglades]Talk to *Ashe Amberhall*. \\ Turn in [QT94879 Scraps of Knowledge] \\ Turn in [QT94881 Curious Trinkets] \\ Accept [QA94907 A Small Favor]
+[O][L 66.76,81.11 Riverglades]If you brought *An Unsettling Discovery*, talk to *Ashe Amberhall*. \\ Turn in [QT94884 An Unsettling Discovery]
+[G 66.67,81.01 Riverglades]Talk to *Demar Brant*. \\ Turn in [QT94877 Saving Sunnyglade] \\ Turn in [QT94885 Field Marshal's Log] \\ Accept [QA95329 Out in the Field] \\ Accept [QA94887 Saving Marshal Ryan] \\ Accept [QA94886 The Western Front]
 [O]Delete the *Field Marshal's Log* from your bags, as it's no longer needed [CI266427,0-]
 [OC][L 66.85,79.93 Riverglades]Leave the throne room through the upstairs exit. \\ Avoid the main entrance.
 [G 66.11,79.64 Riverglades]Talk to *Ember Bladewhisper*. \\ Turn in [QT95156 Stuff 'Em and Stick 'Em] \\ Accept [QA95184 The Sharpest of Blades]
 [A IT7964>7][G 66.15,79.6 Riverglades]Talk to *Ember Bladewhisper*. \\ Turn in [QT95184 The Sharpest of Blades]
 [OC]Obtain 8 *Solid Sharpening Stone* through Blacksmithing, trading, or the Auction House. \\ [QC95184,1 The Sharpest of Blades]
 [O][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ Accept [QA96081 Wound Dressings]
-[OC]Obtain 20 *Mageweave Cloth* by trading, or using the Auction House. \\ [QC96081,1 Wound Dressings]
-[O][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ If you don't want to use Mageweave cloth skip this step \\ Turn in [QT96081 Wound Dressings]
+[A IT4338<20][OC]Obtain 20 *Mageweave Cloth* by trading, or using the Auction House. \\ [QC96081,1 Wound Dressings]
+[A IT4338<20][O][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ If you don't want to use Mageweave cloth skip this step \\ Turn in [QT96081 Wound Dressings]
+[A IT4338>19][G 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ Turn in [QT96081 Wound Dressings]
 [O][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ Accept [QA96082 Doctor's Orderly] \\ Start this after bringing Brother Lowley the 20 *Mageweave Cloth* for *Wound Dressings*.
 [O][L 65.54,78.98 Riverglades]Target *Wounded Soldier* and use the item in the Active Items window. You do not need to move. \\ The bandages have a 5-second cooldown. Wait for it to expire before using them again. \\ [QC96082,1 Doctor's Orderly][UI272126-]
 [O][L 65.55,78.97 Riverglades]Talk to *Brother Lowley*. \\ Turn in [QT96082 Doctor's Orderly] \\ Accept [QA96083 Clerical Quarantine]
-[G 65.65,79.54,5 Riverglades][G 64.55,82.63,25 Riverglades][G 63.85,82.23 Riverglades]Talk to *Tessa Dawnbright*. \\ Accept [QA95561 Apple of My Eye]
+[OC][L 64.29,81.99 Riverglades][V]Repair your gear at *Paige Armstrong* if needed. \\ (Only if you are not on Apple of My Eye) \\ (Only if you are in Farholde Keep)[TAR259861-]
+[G 63.85,82.23 Riverglades]Talk to *Tessa Dawnbright*. \\ Accept [QA95561 Apple of My Eye]
 [O][G 64.68,83.24,40 Riverglades]Click on the *Fresh Apples*. \\ [QC95561,1 Apple of My Eye]
 [OC][L 63.58,85 Riverglades]Talk to *Wheatley*. \\ Turn in [QT95991 WANTED: Ghostmaw]
-[O][L 62.74,83.64 Riverglades][L 61.57,83.57 Riverglades]Talk to *Sister Rowland*. \\ Turn in [QT96083 Clerical Quarantine] \\ Accept [QA96084 Something's in the Water]
-[OC][G 61.82,83.08,15 Riverglades]Enter the chapel
+[O][L 61.57,83.57 Riverglades]Enter the chapel and talk to *Sister Rowland*. \\ Turn in [QT96083 Clerical Quarantine] \\ Accept [QA96084 Something's in the Water]
 [G 61.51,83.64,10 Riverglades]Click on the *Fresh Apples*. \\ Look beneath the apple trees. The apples can be hard to spot. \\ [QC95561,1 Apple of My Eye]
 [G 63.85,82.24 Riverglades]Talk to *Tessa Dawnbright*. \\ Turn in [QT95561 Apple of My Eye] \\ Accept [QA95913 Fit for a Princess]
 [G 63.77,81.49,10 Riverglades][G 63.98,80.91,10 Riverglades][G 63.39,80.62 Riverglades]Climb the wall and talk to *Bertrand Ironbrow*. \\ Turn in [QT95943 Foreman's Plight] \\ Accept [QA96009 High Stakes]
-[G 62.38,81.52,25 Riverglades][G 61.29,80.71,25 Riverglades][G 60.66,81.49 Riverglades]Talk to *Gretchen Mayberry*. \\ Get the Farholde Keep Flight Path [P][TAR257087-]
 [OC]Kill *Plains Coyotes*. Loot them for *Coyote Pelt*. \\ [QC95913,1 Fit for a Princess]
 [G 53.83,86.25 Riverglades]Kill *Sootfur* inside a small cave. \\ Loot it for *Sootfur's Pelt*. \\ [QC94617,1 Coyote Huntin']
 [G 54.4,83.13,30 Riverglades]Kill *Plains Coyotes*. Loot them for *Coyote Pelt*. \\ [QC95913,1 Fit for a Princess]
@@ -125,8 +153,9 @@ Escort the *Lost Horse* back to *Benjy Wheeler*. \\ Kill any *Coyote Prowlers* t
 [OC]Kill *Rog'mar Poachers*. \\ [QC94924,1 Hunting the Hunters]
 [G 60.98,51.78,40 Riverglades]Kill *Wildplains Patriarch*. Loot them for *Prized Lion Hide*. \\ [QC94925,1 A Fur Trade]
 [G 57.9,49.89,40 Riverglades]Kill *Rog'mar Poachers*. \\ [QC94924,1 Hunting the Hunters]
-[G 59.5,63.92 Riverglades]Talk to *Watcher Cornelius*. \\ Turn in [QT94924 Hunting the Hunters] \\ Accept [QA95064 Preventative Measures] \\ Accept [QA95426 Rog'mar Supplies] \\ Turn in [QT94925 A Fur Trade] \\ Accept [QA94928 A Few Furs for Friz] \\ Accept [QA96125 In Need of Relief]
+[G 59.5,63.92 Riverglades]Talk to *Watcher Cornelius*. \\ Turn in [QT94924 Hunting the Hunters] \\ Accept [QA95064 Preventative Measures] \\ Accept [QA95426 Rog'mar Supplies] \\ Turn in [QT94925 A Fur Trade] \\ Accept [QA94928 A Few Furs for Friz]
 [O][L 59.5,63.92 Riverglades]If you obtained *Ombassa's Hide*, talk to *Watcher Cornelius*. \\ Turn in [QT95986 King of the Wild Plains]
+[G 59.5,63.92 Riverglades]Talk to *Watcher Cornelius*. \\ Accept [QA96125 In Need of Relief]
 [O]Click on the *Wood Bundle*. \\ [QC96009,1 High Stakes]
 [G 41.34,64.5 Riverglades]Talk to *Hurley*. \\ Turn in [QT94857 If a Tree Falls, and No One Hears...] \\ Accept [QA94861 Helping Hands]
 [OC][L 44.42,68.37 Riverglades]Kill *Jumbo Crawfish* along the way. Loot them for *Jumbo Crawfish Shell*. \\ You'll have more chances to kill them later. \\ [QC94842,1 Unsavory Plant Food] \\ (Only if Unsavory Plant Food is not complete yet)
@@ -144,7 +173,7 @@ Click on the *Soil*. \\ [QC94843,1 From Seed to Sprout]
 [G 31.87,65.7,25 Riverglades][G 30.22,69.06 Riverglades]Talk to *Gelinda Coppergleam*. \\ Accept [QA95792 Clear 'em Out] \\ Accept [QA95934 Proof of Profit]
 [O]Kill *Cinderscale Warriors* and *Cinderscale Whelps*. \\ [QC95792,2 Clear 'em Out] \\ [QC95792,1 Clear 'em Out]
 [G 30.17,73.54 Riverglades]Click on the *Crystal*. \\ [QC95934,1 Proof of Profit]
-[O][L 31.51,73.2 Riverglades]Kill *Scaldaron*. Loot him for *Head of Scaldaron* to start a quest. \\ Scaldaron is a very difficult elite. Group up or skip this step if you cannot defeat him. \\ Skip this step if he is not there. \\ Collect [CI271612,1]
+[O][L 31.51,73.2 Riverglades]Kill *Scaldaron*. Loot him for *Head of Scaldaron* to start a quest. \\ Scaldaron is a very difficult elite. Group up or skip this step if you cannot defeat him. \\ He takes 1+ hours to respawn. Skip this step if he is not there. \\ Collect [CI271612,1]
 [A IT271612]Click on the item in the Active Items frame to accept its quest. \\ Accept [QA95935 Hail the Dragonslayer][UI271612-]
 [G 30.62,71.78,35 Riverglades]Kill *Cinderscale Warriors* and *Cinderscale Whelps*. \\ [QC95792,2 Clear 'em Out] \\ [QC95792,1 Clear 'em Out]
 [G 30.21,69.08 Riverglades]Talk to *Gelinda Coppergleam*. \\ Turn in [QT95792 Clear 'em Out] \\ Turn in [QT95934 Proof of Profit]
@@ -157,16 +186,19 @@ Click on the *Soil*. \\ [QC94843,1 From Seed to Sprout]
 [OC]Kill *Redridge Mystics*, *Redridge Trappers* and *Redridge Brutes*. \\ [QC94678,1 Gnoll Infestation] \\ [QC94678,2 Gnoll Infestation] \\ [QC94678,3 Gnoll Infestation]
 [G 18.63,69.77 Riverglades]Click on the *Crates*. \\ [QC94931,1 Stolen Saws]
 Kill *Redridge Mystics*, *Redridge Trappers* and *Redridge Brutes*. \\ [QC94678,1 Gnoll Infestation] \\ [QC94678,2 Gnoll Infestation] \\ [QC94678,3 Gnoll Infestation]
+[G 28.65,60.19,40 Riverglades][G 39.57,74.65 Riverglades]Talk to *Cedric Dalton*. \\ Turn in [QT94678 Gnoll Infestation]
+[O][L 39.57,74.65 Riverglades]If you obtained *Snargl's Snout*, talk to *Cedric Dalton*. \\ Turn in [QT94679 Snargl's Snout]
+[G 39.57,74.65 Riverglades]Talk to *Cedric Dalton*. \\ Turn in [QT95147 The Lost Scout]
 [A IT271612][OC]Use the *Head of Scaldaron* to accept [QA95935 Hail the Dragonslayer][UI271612-].
 [A IT271612][O][L 39.57,74.65 Riverglades]Talk to *Cedric Dalton*. \\ Turn in [QT95935 Hail the Dragonslayer]. Tick this step if you are leaving without the reward.
-[G 28.65,60.19,40 Riverglades][G 39.57,74.65 Riverglades]Talk to *Cedric Dalton*. \\ Turn in [QT94678 Gnoll Infestation] \\ Turn in [QT95147 The Lost Scout] \\ Accept [QA95148 Southern Watch Gnoll Report]
-[O][L 39.57,74.65 Riverglades]If you obtained *Snargl's Snout*, talk to *Cedric Dalton*. \\ Turn in [QT94679 Snargl's Snout]
+[G 39.57,74.65 Riverglades]Talk to *Cedric Dalton*. \\ Accept [QA95148 Southern Watch Gnoll Report]
 [OC][L 37.73,76.02 Riverglades]Talk to *Goren Grayfellow*. \\ [V]Sell junk and repair your gear.[TAR272435-]
 [G 41.17,62.93 Riverglades]Talk to *Halligan Turner*. \\ Turn in [QT94931 Stolen Saws] \\ Turn in [QT94843 From Seed to Sprout]
-[A Softcore][OC][L 43.93,58.31 Riverglades]Die to the murlocs and respawn at the graveyard. \\ Sit down (/sit) in combat to die faster.
+[A Softcore][OC][L 43.93,58.31 Riverglades]Die to the murlocs and respawn at the graveyard. \\ Sit down (/sit) in combat to die faster. \\ (Only if Something's in the Water is complete)
 [A Softcore][OC][L 62.05,83.56 Riverglades]Talk to the *Spirit Healer* in Farholde Keep to resurrect there[TAR6491-]
 [O][L 61.82,83.08 Riverglades]Talk to *Sister Rowland* inside the chapel. \\ Turn in [QT96084 Something's in the Water] \\ Accept [QA96085 Upstream Contamination]
 [G 63.84,82.23 Riverglades]Talk to *Tessa Dawnbright*. \\ Turn in [QT95913 Fit for a Princess] \\ Accept [QA95961 Stepped Out]
+[OC][L 63.54,85.08 Riverglades]Talk to *Wheatley*. \\ Turn in [QT95991 WANTED: Ghostmaw]
 [G 63.39,80.61 Riverglades]Talk to *Bertrand Ironbrow*. \\ Turn in [QT96009 High Stakes]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 60.66,81.49 Riverglades]Go to the marked location
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 60.66,81.49 Riverglades]Talk to *Gretchen Mayberry*. \\ Fly to [F]Stormwind[TAR257087-]

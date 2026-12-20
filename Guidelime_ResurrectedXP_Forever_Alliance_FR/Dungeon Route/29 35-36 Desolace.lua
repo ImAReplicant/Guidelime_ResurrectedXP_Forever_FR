@@ -1,14 +1,19 @@
 Guidelime.registerGuide([==[
 [N 35-36 Désolace][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 36-37 Vallée de Strangleronce II]
 [O][L 67.91,17.5 Ironforge][L 69.93,21.25 Ironforge]Parler à *Roetten Martel-de-pierre* à Forgefer (*Roetten Martel-de-pierre* patrouille dans la salle des Explorateurs) \\ Accepter [QA1453 Les affaires de Récupérateurs SA en Désolace] \\ (si vous arrivez de Northwatch aux Tarides sans cette quête, vous pouvez l'ignorer et cocher l'étape, mais ignorer *Les affaires de Récupérateurs SA en Désolace* vous prive de *Des réactifs pour les Récupérateurs* et *L'épave de Karnitol* chez *Kreldig Ungor*.)
-[A Warrior][OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Austrivage \\ (uniquement si vous êtes sur La Vigie des vents)[TAR1573-]
+[O][L 50.29,52.94 Stonetalon Mountains]Si vous arrivez de Northwatch aux Tarides : monter au nord à travers les Tarides et à l'ouest jusqu'aux Serres-Rocheuses, vers le chemin de terre au nord de la retraite du Rocher-du-Soleil (50.29,52.94), puis continuer à l'ouest jusqu'à *Litière de poche* (40.75,52.58) \\ Rester bien au nord et éviter la ville de la Horde de la retraite du Rocher-du-Soleil (surtout en hardcore)
+[O][L 50.29,52.94 Stonetalon Mountains]Monter par le chemin de terre au nord de la retraite du Rocher-du-Soleil
+[O][L 40.75,52.58 Stonetalon Mountains]Cliquer sur *Litière de poche* sur la caisse \\ Rendre [QT79192 Tort-tue] \\ Accepter [QA79980 Décaniller]
+[O][L 40.19,50.8 Stonetalon Mountains]Suivre le sentier à travers les montagnes
+[O][L 39.61,49.78 Stonetalon Mountains]Cliquer sur *Monticule de poussière* au sol \\ Rendre [QT79980 Décaniller] \\ Accepter [QA79974 Travail humide]
+[A Warrior][OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Austrivage] \\ (uniquement si vous êtes sur La Vigie des vents)[TAR1573-]
 [A Warrior][G 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ Rendre [QT1791 La Vigie des vents] \\ Accepter [QA1712 Cyclonien]
 [A Warrior][G 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ Accepter [QA1712 Cyclonien]
 [A Warrior][A Softcore][OC]Si vous êtes encore près de Bath'rah dans les monts Alterac, mourir volontairement et réapparaître à Austrivage.[TAR6491-]
-[A Warrior][A Hardcore][OC][L 42.92,85.06 Western Plaguelands]Si vous revenez de Bath'rah, aller au camp du Souffle-glacé et parler à *Bibilfaz Siffleplume* \\ Prendre le vol vers [F]Austrivage \\ (ignorer si vous êtes déjà à Forgefer) \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)[TAR12596-]
+[A Warrior][A Hardcore][OC][L 42.92,85.06 Western Plaguelands]Si vous revenez de Bath'rah, aller au camp du Souffle-glacé et parler à *Bibilfaz Siffleplume* \\ Prendre le vol vers [F Austrivage] \\ (ignorer si vous êtes déjà à Forgefer) \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)[TAR12596-]
 [A Warrior][OC][L 50.57,69.7 Hillsbrad Foothills]Depuis Austrivage, aller au quai et prendre le bateau pour Sombrivage \\ Monter votre *Secourisme* en attendant \\ (ignorer si vous êtes déjà à Forgefer) \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)
 [A Mage][OC]Se téléporter à Darnassus \\ (uniquement si vous connaissez Téléportation : Darnassus) \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)
 [A Mage][OC][L 29.47,41.4 Darnassus]Traverser le portail violet vers le village de Rut'theran \\ (uniquement si vous connaissez Téléportation : Darnassus) \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)
@@ -21,15 +26,9 @@ Guidelime.registerGuide([==[
 [OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers le pic des Serres-Rocheuses \\ (uniquement si vous êtes sur Tort-tue) \\ (ignorer si vous arrivez des Tarides) \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)[TAR3841-]
 [OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Si vous n'avez pas pris le point de vol de la Désolace plus tôt, prendre le vol vers les Serres-Rocheuses à la place \\ Prendre le vol vers la Désolace \\ (uniquement si vous n'êtes pas sur Tort-tue) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)[TAR3841-]
 [OC]Abandonner les quêtes de Dalaran suivantes que vous n'avez pas terminées \\ Abandonner Arcanes affamées \\ Abandonner Un échantillon vert \\ Abandonner Cœur de la perturbation \\ Abandonner Puissance accablante
-[O]Cocher cette étape en arrivant aux Serres-Rocheuses ou en Désolace.
-[O][L 50.29,52.94 Stonetalon Mountains]Si vous arrivez de Northwatch aux Tarides : monter au nord à travers les Tarides et à l'ouest jusqu'aux Serres-Rocheuses, vers le chemin de terre au nord de la retraite du Rocher-du-Soleil (50.29,52.94), puis continuer à l'ouest jusqu'à *Litière de poche* (40.75,52.58) \\ Rester bien au nord et éviter la ville de la Horde de la retraite du Rocher-du-Soleil (surtout en hardcore)
-[OC][L 50.29,52.94 Stonetalon Mountains]Monter par le chemin de terre au nord de la retraite du Rocher-du-Soleil
-[OC][L 40.75,52.58 Stonetalon Mountains]Cliquer sur *Litière de poche* sur la caisse \\ Rendre [QT79192 Tort-tue] \\ Accepter [QA79980 Décaniller]
-[OC][L 40.19,50.8 Stonetalon Mountains]Suivre le sentier à travers les montagnes
-[OC][L 39.61,49.78 Stonetalon Mountains]Cliquer sur *Monticule de poussière* au sol \\ Rendre [QT79980 Décaniller] \\ Accepter [QA79974 Travail humide]
-[OC][G 29.45,78.85 Stonetalon Mountains]Se rendre en Désolace
-[OC][G 67.28,15,40 Desolace]Prendre le chemin menant au comptoir de Nijel en Désolace \\ (ignorer si vous êtes déjà au comptoir de Nijel)
-[O]Cocher cette étape en arrivant au comptoir de Nijel.
+[OC][L 29.45,78.85 Stonetalon Mountains]Se rendre en Désolace
+[OC][L 67.28,15 Desolace]Prendre le chemin menant au comptoir de Nijel en Désolace \\ (ignorer si vous êtes déjà au comptoir de Nijel)
+[OC]Cocher cette étape en arrivant au comptoir de Nijel.
 [G 66.44,11.81 Desolace]Parler à *Vahlarriel Tueur-de-démons* \\ Accepter [QA1437 La recherche de Vahlarriel]
 [G 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Prendre le [P Desolace] Point de vol[TAR6706-]
 [G 66.27,6.55 Desolace]Parler à *Aubergiste Lyshaerya* \\ Lier votre pierre de foyer à [S Nijel's Point][TAR11103-]
@@ -70,7 +69,7 @@ Guidelime.registerGuide([==[
 [OC][G 53.32,29.18,25 Desolace]Entrer dans la forteresse secondaire
 [G 53.01,29.08 Desolace]Tuer *Tyranis Malem*. Le fouiller pour son *Pendentif* \\ [QC1439,1 À la recherche de Tyranis]
 [OC][G 55.31,27.45,25 Desolace]Retourner vers *Dalinda Malem*
-[OC][G 54.86,26.12 Desolace]Parler à *Dalinda Malem* \\ Rendre [QT1439 À la recherche de Tyranis]
+[G 54.86,26.12 Desolace]Parler à *Dalinda Malem* \\ Rendre [QT1439 À la recherche de Tyranis]
 [G 54.86,26.12 Desolace]Parler à *Dalinda Malem* \\ Cela lancera une quête d'escorte \\ Accepter [QA1440 Le retour vers Vahlarriel] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 58.26,30.94 Desolace]Sortir de la forteresse de la Hache-tonnerre en sécurité avec *Dalinda Malem* \\ [QC1440,1 Le retour vers Vahlarriel]
 [G 54.2,30.4,50 Desolace]Tuer *Augures de la Lame ardentes*, *Saccageurs de la Lame ardentes*, *Adeptes de la Lame ardentes* et *Gangreliges de la Lame ardentes* \\ [QC97284,1 La vengeance de Vahlarriel] \\ [QC97284,2 La vengeance de Vahlarriel] \\ [QC97284,3 La vengeance de Vahlarriel] \\ [QC97284,4 La vengeance de Vahlarriel]
@@ -112,7 +111,7 @@ Guidelime.registerGuide([==[
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1459 Des réactifs pour les Récupérateurs]
 [G 66.44,11.81 Desolace]Parler à *Vahlarriel Tueur-de-démons* \\ Rendre [QT1440 Le retour vers Vahlarriel] \\ Rendre [QT97284 La vengeance de Vahlarriel]
 [OC][G 64.66,10.54 Desolace]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Tanaris) (ignorer si vous êtes déjà aux Mille Pointes)
-[OC][L 64.66,10.54 Desolace]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F]Tanaris \\ (ignorer si vous êtes déjà aux Mille Pointes)[TAR6706-]
+[OC][L 64.66,10.54 Desolace]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F Gadgetzan] \\ (ignorer si vous êtes déjà aux Mille Pointes)[TAR6706-]
 [OC][G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes
 Cocher cette étape en arrivant aux plaines Chatoyantes (ou cocher pour la passer si vous êtes déjà à Tanaris).
 [O][L 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Rendre [QT1112 Les pièces détachées de Kravel] \\ (ignorer et cocher si vous êtes entré tôt à Northwatch sans *Les pièces détachées de Kravel*)
@@ -123,7 +122,7 @@ Cocher cette étape en arrivant aux plaines Chatoyantes (ou cocher pour la passe
 [O][L 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Accepter [QA1106 Martek l'Exilé] \\ (ignorer et cocher si vous êtes entré tôt à Northwatch sans *Le venin acide des salines* et *Les carapaces durcies*, ou si vous avez déjà accepté 1106)
 [O][L 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Accepter [QA1115 Le marchand de rumeurs] \\ (ignorer et cocher si vous n'avez pas rendu *Une livraison pour les gnomes*)
 [OC][G 51.01,29.34 Tanaris]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà aux Tarides) (ignorer si vous êtes déjà dans la vallée de Strangleronce)
-[OC][L 51.01,29.34 Tanaris]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers [F]Cabestan \\ (ignorer si vous êtes déjà aux Tarides) \\ (ignorer si vous êtes déjà dans la vallée de Strangleronce)[TAR7823-]
+[OC][L 51.01,29.34 Tanaris]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers [F Ratchet] \\ (ignorer si vous êtes déjà aux Tarides) \\ (ignorer si vous êtes déjà dans la vallée de Strangleronce)[TAR7823-]
 [OC][G 63.74,38.66 The Barrens]Aller au quai de Cabestan
 [L 63.74,38.66 The Barrens]Prendre le bateau vers la baie du Butin \\ (cocher l'étape une fois arrivé à la baie du Butin)
 [O][L 27.53,77.79 Stranglethorn Vale][TAR2859-]Après être arrivé à la baie du Butin, si vous avez encore les quêtes du Bois de la Pénombre (*En armes et prêt* / *Morbent Lagangrène*) au début de *36-37 Vallée de Strangleronce II*, parler à *Gyll* et prendre le vol vers [F Colline des sentinelles] (si connu) pour rejoindre *Sven Yorgen* dans l'ouest du Bois de la Pénombre, ou prendre la route au nord par la vallée de Strangleronce jusqu'au Bois de la Pénombre. Si vous avez ignoré ces quêtes du Bois de la Pénombre, aller plutôt au nord vers le camp des Rebelles (ou la première étape *36-37 Vallée de Strangleronce II* applicable).

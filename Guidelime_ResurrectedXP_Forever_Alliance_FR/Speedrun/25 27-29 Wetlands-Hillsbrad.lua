@@ -122,9 +122,9 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 35.05,52.55 Wetlands]Utiliser *Pierre de Goaz* près de *Gardien de Goaz* pour l'activer, puis le tuer et le fouiller pour *Pierre-clé titanesque* \\ Il se trouve sur le rebord inférieur, derrière l'endroit où se tient normalement *Grondecroc* \\ Ignorer cette étape si vous ne trouvez pas de groupe pour le tuer \\ [QC98216,1 Comprendre notre présent] \\ (uniquement si vous êtes au site de fouilles de Whelgar) \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)[UI279996-]
 [A Hunter][OC][L 38.81,52.39 Wetlands]Parler à *Prospecteur Whelgar* \\ Rendre [QT98216 Comprendre notre présent]
 [G 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Accepter [QA98245 Travail d'aiguille tranchegueule] \\ Accepter [QA98246 Période de disette]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Druid][G 47.45,47.01 Wetlands]Cliquer sur *Catapulte des Gueules-de-dragon* \\ Rendre [QT465 La manœuvre de Nek'rosh]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Druid][G 47.45,47.01 Wetlands]Clear nearby mobs first so they don't interrupt the cast. \\ Click on the *Dragonmaw Catapult* and finish the cast to turn in the quest. \\ Rendre [QT465 La manœuvre de Nek'rosh]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Druid][O][L 47.45,47.01 Wetlands]Accepter [QA474 Vaincre Nek'rosh] à la catapulte si vous êtes en groupe.
-[A Hunter,Mage,Warlock][G 47.45,47.01 Wetlands]Cliquer sur *Catapulte des Gueules-de-dragon* \\ Rendre [QT465 La manœuvre de Nek'rosh] \\ Accepter [QA474 Vaincre Nek'rosh]
+[A Hunter,Mage,Warlock][G 47.45,47.01 Wetlands]Clear nearby mobs first so they don't interrupt the cast. \\ Click on the *Dragonmaw Catapult* and finish the cast to turn in the quest. \\ Rendre [QT465 La manœuvre de Nek'rosh] \\ Accepter [QA474 Vaincre Nek'rosh]
 [A Hunter][G 53.2,56,40 Wetlands]Tuer *Chef Nek'rosh*. Le fouiller pour sa *Tête* \\ N'aggro que *Chef Nek'rosh* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ *Chef Nek'rosh* peut être ralenti \\ [QC474,1 Vaincre Nek'rosh] \\ Vidéo explicative : https://youtu.be/8PkbHJr4oH0
 [A Mage][G 53.2,56,40 Wetlands]Tuer *Chef Nek'rosh*. Le fouiller pour sa *Tête* \\ N'aggro que *Chef Nek'rosh* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ Vous pouvez split pull Nek'Rosh en l'isolant des monstres autour de lui avec *Blizzard* \\ *Chef Nek'rosh* peut être ralenti \\ *Chef Nek'rosh* est immunisé aux dégâts de Feu \\ [QC474,1 Vaincre Nek'rosh]
 [A Warlock][G 53.2,56,40 Wetlands]Tuer *Chef Nek'rosh*. Le fouiller pour sa *Tête* \\ N'aggro que *Chef Nek'rosh* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ Vous pouvez split pull Nek'Rosh en l'isolant des monstres autour de lui avec *Pluie de feu* \\ *Chef Nek'rosh* peut être ralenti \\ *Chef Nek'rosh* peut être *Effrayé* \\ *Chef Nek'rosh* est immunisé aux dégâts de Feu \\ [QC474,1 Vaincre Nek'rosh] \\ Vidéo explicative : https://youtu.be/MG-n3xRq-oo
@@ -136,17 +136,18 @@ Guidelime.registerGuide([==[
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT275 Fièvre sur le pays]
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Accepter [QA95646 Horreurs dans les hautes-terres] \\ (uniquement si vous avez rendu Fièvre sur le pays)
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Accepter [QA98283 Carnage] \\ (quête de groupe : facultative, à ignorer en solo)
-[OC]Tuer *Dragonnets*. Les fouiller pour leurs *Écailles cramoisies immaculées* \\ [QC98072,1 Crocos des cieux]
+[O]Tuer *Dragonnets*. Les fouiller pour leurs *Écailles cramoisies immaculées* \\ [QC98072,1 Crocos des cieux]
 [OC][L 61.93,37.41 Wetlands]Tuer *Griffe pourrie affolée*. Le fouiller pour *Chair de griffe pourrie malveillante* \\ Chercher au moins un membre de groupe de plus pour tuer *Chair de griffe pourrie malveillante* bientôt, pendant que vous trouvez *Chair de griffe pourrie malveillante* \\ [QC98283,1 Carnage] \\ (quête de groupe : facultative, à ignorer en solo)
 [OC][G 69.43,34.67,20 Wetlands]Entrer dans la grotte de la crête des raptors
 [G 69.8,28.92,60 Wetlands]Tuer *Tranchegueules des hautes-terres* et *Anciens tranchegueules*. Les fouiller pour leurs *Incisives de tranchegueule* \\ Fouiller *Œufs de tranchegueule* au sol \\ [QC98245,1 Travail d'aiguille tranchegueule] \\ [QC98246,1 Période de disette]
 [OC][L 69.8,28.92 Wetlands]Utiliser *Chair de griffe pourrie malveillante* sur *Pierre à offrandes* pour invoquer *Chair de griffe pourrie malveillante* dans la grotte de la crête des raptors \\ (si vous avez pris Carnage) \\ (route groupe (2+ joueurs) : uniquement si vous êtes en groupe)[UI280331-]
 [OC][L 69.8,28.92 Wetlands]Tuer *Chair de griffe pourrie malveillante*. Le fouiller pour *Tête de Carnage* \\ *Chair de griffe pourrie malveillante* est un élite niveau 30 avec 4300 pv. Il appelle à l'aide à 50% et dispose d'un étourdissement qui vous met à terre \\ [QC98283,2 Carnage] \\ (quête de groupe (2+ joueurs) : facultative, à ignorer en solo)
-[OC][G 61.93,37.41,70 Wetlands]Tuer *Dragonnets*. Les fouiller pour leurs *Écailles cramoisies immaculées* \\ [QC98072,1 Crocos des cieux]
+[O][G 61.93,37.41,70 Wetlands]Tuer *Dragonnets*. Les fouiller pour leurs *Écailles cramoisies immaculées* \\ [QC98072,1 Crocos des cieux]
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT98283 Carnage] \\ (quête de groupe : facultative, à ignorer en solo)
 [G 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Rendre [QT98246 Période de disette]
 [G 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Rendre [QT98245 Travail d'aiguille tranchegueule]
-[OC][L 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Accepter [QA98291 Mort aux Gueules-de-Dragon] \\ (quête de groupe : facultative, à ignorer en solo)
+[OC][L 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* after the roleplay. \\ Accepter [QA98291 Mort aux Gueules-de-Dragon] \\ (quête de groupe : facultative, à ignorer en solo)
+[OC]Tuer *Récupérateurs gueules-de-dragon*, *Lieurs d'âme gueules-de-dragon* et *Infitrateur gueule-de-dragon* \\ Fouiller *Armement gueule-de-dragon* au sol \\ [QC98291,1 Mort aux Gueules-de-Dragon] \\ [QC98291,2 Mort aux Gueules-de-Dragon] \\ [QC98291,3 Mort aux Gueules-de-Dragon] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
 [OC][L 58.91,45.13 Wetlands]Cliquer sur *Armement gueule-de-dragon* au sol \\ Accepter [QA98293 Désarmement forcé] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
 [OC][L 60.62,44.79 Wetlands]Tuer *Récupérateurs gueules-de-dragon*, *Lieurs d'âme gueules-de-dragon* et *Infitrateur gueule-de-dragon* \\ Fouiller *Armement gueule-de-dragon* au sol \\ [QC98291,1 Mort aux Gueules-de-Dragon] \\ [QC98291,2 Mort aux Gueules-de-Dragon] \\ [QC98291,3 Mort aux Gueules-de-Dragon] \\ [QC98293,1 Désarmement forcé] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
 [OC][L 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Passer la suite. C'est difficile et long \\ Rendre [QT98291 Mort aux Gueules-de-Dragon] \\ (quête de groupe : facultative, à ignorer en solo)
@@ -163,6 +164,7 @@ Guidelime.registerGuide([==[
 [OC][L 50.05,18.17 Wetlands]Parler à *Ashlan Rictus-de-pierre* \\ Rendre [QT88756 Retour explosif] \\ (quête de groupe : facultative, à ignorer en solo)
 [OC][L 49.67,18.23 Wetlands]Parler à *Motley Garmaçon* \\ Rendre [QT303 La guerre contre les Sombrefer] \\ (quête de groupe : facultative, à ignorer en solo)
 [OC][L 49.8,18.26 Wetlands]Parler à *Tresse-longue le Macabre* \\ Rendre [QT304 Une tâche sinistre] \\ (quête de groupe : facultative, à ignorer en solo)
+[G 51.29,7.95 Wetlands]Cliquer sur *Cadavre d'Ebenezer Bouclerouille* \\ S'assurer d'être à fond de vie avant de descendre l'escalier en spirale. Il y a deux *Saboteurs Sombrefers* élites. Lancer vos contrôles dessus en descendant puis passer en courant \\ Rendre [QT631 Le viaduc de Thandol] \\ Accepter [QA632 Le viaduc de Thandol] \\ Vidéo explicative : https://youtu.be/awe7f-iI-ic
 [G 49.91,18.23 Wetlands]Parler à *Rhag Garmaçon* \\ Rendre [QT632 Le viaduc de Thandol] \\ Accepter [QA633 Le viaduc de Thandol]
 [G 43.24,92.64 Arathi Highlands]Parler à *Foggy MacKreel* \\ Sauter d'abord sur la chaîne invisible, puis sur la poutre cassée du pont. Toutes les classes peuvent faire ce saut. Si vous n'y arrivez pas, ignorer cette étape \\ Accepter [QA647 Le tord-boyaux de MacKreel] \\ Vidéo explicative : https://youtu.be/YZn1Uy47cb8
 [OC]Attention : Le tord-boyaux de MacKreel est une quête à durée limitée. Vous avez 15 minutes pour la livrer, ne faire pas de pause pendant ce segment !
@@ -207,9 +209,9 @@ Guidelime.registerGuide([==[
 [OC][L 10.58,60.59 Wetlands]Parler à *Glorin Front-d'acier* \\ Rendre [QT324 Les lingots perdus] \\ Accepter [QA322 Béni soit ce bras]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 7.94,55.85 Wetlands]Parler à *Sylessa Murmesoir* \\ Rendre [QT98208 Fleur des cieux] \\ Accepter [QA98209 Fleur des cieux]
 [A Hunter][G 7.94,55.85 Wetlands]Parler à *Sylessa Murmesoir* \\ Rendre [QT98208 Fleur des cieux]
-[OC][L 8.54,55.73 Wetlands]Parler à *James Halloran* \\ Rendre [QT98815 Cuir des hautes-terres]
-[OC][L 8.54,55.73 Wetlands]Parler à *James Halloran* \\ Rendre [QT98072 Crocos des cieux]
-[OC][G 8.54,55.73 Wetlands]Parler à *James Halloran* \\ Rendre [QT471 Les devoirs de l'apprenti]
+[O][L 8.54,55.73 Wetlands]Parler à *James Halloran* \\ Rendre [QT98815 Cuir des hautes-terres]
+[O][L 8.54,55.73 Wetlands]Parler à *James Halloran* \\ Rendre [QT98072 Crocos des cieux]
+[O][G 8.54,55.73 Wetlands]Parler à *James Halloran* \\ Rendre [QT471 Les devoirs de l'apprenti]
 [O][L 9.86,57.48 Wetlands]Rendre [QT474 Vaincre Nek'rosh] si vous l'avez terminée.
 [G 9.86,57.48 Wetlands]Parler à *Capitaine Rudepoing* au dernier niveau du donjon \\ Rendre [QT98223 Vieilles habitudes]
 [OC][L 9.86,57.48 Wetlands]Parler à *Capitaine Rudepoing* au dernier niveau du donjon \\ Rendre [QT98293 Désarmement forcé]

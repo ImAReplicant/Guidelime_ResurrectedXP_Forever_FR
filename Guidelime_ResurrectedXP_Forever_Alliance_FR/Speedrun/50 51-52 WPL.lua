@@ -2,7 +2,7 @@ Guidelime.registerGuide([==[
 [N 51-52 Maleterres de l'Ouest][GL OFF]
 [D Route speedrun RestedXP Forever (sans donjons), 1-60. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
-[NX 52-52 Gangrebois]
+[NX 52-52 Azshara]
 [O]Parler à *Messager Tombemartel* \\ *Messager Tombemartel* patrouille dans tout Forgefer \\ Accepter [QA5090 Un appel aux armes : les Maleterres] \\ (ignorer si vous avez déjà accepté ou rendu la quête d'annonce exclusive de Hurlevent ou de Darnassus pour *Un appel aux armes : les Maleterres*)
 [OC]Se rendre à Forgefer
 [G 75.77,23.39 Ironforge]Parler à *Laris Bringuefourbi* \\ Accepter [QA4512 Un grand périple pour une petite gelée]
@@ -18,9 +18,9 @@ Guidelime.registerGuide([==[
 [A Priest][G 24.73,8.14 Ironforge]Parler à *Grand prêtre Rohan* \\ Apprendre vos sorts de classe \\ Accepter [QA8254 Aider le Cercle]
 [G 18.1,51.6 Ironforge]Parler à *Brassefeu l'aubergiste* \\ Lier votre pierre de foyer à [S Ironforge][TAR5111-]
 [OC][G 35.9,60.17 Ironforge]Aller à l'endroit indiqué
-[OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer les objets suivants de votre banque : \\ *Plume d'Indomptable* \\ *Le Preneur d'images FX* \\ *Photo de Gammerita*[TAR2461-]
-[OC][L 74.08,48.21 Ironforge]Parler à *Bubulo Acerbus* \\ Faire les quêtes de tissu de Gnomeregan. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7807-][QT7807 Un don de laine] \\ Rendre [QA7808-][QT7808 Un don de soie] \\ Rendre [QA7809-][QT7809 Un don de tisse-mage] \\ Rendre [QA7811-][QT7811 Un don d'étoffe runique]
-[OC][L 43.22,31.57 Ironforge]Parler à *Mistina Targe-acier* \\ Faire les quêtes de tissu de Forgefer. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7802-][QT7802 Un don de laine] \\ Rendre [QA7803-][QT7803 Un don de soie] \\ Rendre [QA7804-][QT7804 Un don de tisse-mage] \\ Rendre [QA7805-][QT7805 Un don d'étoffe runique]
+[O][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer les objets suivants de votre banque : \\ *Plume d'Indomptable* \\ *Le Preneur d'images FX* \\ *Photo de Gammerita*[TAR2461-]
+[O][L 74.08,48.21 Ironforge]Parler à *Bubulo Acerbus* \\ Faire les quêtes de tissu de Gnomeregan. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7807-][QT7807 Un don de laine] \\ Rendre [QA7808-][QT7808 Un don de soie] \\ Rendre [QA7809-][QT7809 Un don de tisse-mage] \\ Rendre [QA7811-][QT7811 Un don d'étoffe runique]
+[O][L 43.22,31.57 Ironforge]Parler à *Mistina Targe-acier* \\ Faire les quêtes de tissu de Forgefer. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7802-][QT7802 Un don de laine] \\ Rendre [QA7803-][QT7803 Un don de soie] \\ Rendre [QA7804-][QT7804 Un don de tisse-mage] \\ Rendre [QA7805-][QT7805 Un don d'étoffe runique]
 [O][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Armature en mithril* à l'hôtel des ventes. Vous en aurez besoin plus tard pour une quête dans le cratère d'Un'Goro \\ Ignorer cette étape si vous ne pouvez pas en obtenir un \\ Récupérer [CI10561,1][TAR9859-][TAR8720-][TAR8671-]
 [A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
 [A Hunter][G 70.89,83.62 Ironforge]Parler à *Olmin Barbe-en-feu* \\ [T]Apprendre vos sorts de classe[TAR5116-]
@@ -34,12 +34,11 @@ Guidelime.registerGuide([==[
 [OC][L 55.49,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers le pic des Aigles, dans les Hinterlands \\ (uniquement si vous êtes à Forgefer)[TAR1573-]
 [G 9.75,44.47 The Hinterlands]Parler à *Maître des griffons Hachegriffe* \\ Rendre [QT2989 L'autel de Zul]
 [G 14.83,44.57 The Hinterlands]Parler à *Fraggar Tonnemante* \\ Rendre [QT2877 Nettoyer le rocher de l'Affût]
+[OC][G 14.32,42.59 The Hinterlands]Parler à *Farseer Maret Firetend* \\ Rendre [QT86616 Repurposed Totems]
 [G 40.63,59.65 The Hinterlands]Fouiller *Tragan pourpre* sous l'eau \\ [QC2641,1 L'ingrédient secret de Sprinkle]
 [OC][G 11.07,46.15 The Hinterlands]Aller à l'endroit indiqué
 [OC][L 11.07,46.15 The Hinterlands]Parler à *Guthrum Tonnepoing* \\ Prendre le vol vers [F]Maleterres de l'Ouest[TAR8018-]
-[O][L 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5066 Un appel aux armes : les Maleterres]
-[O][L 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5091 Un appel aux armes : les Maleterres]
-[O][L 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5090 Un appel aux armes : les Maleterres]
+[OR][G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5090 Un appel aux armes : les Maleterres][QT5066-][QT5091-]
 [G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage] \\ (nécessite d'avoir d'abord rendu l'une des trois quêtes d'annonce de capitale pour *Un appel aux armes : les Maleterres* — Hurlevent, Forgefer ou Darnassus)
 [A Paladin][G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT8415 La pointe du Noroît] \\ Accepter [QA8414 La dissipation du mal]
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA5401 Brevet de l'Aube d'argent] \\ Rendre [QA5401-][QT5401 Brevet de l'Aube d'argent]

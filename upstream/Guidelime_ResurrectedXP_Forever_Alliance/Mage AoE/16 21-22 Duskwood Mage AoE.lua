@@ -8,7 +8,7 @@ Guidelime.registerGuide([==[
 [OC][L 78,48.34 Duskwood]Buy a bronze tube from Herble if you didn't get one earlier \\ Collect [CI4371,1]
 [O][L 79.8,48.03 Duskwood]If you do not have a *Bronze Tube*, tick this step off and do it later \\ Talk to *Viktori Prism'Antras* \\ Accept [QA174 Look To The Stars] \\ Turn in [QT174 Look To The Stars] \\ Accept [QA175 Look To The Stars]
 [G 75.34,48.74 Duskwood]Inside the building \\ Talk to *Elaine Carevin* \\ Accept [QA163 Raven Hill] \\ Accept [QA164 Deliveries to Sven] \\ Accept [QA165 The Hermit]
-[O][G 75.8,45.35 Duskwood]Go into the building \\ Talk to *Madame Eva* \\ Accept [QA101 The Totem of Infliction]
+[G 75.8,45.35 Duskwood]Go into the building \\ Talk to *Madame Eva* \\ Accept [QA101 The Totem of Infliction]
 [G 76.29,45.28 Duskwood]Go behind Eva \\ Buy 2 Runes of Teleportation from Alyssa \\ Collect [CI17031,2]
 [A Cooking50][G 73.83,44.05 Duskwood]Go into the Inn \\ Talk to *Chef Grual* \\ Accept [QA90 Seasoned Wolf Kabobs]
 [G 73.57,46.85 Duskwood]Talk to *Commander Althea Ebonlocke* \\ Accept [QA56 The Night Watch]
@@ -61,9 +61,8 @@ Hearth to [H Lakeshire]. Remember to buy drink if you need \\ Buy food/water if 
 [XP22 Grind to 22]
 [OC]Teleport to Stormwind
 [G 48.21,87.21 Stormwind City]Respec to AoE Frost (if you didn't talent into it originally) \\ [T]Train your class spells \\ MAKE SURE you save at least 30s for later (10s for another rune, 20s for IF tele)
-[OC][G 62.46,77.19,40 Stormwind City]Go via this waypoint
+[OC][L 63.1,74.93 Stormwind City]Go into the building. Buy another Rune of Teleportation from Kyra \\ Collect [CI17031,2]
 [OC][G 63.37,81.25,20 Stormwind City]Bank your cloth here (to do cloth turnins for extra xp later) \\ You'll eventually need 12 stacks of Wool, Silk, Mageweave and Runecloth \\ BANK YOUR LIGHT FEATHERS HERE. THIS IS SUPER IMPORTANT
-[OC][G 63.1,74.93 Stormwind City]Go into the building. Buy another Rune of Teleportation from Kyra \\ Collect [CI17031,1]
 [G 32.19,49.27,90 Elwynn Forest]Exit Stormwind
 [G 45.5,48.25,40 Elwynn Forest][G 48.82,41.65,40 Elwynn Forest][G 49.6,40.41 Elwynn Forest]Run into Northshire Abbey \\ Talk to *Brother Paxton* \\ Turn in [QT347 Rethban Ore] \\ Accept [QA346 Return to Kristoff]
 [OC]Teleport to Stormwind

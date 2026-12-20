@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 11-16 Darkshore/Loch Modan][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance,NightElf]
 [NX 17-18 Hall of Thanes]
 [G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Accept [QA3524 Washed Ashore]
@@ -19,8 +19,6 @@ Guidelime.registerGuide([==[
 [O][L 43.51,33.21 Darkshore]Kill *Foreststrider Fledglings*. Loot them for their *Strider Meat* \\ Be careful as they *Flee* at <30% health \\ Collect [CI5469,5]
 [G 36.09,51.5,60 Darkshore]Kill *Pygmy Tide Crawlers* and *Young Reef Crawlers*. Loot them for their *Crawler Legs* \\ You may need to go in the water for them \\ [QC983,1 Buzzbox 827]
 [G 36.37,50.92 Darkshore]Open the *Beached Sea Creature*. Loot it for the *Sea Creature Bones* \\ [QC3524,1 Washed Ashore]
-[A Druid][O]Level your *Herbalism* to 15 to be able to herb *Earthroot* for an important class quest soon. You can unlearn it afterwards [SK Herbalism 15] \\ If you would rather purchase 5 *Earthroot* from the Auction House later, skip this step \\ Collect 5x *Earthroot*
-[A Druid][A Herbalism15][O]Collect 5 *Earthroot* via *Herbalism* and rarely *Battered Chests* for a future class quest \\ Collect [CI2449,5]
 [OC]Use *Tharnariun's Hope* on a *Rabid Thistle Bear* \\ You can waste the trap and make the quest impossible to complete! If it happens to you you need to return to the questgiver and ask for another trap \\ [QC2118,1 Plagued Lands][UI7586-]
 [G 38.9,53.59 Darkshore]Run toward the edge of the Furbolg Camp \\ [QC984,1 How Big a Threat?]
 [OC][G 38.23,52.78,50 Darkshore]Use *Tharnariun's Hope* on a *Rabid Thistle Bear* \\ You can waste the trap and make the quest impossible to complete! If it happens to you you need to return to the questgiver and ask for another trap \\ [QC2118,1 Plagued Lands][UI7586-]
@@ -32,7 +30,7 @@ Guidelime.registerGuide([==[
 [OC][G 35.74,43.71,12 Darkshore]Travel toward *Cerellean Whiteclaw* on the dock
 [G 35.74,43.71 Darkshore]Talk to *Cerellean Whiteclaw* \\ Accept [QA963 For Love Eternal]
 [OC][L 33.59,40.36 Darkshore][L 30.94,45.79 Darkshore][L 33.03,48.13 Darkshore]Kill *Darkshore Threshers*. Loot them for their *Thresher Eyes* \\ [QC1001,1 Buzzbox 411]
-[OC][G 32.43,43.74,15 Darkshore]Travel to the end of the dock, then jump into the water
+[OC][G 31.84,46.3,40 Darkshore]Swim out to the *Skeletal Sea Turtle*
 [G 31.84,46.3 Darkshore]Open the *Skeletal Sea Turtle*. Loot it for the *Sea Turtle Remains* \\ [QC4681,1 Washed Ashore]
 [G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4681 Washed Ashore]
 [A Druid][XP12 Grind to level 12]
@@ -80,33 +78,30 @@ Guidelime.registerGuide([==[
 [OC][L 44.17,36.29 Darkshore]Talk to *Asterion* \\ Avoid killing *Wild Grells* and *Vile Sprites* en-route \\ Turn in [QT954 Bashal'Aran]
 [OC][L 44.53,36.59 Darkshore]Kill *Wild Grells* and *Vile Sprites*. Loot them for their *Grell Earrings* \\ Avoid killing *Deth'ryll Satyrs* for now \\ [QC955,1 Bashal'Aran]
 [OC][L 44.17,36.29 Darkshore]Talk to *Asterion* \\ Turn in [QT955 Bashal'Aran] \\ Accept [QA956 Bashal'Aran]
-[O][G 44.17,36.29 Darkshore]Talk to *Asterion* \\ Accept [QA956 Bashal'Aran]
 [OC]Abandon *Bashal'Aran* (the *Grell Earrings* part) \\ (Only if you did not turn it in)
 [OC][L 45.39,36.47 Darkshore]Kill *Deth'ryll Satyrs*. Loot them for the *Ancient Moonstone Seal* \\ Be aware that they do not have dynamic respawns \\ [QC956,1 Bashal'Aran] \\ (Only if you turned in the previous part)
 [OC][L 44.17,36.29 Darkshore]Talk to *Asterion* \\ Turn in [QT956 Bashal'Aran] \\ Accept [QA957 Bashal'Aran]
-[OC][L 44.17,36.29 Darkshore]Talk to *Asterion* \\ Accept [QA957 Bashal'Aran] \\ (Only if you turned in the previous part)
 [G 44.53,36.59,50 Darkshore][G 44.44,38.2,50 Darkshore][G 44.82,39.71,50 Darkshore][G 45.17,38.65,50 Darkshore][G 45.5,37.02,50 Darkshore][G 46.91,36.17,50 Darkshore][G 47.17,37.58,50 Darkshore][G 45.83,36.81,50 Darkshore][XP13 Grind to level 13]
-[A Cooking<10][OC]Kill *Moonkin*. Loot them for their Small Eggs \\ This will be used to level your *Cooking* to 10 later \\ Collect [CI6889,10] \\ (Only if you know Cooking)
+[A Cooking1][A Cooking<10][OC]Kill *Moonkin*. Loot them for their Small Eggs \\ This will be used to level your *Cooking* to 10 later \\ Collect [CI6889,10] \\ (Only if you know Cooking)
 [A Cooking10][O]Kill *Moonkin*. Loot them for their Small Eggs \\ This will be used to level your *Cooking* to 50 later \\ Don't go out of your way to farm this now. Just remember to hold onto the eggs and start thinking how many skillups you still need to reach 50 cooking \\ Collect [CI6889,50] \\ (Only if your Cooking skill is below 50)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 47.31,48.68 Darkshore]Travel up to the *Mysterious Red Crystal* \\ Be careful of the two group of 2 *Raging Moonkins* west of the *Mysterious Red Crystal* as the duos closest to each other are leashed together \\ [QC4811,1 The Red Crystal]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC]Hearth to [H Auberdine] \\ (Only if your Hearthstone is ready)
 [A Druid][OC]Hearth to [H Auberdine] \\ (Only if your Hearthstone is ready)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 37.7,43.39 Darkshore]Return to Auberdine \\ (Only if your Hearthstone is on cooldown)
 [A Druid][OC][G 37.7,43.39 Darkshore]Return to Auberdine
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4811 The Red Crystal] \\ Accept [QA4812 As Water Cascades]
-[A Hunter][OC][L 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4811 The Red Crystal] \\ Accept [QA4812 As Water Cascades] \\ (Skip if you are already level 14 or higher)
-[A Hunter][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4811 The Red Crystal] \\ Accept [QA4812 As Water Cascades] \\ (Only if this is an upgrade for your current gear: otherwise tick it off)
-[A Hunter,Druid][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Accept [QA4812 As Water Cascades]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Hunter][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4811 The Red Crystal] \\ Accept [QA4812 As Water Cascades]
+[A Druid][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Accept [QA4812 As Water Cascades]
 [G 37.77,44 Darkshore]Use the *Empty Water Tube* at the Auberdine moonwell \\ [QC4812,1 As Water Cascades][UI14338-]
-[A Cooking<10][OC]Kill *Moonkin*. Loot them for their Small Eggs \\ This will be used to level your *Cooking* to 10 later \\ Collect [CI6889,10] \\ (If you already turned in The Red Crystal) \\ (Only if you know Cooking)
+[A Cooking1][A Cooking<10][OC]Kill *Moonkin*. Loot them for their Small Eggs \\ This will be used to level your *Cooking* to 10 later \\ Collect [CI6889,10] \\ (If you already turned in The Red Crystal) \\ (Only if you know Cooking)
 [A Cooking10][OC]Kill *Moonkin*. Loot them for their Small Eggs \\ This will be used to level your *Cooking* to 50 later \\ Don't go out of your way to farm this now. Just remember to hold onto the eggs and start thinking how many skillups you still need to reach 50 cooking \\ Collect [CI6889,50] \\ (If you already turned in The Red Crystal) \\ (Only if your Cooking skill is below 50)
 [G 47.31,48.68 Darkshore]Click the *Mysterious Red Crystal* \\ Be careful of the two group of 2 *Raging Moonkins* west of the *Mysterious Red Crystal* as the duos closest to each other are leashed together \\ Turn in [QT4812 As Water Cascades] \\ Accept [QA4813 The Fragments Within]
-[A Cooking<10][OC][L 46.92,48.63 Darkshore]Kill *Moonkin*. Loot them for their Small Eggs \\ This will be used to level your *Cooking* to 10 later \\ Collect [CI6889,10] \\ (If you already turned in The Red Crystal) \\ (Only if you know Cooking)
+[A Cooking1][A Cooking<10][OC][L 46.92,48.63 Darkshore]Kill *Moonkin*. Loot them for their Small Eggs \\ This will be used to level your *Cooking* to 10 later \\ Collect [CI6889,10] \\ (If you already turned in The Red Crystal) \\ (Only if you know Cooking)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][OC]Hearth to [H Auberdine] \\ (Only if your Hearthstone is ready)
 [A Druid][OC]Hearth to [H Auberdine] \\ (Only if your Hearthstone is ready)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][OC][L 37.7,43.39 Darkshore]Return to Auberdine \\ (Only if your Hearthstone is on cooldown)
 [A Druid][OC][L 37.7,43.39 Darkshore]Return to Auberdine
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4813 The Fragments Within] (choose *Oakthrush Staff* (reward 3))
+[A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4813 The Fragments Within] (choose *Oakthrush Staff* (reward 3))
+[A Rogue][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4813 The Fragments Within] (choose *Curvewood Dagger* (reward 2) to save a *Dagger* for your *Poisons* quest later)
 [A Warrior,Druid][A IT15397][OC]Equip the *Oakthrush Staff* \\ (If it is an upgrade)[UI15397-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Turn in [QT982 Deep Ocean, Vast Sea]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 39.27,53.09,50 Darkshore]Kill *Blackwood Pathfinders* and *Blackwood Windtalkers* \\ [QC985,1 How Big a Threat?] \\ [QC985,2 How Big a Threat?]
@@ -132,18 +127,15 @@ Guidelime.registerGuide([==[
 [A Hunter][A IT15397][OC]Equip the *Oakthrush Staff* \\ (If it is an upgrade)[UI15397-]
 [G 37.77,44 Darkshore]Use the *Empty Water Tube* at the Auberdine moonwell \\ [QC4812,1 As Water Cascades][UI14338-]
 [OC][L 38.84,43.42 Darkshore]Talk to *Tharnariun Treetender* \\ Turn in [QT2138 Cleansing of the Infected] \\ Accept [QA2139 Tharnariun's Hope]
-[O][G 38.84,43.42 Darkshore]Talk to *Tharnariun Treetender* \\ Accept [QA2139 Tharnariun's Hope]
 [G 39.37,43.48 Darkshore]Talk to *Terenthis* \\ Turn in [QT985 How Big a Threat?] \\ Accept [QA986 A Lost Master]
 [OC][G 39.28,43.12,6 Darkshore]Go via this waypoint
 [OC][G 39.16,43.19,6 Darkshore]Go upstairs
 [G 39.04,43.56 Darkshore]Talk to *Sentinel Elissa Starbreeze* upstairs \\ Accept [QA965 The Tower of Althalaxx]
-[A Cooking<50][A IT6889][OC][G 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ [V]Buy *Mild Spices* from him until you have *Mild Spices* equal or more than the amount of *Small Eggs* that you currently have \\ Collect 50x *Mild Spices* \\ Collect 50x *Small Egg*[TAR6301-]
+[A Cooking1][A Cooking<50][A IT6889][OC][G 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ [V]Buy *Mild Spices* from him until you have *Mild Spices* equal or more than the amount of *Small Eggs* that you currently have \\ Collect 50x *Mild Spices* \\ Collect 50x *Small Egg*[TAR6301-]
 [G 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Buy a *Shiny Bauble* and three *Nightcrawlers* from him. You will need them for a quest in Stormwind soon \\ Collect [CI6529,1] \\ Collect [CI6530,3][TAR6301-]
-[O][L 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Turn in [QT982 Deep Ocean, Vast Sea] \\ Only do this if the quest is ready with both lockboxes; otherwise tick this return step off.
-[G 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Accept [QA982 Deep Ocean, Vast Sea]
 [OC][L 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Turn in [QT982 Deep Ocean, Vast Sea]
-[A Cooking<50][A IT6889][OC][G 37.51,41.67 Darkshore]Go to the marked location
-[A Cooking<50][A IT6889][L 37.51,41.67 Darkshore]Travel toward the *Campfire* on the ground \\ Start *Cooking* *Herb Baked Eggs*. Do this until your *Cooking* has reached at least level 10 \\ Continue leveling your *Cooking* until you run out of *Small Eggs* \\ There is a quest in Duskwood later requiring your *Cooking* to be 50 or higher. You can also cook this when you get on the boat soon \\ Skip this step once you've made all *Herb Baked Eggs*
+[A Cooking1][A Cooking<50][A IT6889][OC][G 37.51,41.67 Darkshore]Go to the marked location
+[A Cooking1][A Cooking<50][A IT6889][OC][L 37.51,41.67 Darkshore]Travel toward the *Campfire* on the ground \\ Start *Cooking* *Herb Baked Eggs*. Do this until your *Cooking* has reached at least level 10 \\ Continue leveling your *Cooking* until you run out of *Small Eggs* \\ There is a quest in Duskwood later requiring your *Cooking* to be 50 or higher. You can also cook this when you get on the boat soon \\ Skip this step once you've made all *Herb Baked Eggs*
 [A IT5469>4][A Cooking10][G 37.7,40.7 Darkshore]Talk to *Alanndarian Nightsong* \\ Accept [QA2178 Easy Strider Living] \\ Turn in [QT2178 Easy Strider Living]
 [OC][L 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT958 Tools of the Highborne]
 [G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Accept [QA97914 Expanding Horizons]
@@ -191,9 +183,8 @@ Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 De
 [G 62.8,54.6,10 Dun Morogh]Kite *Vagash* into the *Dun Morogh Mountaineer* \\ Make sure you deal at least 50% damage to him \\ [QC314,1 Protecting the Herd]
 [G 63.08,49.85 Dun Morogh]Talk to *Rudra Amberstill* \\ Turn in [QT314 Protecting the Herd]
 [G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Accept [QA96392 Farsen's Watch]
-[OC][L 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* to view his farsight \\ You can cancel the Farsight once the objective completes
-[OC]Press ESCAPE to cancel the Farsight
-[G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Press ESCAPE to cancel the Farsight \\ Turn in [QT96392 Farsen's Watch]
+[G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* and choose the option to view Farsight. Once the objective completes, press Escape to close the view. \\ [QC96392,1 Farsen's Watch]
+[G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Turn in [QT96392 Farsen's Watch]
 [G 77.9,62.3 Dun Morogh]Kill *Dark Iron Spies*. Loot them for the *Dark Iron Map* \\ Use the *Dark Iron Map* to start the quest \\ Accept [QA96391 Underground Map][UI274268-]
 [G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Turn in [QT96391 Underground Map] \\ Accept [QA96393 Old Ironforge Incursion]
 [OC][G 16.49,58.42,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 20.75,64.33,20 Loch Modan][G 21.39,66.36,20 Loch Modan]Follow the lime waypoints in order
@@ -203,9 +194,8 @@ Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 De
 [OC][G 23.12,73.93,12 Loch Modan]Enter the Bunker. Go to the top floor
 [G 23.23,73.67 Loch Modan]Talk to *Captain Rugelfuss* inside the bunker \\ Accept [QA267 The Trogg Threat]
 [G 26.67,56.94 Loch Modan]Kill *Stonesplinter Troggs* and *Stonesplinter Scouts*. Loot them for their *Trogg Stone Teeth* \\ Be careful as *Stonesplinter Scouts* cast *Shoot* (Ranged Cast: Deals 14-20 damage) \\ This is a hyperspawn area. You should not need to move from here \\ [QC224,1 In Defense of the King's Lands] \\ [QC224,2 In Defense of the King's Lands] \\ [QC267,1 The Trogg Threat]
-[G 26.67,56.94 Loch Modan]Kill *Stonesplinter Troggs* and *Stonesplinter Scouts* here. \\ [QC224,1 In Defense of the King's Lands] \\ [QC224,2 In Defense of the King's Lands]
 [OC]Travel to Thelsamar
-[O][L 36.72,41.97 Loch Modan]If *Mountaineer Kadrell* offers it, accept [QA1339 Mountaineer Stormpike's Task]. Tick this step if he does not offer it.
+[OC][L 36.72,41.97 Loch Modan]If *Mountaineer Kadrell* offers it, accept [QA1339 Mountaineer Stormpike's Task]. Tick this step if he does not offer it.
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Talk to *Mountaineer Kadrell* \\ *Mountaineer Kadrell* patrols the road through Thelsamar \\ Accept [QA416 Rat Catching]
 [G 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Get the [P Thelsamar] flight path[TAR1572-]
 [OC]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ Save any Chunks of Boar Meat to use for leveling *Cooking* later \\ Don't go out of your way to complete this right now. You'll come back to Loch Modan soon
@@ -216,7 +206,8 @@ Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 De
 [OC]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ Save any Chunks of Boar Meat to use for leveling *Cooking* later \\ Don't go out of your way to complete this right now. You'll come back to Loch Modan soon \\ (Skip if you are already in Algaz Station)
 [OC][G 23.49,18.01,15 Loch Modan]Travel to Algaz Station
 [OC][G 24.28,17.96,12 Loch Modan]Enter the Bunker. Go to the top floor
-[G 24.76,18.4 Loch Modan]Talk to *Mountaineer Stormpike* inside the bunker \\ Turn in [QT1339 Mountaineer Stormpike's Task] \\ Turn in [QT353 Stormpike's Delivery] \\ Accept [QA307 Filthy Paws]
+[O][L 24.76,18.4 Loch Modan]Talk to *Mountaineer Stormpike* inside the bunker \\ If you picked up the optional quest, turn in [QT1339 Mountaineer Stormpike's Task]. If you did not take it, tick this step.
+[G 24.76,18.4 Loch Modan]Talk to *Mountaineer Stormpike* inside the bunker \\ Turn in [QT353 Stormpike's Delivery] \\ Accept [QA307 Filthy Paws]
 [OC][G 37.71,16.84,50 Loch Modan]Kill *Tunnel Rats*. Loot them for their *Ears* \\ [QC416,1 Rat Catching]
 [OC][G 35.5,18.9,20 Loch Modan]Enter the Silver Stream Mine
 [G 35.93,22.55 Loch Modan]Open the *Miners' League Crates* inside the mine. Loot them for the *Miners' Gear* \\ [QC307,1 Filthy Paws]
@@ -252,10 +243,10 @@ Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 De
 [G 54.72,38.15 Loch Modan]Kill *Loch Crocolisks*. Loot them for their *Meat* and *Skin* \\ [QC385,1 Crocolisk Hunting] \\ [QC385,2 Crocolisk Hunting]
 [G 81.76,61.66 Loch Modan]Talk to *Marek Ironheart* \\ Turn in [QT385 Crocolisk Hunting] \\ Turn in [QT86758 Twisting the Knife]
 [OC][L 83.49,65.4 Loch Modan]Talk to *Daryl the Youngling* \\ Accept [QA258 A Hunter's Challenge] \\ (Skip if you are already level 16 or higher)
-[OC][L 69.45,39.18 Loch Modan]Kill *Elder Mountain Boars* \\ You must complete this quest and return to *Daryl the Youngling* with 12 minutes. If you fail the quest, abandon it and pick it up again \\ [QC258,1 A Hunter's Challenge]
+[OC][L 69.45,39.18 Loch Modan]Kill *Elder Mountain Boars* \\ You must complete this quest and return to *Daryl the Youngling* within 12 minutes. If you fail the quest, abandon it and pick it up again \\ [QC258,1 A Hunter's Challenge]
 [OC][L 83.28,62.97 Loch Modan]Travel toward *Daryl the Youngling* \\ (If you took A Hunter's Challenge)
 [OC][L 83.49,65.4 Loch Modan]Talk to *Daryl the Youngling* \\ Turn in [QT258 A Hunter's Challenge]
-[XP16-2360 Grind untill you're 2360 xp away from level 16 (12.040/14.400)]
+[XP16-2360 Grind until you're 2360 xp away from level 16 (12.040/14.400)]
 [A Softcore][OC]Jump out of the lodge and die to the mobs below \\ Die and respawn at the Thelsamar graveyard
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Talk to *Jern Hornhelm* \\ Turn in [QT298 Excavation Progress Report] \\ Accept [QA301 Report to Ironforge]
 [G 40.28,39.28,5 Loch Modan][G 39.62,39.64 Loch Modan]Talk to *Khara Deepwater* \\ Turn in [QT86614 Silver of the Waves]

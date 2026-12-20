@@ -21,7 +21,7 @@ Guidelime.registerGuide([==[
 [OC]AoE *Grizzled Thistle Bears*. Loot them for their *Grizzled Scalps* \\ *Grizzled Thistle Bears* share spawns with *Moonstalker Sires* and *Giant Foreststriders* \\ [QC1003,1 Buzzbox 525]
 [OC]Keep an eye out for *Strider Clutchmother*[TAR2172-]
 [G 35.72,83.69 Darkshore]Talk to *Remtravel* to start the escort \\ Turn in [QT729 The Absent Minded Prospector] \\ Accept [QA731 The Absent Minded Prospector]
-[G 38.65,87.34 Darkshore]Escort *Remtravel* \\ When the *Gravelflint Bonesnapper* and *Gravelflint Geomancer* spawn, let the *Gravelflint Geomancer* cast *Fireball* on *Remtravel*, then cast *Polymorph* on it. Kill the *Gravelflint Bonesnapper* and then the *Gravelflint Geomancer* \\ [QC731,1 The Absent Minded Prospector]
+[G 35.72,83.69 Darkshore]Escort *Remtravel* \\ When the *Gravelflint Bonesnapper* and *Gravelflint Geomancer* spawn, let the *Gravelflint Geomancer* cast *Fireball* on *Remtravel*, then cast *Polymorph* on it. Kill the *Gravelflint Bonesnapper* and then the *Gravelflint Geomancer* \\ [QC731,1 The Absent Minded Prospector]
 [OC]AoE *Moonstalker Sires*. Loot them for their *Fine Moonstalker Pelts* \\ *Moonstalker Sires* share spawns with *Grizzled Thistle Bears* and *Giant Foreststriders* \\ [QC986,1 A Lost Master]
 [OC]AoE *Grizzled Thistle Bears*. Loot them for their *Grizzled Scalps* \\ *Grizzled Thistle Bears* share spawns with *Moonstalker Sires* and *Giant Foreststriders* \\ [QC1003,1 Buzzbox 525]
 [G 38.65,87.34 Darkshore]Travel to The Master's Glaive \\ [QC944,1 The Master's Glaive]
@@ -60,6 +60,7 @@ Escort *Therylune* \\ Make sure *Therylune* stays in render range or you will fa
 [OC][G 33.23,39.91,50 Darkshore]Travel toward the Darnassus Boat
 [A Cooking<50][OC]Cast *Basic Campfire* on the Boat (or Dock if the boat isn't visible yet) \\ This has a 5 second cast time
 [A IT769][A Cooking<50][OC]Cook any Chunks of Boar Meat into *Roasted Boar Meat*
+[A IT6889][A Cooking<50][OC]Cook any *Small Eggs* with *Mild Spices* into *Herb Baked Eggs*
 [OC]Start spam casting *Conjure Water r2* to conjure as much water as possible
 [G 54.91,96.25,100 Teldrassil]Take the Boat to Teldrassil
 [OC][G 55.52,93.68,60 Teldrassil][G 56.8,92.9,40 Teldrassil]Follow the lime waypoints in order

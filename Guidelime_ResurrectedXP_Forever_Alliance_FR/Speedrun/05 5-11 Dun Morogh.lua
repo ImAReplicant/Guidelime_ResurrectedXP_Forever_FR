@@ -9,9 +9,9 @@ Guidelime.registerGuide([==[
 [A Priest][G 46.73,53.83 Dun Morogh][XP5+1325 Se rendre à Kharanos. Farmer jusqu'à 1325+/2800 xp en tuant des Sangliers des rochers en chemin] \\ (ignorer si vous êtes déjà à Kharanos : cocher l'étape)
 [A Hardcore][OC][G 46.73,53.83 Dun Morogh]Se rendre à Kharanos
 [A Softcore][OC]S'assurer de ne PAS être dans le col de Coldridge \\ Mourir et réapparaître auprès du *Gardien des âmes*[TAR6491-]
-[G 46.71,53.95 Dun Morogh]Parler à *Eric Brillemartel* \\ Rendre [QT96628 L'aventurière] \\ Accepter [QA96608 Les grands espaces sauvages]
-[G 46.71,53.95 Dun Morogh]Taper « /sit » dans le chat et attendre une minute près du feu de camp \\ [QC96608,1 Les grands espaces sauvages] \\ [QC96608,2 Les grands espaces sauvages]
-[G 46.71,53.95 Dun Morogh]Parler à *Eric Brillemartel* \\ Rendre [QT96608 Les grands espaces sauvages] \\ Accepter [QA96629 Introduction au camping : la cuisine]
+[O][L 46.71,53.95 Dun Morogh]Parler à *Eric Brillemartel* \\ Rendre [QT96628 L'aventurière] \\ Accepter [QA96608 Les grands espaces sauvages] \\ (ignorer et cocher cette étape si vous avez déjà terminé *Les grands espaces sauvages* dans une autre zone de départ)
+[O][L 46.71,53.95 Dun Morogh]Taper « /sit » dans le chat et attendre une minute près du feu de camp \\ [QC96608,1 Les grands espaces sauvages] \\ [QC96608,2 Les grands espaces sauvages] \\ (ignorer et cocher cette étape si vous avez déjà terminé *Les grands espaces sauvages* dans une autre zone de départ)
+[O][L 46.71,53.95 Dun Morogh]Parler à *Eric Brillemartel* \\ Rendre [QT96608 Les grands espaces sauvages] \\ Accepter [QA96629 Introduction au camping : la cuisine] \\ (ignorer et cocher cette étape si vous avez déjà terminé *Introduction au camping : la cuisine* dans une autre zone de départ)
 [G 46.77,53.81 Dun Morogh]Parler à *Senir Blanchebarbe* \\ Rendre [QT420 Les observations de Senir] \\ Accepter [QA98322 Sécuriser la montagne]
 [A Warlock][G 47.33,53.69 Dun Morogh]Parler à *Gimrizz Sombrouage* \\ [T]Apprendre vos sorts de classe[TAR5612-]
 [A Warlock][OC][L 47.27,53.68 Dun Morogh]Parler à *Dannie Bullegomme* \\ [V]Acheter *Grimoire de Pacte de sang (rang 1)* si vous en avez les moyens. Sinon, vous pourrez l'acheter plus tard \\ (uniquement si vous avez au moins 1 pièce d'argent)[TAR6328-]
@@ -177,7 +177,7 @@ Guidelime.registerGuide([==[
 [OC]Appuyer sur ÉCHAP pour annuler la vision lointaine
 [G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Appuyer sur ÉCHAP pour annuler la vision lointaine \\ Rendre [QT96392 Le guet de Farsen] \\ Accepter [QA96390 Étouffer le mal dans l'œuf]
 [OC][G 68.38,54.49,60 Dun Morogh]Se rendre à la carrière de Gol'Bolar
-[G 68.38,54.49 Dun Morogh]Parler à *Cuisinier Ghilm* \\ Apprendre *Cuisine* [SK Cooking 1 -][TAR1355-]
+[G 68.38,54.49 Dun Morogh]Parler à *Cuisinier Ghilm* \\ Apprendre *Cuisine* [SK Cooking 1 -] (cocher si vous n'apprenez pas Cuisine)[TAR1355-]
 [A Warrior,Rogue][OC][G 68.6,54.7 Dun Morogh]Parler à *Kazan Mogosh* \\ [V]Acheter jusqu'à 10 *Pain fraîchement cuit* chez lui si besoin[TAR1237-]
 [A Paladin,Priest,Mage,Warlock,Druid][OC][G 68.6,54.7 Dun Morogh]Parler à *Kazan Mogosh* \\ [V]Acheter jusqu'à 5 *Pain fraîchement cuit* et *Lait glacé* chez lui si besoin[TAR1237-]
 [A Shaman][OC][G 68.6,54.7 Dun Morogh]Parler à *Kazan Mogosh* \\ [V]Acheter jusqu'à 10 *Pain fraîchement cuit* et *Lait glacé* chez lui si besoin[TAR1237-]
@@ -217,8 +217,8 @@ Guidelime.registerGuide([==[
 [OC][G 35.27,47.75,10 Loch Modan]Passer par ce point de passage
 [OC][G 35.43,48.24,12 Loch Modan]Entrer à l'auberge Stoutlager
 [G 34.83,49.28 Loch Modan]Parler à *Vidra Poêlâtre* à l'intérieur \\ Accepter [QA418 Les boudins de Thelsamar]
-[A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][A Cooking<50][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez elle \\ Acheter aussi *Petite sacoche marron* chez elle si besoin \\ Sert à fabriquer *Feux de camp basiques* en attendant les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1682-]
-[A Rogue][A Cooking<50][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez elle \\ Sert à fabriquer *Feux de camp basiques* en attendant les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1682-]
+[A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][A Cooking1][A Cooking<50][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez elle \\ Acheter aussi *Petite sacoche marron* chez elle si besoin \\ Sert à fabriquer *Feux de camp basiques* en attendant les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1682-]
+[A Rogue][A Cooking1][A Cooking<50][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez elle \\ Sert à fabriquer *Feux de camp basiques* en attendant les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1682-]
 [G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* à l'intérieur \\ Lier votre pierre de foyer à [S Thelsamar][TAR6734-]
 [OC][G 35.27,47.75,10 Loch Modan]Sortir de l'auberge Stoutlager
 [A Hunter][G 36.6,48.3 Loch Modan]Parler à *Grenhild Sombreserre* \\ Accepter [QA86667 Enneigement]

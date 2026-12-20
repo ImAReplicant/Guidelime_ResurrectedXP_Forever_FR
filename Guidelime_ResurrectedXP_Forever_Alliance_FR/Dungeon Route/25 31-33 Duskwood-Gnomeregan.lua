@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 31-33 Bois de la Pénombre/Gnomeregan][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 33-34 Hautebrande/Arathi/Dalaran]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Forgefer)
@@ -16,9 +16,9 @@ Guidelime.registerGuide([==[
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoires* pour votre *Succube* ou votre *Marcheur du Vide*[TAR6382-]
 [A Rogue][G 51.98,14.85 Ironforge]Parler à *Hulfdan Barbe-noire* \\ [T]Apprendre vos sorts de classe[TAR5165-]
 [A Priest][OC][G 23.13,15.94 Ironforge]Parler à *Harick Tambourroc* en bas \\ Acheter *Baguette de pestilence* si c'est mieux que votre baguette actuelle \\ Récupérer [CI5347,1][TAR5133-]
-[G 63.5,67.3 Ironforge]Parler à *Sara Balloo* \\ Rendre [QT637 Lettre de Sully Balloo] \\ Accepter [QA683 Requête de Sara Balloo]
-[G 39.09,56.19 Ironforge]Parler à *Roi Magni Barbe-de-bronze* \\ Rendre [QT683 Requête de Sara Balloo] \\ Accepter [QA686 Hommage royal]
-[A Skyborne][O][L 39.09,56.19 Ironforge]Parler à *Roi Magni Barbe-de-bronze* pour votre présentation. \\ [QC93963,3 À la découverte de l'Alliance]
+[G 63.5,67.3 Ironforge]Parler à *Sara Balloo* \\ Rendre [QT637 Lettre de Sully Balloo]
+[G 63.5,67.3 Ironforge]Talk to *Sara Balloo* after the roleplay. \\ Accepter [QA683 Requête de Sara Balloo]
+[G 39.09,56.19 Ironforge]Talk to *King Magni Bronzebeard* in the throne room. \\ Rendre [QT683 Requête de Sara Balloo] \\ Accepter [QA686 Hommage royal]
 [G 39.03,88.05 Ironforge]Parler à *Maître-maçon Marbresten* \\ Rendre [QT686 Hommage royal] \\ Accepter [QA689 Hommage royal]
 [A Hunter][G 61.55,89.43 Ironforge]Parler à *Thalgus Tonnepoing* en bas \\ Acheter *Carquois lourd* \\ Récupérer [CI7371,1][TAR7976-]
 [G 72.74,94.03 Ironforge]Parler à *Pilote Barbe-longue* \\ Accepter [QA1179 Les frères Brassbolts]
@@ -29,16 +29,18 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Warlock,Druid][OC][G 78,52,5 Ironforge]Prendre le tram des profondeurs. Prendre le tram vers Hurlevent \\ Monter votre *Secourisme* si besoin en attendant le tram
 [A Shaman][G 66.3,34,420 Stormwind City]Rejoindre Hurlevent. Depuis Refuge Pointe, parler à *Cedrik Prose* [L 45.73,46.09 Arathi Highlands] et prendre le vol vers Hurlevent. Si le vol direct est indisponible, retourner à Forgefer et prendre le tram des profondeurs [L 78,52 Ironforge] jusqu'au quartier des nains. Apprendre Secourisme en attendant si besoin.[TAR2835-]
 [A Mage][OC]Se téléporter à Hurlevent
+[A Mage][G 49.64,44.47 Stormwind City]Parler à *Thomas* \\ *Thomas* se promène dans la cathédrale \\ Accepter [QA1274 Un diplomate a disparu]
+[A Mage][G 50.32,45.48 Stormwind City]Parler à *Archevêque Benedictus* \\ Rendre [QT293 Purifier l'Oeil] (cocher cette étape pour reporter la livraison.)
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent
 [A Paladin][G 49.71,48.63,10 Stormwind City][G 49.6,49.83 Stormwind City]Parler à *Arthur le Fidèle* \\ [T]Apprendre vos sorts de classe[TAR5491-]
 [A Priest][G 49.5,45.22 Stormwind City]Parler à *Frère Joshua* \\ [T]Apprendre vos sorts de classe[TAR5489-]
-[G 50.32,45.48 Stormwind City]Parler à *Archevêque Benedictus* \\ Rendre [QT293 Purifier l'Oeil] (cocher cette étape pour reporter la livraison.)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 50.32,45.48 Stormwind City]Parler à *Archevêque Benedictus* \\ Rendre [QT293 Purifier l'Oeil] (cocher cette étape pour reporter la livraison.)
 [A Human,Paladin][O][L 50.48,47.48 Stormwind City]Si vous avez manqué les quêtes *Tome de divinité* précédentes et voulez apprendre *Rédemption*, commencer la chaîne avec *Duthorian Rall* à la cathédrale. Accepter et rendre la première quête de Duthorian pour recevoir *Tome de divinité*. Utiliser le livre pour lancer la quête suivante, la rendre à Duthorian et accepter sa suite pour trouver *Stephanie Turner*. Apporter 10 *Etoffe de lin* à Stephanie dans le quartier des marchands. Terminer sa demande de tissu, accepter la réponse qu'elle vous donne et la livrer à Duthorian. Cocher ce rappel si vous avez rejoint Duthorian avec la réponse de Stephanie ou si vous voulez continuer à monter de niveau.
 [A Human,Paladin][G 50.48,47.48 Stormwind City]Parler à *Duthorian Rall* \\ Rendre [QT1780 Le Tome de divinité] \\ Accepter [QA1781 Le Tome de divinité]
 [A Human,Paladin][G 49.53,44.98 Stormwind City]Parler à *Gazin Tenorm* \\ Rendre [QT1781 Le Tome de divinité] \\ Accepter [QA1786 Le Tome de divinité]
-[G 49.64,44.47 Stormwind City]Parler à *Thomas* \\ *Thomas* se promène dans la cathédrale \\ Accepter [QA1274 Un diplomate a disparu]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 49.64,44.47 Stormwind City]Parler à *Thomas* \\ *Thomas* se promène dans la cathédrale \\ Accepter [QA1274 Un diplomate a disparu]
 [A Druid][G 35.85,67.38 Stormwind City]Parler à *Sheldras Arbrelune* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous connaissez déjà Forme de voyage : cocher l'étape)[TAR5504-]
-[G 80.26,44.13 Stormwind City]Parler à *Evêque DeLavey* \\ Rendre [QT1274 Un diplomate a disparu] \\ Accepter [QA1241 Un diplomate a disparu]
+[G 80.26,44.13,25 Stormwind City]Parler à *Evêque DeLavey* \\ Rendre [QT1274 Un diplomate a disparu] \\ Accepter [QA1241 Un diplomate a disparu]
 [A IT2794][G 77.07,30.21 Stormwind City]Parler à *Milton Sheaf* \\ Rendre [QA337-][QT337 Un vieux livre d'histoire] \\ Accepter [QA538 Austrivage][UI2794-]
 [A Hunter][OC][L 67.35,36.25 Stormwind City][T]Si vous passez niveau 30 en rendant les prochaines quêtes à Hurlevent, penser à apprendre vos sorts de classe et de familier[TAR5515-]
 [G 76.29,85.12 Stormwind City]Parler à *Jorgen* \\ Rendre [QT1241 Un diplomate a disparu] \\ Accepter [QA1242 Un diplomate a disparu]
@@ -47,15 +49,15 @@ Guidelime.registerGuide([==[
 [A IT4371<1][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre vos quêtes plus vite dans le bois de la Pénombre \\ *Tube en bronze* \\ (ignorer si vous avez déjà rendu Les yeux dans les étoiles)[QA174-][QT174-][TAR15659-]
 [A Warrior,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter 7 *Remède tropical* à l'hôtel des ventes pour une quête plus tard dans la vallée de Strangleronce \\ Vous pourrez farmer les remèdes sur les hommes-médecine Kurzen plus tard \\ Vous pouvez en acheter en plus pour vous : cela soigne les maladies et retire les poisons \\ Récupérer [CI2633,7][TAR15659-]
 [A Paladin][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter 7 *Remède tropical* à l'hôtel des ventes pour une quête plus tard dans la vallée de Strangleronce \\ Vous pourrez farmer les remèdes sur les hommes-médecine Kurzen plus tard \\ Récupérer [CI2633,7][TAR15659-]
-[A Shaman][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F]Marche de l'Ouest[TAR352-]
+[A Shaman][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers la marche de l'Ouest \\ (uniquement si vous êtes sur L'appel de l'eau)[TAR352-]
 [A Shaman][OC]Se rendre à l'étang de Stendel
 [A Shaman][OC]Utiliser *Sapta d'eau* sur *Sanctuaire oublié* pour invoquer *Manifestation d'eau corrompue mineure*[UI6637-]
-[A Shaman][G 45.54,59.93 Westfall]Tuer *Manifestation d'eau corrompue mineure*. Le fouiller pour *Bracelets de manifestation corrompue* \\ [QC94502,1 L'appel de l'eau]
-[A Shaman,Dwarf,Skyborne][O][L 45.54,59.93 Westfall]Cliquer sur *Sanctuaire oublié* \\ Rendre [QT94502 L'appel de l'eau] \\ Accepter [QA94503 L'appel de l'eau]
-[A Shaman,Dwarf,Skyborne][O][L 46.42,59.16 Westfall]Parler à *Manifestation d'eau mineure* dans l'eau \\ Rendre [QT94503 L'appel de l'eau] \\ Accepter [QA94505 L'appel de l'eau]
+[A Shaman][O][L 45.54,59.93 Westfall]Tuer *Manifestation d'eau corrompue mineure*. Le fouiller pour *Bracelets de manifestation corrompue* \\ [QC94502,1 L'appel de l'eau]
+[A Shaman][O][L 45.54,59.93 Westfall]Cliquer sur *Sanctuaire oublié* \\ Rendre [QT94502 L'appel de l'eau] \\ Accepter [QA94503 L'appel de l'eau] \\ (uniquement si vous avez rendu la partie précédente)
+[A Shaman][O][L 46.42,59.16 Westfall]Parler à *Manifestation d'eau mineure* dans l'eau \\ Rendre [QT94503 L'appel de l'eau] \\ Accepter [QA94505 L'appel de l'eau] \\ (uniquement si vous avez rendu la partie précédente)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock,Druid][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers le bois de la Pénombre[TAR352-]
 [A Shaman][OC][L 56.55,52.64 Westfall][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* ou *Thor* \\ Prendre le vol vers le bois de la Pénombre[TAR352-][TAR523-]
-[OC][L 77.99,48.33 Duskwood]Parler à *Herbel Brimborion* \\ [V]Acheter *Tube en bronze* \\ Objet à stock limité. Ignorer cette étape si *Herbel Brimborion* n'en a pas \\ (uniquement si vous n'avez pas fait Les yeux dans les étoiles)[TAR3133-]
+[A IT4371<1][O][L 77.99,48.33 Duskwood]Parler à *Herbel Brimborion* \\ Acheter *Tube en bronze* \\ Objet à stock limité. Ignorer cette étape si *Herbel Brimborion* n'en a pas \\ (uniquement si vous n'avez pas fait Les yeux dans les étoiles)[TAR3133-]
 [A IT4371][G 79.8,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Accepter [QA174 Les yeux dans les étoiles] \\ Rendre [QT174 Les yeux dans les étoiles]
 [OC][L 79.8,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Accepter [QA175 Les yeux dans les étoiles] \\ (uniquement si vous avez rendu la partie précédente)
 [OC][L 81.98,59.08 Duskwood]Aller vers le sud en direction de la chapelle \\ Parler à *Marie l'aveugle* \\ Rendre [QT175 Les yeux dans les étoiles] \\ Accepter [QA177 Les yeux dans les étoiles] \\ (uniquement si vous avez rendu la partie précédente)
@@ -85,14 +87,14 @@ Guidelime.registerGuide([==[
 [G 24.26,32.9 Duskwood]Tuer *Répandeurs de peste*. [QC58,1 Les Veilleurs]
 [G 24.26,32.9 Duskwood]Fouiller *Côtes de goule* sur les goules ici. [QC133,1 L'épouvantail à goules]
 [G 28.11,31.47 Duskwood]Parler à *Abercrombie* \\ Rendre [QT133 L'épouvantail à goules] \\ Accepter [QA134 Les ogres voleurs]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid,Human,NightElf,Dwarf,Gnome,Skyborne][O]Guetter *Défenseur perdu*, un PNJ fantôme spectral. Vous pouvez le trouver au champ des Defias \\ Si vous le trouvez, le tuer et le fouiller pour *Épée de Silvia*. L'utiliser pour accepter la quête \\ Accepter [QA79363 L'épée de Silvia][UI281145-]
-[A Hunter,Human,NightElf,Dwarf,Gnome,Skyborne][O]Guetter *Défenseur perdu*, un PNJ fantôme spectral. Vous pouvez le trouver au champ des Defias \\ Utiliser *Œil d'aigle* et *Détection des humanoïdes* pour le chercher \\ Si vous le trouvez, le tuer et le fouiller pour *Épée de Silvia*. L'utiliser pour accepter la quête \\ Accepter [QA79363 L'épée de Silvia][UI281145-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O]Be on the lookout for the *Lost Defender* a spectral ghost NPC. You might find it at the Defias field \\ Si vous le trouvez, le tuer et le fouiller pour *Épée de Silvia*. L'utiliser pour accepter la quête \\ Accepter [QA79363 L'épée de Silvia][UI281145-]
+[A Hunter][O]Be on the lookout for the *Lost Defender* a spectral ghost NPC. You might find it at the Defias field \\ Utiliser *Œil d'aigle* et *Pistage des morts-vivants* pour le chercher \\ Si vous le trouvez, le tuer et le fouiller pour *Épée de Silvia*. L'utiliser pour accepter la quête \\ Accepter [QA79363 L'épée de Silvia][UI281145-]
 [OC]Tuer *Jeunes veuves noires* en allant vers le sud. Les fouiller pour *Fioles de venin d'araignée* \\ Ne pas faire de détour pour valider cet objectif maintenant, vous le ferez plus tard \\ [QC101,2 Le Totem d'affliction]
-[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Lames nocturnes défias* et *Enchanteurs défias* \\ [QC79363,1 L'épée de Silvia] \\ [QC79363,2 L'épée de Silvia]
+[OC]Tuer *Lames nocturnes défias* et *Enchanteurs défias* \\ [QC79363,1 L'épée de Silvia] \\ [QC79363,2 L'épée de Silvia]
 [G 23.93,72.08 Duskwood]Ouvrir *Coffre des Défias*. Le fouiller pour *Registre des Défias* \\ [QC1244,1 Un diplomate a disparu]
-[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 21.78,69.91 Duskwood]Finir de tuer *Lames nocturnes défias* et *Enchanteurs défias* \\ [QC79363,1 L'épée de Silvia] \\ [QC79363,2 L'épée de Silvia]
+[OC][L 21.78,69.91 Duskwood]Finir de tuer *Lames nocturnes défias* et *Enchanteurs défias* \\ [QC79363,1 L'épée de Silvia] \\ [QC79363,2 L'épée de Silvia]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 40.61,65.7 Duskwood][L 30.6,60.6 Duskwood][L 16.4,60.8 Duskwood][L 33.2,70.5 Duskwood]Guetter *Guetteur perdu*, un PNJ fantôme spectral. Vous pouvez le trouver au SUD de la route menant à Colline-aux-Corbeaux ou au champ des ogres ; les emplacements possibles sont marqués sur votre carte \\ Si vous le trouvez, le tuer et le fouiller pour *Arc de Merrick*. L'utiliser pour accepter la quête \\ Accepter [QA96138 Arc de Merrick][UI281142-]
-[A Hunter][O][L 40.61,65.7 Duskwood][L 30.6,60.6 Duskwood][L 16.4,60.8 Duskwood][L 33.2,70.5 Duskwood]Guetter *Guetteur perdu*, un PNJ fantôme spectral. Vous pouvez le trouver au SUD de la route menant à Colline-aux-Corbeaux ou au champ des ogres ; les emplacements possibles sont marqués sur votre carte \\ Utiliser *Œil d'aigle* et *Détection des humanoïdes* pour le chercher \\ Si vous le trouvez, le tuer et le fouiller pour *Arc de Merrick*. L'utiliser pour accepter la quête \\ Accepter [QA96138 Arc de Merrick][UI281142-]
+[A Hunter][O][L 40.61,65.7 Duskwood][L 30.6,60.6 Duskwood][L 16.4,60.8 Duskwood][L 33.2,70.5 Duskwood]Guetter *Guetteur perdu*, un PNJ fantôme spectral. Vous pouvez le trouver au SUD de la route menant à Colline-aux-Corbeaux ou au champ des ogres ; les emplacements possibles sont marqués sur votre carte \\ Utiliser *Œil d'aigle* et *Pistage des morts-vivants* pour le chercher \\ Si vous le trouvez, le tuer et le fouiller pour *Arc de Merrick*. L'utiliser pour accepter la quête \\ Accepter [QA96138 Arc de Merrick][UI281142-]
 [A IT281142][O]Utiliser *Arc de Merrick* pour lancer la quête \\ Accepter [QA96138 Arc de Merrick][UI281142-]
 [OC]Tuer *Guerriers Brisepoings* et *Sous-chef Brisepoings* \\ [QC96138,1 Arc de Merrick] \\ [QC96138,2 Arc de Merrick]
 [G 33.42,76.36 Duskwood]Fouiller *Caisse d'Abercrombie* au sol \\ [QC134,1 Les ogres voleurs]
@@ -100,7 +102,7 @@ Guidelime.registerGuide([==[
 [OC][L 37.98,79.9 Duskwood][L 36.81,83.78 Duskwood]Tuer *Zzarc' Vul*. Le fouiller pour son *Monocle d'ogre* \\ *Zzarc' Vul* a 2 points d'apparition dans la grotte \\ [QC181,1 Les yeux dans les étoiles]
 [OC][L 33.63,72.35 Duskwood]Tuer *Guerriers Brisepoings* et *Sous-chef Brisepoings* \\ [QC96138,1 Arc de Merrick] \\ [QC96138,2 Arc de Merrick]
 [OC][L 31.6,59.4 Duskwood][L 34.4,54.6 Duskwood][L 28.6,49.4 Duskwood][L 32.8,35.2 Duskwood][L 23.6,36.6 Duskwood]Tuer *Jeunes veuves noires* et *Solitaires putrides*. Les fouiller pour leur *Venin d'araignée* \\ [QC101,2 Le Totem d'affliction]
-[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Démons squelettes* et *Squelettes infernaux*. Les fouiller pour *Masse de Grant* \\ [QC79362,1 Bouclier de Grant]
+[OC]Tuer *Démons squelettes* et *Squelettes infernaux*. Les fouiller pour *Masse de Grant* \\ [QC79362,1 Bouclier de Grant]
 [G 21.21,47.07 Duskwood]Tuer *Démons squelettes* et *Squelettes infernaux*. Les fouiller pour leurs *Doigts de squelette* \\ [QC101,3 Le Totem d'affliction]
 [G 23.6,36.6 Duskwood]Tuer *Jeunes veuves noires* et *Solitaires putrides*. Terminer de les fouiller pour leur *Venin d'araignée* \\ [QC101,2 Le Totem d'affliction]
 [G 28.11,31.47 Duskwood]Parler à *Abercrombie* \\ Rendre [QT134 Les ogres voleurs] \\ Accepter [QA160 Une lettre pour le Maire]
@@ -114,9 +116,9 @@ Guidelime.registerGuide([==[
 [G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT58 Les Veilleurs] \\ Rendre [QT79 La légende de Stalvan] \\ Accepter [QA80 La légende de Stalvan]
 [G 72.53,46.85 Duskwood]Parler à *Greffier Daltry* dans l'hôtel de ville \\ Rendre [QT80 La légende de Stalvan] \\ Accepter [QA97 La légende de Stalvan]
 [G 72.64,47.61 Duskwood]Parler à *Sirra Von'Indi* \\ Rendre [QT225 La tombe effritée] \\ Accepter [QA227 Morgan Ladimore]
-[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 72.63,47.64 Duskwood]Parler à *Sirra Von'Indi* \\ Rendre [QT79362 Bouclier de Grant]
+[OC][L 72.63,47.64 Duskwood]Parler à *Sirra Von'Indi* \\ Rendre [QT79362 Bouclier de Grant]
 [OC][L 72.64,47.61 Duskwood]Parler à *Sirra Von'Indi* \\ Rendre [QT96138 Arc de Merrick]
-[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 72.64,47.61 Duskwood]Parler à *Sirra Von'Indi* \\ Rendre [QT79363 L'épée de Silvia]
+[OC][L 72.64,47.61 Duskwood]Parler à *Sirra Von'Indi* \\ Rendre [QT79363 L'épée de Silvia]
 [G 71.93,46.41 Duskwood]Parler à *Seigneur Ello Bouclenoire* \\ Rendre [QT160 Une lettre pour le Maire] \\ Accepter [QA251 La traduction de la lettre d'Abercrombie]
 [G 72.64,47.61 Duskwood]Parler à *Sirra Von'Indi* \\ Rendre [QT251 La traduction de la lettre d'Abercrombie] \\ Accepter [QA401 Attendre la fin des travaux de Sirra] \\ Rendre [QA401-][QT401 Attendre la fin des travaux de Sirra] \\ Accepter [QA252 La traduction pour Ello]
 [G 71.93,46.41 Duskwood]Parler à *Seigneur Ello Bouclenoire* \\ Rendre [QT252 La traduction pour Ello]
@@ -130,7 +132,7 @@ Guidelime.registerGuide([==[
 [L 78.35,35.95 Duskwood]Terminer ceci avant de continuer \\ Fouiller *Larme de Tilloa* au sol \\ [QC335,1 Un noble brassage]
 [G 75.81,45.29 Duskwood]Parler à *Madame Eva* à l'intérieur \\ Rendre [QT98 La légende de Stalvan] \\ Rendre [QT101 Le Totem d'affliction]
 [OC][L 79.8,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Rendre [QT181 Les yeux dans les étoiles] \\ (uniquement si vous avez rendu la partie précédente)
-[OC][G 58.64,80,50 Duskwood]Se rendre dans la zone *Worgen* au sud du verger pourrissant
+[OC][G 58.64,80,50 Duskwood]Head to the *Worgen* area south of the Rotting Orchard
 [OC][L 62.33,81.77 Duskwood][L 61.3,74.36 Duskwood][L 65.1,73.91 Duskwood][L 64.14,68.49 Duskwood]Tuer *Worgens Plaies-de-nuit*. Les fouiller pour *Un vieux livre d'histoire* \\ Ne pas lancer encore la quête associée \\ Récupérer [CI2794,1] \\ (ignorer si vous avez déjà rendu Un vieux livre d'histoire)
 [G 62.33,81.77 Duskwood][L 71.9,72.1 Duskwood]Tuer *Crocs noirs Plaies-de-nuit* et *Contaminés Plaies-de-nuit* \\ Attention : tous les monstres de la zone réapparaissent en même temps 4,75 à 6,5 minutes après le premier kill \\ Cette zone est un spot de farm populaire pour les mages et peut être disputée. S'il y a trop de concurrence, vous pouvez valider cet objectif dans la zone de Roland's Doom (grotte, marquée sur votre carte) \\ [QC222,1 Worgens dans les bois] \\ [QC222,2 Worgens dans les bois]
 [G 28.86,30.77 Duskwood]Cliquer sur *Boue du tombeau d'Eliza* pour invoquer *Eliza* \\ Tuer *Eliza*. La fouiller pour *Coeur de l'Embaumeur* \\ *Eliza* lance *Éclair de givre* et *Nova de givre* en plus d'invoquer plusieurs *Gardes* \\ Cette quête est difficile. Ignorer cette étape si vous ne pouvez pas la faire en solo \\ [QC253,1 La fiancée de l'Embaumeur]
@@ -194,29 +196,25 @@ Guidelime.registerGuide([==[
 [A Human,Paladin][G 49.53,44.98 Stormwind City]Parler à *Gazin Tenorm* \\ Rendre [QT1787 Le Tome de divinité] \\ Accepter [QA1788 Le Tome de divinité]
 [A Human,Paladin][G 50.48,47.49 Stormwind City]Parler à *Duthorian Rall* \\ Rendre [QT1788 Le Tome de divinité]
 [A Priest][G 49.5,45.22 Stormwind City]Parler à *Frère Joshua* \\ [T]Apprendre vos sorts de classe[TAR5489-]
-[A IT2794][OC]Abandonner Des retrouvailles pour Mauren \\ Abandonner Fleur des cieux
-[A IT2794][OC][L 77.88,48.94 Stormwind City]Parler à *Seigneur Baurles K. Wishock* \\ Rendre [QT336 Un noble brassage]
 [A IT2794][G 72.83,46.95,20 Stormwind City]Se rendre au donjon de Hurlevent
 [A IT2794][G 73.99,33.41,20 Stormwind City]Se rendre à la bibliothèque du donjon de Hurlevent
 [A IT2794][G 77.07,30.21 Stormwind City]Parler à *Milton Sheaf* \\ Accepter [QA337 Un vieux livre d'histoire] \\ Rendre [QT337 Un vieux livre d'histoire] \\ Accepter [QA538 Austrivage][UI2794-]
-[A IT2794<1][OC]Abandonner Des retrouvailles pour Mauren \\ Abandonner Fleur des cieux
-[A IT2794<1][OC][L 77.88,48.94 Stormwind City]Parler à *Seigneur Baurles K. Wishock* \\ Rendre [QT336 Un noble brassage]
-[OC][L 77.07,30.21 Stormwind City]Parler à *Milton Sheaf* \\ Accepter [QA538 Austrivage] \\ (uniquement si vous avez rendu Un vieux livre d'histoire)
+[O][L 77.88,48.94 Stormwind City]Parler à *Seigneur Baurles K. Wishock* \\ Rendre [QT336 Un noble brassage]
 [A Warlock][O][L 40.14,85.28 Stormwind City][L 40.21,85.3 Stormwind City]Descendre à L'Agneau assassiné et parler à *Zardeth de la Griffe noire* et *Zggi* \\ Accepter [QA397 Vous nous avez bien servi] \\ Rendre [QT397 Vous nous avez bien servi]
 [A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]
+[OC]Abandonner Des retrouvailles pour Mauren \\ Abandonner Fleur des cieux
 [G 62.63,34.11 Stormwind City]Parler à *Shoni la Silencieuse* \\ Accepter [QA2928 Excavateurs gyrodrilmatiques]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer \\ Monter votre *Secourisme* si besoin en attendant le tram
 [A Mage][OC]Se téléporter à Forgefer
 [OC][L 24.2,39.1 Dun Morogh]Commencer à chercher un groupe pour Gnomeregan \\ (ignorer si vous êtes déjà à l'entrée de Gnomeregan ou dans l'instance)
 [G 69.18,50.56 Ironforge][G 69.54,50.33 Ironforge][G 68.74,48.97 Ironforge][G 69.82,48.1 Ironforge][G 67.92,46.1 Ironforge]Parler à *Gnoarn*, *Maître-bricoleur Suprétincelle*, *Grand Bricoleur Mekkanivelle*, *Maître mécanicien Fontuyau* et *Pléthorloge Cléventail* \\ Accepter [QA2927 Le jour d'après] \\ Rendre [QT2923 Maître-artisan Overspark] \\ Accepter [QA2922 Sauver le cerveau de Techbot !] \\ Accepter [QA2929 La grande trahison] \\ Accepter [QA2930 Sauvetage de données] \\ Accepter [QA2924 Les cerveaux mécaniques]
-[A Skyborne][O][L 68.74,48.97 Ironforge]Parler à *Grand Bricoleur Mekkanivelle* à Tinker Town. \\ [QC93963,2 À la découverte de l'Alliance]
 [OC][G 53.5,34.9 Dun Morogh]Sortir de Forgefer
 [G 46,48.64,10 Dun Morogh][G 45.89,49.38 Dun Morogh]Parler à *Ozzie Virevolt* \\ Rendre [QT2927 Le jour d'après] \\ Accepter [QA2926 Gnogaine]
 [G 47.38,52.52 Dun Morogh]Parler à *Belm l'aubergiste* à l'intérieur \\ Lier votre pierre de foyer à [S Kharanos][TAR1247-]
 [OC][G 24.35,39.78,30 Dun Morogh]Passer par ce point de passage
 [OC][G 22.05,39.1,45 Dun Morogh]Se rendre à Gnomeregan
-[G 21.91,36.24,50 Dun Morogh]Utiliser *Flasque plombée vide* sur *Envahisseur irradié* ou *Pilleur irradié* \\ *Envahisseur irradié* ou *Pilleur irradié* doit être EN VIE quand vous l'utilisez \\ Cette quête se valide À L'EXTÉRIEUR du donjon \\ [QC2926,1 Gnogaine][UI9283-]
+[G 21.91,36.24,50 Dun Morogh]Utiliser *Flasque plombée vide* sur *Envahisseur irradié* ou *Pilleur irradié* \\ Cette quête se valide À L'EXTÉRIEUR du donjon \\ [QC2926,1 Gnogaine][UI9283-]
 [OC][L 46,48.64 Dun Morogh]Se rendre à *Ozzie Virevolt*, à Kharanos \\ Vous obtiendrez une suite à prendre en entrant dans le donjon
 [G 46,48.64,10 Dun Morogh][G 45.89,49.38 Dun Morogh]Parler à *Ozzie Virevolt* \\ Rendre [QT2926 Gnogaine]
 [G 45.89,49.38 Dun Morogh]Parler à *Ozzie Virevolt* \\ Accepter [QA2962 Encore plus de Lueur verte !]
@@ -235,25 +233,23 @@ Utiliser *Flasque plombée lourde* sur *Gelée irradiée* ou *Horreur irradiée*
 Utiliser *Carte perforée bleue* sur *Matrice d'encodage 3005-C* \\ Le Punchograph se trouve sur la plateforme suspendue juste à côté de *Electrocuteur 6000* \\ Récupérer [CI9281,1][TAR6235-]
 Utiliser *Carte perforée rouge* sur *Matrice d'encodage 3005-D* \\ [QC2930,1 Sauvetage de données]
 Tuer *Mekgénieur Thermojoncteur* \\ [QC2929,1 La grande trahison]
-[A IT9326][O][QT2945-]Utiliser *Anneau sali* pour accepter [QA2945 Anneau sali][UI9326-] \\ Porter l'anneau à *Le Brille-o-Matic 5200* dans la zone propre près de l'entrée de l'instance. Ramener votre groupe pour le retour, puis la rendre à la machine. Cocher cette étape si vous reportez le retour.
+[A IT9326][O]Utiliser *Anneau sali* pour accepter [QA2945 Anneau sali][QT2945-][UI9326-] \\ Porter l'anneau à *Le Brille-o-Matic 5200* dans la zone propre près de l'entrée de l'instance. Ramener votre groupe pour le retour, puis la rendre à la machine. Cocher cette étape si vous reportez le retour.
 [O]Seulement après avoir rendu *Anneau sali*, cliquer à nouveau sur *Le Brille-o-Matic 5200*. Accepter [QA2947 Le retour de l'anneau]. Cocher cette étape si vous ignorez la suite.
 [OC]Retourner à l'auberge [H Kharanos] \\ (ignorer si vous êtes déjà à Dun Morogh) \\ (ignorer si vous êtes déjà à Forgefer)
 [G 46,48.64,10 Dun Morogh][G 45.89,49.38 Dun Morogh]Parler à *Ozzie Virevolt* \\ Rendre [QT2962 Encore plus de Lueur verte !]
 [OC][G 47.58,41.58,40 Dun Morogh][G 50.19,40.79,20 Dun Morogh]Suivre les points de passage lime dans l'ordre
 [G 50,50,320 Ironforge]Se rendre à Forgefer.
 [O][L 36,4 Ironforge]À Forgefer, parler à *Talvash del Kissel* \\ Rendre [QT2947 Le retour de l'anneau] \\ Accepter [QA2948 Amélioration gnomique]
-[A Leatherworking150][OC][L 24.2,74.6 Ironforge][L 25.8,75.5 Ironforge][L 23.8,71.8 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Barre d'argent* et *Agate mousse* pour terminer la suite d'une quête de Gnomeregan que vous avez à Forgefer \\ Acheter *Cape d'homme des collines*, *Rouleau d'étoffe de laine* et *Viande de tortue* pour une quête facultative à venir dans les contreforts de Hillsbrad \\ Acheter 4 *Minerai de pierre de sang inférieur* pour une quête facultative à venir dans la vallée de Strangleronce \\ Vous pouvez aussi fabriquer *Cape d'homme des collines* avec Travail du cuir \\ Ignorer cette étape si vous ne pouvez pas les obtenir \\ Récupérer [CI2842,1] \\ Récupérer [CI1206,1] \\ Récupérer [CI3719,1] \\ Récupérer [CI2997,1] \\ Récupérer [CI3712,10] \\ Récupérer [CI4278,4] \\ (si vous avez accepté *Amélioration gnomique*)[TAR9859-][TAR8720-][TAR8671-]
-[A Leatherworking150][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Cape d'homme des collines*, *Rouleau d'étoffe de laine* et *Viande de tortue* pour une quête facultative à venir dans les contreforts de Hillsbrad \\ Acheter 4 *Minerai de pierre de sang inférieur* pour une quête facultative à venir dans la vallée de Strangleronce \\ Vous pouvez aussi fabriquer *Cape d'homme des collines* avec Travail du cuir \\ Ignorer cette étape si vous ne pouvez pas les obtenir \\ Récupérer [CI3719,1] \\ Récupérer [CI2997,1] \\ Récupérer [CI3712,10] \\ Récupérer [CI4278,4] \\ (uniquement si vous n'êtes pas sur Le retour de l'anneau)[TAR9859-][TAR8720-][TAR8671-]
-[A Leatherworking<150][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Barre d'argent* et *Agate mousse* pour terminer la suite d'une quête de Gnomeregan que vous avez à Forgefer \\ Acheter *Cape d'homme des collines*, *Rouleau d'étoffe de laine* et *Viande de tortue* pour une quête facultative à venir dans les contreforts de Hillsbrad \\ Acheter 4 *Minerai de pierre de sang inférieur* pour une quête facultative à venir dans la vallée de Strangleronce \\ Ignorer cette étape si vous ne pouvez pas les obtenir \\ Récupérer [CI2842,1] \\ Récupérer [CI1206,1] \\ Récupérer [CI3719,1] \\ Récupérer [CI2997,1] \\ Récupérer [CI3712,10] \\ Récupérer [CI4278,4] \\ (si vous avez accepté *Amélioration gnomique*)[TAR9859-][TAR8720-][TAR8671-]
-[A Leatherworking<150][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Cape d'homme des collines*, *Rouleau d'étoffe de laine* et *Viande de tortue* pour une quête facultative à venir dans les contreforts de Hillsbrad \\ Acheter 4 *Minerai de pierre de sang inférieur* pour une quête facultative à venir dans la vallée de Strangleronce \\ Ignorer cette étape si vous ne pouvez pas les obtenir \\ Récupérer [CI3719,1] \\ Récupérer [CI2997,1] \\ Récupérer [CI3712,10] \\ Récupérer [CI4278,4] \\ (uniquement si vous n'êtes pas sur Le retour de l'anneau)[TAR9859-][TAR8720-][TAR8671-]
+[OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Barre d'argent* et *Agate mousse* pour terminer la suite d'une quête de Gnomeregan que vous avez à Forgefer \\ Buy *Turtle Meat* to complete an optional quest coming up in Hillsbrad Foothills \\ Acheter 4 *Minerai de pierre de sang inférieur* pour une quête facultative à venir dans la vallée de Strangleronce \\ Ignorer cette étape si vous ne pouvez pas les obtenir \\ Récupérer [CI2842,1] \\ Récupérer [CI1206,1] \\ Récupérer [CI3712,10] \\ Récupérer [CI4278,4] \\ (si vous avez accepté *Amélioration gnomique*)[TAR9859-][TAR8720-][TAR8671-]
+[OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Buy *Turtle Meat* to complete an optional quest coming up in Hillsbrad Foothills \\ Acheter 4 *Minerai de pierre de sang inférieur* pour une quête facultative à venir dans la vallée de Strangleronce \\ Ignorer cette étape si vous ne pouvez pas les obtenir \\ Récupérer [CI3712,10] \\ Récupérer [CI4278,4] \\ (If you did not accept *Gnome Improvement*)[TAR9859-][TAR8720-][TAR8671-]
 [O][L 36,4 Ironforge]Si vous avez accepté *Amélioration gnomique* et obtenu 1x *Barre d'argent* et 1x *Agate mousse*, parler à *Talvash del Kissel* \\ Rendre [QT2948 Amélioration gnomique]
 [OC][G 69.54,50.33 Ironforge]Aller à Tinker Town pour rendre vos quêtes de Gnomeregan terminées. Si aucune récompense n'est prête, cocher l'étape de rendu ci-dessous.
 [O][L 69.54,50.33 Ironforge][L 68.74,48.97 Ironforge][L 69.82,48.1 Ironforge][L 67.92,46.1 Ironforge]Parler à *Maître-bricoleur Suprétincelle*, *Grand Bricoleur Mekkanivelle*, *Maître mécanicien Fontuyau* et *Pléthorloge Cléventail* \\ Rendre [QT2922 Sauver le cerveau de Techbot !] \\ Rendre [QT2929 La grande trahison] \\ Rendre [QT2930 Sauvetage de données] \\ Rendre [QT2924 Les cerveaux mécaniques] \\ Rendre celles qui sont prêtes. Cocher cette étape si vous en laissez inachevées.
 [G 67.91,17.5,25 Ironforge][G 69.93,21.25 Ironforge]Parler à *Roetten Martel-de-pierre* \\ *Roetten Martel-de-pierre* patrouille dans la salle des Explorateurs \\ Accepter [QA1453 Les affaires de Récupérateurs SA en Désolace] \\ Pour terminer cette livraison, sélectionner manuellement 35-36 Désolace ou 40-41 Désolace quand vous choisissez ce chapitre alternatif ; la route par défaut saute les deux.
 [A Shaman][OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan \\ (uniquement si vous êtes sur L'appel de l'eau)[TAR1573-]
-[A Shaman,Dwarf,Skyborne][OC][L 41.77,19.03 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT94505 L'appel de l'eau]
+[A Shaman][OC][L 41.77,19.03 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT94505 L'appel de l'eau]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock,Druid][OC][G 55.5,47.7 Ironforge]Aller à l'endroit indiqué
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock,Druid][OC][L 55.5,47.7 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Les Paluns[TAR1573-]
 [A Shaman][OC][L 33.94,50.95 Loch Modan][L 55.5,47.7 Ironforge]Parler à *Gryth Thurden* ou *Thorgrum Borrelson* \\ Prendre le vol vers les Paluns[TAR1573-][TAR1572-]
-[OC]Si vous laissez une des quêtes suivantes inachevée, l'abandonner. Rendre les quêtes terminées avant de quitter Forgefer \\ Abandonner Les Emeutes de la Prison \\ Abandonner La couleur du Sang \\ Abandonner Écraser la rébellion \\ Abandonner Crime et Châtiments \\ Abandonner Ce qui se passait ailleurs… \\ Abandonner Fureur dans les Profondeurs \\ Abandonner Amélioration gnomique \\ Abandonner Sauver le cerveau de Techbot ! \\ Abandonner La grande trahison \\ Abandonner Sauvetage de données \\ Abandonner Les cerveaux mécaniques \\ (si Guidelime réaffiche une ligne antérieure qui accepte *Sauver le cerveau de Techbot !*, *La grande trahison*, *Sauvetage de données* ou *Les cerveaux mécaniques* après abandon : cocher cette ligne)
+[OC]Si vous laissez une des quêtes suivantes inachevée, l'abandonner. Rendre les quêtes terminées avant de quitter Forgefer \\ Abandonner Les Emeutes de la Prison \\ Abandonner La couleur du Sang \\ Abandonner Écraser la rébellion \\ Abandonner Crime et Châtiments \\ Abandonner Ce qui se passait ailleurs… \\ Abandonner Amélioration gnomique \\ Abandonner Sauver le cerveau de Techbot ! \\ Abandonner La grande trahison \\ Abandonner Sauvetage de données \\ Abandonner Les cerveaux mécaniques \\ (si Guidelime réaffiche une ligne antérieure qui accepte *Sauver le cerveau de Techbot !*, *La grande trahison*, *Sauvetage de données* ou *Les cerveaux mécaniques* après abandon : cocher cette ligne)
 ]==], "RestedXP Forever Donjons (A) FR")

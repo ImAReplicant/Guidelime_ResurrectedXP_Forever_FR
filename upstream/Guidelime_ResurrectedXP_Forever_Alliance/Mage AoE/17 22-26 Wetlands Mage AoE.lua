@@ -7,8 +7,8 @@ Guidelime.registerGuide([==[
 [OC][V]Buy an extra Rune of Teleportation from Falkan or Healing Potions from Dewin inside the house behind Falkan if needed
 [G 8.55,55.73 Wetlands]Talk to *James Halloran* \\ Accept [QA484 Young Crocolisk Skins]
 [G 10.91,59.64 Wetlands]Talk to *First Mate Fitzsimmons* \\ Accept [QA463 The Greenwarden]
-[OC][G 10.49,60.2 Wetlands]Go Upstairs \\ [V]Buy Healing Potions from Samor if needed
 [O][L 10.84,60.44 Wetlands]Talk to *Archaeologist Flagongut* \\ Turn in [QT942 The Absent Minded Prospector] \\ Accept [QA943 The Absent Minded Prospector]
+[OC][L 10.49,60.2 Wetlands]Go Upstairs \\ [V]Buy Healing Potions from Samor if needed
 [G 10.7,60.95 Wetlands]Set your hearth to [S Menethil Harbor]
 [G 11.8,57.99 Wetlands]Talk to *Sida* \\ Accept [QA470 Digging Through the Ooze]
 [G 11.5,52.1 Wetlands]Talk to *Tarrel Rockweaver* \\ Accept [QA305 In Search of The Excavation Team]
@@ -29,7 +29,7 @@ Hearth to [H Menethil] \\ Buy food/water if needed
 [OC][L 10.69,60.95 Wetlands]Buy a Flagon of Mead from the Innkeeper \\ Also buy some level 25 drink down to 20 silver \\ Collect [CI2594,1] \\ Buy the mead before going to *First Mate Fitzsimmons* if you have not done *The Third Fleet*.
 [G 10.9,59.6 Wetlands]Talk to *First Mate Fitzsimmons* \\ Accept [QA288 The Third Fleet] \\ Turn in [QT288 The Third Fleet] \\ Accept [QA289 The Cursed Crew]
 [G 8.33,56.45 Wetlands]Have at least 2 runes of teleportation. If you don't, buy some from Falkan \\ Remember to buy healing potions from Dewin in the building behind him too if needed \\ Collect [CI17031,2]
-[G 9.86,57.49 Wetlands]Go into the Barracks \\ Talk to *Captain Stoutfist* \\ Accept [QA464 War Banners]
+[G 9.86,57.49 Wetlands]Go into the Barracks \\ Talk to *Captain Stoutfist* \\ Accept [QA98221 From the Ashes] \\ Accept [QA464 War Banners]
 [G 11.5,52.1 Wetlands]Talk to *Tarrel Rockweaver* \\ Turn in [QT306 In Search of The Excavation Team]
 [G 15.84,40.19,70 Wetlands][G 19.65,40.08,70 Wetlands]AoE the murlocs in the area. Be careful as they have frost resistance, so save your cold snap for a big blizzard pull \\ If Cold Snap is down, kill the rest of the murlocs with relative safety using Arcane Explosion spam if frost nova gets resisted on pull (refer to video) \\ [QC279,1 Claws from the Deep] \\ [QC279,2 Claws from the Deep]
 [G 45.98,34.17 Wetlands]AoE some of the gnolls en route back to the gnolls you grinded from 22-24. Loot them for some of the flint needed \\ Trappers Net, Fenrunners run fast and at higher hp (25%), and brutes hit very hard \\ Collect [CI2611,5]
@@ -65,14 +65,14 @@ Finish this before you go on \\ Loot the relics found within the Excavation Site
 [G 44.07,26.67 Wetlands]Run out of the Site to Ironbeard's Tomb. AoE Oozes. Loot them for Sida's Bag \\ [QC470,1 Digging Through the Ooze]
 Finish this before you go on \\ Kill the stealthed Fen Creepers found in the shallow parts of the inland water \\ [QC275,1 Blisters on The Land]
 [G 43.71,43.98 Wetlands]Run to the orc area. AoE them for their War Banners \\ Be careful as they attack fast, net, and have higher fire resistance \\ [QC464,1 War Banners]
+[G 45.59,42.6 Wetlands][L 45.42,45.72 Wetlands][L 49.46,46.81 Wetlands][L 38.46,46.01 Wetlands]Click the *Attack Plans* on the ground \\ Pull the mobs away from the camps to reset extra mobs that aggro on you \\ [QC98221,1 From the Ashes] \\ [QC98221,3 From the Ashes] \\ [QC98221,2 From the Ashes] \\ [QC98221,4 From the Ashes]
 [G 56.36,40.48 Wetlands]Talk to *Rethiel the Greenwarden* \\ Turn in [QT275 Blisters on The Land]
 Hearth to [H Menethil Harbor] \\ Buy food/water if needed
 [OC][V]Remember to buy level 25 drink/Healing Potions if needed. But save some money for level 26 training later
 [O][L 10.84,60.43 Wetlands]Go upstairs \\ Talk to *Archaeologist Flagongut* \\ Turn in [QT943 The Absent Minded Prospector]
 [G 10.91,59.63 Wetlands]Talk to *First Mate Fitzsimmons* \\ Turn in [QT289 The Cursed Crew] \\ Accept [QA290 Lifting the Curse]
 [G 11.8,57.99 Wetlands]Talk to *Sida* \\ Turn in [QT470 Digging Through the Ooze]
-[G 9.86,57.49 Wetlands]Go inside the barracks \\ Talk to *Captain Stoutfist* \\ Turn in [QT464 War Banners] \\ Accept [QA465 Nek'rosh's Gambit]
-[O]If Stoutfist doesn't offer *Nek'rosh's Gambit* after *War Banners*, continue with this guide or complete *From the Ashes* and return. \\ Tick off this reminder after the visit.
+[G 9.86,57.49 Wetlands]Go inside the barracks \\ Talk to *Captain Stoutfist* \\ Turn in [QT464 War Banners] \\ Turn in [QT98221 From the Ashes] \\ Accept [QA465 Nek'rosh's Gambit]
 [G 8.57,55.73 Wetlands]Talk to *James Halloran* \\ Turn in [QT471 Apprentice's Duties]
 [OC]Make sure you have at least 2 runes of teleportation from Falkan \\ Collect [CI17031,2]
 [G 8.32,58.58 Wetlands]Talk to *Karl Boran* \\ Turn in [QT286 Return the Statuette]

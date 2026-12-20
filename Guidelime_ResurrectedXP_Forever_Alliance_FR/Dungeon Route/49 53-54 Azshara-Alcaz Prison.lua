@@ -1,0 +1,107 @@
+Guidelime.registerGuide([==[
+[N 53-54 Azshara/Alcaz Prison][GL OFF]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[GA Alliance]
+[NX 54-55 Un'Goro Crater]
+[G 11.78,78.3 Azshara]Parler à *Commandante Chantevrai* \\ Accepter [QA88807 Tuer les Nagas fouette-bile]
+[G 12.61,77.37 Azshara]Parler à *Berdun Brasse-Falaise* \\ Lier votre pierre de foyer à [S Talrendis Point] \\ (Skip this if your Hearthstone is already set to Talrendis Point: tick it off)[TAR240482-]
+[G 12.58,77.33 Azshara]Parler à *Berdun Brasse-Falaise* \\ Accepter [QA89001 Foyer en chantier]
+[OC]Tuer *Coureurs Sabots-de-mousse*. Les fouiller pour leurs *Mosshoof Hides* \\ [QC89001,1 Foyer en chantier]
+[G 25.4,60,60 Azshara]Tuer *Guerriers Fouettes-bile* et *Hurleuses Fouettes-bile* \\ [QC88807,1 Tuer les Nagas fouette-bile] \\ [QC88807,2 Tuer les Nagas fouette-bile]
+[G 21.9,47.6,60 Azshara][L 19.9,58.1 Azshara]Tuer *Coureurs Sabots-de-mousse*. Les fouiller pour leurs *Mosshoof Hides* \\ [QC89001,1 Foyer en chantier]
+[G 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89001 Foyer en chantier] \\ Accepter [QA89013 En faire son miel]
+[G 11.8,78.31 Azshara]Parler à *Commandante Chantevrai* \\ Rendre [QT88807 Tuer les Nagas fouette-bile] \\ Accepter [QA88809 Preserving Eldarath] \\ Accepter [QA88812 Reclaiming Ravencrest] \\ Accepter [QA88821 Making Contact]
+[G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Click on *Wasp Nests* in the trees to shoot them. This will summon a *Honey Wasp* beside you \\ Tuer *Guêpes à miel*. Les fouiller pour leur *Miel sauvage* \\ Hover your cursor through the trees to see the *Crosshair* icon pop up sometimes \\ [QC89013,1 En faire son miel]
+[A Hunter][G 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Rendre [QT8151 Le charme du chasseur]
+[A Hunter][G 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Accepter [QA8153 La ramure de coursier]
+[A Priest][G 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Rendre [QT8254 Aider le Cercle] \\ Accepter [QA8255 Courser les coursiers]
+[G 41.99,38.88 Azshara]Parler à *Ekkal* \\ Accepter [QA86746 The Legashi Threat]
+[A Hunter][O]Tuer *Coursiers Sabots-de-mousse*. Les fouiller pour leurs *Ramures de coursier parfaites* \\ [QC8153,1 La ramure de coursier]
+[A Priest][O]Tuer *Coursiers Sabots-de-mousse*. Les fouiller pour leurs *Glandes de coursier en bonne santé* \\ [QC8255,1 Courser les coursiers]
+[G 53.45,21.82 Azshara]Parler à *Kim'jael* \\ Accepter [QA3601 Kim'jael évidemment !]
+[G 55.97,29.98,30 Azshara]Tuer *Elfes de sang*. Les fouiller pour leur *Silvermoon Shimmerwine* \\ Ouvrir *Equipement de Kim'jael*. Le fouiller pour *Boussole de Kim'Jael*, *Lunette de Kim'Jael*, *Poulet farci de Kim'Jael* et *Wizzlegoober de Kim'Jael* \\ Les caisses de *Equipement de Kim'jael* sont dispersées dans le camp *Elfe de sang* \\ [QC96609,1 Le goût de la maison] \\ [QC3601,1 Kim'jael évidemment !] \\ [QC3601,2 Kim'jael évidemment !] \\ [QC3601,3 Kim'jael évidemment !] \\ [QC3601,4 Kim'jael évidemment !]
+[G 56,20.6,70 Azshara]Tuer *Satyres Legashis*, *Voleurs Legashis* et *Prêtres noirs Legashis* \\ [QC86746,1 The Legashi Threat] \\ [QC86746,2 The Legashi Threat] \\ [QC86746,3 The Legashi Threat]
+[G 53.45,21.82 Azshara]Parler à *Kim'jael* \\ Rendre [QT3601 Kim'jael évidemment !] \\ Accepter [QA5534 L'équipement "manquant" de Kim'jael]
+[G 42,38.88 Azshara]Parler à *Ekkal* \\ Rendre [QT86746 The Legashi Threat]
+[G 50.56,42.71 Azshara]Parler à *Saria Fairmoon* \\ Rendre [QT88821 Making Contact] \\ Accepter [QA88917 Slithering Looters]
+[O][OR]Tuer *Dame Sesspira*. La fouiller pour *Lady Sesspira's Key* \\ Récupérer [QC88917,1-][CI238345,1]
+[O]Tuer *Lord Sarthiss*. Le fouiller pour *Lord Sarthiss' Head* \\ Tuer *Gardes-serpent Fouettes-bile* et *Sirènes Fouettes-bile*. Les fouiller pour leurs *Eldarath Relics* \\ Tuer *Sirènes Fouettes-bile*. Les fouiller pour *Une rune* \\ [QC88809,1 Preserving Eldarath] \\ [QC88809,2 Preserving Eldarath] \\ *L'équipement "manquant" de Kim'jael* (facultatif)
+[G 39.57,50.32 Azshara][G 36.95,53.18 Azshara][G 39.33,55.42 Azshara][G 42.34,64.14 Azshara]Cliquer sur *Runes*. Les fouiller pour *Reproductions* \\ [QC3449,2 Les runes des arcanes] \\ [QC3449,1 Les runes des arcanes] \\ [QC3449,3 Les runes des arcanes] \\ [QC3449,4 Les runes des arcanes]
+[OR][G 35,54.2,65 Azshara]Tuer *Dame Sesspira*. La fouiller pour *Lady Sesspira's Key* \\ Récupérer [QC88917,1-][CI238345,1]
+[G 41,50.57 Azshara]Ouvrir *Sesspira's Hoard*. Le fouiller pour *Staff of Archmage Selwyn* \\ This is located outside of the building \\ [QC88917,1 Slithering Looters]
+[G 39.6,56.2,65 Azshara]Tuer *Lord Sarthiss*. Le fouiller pour *Lord Sarthiss' Head* \\ Tuer *Gardes-serpent Fouettes-bile* et *Sirènes Fouettes-bile*. Les fouiller pour leurs *Eldarath Relics* \\ Tuer *Sirènes Fouettes-bile*. Les fouiller pour *Une rune* \\ [QC88809,1 Preserving Eldarath] \\ [QC88809,2 Preserving Eldarath] \\ *L'équipement "manquant" de Kim'jael* (facultatif)
+[A Shaman]Retourner à l'auberge [H Azshara]
+[OC]Return to Talrendis Point
+[G 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89013 En faire son miel]
+[G 11.81,78.35 Azshara]Parler à *Commandante Chantevrai* \\ Rendre [QT88809 Preserving Eldarath] \\ Accepter [QA88812 Reclaiming Ravencrest]
+[OC][G 50.56,42.71,30 Azshara]Return to *Saria Fairmoon* on the beach
+[G 50.56,42.71 Azshara]Parler à *Saria Fairmoon* \\ Rendre [QT88917 Slithering Looters] \\ Accepter [QA88884 Highborne Tablets]
+[OC]Tuer *Myrmidons Fouettes-bile* et *Sirènes Fouettes-bile*. Les fouiller pour *Une rune* \\ [QC5534,1 L'équipement "manquant" de Kim'jael]
+[G 49.17,49.6 Azshara][G 48.85,55.2 Azshara][G 50,63.78 Azshara]Click the *Highborne Tablets*. Loot them for the *Tablet of Creation*, *Tablet of Manipulation* and *Tablet of Power* \\ [QC88884,1 Highborne Tablets] \\ [QC88884,2 Highborne Tablets] \\ [QC88884,3 Highborne Tablets]
+[G 43,45.6,70 Azshara]Tuer *Myrmidons Fouettes-bile* et *Sirènes Fouettes-bile*. Les fouiller pour *Une rune* \\ [QC5534,1 L'équipement "manquant" de Kim'jael]
+[G 50.56,42.71 Azshara]Parler à *Saria Fairmoon* \\ Rendre [QT88884 Highborne Tablets] \\ Accepter [QA89037 Murloc Thieves]
+[OC][G 46.17,39.14,30 Azshara]Return to *Kim'jael*
+[G 53.45,21.82 Azshara]Parler à *Kim'jael* \\ Rendre [QT5534 L'équipement "manquant" de Kim'jael]
+[G 89.3,32.5,50 Azshara]Tuer *Razorgill*. Le fouiller pour *Memory Crystal* \\ *Razorgill* patrols slightly \\ [QC89037,1 Murloc Thieves]
+[A Hunter][G 57.2,21.2,80 Azshara]Tuer *Coursiers Sabots-de-mousse*. Les fouiller pour leurs *Ramures de coursier parfaites* \\ [QC8153,1 La ramure de coursier]
+[A Priest][G 57.2,21.2,80 Azshara]Tuer *Coursiers Sabots-de-mousse*. Les fouiller pour leurs *Glandes de coursier en bonne santé* \\ [QC8255,1 Courser les coursiers]
+[A Hunter][G 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Rendre [QT8153 La ramure de coursier]
+[A Priest][G 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Rendre [QT8255 Courser les coursiers] \\ Accepter [QA8256 L'ichor de non-mort]
+[A Priest][G 17.12,69,60 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née*. Les fouiller pour *Ichor de non-mort* \\ [QC8256,1 L'ichor de non-mort]
+[A Priest][G 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Rendre [QT8256 L'ichor de non-mort]
+[G 50.56,42.7 Azshara]Parler à *Saria Fairmoon* \\ Rendre [QT89037 Murloc Thieves] \\ Accepter [QA89038 A Monumental Task]
+[O]Tuer *Maîtres de guerre Fouettes-bile* et *Enchanteresses Fouettes-bile* \\ [QC88812,1 Reclaiming Ravencrest] \\ [QC88812,2 Reclaiming Ravencrest]
+[OC][G 51.37,71.15,30 Azshara][G 51.62,76.99,55 Azshara][G 62.18,82.05,20 Azshara]Suivre les points de passage lime dans l'ordre
+[OC][G 64.5,81.27,20 Azshara]Travel to the southern tip of Azshara. Follow the arrow and travel along the beach and head up to the high ground
+[G 66.04,76.96 Azshara][G 70.57,81.35 Azshara]Use the *Nullifying Ward* next to the *Power Stones* \\ [QC88812,3 Reclaiming Ravencrest] \\ [QC88812,4 Reclaiming Ravencrest][UI238449-]
+[G 71.25,89.6 Azshara]Fouiller *Mark of the Queen* sur la table \\ [QC89038,1 A Monumental Task]
+[G 65.97,91.5 Azshara]Use the *Nullifying Ward* next to the last *Power Stone* \\ [QC88812,5 Reclaiming Ravencrest][UI238449-]
+[G 67,82.6,70 Azshara]Tuer *Maîtres de guerre Fouettes-bile* et *Enchanteresses Fouettes-bile* \\ [QC88812,1 Reclaiming Ravencrest] \\ [QC88812,2 Reclaiming Ravencrest]
+[OC][G 74.02,87.47,40 Azshara]Passer par ce point de passage
+[OC][G 77.8,91.33,60 Azshara]Make your way to the edge of the cliff
+[A Human,NightElf,Dwarf,Gnome][A IT8529][OC]Une fois au sommet, utiliser les *Elixirs Noggenfoggers* que vous avez pour tenter d'obtenir le buff *Chute lente*. Ce n'est pas obligatoire, vous pouvez descendre en sécurité sans. Si vous obtenez le buff, monter sur votre monture et sauter vers la petite île[UI8529-]
+[A Skyborne][OC]Une fois au sommet de la montagne, lancer *Marche sur l'air* et sauter vers la petite île
+[OC]Utiliser *Lance-fusée standard* au sommet de la plateforme d'atterrissage pour invoquer *Pilote Xiggs Fuselighter*.[UI10444-]
+[G 77.8,91.33 Azshara]Parler à *Pilote Xiggs Fuselighter* \\ Attendre patiemment son arrivée ! Cela peut prendre quelques minutes \\ Rendre [QT3449 Les runes des arcanes] \\ Accepter [QA3461 Le retour vers Tymor]
+[O]Détruire *Lance-fusée standard* [CI10444,0-]
+[A Mage][OC]Se téléporter à Forgefer \\ (à partir du niveau 54)
+[A Mage][OC][L 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 54)[TAR7312-]
+[A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ (à partir du niveau 54)
+[A Druid][OC][L 52.53,40.57 Moonglade]Se rendre à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 54)[TAR12042-]
+Retourner à l'auberge [H Azshara]
+[G 11.81,78.35 Azshara]Parler à *Commandante Chantevrai* \\ Rendre [QT88812 Reclaiming Ravencrest] \\ Accepter [QA88813 The Head of the Serpent]
+[G 41.03,53.06 Azshara]Tuer *Seigneur de guerre Krellian*. Le fouiller pour *Krellian's Head* \\ [QC88813,1 The Head of the Serpent]
+[G 50.57,42.7 Azshara]Parler à *Saria Fairmoon* \\ Rendre [QT89038 A Monumental Task] \\ Accepter [QA89053 Your Final Reward]
+[G 49.41,41.8 Azshara]Kill *Saria Fairmoon* once she transforms into a naga \\ [QC89053,1 Your Final Reward]
+[G 49.41,41.8 Azshara]Cliquer sur *Saria's Knapsack* au sol \\ Rendre [QT89053 Your Final Reward] \\ Accepter [QA89470 Ill Tidings]
+[OC]Return to Talrendis Point
+[G 11.81,78.35 Azshara]Parler à *Commandante Chantevrai* \\ Rendre [QT88813 The Head of the Serpent] \\ Rendre [QT89470 Ill Tidings]
+[L 11.9,77.57 Azshara][TAR12577-]Parler à *Jarrodenus* \\ Prendre le vol vers [F Ratchet]
+[G 62.45,38.73 The Barrens]Parler à *Liv Rafistolier* \\ Accepter [QA4502 Activité volcanique]
+[G 62.5,38.55 The Barrens]Ouvrir *Coffre de Marvon*. Le fouiller pour *Cercle de pierres* \\ [QC3444,1 Le Cercle de pierres]
+[G 62.05,39.41 The Barrens]Parler à *Wiley l'aubergiste* \\ Lier votre pierre de foyer à [S Ratchet][TAR6791-]
+[G 65.83,43.78 The Barrens]Parler à *Islen Oeil-des-rivières* \\ Rendre [QT5158 À la recherche de soutien spirituel] \\ Si vous venez de la rendre, attendre environ 48 secondes pour le roleplay \\ Accepter [QA5159 L'eau purifiée retourne à Gangrebois] \\ Si vous avez fait la route de groupe ici, vérifier s'il y a une suite disponible avant de continuer.
+[OC][G 62.68,37.39 The Barrens]Aller à l'endroit indiqué
+[OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Plipluche* ou *Zikkel* \\ Retirer les objets suivants de votre banque : \\ *Sacoche de Torwa* \\ *Humus d'Un'Goro*[TAR3496-][TAR8119-]
+[OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Plipluche* ou *Zikkel* \\ Déposer les objets suivants à la banque : \\ *Eau de puits de lune purifiée* \\ *Trousse de dessin* \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Pot de Limon maudit rempli* \\ *Pot de Limon corrompu rempli*[TAR3496-][TAR8119-]
+[L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Fly to Dustwallow [F Theramore]
+[OC]Start looking for a group for the Alcaz Prison dungeon. You will complete one prerequisite quest at Theramore Isle which only takes two minutes
+[G 66.22,45.06 Dustwallow Marsh]Parler à *Sully McCleary* \\ [QC95194,1 Our Man in Theramore] \\ Rendre [QT95194 Our Man in Theramore] \\ Accepter [QA95196 Watch Yer Back]
+[OC][G 63.46,42.34,20 Dustwallow Marsh]Travel towards *Sully McCleary* at the Theramore graveyard
+[G 63.46,42.34 Dustwallow Marsh]Parler à *Sully McCleary* \\ [QC95196,1 Watch Yer Back] \\ Rendre [QT95196 Watch Yer Back] \\ Accepter [QA95198 The Return of the King?]
+[OC]Use the *SI:7 Disguise Kit*[UI269000-]
+[G 66.39,49.42 Dustwallow Marsh]Travel up the Mage Tower in Theramore \\ Talk to the *Theramore Guard* at the top to relieve him of his duty and wait out the RP \\ [QC95198,1 The Return of the King?][UI269000-]
+[G 63.46,42.34 Dustwallow Marsh]Parler à *Sully McCleary* \\ Rendre [QT95198 The Return of the King?] \\ Accepter [QA95262 The Secret Prison] \\ Accepter [QA96381 A Bit of Wet Work]
+[OC][G 73.73,18.68,45 Dustwallow Marsh][G 75.3,14.17,20 Dustwallow Marsh]Suivre les points de passage lime dans l'ordre
+[G 75.74,13.8,10 Dustwallow Marsh]Swim over to Alcaz Island. Enter the Alcaz Prison dungeon
+[O]Do not kill *The Questioner* until the end of the dungeon! If you kill him early, you will miss out on this quest! \\ Parler à *Mason Connery* \\ Accepter [QA96335 The Man in the Iron Chains]
+[O]Tuer *Strashaz Soldiers* et *Strashaz Enchantresses* \\ Tuer *Tidemistress Ca'zass*. La fouiller pour *Ca'zass's Head* \\ [QC96381,1 A Bit of Wet Work] \\ [QC96381,2 A Bit of Wet Work] \\ [QC96381,3 A Bit of Wet Work]
+[O]Tuer *Blazeroar*. Le fouiller pour *Zarla's Journal* \\ [QC96772,1 The Dragon's Journal]
+Cliquer sur *Perfumed Note* au sol \\ Rendre [QT95262 The Secret Prison] \\ Accepter [QA95263 Somber News]
+[OC]Tuer *The Questioner*. Le fouiller pour *Ornate Shackle Key* \\ [QC96335,1 The Man in the Iron Chains]
+[OC]Parler à *Mason Connery* \\ If you cannot talk to *Mason Connery*, head to the start of the dungeon. He should be next to the instance portal \\ Rendre [QT96335 The Man in the Iron Chains] \\ Accepter [QA96337 More Valuable Than Gold]
+[OC]Thank your party for the run, then leave the group to be teleported to the graveyard next to Theramore Isle after 1 minute. This is faster than running out of the dungeon
+[OC][L 63.46,42.34 Dustwallow Marsh]Parler à *Sully McCleary* \\ Rendre [QT96381 A Bit of Wet Work]
+[G 63.46,42.34 Dustwallow Marsh]Parler à *Sully McCleary* \\ Rendre [QT95263 Somber News] \\ Accepter [QA95264 Shaw Needs To Know]
+[L 67.48,51.3 Dustwallow Marsh][L 63.08,37.16 The Barrens][TAR4321-][TAR16227-]Talk to *Baldruc* (or *Bragok* if in Ratchet) \\ Prendre le vol vers [F Gadgetzan]
+]==], "RestedXP Forever Donjons (A) FR")

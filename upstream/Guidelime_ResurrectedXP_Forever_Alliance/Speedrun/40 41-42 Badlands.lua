@@ -31,13 +31,15 @@ Guidelime.registerGuide([==[
 [G 36.5,48.35,15 Loch Modan][G 37.07,49.38 Loch Modan]Talk to *Ghak Healtouch* \\ Accept [QA2500 Badlands Reagent Run]
 [OC][G 65.93,65.62,80 Loch Modan]Travel to Ironband's Excavation Site
 [G 65.93,65.62 Loch Modan]Talk to *Prospector Ironband* \\ Turn in [QT707 Ironband Wants You!] \\ Accept [QA738 Find Agmond]
-[O]Kill *Buzzards*. Loot them for their *Gizzards* and *Wings* \\ Kill *Coyotes*. Loot them for their *Fangs* \\ [QC2500,1 Badlands Reagent Run] \\ Collect [CI3404,4] \\ [QC2500,2 Badlands Reagent Run]
 [OC][G 46.71,76.9,65 Loch Modan]Go via this waypoint
 [OC][G 49.23,7.8 Badlands][L 47.04,79.27 Loch Modan]Travel to Badlands
+[G 54.62,12.85 Badlands]Talk to *Dorgaron* \\ Accept [QA97617 Safety Checks]
+[O]Kill *Buzzards*. Loot them for their *Gizzards* and *Wings* \\ Kill *Coyotes*. Loot them for their *Fangs* \\ [QC2500,1 Badlands Reagent Run] \\ Collect [CI3404,4] \\ [QC2500,2 Badlands Reagent Run]
 [G 53.42,43.39 Badlands][G 53.8,43.3 Badlands]Talk to *Prospector Ryedol* and *Sigrun Ironhew* \\ Accept [QA719 A Dwarf and His Tools] \\ Accept [QA718 Mirages]
-[OC][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Kill *Shadowforge Dwarves*. Loot them for *Ryedol's Lucky Pick* \\ [QC719,1 A Dwarf and His Tools]
+[O][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Kill *Shadowforge Dwarves*. Loot them for *Ryedol's Lucky Pick* and *Unstudied Artifacts* \\ You don't have to loot all *Unstudied Artifacts* now \\ [QC719,1 A Dwarf and His Tools]
 [G 53.03,33.94 Badlands]Click the *Crumpled Map* on the ground \\ Accept [QA720 A Sign of Hope]
-[G 43.46,30.54,40 Badlands]Kill *Shadowforge Dwarves*. Loot them for *Ryedol's Lucky Pick* \\ [QC719,1 A Dwarf and His Tools]
+[G 53.03,34.66 Badlands]Click the *Explorers' League Supplies* inside the tent. Loot it for the *Explorers' League Mining Helmet* \\ [QC97617,2 Safety Checks]
+[G 43.46,30.54,40 Badlands]Kill *Shadowforge Dwarves*. Loot them for *Ryedol's Lucky Pick* and *Unstudied Artifacts* \\ You don't have to loot all *Unstudied Artifacts* now \\ [QC719,1 A Dwarf and His Tools]
 [OC][G 66.92,23.45,50 Badlands]Travel to Camp Kosh
 [G 66.92,23.45 Badlands][L 66.6,21.49 Badlands][L 66.6,22.03 Badlands][L 66.16,21.89 Badlands]Loot the *Supply Crate* on the ground \\ The *Supply Crate* can spawn in a few locations at Camp Kosh \\ [QC718,1 Mirages]
 [G 53.8,43.3 Badlands][G 53.42,43.39 Badlands]Talk to *Sigrun Ironhew* and *Prospector Ryedol* \\ Turn in [QT718 Mirages] \\ Accept [QA733 Scrounging] \\ Turn in [QT719 A Dwarf and His Tools] \\ Turn in [QT720 A Sign of Hope]
@@ -49,16 +51,19 @@ Guidelime.registerGuide([==[
 [G 61.94,54.26 Badlands]Talk to *Garek* \\ Accept [QA732 Tremors of the Earth]
 [O]Kill *Boss Tho'grun*. Loot him for his *Sign of the Earth* \\ *Boss Tho'grun* patrols across all of Badlands \\ [QC732,1 Tremors of the Earth]
 [G 50.89,62.4 Badlands]Click the *Battered Dwarven Skeleton* \\ Turn in [QT738 Find Agmond] \\ Accept [QA739 Murdaloc]
-[OC]Kill *Stonevault Troggs*. Loot them for their *Indurium* \\ Don't go out of your way to collect all *Indurium* now. You'll complete it shortly \\ [QC1108,1 Indurium]
-[G 49.58,66.66 Badlands]Kill *Murdaloc* and *Stonevault Troggs* \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc]
+[O]Kill *Stonevault Troggs*. Loot them for their *Indurium* \\ Don't go out of your way to collect all *Indurium* now. You'll complete it shortly \\ [QC1108,1 Indurium]
+[OC][L 49.26,68.22 Badlands]Loot the *Pristine Mattock* on the ground \\ [QC97617,3 Safety Checks]
+[G 49.58,66.66 Badlands]Kill *Murdaloc* and *Stonevault Troggs*. Loot them for their *Unstudied Artifacts* \\ They can also drop a *Primitive Drawing*. Use it to start the quest. Don't worry if you dont find it now \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc] \\ [QC97617,1 Safety Checks] \\ Collect 1x *Primitive Drawing* \\ Accept *Terror of the Desert Skies* (optional)[UI211269-]
+[G 49.26,68.22 Badlands]Loot the *Pristine Mattock* on the ground \\ [QC97617,3 Safety Checks]
 [OC][L 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Turn in [QT687 Theldurin the Lost] \\ Accept [QA692 The Lost Fragments] \\ Accept [QA709 Solution to Doom]
 [OC][L 54.66,83.91 Badlands]Kill *Enraged Rock Elementals*. Loot them for their *Scroll Fragments* \\ If you are also on *Indurium*, kill *Stonevault Bonesnappers* and *Stonevault Shamans* for their *Indurium*. \\ Complete this step while going between the *Rock Elementals* and *Troggs* \\ [QC692,1 The Lost Fragments] \\ [QC692,2 The Lost Fragments] \\ [QC692,3 The Lost Fragments]
-[OC][L 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Turn in [QT692 The Lost Fragments]
+[O][G 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Turn in [QT692 The Lost Fragments]
 [G 53,72.2,50 Badlands]Kill *Stonevault Bonesnappers* and *Stonevault Shamans*. Loot them for their *Indurium* \\ [QC1108,1 Indurium]
 [G 42.22,52.69 Badlands]Talk to *Martek the Exiled* \\ Turn in [QT1108 Indurium] \\ Accept [QA1137 News for Fizzle] \\ You may have to wait for the roleplay to finish before accepting *News for Fizzle*.
 [O][L 39.32,18.82 Badlands]If you took *Solution to Doom*, open the *Ancient Chest* outside the Uldaman instance and loot the *Tablet of Ryun'eh*. \\ [QC709,1 Solution to Doom]
 [O][L 51.39,76.87 Badlands]Bring the *Tablet of Ryun'eh* to *Theldurin the Lost*. \\ Turn in [QT709 Solution to Doom]
 [O][L 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Accept [QA727 To Ironforge for Yagyin's Digest]
+[OC][G 54.62,12.85 Badlands]Talk to *Dorgaron* \\ Turn in [QT97617 Safety Checks]
 [A IT3829][G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA713 Coolant Heads Prevail] \\ Turn in [QT713 Coolant Heads Prevail]
 [A IT4389][O][G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA714 Gyro... What?] \\ Turn in [QT714 Gyro... What?]
 [G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA710 Study of the Elements: Rock]
@@ -79,9 +84,9 @@ Guidelime.registerGuide([==[
 [A IT2868][OC]Talk to *Lucien Tosselwrench* \\ Accept [QA716 Stone Is Better than Cloth] \\ Turn in [QT716 Stone Is Better than Cloth]
 [O][L 25.82,44.24 Badlands]If you turned in *Gyro... What?* and have both a *Healing Potion* and a *Lesser Invisibility Potion*, accept *Liquid Stone* from *Lucien Tosselwrench*. Tick this reminder if you already have the quest or want to skip it.
 [O][L 25.82,44.24 Badlands]Give both potions to *Lucien Tosselwrench*. \\ Turn in [QT715 Liquid Stone]
-[OC][L 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Turn in [QT777 This Is Going to Be Hard] \\ Accept [QA778 This Is Going to Be Hard]
-[OC][L 26.07,46.69 Badlands]Kill the *Fam'Retor Guardian*. Loot it for its *Shackles* \\ [QC778,1 This Is Going to Be Hard]
-[OC][L 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Turn in [QT778 This Is Going to Be Hard]
+[O][L 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Turn in [QT777 This Is Going to Be Hard] \\ Accept [QA778 This Is Going to Be Hard]
+[O][L 26.07,46.69 Badlands]Kill the *Fam'Retor Guardian*. Loot it for its *Shackles* \\ [QC778,1 This Is Going to Be Hard]
+[O][L 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Turn in [QT778 This Is Going to Be Hard]
 [G 42.39,52.93 Badlands]Talk to *Rigglefuzz* \\ Turn in [QT703 Barbecued Buzzard Wings]
 [G 53.8,43.3 Badlands]Talk to *Sigrun Ironhew* \\ Turn in [QT733 Scrounging]
 [G 36.37,71.63,60 Badlands]Kill *Boss Tho'grun*. Loot him for his *Sign of the Earth* \\ *Boss Tho'grun* patrols across all of Badlands \\ [QC732,1 Tremors of the Earth]
@@ -101,6 +106,6 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC][L 68.47,62.82 Loch Modan]Die on purpose and respawn at the Thelsamar Spirit Healer[TAR6491-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 33.94,50.95 Loch Modan][TAR1572-]Talk to *Thorgrum Borrelson* \\ Fly to [F Ironforge]
 [A Mage][OC]Teleport to Ironforge
-[O][L 50.83,5.62 Ironforge]Once in Ironforge, visit the Forlorn Cavern and talk to *Gerrig Bonegrip* \\ Turn in [QT727 To Ironforge for Yagyin's Digest]
 [A Mage][G 27.17,8.58 Ironforge]Talk to *Dink* \\ [T]Train your class spells[TAR7312-]
+[O][L 50.83,5.62 Ironforge]Once in Ironforge, visit the Forlorn Cavern and talk to *Gerrig Bonegrip* \\ Turn in [QT727 To Ironforge for Yagyin's Digest]
 ]==], "RestedXP Forever Speedrun (A)")

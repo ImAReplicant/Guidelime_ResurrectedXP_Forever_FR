@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 11-13 Loch Modan (Chasseur)][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance,Hunter]
 [NX 13-15 Marche de l'Ouest]
 [OC][G 86.2,51.26,15 Dun Morogh]Passer par ce point de passage
@@ -23,8 +23,8 @@ Guidelime.registerGuide([==[
 [G 37.02,47.81,150 Loch Modan]Retrouver *Brock Cherchepierre* à Thelsamar.
 [G 37.02,47.81 Loch Modan]Parler à *Brock Cherchepierre* \\ Rendre [QT6392 Retourner vers Brock]
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ En récolter trois de chaque pour [QC418 Les boudins de Thelsamar].
-[A IT2511<1][OC][L 35.83,43.46 Loch Modan]Parler à *Vrok Tromblexplose* \\ Acheter *Espingole de chasseur* si vous avez au moins 13 pièces d'argent et que c'est une amélioration d'arme.[TAR1469-]
-[A IT2511][OC]Équiper *Espingole de chasseur*[UI2511-]
+[A IT2511<1][O][L 35.83,43.46 Loch Modan]Parler à *Vrok Tromblexplose* \\ Acheter *Espingole de chasseur* si vous avez au moins 13 pièces d'argent et que c'est une amélioration d'arme.[TAR1469-]
+[A IT2511][O]Équiper *Espingole de chasseur*[UI2511-]
 [OC][G 23.85,17.92,100 Loch Modan]Aller au nord jusqu'au poste d'Algaz
 [G 24.77,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Rendre [QT1339 La mission du Montagnard Foudrepique] \\ Accepter [QA1338 La mission de Foudrepique] \\ Accepter [QA307 Bas les pattes !]
 [OC]En allant à la mine du Ru d'argent, chasser *Anciens ours noirs*, *Sangliers des montagnes* et *Rôdeuses des forêts* pour les ingrédients de saucisse qu'il vous manque. [QC418 Les boudins de Thelsamar]

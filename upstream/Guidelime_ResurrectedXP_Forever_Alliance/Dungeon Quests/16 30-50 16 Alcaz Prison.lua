@@ -24,17 +24,17 @@ Guidelime.registerGuide([==[
 [O]Kill *Blazeroar*. Loot it for *Zarla's Journal* \\ [QC96772,1 The Dragon's Journal]
 Click the *Perfumed Note* on the ground \\ Turn in [QT95262 The Secret Prison] \\ Accept [QA95263 Somber News]
 [OC]Kill *The Questioner*. Loot him for the *Ornate Shackle Key* \\ [QC96335,1 The Man in the Iron Chains]
-[OC]Talk to *Mason Connery* \\ If you cannot talk to *Mason Connery*, head to the start of the dungeon. He should be next to the instance portal \\ Turn in [QT96335 The Man in the Iron Chains] \\ Accept [QA96337 More Valuable Than Gold]
+[O]Talk to *Mason Connery* \\ If you cannot talk to *Mason Connery*, head to the start of the dungeon. He should be next to the instance portal \\ Turn in [QT96335 The Man in the Iron Chains] \\ Before leaving Mason, accept *More Valuable Than Gold* manually if he offers it.
 [OC]Thank your party for the run, then leave the group to be teleported to the graveyard next to Theramore Isle after 1 minute. This is faster than running out of the dungeon
-[OC][L 63.46,42.34 Dustwallow Marsh]Talk to *Sully McCleary* \\ Turn in [QT96381 A Bit of Wet Work]
 [G 63.46,42.34 Dustwallow Marsh]Talk to *Sully McCleary* \\ Turn in [QT95263 Somber News] \\ Accept [QA95264 Shaw Needs To Know]
+[O][L 63.46,42.34 Dustwallow Marsh]Talk to *Sully McCleary* \\ Turn in [QT96381 A Bit of Wet Work]
 [OC]Travel to Stormwind
 [G 78.44,70.74 Stormwind City]Talk to *Master Mathias Shaw* \\ Turn in [QT95264 Shaw Needs To Know]
 [OC][L 70.96,72.52 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to [F]Westfall \\ (If you took More Valuable Than Gold)[TAR352-]
 [OC][G 43.35,67.82 Westfall]Travel to Moonbrook in Westfall \\ (If you took More Valuable Than Gold)
 [OC][L 43.35,67.82 Westfall]Click the *Loose Floorboard* up stairs \\ [QC96337,1 More Valuable Than Gold]
-[OC][L 43.37,67.83 Westfall]Click *Connery's Trunk* \\ Turn in [QT96337 More Valuable Than Gold]
+[O][L 43.37,67.83 Westfall]Click *Connery's Trunk* \\ Turn in [QT96337 More Valuable Than Gold]
 [OC][G 19.45,72.87,25 Alterac Mountains]Travel to Dalaran \\ (Only if The Dragon's Journal is complete)
-[OC][G 15.3,73.93 Alterac Mountains]Talk to *Archmage Lan'dalock* \\ Turn in [QT96772 The Dragon's Journal]
+[O][G 15.3,73.93 Alterac Mountains]Talk to *Archmage Lan'dalock* \\ Turn in [QT96772 The Dragon's Journal]
 You have completed the Alcaz Prison quest guide. Please select a new guide
 ]==], "RestedXP Forever Dungeon Quests (A)")

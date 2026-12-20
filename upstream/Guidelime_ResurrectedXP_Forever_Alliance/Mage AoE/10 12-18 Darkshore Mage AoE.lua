@@ -115,9 +115,9 @@ Kill crabs along the coast for Fine Crab Chunks \\ [QC1138,1 Fruit of the Sea]
 [G 35.72,83.69 Darkshore]This quest is VERY hard. Do it with another player if you can. \\ Start the escort quest \\ Talk to *Prospector Remtravel* \\ Accept [QA731 The Absent Minded Prospector] \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
 Escort Prospector Remtravel \\ Let Remtravel aggro everything (as mobs need to hit him for them to aggro him), then blast the mob with fireballs \\ Remtravel is really squishy, so try to take aggro off of him from the other mobs \\ When troggs spawn, polymorph the one he isn't attacking, then nuke the other one when it has hit him. Polymorph the mage first that spawns near the end AFTER it shoots a fireball at the prospector \\ If you can't do this quest first-time, just skip it - it is VERY skill-intensive and also very luck-based. \\ [QC731,1 The Absent Minded Prospector]
 [O]Kill any Moonstalker Sire you find and Matriarchs if you're comfortable. Loot them for Pelts. They share spawns with Grizzled Thistle Bears. \\ [QC986,1 A Lost Master]
-Kill Plainstriders. Make sure you have at least 1 light feather for later \\ Collect [CI17056,1]
-[O]Keep an eye out for The Powers Below. It's a low droprate, free quest \\ Collect 1x *Book: The Powers Below* \\ Accept [QA968 The Powers Below]
+Kill Foreststriders. Make sure you have at least 1 light feather for later \\ Collect [CI17056,1]
 [OC][L 38.6,80.5 Darkshore]Kill Grizzled Thistle Bears. Loot them for Scalps \\ [QC1003,1 Buzzbox 525]
+[OC]Keep an eye out for The Powers Below. It's a low droprate, free quest \\ Collect 1x *Book: The Powers Below* \\ Accept [QA968 The Powers Below]
 [G 38.3,87.12 Darkshore]Enter The Master's Glaive and clear mobs around the altar in the center \\ [QC944,1 The Master's Glaive]
 Use the *Phial of Scrying* from your bags to create the *Scrying Bowl*, then click the *Scrying Bowl* on the ground \\ Turn in [QT944 The Master's Glaive] \\ Accept [QA949 The Twilight Camp][UI5251-]
 [G 38.55,86.03 Darkshore]Click on the book on top of the pedestal. Be careful that Therylune doesnt run off if you started it already \\ Turn in [QT949 The Twilight Camp] \\ Accept [QA950 Return to Onu]
@@ -130,7 +130,7 @@ Finish the escort quest \\ When you kill the last mob leading out of the glaive,
 [G 43.55,76.29 Darkshore]Talk to *Onu* \\ Turn in [QT950 Return to Onu]
 [OC][G 43.69,76.63 Darkshore][V]Buy food/drink from Tiyani if needed
 [G 44.4,76.42 Darkshore]Accept the Kerlonian escort quest. If he's not there, skip this step \\ Talk to *Kerlonian Evershade* \\ Accept [QA5321 The Sleeper Has Awakened]
-[G 44.4,76.42 Darkshore]Loot the small gray chest next to Kerlonian \\ [QC5321,2 The Sleeper Has Awakened]
+[OC][G 44.4,76.42 Darkshore]Loot the small gray chest next to Kerlonian \\ Collect [CI13536,1]
 [G 26.84,36.74 Ashenvale]Run south to Ashenvale. Bind the Horn of Awakening to your bars, and use it on Kerlonian when he starts walking in place and falls asleep \\ [QC5321,1 The Sleeper Has Awakened]
 [G 27.26,35.58 Ashenvale]Talk to *Liladris Moonriver* \\ Turn in [QT5321 The Sleeper Has Awakened]
 [G 26.19,38.7 Ashenvale]Talk to *Delgren the Purifier* \\ Turn in [QT967 The Tower of Althalaxx]
@@ -139,8 +139,8 @@ Hearth to [H Auberdine]
 [G 36.09,44.93 Darkshore]Talk to *Gubber Blump* \\ Turn in [QT1138 Fruit of the Sea]
 [G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4730 Beached Sea Creature] \\ Turn in [QT4731 Beached Sea Turtle] \\ Turn in [QT4732 Beached Sea Turtle] \\ Turn in [QT4733 Beached Sea Creature]
 [G 37.73,43.38 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4740 WANTED: Murkdeep!]
-[OC][G 39.37,43.48 Darkshore]Keep the next part of the quest in your questlog for the +3 stamina cloak. Abandon the quest when you dont need the cloak anymore \\ Talk to *Terenthis* \\ Turn in [QT986 A Lost Master] \\ Accept [QA993 A Lost Master]
-[OC][G 37.44,41.84 Darkshore]Talk to *Archaeologist Hollee* \\ Turn in [QT731 The Absent Minded Prospector]
+[O][G 39.37,43.48 Darkshore]Keep the next part of the quest in your questlog for the +3 stamina cloak. Abandon the quest when you dont need the cloak anymore \\ Talk to *Terenthis* \\ Turn in [QT986 A Lost Master] \\ Accept [QA993 A Lost Master]
+[G 37.44,41.84 Darkshore]Talk to *Archaeologist Hollee* \\ Turn in [QT731 The Absent Minded Prospector] \\ Tick this step if you abandoned or failed the escort.
 [L 37.44,41.84 Darkshore]Talk to *Archaeologist Hollee* \\ Accept [QA741 The Absent Minded Prospector] \\ Tick this step if you want to skip the Darnassus detour.
 [G 33.17,40.17 Darkshore]Go to the Rut'theran Village boat at the northern Auberdine dock.
 [G 54.91,96.25,100 Teldrassil]Take the boat to Rut'theran Village and disembark.
@@ -154,7 +154,6 @@ Hearth to [H Auberdine]
 [OC]Take the tram to Stormwind City
 [OC][G 62.4,29.88 Stormwind City][V]Buy a Bronze Tube if you haven't \\ This is a limited supply item, skip this step if the npc doesn't have it
 [A Human][OC][G 32.45,50.16 Elwynn Forest]Travel to Elwynn Forest
-[A Gnome][OC][G 26.29,38.5 Elwynn Forest]Travel to Stormwind City
 [A Gnome][G 64.26,70.46,50 Stormwind City][G 70.95,72.51 Stormwind City]Run into Stormwind and get the Flight Path \\ Get the [P Stormwind City] flight path
 [A Gnome][OC][G 70.78,75.23,12 Stormwind City]Go via this waypoint
 [A Gnome][G 69.95,76.81,18 Stormwind City]Drop down to the small ledge by running into the white wall. Be careful. Run along it toward the exit of Stormwind

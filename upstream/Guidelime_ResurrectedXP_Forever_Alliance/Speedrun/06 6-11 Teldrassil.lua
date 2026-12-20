@@ -47,7 +47,7 @@ Guidelime.registerGuide([==[
 [G 61.21,66.28 Teldrassil]Loot *Timberling Seeds* from the timberlings here. \\ [QC918,1 Timberling Seeds]
 [G 60.9,68.49 Teldrassil]Talk to *Denalan* \\ Turn in [QT918 Timberling Seeds] \\ Accept [QA922 Rellian Greenspyre] \\ Turn in [QT919 Timberling Sprouts]
 [OC][G 68.02,59.66,120 Teldrassil]Travel to Starbreeze Village
-[G 68.02,59.66 Teldrassil]Open *Tallonkai's Dresser*. Loot it for the *Emerald Dreamcatcher* \\ Try to finish looting the *Owl Feathers* on the owls next to the furlbogs \\ *Zenn's Bidding* (optional) \\ [QC2438,1 The Emerald Dreamcatcher]
+[G 68.02,59.66 Teldrassil]Open *Tallonkai's Dresser*. Loot it for the *Emerald Dreamcatcher* \\ Try to finish looting the *Owl Feathers* on the owls next to the Furbolgs \\ *Zenn's Bidding* (optional) \\ [QC2438,1 The Emerald Dreamcatcher]
 [G 66.26,58.52 Teldrassil]Talk to *Gaerolas Talvethren* up stairs \\ Turn in [QT475 A Troubling Breeze] \\ Accept [QA476 Gnarlpine Corruption]
 [G 63.38,58.1 Teldrassil]Use the *Jade Phial* at the Starbreeze Village Moonwell \\ [QC929,1 Crown of the Earth]
 [G 59.14,60.91 Teldrassil][G 58.22,56.32 Teldrassil]Kill *Nightsabers*. Loot them for their *Fangs* and *Pelts* \\ Kill *Strigid Owls*. Loot them for their *Feathers* \\ Kill *Webwood Lurkers*. Loot them for their *Silk* \\ Save any *Small Eggs* and *Small Spider Legs* to use for leveling *Cooking* later \\ =========================================== \\ Skip this step if there aren't any mobs nearby to complete the objective! \\ *Soft Saber Pelts* (optional) \\ [QC488,1 Zenn's Bidding] \\ [QC488,2 Zenn's Bidding] \\ [QC488,3 Zenn's Bidding]
@@ -169,11 +169,10 @@ Guidelime.registerGuide([==[
 [A NightElf,Priest,Druid][OC][L 34.81,9.26 Darnassus]Talk to *Arch Druid Fandral Staghelm* \\ Turn in [QT940 Teldrassil] \\ Accept [QA952 Grove of the Ancients] \\ (Skip if you are already level 10 or higher)
 [A NightElf,Druid][OC][L 34.59,7.44 Darnassus]Talk to *Denatharion* \\ Accept [QA5923 Heeding the Call]
 [A NightElf,Druid][OC][L 35.38,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* on the middle level \\ Turn in [QT5923 Heeding the Call] \\ Accept [QA5921 Moonglade] \\ Train your class spells
-[A NightElf,Druid][OC][L 35.38,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* on the middle level \\ Accept [QA5921 Moonglade] \\ Train your class spells
 [A NightElf,Druid][G 35.38,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* on the middle level \\ Accept [QA5921 Moonglade]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 40.6,89.6 Darnassus]Talk to *Sentinel Dalia Sunblade* \\ Accept [QA98067 Eyes of the Sentinels]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Talk to *Priestess A'moora* upstairs \\ Accept [QA2518 Tears of the Moon]
-[A Priest][G 40,80 Darnassus]Talk to *Priestess Alathea* upstairs \\ Accept [QA5627 Stars of Elune] \\ Turn in [QT5627 Stars of Elune]
+[A Priest][L 39.52,81.2 Darnassus]Talk to *Priestess Alathea* upstairs \\ Accept and turn in *Stars of Elune* to learn *Starshards* (tick when done)[TAR11401-]
 [A NightElf,Druid][OC]Cast Teleport: Moonglade \\ It will be in your spellbook
 [A NightElf,Druid][G 56.21,30.64 Moonglade]Talk to *Dendrite Starblaze* up stairs \\ Turn in [QT5921 Moonglade] \\ Accept [QA5929 Great Bear Spirit]
 [A NightElf,Druid][G 39.17,27.42 Moonglade]Talk to the *Great Bear Spirit* \\ [QC5929,1 Great Bear Spirit]
@@ -210,8 +209,8 @@ Guidelime.registerGuide([==[
 [A IT280087>5][A Hunter][OC][L 61.21,66.28 Teldrassil]Finish killing *Lasher Sproutlings*. Loot them for *Dewy Lasher Fronds* \\ [QC99050,1 The Great Tree Provides] \\ (If you took Taming the Beast)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Grind to [XP10-1475] \\ (Only if Soft Saber Pelts is complete)
 [A Hunter][OC]Grind to [XP10-625] \\ (Only if Soft Saber Pelts is complete)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 55.62,59.79 Teldrassil]Talk to *Innkeeper Keldamyr* \\ Buy *Refreshing Spring Water* from him \\ Collect [CI159,1] \\ (Skip if you are already level 10 or higher)[TAR6736-]
-[OC][L 55.33,56.8 Teldrassil]Talk to *Byancie* \\ Turn in [QT99050 The Great Tree Provides] \\ Accept [QA99073 Easing Suffering] \\ (Skip if you are already level 10 or higher)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 55.62,59.79 Teldrassil]Talk to *Innkeeper Keldamyr* \\ Buy *Refreshing Spring Water* from him \\ Collect [CI159,1][TAR6736-]
+[OC][L 55.33,56.8 Teldrassil]Talk to *Byancie* \\ Turn in [QT99050 The Great Tree Provides] \\ Accept [QA99073 Easing Suffering]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 55.51,57.15 Teldrassil]Talk to *Aldia* up stairs \\ Turn in [QT87288 Soft Saber Pelts]
 [A Druid][O][L 55.51,57.15 Teldrassil]Talk to *Aldia* up stairs \\ Turn in [QT87288 Soft Saber Pelts]
 [A Warrior][G 56.22,59.2 Teldrassil]Talk to *Kyra Windblade* \\ Accept [QA1684 Elanaria] \\ Train your class spells
@@ -260,7 +259,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Hardcore][OC][G 82.01,36.7 Darnassus]Travel to Darnassus
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 87.8,35.67 Darnassus]Go to the Gates of Darnassus and use the *Lunar Pendant* \\ [QC98067,4 Eyes of the Sentinels][UI279378-]
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 70.68,45.38 Darnassus]Talk to *Mydrannul* \\ Accept [QA6344 Nessa Shadowsong]
-[A Softcore][OC][G 82.01,36.7 Darnassus]Travel to Darnassus
+[A Warrior][A Softcore][OC][G 82.01,36.7 Darnassus]Travel to Darnassus
 [A Warrior][G 57.3,34.61 Darnassus]Talk to *Elanaria* \\ Turn in [QT1684 Elanaria] \\ Accept [QA1683 Vorlus Vilehoof]
 [A Warrior][G 70.68,45.38 Darnassus]Talk to *Mydrannul* \\ Accept [QA6344 Nessa Shadowsong]
 [A Warrior][G 87.8,35.67 Darnassus]Go to the Gates of Darnassus and use the *Lunar Pendant* \\ [QC98067,4 Eyes of the Sentinels][UI279378-]
@@ -284,9 +283,9 @@ Guidelime.registerGuide([==[
 [G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Talk to *Priestess A'moora* \\ Turn in [QT2518 Tears of the Moon] \\ Accept [QA2520 Sathrah's Sacrifice]
 [G 39.7,85.8 Darnassus]Use *Sathrah's Sacrifice* at the fountain \\ [QC2520,1 Sathrah's Sacrifice][UI8155-]
 [G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Talk to *Priestess A'moora* \\ Turn in [QT2520 Sathrah's Sacrifice]
-[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Talk to a *Darnassus Auctioneer* \\ Buy the following items for instant turn ins at Darkshore later: \\ *Darkshore Grouper* \\ *Strider Meat* \\ Skip this step if you wish to not buy any \\ Collect [CI5469,5] \\ Collect [CI12238,6][TAR8669-][TAR8723-]
-[A Priest][G 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Talk to a *Darnassus Auctioneer* \\ Buy the following items for instant turn ins at Darkshore later: \\ *Darkshore Grouper* \\ *Strider Meat* \\ *Minor Wizard Oil* \\ *Smoked Sagefish* \\ *Minor Wizard Oil* and *Smoked Sagefish* will provide a high DPS increase in early levels \\ Also check for any high DPS *Wand* upgrades that you can use now/soon \\ Skip this step if you wish to not buy any \\ Collect [CI5469,5] \\ Collect [CI12238,6] \\ Collect [CI20744,1] \\ Collect [CI21072,20][TAR8669-][TAR8723-]
-[A Druid][G 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Talk to a *Darnassus Auctioneer* \\ Buy the following items for instant turn ins at Darkshore later: \\ *Darkshore Grouper* \\ *Strider Meat* \\ *Minor Wizard Oil* \\ *Smoked Sagefish* \\ *Minor Wizard Oil* and *Smoked Sagefish* will provide a high DPS increase in early levels \\ Skip this step if you wish to not buy any \\ Collect [CI5469,5] \\ Collect [CI12238,6] \\ Collect [CI20744,1] \\ Collect [CI21072,20][TAR8669-][TAR8723-]
+[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Talk to a *Darnassus Auctioneer* \\ Buy the following items for instant turn ins at Darkshore later: \\ *Darkshore Grouper* \\ *Strider Meat* \\ Skip this step if you wish to not buy any \\ Collect [CI5469,5] \\ Collect [CI12238,6][TAR8669-][TAR8723-]
+[A Priest][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Talk to a *Darnassus Auctioneer* \\ Buy the following items for instant turn ins at Darkshore later: \\ *Darkshore Grouper* \\ *Strider Meat* \\ *Minor Wizard Oil* \\ *Smoked Sagefish* \\ *Minor Wizard Oil* and *Smoked Sagefish* will provide a high DPS increase in early levels \\ Also check for any high DPS *Wand* upgrades that you can use now/soon \\ Skip this step if you wish to not buy any \\ Collect [CI5469,5] \\ Collect [CI12238,6] \\ Collect [CI20744,1] \\ Collect [CI21072,20][TAR8669-][TAR8723-]
+[A Druid][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Talk to a *Darnassus Auctioneer* \\ Buy the following items for instant turn ins at Darkshore later: \\ *Darkshore Grouper* \\ *Strider Meat* \\ *Minor Wizard Oil* \\ *Smoked Sagefish* \\ *Minor Wizard Oil* and *Smoked Sagefish* will provide a high DPS increase in early levels \\ Skip this step if you wish to not buy any \\ Collect [CI5469,5] \\ Collect [CI12238,6] \\ Collect [CI20744,1] \\ Collect [CI21072,20][TAR8669-][TAR8723-]
 [A Hunter][G 64.2,63 Darnassus]Look for *Jaeana*, she patrols around the Tradesmen's Terrace \\ Buy a stack of *Tough Jerky* from her. \\ You will need it to feed your owl, they only eat meat and there's no meat vendor in Darkshore \\ Collect [CI117,15][TAR4169-]
 [A Warrior,Priest][G 57.56,46.73 Darnassus]Talk to *Ilyenia Moonfire* \\ [T]Train Staves[TAR11866-]
 [A Hunter][O][L 57.56,46.73 Darnassus]Talk to *Ilyenia Moonfire* \\ If you still need Staves, train it now. [SK Staves 1 -] \\ If you have a Staff in your bags, equip it[TAR11866-]

@@ -1,8 +1,8 @@
 Guidelime.registerGuide([==[
 [N 46-46 Uldaman][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
-[NX 46-47 Tanaris/Zul'Farrak]
+[NX 46-48 Feralas/Zul'Farrak]
 [G 74.64,11.74 Ironforge]Talk to *Prospector Stormpike* \\ Accept [QA2398 The Lost Dwarves]
 [G 74.18,9.37 Ironforge]Talk to *Krom Stoutarm* \\ Accept [QA1360 Reclaimed Treasures]
 [L 55.5,47.74 Ironforge][TAR1573-]Talk to *Gryth Thurden* \\ Fly to [F Loch Modan]
@@ -15,18 +15,18 @@ Guidelime.registerGuide([==[
 [G 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Accept [QA709 Solution to Doom]
 [OC][G 4,80.6 Badlands][G 15.4,88.6 Badlands][G 11,88 Badlands][G 44.7,12.09 Badlands]Grind *Ogres* and *Greater Rock Elementals* while looking for a group for Uldaman
 [OC][G 43.85,12.23 Badlands]Travel to Uldaman
-[OC]Loot the *Carved Stone Urns* on the ground \\ This can be only be completed OUTSIDE of Uldaman \\ [QC704,1 Agmond's Fate] \\ Loot the *Magenta Fungus Caps* on the ground \\ This can be completed INSIDE and OUTSIDE of Uldaman \\ [QC17,1 Uldaman Reagent Run]
+[OC]Loot the *Carved Stone Urns* on the ground \\ This can only be completed OUTSIDE of Uldaman \\ [QC704,1 Agmond's Fate] \\ Loot the *Magenta Fungus Caps* on the ground \\ This can be completed INSIDE and OUTSIDE of Uldaman \\ [QC17,1 Uldaman Reagent Run]
 [G 37.9,10.6 Badlands]Talk to *Hammertoe Grez* \\ Turn in [QT721 A Sign of Hope] \\ Accept [QA722 Amulet of Secrets]
-[OC]Loot the *Carved Stone Urns* on the ground \\ This can be only be completed OUTSIDE of Uldaman \\ [QC704,1 Agmond's Fate] \\ Loot the *Magenta Fungus Caps* on the ground \\ This can be completed INSIDE and OUTSIDE of Uldaman \\ [QC17,1 Uldaman Reagent Run]
+[OC]Loot the *Carved Stone Urns* on the ground \\ This can only be completed OUTSIDE of Uldaman \\ [QC704,1 Agmond's Fate] \\ Loot the *Magenta Fungus Caps* on the ground \\ This can be completed INSIDE and OUTSIDE of Uldaman \\ [QC17,1 Uldaman Reagent Run]
 [G 38.61,18.32 Badlands]Kill *Magregan Deepshadow*. Loot him for *Hammertoe's Amulet* \\ This is completed OUTSIDE of Uldaman \\ [QC722,1 Amulet of Secrets]
-[OC]Loot the *Carved Stone Urns* on the ground \\ This can be only be completed OUTSIDE of Uldaman \\ [QC704,1 Agmond's Fate] \\ Loot the *Magenta Fungus Caps* on the ground \\ This can be completed INSIDE and OUTSIDE of Uldaman \\ [QC17,1 Uldaman Reagent Run]
+[OC]Loot the *Carved Stone Urns* on the ground \\ This can only be completed OUTSIDE of Uldaman \\ [QC704,1 Agmond's Fate] \\ Loot the *Magenta Fungus Caps* on the ground \\ This can be completed INSIDE and OUTSIDE of Uldaman \\ [QC17,1 Uldaman Reagent Run]
 [G 39.32,18.82 Badlands]Open the *Ancient Chest*. Loot it for the *Tablet of Ryun'eh* \\ This is completed OUTSIDE of Uldaman \\ [QC709,1 Solution to Doom]
-[OC]Loot the *Carved Stone Urns* on the ground \\ This can be only be completed OUTSIDE of Uldaman \\ [QC704,1 Agmond's Fate] \\ Loot the *Magenta Fungus Caps* on the ground \\ This can be completed INSIDE and OUTSIDE of Uldaman \\ [QC17,1 Uldaman Reagent Run]
+[OC]Loot the *Carved Stone Urns* on the ground \\ This can only be completed OUTSIDE of Uldaman \\ [QC704,1 Agmond's Fate] \\ Loot the *Magenta Fungus Caps* on the ground \\ This can be completed INSIDE and OUTSIDE of Uldaman \\ [QC17,1 Uldaman Reagent Run]
 [G 35.55,23.51 Badlands]Loot *Krom Stoutarm's Treasure* on the ground \\ This is completed OUTSIDE of Uldaman \\ [QC1360,1 Reclaimed Treasures]
-[OC]Loot the *Carved Stone Urns* on the ground \\ This can be only be completed OUTSIDE of Uldaman \\ [QC704,1 Agmond's Fate] \\ Loot the *Magenta Fungus Caps* on the ground \\ This can be completed INSIDE and OUTSIDE of Uldaman \\ [QC17,1 Uldaman Reagent Run]
+[OC]Loot the *Carved Stone Urns* on the ground \\ This can only be completed OUTSIDE of Uldaman \\ [QC704,1 Agmond's Fate] \\ Loot the *Magenta Fungus Caps* on the ground \\ This can be completed INSIDE and OUTSIDE of Uldaman \\ [QC17,1 Uldaman Reagent Run]
 [G 37.9,10.6 Badlands]Talk to *Hammertoe Grez* \\ Turn in [QT722 Amulet of Secrets] \\ Accept [QA723 Prospect of Faith]
 [OC]Loot the *Magenta Fungus Caps* on the ground \\ This can be completed INSIDE and OUTSIDE of Uldaman \\ [QC17,1 Uldaman Reagent Run]
-[G 35.22,12.65,55 Badlands]Loot the *Carved Stone Urns* on the ground \\ This can be only be completed OUTSIDE of Uldaman \\ [QC704,1 Agmond's Fate]
+[G 35.22,12.65,55 Badlands]Loot the *Carved Stone Urns* on the ground \\ This can only be completed OUTSIDE of Uldaman \\ [QC704,1 Agmond's Fate]
 [OC][G 35.22,10.26 Badlands]Zone into Uldaman
 [OC]Loot the *Magenta Fungus Caps* on the ground \\ [QC17,1 Uldaman Reagent Run]
 Talk to *Baelog* \\ Turn in [QT2398 The Lost Dwarves] \\ Accept [QA2240 The Hidden Chamber]
@@ -42,8 +42,8 @@ Click *The Discs of Norgannon* \\ Turn in [QT2278 The Platinum Discs] \\ Accept 
 [O][L 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Accept [QA727 To Ironforge for Yagyin's Digest]
 [G 53.42,43.39 Badlands]Talk to *Prospector Ryedol* \\ Turn in [QT723 Prospect of Faith] \\ Accept [QA724 Prospect of Faith]
 [OC][G 46.78,78.09 Loch Modan][L 49.52,9.83 Badlands]Travel to Loch Modan
-[O][G 65.93,65.62 Loch Modan]Talk to *Prospector Ironband* \\ Turn in [QT704 Agmond's Fate]
-[O][G 37.07,49.38 Loch Modan]Talk to *Ghak Healtouch* \\ Turn in [QT17 Uldaman Reagent Run]
+[O][G 65.93,65.62 Loch Modan]Talk to *Prospector Ironband* \\ Turn in [QT704 Agmond's Fate] \\ If this quest is unfinished or you skip Loch Modan, tick off this step.
+[O][G 37.07,49.38 Loch Modan]Talk to *Ghak Healtouch* \\ Turn in [QT17 Uldaman Reagent Run] \\ If this quest is unfinished or you skip Loch Modan, tick off this step.
 [A Mage][A IT17031][OC]Teleport to Ironforge
 [OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to [F]Ironforge[TAR1572-]
 [G 69.93,18.55 Ironforge]Talk to *High Explorer Magellas* \\ Turn in [QT2279 The Platinum Discs] \\ Accept [QA2439 The Platinum Discs]
@@ -62,7 +62,8 @@ Click *The Discs of Norgannon* \\ Turn in [QT2278 The Platinum Discs] \\ Accept 
 [G 19.45,72.87,25 Alterac Mountains]Travel to Dalaran
 [O][G 15.29,73.94 Alterac Mountains]Talk to *Archmage Lan'dalock* \\ Turn in [QT96773 The Coldbringer's Eye] \\ If this quest is unfinished or you skip this turn-in, tick off this step.
 [G 15.29,73.94 Alterac Mountains]Talk to *Archmage Lan'dalock* \\ Accept [QA96770 The Witch Doctor's Head]
-[OC][L 17.79,65.95 Alterac Mountains]Talk to *Ranath Nightstride*. \\ Turn in [QT96771 Vengeance of the Highborne]
+[O][L 17.79,65.95 Alterac Mountains]Talk to *Ranath Nightstride*. \\ Turn in [QT96771 Vengeance of the Highborne]
+[OC][L 15.3,73.93 Alterac Mountains]Talk to *Archmage Lan'dalock* \\ Accept [QA96772 The Dragon's Journal] \\ (From level 46)
 [OC][L 49.34,52.27 Hillsbrad Foothills][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* or *Darla Harris* \\ Fly to [F]Wetlands[TAR1573-][TAR2432-]
 [OC][G 5.08,63.41 Wetlands]Level your *First Aid* while waiting \\ Take the boat to Theramore
 [OC]Abandon any of the Uldaman quests you did not complete \\ Abandon Solution to Doom \\ Abandon Agmond's Fate \\ Abandon Uldaman Reagent Run \\ Abandon Reclaimed Treasures \\ (If Guidelime brings back an earlier line that accepts *Solution to Doom*, *Agmond's Fate*, *Uldaman Reagent Run* or *Reclaimed Treasures* once you abandon it: tick that line off)

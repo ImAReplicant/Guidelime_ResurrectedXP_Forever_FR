@@ -1,7 +1,7 @@
 Guidelime.registerGuide([==[
 [N 11-13 Loch Modan (Chasseur)][GL OFF]
 [D Route speedrun RestedXP Forever (sans donjons), 1-60. Converti depuis le guide RestedXP pour Guidelime.]
-[GA Alliance,Hunter]
+[GA Alliance,Dwarf,Hunter]
 [NX 14-16 Sombrivage]
 [OC][G 86.2,51.26,15 Dun Morogh]Passer par ce point de passage
 [OC][G 22.07,73.13,20 Loch Modan]Se rendre à Loch Modan
@@ -11,20 +11,19 @@ Guidelime.registerGuide([==[
 [G 34.83,49.28 Loch Modan]Parler à *Vidra Poêlâtre* \\ Accepter [QA418 Les boudins de Thelsamar]
 [G 36.77,46.2 Loch Modan]Si vous êtes passé devant lui plus tôt, parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat] \\ Accepter [QA1339 La mission du Montagnard Foudrepique]
 [G 36.77,46.2 Loch Modan]Parler à *Montagnard Kadrell* \\ Rendre [QT414 Bière à Kadrell]
-[G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ Lier votre pierre de foyer à [S Thelsamar][TAR6734-]
+[G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ Lier votre pierre de foyer à [S Thelsamar] \\ (Skip this if your Hearthstone is already set to Thelsamar: tick it off)[TAR6734-]
 [G 37.02,47.81 Loch Modan]Parler à *Brock Cherchepierre* \\ Accepter [QA6387 L'honneur des étudiants]
 [G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Rendre [QT6387 L'honneur des étudiants] \\ Accepter [QA6391 Voyage vers Forgefer]
 [OC][G 33.94,50.95 Loch Modan][G 55.5,47.74,100 Ironforge]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
 [G 51.52,26.31 Ironforge]Parler à *Golnir Rochorteil* \\ Rendre [QT6391 Voyage vers Forgefer] \\ Accepter [QA6388 Gryth Thurden]
-[A Human,NightElf,Gnome,Skyborne][G 43.64,50.63,20 Ironforge][G 39.55,57.49 Ironforge]Parler à *Sénateur Barin Rougepierre* \\ Rendre [QT291 Les rapports]
 [G 70.86,85.83 Ironforge]Parler à *Belia Tonnegranit* \\ Rendre [QT6086 Entraîner la bête]
 [G 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Rendre [QT6388 Gryth Thurden] \\ Accepter [QA6392 Retourner vers Brock]
 [OC][G 55.5,47.74 Ironforge][G 33.94,50.95,100 Loch Modan]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Thelsamar][TAR1573-]
 [G 37.02,47.81,150 Loch Modan]Arriver à Thelsamar.
 [G 37.02,47.81 Loch Modan]Parler à *Brock Cherchepierre* \\ Rendre [QT6392 Retourner vers Brock]
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ En récolter trois de chaque pour [QC418 Les boudins de Thelsamar].
-[A IT2511<1][OC][L 35.83,43.46 Loch Modan]Parler à *Vrok Tromblexplose* \\ Acheter *Espingole de chasseur* si vous avez au moins 13 pièces d'argent et que c'est une amélioration d'arme.[TAR1469-]
-[A IT2511][OC]Équiper *Espingole de chasseur*[UI2511-]
+[A IT2511<1][O][L 35.83,43.46 Loch Modan]Parler à *Vrok Tromblexplose* \\ Acheter *Espingole de chasseur* si vous avez au moins 13 pièces d'argent et que c'est une amélioration d'arme.[TAR1469-]
+[A IT2511][O]Équiper *Espingole de chasseur*[UI2511-]
 [OC][G 23.85,17.92,100 Loch Modan]Aller au nord jusqu'au poste d'Algaz
 [G 24.77,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Rendre [QT1339 La mission du Montagnard Foudrepique] \\ Accepter [QA1338 La mission de Foudrepique] \\ Accepter [QA307 Bas les pattes !]
 [OC]En allant à la mine du Ru d'argent, chasser *Anciens ours noirs*, *Sangliers des montagnes* et *Rôdeuses des forêts* pour les ingrédients de saucisse qu'il vous manque. [QC418 Les boudins de Thelsamar]

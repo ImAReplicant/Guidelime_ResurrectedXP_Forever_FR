@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 36-37 Vallée de Strangleronce II][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 37-38 Marais des Chagrins]
 [G 7.78,34.06 Duskwood]Parler à *Sven Yorgen* \\ Rendre [QT325 En armes et prêt] \\ Accepter [QA55 Morbent Fel]
@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [OC][G 7.78,34.06 Duskwood]Parler à *Sven Yorgen* \\ Rendre [QT55 Morbent Fel]
 [OC][G 40.64,3.51,40 Stranglethorn Vale]Passer par ce point de passage
 [OC][G 38.63,5.05 Stranglethorn Vale][L 44.6,87.57 Duskwood]Se rendre au camp des rebelles, au nord de la vallée de Strangleronce
-[OC]Abandonner Morbent Fel \\ (si Guidelime réaffiche la ligne précédente qui accepte *Morbent Lagangrène* après que vous l'ayez abandonnée : cocher cette ligne)
+[OC]If you skipped *Morbent Fel*, abandon *Morbent Fel* \\ (si Guidelime réaffiche la ligne précédente qui accepte *Morbent Lagangrène* après que vous l'ayez abandonnée : cocher cette ligne)
 [G 38.02,3.33 Stranglethorn Vale][G 37.83,3.56 Stranglethorn Vale]Parler à *Sergent Yohwa* et *Frère Nimetz* \\ Accepter [QA574 Forces spéciales] \\ Accepter [QA207 Le mystère de Kurzen]
 [G 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Accepter [QA200 Herod la Paperasse]
 [A Hunter][G 38,3 Stranglethorn Vale]Parler à *Caporal Bluth* \\ [V]Racheter *Flèches rasoir* si nécessaire[TAR734-]
@@ -31,18 +31,18 @@ Guidelime.registerGuide([==[
 [G 46.45,6.89,40 Stranglethorn Vale]Tuer *Commandos de Kurzen* et *Réducteurs de tête de Kurzen*. Les fouiller pour leur *Etoffe de soie* \\ Se méfier de *Commandos de Kurzen* à *Camouflage* \\ Garder 15 *Etoffe de soie* pour une quête plus tard aux Gorges des Sillons de feu. Inutile de réunir les 15 maintenant \\ Récupérer 15x *Etoffe de soie* \\ [QC574,1 Forces spéciales] \\ [QC574,2 Forces spéciales]
 [G 44.26,7.91 Stranglethorn Vale]Parler à *Wendel Mathers* dans la tour \\ Rendre [QT97047 Un cuistot en cage] \\ Accepter [QA97048 Retour à bon port]
 [A Warrior][G 44.5,9.6 Stranglethorn Vale]Tuer *Hommes-médecine Kurzen*. Les fouiller pour leur *Vietérule* \\ C'est pour votre quête *Hache tourbillon*. Vous pouvez aussi les acheter à l'hôtel des ventes. Si c'est ce que vous faites, ignorer cette étape \\ Si vous prévoyez de faire le monastère écarlate pour *Bonebiter*, vous pouvez ignorer cette étape \\ [QC1712,1 Cyclonien]
-[O][L 47.64,22.47 Stranglethorn Vale][L 48.08,23.54 Stranglethorn Vale][L 48.82,23.91 Stranglethorn Vale][L 49.58,25.41 Stranglethorn Vale][L 50.29,24.76 Stranglethorn Vale][L 50.25,23.37 Stranglethorn Vale][L 50.26,21.44 Stranglethorn Vale][L 49.29,19.84 Stranglethorn Vale][L 48.33,19.99 Stranglethorn Vale][L 47.75,21.21 Stranglethorn Vale]Tuer *Panthères Ombregueules* \\ *Panthères Ombregueules* sont à *Camouflage* \\ Vous pouvez en trouver plus au sud-ouest si besoin. L'emplacement est marqué sur votre carte \\ Ils partagent aussi leurs apparitions avec *Tigresses de Strangleronce*. Si vous voyez une zone vide sans *Tigresses de Strangleronce*, il y a probablement une panthère \\ [QC192,1 Maîtrise de la chasse à la panthère]
+[O][L 49.56,25.43 Stranglethorn Vale][L 47.68,22.13 Stranglethorn Vale][L 48.03,22.95 Stranglethorn Vale][L 50.27,22.89 Stranglethorn Vale][L 50.45,21.58 Stranglethorn Vale][L 49.81,20.64 Stranglethorn Vale][L 49,24.43 Stranglethorn Vale][L 48.95,21.4 Stranglethorn Vale][L 47.91,20.24 Stranglethorn Vale]Tuer *Panthères Ombregueules* \\ *Panthères Ombregueules* sont à *Camouflage* \\ Vous pouvez en trouver plus au sud-ouest si besoin. L'emplacement est marqué sur votre carte \\ Ils partagent aussi leurs apparitions avec *Tigresses de Strangleronce*. Si vous voyez une zone vide sans *Tigresses de Strangleronce*, il y a probablement une panthère \\ [QC192,1 Maîtrise de la chasse à la panthère]
 [A Warrior,Paladin,Rogue][OC]Tuer *Raptors flagellants* \\ *Raptors flagellants* lancent *Fouet*, une étourdissement de 2 secondes \\ Ils peuvent aussi lancer *Désarmement* sur vous pendant 5 secondes \\ [QC195,1 Contrôler la population des raptors]
 [A Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Raptors flagellants* \\ *Raptors flagellants* lancent *Fouet*, une étourdissement de 2 secondes \\ [QC195,1 Contrôler la population des raptors]
 [G 39.1,27.2,70 Stranglethorn Vale]Tuer *Crocilisque Gueule d'acier*. Les fouiller pour leur *Peau* \\ [QC577,1 Un peu d'assemblage est nécessaire]
-[A Warrior,Paladin,Rogue][OC][G 31.37,22.28 Stranglethorn Vale]Tuer *Raptors flagellants* \\ *Raptors flagellants* lancent *Fouet*, une étourdissement de 2 secondes \\ Ils peuvent aussi lancer *Désarmement* sur vous pendant 5 secondes \\ [QC195,1 Contrôler la population des raptors]
-[A Hunter,Priest,Shaman,Mage,Warlock,Druid][OC][G 31.37,22.28 Stranglethorn Vale]Tuer *Raptors flagellants* \\ *Raptors flagellants* lancent *Fouet*, une étourdissement de 2 secondes \\ [QC195,1 Contrôler la population des raptors]
-[OC][G 32.23,17.24 Stranglethorn Vale]Tuer *Sin'Dall*. La fouiller pour sa *Patte* \\ *Sin'Dall* peut être au sommet du plateau, ou patrouiller autour \\ [QC188,1 Maîtrise de la chasse au tigre]
+[A Warrior,Paladin,Rogue][G 31.37,22.28 Stranglethorn Vale]Tuer *Raptors flagellants* \\ *Raptors flagellants* lancent *Fouet*, une étourdissement de 2 secondes \\ Ils peuvent aussi lancer *Désarmement* sur vous pendant 5 secondes \\ [QC195,1 Contrôler la population des raptors]
+[A Hunter,Priest,Shaman,Mage,Warlock,Druid][G 31.37,22.28 Stranglethorn Vale]Tuer *Raptors flagellants* \\ *Raptors flagellants* lancent *Fouet*, une étourdissement de 2 secondes \\ [QC195,1 Contrôler la population des raptors]
+[G 32.23,17.24 Stranglethorn Vale]Tuer *Sin'Dall*. La fouiller pour sa *Patte* \\ *Sin'Dall* peut être au sommet du plateau, ou patrouiller autour \\ [QC188,1 Maîtrise de la chasse au tigre]
 [A Warrior][OC]Tuer *Trolls Scalp-rouge*. Les fouiller pour leurs *Oreilles* et *Défenses* \\ Garder 15 *Etoffe de soie* pour une quête plus tard aux Gorges des Sillons de feu. Inutile de réunir les 15 maintenant \\ [QC189,1 Oreilles de Bloodscalp] \\ [QC1712,2 Cyclonien] \\ Récupérer 15x *Etoffe de soie*
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Trolls Scalp-rouge*. Les fouiller pour leurs *Oreilles* \\ Garder 15 *Etoffe de soie* pour une quête plus tard aux Gorges des Sillons de feu. Inutile de réunir les 15 maintenant \\ [QC189,1 Oreilles de Bloodscalp] \\ Récupérer 15x *Etoffe de soie*
 [OC][G 29.47,19.12,70 Stranglethorn Vale]Se rendre aux ruines de Bal'lal
 [G 29.47,19.12 Stranglethorn Vale]Ouvrir *La Lune la Vallée*. Le fouiller pour *La première légende des trolls* \\ [QC207,1 Le mystère de Kurzen]
-[O][L 31.48,12.89 Stranglethorn Vale]Si vous venez de *35-36 Désolace* sans *Tout ce qui vaut cher*, cliquer sur *Fournitures soigneusement récupérées* au sol \\ Accepter [QA97328 Tout ce qui vaut cher]
+[G 31.48,12.89 Stranglethorn Vale]Si vous venez de *35-36 Désolace* sans *Tout ce qui vaut cher*, cliquer sur *Fournitures soigneusement récupérées* au sol \\ Accepter [QA97328 Tout ce qui vaut cher]
 [OC][G 24.66,8.94,70 Stranglethorn Vale]Fouiller *Cargaison volée* au sol \\ [QC97328,1 Tout ce qui vaut cher]
 [OC]Se rendre aux ruines de Zul'Kunda
 [G 23.46,12.8 Stranglethorn Vale]Parler à *Zimmix Krachétincelle* \\ Accepter [QA97329 Où est la clé ?]
@@ -62,37 +62,34 @@ Escorter *Zimmix Krachétincelle* hors des ruines de Zul'Kunda \\ [QC97331,1 La 
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][A IT5996][OC]Utiliser *Breuvage de respiration aquatique*[UI5996-]
 [A Warlock][OC]Se buffer avec *Respiration interminable*
 [A Shaman][A IT17057][OC]Se buffer avec *Respiration aquatique*
-[A Warrior,Paladin,Hunter,Rogue,Priest,Mage][OC][L 24.9,29.1 Stranglethorn Vale][L 27.6,29.2 Stranglethorn Vale][L 25.4,24.1 Stranglethorn Vale][L 27.5,24.2 Stranglethorn Vale][L 27.23,25.48 Stranglethorn Vale][L 26.4,27.16 Stranglethorn Vale][L 26.51,29.47 Stranglethorn Vale][L 25.96,29.43 Stranglethorn Vale][L 25.67,29.79 Stranglethorn Vale][L 24.56,30.04 Stranglethorn Vale][L 24.06,28.66 Stranglethorn Vale][L 25.32,27.51 Stranglethorn Vale]Ouvrir *Palourdes géantes*. Les fouiller pour *Perles bleues*. Vous pouvez aussi en acheter à l'hôtel des ventes \\ Ignorer cette étape si vous n'avez pas de *Breuvage de respiration aquatique*, chaman ou démoniste dans votre groupe \\ Récupérer [CI4611,9][UI5996-]
-[A Shaman,Warlock,Druid][OC][L 24.9,29.1 Stranglethorn Vale][L 27.6,29.2 Stranglethorn Vale][L 25.4,24.1 Stranglethorn Vale][L 27.5,24.2 Stranglethorn Vale][L 27.23,25.48 Stranglethorn Vale][L 26.4,27.16 Stranglethorn Vale][L 26.51,29.47 Stranglethorn Vale][L 25.96,29.43 Stranglethorn Vale][L 25.67,29.79 Stranglethorn Vale][L 24.56,30.04 Stranglethorn Vale][L 24.06,28.66 Stranglethorn Vale][L 25.32,27.51 Stranglethorn Vale]Ouvrir *Palourdes géantes*. Les fouiller pour *Perles bleues*. Vous pouvez aussi en acheter à l'hôtel des ventes \\ Récupérer [CI4611,9][UI5996-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Mage][OC][L 24.9,29.1 Stranglethorn Vale][L 27.6,29.2 Stranglethorn Vale][L 25.4,24.1 Stranglethorn Vale][L 27.5,24.2 Stranglethorn Vale][L 27.23,25.48 Stranglethorn Vale][L 26.4,27.16 Stranglethorn Vale][L 26.51,29.47 Stranglethorn Vale][L 25.96,29.43 Stranglethorn Vale][L 25.67,29.79 Stranglethorn Vale][L 24.56,30.04 Stranglethorn Vale][L 24.06,28.66 Stranglethorn Vale][L 25.32,27.51 Stranglethorn Vale]Ouvrir *Palourdes géantes*. Les fouiller pour *Perles bleues*. Vous pouvez aussi en acheter à l'hôtel des ventes \\ Ignorer cette étape si vous n'avez pas de *Breuvage de respiration aquatique*, chaman ou démoniste dans votre groupe \\ Watch out for elite monsters. \\ Récupérer [CI4611,9][UI5996-]
+[A Shaman,Warlock,Druid][OC][L 24.9,29.1 Stranglethorn Vale][L 27.6,29.2 Stranglethorn Vale][L 25.4,24.1 Stranglethorn Vale][L 27.5,24.2 Stranglethorn Vale][L 27.23,25.48 Stranglethorn Vale][L 26.4,27.16 Stranglethorn Vale][L 26.51,29.47 Stranglethorn Vale][L 25.96,29.43 Stranglethorn Vale][L 25.67,29.79 Stranglethorn Vale][L 24.56,30.04 Stranglethorn Vale][L 24.06,28.66 Stranglethorn Vale][L 25.32,27.51 Stranglethorn Vale]Ouvrir *Palourdes géantes*. Les fouiller pour *Perles bleues*. Vous pouvez aussi en acheter à l'hôtel des ventes \\ Watch out for elite monsters. \\ Récupérer [CI4611,9][UI5996-]
 [G 24.76,22.87 Stranglethorn Vale]Ouvrir *Gri'lek le Vagabond* sous l'eau. Le fouiller pour *La deuxième légende des trolls* \\ [QC207,2 Le mystère de Kurzen]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Mage][G 27.5,24.2 Stranglethorn Vale]Ouvrir *Palourdes géantes*. Les fouiller pour *Perles bleues*. Vous pouvez aussi en acheter à l'hôtel des ventes \\ Ignorer cette étape si vous n'avez pas de *Breuvage de respiration aquatique*, chaman ou démoniste dans votre groupe \\ Récupérer [CI4611,9][UI5996-]
-[A Shaman,Warlock,Druid][G 27.5,24.2 Stranglethorn Vale]Ouvrir *Palourdes géantes*. Les fouiller pour *Perles bleues*. Vous pouvez aussi en acheter à l'hôtel des ventes \\ Récupérer [CI4611,9][UI5996-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Mage][G 27.5,24.2 Stranglethorn Vale]Ouvrir *Palourdes géantes*. Les fouiller pour *Perles bleues*. Vous pouvez aussi en acheter à l'hôtel des ventes \\ Ignorer cette étape si vous n'avez pas de *Breuvage de respiration aquatique*, chaman ou démoniste dans votre groupe \\ Watch out for elite monsters. \\ Récupérer [CI4611,9][UI5996-]
+[A Shaman,Warlock,Druid][G 27.5,24.2 Stranglethorn Vale]Ouvrir *Palourdes géantes*. Les fouiller pour *Perles bleues*. Vous pouvez aussi en acheter à l'hôtel des ventes \\ Watch out for elite monsters. \\ Récupérer [CI4611,9][UI5996-]
 [OC][L 25.52,9.36 Stranglethorn Vale][XP37+53000 Farmer jusqu'à 53000/76100 xp dans le niveau 37] \\ (uniquement si L'espion découvert ! est terminée)
 [OC][L 25.52,9.36 Stranglethorn Vale][XP37+57500 Farmer jusqu'à 57500/76100 xp dans le niveau 37] \\ (uniquement si vous n'avez pas fait Les secrets de la jungle)
 [A Softcore][OC]Si vous êtes encore au récif immonde et voulez utiliser le deathskip, mourir ici et ressusciter auprès du Gardien des esprits. Si vous marchez ou êtes déjà près du camp des rebelles, continuer vers le point de passage suivant.[TAR6491-]
 [A Softcore][OC][G 38.6,4.4,50 Stranglethorn Vale]Se rendre au camp des rebelles
 [A Softcore][G 37.83,3.56 Stranglethorn Vale]Parler à *Frère Nimetz* \\ Rendre [QT207 Le mystère de Kurzen] \\ Accepter [QA205 Sorcellerie troll]
-[A Softcore][OC][L 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Rendre [QT574 Forces spéciales] \\ Accepter [QA202 Le colonel Kurzen] \\ Rendre [QT329 L'espion découvert !] \\ Accepter [QA330 Composition des patrouilles] \\ (uniquement si vous avez rendu Les secrets de la jungle)
+[A Softcore][G 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Rendre [QT329 L'espion découvert !] \\ Accepter [QA330 Composition des patrouilles] \\ (uniquement si vous avez rendu Les secrets de la jungle)
 [A Softcore][G 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Rendre [QT574 Forces spéciales] \\ Accepter [QA202 Le colonel Kurzen]
 [A Softcore][A Hunter][G 38,3 Stranglethorn Vale]Parler à *Caporal Bluth* \\ [V]Racheter *Flèches rasoir* si nécessaire[TAR734-]
-[A Softcore][OC][L 37.66,3.39 Stranglethorn Vale]Parler à *Caporal Sethman* \\ Rendre [QT330 Composition des patrouilles] \\ Accepter [QA331 Rapport au Lieutenant Doren] \\ (uniquement si vous avez rendu Les secrets de la jungle)
-[A Softcore][OC][L 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Rendre [QT331 Rapport au Lieutenant Doren] \\ (uniquement si vous avez rendu Les secrets de la jungle)
+[A Softcore][G 37.66,3.39 Stranglethorn Vale]Parler à *Caporal Sethman* \\ Rendre [QT330 Composition des patrouilles] \\ Accepter [QA331 Rapport au Lieutenant Doren] \\ (uniquement si vous avez rendu Les secrets de la jungle)
+[A Softcore][G 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Rendre [QT331 Rapport au Lieutenant Doren] \\ (uniquement si vous avez rendu Les secrets de la jungle)
 [OC][G 35.66,10.81,80 Stranglethorn Vale]Se rendre à l'expédition de Nesingwary
-[OC][L 35.66,10.81 Stranglethorn Vale][L 35.62,10.62 Stranglethorn Vale][L 35.56,10.55 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.*, *Ajeck Rouack* et *Sire S. J. Erlgadin* \\ Rendre [QT195 Contrôler la population des raptors] \\ Accepter [QA196 Contrôler la population des raptors] \\ Rendre [QT188 Maîtrise de la chasse au tigre] \\ Rendre [QT192 Maîtrise de la chasse à la panthère] \\ Accepter [QA193 Maîtrise de la chasse à la panthère]
-[OC][L 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT195 Contrôler la population des raptors]
-[O][G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Accepter [QA196 Contrôler la population des raptors]
-[OC][L 35.62,10.62 Stranglethorn Vale]Parler à *Ajeck Rouack* \\ Rendre [QT188 Maîtrise de la chasse au tigre]
-[OC][L 35.56,10.55 Stranglethorn Vale]Parler à *Sire S. J. Erlgadin* \\ Rendre [QT192 Maîtrise de la chasse à la panthère]
-[O][G 35.56,10.55 Stranglethorn Vale]Parler à *Sire S. J. Erlgadin* \\ Accepter [QA193 Maîtrise de la chasse à la panthère]
+[O][L 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT195 Contrôler la population des raptors] \\ Accepter [QA196 Contrôler la population des raptors]
+[O][L 35.62,10.62 Stranglethorn Vale]Parler à *Ajeck Rouack* \\ Rendre [QT188 Maîtrise de la chasse au tigre]
+[O][L 35.56,10.55 Stranglethorn Vale]Parler à *Sire S. J. Erlgadin* \\ Rendre [QT192 Maîtrise de la chasse à la panthère] \\ Accepter [QA193 Maîtrise de la chasse à la panthère]
 [A Hardcore][OC]Se rendre au camp des rebelles
 [A Hardcore][G 37.83,3.56 Stranglethorn Vale]Parler à *Frère Nimetz* \\ Rendre [QT207 Le mystère de Kurzen] \\ Accepter [QA205 Sorcellerie troll]
-[A Hardcore][OC][L 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Rendre [QT574 Forces spéciales] \\ Accepter [QA202 Le colonel Kurzen] \\ Rendre [QT329 L'espion découvert !] \\ Accepter [QA330 Composition des patrouilles] \\ (uniquement si vous avez rendu Les secrets de la jungle)
+[A Hardcore][G 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Rendre [QT329 L'espion découvert !] \\ Accepter [QA330 Composition des patrouilles] \\ (uniquement si vous avez rendu Les secrets de la jungle)
 [A Hardcore][G 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Rendre [QT574 Forces spéciales] \\ Accepter [QA202 Le colonel Kurzen]
 [A Hardcore][A Hunter][G 38,3 Stranglethorn Vale]Parler à *Caporal Bluth* \\ [V]Racheter *Flèches rasoir* si nécessaire[TAR734-]
-[A Hardcore][OC][L 37.66,3.39 Stranglethorn Vale]Parler à *Caporal Sethman* \\ Rendre [QT330 Composition des patrouilles] \\ Accepter [QA331 Rapport au Lieutenant Doren] \\ (uniquement si vous avez rendu Les secrets de la jungle)
-[A Hardcore][OC][L 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Rendre [QT331 Rapport au Lieutenant Doren] \\ (uniquement si vous avez rendu Les secrets de la jungle)
-[A Druid][OC]Si votre pierre de foyer est prête et liée à la baie du Butin, vous pouvez lancer *Téléportation : Reflet-de-Lune* pour vous entraîner. Sinon, continuer vers la baie du Butin.
-[A Druid][OC][L 52.53,40.56 Moonglade]Parler à *Loganaar* si vous avez pris le détour de Reflet-de-Lune et que votre pierre de foyer est prête et liée à la baie du Butin. \\ [T]Apprendre vos sorts de classe[TAR12042-]
+[A Hardcore][G 37.66,3.39 Stranglethorn Vale]Parler à *Caporal Sethman* \\ Rendre [QT330 Composition des patrouilles] \\ Accepter [QA331 Rapport au Lieutenant Doren] \\ (uniquement si vous avez rendu Les secrets de la jungle)
+[A Hardcore][G 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Rendre [QT331 Rapport au Lieutenant Doren] \\ (uniquement si vous avez rendu Les secrets de la jungle)
+[A Druid][OC]Si votre pierre de foyer est prête et liée à la baie du Butin, vous pouvez lancer *Téléportation : Reflet-de-Lune* pour vous entraîner. Sinon, continuer vers la baie du Butin. \\ (à partir du niveau 38)
+[A Druid][OC][L 52.53,40.56 Moonglade]Parler à *Loganaar* si vous avez pris le détour de Reflet-de-Lune et que votre pierre de foyer est prête et liée à la baie du Butin. \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 38)[TAR12042-]
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Booty Bay] uniquement si c'est prêt et lié là-bas \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Booty Bay] uniquement si c'est prêt et lié là-bas \\ Acheter nourriture/eau si nécessaire
 [O]Si vous êtes encore près du camp des rebelles ou de Nesingwary et ne pouvez pas utiliser la pierre de foyer vers la baie du Butin, suivre la route principale au sud par la vallée de Strangleronce jusqu'à la baie du Butin. Cocher cette étape en arrivant.
@@ -104,11 +101,10 @@ Escorter *Zimmix Krachétincelle* hors des ruines de Zul'Kunda \\ [QC97331,1 La 
 [G 28.29,77.59 Stranglethorn Vale]Parler à *Drizzlik* \\ Rendre [QT577 Un peu d'assemblage est nécessaire]
 [OC][G 27.68,76.65 Stranglethorn Vale]Parler à *Capitaine Aransas* \\ Rendre [QT97048 Retour à bon port]
 [A IT213127][G 28.27,76.36 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Notes mystiques partielles* pour lancer la quête \\ Accepter [QA95384 Notes mystiques partielles] \\ Rendre [QT95384 Notes mystiques partielles][UI213127-]
-[OC][G 26.35,73.56 Stranglethorn Vale]Parler à *Maître des quais Lozouïe* \\ Rendre [QT97328 Tout ce qui vaut cher]
+[O][L 26.35,73.56 Stranglethorn Vale]Parler à *Maître des quais Lozouïe* \\ Rendre [QT97328 Tout ce qui vaut cher]
 [G 26.35,73.56 Stranglethorn Vale]Parler à *Maître des quais Lozouïe* (*Tout ce qui vaut cher* et *La grande évasion de Zimmix* sont tous deux nécessaires pour débloquer *Une confiance deux fois mal placée*) \\ Rendre [QT97331 La grande évasion de Zimmix] \\ Accepter [QA97332 Une confiance deux fois mal placée]
 [G 28.14,78.11 Stranglethorn Vale]Parler à *Glyx Bonbouilleur* \\ [V]Acheter *Potions de soins supérieures* chez lui s'il en a[TAR2848-]
-[OC][XP38 Farmer jusqu'au niveau 38. Si vous en êtes loin, passer cette étape et prendre plutôt le vol vers Hurlevent]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Hurlevent]
 [A Mage][OC]Se téléporter à Hurlevent
-[A Mage][G 48.21,87.22 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe[TAR5498-][TAR5497-]
+[A Mage][OC][L 48.21,87.22 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 38)[TAR5498-][TAR5497-]
 ]==], "RestedXP Forever Donjons (A) FR")

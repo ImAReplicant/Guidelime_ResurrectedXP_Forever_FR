@@ -46,6 +46,6 @@ Guidelime.registerGuide([==[
 [G 32.93,49.51,40 Loch Modan][G 34.49,47.44,40 Loch Modan][G 37.05,46.11,40 Loch Modan][G 37.39,45.17,40 Loch Modan][G 37.12,42.79 Loch Modan]Talk to *Kadrell* \\ *Kadrell* patrols along the main Thelsamar road \\ Accept [QA416 Rat Catching] \\ Accept [QA1339 Mountaineer Stormpike's Task]
 [OC][G 33.94,50.96 Loch Modan]Go to the marked location
 [G 33.94,50.96 Loch Modan]Talk to *Thorgrum* \\ Get the [P Thelsamar] flight path \\ If you already know this flight path, tick this step off.[TAR1572-]
-[OC][L 33.94,50.96 Loch Modan]Talk to *Thorgrum* \\ Fly to [F Ironforge][TAR1572-]
-[OC]Travel to Ironforge
+[G 33.94,50.96 Loch Modan][G 55.5,47.74,100 Ironforge]Talk to *Thorgrum* \\ Fly to [F Ironforge] \\ Tick this step if you already reached Ironforge.[TAR1572-]
+[G 55.5,47.74,100 Ironforge]Arrive in Ironforge before continuing. If you are already in Ironforge away from the flight point, tick this step.
 ]==], "RestedXP Forever ADV Mage AoE (A)")

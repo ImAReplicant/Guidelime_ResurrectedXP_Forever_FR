@@ -25,7 +25,7 @@ Guidelime.registerGuide([==[
 [G 64.6,40,70 Dustwallow Marsh][G 62.6,33.6,70 Dustwallow Marsh][G 61.8,26.4,70 Dustwallow Marsh][G 60.2,17,70 Dustwallow Marsh][G 55.2,16.6,70 Dustwallow Marsh]Tuer *Epineuses Rochefanges* et *Tortues Rochefanges*. Les fouiller pour leurs *ngues* \\ [QC1204,1 Soupe de Rochefange aux insectes]
 [G 55.44,26.27 Dustwallow Marsh]Parler à *Jarl "Oeil-des-marais"* \\ Accepter [QA1206 Jarl a besoin d'yeux] \\ (ignorer si vous êtes au-dessus du niveau 41 : cocher l'étape)
 [G 34.49,22.06 Dustwallow Marsh]Tuer *Araignées de Sombrebrume*, *Tisseuses de Sombrebrume*, *Rôdeuses de Sombrebrume* et *Solitaires de Sombrebrume*. Les fouiller pour leurs *Yeux* \\ Attention : tous les *Araignées* *Poisons* et il y a des *Camouflé* *Rôdeuses de Sombrebrume* dans la mine \\ [QC1206,1 Jarl a besoin d'yeux]
-[G 46.88,17.52 Dustwallow Marsh]Parler à *Ignatz "Puant"* \\ Cela lancera une quête d'escorte \\ Accepter [QA1222 Sauvetage du Puant] \\ (ignorer si vous êtes au-dessus du niveau 41 : cocher l'étape)
+[G 46.88,17.52 Dustwallow Marsh]Parler à *Ignatz "Puant"* \\ Cela lancera une quête d'escorte \\ Accepter [QA1222 Sauvetage du Puant] \\ (ignorer si vous êtes au-dessus du niveau 41 : cocher l'étape) \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [L 48.76,24.49 Dustwallow Marsh]Suivre *Ignatz "Puant"* à travers les marais \\ [QC1222,1 Sauvetage du Puant]
 [OC][G 55.44,26.27 Dustwallow Marsh]Parler à *Jarl "Oeil-des-marais"* \\ Rendre [QT1206 Jarl a besoin d'yeux]
 [A IT3853][O][G 55.44,26.27 Dustwallow Marsh]Parler à *Jarl "Oeil-des-marais"* \\ Accepter [QA1203 Jarl a besoin d'une épée] \\ Rendre [QT1203 Jarl a besoin d'une épée]

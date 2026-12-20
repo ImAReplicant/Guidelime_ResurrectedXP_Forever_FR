@@ -18,24 +18,25 @@ Guidelime.registerGuide([==[
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Talk to *Briarthorn* \\ [T]Train your class spells[TAR5172-]
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Talk to *Jubahl Corpseseeker* \\ [V]Buy *Grimoires* for your *Succubus* or your *Voidwalker*[TAR6382-]
 [A Priest][OC][G 23.13,15.94 Ironforge]Talk to *Harick Boulderdrum* downstairs \\ Buy a *Pestilent Wand* if it's better than your current wand \\ Collect [CI5347,1][TAR5133-]
-[G 63.5,67.3 Ironforge]Talk to *Sara Balloo* \\ Turn in [QT637 Sully Balloo's Letter] \\ Accept [QA683 Sara Balloo's Plea]
-[G 39.09,56.19 Ironforge]Talk to *King Magni Bronzebeard* \\ Turn in [QT683 Sara Balloo's Plea] \\ Accept [QA686 A King's Tribute]
-[A Skyborne][O][L 39.09,56.19 Ironforge]Speak with *King Magni Bronzebeard* about your introduction. \\ [QC93963,3 Exploring the Alliance]
+[G 63.5,67.3 Ironforge]Talk to *Sara Balloo* \\ Turn in [QT637 Sully Balloo's Letter]
+[G 63.5,67.3 Ironforge]Talk to *Sara Balloo* after the roleplay. \\ Accept [QA683 Sara Balloo's Plea]
+[G 39.09,56.19 Ironforge]Talk to *King Magni Bronzebeard* in the throne room. \\ Turn in [QT683 Sara Balloo's Plea] \\ Accept [QA686 A King's Tribute]
 [G 39.03,88.05 Ironforge]Talk to *Grand Mason Marblesten* \\ Turn in [QT686 A King's Tribute] \\ Accept [QA689 A King's Tribute]
 [A Hunter][G 61.55,89.43 Ironforge]Talk to *Thalgus Thunderfist* downstairs \\ Buy a *Heavy Quiver* \\ Collect [CI7371,1][TAR7976-]
 [G 72.74,94.03 Ironforge]Talk to *Pilot Longbeard* \\ Accept [QA1179 The Brassbolts Brothers]
-[A Skyborne][O][L 68.74,48.97 Ironforge]Speak with *High Tinker Mekkatorque* in Tinker Town. \\ [QC93963,2 Exploring the Alliance]
 [A Shaman][G 59.83,27.59 Arathi Highlands]For *Call of Air*, fly from *Gryth Thurden* in Ironforge [L 55.49,47.72 Ironforge] to Refuge Pointe. Without its flight path, ride through Loch Modan, Dun Algaz and the Wetlands and cross the Thandol Span. From Refuge Pointe, take the mountain path [L 60.39,27.05 Arathi Highlands] to *Veyric Thunderhame*. Turn in [QT94789 Call of Air]. Tick this step to defer the detour and continue to Stormwind.
 [A Warrior,Paladin,Hunter,Rogue,Priest,Warlock,Druid][OC][G 78,52,5 Ironforge]Enter the Deeprun Tram. Take the tram to Stormwind \\ Level your *First Aid* if needed while waiting for the tram
 [A Shaman][G 66.3,34,420 Stormwind City]Reach Stormwind. From Refuge Pointe, talk to *Cedrik Prose* [L 45.73,46.09 Arathi Highlands] and fly to Stormwind. If the direct flight is unavailable, return to Ironforge. From Ironforge, take the Deeprun Tram [L 78,52 Ironforge] to the Dwarven District. Train First Aid while waiting if needed.[TAR2835-]
 [A Mage][OC]Teleport to Stormwind
+[A Mage][G 49.64,44.47 Stormwind City]Talk to *Thomas* \\ *Thomas* walks around through the Cathedral \\ Accept [QA1274 The Missing Diplomat]
+[A Mage][G 50.32,45.48 Stormwind City]Talk to *Archbishop Benedictus* \\ Turn in [QT293 Cleansing the Eye] (Tick this step to leave the delivery for a later visit.)
 [OC][L 59.72,33.77 Stormwind City]Talk to *Grimand Elmore* \\ Turn in [QT322 Blessed Arm] \\ Accept [QA325 Armed and Ready] \\ (Only if you turned in The Lost Ingots)
-[G 50.32,45.48 Stormwind City]Talk to *Archbishop Benedictus* \\ Turn in [QT293 Cleansing the Eye] (Tick this step to leave the delivery for a later visit.)
-[G 49.64,44.47 Stormwind City]Talk to *Thomas* \\ *Thomas* walks around through the Cathedral \\ Accept [QA1274 The Missing Diplomat]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 50.32,45.48 Stormwind City]Talk to *Archbishop Benedictus* \\ Turn in [QT293 Cleansing the Eye] (Tick this step to leave the delivery for a later visit.)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 49.64,44.47 Stormwind City]Talk to *Thomas* \\ *Thomas* walks around through the Cathedral \\ Accept [QA1274 The Missing Diplomat]
 [A Druid][G 35.85,67.38 Stormwind City]Talk to *Sheldras Moontree* \\ [T]Train your class spells \\ (Skip this if you already know Travel Form: tick it off)[TAR5504-]
 [A Hunter][OC][L 67.35,36.25 Stormwind City]Talk to *Einris Brightspear* \\ [T]Train your class spells \\ (From level 30)[TAR5515-]
 [A Hunter][OC][L 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* \\ [T]Train your pet spells \\ Make sure you have your *Nature* and *Frost* resistances maxed on your pet. Talk to *Karrina Mekenda* to respec it if you don't have enough pet training points \\ (From level 30)[TAR2879-]
-[G 80.26,44.13 Stormwind City]Talk to *Bishop DeLavey* \\ Turn in [QT1274 The Missing Diplomat] \\ Accept [QA1241 The Missing Diplomat]
+[G 80.26,44.13,25 Stormwind City]Talk to *Bishop DeLavey* \\ Turn in [QT1274 The Missing Diplomat] \\ Accept [QA1241 The Missing Diplomat]
 [A IT2794][G 77.07,30.21 Stormwind City]Talk to *Milton Sheaf* \\ If you found *An Old History Book* you may turn it in \\ Turn in [QA337-][QT337 An Old History Book] \\ Accept [QA538 Southshore][UI2794-]
 [A Hunter][OC][L 67.35,36.25 Stormwind City][T]If you hit level 30 turning in the next few quests in Stormwind, remember to train class/pet skills if you haven't already[TAR5515-]
 [G 76.29,85.12 Stormwind City]Talk to *Jorgen* \\ Turn in [QT1241 The Missing Diplomat] \\ Accept [QA1242 The Missing Diplomat]
@@ -48,8 +49,8 @@ Guidelime.registerGuide([==[
 [A Shaman][OC]Travel to Stendel's Pond
 [A Shaman][OC]Use the *Water Sapta* at the *Forgotten Shrine* to summon the *Corrupt Minor Manifestation of Water*[UI6637-]
 [A Shaman][G 45.54,59.93 Westfall]Kill the *Corrupt Minor Manifestation of Water*. Loot it for the *Corrupt Manifestation's Bracers* \\ [QC94502,1 Call of Water]
-[A Shaman,Dwarf,Skyborne][OC][L 45.54,59.93 Westfall]Click the *Forgotten Shrine* \\ Turn in [QT94502 Call of Water] \\ Accept [QA94503 Call of Water]
-[A Shaman,Dwarf,Skyborne][OC][L 46.42,59.16 Westfall]Talk to a *Minor Manifestation of Water* in the water \\ Turn in [QT94503 Call of Water] \\ Accept [QA94505 Call of Water]
+[A Shaman][OC][L 45.54,59.93 Westfall]Click the *Forgotten Shrine* \\ Turn in [QT94502 Call of Water] \\ Accept [QA94503 Call of Water]
+[A Shaman][OC][L 46.42,59.16 Westfall]Talk to a *Minor Manifestation of Water* in the water \\ Turn in [QT94503 Call of Water] \\ Accept [QA94505 Call of Water]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock,Druid][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to Duskwood[TAR352-]
 [A Shaman][OC][L 56.55,52.64 Westfall][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* or *Thor* \\ Fly to Duskwood[TAR352-][TAR523-]
 [G 75.75,47.56 Duskwood]Talk to *Calor* \\ Accept [QA173 Worgen in the Woods]
@@ -81,12 +82,12 @@ Guidelime.registerGuide([==[
 [G 24.26,32.9 Duskwood]Kill *Plague Spreaders*. [QC58,1 The Night Watch]
 [G 24.26,32.9 Duskwood]Loot *Ghoul Ribs* from the ghouls here. [QC133,1 Ghoulish Effigy]
 [G 28.11,31.47 Duskwood]Talk to *Abercrombie* \\ Turn in [QT133 Ghoulish Effigy] \\ Accept [QA134 Ogre Thieves]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid,Human,NightElf,Dwarf,Gnome,Skyborne][O]Be on the lookout for the *Lost Defender* a spectral ghost NPC. You might find at the defias field \\ If you find it, kill it and loot it for *Silvia's Sword*. Use it to accept the quest \\ Accept [QA79363 Silvia's Sword][UI281145-]
-[A Hunter,Human,NightElf,Dwarf,Gnome,Skyborne][O]Be on the lookout for the *Lost Defender* a spectral ghost NPC. You might find at the defias field \\ Use *Eagle Eye* and *Track Undead* to look for it \\ If you find it, kill it and loot it for *Silvia's Sword*. Use it to accept the quest \\ Accept [QA79363 Silvia's Sword][UI281145-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O]Be on the lookout for the *Lost Defender* a spectral ghost NPC. You might find at the defias field \\ If you find it, kill it and loot it for *Silvia's Sword*. Use it to accept the quest \\ Accept [QA79363 Silvia's Sword][UI281145-]
+[A Hunter][O]Be on the lookout for the *Lost Defender* a spectral ghost NPC. You might find at the defias field \\ Use *Eagle Eye* and *Track Undead* to look for it \\ If you find it, kill it and loot it for *Silvia's Sword*. Use it to accept the quest \\ Accept [QA79363 Silvia's Sword][UI281145-]
 [OC]Kill *Black Widow Hatchlings* on the way south. Loot them for *Vials of Spider Venom* \\ Don't go out of your way to complete this objective now, you will complete it later \\ [QC101,2 The Totem of Infliction]
-[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Kill *Defias Night Blades* and *Defias Enchanters* \\ [QC79363,1 Silvia's Sword] \\ [QC79363,2 Silvia's Sword]
+[OC]Kill *Defias Night Blades* and *Defias Enchanters* \\ [QC79363,1 Silvia's Sword] \\ [QC79363,2 Silvia's Sword]
 [G 23.93,72.08 Duskwood]Open the *Defias Strongbox*. Loot it for the *Defias Docket* \\ [QC1244,1 The Missing Diplomat]
-[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 21.78,69.91 Duskwood]Finish killing *Defias Night Blades* and *Defias Enchanters* \\ [QC79363,1 Silvia's Sword] \\ [QC79363,2 Silvia's Sword]
+[OC][L 21.78,69.91 Duskwood]Finish killing *Defias Night Blades* and *Defias Enchanters* \\ [QC79363,1 Silvia's Sword] \\ [QC79363,2 Silvia's Sword]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 40.61,65.7 Duskwood][L 30.6,60.6 Duskwood][L 16.4,60.8 Duskwood][L 33.2,70.5 Duskwood]Be on the lookout for the *Lost Watcher* a spectral ghost NPC. You might find it SOUTH of the road leading to Raven Hill or on the Ogre Field, the possible locations are marked on your map \\ If you find it, kill it and loot it for *Merrick's Bow*. Use it to accept the quest \\ Accept [QA96138 Merrick's Bow][UI281142-]
 [A Hunter][O][L 40.61,65.7 Duskwood][L 30.6,60.6 Duskwood][L 16.4,60.8 Duskwood][L 33.2,70.5 Duskwood]Be on the lookout for the *Lost Watcher* a spectral ghost NPC. You might find it SOUTH of the road leading to Raven Hill or on the Ogre Field, the possible locations are marked on your map \\ Use *Eagle Eye* and *Track Undead* to look for it \\ If you find it, kill it and loot it for *Merrick's Bow*. Use it to accept the quest \\ Accept [QA96138 Merrick's Bow][UI281142-]
 [A IT281142][O]Use *Merrick's Bow* to start the quest \\ Accept [QA96138 Merrick's Bow][UI281142-]
@@ -96,7 +97,7 @@ Guidelime.registerGuide([==[
 [O][L 37.98,79.9 Duskwood][L 36.81,83.78 Duskwood]Kill *Zzarc' Vul*. Loot him for his *Monocle* \\ *Zzarc' Vul* has 2 spawn points inside the Cave \\ [QC181,1 Look To The Stars]
 [OC][L 33.63,72.35 Duskwood]Kill *Splinter Fist Warriors* and *Splinter Fist Taskmasters* \\ [QC96138,1 Merrick's Bow] \\ [QC96138,2 Merrick's Bow]
 [OC][L 31.6,59.4 Duskwood][L 34.4,54.6 Duskwood][L 28.6,49.4 Duskwood][L 32.8,35.2 Duskwood][L 23.6,36.6 Duskwood]Kill *Black Widow Hatchlings* and *Carrion Recluses*. Loot them for their *Spider Venom* \\ [QC101,2 The Totem of Infliction]
-[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][QC79362,1 Grant's Shield] \\ Kill *Skeletal Fiends* and *Skeletal Horrors*. Loot them for *Grant's Mace*
+[OC][QC79362,1 Grant's Shield] \\ Kill *Skeletal Fiends* and *Skeletal Horrors*. Loot them for *Grant's Mace*
 [G 21.21,47.07 Duskwood]Kill *Skeletal Fiends* and *Skeletal Horrors*. Loot them for their *Fingers* \\ [QC101,3 The Totem of Infliction]
 [G 23.6,36.6 Duskwood]Kill *Black Widow Hatchlings* and *Carrion Recluses*. Finish off looting them for their *Spider Venom* \\ [QC101,2 The Totem of Infliction]
 [G 28.11,31.47 Duskwood]Talk to *Abercrombie* \\ Turn in [QT134 Ogre Thieves] \\ Accept [QA160 Note to the Mayor]
@@ -126,7 +127,7 @@ Guidelime.registerGuide([==[
 [L 78.35,35.95 Duskwood]Finish this before you go on \\ Loot the *Tear of Tilloa* on the ground \\ [QC335,1 A Noble Brew]
 [G 75.81,45.29 Duskwood]Talk to *Madame Eva* inside \\ Turn in [QT98 The Legend of Stalvan] \\ Turn in [QT101 The Totem of Infliction]
 [O][L 79.8,48.02 Duskwood]Talk to *Viktori Prism'Antras* \\ Turn in [QT181 Look To The Stars] \\ (Only if you turned in the previous part)
-[G 58.64,80,50 Duskwood]Head to the worgen area south of the Rotten Orchard
+[G 58.64,80,50 Duskwood]Head to the worgen area south of the Rotting Orchard
 [OC][L 62.33,81.77 Duskwood][L 61.3,74.36 Duskwood][L 65.1,73.91 Duskwood][L 64.14,68.49 Duskwood]Kill *Nightbane Worgens*. Loot them for *An Old History Book* \\ Don't start the quest for it yet \\ Collect [CI2794,1] \\ (Skip if you already turned in An Old History Book)
 [G 62.33,81.77 Duskwood][L 71.9,72.1 Duskwood]Kill *Nightbane Vile Fangs* and *Nightbane Tainted Ones* \\ Be careful as all the mobs in the area respawn at once after 4.75-6.5 minutes of killing the first one \\ This area is a popular grinding spot for mages and may be contested. If you feel like there's too much competition you can complete this objective in the Roland's Doom area (cave, marked on your map) \\ [QC222,1 Worgen in the Woods] \\ [QC222,2 Worgen in the Woods]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][L 62.33,81.77 Duskwood][L 61.3,74.36 Duskwood][L 65.1,73.91 Duskwood][L 64.14,68.49 Duskwood][XP31+38100 Grind until 38100/50800 xp into level 31] \\ Kill *Nightbane Worgens* until your Hearthstone cooldown is <25 minutes \\ If you know that you will be leveling in one session or generally not getting a lot of rested experience up to level 38, consider grinding to level 32 instead. This will help you reach a level 38 xp gate that is required later on
@@ -209,7 +210,7 @@ Guidelime.registerGuide([==[
 [A Leatherworking150][G 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy a *Hillman's Cloak* and a *Bolt of Woolen Cloth* to complete an optional quest coming up in Hillsbrad Foothills \\ Buy 4 *Lesser Bloodstone Ore* to complete an optional quest coming up in Stranglethorn Vale \\ You may also craft the *Hillman's Cloak* with Leatherworking \\ Skip this step if you cannot acquire them \\ Collect [CI3719,1] \\ Collect [CI2997,1] \\ Collect [CI4278,4][TAR9859-][TAR8720-][TAR8671-]
 [A Leatherworking<150][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy a *Hillman's Cloak* and a *Bolt of Woolen Cloth* to complete an optional quest coming up in Hillsbrad Foothills \\ Buy 4 *Lesser Bloodstone Ore* to complete an optional quest coming up in Stranglethorn Vale \\ Skip this step if you cannot acquire them \\ Collect [CI3719,1] \\ Collect [CI2997,1] \\ Collect [CI4278,4][TAR9859-][TAR8720-][TAR8671-]
 [A Shaman][OC][L 55.51,47.75 Ironforge]Talk to *Gryth* \\ Fly to [F]Loch Modan \\ (Only if you are on Call of Water)[TAR1573-]
-[A Shaman,Dwarf,Skyborne][OC][L 41.77,19.03 Loch Modan]Talk to *Norric Lochthane* \\ Turn in [QT94505 Call of Water]
+[A Shaman][OC][L 41.77,19.03 Loch Modan]Talk to *Norric Lochthane* \\ Turn in [QT94505 Call of Water]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock,Druid][OC][L 55.5,47.7 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Wetlands[TAR1573-]
 [A Shaman][OC][L 33.94,50.95 Loch Modan][L 55.5,47.7 Ironforge]Talk to *Gryth Thurden* or *Thorgrum Borrelson* \\ Fly to Wetlands[TAR1573-][TAR1572-]
 [OC]Abandon The Stockade Riots \\ Abandon The Color of Blood \\ Abandon Quell the Uprising \\ Abandon Crime and Punishment \\ Abandon What Comes Around... \\ Abandon The Fury Runs Deep

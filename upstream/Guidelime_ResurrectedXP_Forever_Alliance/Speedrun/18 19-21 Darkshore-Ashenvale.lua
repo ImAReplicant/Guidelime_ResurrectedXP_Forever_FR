@@ -16,11 +16,10 @@ Escort *Prospector Remtravel* through the Excavation \\ This quest is VERY diffi
 [G 38,83.55 Darkshore]Kill *Grizzled Thistle Bears*. Loot them for their *Scalps* \\ Be careful as they cast *Ravage* an instant attack dealing 20-40 damage and knocking you down for 2 seconds \\ [QC1003,1 Buzzbox 525]
 [G 41.39,80.56 Darkshore]Click the *Buzzbox 525* on the ground \\ Turn in [QT1003 Buzzbox 525]
 [G 45,85.3 Darkshore]Talk to *Volcor* \\ Clear the furbolgs near the cave before talking to him \\ Turn in [QT993 A Lost Master] \\ Accept [QA994 Escape Through Force]
-[G 42,81.69 Darkshore]Escort *Volcor* \\ After crossing the 3rd torch after exiting the cave, a *Furlbog* will spawn from both sides and attack *Volcor* \\ Halfway to the road, a *Furlbogs* will spawn from both sides and attack *Volcor* \\ [QC994,1 Escape Through Force]
+[G 42,81.69 Darkshore]Escort *Volcor* \\ After crossing the 3rd torch after exiting the cave, a *Furlbog* will spawn from both sides and attack *Volcor* \\ Halfway to the road, a *Furbolgs* will spawn from both sides and attack *Volcor* \\ [QC994,1 Escape Through Force]
 [G 43.56,76.29 Darkshore]Talk to *Onu* \\ Turn in [QT951 Mathystra Relics]
 [A IT13536<1][G 44.4,76.42 Darkshore]Talk to *Kerlonian Evershade* to start the escort \\ Skip this step if he is not there. It can take up to 25 minutes for him to respawn \\ This is a timed quest, you have to escort him to his bag in 20 minutes \\ Accept [QA5321 The Sleeper Has Awakened]
-[A IT13536<1][G 44.38,76.3 Darkshore]Open *Kerlonian's Chest*. Loot it for the *Horn of Awakening* \\ [QC5321,1 The Sleeper Has Awakened]
-[G 41.76,90.02 Darkshore]Escort *Kerlonian* to his bag in Darkshore \\ Use the *Horn of Awakening* whenever *Kerlonian* falls asleep next to him \\ Avoid running on the main road as much as possible. Enemies will only spawn if you're on the road \\ [QC5321,2 The Sleeper Has Awakened][UI13536-]
+[G 41.76,90.02 Darkshore]Escort *Kerlonian* to his bag in Darkshore \\ Use the *Horn of Awakening* whenever *Kerlonian* falls asleep next to him \\ Avoid running on the main road as much as possible. Enemies will only spawn if you're on the road \\ [QC5321,1 The Sleeper Has Awakened][UI13536-]
 [OC][G 29.7,13.6 Ashenvale]Travel south to Ashenvale
 [OC]Kill and loot Ghostpaw Runners you encounter while questing. Keep any *Lean Wolf Flanks* you get. You will need 10 for a cooking quest later \\ Collect [CI1015,10]
 [G 27.26,35.58 Ashenvale]Talk to *Liladris Moonriver* \\ Turn in [QT5321 The Sleeper Has Awakened]
@@ -60,7 +59,7 @@ Escort *Prospector Remtravel* through the Excavation \\ This quest is VERY diffi
 [G 14.2,20.64 Ashenvale]Loot the *Ancient Statuette* on the ground \\ [QC1007,1 The Ancient Statuette]
 [G 14.79,31.29 Ashenvale]Talk to *Talen* \\ Turn in [QT1007 The Ancient Statuette] \\ Accept [QA1009 Ruuzel]
 [A Engineering1][G 6.53,13.36 Ashenvale]Kill *Ruuzel*. Loot her for the *Ring of Zoram* \\ *Ruuzel* patrols the island with a *Wrathtail Myrmidon* and *Wrathtail Sea Witch*. Kill one of them and then reset them if needed \\ If you have any *Bombs*/*Grenades* you can also use them to split pull *Ruuzel* \\ *Lady Vespia* is a rarespawn that can also drop the *Ring of Zoram* if you see her \\ Click here for video reference on "Split pulling": https://www.youtube.com/watch?v=H-IwZ6P-ldY \\ [QC1009,1 Ruuzel]
-[G 6.53,13.36 Ashenvale]Kill *Ruuzel*. Loot her for the *Ring of Zoram* \\ *Ruuzel* patrols the island with a *Wrathtail Myrmidon* and *Wrathtail Sea Witch*. Kill one of them and then reset them if needed \\ *Lady Vespia* is a rarespawn that can also drop the *Ring of Zoram* if you see her \\ [QC1009,1 Ruuzel]
+[A Engineering<1][G 6.53,13.36 Ashenvale]Kill *Ruuzel*. Loot her for the *Ring of Zoram* \\ *Ruuzel* patrols the island with a *Wrathtail Myrmidon* and *Wrathtail Sea Witch*. Kill one of them and then reset them if needed \\ *Lady Vespia* is a rarespawn that can also drop the *Ring of Zoram* if you see her \\ [QC1009,1 Ruuzel]
 [G 7,15.2,70 Ashenvale][G 14.46,17.15,70 Ashenvale][G 14.86,21.06,70 Ashenvale][G 13.13,25.03,70 Ashenvale][G 10.89,30.03,70 Ashenvale]Kill *Wrathtail Nagas*. Loot them for their *Heads* \\ [QC1008,1 The Zoram Strand]
 [G 14.79,31.29 Ashenvale]Talk to *Talen* \\ Turn in [QT1009 Ruuzel]
 [G 20.31,42.33 Ashenvale]Talk to *Teronis' Corpse* \\ Turn in [QT991 Raene's Cleansing] \\ Accept [QA1023 Raene's Cleansing]
@@ -77,11 +76,11 @@ Escort *Prospector Remtravel* through the Excavation \\ This quest is VERY diffi
 [G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4730 Beached Sea Creature] \\ Turn in [QT4731 Beached Sea Turtle] \\ Turn in [QT4732 Beached Sea Turtle] \\ Turn in [QT4733 Beached Sea Creature]
 [L 36.34,45.57 Darkshore][TAR3841-]Talk to *Caylais Moonfeather* \\ Fly to [F Teldrassil]
 [OC][L 55.89,89.46 Teldrassil]Take the purple portal into Darnassus
-[OC][L 40.38,8.55 Darnassus]Talk to *Jocaste* \\ [T]Train your class spells \\ (From level 22)[TAR4146-]
+[O][L 40.38,8.55 Darnassus]Talk to *Jocaste* \\ [T]Train your class spells \\ (From level 22)[TAR4146-]
 [OC][G 40,42.2 Darnassus]Go to the marked location
-[OC][L 40,42.2 Darnassus]Talk to *Garryeth* \\ Deposit the following items into your bank \\ *Draught of Water Breathing* \\ *Murloc Fins* \\ *Gooey Spider Legs* \\ *Lean Wolf Flanks*[TAR4209-]
+[O][L 40,42.2 Darnassus]Talk to *Garryeth* \\ Deposit the following items into your bank \\ *Draught of Water Breathing* \\ *Murloc Fins* \\ *Gooey Spider Legs* \\ *Lean Wolf Flanks*[TAR4209-]
 [A Human,Dwarf,Skyborne][O][L 57.56,46.72 Darnassus]Talk to *Ilyenia Moonfire* \\ Learn *Bows* [LE BOWS -] or *Staves* [LE STAVES -] if you still need either.[TAR11866-]
-[G 23.7,64.51 Teldrassil]Talk to *Chief Archaeologist Greywhisker* \\ Turn in [QT741 The Absent Minded Prospector] \\ Accept [QA942 The Absent Minded Prospector]
+[G 31.24,84.51 Darnassus]Talk to *Chief Archaeologist Greywhisker* \\ Turn in [QT741 The Absent Minded Prospector] \\ Accept [QA942 The Absent Minded Prospector]
 [A NightElf]Hearth to [H Astranaar]
 [A Human,Dwarf,Skyborne][OC][G 29.47,41.4 Darnassus]Travel through the purple portal to Rut'theran Village
 [A Human,Dwarf,Skyborne][OC][G 58.39,94.01 Teldrassil]Go to the marked location

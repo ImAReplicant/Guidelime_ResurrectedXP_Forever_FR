@@ -15,11 +15,11 @@ Guidelime.registerGuide([==[
 [G 22.6,71.43 Dun Morogh]Talk to *Talin Keeneye* \\ Turn in [QT233 Coldridge Valley Mail Delivery] \\ Accept [QA183 The Boar Hunter] \\ Accept [QA234 Coldridge Valley Mail Delivery]
 [G 22.2,72.5,40 Dun Morogh][G 20.5,71.4,40 Dun Morogh][G 21.1,69,40 Dun Morogh][G 22.8,69.6,40 Dun Morogh]Kill Boars in the area \\ [QC183,1 The Boar Hunter]
 [G 22.6,71.43 Dun Morogh]Talk to *Talin Keeneye* \\ Turn in [QT183 The Boar Hunter]
-[G 23,75,40 Dun Morogh][G 24.2,72.5,40 Dun Morogh][G 27.7,76.3,40 Dun Morogh][XP3+860 Grind to 860+/1400xp]
+[G 23,75,40 Dun Morogh][G 24.2,72.5,40 Dun Morogh][G 27.7,76.3,40 Dun Morogh][XP3+1130 Grind to 1130+/1400xp]
 [G 25.08,75.71 Dun Morogh]Talk to *Grelin Whitebeard* \\ Turn in [QT234 Coldridge Valley Mail Delivery] \\ Accept [QA182 The Troll Cave]
 [G 25,76 Dun Morogh]Talk to *Nori Pridedrift* \\ Accept [QA3364 Scalding Mornbrew Delivery] \\ Once accepted, a 5 minute timer will start. Relax and follow the guide
 [G 28.7,77.5 Dun Morogh]Go up here and kill Troggs if you're not done with them by now \\ [QC170,1 A New Threat]
-[O][G 25,76 Dun Morogh]If you were too slow and failed the timed quest, abandon the failed copy in your quest log if still present, return to *Nori Pridedrift*, and accept [QA3364 Scalding Mornbrew Delivery] again, then continue to *Durnan Furcutter* on the next step.
+[OC][G 25,76 Dun Morogh]If you were too slow and failed the timed quest, abandon the failed copy in your quest log if still present, return to *Nori Pridedrift*, and accept [QA3364 Scalding Mornbrew Delivery] again, then continue to *Durnan Furcutter* on the next step.
 [G 28.8,66.4 Dun Morogh]Talk to *Durnan Furcutter* \\ Turn in [QT3364 Scalding Mornbrew Delivery] \\ Accept [QA3365 Bring Back the Mug] \\ vendor trash
 [G 28.71,66.37 Dun Morogh]Talk to *Marryk Nurribit* \\ Turn in [QT3114 Glyphic Memorandum] \\ Train your class spells
 [G 29.7,71.2 Dun Morogh]Run back out the bunker \\ Talk to *Balir Frosthammer* \\ Turn in [QT170 A New Threat]
@@ -109,7 +109,6 @@ Hearth to [H Kharanos]
 [OC][G 68.9,55.9 Dun Morogh][V]vendor trash, repair
 [G 69.08,56.33 Dun Morogh]Talk to *Foreman Stonebrow* \\ Accept [QA432 Those Blasted Troggs!]
 [G 70.6,56.6,30 Dun Morogh][G 70.8,53.3,30 Dun Morogh][G 71.9,50.7,30 Dun Morogh][G 72.9,53.1,30 Dun Morogh]Kill Troggs in the cave \\ [QC432,1 Those Blasted Troggs!] \\ [QC433,1 The Public Servant]
-[G 72.9,53.1,30 Dun Morogh]Kill *Rockjaw Skullthumpers* inside the cave. \\ [QC432,1 Those Blasted Troggs!]
 [G 69.08,56.33 Dun Morogh]Talk to *Foreman Stonebrow* \\ Turn in [QT432 Those Blasted Troggs!]
 [OC][G 68.9,55.9 Dun Morogh][V]vendor trash, repair
 [G 68.7,56 Dun Morogh]Talk to *Senator Mehr Stonehallow* \\ Turn in [QT433 The Public Servant]

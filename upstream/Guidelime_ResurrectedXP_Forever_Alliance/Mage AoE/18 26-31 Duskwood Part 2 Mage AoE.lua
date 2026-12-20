@@ -62,8 +62,7 @@ Hearth to [H Darkshire] \\ Buy food/water if needed
 [G 49.64,44.47 Stormwind City]Talk to *Thomas*, the child who patrols around the Cathedral \\ Accept [QA1274 The Missing Diplomat]
 [G 52.65,50.43,30 Stormwind City][G 49.94,46 Stormwind City]Go into Stormwind Cathedral \\ Talk to *Bishop Farthing* \\ Turn in [QT269 Seeking Wisdom] \\ Accept [QA270 The Doomed Fleet]
 [G 73.44,46.21,30 Stormwind City][G 80.24,44.08 Stormwind City]Go into Stormwind Keep \\ Talk to *Bishop DeLavey* \\ Turn in [QT1274 The Missing Diplomat] \\ Accept [QA1241 The Missing Diplomat]
-[OC][L 77.08,30.19 Stormwind City]Talk to *Milton Sheaf* in the library and accept [QA538 Southshore].
-[A IT2794][OC][L 77.08,30.19 Stormwind City]Go to the Library and talk to *Milton Sheaf*. If needed, right-click *An Old History Book* to start its quest, then turn it in.[UI2794-]
+[A IT2794][OC][L 77.08,30.19 Stormwind City]Go to the Library and talk to *Milton Sheaf*. If needed, right-click *An Old History Book* to start its quest, then turn in [QA337-][QT337 An Old History Book] \\ Accept [QA538 Southshore].[UI2794-]
 [G 73.44,46.21,30 Stormwind City][G 76.29,85.12 Stormwind City]Leave Stormwind Keep. Go toward the front of Stormwind \\ Talk to *Jorgen* \\ Turn in [QT1241 The Missing Diplomat] \\ Accept [QA1242 The Missing Diplomat]
 [G 63.1,74.94 Stormwind City]Buy at least 3 runes of teleportation from Kyra \\ Collect [CI17031,3]
 [G 66.03,74.1 Stormwind City]Go into the cheese shop \\ Talk to *Elling Trias* \\ Turn in [QT1242 The Missing Diplomat] \\ Accept [QA1243 The Missing Diplomat]
@@ -119,8 +118,7 @@ Hearth to [H Darkshire] \\ If your hearthstone is still on cooldown, AoE grind g
 [G 73.92,61.36,20 Stormwind City][G 74.26,59.17 Stormwind City]When you handin the quest, this will start a 1v3 against you. Just frost nova and nuke Dashel \\ Talk to *Dashel Stonefist* \\ Turn in [QT1246 The Missing Diplomat] \\ Accept [QA1447 The Missing Diplomat]
 [G 74.26,59.17 Stormwind City][QC1447,1 The Missing Diplomat] \\ Talk to *Dashel Stonefist* \\ Turn in [QT1447 The Missing Diplomat] \\ Accept [QA1247 The Missing Diplomat]
 [G 66.03,74.1 Stormwind City]Talk to *Elling Trias* \\ Turn in [QT1247 The Missing Diplomat] \\ Accept [QA1248 The Missing Diplomat]
-[O][L 77.08,30.19 Stormwind City]Talk to *Milton Sheaf* in the library and accept [QA538 Southshore].
-[A IT2794][O][L 77.08,30.19 Stormwind City]Go to the Library and talk to *Milton Sheaf*. If needed, right-click *An Old History Book* to start its quest, then turn it in. [QT337 An Old History Book][UI2794-]
+[G 77.08,30.19 Stormwind City]Go to the Library and talk to *Milton Sheaf* \\ Turn in [QT337 An Old History Book] \\ Accept [QA538 Southshore]
 Teleport to Ironforge \\ [T]Train your level 32 spells
 [L 55.5,47.74 Ironforge][TAR1573-]Fly to [F Menethil Harbor]
 ]==], "RestedXP Forever Mage AoE (A)")

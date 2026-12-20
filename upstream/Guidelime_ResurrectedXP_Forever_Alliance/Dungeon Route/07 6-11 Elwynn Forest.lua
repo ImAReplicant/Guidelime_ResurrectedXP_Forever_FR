@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 6-11 Elwynn Forest][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance,Human]
 [NX 11-13 Loch Modan]
 [O]Click the green *Kobold Tracks* on the ground as you travel toward Goldshire \\ Use the *Kobold Tracking Kit* to track them on your minimap \\ [QC91772,1 Shhh! We're Hunting Kobolds][UI247970-]
@@ -9,9 +9,6 @@ Guidelime.registerGuide([==[
 [A IT247840][OC]Use the *Mining for Dummies* to raise your *Mining* skill by 2 or to train *Mining* if you don't already have two professions[UI247840-]
 [G 44.9,63.3 Elwynn Forest]Talk to *Sam Sarsaparilla* \\ Turn in [QT96627 The Adventurer] \\ Accept [QA95998 The Great Outdoors]
 [G 44.9,63.2 Elwynn Forest]Type "/sit" in chat and wait for one minute around the campfire \\ [QC95998,1 The Great Outdoors] \\ [QC95998,2 The Great Outdoors]
-[A Skinning1][G 44.9,63.3 Elwynn Forest]Talk to *Sam Sarsaparilla* \\ Turn in [QT95998 The Great Outdoors] \\ Accept [QA96626 Camping 101: Cooking] \\ Accept [QA97924 Camping 101: Skinning]
-[A Herbalism1][G 44.9,63.3 Elwynn Forest]Talk to *Sam Sarsaparilla* \\ Turn in [QT95998 The Great Outdoors] \\ Accept [QA96626 Camping 101: Cooking] \\ Accept [QA97921 Camping 101: Herbalism]
-[A Mining1][G 44.9,63.3 Elwynn Forest]Talk to *Sam Sarsaparilla* \\ Turn in [QT95998 The Great Outdoors] \\ Accept [QA96626 Camping 101: Cooking] \\ Accept [QA97923 Camping 101: Mining]
 [G 44.9,63.3 Elwynn Forest]Talk to *Sam Sarsaparilla* \\ Turn in [QT95998 The Great Outdoors] \\ Accept [QA96626 Camping 101: Cooking]
 [G 46.47,51.9,55 Elwynn Forest]Click the green *Kobold Tracks* on the ground \\ Use the *Kobold Tracking Kit* to track them on your minimap \\ [QC91772,1 Shhh! We're Hunting Kobolds][UI247970-]
 [A Warrior,Rogue][G 41.71,65.54 Elwynn Forest]Talk to *Smith Argus* \\ This will allow you to make *Rough Sharpening Stones* which increase your melee damage by 2 \\ If you don't want to do this, skip this step \\ Train *Blacksmithing* [SK Blacksmithing 1 -] (Tick this off if you do not learn Blacksmithing)[TAR514-]
@@ -52,7 +49,7 @@ Guidelime.registerGuide([==[
 [A Hunter][A IT2506][OC]Equip the *Hornwood Recurve Bow*[UI2506-]
 [A Hunter][G 41.15,66.22 Elwynn Forest]Talk to *Josephine Carson* \\ [T]Train your class spells
 [A Priest][G 48.15,68.05 Elwynn Forest]Cast *Lesser Heal (Rank 2)* and *Power Word: Fortitude* on *Guard Roberts* \\ [QC5624,1 Garments of the Light]
-[O][G 31.15,85.36,40 Elwynn Forest][L 32.52,85.44 Elwynn Forest][L 31.08,81.49 Elwynn Forest][L 36.18,87.8 Elwynn Forest][L 41.73,86.99 Elwynn Forest][L 37.74,78.26 Elwynn Forest][L 41.58,69.5 Elwynn Forest]Kill *Stonetusk Boars*. Loot them for their Chunks of Boar Meat \\ Collect [CI769,4]
+[O][L 31.15,85.36 Elwynn Forest][L 32.52,85.44 Elwynn Forest][L 31.08,81.49 Elwynn Forest][L 36.18,87.8 Elwynn Forest][L 41.73,86.99 Elwynn Forest][L 37.74,78.26 Elwynn Forest][L 41.58,69.5 Elwynn Forest]Kill *Stonetusk Boars*. Loot them for their Chunks of Boar Meat \\ Collect [CI769,4]
 [A Cooking<50][O][L 32.52,85.44 Elwynn Forest][L 31.08,81.49 Elwynn Forest][L 36.18,87.8 Elwynn Forest][L 41.73,86.99 Elwynn Forest][L 37.74,78.26 Elwynn Forest][L 41.58,69.5 Elwynn Forest]Kill *Stonetusk Boars*. Loot them for their Chunks of Boar Meat \\ This will be used to level your *Cooking* later \\ You need 50 *Cooking* for a quest in Darkshire later. \\ Don't go out of your way to farm this now. Simply kill and loot all the boars you're passing by \\ Collect [CI769,50]
 [G 34.49,84.25 Elwynn Forest][G 34.66,84.48 Elwynn Forest]Talk to *"Auntie" Bernice Stonefield* and *Ma Stonefield* \\ Accept [QA85 Lost Necklace] \\ Accept [QA88 Princess Must Die!]
 [A Warrior,Rogue][A IT2862<1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
@@ -132,10 +129,10 @@ Guidelime.registerGuide([==[
 [A Softcore][G 47.6,62.3 Elwynn Forest]Talk to *Lee Brown* \\ Accept [QA99143 Bottles and Baubles]
 [G 48.5,58.3,40 Elwynn Forest]Loot the *Fishing Nets* in the water for the *Half-Eaten Fish* \\ These can be difficult to see \\ [QC99127,1 A Net Disaster]
 [G 47.5,62.2 Elwynn Forest]Talk to *Jason Mathers* \\ Turn in [QT99127 A Net Disaster] \\ Accept [QA99128 Slimy Menace]
-[A Softcore][G 50.83,65.45,50 Elwynn Forest]Kill *Murlocs* and *Murloc Streamrunners*. Loot them for *Crystal Kelp Fronds* \\ Loot the *Junk Piles* on the ground for *Shiny Junk*. If you are unable to loot these due to too many *Murlocs*, skip this objective \\ [QC99128,2 Slimy Menace] \\ [QC99128,1 Slimy Menace] \\ [QC112,1 Collecting Kelp] \\ *Bottles and Baubles* (optional)
-[A Softcore][G 50.83,65.45,50 Elwynn Forest]Kill *Murlocs* and *Murloc Streamrunners* here. \\ [QC99128,2 Slimy Menace] \\ [QC99128,1 Slimy Menace]
-[A Hardcore][G 50.83,65.45,50 Elwynn Forest]Kill *Murlocs* and *Murloc Streamrunners*. Loot them for *Crystal Kelp Fronds* \\ [QC99128,2 Slimy Menace] \\ [QC99128,1 Slimy Menace] \\ [QC112,1 Collecting Kelp]
-[A Hardcore][G 50.83,65.45,50 Elwynn Forest]Kill *Murlocs* and *Murloc Streamrunners* here. \\ [QC99128,2 Slimy Menace] \\ [QC99128,1 Slimy Menace]
+[A Softcore][G 50.83,65.45,50 Elwynn Forest]Kill *Murlocs* and *Murloc Streamrunners*. Loot them for *Crystal Kelp Fronds* \\ Loot the *Junk Piles* on the ground for *Shiny Junk*. If you are unable to loot these due to too many *Murlocs*, skip this objective \\ [QC99128,1 Slimy Menace] \\ [QC99128,2 Slimy Menace] \\ [QC112,1 Collecting Kelp] \\ *Bottles and Baubles* (optional)
+[A Softcore][G 50.83,65.45,50 Elwynn Forest]Kill *Murlocs* and *Murloc Streamrunners* here. \\ [QC99128,1 Slimy Menace] \\ [QC99128,2 Slimy Menace]
+[A Hardcore][G 50.83,65.45,50 Elwynn Forest]Kill *Murlocs* and *Murloc Streamrunners*. Loot them for *Crystal Kelp Fronds* \\ [QC99128,1 Slimy Menace] \\ [QC99128,2 Slimy Menace] \\ [QC112,1 Collecting Kelp]
+[A Hardcore][G 50.83,65.45,50 Elwynn Forest]Kill *Murlocs* and *Murloc Streamrunners* here. \\ [QC99128,1 Slimy Menace] \\ [QC99128,2 Slimy Menace]
 [A Softcore][G 50.83,65.45,50 Elwynn Forest]Loot the *Junk Piles* on the ground for *Shiny Junk* \\ If you are unable to loot these due to too many *Murlocs*, skip this step \\ [QC99143,1 Bottles and Baubles]
 [OC][L 47.6,62.3 Elwynn Forest]Talk to *Lee Brown* \\ Turn in [QT99143 Bottles and Baubles]
 [G 47.5,62.2 Elwynn Forest]Talk to *Jason Mathers* \\ Turn in [QT99128 Slimy Menace] \\ Accept [QA99129 A Man About a Murloc]
@@ -226,11 +223,8 @@ Guidelime.registerGuide([==[
 [A Warlock][G 42.11,65.93 Elwynn Forest]Talk to *Marshal Dughan* \\ Turn in [QT39 Deliver Thomas' Report] \\ Turn in [QT76 The Jasperlode Mine] \\ Accept [QA239 Westbrook Garrison Needs Help!] \\ Accept [QA59 Cloth and Leather Armor] \\ Accept [QA109 Report to Gryan Stoutmantle]
 [OC][L 41.53,65.9 Elwynn Forest]Talk to *Corina Steele* \\ [V]Vendor Trash \\ (Only if you have less than 75s)[TAR54-]
 [G 41.71,65.54 Elwynn Forest]Talk to *Smith Argus* \\ Accept [QA1097 Elmore's Task]
-[A Herbalism1][O][L 39.96,48.41 Elwynn Forest]Talk to *Herbalist Pomeroy* \\ Turn in [QT97921 Camping 101: Herbalism] \\ If you are postponing this profession visit, tick this step off.
-[OC][L 46.6,62.31 Elwynn Forest]Travel toward *Helene Peltskinner* in the house \\ (Only if Elmpaw's Head is complete or Camping 101: Skinning is complete or Rough Wolf Pelts is complete)
-[O][L 46.24,62.24 Elwynn Forest]Talk to *Helene Peltskinner* \\ Turn in [QT91746 Elmpaw's Head]
-[O][L 46.24,62.24 Elwynn Forest]Talk to *Helene Peltskinner* \\ Turn in [QT97924 Camping 101: Skinning]
-[O][L 46.24,62.24 Elwynn Forest]Talk to *Helene Peltskinner* \\ Turn in [QT91751 Rough Wolf Pelts]
+[O][L 46.6,62.31 Elwynn Forest][L 46.24,62.24 Elwynn Forest]Talk to *Helene Peltskinner* in the house \\ Turn in [QT91746 Elmpaw's Head]
+[O][L 46.6,62.31 Elwynn Forest][L 46.24,62.24 Elwynn Forest]Talk to *Helene Peltskinner* in the house \\ Turn in [QT91751 Rough Wolf Pelts]
 [A Warrior,Hunter,Warlock][XP10 Grind to 10]
 [A Hunter][G 41.15,66.22 Elwynn Forest]Talk to *Josephine Carson* \\ Accept [QA94792 Taming the Beast] \\ Train your class spells
 [A Hunter][G 43.43,79,40 Elwynn Forest]Use the *Taming Rod* on a *Rockhide Boar* \\ [QC94792,1 Taming the Beast][UI266158-]
@@ -272,7 +266,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC]Abandon The Collector
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 59.95,19.35 Westfall][L 59.92,19.42 Westfall]Talk to *Farmer Furlbrow* and *Verna Furlbrow* \\ Accept [QA64 The Forgotten Heirloom] \\ Turn in [QT184 Furlbrow's Deed] \\ Accept [QA151 Poor Old Blanchy] \\ Accept [QA36 Westfall Stew] \\ (If you took Furlbrow's Deed)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Talk to *Farmer Furlbrow* and *Verna Furlbrow* \\ Accept [QA64 The Forgotten Heirloom] \\ Accept [QA151 Poor Old Blanchy] \\ Accept [QA36 Westfall Stew]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][G 56.04,31.23 Westfall]Talk to *Farmer Saldean* \\ Accept [QA9 The Killing Fields]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 56.04,31.23 Westfall]Talk to *Farmer Saldean* \\ Accept [QA9 The Killing Fields]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Do not loot any of the *Sacks of Oats* yet unless you have sent yourself large capacity bags as you will need to preserve bagspace for the upcoming segment
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 56.42,30.52 Westfall]Talk to *Salma Saldean* inside \\ Turn in [QT36 Westfall Stew] \\ Accept [QA38 Westfall Stew] \\ Accept [QA22 Goretusk Liver Pie]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 56.33,47.52 Westfall][XP9+5775 Grind to 5775+/6500xp] \\ (Skip if you are already in Sentinel Hill: tick it off)
@@ -283,7 +277,6 @@ Guidelime.registerGuide([==[
 [A Human][G 56.55,52.64 Westfall]Talk to *Thor* \\ Turn in [QT6181 A Swift Message] \\ Accept [QA6281 Continue to Stormwind]
 [L 56.55,52.64 Westfall][TAR523-]Talk to *Thor* \\ Fly to [F Stormwind]
 [G 63.16,74.41 Stormwind City]Talk to *Morgan Pestle* \\ Turn in [QT61 Shipment to Stormwind] \\ We choose the *Explosive Rockets* as the reward. It deals decent damage, and can be used for "Split pulling" which is incredibly useful \\ Video on using rockets to pull enemies apart: https://www.youtube.com/watch?v=H-IwZ6P-ldY
-[A Mining1][O][L 59.29,37.83 Stormwind City]Talk to *Gelman Stonehand* \\ Turn in [QT97923 Camping 101: Mining] \\ If you are postponing this profession visit, tick this step off.
 [A Rogue][OC][L 64.83,72.16 Stormwind City]Talk to *Thurman Mullby* \\ Buy the *Keen Throwing Knives* from him \\ Collect [CI3107,1] \\ (At level 10 with at least 5,890 XP, or at level 11 or higher) \\ (If it is an upgrade)[TAR1285-]
 [A Rogue][OC][L 64.83,72.16 Stormwind City]Talk to *Thurman Mullby* \\ Buy the *Balanced Throwing Daggers* from him \\ Collect [CI2946,1] \\ (Below level 10, or at level 10 with less than 5,890 XP) \\ (If it is an upgrade)[TAR1285-] Tick this step when finished.
 [A Rogue][A IT3107][OC]Equip the *Keen Throwing Knives* \\ (If it is an upgrade) \\ (From level 11)[UI3107-]
@@ -345,7 +338,7 @@ Guidelime.registerGuide([==[
 [A Priest][O][L 49.53,44.60 Stormwind City]Talk to *High Priestess Laurena* and turn in [QT94774 Divine Grace].[TAR376-]
 [A Priest][G 49.53,44.60 Stormwind City]Talk to *High Priestess Laurena* \\ [T]Train your class spells[TAR376-]
 [G 59.72,33.79 Stormwind City]Talk to *Grimand Elmore* \\ Turn in [QT1097 Elmore's Task] \\ Accept [QA353 Stormpike's Delivery]
-[A Warrior,Paladin,Rogue][A Blacksmithing1][O][G 63.24,37.59 Stormwind City]Talk to *Kaita Deepforge* \\ Buy a *Mining Pick* from her [CI2901,1] \\ You'll train *Mining* later[TAR5512-]
+[A Warrior,Paladin,Rogue][A Blacksmithing1][O][L 63.24,37.59 Stormwind City]Talk to *Kaita Deepforge* \\ Buy a *Mining Pick* from her [CI2901,1] \\ You'll train *Mining* later[TAR5512-]
 [OC][G 66.8,33.62,20 Stormwind City]Go via this waypoint
 [OC][G 69.12,30.76 Stormwind City]Enter the Deeprun Tram
 [A Warrior][OC]Put *Sunder Armor* on your action bar and ensure to use it constantly. It is more effective than using *Heroic Strike*

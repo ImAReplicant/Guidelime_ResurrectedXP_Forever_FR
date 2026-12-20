@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 41-42 Badlands][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 42-44 STV/Swamp of Sorrows]
 [A Mage][OC]Teleport to Ironforge
@@ -8,14 +8,13 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 71.4,56.1 Dustwallow Marsh]Take the boat to Menethil Harbor \\ (Skip if you are already in Ironforge)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Go to the marked location (Skip if you are already in Ironforge)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to [F]Ironforge \\ (Skip if you are already in Ironforge: tick it off)[TAR1571-]
-[G 74.64,11.74 Ironforge]Talk to *Prospector Stormpike* \\ Accept [QA707 Ironband Wants You!]
+[G 74.64,11.74 Ironforge]Talk to *Prospector Stormpike* \\ Accept [QA707 Ironband Wants You!] \\ Turn in [QT554 Stormpike's Deciphering]
 [O][L 69.93,21.25 Ironforge]Talk to *Roetten Stonehammer*, who patrols the Hall of Explorers. Bring *Leftwitch's Package*; withdraw it first if banked \\ Turn in [QT1467 Reagents for Reclaimers Inc.] \\ Tick this delivery off if you leave it for later.
-[O][L 50.83,5.62 Ironforge]Talk to *Gerrig Bonegrip* \\ Turn in [QT653 Myzrael's Allies] \\ Accept [QA687 Theldurin the Lost]
+[O][L 69.93,21.25 Ironforge]Talk to *Roetten Stonehammer*, who patrols the Hall of Explorers. Bring *Karnitol's Satchel*; withdraw it first if banked \\ Turn in [QT1457 The Karnitol Shipwreck] \\ Tick this delivery off if you leave it for later.
 [A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells[TAR258098-]
 [A Paladin][G 23.14,6.15 Ironforge]Talk to *Brandur Ironhammer* \\ [T]Train your class spells[TAR5149-]
 [A Rogue][G 51.49,15.33 Ironforge]Talk to *Fenthwick* \\ [T]Train your class spells[TAR5167-]
 [A Priest][G 25.21,10.76 Ironforge]Talk to *Toldren Deepiron* \\ [T]Train your class spells[TAR5143-]
-[A Shaman][T]Train your class spells
 [A Mage][G 27.18,8.6 Ironforge]Talk to *Dink* \\ [T]Train your class spells[TAR7312-]
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Talk to *Briarthorn* \\ [T]Train your class spells[TAR5172-]
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Talk to *Jubahl Corpseseeker* \\ [V]Buy *Grimoires* for your pets[TAR6382-]
@@ -26,13 +25,13 @@ Guidelime.registerGuide([==[
 [OC][G 35.9,60.17 Ironforge]Go to the marked location
 [OC][L 35.9,60.17 Ironforge]Talk to *Bailey Stonemantle* \\ Deposit the following items into your bank: \\ *Seaforium Booster* \\ *Kravel's Scheme* \\ *Sample Elven Gem* \\ *Perenolde Tiara* \\ *Tomes of Alterac*[TAR2461-]
 [OC][L 35.9,60.17 Ironforge]Talk to *Bailey Stonemantle* \\ Withdraw 9 *Blue Pearls* from your bank if you have them.[TAR2461-]
-[OC][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy the following from the Auction House. This step is optional and will allow you to complete a few extra quests if you have the items \\ *Blue Pearl* \\ *Frost Oil* \\ *Gyrochronatom* (Don't buy this unless you have a *Frost Oil*) \\ *Patterned Bronze Bracers* (Don't buy this unless you have a *Gyrochronatom* and *Frost Oil*) \\ *Healing Potion* and *Lesser Invisibility Potion* (Don't buy this unless you have a *Gyrochronatom* and *Frost Oil*) \\ Collect [CI4611,9] \\ Collect [CI3829,1] \\ Collect [CI4389,1] \\ Collect [CI2868,1] \\ Collect [CI929,1] \\ Collect [CI3823,1][TAR9859-][TAR8720-][TAR8671-]
+[OC][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy the following from the Auction House. This step is optional and will allow you to complete a few extra quests if you have the items \\ *Blue Pearl* \\ *Frost Oil* \\ *Gyrochronatom* (Don't buy this unless you have a *Frost Oil*) \\ *Patterned Bronze Bracers* \\ *Healing Potion* and *Lesser Invisibility Potion* (Don't buy this unless you have a *Gyrochronatom* and *Frost Oil*) \\ Collect [CI4611,9] \\ Collect [CI3829,1] \\ Collect [CI4389,1] \\ Collect [CI2868,1] \\ Collect [CI929,1] \\ Collect [CI3823,1][TAR9859-][TAR8720-][TAR8671-]
 [A Human,NightElf,Dwarf,Gnome][OC][G 55.5,47.74 Ironforge]Go to the marked location \\ (Skip if you are already in Loch Modan) (Skip if you are already in Badlands)
 [A Human,NightElf,Dwarf,Gnome][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan \\ (Skip if you are already in Badlands)[TAR1573-]
 [A Skyborne][OC][G 53.5,34.9 Dun Morogh]Exit Ironforge \\ (Skip if you are already in Loch Modan) \\ (Skip if you are already in Badlands)
 [A Skyborne][OC][G 16.49,58.42,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 20.75,64.33,20 Loch Modan][G 21.39,66.36,20 Loch Modan]Follow the lime waypoints in order
 [A Skyborne][OC][G 21.5,67.84 Loch Modan]Travel through the South Gate Pass into Loch Modan \\ (Skip if you are already in Badlands)
-[A Skyborne][G 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Get the [P Thelsamar] flight path \\ (Skip if you are already in Loch Modan: tick it off) \\ (Skip if you are already in Badlands: tick it off)[TAR1572-]
+[A Skyborne][G 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Get the [P Thelsamar] flight path[TAR1572-]
 [G 35.53,48.4 Loch Modan]Talk to *Innkeeper Hearthstove* \\ Set your Hearthstone to [S Thelsamar][TAR6734-]
 [G 36.5,48.35,15 Loch Modan][G 37.07,49.38 Loch Modan]Talk to *Ghak Healtouch* \\ Accept [QA2500 Badlands Reagent Run]
 [OC][G 65.93,65.62,80 Loch Modan]Travel to Ironband's Excavation Site
@@ -59,15 +58,14 @@ Guidelime.registerGuide([==[
 [G 61.94,54.26 Badlands]Talk to *Garek* \\ Accept [QA732 Tremors of the Earth]
 [O]Kill *Boss Tho'grun*. Loot him for his *Sign of the Earth* \\ *Boss Tho'grun* patrols across all of Badlands \\ [QC732,1 Tremors of the Earth]
 [G 50.89,62.4 Badlands]Click the *Battered Dwarven Skeleton* \\ Turn in [QT738 Find Agmond] \\ Accept [QA739 Murdaloc]
-[OC]Kill *Stonevault Troggs*. Loot them for their *Indurium* \\ Don't go out of your way to collect all *Indurium* now. You'll complete it shortly \\ [QC1108,1 Indurium]
-[G 49.58,66.66 Badlands]Kill *Murdaloc* and *Stonevault Troggs*. Loot them for their *Unstudied Artifacts* \\ They can also drop a *Primitive Drawing*. Use it to start the quest. Don't worry if you dont find it now \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc] \\ [QC97617,1 Safety Checks] \\ Collect 1x *Primitive Drawing* \\ Accept *Terror of the Desert Skies* (optional)
+[O]Kill *Stonevault Troggs*. Loot them for their *Indurium* \\ Don't go out of your way to collect all *Indurium* now. You'll complete it shortly \\ [QC1108,1 Indurium]
+[O][G 49.26,68.22 Badlands]Loot the *Pristine Mattock* on the ground \\ [QC97617,3 Safety Checks]
+[G 49.58,66.66 Badlands]Kill *Murdaloc* and *Stonevault Troggs*. Loot them for their *Unstudied Artifacts* \\ They can also drop a *Primitive Drawing*. Use it to start the quest. Don't worry if you dont find it now \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc] \\ [QC97617,1 Safety Checks] \\ Collect 1x *Primitive Drawing* \\ Accept *Terror of the Desert Skies* (optional)[UI211269-]
 [G 49.26,68.22 Badlands]Loot the *Pristine Mattock* on the ground \\ [QC97617,3 Safety Checks]
-[O][L 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Turn in [QT687 Theldurin the Lost] \\ Accept [QA692 The Lost Fragments] \\ Accept [QA709 Solution to Doom] \\ Take Solution to Doom even if you skip The Lost Fragments; tick off the skipped chain's optional steps.
-[O][L 54.66,83.91 Badlands]Kill *Enraged Rock Elementals*. Loot them for their *Scroll Fragments* \\ [QC692,1 The Lost Fragments] \\ [QC692,2 The Lost Fragments] \\ [QC692,3 The Lost Fragments] \\ If you took Indurium, also kill *Stonevault Bonesnappers* and *Stonevault Shamans* for *Indurium* while travelling between the elementals and troggs.
-[O][L 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Turn in [QT692 The Lost Fragments]
+[G 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Accept [QA709 Solution to Doom]
+[OC][L 54.66,83.91 Badlands]Kill *Stonevault Bonesnappers* and *Stonevault Shamans*. Loot them for their *Indurium* \\ *Indurium* (optional) \\ (If you took Indurium)
 [G 53,72.2,50 Badlands]Kill *Stonevault Bonesnappers* and *Stonevault Shamans*. Loot them for their *Indurium* \\ [QC1108,1 Indurium]
-[G 42.22,52.69 Badlands]Talk to *Martek the Exiled* \\ Turn in [QT1108 Indurium] \\ Accept [QA1137 News for Fizzle]
-[G 42.22,52.69 Badlands]Talk to *Martek the Exiled* \\ You may have to wait for the RP to finish \\ Accept [QA1137 News for Fizzle]
+[G 42.22,52.69 Badlands]Talk to *Martek the Exiled* \\ Turn in [QT1108 Indurium] \\ Accept [QA1137 News for Fizzle] \\ You may have to wait for the RP to finish
 [G 54.62,12.85 Badlands]Talk to *Dorgaron* \\ Turn in [QT97617 Safety Checks]
 [A IT3829][G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA713 Coolant Heads Prevail] \\ Turn in [QT713 Coolant Heads Prevail]
 [A IT4389][O][G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA714 Gyro... What?] \\ Turn in [QT714 Gyro... What?]
@@ -85,13 +83,13 @@ Guidelime.registerGuide([==[
 [G 55.8,60.2 Badlands]Loot *Buzzard Gizzards* from buzzards and *Crag Coyote Fangs* from coyotes. [QC2500,1 Badlands Reagent Run] \\ [QC2500,2 Badlands Reagent Run]
 [G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Turn in [QT712 Study of the Elements: Rock]
 [O][G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA734 This Is Going to Be Hard]
-[OC][L 25.82,44.24 Badlands]Talk to *Lucien Tosselwrench* \\ Turn in [QT734 This Is Going to Be Hard] \\ Accept [QA777 This Is Going to Be Hard] \\ (Only if you turned in Gyro... What?)
-[A IT2868][OC]Talk to *Lucien Tosselwrench* \\ Accept [QA716 Stone Is Better than Cloth] \\ Turn in [QT716 Stone Is Better than Cloth] \\ (Only if you turned in Gyro... What?)
-[O][L 25.82,44.24 Badlands]If you turned in *Gyro... What?* and have both a *Healing Potion* and a *Lesser Invisibility Potion*, accept *Liquid Stone* from *Lucien Tosselwrench*. Tick this reminder if you already have the quest or want to skip it.
+[O][L 25.82,44.24 Badlands]Talk to *Lucien Tosselwrench* \\ Turn in [QT734 This Is Going to Be Hard] \\ Accept [QA777 This Is Going to Be Hard] \\ (Only if you turned in Gyro... What?)
+[A IT2868][O][L 25.82,44.24 Badlands]Talk to *Lucien Tosselwrench* \\ Accept [QA716 Stone Is Better than Cloth] \\ Turn in [QT716 Stone Is Better than Cloth]
+[A IT3823][O][L 25.82,44.24 Badlands]If you turned in *Gyro... What?* and have both a *Healing Potion* and a *Lesser Invisibility Potion*, accept *Liquid Stone* from *Lucien Tosselwrench*. Tick this reminder if you already have the quest or want to skip it.
 [O][L 25.82,44.24 Badlands]Give both potions to *Lucien Tosselwrench*. \\ Turn in [QT715 Liquid Stone]
-[OC][L 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Turn in [QT777 This Is Going to Be Hard] \\ Accept [QA778 This Is Going to Be Hard] \\ (Only if you turned in Gyro... What?)
-[OC][L 26.07,46.69 Badlands]Kill the *Fam'Retor Guardian*. Loot it for its *Shackles* \\ [QC778,1 This Is Going to Be Hard] \\ (Only if you turned in Gyro... What?)
-[OC][L 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Turn in [QT778 This Is Going to Be Hard] \\ (Only if you turned in Gyro... What?)
+[O][L 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Turn in [QT777 This Is Going to Be Hard] \\ Accept [QA778 This Is Going to Be Hard] \\ (Only if you turned in Gyro... What?)
+[O][L 26.07,46.69 Badlands]Kill the *Fam'Retor Guardian*. Loot it for its *Shackles* \\ [QC778,1 This Is Going to Be Hard] \\ (Only if you turned in Gyro... What?)
+[O][L 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Turn in [QT778 This Is Going to Be Hard] \\ (Only if you turned in Gyro... What?)
 [G 42.39,52.93 Badlands]Talk to *Rigglefuzz* \\ Turn in [QT703 Barbecued Buzzard Wings]
 [G 53.8,43.3 Badlands]Talk to *Sigrun Ironhew* \\ Turn in [QT733 Scrounging]
 [G 36.37,71.63,60 Badlands]Kill *Boss Tho'grun*. Loot him for his *Sign of the Earth* \\ *Boss Tho'grun* patrols across all of Badlands \\ [QC732,1 Tremors of the Earth]

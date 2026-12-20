@@ -32,8 +32,7 @@ Hearth to [H Southshore]
 [O][L 51.17,58.93 Hillsbrad Foothills]Buy level 35 drink from *Innkeeper Anderson* if needed. Tick this step once you have enough water.[TAR2352-]
 [OC][L 50.34,59.04 Hillsbrad Foothills]Talk to *Phin Odelic* \\ Turn in [QT661 Hints of a New Plague?]
 [L 49.34,52.27 Hillsbrad Foothills][TAR2432-]Fly to [F Wetlands]
-[OC][G 5.14,63.4,20 Wetlands]Go to the end of the dock. Wait here for the boat
-[OC][G 4.79,63.67 Wetlands]Take the boat to Theramore
+[OC][L 4.79,63.67 Wetlands]Go to the end of the south dock and take the boat to Theramore
 [G 67.47,51.3 Dustwallow Marsh]Get the [P Theramore] Flight Path
 [G 66.44,51.46 Dustwallow Marsh]Go into the house and buy Soothing Spices from Helenia if you didn't get them in Southshore \\ Collect [CI3713,3]
 [G 66.15,46.07 Dustwallow Marsh]Talk to *Guard Byron* \\ Accept [QA1282 They Call Him Smiling Jim]
@@ -150,12 +149,13 @@ Hearth to [H Gadgetzan]. \\ Buy level 45 drink if needed \\ Buy food/water if ne
 [A Hardcore]Teleport to Ironforge \\ [T]Train your level 50-52 spells
 [A Softcore][T]Teleport to Stormwind or Ironforge. Train your level 50-52 spells
 [A Softcore]Hearth to [H Gadgetzan]. Buy level 45 drink if needed \\ Buy food/water if needed
-[OC][L 50.21,27.48 Tanaris]Talk to *Senior Surveyor Fizzledowser* \\ Turn in [QT992 Gadgetzan Water Survey]
-[A Softcore][G 51.57,26.75 Tanaris]Talk to *Tran'rek* \\ Turn in [QT2865 Scarab Shells]
+[A Softcore][OC][L 50.21,27.48 Tanaris]Talk to *Senior Surveyor Fizzledowser* \\ Turn in [QT992 Gadgetzan Water Survey]
 [A Softcore][G 38.73,20.02,60 Tanaris]Travel to Zul'Farrak
 [A Softcore][XP54 AoE Zul'Farrak to level 54] \\ Remember to save 12 stacks of Mageweave. You'll need it for cloth turnins later
 [A Softcore][T]Teleport to Ironforge. Train your level 54 spells
+[OR][G 55.92,81.39 Ironforge]Talk to *Courier Hammerfall* \\ *Courier Hammerfall* patrols through all of Ironforge \\ Accept [QA5090 A Call to Arms: The Plaguelands!][QA5066-][QA5091-] \\ (Auto-completes if you already hold or turned in the exclusive Stormwind or Darnassus breadcrumb)
 [L 55.5,47.75 Ironforge][TAR1573-]Fly to Western Plaguelands [F Chillwind Camp]
+[OR][G 42.7,84 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Turn in [QT5090 A Call to Arms: The Plaguelands!][QT5066-][QT5091-]
 [G 42.7,84 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Accept [QA5092 Clear the Way]
 [G 42.97,83.55 Western Plaguelands]Talk to *Argent Officer Pureheart* \\ Turn in [QA5401-][QT5401 Argent Dawn Commission]
 [G 51,76.16 Western Plaguelands]Equip your Argent Dawn Commission \\ AoE the skeletons and ghouls. Be careful when going back into melee range after pulling as they thrash (multiple attacks at once) \\ [QC5092,1 Clear the Way] \\ [QC5092,2 Clear the Way]
@@ -200,7 +200,7 @@ Hearth to [H Gadgetzan]. \\ Buy level 45 drink if needed \\ Buy food/water if ne
 [A Softcore][C][G 63.38,81.24,50 Stormwind City]For *Clavicus Knavingham*, withdraw 60 Runecloth if this donation is outstanding. Take 60 of each fabric per unpaid donation. For a first-time run, withdraw 240 each of Wool, Silk, Mageweave and Runecloth. If your bags are full, leave the rest in the bank and tick this step. Buy any shortfall at the auction house [L 61.16,70.68 Stormwind City]. Collect [CI14047,60]
 [A Hardcore][C][G 63.38,81.24,50 Stormwind City]For *Clavicus Knavingham*, withdraw 60 Runecloth if this donation is outstanding. Take 60 of each fabric per unpaid donation. For a first-time run, withdraw 240 each of Wool, Silk, Mageweave and Runecloth. If your bags are full, leave the rest in the bank and tick this step. Collect [CI14047,60]
 [G 53.93,81.69 Stormwind City]Talk to *Clavicus Knavingham* upstairs to turn in [QA7795-][QT7795 A Donation of Runecloth]. Disable automatic repeatable Runecloth donations to save the rest for later quartermasters.
-[OC]Teleport to Ironforge
+[G 25.5,7.08,80 Ironforge]Cast [SP TELEPORTIRONFORGE] to teleport to Ironforge
 [A Hardcore][O][L 27.17,8.58 Ironforge]At level 54 or higher, talk to *Dink* in the Mystic Ward. Train the class spell ranks you need and can afford, then tick this step. Tick it if you already know the ranks or are skipping training.[TAR7312-]
 [A Softcore][C][G 35.92,60.14,40 Ironforge]For *Mistina Steelshield*, withdraw 60 Wool if this donation is outstanding. Take 60 of each fabric per unpaid donation. For a first-time run, withdraw 180 each of Wool, Silk, Mageweave and Runecloth. If your bags are full, leave the rest in the bank and tick this step. Take up to 120 per fabric for this city's two quartermasters. Buy any shortfall at the auction house [L 25.75,75.42 Ironforge]. Collect [CI2592,60]
 [A Hardcore][C][G 35.92,60.14,40 Ironforge]For *Mistina Steelshield*, withdraw 60 Wool if this donation is outstanding. Take 60 of each fabric per unpaid donation. For a first-time run, withdraw 180 each of Wool, Silk, Mageweave and Runecloth. If your bags are full, leave the rest in the bank and tick this step. Take up to 120 per fabric for this city's two quartermasters. Collect [CI2592,60]
@@ -227,13 +227,11 @@ Hearth to [H Gadgetzan]. \\ Buy level 45 drink if needed \\ Buy food/water if ne
 [A Hardcore][C][G 35.92,60.14,40 Ironforge]For *Bubulo Acerbus*, withdraw 60 Runecloth if this donation is outstanding. Take 60 of each fabric per unpaid donation. For a first-time run, withdraw 180 each of Wool, Silk, Mageweave and Runecloth. If your bags are full, leave the rest in the bank and tick this step. Take up to 120 per fabric for this city's two quartermasters. Collect [CI14047,60]
 [G 74.09,48.23 Ironforge]Talk to *Bubulo Acerbus* to turn in [QA7811-][QT7811 A Donation of Runecloth]. Disable automatic repeatable Runecloth donations to save the rest for later quartermasters.
 [L 55.5,47.75 Ironforge][TAR1573-]Fly to [F Wetlands]
-[OC][G 4.7,57.3 Wetlands]Go to the marked location
-[OC][L 4.7,57.3 Wetlands]Wait here for the boat
+[OC][L 4.7,57.3 Wetlands]Wait at the north dock for the boat to Darkshore
 [OC]Get onto the boat when it comes. Take it to Darkshore
 [G 37.04,44.13 Darkshore]Set your hearth to [S Auberdine]
 [OC][L 36.34,45.57 Darkshore][L 33.17,40.18 Darkshore]At Auberdine, fly to [F Teldrassil] with *Caylais Moonfeather*. If you lack the flight path, take the boat from the north end of the dock to Rut'theran Village instead.
 [G 55.95,89.88,40 Teldrassil]Take the purple portal into Darnassus
-[OC][G 40.6,82.13 Darnassus][T]Train the Darnassus portal for convenience if you want (its not needed for any part of the route later)
 [A Softcore][C][G 39.9,42.08,40 Darnassus]For *Raedon Duskstriker*, withdraw 60 Wool if this donation is outstanding. Take 60 of each fabric per unpaid donation. For a first-time run, withdraw 60 each of Wool, Silk, Mageweave and Runecloth. If your bags are full, leave the rest in the bank and tick this step. Buy any shortfall at the auction house [L 56.37,51.8 Darnassus]. Collect [CI2592,60]
 [A Hardcore][C][G 39.9,42.08,40 Darnassus]For *Raedon Duskstriker*, withdraw 60 Wool if this donation is outstanding. Take 60 of each fabric per unpaid donation. For a first-time run, withdraw 60 each of Wool, Silk, Mageweave and Runecloth. If your bags are full, leave the rest in the bank and tick this step. Collect [CI2592,60]
 [G 64.02,23 Darnassus]Talk to *Raedon Duskstriker* to turn in [QA7792-][QT7792 A Donation of Wool].
@@ -246,6 +244,7 @@ Hearth to [H Gadgetzan]. \\ Buy level 45 drink if needed \\ Buy food/water if ne
 [A Softcore][C][G 39.9,42.08,40 Darnassus]For *Raedon Duskstriker*, withdraw 60 Runecloth if this donation is outstanding. Take 60 of each fabric per unpaid donation. For a first-time run, withdraw 60 each of Wool, Silk, Mageweave and Runecloth. If your bags are full, leave the rest in the bank and tick this step. Buy any shortfall at the auction house [L 56.37,51.8 Darnassus]. Collect [CI14047,60]
 [A Hardcore][C][G 39.9,42.08,40 Darnassus]For *Raedon Duskstriker*, withdraw 60 Runecloth if this donation is outstanding. Take 60 of each fabric per unpaid donation. For a first-time run, withdraw 60 each of Wool, Silk, Mageweave and Runecloth. If your bags are full, leave the rest in the bank and tick this step. Collect [CI14047,60]
 [G 64.02,23 Darnassus]Talk to *Raedon Duskstriker* to turn in [QA7800-][QT7800 A Donation of Runecloth]. Disable automatic repeatable Runecloth donations to save the rest for later quartermasters.
+[OC][L 40.6,82.13 Darnassus][T]Train the Darnassus portal for convenience if you want (its not needed for any part of the route later)
 Hearth to [H Auberdine] \\ Buy food/water if needed
 [G 37.12,43.62 Darkshore][V]Buy A LOT level 45 water from Allyndia if you didn't get the Manna Biscuits earlier. Fill your bags with it \\ Alternatively, if you don't want to go broke, just conjure level 45 water instead
 [G 38.14,41.11 Darkshore][V]Repair. You're going to be AoE grinding solidly for the next 5 levels, so make sure you're at full durability

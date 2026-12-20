@@ -114,10 +114,10 @@ Guidelime.registerGuide([==[
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoires* pour votre *Succube* ou *Marcheur du Vide*[TAR6382-]
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantin* \\ [T]Apprendre vos sorts de classe[TAR5172-]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
-[OC][L 39.03,88.05 Ironforge]Parler à *Maître-maçon Marbresten* \\ Rendre [QT689 Hommage royal]
+[OC][G 39.03,88.05 Ironforge]Parler à *Maître-maçon Marbresten* \\ Rendre [QT689 Hommage royal]
 [OC]Abandonner la quête « Hommage royal » si vous n'avez pas déjà récolté les éclats de granit à Alterac
-[OC][L 39.03,88.05 Ironforge]Si vous venez de rendre les éclats de granit, attendre la fin du roleplay \\ Parler à *Maître-maçon Marbresten* \\ Accepter [QA700 Hommage royal]
-[OC][L 39.09,56.19 Ironforge]Parler à *Roi Magni Barbe-de-bronze* \\ Rendre [QT700 Hommage royal]
+[OC][L 39.03,88.05 Ironforge]Wait for the roleplay to finish before accepting the quest. \\ Parler à *Maître-maçon Marbresten* \\ Accepter [QA700 Hommage royal]
+[OC][L 39.09,56.19 Ironforge]Talk to *King Magni Bronzebeard* in the throne room. \\ Rendre [QT700 Hommage royal]
 [A Hunter]Continuer avec [LI 35-36 Désolace]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Continuer avec [LI 35-37 Désolace]
 ]==], "RestedXP Forever Speedrun (A) FR")

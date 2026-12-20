@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 34-35 Mille Pointes][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 35-36 Vallée de Strangleronce I]
 [OC][G 7.27,62.53,25 Wetlands]Se rendre au quai du port de Menethil
@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [G 67.88,48.24 Dustwallow Marsh]Parler à *Greffier Lendry* à l'étage du donjon \\ Rendre [QT1302 James Hyal]
 [G 67.92,48.54 Dustwallow Marsh]Parler à *Commandant Samaul* \\ Rendre [QT1264 Un diplomate a disparu] \\ Accepter [QA1265 Un diplomate a disparu]
 [A Hunter][OC][G 66,45.5 Dustwallow Marsh]Aller à l'endroit indiqué
-[A Hunter][OC][L 66,45.5 Dustwallow Marsh]Parler à *Michael* \\ Reprendre votre familier à l'écurie. Penser à utiliser *Dressage des bêtes* pour lui apprendre Morsure *(rang 5)*[TAR10047-]
+[A Hunter][OC][L 66,45.5 Dustwallow Marsh]Parler à *Michael* \\ Reprendre votre familier à l'écurie. Penser à utiliser *Dressage des bêtes* pour lui apprendre *Morsure (rang 5)*[TAR10047-]
 [G 66.59,45.22 Dustwallow Marsh]Parler à *Janene l'aubergiste* \\ Lier votre pierre de foyer à [S Theramore][TAR6272-]
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][G 66.46,45.15 Dustwallow Marsh]Parler à *Fiora Grandes-oreilles* \\ Accepter [QA1135 Le venin de Haut-perchoir] \\ (ignorer si vous êtes au-dessus du niveau 33 : cocher l'étape)
 [A Hunter,Rogue][G 66.46,45.15 Dustwallow Marsh]Parler à *Fiora Grandes-oreilles* \\ Accepter [QA1135 Le venin de Haut-perchoir] \\ (ignorer si vous êtes au-dessus du niveau 34 : cocher l'étape)
@@ -21,9 +21,9 @@ Guidelime.registerGuide([==[
 [G 55.44,25.92 Dustwallow Marsh]Cliquer sur *Poussière libre* \\ Accepter [QA1219 Le rapport orc]
 [A Hardcore][G 45.24,24.65 Dustwallow Marsh]Parler à *Soldat Hendel* \\ Blizzard a modifié cette quête : elle ne vous active plus le flag JcJ sur les serveurs Hardcore officiels \\ Rendre [QT1266 Un diplomate a disparu] \\ Accepter [QA1324 Un diplomate a disparu] \\ (maintenir Maj en parlant à Hendel jusqu'à être prêt à combattre. Accepter le fait attaquer avec deux sentinelles de Theramore.)
 [A Softcore][G 45.24,24.65 Dustwallow Marsh]Parler à *Soldat Hendel* \\ Rendre [QT1266 Un diplomate a disparu] \\ Accepter [QA1324 Un diplomate a disparu] \\ (maintenir Maj en parlant à Hendel jusqu'à être prêt à combattre. Accepter le fait attaquer avec deux sentinelles de Theramore.)
-[OC][L 45.24,24.65 Dustwallow Marsh]Vaincre *Soldat Hendel*. Il vous attaquera avec 2 *Sentinelles de Theramore* \\ Les deux se réinitialiseront une fois *Soldat Hendel* maîtrisé \\ [QC1324,1 Un diplomate a disparu]
-[OC][L 45.19,24.29 Dustwallow Marsh]Parler d'abord à *Archimage Tervosh* puis à *Dame Jaina Portvaillant* \\ Rendre [QT1324 Un diplomate a disparu] \\ Rendre [QA1267-][QT1267 Un diplomate a disparu]
-[OC]Abandonner la quête Un diplomate a disparu si elle est encore dans votre journal \\ (si Guidelime réaffiche la ligne précédente qui accepte *Un diplomate a disparu* après que vous l'ayez abandonnée : cocher cette ligne)
+[G 45.24,24.65 Dustwallow Marsh]Vaincre *Soldat Hendel*. Il vous attaquera avec 2 *Sentinelles de Theramore* \\ Les deux se réinitialiseront une fois *Soldat Hendel* maîtrisé \\ [QC1324,1 Un diplomate a disparu]
+[G 45.19,24.29 Dustwallow Marsh]Parler d'abord à *Archimage Tervosh* puis à *Dame Jaina Portvaillant* \\ Rendre [QT1324 Un diplomate a disparu] \\ Rendre [QA1267-][QT1267 Un diplomate a disparu]
+[OC]If you skipped or failed defeating *Private Hendel*, abandon *The Missing Diplomat* \\ (si Guidelime réaffiche la ligne précédente qui accepte *Un diplomate a disparu* après que vous l'ayez abandonnée : cocher cette ligne)
 [G 35.15,38.26 Dustwallow Marsh]Parler à *Pilebou Piessale* \\ Accepter [QA1177 Faim !]
 [G 29.7,47.65 Dustwallow Marsh][G 29.83,48.24 Dustwallow Marsh][G 29.63,48.61 Dustwallow Marsh]Cliquer sur *Traces de sabot* au sol \\ Cliquer sur *Insigne de la garde de Theramore* sur la planche en bois \\ Cliquer sur *Bouclier noir* accroché à la cheminée \\ Accepter [QA1284 Des empreintes de sabots suspectes] \\ Accepter [QA1252 Lieutenant Paval Reethe] \\ Accepter [QA1253 Le Bouclier noir]
 [O][L 46.36,73.86 The Barrens]Cliquer sur *Restes brûlés* au sol près de la tour. \\ Rendre [QT79008 … et cette note que vous avez trouvée]
@@ -58,10 +58,9 @@ Utiliser *Journal d'Henrig Lonebrow* pour lancer la quête \\ Accepter [QA1100 J
 [G 68.21,48.62 Dustwallow Marsh]Parler à *Capitaine Garran Vimaire* \\ Rendre [QT1285 Les hommes de Daelin]
 [G 64.76,50.43 Dustwallow Marsh]Parler à *Caz Bi-douille* \\ Rendre [QT1319 Le Bouclier noir] \\ Accepter [QA1320 Le Bouclier noir]
 [G 68.21,48.62 Dustwallow Marsh]Parler à *Capitaine Garran Vimaire* \\ Rendre [QT1320 Le Bouclier noir]
-[A Warlock][L 67.48,51.3 Dustwallow Marsh][TAR4321-]Parler à *Baldruc* \\ Prendre le vol vers [F Ratchet]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][O]Fouiller tous les *Murlocs Ailerons boueux* que vous tuez pour *Têtes d'Aileron boueux*, pour une quête plus tard \\ Ne pas chercher à valider cet objectif maintenant, vous finirez plus tard \\ [QC1177,1 Faim !]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][G 54.25,9.2,80 Dustwallow Marsh]Passer par ce point de passage
-[A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][G 62.68,36.23 The Barrens]Monter vers le nord jusqu'aux Tarides en farmant en chemin
+[O]Fouiller tous les *Murlocs Ailerons boueux* que vous tuez pour *Têtes d'Aileron boueux*, pour une quête plus tard \\ Ne pas chercher à valider cet objectif maintenant, vous finirez plus tard \\ [QC1177,1 Faim !]
+[OC][G 54.25,9.2,80 Dustwallow Marsh]Passer par ce point de passage
+[A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 62.68,36.23 The Barrens]Monter vers le nord jusqu'aux Tarides en farmant en chemin
 [A Warrior][OC][G 62.86,52.75,80 The Barrens]Passer par ce point de passage
 [A Warrior][OC][G 68.34,48.84,50 The Barrens]Se rendre à l'île de Fray
 [A Warrior][G 68.62,49.16 The Barrens]Parler à *Klannoc Macleod* \\ Rendre [QT1718 L'île mortelle] \\ Accepter [QA1719 La Dispute]
@@ -69,12 +68,13 @@ Utiliser *Journal d'Henrig Lonebrow* pour lancer la quête \\ Accepter [QA1100 J
 [A Warrior][G 68.62,49.16 The Barrens]Parler à *Klannoc Macleod* \\ Rendre [QT1719 La Dispute] \\ Accepter [QA1791 La Vigie des vents]
 [OC][G 62.68,37.39 The Barrens]Aller à l'endroit indiqué
 [OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Plipluche* ou *Zikkel* \\ Déposer les objets suivants à la banque : \\ *Rapport de Farren* \\ *Lettre astucieusement codée* (si vous l'avez trouvé) \\ *Granit d'Alterac* \\ *Tête d'Aileron boueux*[TAR3496-][TAR8119-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 63.08,37.16 The Barrens]Parler à *Bragok* \\ Prendre le [P Ratchet] Point de vol[TAR16227-]
+[G 63.08,37.16 The Barrens]Parler à *Bragok* \\ Prendre le [P Ratchet] Point de vol[TAR16227-]
 [G 62.68,36.23 The Barrens]Parler à *Gazleu* \\ Rendre [QT1178 Mécénat gobelin] \\ Accepter [QA1180 Mécénat gobelin]
 [A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Taillevide* \\ Rendre [QT4738 À la recherche de Menara Voidrender]
 [A Warlock][G 62.63,35.5 The Barrens]Parler à *Strahad Farsan* \\ Rendre [QT1798 À la recherche de Strahad] \\ Accepter [QA1758 Tome de la Cabale]
-[O][L 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Rendre [QT1039 Le port des Tarides] \\ Accepter [QA1040 Passage à Baie-du-Butin]
-[G 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Rendre [QT1111 Maître des quais Dizzywig] \\ Accepter [QA1112 Les pièces détachées de Kravel]
+[O][L 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Rendre [QT1039 Le port des Tarides] \\ Accepter [QA1040 Passage à Baie-du-Butin] \\ (Only if you turned in Velinde's Effects)
+[G 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Rendre [QT1111 Maître des quais Dizzywig] \\ On the default route, tick the optional *Parts for Kravel* step below before speaking to *Wharfmaster Dizzywig*.
+[O][L 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Accepter [QA1112 Les pièces détachées de Kravel] \\ (Only needed if you plan to manually select the optional *35-36 Desolace* chapter; the default route skips it.)
 [OC][G 63.68,38.62 The Barrens]Aller au quai de Cabestan
 [L 63.68,38.62 The Barrens]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers la baie du Butin \\ (cocher l'étape une fois arrivé à la baie du Butin)
 ]==], "RestedXP Forever Donjons (A) FR")

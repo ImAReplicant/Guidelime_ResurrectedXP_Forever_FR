@@ -25,6 +25,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* \\ [T]Train your pet spells[TAR2879-]
 [A Mage][OC][G 63.83,80.96 Stormwind City]Go to the marked location
 [A Mage][OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Deposit the following items into your bank: \\ *Silk Cloth* - Ensure you have 15 for later[TAR2456-]
+[O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Riverglades shortly \\ Skip this step if you wish to not buy any \\ *Mageweave Cloth* \\ *Solid Sharpening Stone* \\ Collect [CI4338,20] \\ Collect [CI7964,8][TAR15659-]
 [L 71.29,72.23 Stormwind City][TAR352-]Talk to *Dungar Longdrink* \\ Fly to [F Duskwood]
 [G 73.59,46.89 Duskwood]Talk to *Commander Althea Ebonlocke* \\ She may be dead or busy fighting *Stitches* if he attacks Darkshire. If that happens consider grinding mobs near the town until she respawns or changing your layer (if possible) \\ Turn in [QT228 Mor'Ladim] \\ Accept [QA229 The Daughter Who Lived]
 [G 74.54,46.08 Duskwood]Talk to *Watcher Ladimore* she patrols around the Darkshire main square \\ Turn in [QT229 The Daughter Who Lived]
@@ -35,26 +36,26 @@ Guidelime.registerGuide([==[
 [O]Kill *Swampwalkers*, *Swampwalker Elders*, *Tangled Horrors* and *Mire Lords*. Loot them for *Khadgar's Essays* \\ The drop rate of this item is very low. Don't go out of your way to complete this quest \\ [QC1364,1 Mazen's Behest] \\ (Skip if you are above level 40)
 [G 22.35,50.44 Swamp of Sorrows]Talk to *Father Tuttle* \\ This will start an escort quest \\ Accept [QA93585 This Light of Mine]
 [G 25.98,31.41 Swamp of Sorrows]Escort *Father Tuttle* to the Harborage \\ [QC93585,1 This Light of Mine]
-[G 26.06,31.44 Swamp of Sorrows]Talk to *Magtoor* \\ Turn in [QT93585 This Light of Mine] \\ Accept [QA1389 Draenethyst Crystals]
+[G 26.06,31.44 Swamp of Sorrows]Talk to *Magtoor* after the roleplay. \\ Turn in [QT93585 This Light of Mine] \\ Accept [QA1389 Draenethyst Crystals]
 [G 26.12,31.78 Swamp of Sorrows]Talk to *Karana* \\ Accept [QA93429 Blood of My Blood]
 [G 26.51,30.38 Swamp of Sorrows]Talk to *Pelluk* \\ Accept [QA93430 Taking the Bait Back]
 [OC]Kill *Noboru the Cudgel*. Loot him for *Noboru's Cudgel* \\ Use *Noboru's Cudgel* to start the quest \\ *Noboru the Cudgel* patrols a large section of Swamp of Sorrows. He spawns where the patrol route starts on the eastern point \\ Accept [QA1392 Noboru the Cudgel][UI6196-]
 [G 26.6,52.4,70 Swamp of Sorrows][G 26.6,47,70 Swamp of Sorrows][G 44,41.6 Swamp of Sorrows]Kill *Young Sawtooth Crocolisks*, *Sorrow Spinners* and *Swamp Jaguars* \\ [QC1396,1 Encroaching Wildlife] \\ [QC1396,2 Encroaching Wildlife] \\ [QC1396,3 Encroaching Wildlife]
 [G 14.2,58.8 Swamp of Sorrows][L 61.8,54.6 Swamp of Sorrows]Kill *Adolescent Whelps* and *Dreaming Whelps* at the western waypoint (14.2,58.8), or kill *Green Wyrmkin* and *Green Scalebanes* at the eastern map pin (61.8,54.6) as an alternative source. Loot them for their *Specks of Dream Dust* \\ [QC1116,1 Dream Dust in the Swamp]
 [G 26.74,59.82 Swamp of Sorrows]Talk to *Watcher Biggs* \\ Turn in [QT1396 Encroaching Wildlife] \\ Accept [QA1421 The Lost Caravan]
+[OC][L 65.04,21.98 Swamp of Sorrows][L 60.54,23.18 Swamp of Sorrows]Kill *Ongeku*. Loot him for his *Shard* \\ *Ongeku* can be in a random location throughout Fallow Sanctuary \\ [QC1373,1 Ongeku]
 [OC][L 63.26,22.35 Swamp of Sorrows]Kill *Lost Ones* \\ Kill *Lost One Fishermen*. Loot them for their *Lucky Lure* \\ [QC93429,1 Blood of My Blood] \\ [QC93430,1 Taking the Bait Back]
 [OC][L 63.26,22.35 Swamp of Sorrows]Loot the *Draenethyst Crystals* on the ground \\ [QC1389,1 Draenethyst Crystals]
-[OC][L 65.04,21.98 Swamp of Sorrows][L 60.54,23.18 Swamp of Sorrows]Kill *Ongeku*. Loot him for his *Shard* \\ *Ongeku* can be in a random location throughout Fallow Sanctuary \\ [QC1373,1 Ongeku]
 [OC][G 57.29,30.73,200 Swamp of Sorrows]Travel to Fallow Sanctuary
 [G 64.47,18.31 Swamp of Sorrows]Open the *Caravan Chest*. Loot it for the *Wizards' Reagents* \\ [QC1421,1 The Lost Caravan]
-[G 65.47,18.15 Swamp of Sorrows]Talk to *Galen Goodward* \\ This will start an escort quest \\ Accept [QA1393 Galen's Escape]
+[G 65.47,18.15 Swamp of Sorrows]Talk to *Galen Goodward* \\ This will start an escort quest \\ Accept [QA1393 Galen's Escape] \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
 [G 53.05,29.64 Swamp of Sorrows]Escort *Galen* through Fallow Sanctuary to safety \\ [QC1393,1 Galen's Escape]
 [G 60.54,23.18 Swamp of Sorrows]Kill *Ongeku*. Loot him for his *Shard* \\ *Ongeku* can be in a random location throughout Fallow Sanctuary \\ [QC1373,1 Ongeku]
 [G 57.43,26.08,70 Swamp of Sorrows]Loot the *Draenethyst Crystals* on the ground \\ [QC1389,1 Draenethyst Crystals]
 [G 57.43,26.08,70 Swamp of Sorrows]Kill *Lost Ones* \\ Kill *Lost One Fishermen*. Loot them for their *Lucky Lure* \\ [QC93429,1 Blood of My Blood] \\ [QC93430,1 Taking the Bait Back]
 [G 57.43,26.08,70 Swamp of Sorrows]Kill *Lost Ones* in the Fallow Sanctuary. [QC93429,1 Blood of My Blood]
 [OC]Kill *Noboru the Cudgel*. Loot him for *Noboru's Cudgel* \\ Use *Noboru's Cudgel* to start the quest \\ *Noboru the Cudgel* patrols a large section of Swamp of Sorrows. The patrol path is marked on your map. He spawns where the patrol route starts on the eastern point \\ Accept [QA1392 Noboru the Cudgel][UI6196-]
-[G 47.81,39.76 Swamp of Sorrows]Click *Galen's Strongbox* on the ground \\ Turn in [QT1393 Galen's Escape]
+[G 47.81,39.76 Swamp of Sorrows]Click on the *Galen's Strongbox* while out of combat. \\ Clicking it starts a cast. Stay out of combat until it finishes. \\ Turn in [QT1393 Galen's Escape]
 [G 32.81,38.68,70 Swamp of Sorrows][L 34.88,45.88 Swamp of Sorrows][L 38.34,38.75 Swamp of Sorrows][L 40.53,32.83 Swamp of Sorrows][L 45.18,36.7 Swamp of Sorrows][L 50.58,39.02 Swamp of Sorrows][L 55.5,36.75 Swamp of Sorrows]Kill *Noboru the Cudgel*. Loot him for *Noboru's Cudgel* \\ Use *Noboru's Cudgel* to start the quest \\ *Noboru the Cudgel* patrols a large section of Swamp of Sorrows. The patrol path is marked on your map. He spawns where the patrol route starts on the eastern point \\ Accept [QA1392 Noboru the Cudgel][UI6196-]
 [G 25.98,31.41 Swamp of Sorrows]Talk to *Magtoor* \\ Turn in [QT1389 Draenethyst Crystals] \\ Turn in [QT1392 Noboru the Cudgel]
 [G 26.51,30.38 Swamp of Sorrows]Talk to *Pelluk* \\ Turn in [QT93430 Taking the Bait Back]
@@ -62,7 +63,8 @@ Guidelime.registerGuide([==[
 [G 26.74,59.82 Swamp of Sorrows]Talk to *Watcher Biggs* \\ Turn in [QT1421 The Lost Caravan]
 [G 26.74,59.82 Swamp of Sorrows]Talk to *Watcher Biggs* \\ Accept [QA1398 Driftwood]
 [G 67,47 Swamp of Sorrows]Swim to the middle of the Pool of Tears \\ Be careful not to run too close to Stonard on your way there. Avoid fighting any of the higher level dragonkin on the way as well \\ [QC1448,1 In Search of The Temple]
-[OC][G 71.6,4.5,20 Swamp of Sorrows]Go via this waypoint
+[OC]Kill *Swampwalkers*, *Swampwalker Elders*, *Tangled Horrors* and *Mire Lords*. Loot them for *Khadgar's Essays on Dimensional Convergence*. \\ The drop rate of this item is very low. Don't go out of your way to complete this quest. \\ [QC1364,1 Mazen's Behest]
+[OC][G 71.6,4.5,40 Swamp of Sorrows]Go via this waypoint
 [OC][G 42.85,95.24 Riverglades]Travel to the beach northeast and follow along the coast north to the Riverglades
 [G 60.66,81.49 Riverglades]Talk to *Gretchen Mayberry*. \\ Get the [P Farholde Keep] Flight Path \\ If you already know this flight path, tick this step off.[TAR257087-]
 [OC]Hearth to [H Booty Bay] \\ (Only if Dream Dust in the Swamp is complete AND your Hearthstone is bound to Booty Bay and ready; otherwise stay in Riverglades and save Krazek for a later Booty Bay visit, or fly to Booty Bay if desired and fly back to Farholde Keep via Gyll)

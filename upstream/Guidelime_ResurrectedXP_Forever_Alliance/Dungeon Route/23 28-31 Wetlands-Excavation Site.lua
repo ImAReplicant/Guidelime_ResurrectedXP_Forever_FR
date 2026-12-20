@@ -1,9 +1,8 @@
 Guidelime.registerGuide([==[
 [N 28-31 Wetlands/Excavation Site][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
-[NX 31-31 Ashenvale]
-[OC]Abandon A Watchful Eye
+[NX 31-33 Duskwood/Gnomeregan]
 [A Mage][OC][L 48.21,87.22 Stormwind City]Talk to *Elsharin* \\ [T]Train your class spells \\ (From level 28)[TAR5498-]
 [A Mage][OC][G 42.27,81.7,20 Stormwind City]Go via this waypoint
 [A Mage][OC][G 40.72,84.87,15 Stormwind City]Head to the Slaughtered Lamb and go downstairs
@@ -30,11 +29,11 @@ Guidelime.registerGuide([==[
 [A IT2794][G 77.07,30.21 Stormwind City]Talk to *Milton Sheaf* \\ If you found *An Old History Book* you may turn it in \\ Turn in [QA337-][QT337 An Old History Book] \\ Accept [QA538 Southshore][UI2794-]
 [A Hunter][OC][L 67.35,36.25 Stormwind City]Talk to *Einris Brightspear* \\ [T]Train your class spells \\ (From level 28)[TAR5515-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Go via this waypoint
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Enter the Deeprun Tram. Take the Tram to Ironforge
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Enter the Deeprun Tram. Take the Tram to Ironforge \\ (Skip if you are already in Wetlands)
 [A Mage][A IT17031][OC]Teleport to Ironforge
-[G 69.54,50.33 Ironforge]Talk to *Tinkmaster Overspark* \\ Turn in [QT2923 Tinkmaster Overspark]
+[OC][L 69.54,50.33 Ironforge]Talk to *Tinkmaster Overspark* \\ Turn in [QT2923 Tinkmaster Overspark] \\ (Only if you are in Ironforge)
 [A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells. If you cannot afford training, tick this step and continue.[TAR258098-]
-[L 55.51,47.75 Ironforge][TAR1573-]Talk to *Gryth Thurden* \\ Fly to [F Wetlands]
+[OC][L 55.51,47.75 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Wetlands[TAR1573-]
 [G 10.59,60.59 Wetlands]Talk to *Glorin Steelbrow* \\ Turn in [QT270 The Doomed Fleet]
 [G 10.69,60.95 Wetlands]Talk to *Innkeeper Helbrek* \\ Set your Hearthstone to [S Wetlands][TAR1464-]
 [OC][L 10.37,61.02 Wetlands]Travel upstairs towards *Archaeologist Flagongut*
@@ -120,9 +119,9 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 35.05,52.55 Wetlands]Use the *Goaz Stone* near the *Goaz Warder* to activate it, then kill it and loot the *Titanic Keystone* \\ It is located on the lower ledge behind where *Sarltooth* normally is \\ Skip this step if you cannot find a group to kill him \\ [QC98216,1 Understanding Our Present] \\ (Only if you are in Whelgar's Excavation Site) \\ (Group quest (4+ players): optional, skip it when solo)[UI279996-]
 [A Hunter][OC][L 38.81,52.39 Wetlands]Talk to *Prospector Whelgar* \\ Turn in [QT98216 Understanding Our Present]
 [G 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* \\ Accept [QA98245 Razormaw Needling] \\ Accept [QA98246 Trying Times]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Druid][G 47.45,47.01 Wetlands]Click the *Dragonmaw Catapult* \\ Turn in [QT465 Nek'rosh's Gambit]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Druid][G 47.45,47.01 Wetlands]Clear nearby mobs first so they don't interrupt the cast. \\ Click on the *Dragonmaw Catapult* and finish the cast to turn in the quest. \\ Turn in [QT465 Nek'rosh's Gambit]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Druid][O][L 47.45,47.01 Wetlands]Accept [QA474 Defeat Nek'rosh] at the catapult if you have a group.
-[A Hunter,Mage,Warlock][G 47.45,47.01 Wetlands]Click the *Dragonmaw Catapult* \\ Turn in [QT465 Nek'rosh's Gambit] \\ Accept [QA474 Defeat Nek'rosh]
+[A Hunter,Mage,Warlock][G 47.45,47.01 Wetlands]Clear nearby mobs first so they don't interrupt the cast. \\ Click on the *Dragonmaw Catapult* and finish the cast to turn in the quest. \\ Turn in [QT465 Nek'rosh's Gambit] \\ Accept [QA474 Defeat Nek'rosh]
 [A Hunter][G 53.2,56,40 Wetlands]Kill *Chieftain Nek'rosh*. Loot him for his *Head* \\ Pull only *Chieftain Nek'rosh* and run away until the adds have reset if needed to fight him alone \\ *Chieftain Nek'rosh* is snareable \\ [QC474,1 Defeat Nek'rosh] \\ Click here for a video guide: https://youtu.be/8PkbHJr4oH0
 [A Mage][G 53.2,56,40 Wetlands]Kill *Chieftain Nek'rosh*. Loot him for his *Head* \\ Pull only *Chieftain Nek'rosh* and run away until the adds have reset if needed to fight him alone \\ You can split pull Nek'Rosh from the mobs around him by using *Blizzard* \\ *Chieftain Nek'rosh* is snareable \\ *Chieftain Nek'rosh* is immune to Fire damage \\ [QC474,1 Defeat Nek'rosh]
 [A Warlock][G 53.2,56,40 Wetlands]Kill *Chieftain Nek'rosh*. Loot him for his *Head* \\ Pull only *Chieftain Nek'rosh* and run away until the adds have reset if needed to fight him alone \\ You can split pull Nek'Rosh from the mobs around him by using *Rain of Fire* \\ *Chieftain Nek'rosh* is snareable \\ *Chieftain Nek'rosh* can be *Feared* \\ *Chieftain Nek'rosh* is immune to Fire damage \\ [QC474,1 Defeat Nek'rosh] \\ Click here for a video guide: https://youtu.be/MG-n3xRq-oo
@@ -133,17 +132,18 @@ Guidelime.registerGuide([==[
 [OC][L 54.8,37.8 Wetlands][L 56.08,46.94 Wetlands][L 54.63,44.27 Wetlands][L 52.84,35.64 Wetlands][L 53.44,31.77 Wetlands][L 51.06,32.72 Wetlands]Finish off killing *Fen Creepers*, there should be spawns in the ponds north and south of the *Greenwarden* (marked on your map) \\ *Fen Creepers* are in *Stealth* \\ Skip this quest if you can't find any and you aren't close to completing it \\ [QC275,1 Blisters on The Land]
 [OC][L 56.37,40.4 Wetlands]Talk to *Rethiel the Greenwarden* \\ Turn in [QT275 Blisters on The Land] \\ Accept [QA95646 Horrors in the Highland]
 [OC][L 56.37,40.4 Wetlands]Talk to *Rethiel the Greenwarden* \\ Accept [QA98283 Carnage] \\ (Group quest: optional, skip it when solo)
-[OC]Kill *Whelps*. Loot them for their *Pristine Crimson Scales* \\ [QC98072,1 Crocs of the Sky]
+[O]Kill *Whelps*. Loot them for their *Pristine Crimson Scales* \\ [QC98072,1 Crocs of the Sky]
 [OC][L 61.93,37.41 Wetlands]Kill the *Maddened Rotclaw*. Loot it for the *Malignant Rotclaw Flesh* \\ Start looking for at least one more party member for killing *Carnage* soon while you find the *Malignant Rotclaw Flesh* \\ [QC98283,1 Carnage] \\ (Group quest: optional, skip it when solo)
 [OC][G 69.43,34.67,20 Wetlands]Enter the Raptor Ridge cave
 [G 69.8,28.92,60 Wetlands]Kill *Highland Razormaws* and *Elder Razormaws*. Loot them for their *Razormaw Incisors* \\ Loot the *Razormaw Eggs* on the ground \\ [QC98245,1 Razormaw Needling] \\ [QC98246,1 Trying Times]
 [OC][L 69.8,28.92 Wetlands]Use the *Malignant Rotclaw Flesh* at the *Offering Stone* to summon *Carnage* inside the Raptor Ridge cave \\ (If you took Carnage) \\ (Group route (2+ players): only if you are in a group)[UI280331-]
 [OC][L 69.8,28.92 Wetlands]Kill *Carnage*. Loot it for *Carnage's Head* \\ *Carnage* is a level 30 elite with 4300 HP. He calls for help at 50% and has a Knockdown stun \\ [QC98283,2 Carnage] \\ (Group quest (2+ players): optional, skip it when solo)
-[OC][L 61.93,37.41 Wetlands]Kill *Whelps*. Loot them for their *Pristine Crimson Scales* \\ [QC98072,1 Crocs of the Sky]
+[O][L 61.93,37.41 Wetlands]Kill *Whelps*. Loot them for their *Pristine Crimson Scales* \\ [QC98072,1 Crocs of the Sky]
 [OC][L 56.37,40.4 Wetlands]Talk to *Rethiel the Greenwarden* \\ Turn in [QT98283 Carnage] \\ (Group quest: optional, skip it when solo)
 [G 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* \\ Turn in [QT98246 Trying Times]
 [G 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* \\ Turn in [QT98245 Razormaw Needling]
-[OC][L 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* \\ Accept [QA98291 Death to the Dragonmaw] \\ (Group quest: optional, skip it when solo)
+[OC][L 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* after the roleplay. \\ Accept [QA98291 Death to the Dragonmaw] \\ (Group quest: optional, skip it when solo)
+[OC]Kill *Dragonmaw Reclaimers*, *Dragonmaw Soulbinders* and *Dragonmaw Infiltrator* \\ Loot the *Dragonmaw Armaments* on the ground \\ [QC98291,1 Death to the Dragonmaw] \\ [QC98291,2 Death to the Dragonmaw] \\ [QC98291,3 Death to the Dragonmaw] \\ (Group quest (3+ players): optional, skip it when solo)
 [OC][L 58.91,45.13 Wetlands]Click the *Dragonmaw Armaments* on the ground \\ Accept [QA98293 Forced Disarmament] \\ (Group quest (3+ players): optional, skip it when solo)
 [OC][L 60.62,44.79 Wetlands]Kill *Dragonmaw Reclaimers*, *Dragonmaw Soulbinders* and *Dragonmaw Infiltrator* \\ Loot the *Dragonmaw Armaments* on the ground \\ [QC98291,1 Death to the Dragonmaw] \\ [QC98291,2 Death to the Dragonmaw] \\ [QC98291,3 Death to the Dragonmaw] \\ [QC98293,1 Forced Disarmament] \\ (Group quest (3+ players): optional, skip it when solo)
 [OC][L 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* \\ Skip the follow up. It is difficult and takes a long time \\ Turn in [QT98291 Death to the Dragonmaw] \\ (Group quest: optional, skip it when solo)
@@ -151,10 +151,10 @@ Guidelime.registerGuide([==[
 [G 47.95,56.55,30 Wetlands]Look for a group for the Excavation Site: Wetlands dungeon. Grind on nearby *Raptors* while you look for a group. Zone in when ready
 Kill *Raptors*. Loot them for their *Raptor Hides* \\ If your group still needs more once your group has finished the dungeon, run into the tall grassy areas to spawn more *Raptors* \\ [QC98815,1 Highland Hides]
 [OC]Kill *Highland Horror*. Loot it for the *Horrible Rootcore* \\ [QC95646,1 Horrors in the Highland]
-Talk to *Dawwyn Songblade* \\ Turn in [QT95772 Songblade Search] \\ Accept [QA95795 Fallen in the Fen]
-Talk to *Ardin Grassman* \\ Turn in [QT95647 Lost in the Thicket Things] \\ Accept [QA95809 Heartwoven]
-Kill the *Relic Guardian*. Loot it for the *Titan Relic* \\ Use the *Titan Relic* to start the quest \\ Collect [CI270865,1] \\ Accept [QA95810 Lost Relic Carry][UI270865-]
-[OC]Thank your party for the run, then leave the group be teleported to the graveyard in Wetlands after 1 minute. This is faster than running out of the dungeon
+Talk to *Daewyn Songblade* \\ Turn in [QT95772 Songblade Search] \\ Accept [QA95795 Fallen in the Fen]
+Talk to *Ardin Grassman* \\ [QC95647,1 Lost in the Thicket Things] \\ Turn in [QT95647 Lost in the Thicket Things] \\ Accept [QA95809 Heartwoven]
+[O]Kill the *Relic Guardian*. Loot it for the *Titan Relic* \\ Use the *Titan Relic* to start the quest \\ Collect [CI270865,1] \\ Accept [QA95810 Lost Relic Carry][UI270865-]
+[OC]Thank your party for the run, then leave the group to be teleported to the graveyard in Wetlands after 1 minute. This is faster than running out of the dungeon
 [OC][L 56.37,40.4 Wetlands]Talk to *Rethiel the Greenwarden* \\ Turn in [QT95646 Horrors in the Highland]
 [OC]Travel to Whelgar's Excavation in Wetlands
 [A IT270865][G 38.81,52.39 Wetlands]Talk to *Prospector Whelgar* \\ Turn in [QT95810 Lost Relic Carry] \\ Accept [QA98824 Prehistoric Prism]
@@ -206,7 +206,7 @@ Kill the *Relic Guardian*. Loot it for the *Titan Relic* \\ Use the *Titan Relic
 [G 12.1,64.03 Wetlands]Loot the *Nord'el* on the ship wreckage \\ [QC98208,1 Bloom of the Heavens]
 [G 12.6,65.2 Wetlands]Kill *Bluegill Raiders*. Loot them for *Ingots* \\ [QC324,1 The Lost Ingots]
 [G 10.58,60.59 Wetlands]Talk to *Glorin Steelbrow* \\ Turn in [QT324 The Lost Ingots] \\ Accept [QA322 Blessed Arm]
-[G 7.94,55.85 Wetlands]Talk to *Sylessa Duskwhisper* \\ Turn in [QT98208 Bloom of the Heavens] \\ Accept [QA98209 Bloom of the Heavens]
+[G 7.94,55.85 Wetlands]Talk to *Sylessa Duskwhisper* upstairs \\ Turn in [QT98208 Bloom of the Heavens] \\ Accept [QA98209 Bloom of the Heavens]
 [G 8.54,55.73 Wetlands]Talk to *James Halloran* \\ Turn in [QT98815 Highland Hides]
 [OC][L 8.54,55.73 Wetlands]Talk to *James Halloran* \\ Turn in [QT98072 Crocs of the Sky]
 [OC][L 8.54,55.73 Wetlands]Talk to *James Halloran* \\ Turn in [QT471 Apprentice's Duties]
@@ -214,4 +214,9 @@ Kill the *Relic Guardian*. Loot it for the *Titan Relic* \\ Use the *Titan Relic
 [G 9.86,57.48 Wetlands]Talk to *Captain Stoutfist* on the top level of the keep \\ Turn in [QT98223 Old Habits]
 [OC][L 9.86,57.48 Wetlands]Talk to *Captain Stoutfist* on the top level of the keep \\ Turn in [QT98293 Forced Disarmament]
 [A Shaman][OC][L 9.54,69.7 Wetlands][XP30 Grind Murlocs to level 30] \\ (Only if Call of Water is complete)
+[A Shaman][OC][L 65.5,76 Wetlands]Travel up the ramp toward *Hervdana Saegrund* inside the cave \\ (Only if you turned in Call of Water)
+[A Shaman,Dwarf,Gnome,Skyborne][OC][L 65.77,76.54 Wetlands]Talk to *Hervdana Saegrund* \\ Turn in [QT94500 Call of Water] \\ Accept [QA94501 Call of Water] \\ (Only if you turned in the previous part)
+[A Shaman][OC][L 41.77,19.03 Loch Modan]Return to *Norric Lochthane* in Loch Modan via the Dun Algaz path \\ (Only if you turned in Call of Water)
+[A Shaman,Dwarf,Skyborne][OC][L 41.77,19.03 Loch Modan]Talk to *Norric Lochthane* \\ Turn in [QT94501 Call of Water] \\ Accept [QA94502 Call of Water] \\ (Only if you turned in the previous part)
+[A Shaman][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to Ironforge \\ (Only if you are in Loch Modan)[TAR1572-]
 ]==], "RestedXP Forever Dungeon Route (A)")

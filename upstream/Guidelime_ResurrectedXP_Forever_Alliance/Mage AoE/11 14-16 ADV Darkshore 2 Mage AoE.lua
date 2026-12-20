@@ -10,7 +10,7 @@ Guidelime.registerGuide([==[
 [G 37.39,40.13 Darkshore]Talk to *Thundris* \\ Turn in [QT4761 Thundris Windweaver] \\ Accept [QA4762 The Cliffspring River]
 [OC][G 35.87,38.18,50 Darkshore]Kill *Darkshore Threshers* in the water. Loot them for their *Thresher Eyes* \\ [QC1001,1 Buzzbox 411]
 [G 38.21,28.76 Darkshore]Loot the *Silver Dawning Lockbox* through the wall of the boat \\ Use your "Interact with Target" keybind underwater next to the arrow location \\ This has a 5 second cast time \\ [QC982,1 Deep Ocean, Vast Sea]
-[OC][G 35.87,38.18,50 Darkshore]Kill *Darkshore Threshers* in the water. Loot them for their *Thresher Eyes* \\ [QC1001,1 Buzzbox 411]
+[OC]Kill *Darkshore Threshers* in the water. Loot them for their *Thresher Eyes* \\ [QC1001,1 Buzzbox 411]
 [G 39.58,27.47 Darkshore]Loot the *Mist Veil Lockbox* through the wall of the boat \\ Use your "Interact with Target" keybind underwater next to the arrow location \\ This has a 5 second cast time \\ [QC982,2 Deep Ocean, Vast Sea]
 [G 37.61,30.86,50 Darkshore]Kill *Darkshore Threshers* in the water. Loot them for their *Thresher Eyes* \\ [QC1001,1 Buzzbox 411]
 [OC]Save the *Murloc Eyes* you loot from the *Greymist Coastrunners* and *Greymist Seers*
@@ -40,13 +40,13 @@ Guidelime.registerGuide([==[
 [G 38.74,58.1,45 Darkshore]Kill *Rabid Thistle Bears* \\ Be careful as they cast *Rabies* (Instant Melee: Reduces ALL health regen by 50% for 10 Minutes) \\ [QC2138,1 Cleansing of the Infected]
 [G 39.26,56.72,50 Darkshore]Kill *Blackwood Pathfinders* and *Blackwood Windtalkers* \\ Be careful as *Blackwood Pathfinders* cast *Thrash* (Charges 2 extra attacks every 10 seconds), and *Blackwood Windtalkers* cast *Gust of Wind* (melee-range aoe stun) \\ [QC985,1 How Big a Threat?] \\ [QC985,2 How Big a Threat?]
 [OC]Kill *Moonstalker Runts* Loot them for their *Moonstalker Fangs* \\ [QC1002,1 Buzzbox 323]
-[A Cooking10][OC][L 38.63,51.25 Darkshore]Kill *Foreststrider Fledglings*. Loot them for their *Strider Meat* \\ Collect [CI5469,5] \\ (Skip if you already turned in Easy Strider Living)
+[A Cooking10][OR][G 38.63,51.25 Darkshore]Kill *Foreststrider Fledglings*. Loot them for their *Strider Meat* \\ Collect [CI5469,5][QA2178-]
 [OC][L 36.62,45.59 Darkshore]Travel toward *Gwennyth*
 [G 36.72,45.07,12 Darkshore][G 36.62,45.59 Darkshore]Talk to *Gwennyth* \\ Turn in [QT4722 Beached Sea Turtle] \\ Turn in [QT4723 Beached Sea Creature] \\ Turn in [QT4725 Beached Sea Turtle]
 [G 36.77,44.28 Darkshore]Talk to *Laird* \\ Buy up to 20 *Longjaw Mud Snappers* from him \\ Vendor Trash \\ Collect [CI4592,20][TAR4200-]
 [G 36.68,44.05,12 Darkshore][G 35.74,43.7 Darkshore]Talk to *Cerellean* \\ Turn in [QT963 For Love Eternal]
 [A IT5611][OC]Equip the *Tear of Grief* \\ (If it is an upgrade)[UI5611-]
-[OC][L 36.77,44.28 Darkshore]Talk to *Allyndia* \\ Buy up to 15 *Melon Juice*, 5 for each 5s you can spare \\ Collect [CI1205,5] \\ (Only if you can spare at least 5s)[TAR4191-]
+[OC][L 37.12,43.62 Darkshore]Talk to *Allyndia* \\ Buy up to 15 *Melon Juice*, 5 for each 5s you can spare \\ Collect [CI1205,5] \\ (Only if you can spare at least 5s)[TAR4191-]
 [OC][G 37.45,43.1,20 Darkshore][G 37.47,42.4,20 Darkshore]Follow the lime waypoints in order
 [G 37.44,41.84 Darkshore]Talk to *Hollee* \\ Accept [QA729 The Absent Minded Prospector]
 [OC][L 37.45,40.5 Darkshore]Talk to *Dalmond* \\ [V]Buy as many *Small Brown Pouches* as you need/can \\ (Only if you have at least 5s) \\ (Only if you have less than 25s)[TAR4182-]
