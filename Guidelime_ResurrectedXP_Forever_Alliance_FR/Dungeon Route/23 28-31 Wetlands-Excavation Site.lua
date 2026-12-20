@@ -151,7 +151,7 @@ Guidelime.registerGuide([==[
 [G 47.95,56.55,30 Wetlands]Chercher un groupe pour le donjon du site de fouilles des Paluns. Farmer les *Raptors* proches en attendant. Entrer quand vous êtes prêt
 Tuer *Raptors*. Les fouiller pour leurs *Peaux de raptor* \\ S'il en manque encore à votre groupe après le donjon, courir dans les hautes herbes pour faire apparaître plus de *Raptors* \\ [QC98815,1 Cuir des hautes-terres]
 [OC]Tuer *Horreur des hautes-terres*. Le fouiller pour *Cœur-racine horrible* \\ [QC95646,1 Horreurs dans les hautes-terres]
-Parler à *Daewyn Songblade* \\ Rendre [QT95772 À la recherche de Lame-chantante] \\ Accepter [QA95795 Chute dans les marais]
+Parler à *Daewyn Lame-chantante* \\ Rendre [QT95772 À la recherche de Lame-chantante] \\ Accepter [QA95795 Chute dans les marais]
 Parler à *Ardin Grassman* \\ [QC95647,1 Perdu dans les fourrés] \\ Rendre [QT95647 Perdu dans les fourrés] \\ Accepter [QA95809 Cœur tressé]
 [O]Tuer *Gardien des reliques*. Le fouiller pour *Relique des Titans* \\ Utiliser *Relique des Titans* pour lancer la quête \\ Récupérer [CI270865,1] \\ Accepter [QA95810 La relique égarée][UI270865-]
 [OC]Thank your party for the run, then leave the group to be teleported to the graveyard in Wetlands after 1 minute. This is faster than running out of the dungeon

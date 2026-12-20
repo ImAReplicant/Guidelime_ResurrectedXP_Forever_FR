@@ -54,7 +54,7 @@ Guidelime.registerGuide([==[
 [A Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe[TAR918-]
 [OC][G 77.63,66.22,20 Stormwind City][G 80.36,70.98,20 Stormwind City]Suivre les points de passage lime dans l'ordre
 [OC][G 80.55,70.96,5 Stormwind City]Entrer au QG du SI:7. Monter vers *Maître Mathias Shaw*
-[G 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Accepter [QA95194 Our Man in Theramore]
+[G 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Accepter [QA95194 Notre homme se trouve à Theramore]
 [G 69.45,40.39 Stormwind City]Parler à *Brohann Ventrabière* \\ Rendre [QT1469 L'histoire de Rhapsody]
 [A IT266428][O][L 50.17,51.66 Stormwind City]Parler à *Abigail Lawson* sur le parvis de la cathédrale \\ Rendre [QT94893 Derniers mots] \\ Pour reporter cette visite facultative, cocher cette étape.
 [A IT265837][O][L 80.19,38.36 Stormwind City]Parler à *Généralissime Bolvar Fordragon* au donjon de Hurlevent \\ Rendre [QT94894 La menace du Crépuscule] \\ Pour reporter cette visite facultative, cocher cette étape.

@@ -2,7 +2,7 @@ Guidelime.registerGuide([==[
 [N 52-53 Feralas][GL OFF]
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime. Ce chapitre n'est pas proposé par la route par défaut. Il suppose que vous avez déjà pris Retourner voir Troyas auprès de Daryn Lightwind au village de Rut'theran (qui suit Le Preneur d'images FX). Sans cela, les étapes du Monolithe d'Equinex restent masquées.]
 [GA Alliance]
-[NX 53-54 Azshara/Alcaz Prison]
+[NX 53-54 Azshara/Prison d'Alcaz]
 [A Hunter][OC][G 31.47,43.15 Feralas]Aller à l'endroit indiqué
 [A Hunter][OC][L 31.47,43.15 Feralas]Parler à *Antarius* \\ Reprendre votre familier à l'écurie[TAR10059-]
 [G 30.63,42.71 Feralas]At level 53 or higher (or if you did not turn in *The Mark of Quality*), tick this pickup to skip the yeti detour. Otherwise talk to *Pratt McGrubben* and accept [QA7733 Qualité améliorée].

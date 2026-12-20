@@ -42,7 +42,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC]Abandonner Que la chance soit avec vous si vous ne l'avez pas terminée plus tôt \\ (si Guidelime réaffiche la ligne précédente qui accepte *Que la chance soit avec vous* après que vous l'ayez abandonnée : cocher cette ligne)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [A Mage][OC]Se téléporter à Darnassus
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 62.33,36.61 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers [F Rut'theran Village] \\ (If you have already left Winterspring, tick this step off)[TAR11138-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 62.33,36.61 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers [F Rut'theran] \\ (If you have already left Winterspring, tick this step off)[TAR11138-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT978 Les Indomptables lunaires]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Accepter [QA979 Trouver Ranshalla]
 [A Hunter][O][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT4901 Les gardiens de l'autel]

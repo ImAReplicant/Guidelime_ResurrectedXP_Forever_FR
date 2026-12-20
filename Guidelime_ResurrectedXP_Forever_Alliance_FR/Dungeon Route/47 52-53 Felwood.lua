@@ -2,7 +2,7 @@ Guidelime.registerGuide([==[
 [N 52-53 Gangrebois][GL OFF]
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
-[NX 53-54 Azshara/Alcaz Prison]
+[NX 53-54 Azshara/Prison d'Alcaz]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous êtes déjà à Teldrassil) \\ (ignorer si vous êtes déjà à Sombrivage)
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous êtes déjà à Darnassus : cocher l'étape) \\ (ignorer si vous êtes déjà à Teldrassil : cocher l'étape) \\ (ignorer si vous êtes déjà à Sombrivage : cocher l'étape)[TAR12042-]
 [A Druid][OC][G 44.15,45.22 Moonglade]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Darnassus) (ignorer si vous êtes déjà à Teldrassil) (ignorer si vous êtes déjà à Sombrivage)

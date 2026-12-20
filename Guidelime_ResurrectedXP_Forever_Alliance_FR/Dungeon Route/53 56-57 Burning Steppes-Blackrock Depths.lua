@@ -2,7 +2,7 @@ Guidelime.registerGuide([==[
 [N 56-57 Steppes ardentes/Profondeurs de Blackrock][GL OFF]
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
-[NX 57-58 Western Plaguelands]
+[NX 57-58 Maleterres de l'Ouest]
 [G 38.37,55.3 Ironforge]Parler à *Historienne royale Archesonus* \\ Accepter [QA3702 Les ruines fumantes de Thaurissan]
 [G 38.37,55.3 Ironforge]Parler à *Historienne royale Archesonus* \\ [QC3702,1 Les ruines fumantes de Thaurissan]
 [G 38.37,55.3 Ironforge]Parler à *Historienne royale Archesonus* \\ Rendre [QT3702 Les ruines fumantes de Thaurissan] \\ Accepter [QA3701 Les ruines fumantes de Thaurissan]
@@ -77,12 +77,12 @@ Guidelime.registerGuide([==[
 [OC][G 77.63,66.22,20 Stormwind City][G 80.36,70.98,20 Stormwind City]Suivre les points de passage lime dans l'ordre
 [OC][G 80.55,70.96,5 Stormwind City]Entrer au QG du SI:7. Monter vers *Maître Mathias Shaw*
 [OC][L 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Rendre [QT6182 Le premier et le dernier] \\ Accepter [QA6183 Honorer la mort] \\ Rendre [QA6183-][QT6183 Honorer la mort] \\ Accepter [QA6184 Flint Shadowmore] \\ (à partir du niveau 56)
-[G 78.44,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Rendre [QT95264 Shaw Needs To Know]
+[G 78.44,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Rendre [QT95264 Shaw doit savoir]
 [OC][G 70.96,72.52 Stormwind City]Aller à l'endroit indiqué \\ (Skip if you are already in Westfall)
 [OC][L 70.96,72.52 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F]Marche de l'Ouest[TAR352-]
 [OC]Travel to Moonbrook in Westfall
-[G 43.35,67.82 Westfall]Click the *Loose Floorboard* up stairs \\ [QC96337,1 More Valuable Than Gold]
-[G 43.37,67.83 Westfall]Cliquer sur *Connery's Trunk* \\ Rendre [QT96337 More Valuable Than Gold]
+[G 43.35,67.82 Westfall]Click the *Loose Floorboard* up stairs \\ [QC96337,1 Plus précieux que l'or]
+[G 43.37,67.83 Westfall]Cliquer sur *Malle de Connery* \\ Rendre [QT96337 Plus précieux que l'or]
 [A Mage][OC]Se téléporter à Forgefer
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 56.55,52.64 Westfall]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Forgefer)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 56.55,52.64 Westfall][L 71.29,72.23 Stormwind City]Talk to the nearest *Flight Master* \\ Prendre le vol vers [F]Forgefer[TAR523-][TAR352-]

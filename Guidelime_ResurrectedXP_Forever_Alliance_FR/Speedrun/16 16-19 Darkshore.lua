@@ -132,7 +132,7 @@ Guidelime.registerGuide([==[
 [OC][G 35.74,43.71 Darkshore]Parler à *Cerellean Blanchegriffe* \\ Rendre [QT963 Un amour éternel]
 [OC]Abandonner Un amour éternel
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4728 La créature marine échouée] \\ Rendre [QT4730 La créature marine échouée] \\ Rendre [QT4731 La tortue de mer échouée]
-[A Hunter][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4728 La créature marine échouée] \\ Rendre [QT4730 La créature marine échouée] \\ Rendre [QT4731 La tortue de mer échouée] \\ Rendre [QT4732 La tortue de mer échouée] \\ Rendre [QT4733 La créature marine échouée] \\ Accepter [QA87760 Holy Diver]
+[A Hunter][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4728 La créature marine échouée] \\ Rendre [QT4730 La créature marine échouée] \\ Rendre [QT4731 La tortue de mer échouée] \\ Rendre [QT4732 La tortue de mer échouée] \\ Rendre [QT4733 La créature marine échouée] \\ Accepter [QA87760 Plongeur sacré]
 [OC][L 36.1,44.93 Darkshore]Parler à *Gubber Blump* \\ Rendre [QT1138 Fruit de la mer]
 [G 36.8,44.2 Darkshore]Parler à *Laird* et *Allyndia* \\ [V]Vendre et racheter nourriture et eau[TAR4200-][TAR4191-]
 [G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4740 On recherche : Fondeboue !]
@@ -180,7 +180,7 @@ Guidelime.registerGuide([==[
 [OC]Abandonner La vengeance de Gyromast \\ (si Guidelime réaffiche la ligne précédente qui accepte *La vengeance de Gyromast* après que vous l'ayez abandonnée : cocher cette ligne)
 [A Druid][O]Tuer *Clampants des marées incrustés*. Les fouiller pour leur *Chair de crabe raffinée* \\ [QC1138,1 Fruit de la mer]
 [A IT7442][O]Ne supprimer *La vengeance de Gyromast* de vos sacs qu'après avoir rendu ou définitivement abandonné *Clé de Gyromast*. Le garder et cocher cette étape si *La vengeance de Gyromast* est encore dans votre journal. [CI7442,0-]
-[A Hunter][G 48.5,12.3 Darkshore]Swim out into the Sea and look for the *Stormscale Beastmistress*. Kill her and loot for her *Rod of Deep Dominion* \\ [QC87760,1 Holy Diver]
+[A Hunter][G 48.5,12.3 Darkshore]Swim out into the Sea and look for the *Stormscale Beastmistress*. Kill her and loot for her *Rod of Deep Dominion* \\ [QC87760,1 Plongeur sacré]
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][OC][L 36.09,44.92 Darkshore]Se rendre à Auberdine \\ (uniquement si votre pierre de foyer est en recharge)
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est prête)
 [A Druid][G 53.11,18.1 Darkshore]Cliquer sur *Tortue de mer échouée* \\ Accepter [QA4727 La tortue de mer échouée]
@@ -214,7 +214,7 @@ Guidelime.registerGuide([==[
 [A NightElf][OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est prête)
 [A Skyborne,Hunter,Druid][OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est prête)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4727 La tortue de mer échouée]
-[A Hunter][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT87760 Holy Diver]
+[A Hunter][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT87760 Plongeur sacré]
 [OC][L 36.1,44.93 Darkshore]Parler à *Gubber Blump* \\ Rendre [QT1138 Fruit de la mer]
 [A NightElf][G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4763 La corruption des Noirbois]
 [A NightElf][O]Supprimer l'échantillon de céréale de Blackwood de vos sacs, il n'est plus utile [CI12342,0-]

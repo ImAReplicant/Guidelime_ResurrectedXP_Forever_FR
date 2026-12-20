@@ -2,7 +2,7 @@ Guidelime.registerGuide([==[
 [N 51-52 Gorges des Sillons de feu][GL OFF]
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
-[NX 52-52 Western Plaguelands]
+[NX 52-52 Maleterres de l'Ouest]
 [OC]Garder tous les *Etoffe de soie* trouvés pendant ce segment pour une quête plus tard \\ Récupérer [CI4306,15]
 [A Warrior,Hunter,Priest,Shaman,Mage,Warlock][G 38.8,28.51 Searing Gorge]Parler à *Maître forgeron Brûlotin* \\ Accepter [QA7722 Le Flux embrasé]
 [A Paladin,Rogue,Druid][OC][L 38.8,28.51 Searing Gorge]Parler à *Maître forgeron Brûlotin* \\ Accepter [QA7722 Le Flux embrasé] \\ (quête de groupe : facultative, à ignorer en solo)

@@ -2,7 +2,7 @@ Guidelime.registerGuide([==[
 [N 52-53 Feralas][GL OFF]
 [D Route speedrun RestedXP Forever (sans donjons), 1-60. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
-[NX 53-53 Azshara/Felwood]
+[NX 53-53 Azshara/Gangrebois]
 [A Hunter][OC][G 31.47,43.15 Feralas]Aller à l'endroit indiqué
 [A Hunter][OC][L 31.47,43.15 Feralas]Parler à *Antarius* \\ Reprendre votre familier à l'écurie[TAR10059-]
 [OC][L 30.63,42.71 Feralas]Parler à *Pratt McGrubben* \\ Ignorer si vous êtes niveau 53 ou plus \\ Accepter [QA7733 Qualité améliorée]

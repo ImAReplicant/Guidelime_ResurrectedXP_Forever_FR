@@ -32,7 +32,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][G 52.25,28 Tanaris]Si vous connaissez déjà *Célérité (rang 2)*, passer les étapes d'écurie et d'apprivoisement. Sinon, aller au maître d'écurie indiqué
 [A Hunter][OC][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Brûlepatte affamée* bientôt[TAR9985-]
 [G 52.36,26.9 Tanaris]Parler à *Gruzouille Sautelevier* \\ Accepter [QA3022 À manipuler avec soin]
-[G 52.3,26.9 Tanaris]Parler à *Jhordy Lanforge* \\ Accepter [QA97536 Gnomish Garbage]
+[G 52.3,26.9 Tanaris]Parler à *Jhordy Lanforge* \\ Accepter [QA97536 Déchets gnomes]
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Rendre [QT2864 Tran'rek]
 [O][L 50.96,27.24 Tanaris]Parler à *Shreev* \\ Accepter [QA1189 La sécurité d'abord]
 [A IT5862<1][OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* et retirer *Lance-hydroglycérine* pour *La sécurité d'abord* si vous l'avez déposé à la banque. \\ Si le booster n'est pas dans votre banque, cocher cette étape pour continuer sans le rendu. \\ Retirer [CI5862,1][TAR7799-]
@@ -59,15 +59,15 @@ Guidelime.registerGuide([==[
 [G 66.56,22.26 Tanaris]Parler à *Hautaine Lamodiste* \\ Accepter [QA8365 Ohé, des chapeaux de pirate !]
 [G 66.99,22.35 Tanaris]Parler à *Yeh'kinya* \\ Accepter [QA3520 Esprits de Hurleurs]
 [O][L 67.59,23.15 Tanaris]Parler à *Maître des quais Pétivape* au port de Steamwheedle \\ Rendre [QT95296 Transport et manutention] \\ Pour reporter cette visite facultative, cocher cette étape.
-[G 67.06,23.89 Tanaris]Parler à *Chef de la sécurité Vizisanie* \\ Accepter [QA8366 Le racket des Mers du sud] \\ Accepter [QA97530 Dunemaul Dues]
+[G 67.06,23.89 Tanaris]Parler à *Chef de la sécurité Vizisanie* \\ Accepter [QA8366 Le racket des Mers du sud] \\ Accepter [QA97530 Collecte chez les Cognedunes]
 [G 67.11,23.98 Tanaris]Parler à *Stoley* \\ Rendre [QT2872 Les dettes de Stoley] \\ Accepter [QA2873 Chargement de Stoley]
-[OC]Use the *Crate of Radioactive Refuse* every 30 seconds as you complete the next quest \\ [QC97536,1 Gnomish Garbage][UI278194-]
+[OC]Use the *Crate of Radioactive Refuse* every 30 seconds as you complete the next quest \\ [QC97536,1 Déchets gnomes][UI278194-]
 [G 63.93,31.6 Tanaris][L 60.14,23.42 Tanaris]Tuer *Bandits Bats-le-désert* et *Larrons Bats-le-désert*. Les fouiller pour leurs *Outres de Bat-le-désert* \\ [QC1690,1 Châtier les Bat-le-désert] \\ [QC1690,2 Châtier les Bat-le-désert] \\ [QC1707,1 Prime de la poche à eau]
 [G 63.93,31.6 Tanaris]Tuer *Bandits Bats-le-désert* et *Larrons Bats-le-désert*. [QC1690,1 Châtier les Bat-le-désert] \\ [QC1690,2 Châtier les Bat-le-désert]
-[G 52.46,28.51 Tanaris]Use the *Crate of Radioactive Refuse* every 30 seconds \\ Complete this as you head back towards Gadgetzan. You must place them a little bit away from Gadgetzan \\ [QC97536,1 Gnomish Garbage][UI278194-]
+[G 52.46,28.51 Tanaris]Use the *Crate of Radioactive Refuse* every 30 seconds \\ Complete this as you head back towards Gadgetzan. You must place them a little bit away from Gadgetzan \\ [QC97536,1 Déchets gnomes][UI278194-]
 [G 52.46,28.51 Tanaris][G 52.49,28.45 Tanaris]Parler à *Ingénieur en chef Vizisanie* et *Opérateur du robinet Trimballot* \\ Rendre [QT1690 Châtier les Bat-le-désert] \\ Rendre [QT1707 Prime de la poche à eau]
 [G 52.46,28.51 Tanaris]Parler à *Ingénieur en chef Vizisanie* \\ Accepter [QA2768 Le bâtonnet divino-matic]
-[G 52.3,26.9 Tanaris]Parler à *Jhordy Lanforge* \\ Rendre [QT97536 Gnomish Garbage]
+[G 52.3,26.9 Tanaris]Parler à *Jhordy Lanforge* \\ Rendre [QT97536 Déchets gnomes]
 [OC][G 51.01,29.34 Tanaris]Aller à l'endroit indiqué \\ (Skip if you are already in Feralas)
 [OC][L 51.01,29.34 Tanaris]Parler à *Bera Martel-de-pierre* \\ Fly to Thalanaar \\ (Skip if you are already in Feralas)[TAR7823-]
 [G 30.24,43.25,35 Feralas]Se rendre à *Fyldren Plumelune* à Fort Plume-de-lune. Depuis Thalanaar, suivre la route à l'ouest en contournant les gardes de la Horde au camp Mojache, puis nager de la côte jusqu'à l'île.

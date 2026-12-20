@@ -2,7 +2,7 @@ Guidelime.registerGuide([==[
 [N 55-56 Steppes ardentes][GL OFF]
 [D Route speedrun RestedXP Forever (sans donjons), 1-60. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
-[NX 56-57 Western Plaguelands]
+[NX 56-57 Maleterres de l'Ouest]
 [G 38.37,55.3 Ironforge]Parler à *Historienne royale Archesonus* \\ Accepter [QA3702 Les ruines fumantes de Thaurissan]
 [G 38.37,55.3 Ironforge]Parler à *Historienne royale Archesonus* \\ [QC3702,1 Les ruines fumantes de Thaurissan]
 [G 38.37,55.3 Ironforge]Parler à *Historienne royale Archesonus* \\ Rendre [QT3702 Les ruines fumantes de Thaurissan] \\ Accepter [QA3701 Les ruines fumantes de Thaurissan]

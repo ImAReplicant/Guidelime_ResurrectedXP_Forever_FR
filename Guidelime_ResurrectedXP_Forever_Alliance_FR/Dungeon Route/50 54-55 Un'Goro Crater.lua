@@ -1,5 +1,5 @@
 Guidelime.registerGuide([==[
-[N 54-55 Un'Goro Crater][GL OFF]
+[N 54-55 Cratère d'Un'Goro][GL OFF]
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 55-56 Gangrebois/Berceau-de-l'Hiver]

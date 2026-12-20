@@ -310,33 +310,33 @@ Tuer *Criailleuses trombenoire*. Les fouiller pour *Serres de hurleur* et *Plume
 [OC][L 63.9,74.16 Zephras Isle]Use *Read Ley Line* near a ley line to gain *Attuned*. \\ While *Attuned* is active, *Read Ley Line* increases passive mana and health regeneration by 100% for 15 seconds. \\ (uniquement si Lecture des lignes telluriques est disponible)
 [G 61.15,70.91 Zephras Isle]Parler à *Valennia Poing-Tempête*. \\ Si une Tornade est proche, l'utiliser pour voyager plus vite. \\ [QC93065,1 Préparation à la bataille] \\ Rendre [QT93065 Préparation à la bataille]
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][G 60.95,73.17,15 Zephras Isle][G 60.64,72.94,8 Zephras Isle][G 60.64,72.66 Zephras Isle]Parler à *Nyalah Feu-Ardent* à l'intérieur de la maison. \\ Rendre [QT93317 La saison des crabes]
-[G 61.15,70.93 Zephras Isle]Parler à *Valennia Poing-Tempête*. \\ Accepter [QA92947 Making Our Move]
-[OC][G 59.58,66.41,30 Zephras Isle][G 58.98,60.8,30 Zephras Isle]Tuer *Al'Aketh Guardians*. \\ [QC92947,1 Making Our Move] \\ [QC92947,2 Making Our Move] \\ [QC92947,3 Making Our Move]
+[G 61.15,70.93 Zephras Isle]Parler à *Valennia Poing-Tempête*. \\ Accepter [QA92947 Passage à l'action]
+[OC][G 59.58,66.41,30 Zephras Isle][G 58.98,60.8,30 Zephras Isle]Tuer *Gardiens al'aketh*. \\ [QC92947,1 Passage à l'action] \\ [QC92947,2 Passage à l'action] \\ [QC92947,3 Passage à l'action]
 [OC][G 59.1,52.83,80 Zephras Isle]Cross the bridge
-[G 59.78,52.23,40 Zephras Isle]Tuer *Al'Akeths*. \\ Priorité à *Guardians* \\ [QC92947,1 Making Our Move] \\ [QC92947,2 Making Our Move] \\ [QC92947,3 Making Our Move]
-[OC][G 61.98,50.42,30 Zephras Isle]Parler à *Hyusaa Quickbreeze*. \\ [QC92947,4 Making Our Move]
+[G 59.78,52.23,40 Zephras Isle]Tuer *Al'aketh*. \\ Priorité à *Gardiens* \\ [QC92947,1 Passage à l'action] \\ [QC92947,2 Passage à l'action] \\ [QC92947,3 Passage à l'action]
+[OC][G 61.98,50.42,30 Zephras Isle]Parler à *Hyusaa Vivebrise*. \\ [QC92947,4 Passage à l'action]
 [OC][G 63.79,50.55,80 Zephras Isle]Take the stairs to *Hyusaa Quickbreeze*
-[G 63.79,50.55 Zephras Isle]Parler à *Hyusaa Quickbreeze*. \\ [QC92947,4 Making Our Move] \\ Rendre [QT92947 Making Our Move] \\ Accepter [QA93958 The Inner Sanctum]
-[OC][G 65.35,50.33,30 Zephras Isle][G 66.91,50.05,30 Zephras Isle][G 66.83,49.89,15 Zephras Isle]Parler à *Valennia Poing-Tempête*. \\ Rendre [QT93958 The Inner Sanctum]
+[G 63.79,50.55 Zephras Isle]Parler à *Hyusaa Vivebrise*. \\ [QC92947,4 Passage à l'action] \\ Rendre [QT92947 Passage à l'action] \\ Accepter [QA93958 Le sanctum intérieur]
+[OC][G 65.35,50.33,30 Zephras Isle][G 66.91,50.05,30 Zephras Isle][G 66.83,49.89,15 Zephras Isle]Parler à *Valennia Poing-Tempête*. \\ Rendre [QT93958 Le sanctum intérieur]
 [OC][G 66.14,49.15,30 Zephras Isle]Take the spiral staircase
-[G 65.19,50.35 Zephras Isle]Parler à *Valennia Poing-Tempête*. \\ Rendre [QT93958 The Inner Sanctum] \\ Accepter [QA93835 Confront Lorthuna]
+[G 65.19,50.35 Zephras Isle]Parler à *Valennia Poing-Tempête*. \\ Rendre [QT93958 Le sanctum intérieur] \\ Accepter [QA93835 La confrontation avec Lorthuna]
 [OC][L 65.55,50.35 Zephras Isle]Cliquer sur *Portail* \\ (Only if you are in Sanctum of Storms)
 [OC][L 74.17,52.57 Zephras Isle]Go around the plateau and take the windstream to *Elaadrin Evengale* \\ If the windstream is not active, wait for it to appear \\ (Only if you are in Rohashi Spires)
 [OC][L 74.16,52.56 Zephras Isle]Another player may have already started the event. If it is in progress, skip this step. \\ Talk to *Elaadrin Evengale* to begin the event if it has not started. \\ (Only if you are in Rohashi Spires)
-[G 75.07,53.15 Zephras Isle]Follow *Elaadrin Evengale*. Kill *Duke Anvillaxx* and the *Malevolent Storms* that attack. \\ [QC93835,1 Confront Lorthuna]
+[G 75.07,53.15 Zephras Isle]Follow *Elaadrin Evengale*. Kill *Duke Anvillaxx* and the *Malevolent Storms* that attack. \\ [QC93835,1 La confrontation avec Lorthuna]
 [OC][L 75.09,53.25 Zephras Isle]Cliquer sur *Portail* \\ (Only if you are in Rohashi Spires)
-[G 66.63,79.93 Zephras Isle]Parler à *Elaadrin Trombecalme*. \\ Rendre [QT93835 Confront Lorthuna] \\ Accepter [QA94369 The Fate of Zephras]
-[OC]Parler à *Talaanis Chantelombre*. \\ [QC94369,1 The Fate of Zephras] \\ Rendre [QT94369 The Fate of Zephras] \\ Accepter [QA93089 What Comes Next]
+[G 66.63,79.93 Zephras Isle]Parler à *Elaadrin Trombecalme*. \\ Rendre [QT93835 La confrontation avec Lorthuna] \\ Accepter [QA94369 Le destin de Zéphras]
+[OC]Parler à *Talaanis Chantelombre*. \\ [QC94369,1 Le destin de Zéphras] \\ Rendre [QT94369 Le destin de Zéphras] \\ Accepter [QA93089 La suite des évènements]
 [OC][G 65.65,79.27,30 Zephras Isle][G 64.98,77.12,30 Zephras Isle][G 65.93,76.37,5 Zephras Isle][G 66.46,76.8,5 Zephras Isle][G 66.43,76.58,5 Zephras Isle][G 66.43,76.83,5 Zephras Isle][G 66.31,77.08,5 Zephras Isle][G 66,76.57,8 Zephras Isle][G 66.19,76.22,8 Zephras Isle]Suivre les points de passage lime dans l'ordre
 [OC][G 66.44,76.4,5 Zephras Isle]Monter dans la tour
-[G 66.18,76.51 Zephras Isle]Parler à *Talaanis Chantelombre*. \\ [QC94369,1 The Fate of Zephras] \\ Rendre [QT94369 The Fate of Zephras] \\ Accepter [QA93089 What Comes Next]
+[G 66.18,76.51 Zephras Isle]Parler à *Talaanis Chantelombre*. \\ [QC94369,1 Le destin de Zéphras] \\ Rendre [QT94369 Le destin de Zéphras] \\ Accepter [QA93089 La suite des évènements]
 [OC][L 66.63,79.95 Zephras Isle]Sauter de la montagne et utiliser *Marche sur l'air* pour voler vers le donneur de quête. \\ (uniquement si Marche sur l'air est disponible)
-[G 66.63,79.95 Zephras Isle]Parler à *Elaadrin Trombecalme*. \\ Rendre [QT93089 What Comes Next] \\ Accepter [QA94946 The Magical City of Dalaran]
+[G 66.63,79.95 Zephras Isle]Parler à *Elaadrin Trombecalme*. \\ Rendre [QT93089 La suite des évènements] \\ Accepter [QA94946 La cité magique de Dalaran]
 [OC]Abandonner toutes les quêtes « Camping 101 » restantes. \\ Abandonner Introduction au camping : le minage \\ Abandonner Introduction au camping : le dépeçage \\ Abandonner Introduction au camping : la cuisine \\ Abandonner Introduction au camping : l'herboristerie \\ Abandonner Introduction au camping : les premiers soins \\ Abandonner Introduction au camping : la pêche \\ Abandonner Introduction au camping : l'alchimie \\ Abandonner Introduction au camping : la forge \\ Abandonner Introduction au camping : la couture \\ Abandonner Introduction au camping : l'enchantement \\ Abandonner Introduction au camping : le travail du cuir \\ Abandonner Introduction au camping : l'ingénierie \\ Abandonner AVIS DE RECHERCHE : Vulgara l'Insatiable \\ Abandonner Une grande aventure \\ (si Guidelime réaffiche la ligne précédente qui accepte *Introduction au camping : l'ingénierie* après que vous l'ayez abandonnée : cocher cette ligne)
 [OC]Le zeppelin peut arriver à tout moment pendant son cycle de 6 minutes. En attendant, faire ce qui suit : \\ Vendre les objets inutiles et réparer votre équipement. \\ Cuisiner de la nourriture et prendre les buffs de feu de camp pour plus tard. \\ Équiper vos améliorations et choisir vos talents.
 [OC]Parler à *Denaaris Trombétoile*. \\ Accepter [QA94947 Bienvenue sur Azeroth]
 [OC][G 65.81,83.44 Zephras Isle]Prendre le zeppelin vers Dalaran \\ (ignorer si vous êtes déjà dans les monts Alterac)
-[G 12.3,56.31 Alterac Mountains]Ne pas sauter du zeppelin trop tôt, vous pourriez être poussé hors de la plateforme. \\ Parler à *Denaaris Trombétoile*. \\ Rendre [QT94946 The Magical City of Dalaran] \\ Accepter [QA94947 Bienvenue sur Azeroth]
+[G 12.3,56.31 Alterac Mountains]Ne pas sauter du zeppelin trop tôt, vous pourriez être poussé hors de la plateforme. \\ Parler à *Denaaris Trombétoile*. \\ Rendre [QT94946 La cité magique de Dalaran] \\ Accepter [QA94947 Bienvenue sur Azeroth]
 [A Druid][G 11.71,56.53 Alterac Mountains]Parler à *Alfina Noctemire*. \\ Accepter [QA94912 Enfant de la nature]
 [G 12.05,56.25 Alterac Mountains]Cliquer sur *Portail* \\ [QC94947,1 Bienvenue sur Azeroth]
 [A Druid][G 35.84,67.39 Stormwind City]Parler à *Sheldras Arbrelune* \\ Rendre [QT94912 Enfant de la nature] \\ Accepter [QA94914 Reflet-de-Lune]

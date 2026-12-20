@@ -22,7 +22,7 @@ Guidelime.registerGuide([==[
 [O][G 60.2,24.6 Winterspring][G 61.63,38.61 Winterspring]Tuer *Petites Noroîts*, *Chimères Noroîts* et *Ravageurs Noroîts*. Les fouiller pour leurs *Cornes intactes de Noroît* \\ [QC4809,1 Cornes de Noroît] \\ Rendre [QT4809 Cornes de Noroît] \\ Parler à *Felnok Ressordacier*
 [O]Passer la quête *Chimère* et rendre les quêtes que vous avez si vous êtes prêt à passer 60 (cocher les lignes *Cornes de Noroît* facultatives ci-dessus pour les passer) \\ (cocher une fois que votre expérience plus les quêtes encore à rendre suffisent pour le niveau 60)
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ (Only if you are on Umber, Archivist)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 62.33,36.61 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers [F Moonglade] \\ (Only if you are on Umber, Archivist. Tick this if you are already in Moonglade.)[TAR11138-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 62.33,36.61 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers [F Reflet-de-Lune] \\ (Only if you are on Umber, Archivist. Tick this if you are already in Moonglade.)[TAR11138-]
 [G 44.88,35.6 Moonglade]Parler à *Umber* \\ *Umber* patrouille peut-être à Havrenuit \\ Rendre [QT6844 Umber, Archiviste] \\ Accepter [QA6845 Les secrets du passé] \\ Tick this step if you are skipping the Moonglade detour.
 [G 51.68,45.1 Moonglade]Si vous êtes à Everlook, prendre le vol vers Reflet-de-Lune avec *Maethrya* \\ Parler à *Rabine Saturna* \\ Rendre [QT6845 Les secrets du passé] \\ Tick this step if you are skipping the Moonglade detour.
 [O][L 44.88,35.6 Moonglade]Parler à *Umber* \\ *Umber* patrouille peut-être à Havrenuit \\ Accepter [QA1185 Sous la chitine...] \\ Rendre [QA1185-][QT1185 Sous la chitine...]
@@ -31,7 +31,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 62.77,10.57,70 Felwood]Aller à l'endroit indiqué
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 62.77,10.57 Felwood]Farmer *Furbolgs* au village de Felpaw jusqu'à avoir assez d'expérience pour passer 60, puis prendre le vol vers Darnassus \\ (cocher une fois que votre expérience plus les quêtes encore à rendre suffisent pour le niveau 60)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 62.49,24.24 Felwood][TAR12578-]Approcher *Mishellena* si vous arrivez en vol depuis Gangrebois \\ Cocher cette approche si vous arrivez en vol depuis Reflet-de-Lune
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 62.49,24.24 Felwood][L 48.1,67.35 Moonglade]Talk to *Mishellena* in Felwood or *Sindrayl* in Moonglade \\ Prendre le vol vers [F Rut'theran Village] \\ Tick this step if you are already in Teldrassil.[TAR12578-][TAR10897-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 62.49,24.24 Felwood][L 48.1,67.35 Moonglade]Talk to *Mishellena* in Felwood or *Sindrayl* in Moonglade \\ Prendre le vol vers [F Rut'theran] \\ Tick this step if you are already in Teldrassil.[TAR12578-][TAR10897-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 58.4,94,70 Teldrassil]Arrive in Rut'theran Village. Tick this step if you are already there away from the flight point.
 [A Mage][OC][G 62.77,10.57 Felwood]Aller à l'endroit indiqué
 [A Mage][OC][L 62.77,10.57 Felwood]Farmer *Furbolgs* au village de Felpaw jusqu'à avoir assez d'expérience pour passer 60, puis se téléporter à Darnassus \\ (cocher une fois que votre expérience plus les quêtes encore à rendre suffisent pour le niveau 60)

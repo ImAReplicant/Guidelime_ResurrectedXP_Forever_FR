@@ -1,5 +1,5 @@
 Guidelime.registerGuide([==[
-[N 57-58 Western Plaguelands][GL OFF]
+[N 57-58 Maleterres de l'Ouest][GL OFF]
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 58-60 Mont Hyjal]
@@ -9,7 +9,7 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 39.46,81.23,100 Alterac Mountains]Se diriger vers *Lieutenant Haggerdin* dans les monts Alterac
 [A Softcore][G 39.46,81.23 Alterac Mountains]Parler à *Lieutenant Haggerdin* \\ Rendre [QT7261 L'impératif souverain]
 [OC][L 19.45,72.87 Alterac Mountains]Se rendre à Dalaran \\ (Only if The Dragon's Journal is complete or A Taste of Home is complete)
-[O][L 15.3,73.93 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Rendre [QT96772 The Dragon's Journal]
+[O][L 15.3,73.93 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Rendre [QT96772 Le journal du dragon]
 [O][G 18.51,65.66 Alterac Mountains]Parler à *Arille Mirazur* \\ Rendre [QT96609 Le goût de la maison]
 [A Hardcore][OC][G 49.34,52.27 Hillsbrad Foothills]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)
 [A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F]Maleterres de l'Ouest \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)[TAR2432-]

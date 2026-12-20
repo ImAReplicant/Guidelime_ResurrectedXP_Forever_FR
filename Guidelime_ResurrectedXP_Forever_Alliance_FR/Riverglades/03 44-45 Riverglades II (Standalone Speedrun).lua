@@ -13,7 +13,7 @@ Guidelime.registerGuide([==[
 [G 78.76,53.99 Riverglades]Parler à *Aubergiste Zizplink*. \\ [V]Acheter à manger et à boire au besoin.[TAR255894-]
 [G 77.1,52.9 Riverglades]Parler à *Friz Faiblétincelle*. \\ Rendre [QT94841 Caisse perdue]
 [G 77.1,52.9 Riverglades]Parler à *Friz Faiblétincelle*. \\ Rendre [QT93443 Caisse perdue]
-[G 77.1,52.9 Riverglades]Parler à *Friz Faiblétincelle*. \\ Rendre [QT95144 Overseas Delivery]
+[G 77.1,52.9 Riverglades]Parler à *Friz Faiblétincelle*. \\ Rendre [QT95144 Livraison transocéanique]
 [O][L 77.1,52.9 Riverglades]Parler à *Friz Faiblétincelle*. \\ Rendre [QT94928 De la fourrure pour Friz]
 [G 77.1,52.9 Riverglades]Parler à *Friz Faiblétincelle*. \\ Accepter [QA95059 La caisse de Faiblétincelle] \\ Accepter [QA95219 Port de porto]
 [O][L 77.1,52.9 Riverglades]Parler à *Friz Faiblétincelle*. \\ Accepter [QA95288 Le paradis de la contrebande] \\ (nécessite *De la fourrure pour Friz* de *Guetteur Cornelius* ; cocher cette étape si vous ne l'avez pas terminée.)

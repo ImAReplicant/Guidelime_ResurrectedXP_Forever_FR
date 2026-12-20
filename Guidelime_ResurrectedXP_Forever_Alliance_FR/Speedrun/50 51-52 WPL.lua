@@ -34,7 +34,7 @@ Guidelime.registerGuide([==[
 [OC][L 55.49,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers le pic des Aigles, dans les Hinterlands \\ (uniquement si vous êtes à Forgefer)[TAR1573-]
 [G 9.75,44.47 The Hinterlands]Parler à *Maître des griffons Hachegriffe* \\ Rendre [QT2989 L'autel de Zul]
 [G 14.83,44.57 The Hinterlands]Parler à *Fraggar Tonnemante* \\ Rendre [QT2877 Nettoyer le rocher de l'Affût]
-[OC][G 14.32,42.59 The Hinterlands]Parler à *Farseer Maret Firetend* \\ Rendre [QT86616 Repurposed Totems]
+[OC][G 14.32,42.59 The Hinterlands]Parler à *Long-voyante Maret Gardefeu* \\ Rendre [QT86616 Reconversion de totems]
 [G 40.63,59.65 The Hinterlands]Fouiller *Tragan pourpre* sous l'eau \\ [QC2641,1 L'ingrédient secret de Sprinkle]
 [OC][G 11.07,46.15 The Hinterlands]Aller à l'endroit indiqué
 [OC][L 11.07,46.15 The Hinterlands]Parler à *Guthrum Tonnepoing* \\ Prendre le vol vers [F]Maleterres de l'Ouest[TAR8018-]

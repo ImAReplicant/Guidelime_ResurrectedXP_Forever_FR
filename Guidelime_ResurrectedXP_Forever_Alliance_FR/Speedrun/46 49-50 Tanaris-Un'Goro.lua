@@ -30,10 +30,10 @@ Guidelime.registerGuide([==[
 [G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3445 Le Temple englouti] \\ Accepter [QA3444 Le Cercle de pierres]
 [OC][L 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Accepter [QA3444 Le Cercle de pierres]
 [OC][G 41.5,57.8 Tanaris]Se rendre au complexe des Dunemaul
-[OC]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes*. Les fouiller pour *Brilliantly Polished Bangle* \\ All *Ogres* can drop the *Brilliantly Polished Bangle*, however focus on *Dunemaul Brutes* and *Dunemaul Enforcers* \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes] \\ [QC97530,1 Dunemaul Dues]
+[OC]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes*. Les fouiller pour *Bracelet brillamment poli* \\ All *Ogres* can drop the *Brilliantly Polished Bangle*, however focus on *Dunemaul Brutes* and *Dunemaul Enforcers* \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes] \\ [QC97530,1 Collecte chez les Cognedunes]
 [G 41.5,57.8 Tanaris]Tuer *Gor'marok le Ravageur* \\ Attention : *Gor'marok le Ravageur* peuvent *Enrager* et infliger de gros dégâts très vite \\ [QC5863,3 La base des Cognedunes]
-[G 42.63,55.1,70 Tanaris]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes*. Les fouiller pour *Brilliantly Polished Bangle* \\ All *Ogres* can drop the *Brilliantly Polished Bangle*, however focus on *Dunemaul Brutes* and *Dunemaul Enforcers* \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes]
-[G 37.83,56.94,70 Tanaris]Kill all *Dunemaul Ogres*. Loot them for the *Brilliantly Polished Bangle* \\ [QC97530,1 Dunemaul Dues]
+[G 42.63,55.1,70 Tanaris]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes*. Les fouiller pour *Bracelet brillamment poli* \\ All *Ogres* can drop the *Brilliantly Polished Bangle*, however focus on *Dunemaul Brutes* and *Dunemaul Enforcers* \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes]
+[G 37.83,56.94,70 Tanaris]Kill all *Dunemaul Ogres*. Loot them for the *Brilliantly Polished Bangle* \\ [QC97530,1 Collecte chez les Cognedunes]
 [OC][G 54.63,70.75,20 Tanaris]Entrer dans la ruche du gouffre béant
 [G 55.96,71.16 Tanaris]Fouiller *Equipement d'analyse de Scrimshank* au sol \\ *Equipement d'analyse de Scrimshank* est à l'intérieur de la ruche \\ [QC10,1 La rédemption de Scrimshank]
 [O][L 60.23,64.71 Tanaris]Parler à *Robot guidé OOX-17/TN* \\ Rendre [QT351 Trouver OOX-17/TN !]
@@ -42,7 +42,7 @@ Guidelime.registerGuide([==[
 [A IT8623][G 60.23,64.71 Tanaris]Utiliser *Balise de détresse OOX-17/TN* pour lancer la quête \\ Ignorer cette étape si vous ne l'avez pas \\ Récupérer 1x *Balise de détresse OOX-17/TN* \\ Accepter [QA351 Trouver OOX-17/TN !][UI8623-]
 [A IT9250][O]Utiliser *Horaires des bateaux* pour lancer la quête \\ Vous devrez peut-être l'accepter après avoir rendu chez *Chef de la sécurité Vizisanie* et *Stoley* \\ Accepter [QA2876 Horaires des bateaux][UI9250-]
 [O][L 67.06,23.89 Tanaris]Si vous avez commencé *Horaires des bateaux*, la rendre à *Chef de la sécurité Vizisanie* \\ [QT2876 Horaires des bateaux]
-[G 67.06,23.89 Tanaris]Parler à *Chef de la sécurité Vizisanie* \\ Rendre [QT8366 Le racket des Mers du sud] \\ Rendre [QT2875 ON RECHERCHE : André Barbe-en-feu] \\ Rendre [QT97530 Dunemaul Dues]
+[G 67.06,23.89 Tanaris]Parler à *Chef de la sécurité Vizisanie* \\ Rendre [QT8366 Le racket des Mers du sud] \\ Rendre [QT2875 ON RECHERCHE : André Barbe-en-feu] \\ Rendre [QT97530 Collecte chez les Cognedunes]
 [O][G 67.11,23.98 Tanaris]Parler à *Stoley* \\ Rendre [QT2873 Chargement de Stoley] \\ Accepter [QA2874 Livraison à MacKinley]
 [G 66.56,22.26 Tanaris]Parler à *Hautaine Lamodiste* \\ Rendre [QT8365 Ohé, des chapeaux de pirate !]
 [G 66.99,22.35 Tanaris]Parler à *Yeh'kinya* \\ Rendre [QT3520 Esprits de Hurleurs]

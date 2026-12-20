@@ -1,5 +1,5 @@
 Guidelime.registerGuide([==[
-[N 56-57 Western Plaguelands][GL OFF]
+[N 56-57 Maleterres de l'Ouest][GL OFF]
 [D Route speedrun RestedXP Forever (sans donjons), 1-60. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 57-60 Mont Hyjal]

@@ -63,7 +63,7 @@ Cliquer sur *Les disques de Norgannon* \\ Rendre [QT2278 Les Disques de platine]
 [O][G 15.29,73.94 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Rendre [QT96773 L'œil du Porte-froid] \\ Si cette quête est inachevée ou que vous passez ce rendu, cocher cette étape.
 [G 15.29,73.94 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Accepter [QA96770 La tête du féticheur]
 [O][L 17.79,65.95 Alterac Mountains]Parler à *Ranath Foulenuit*. \\ Rendre [QT96771 La vengeance des Bien-nés]
-[OC][L 15.3,73.93 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Accepter [QA96772 The Dragon's Journal] \\ (à partir du niveau 46)
+[OC][L 15.3,73.93 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Accepter [QA96772 Le journal du dragon] \\ (à partir du niveau 46)
 [OC][L 49.34,52.27 Hillsbrad Foothills][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* ou *Darla Harris* \\ Prendre le vol vers [F]Les Paluns[TAR1573-][TAR2432-]
 [OC][G 5.08,63.41 Wetlands]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers Theramore
 [OC]Abandonner toutes les quêtes d'Uldaman que vous n'avez pas terminées \\ Abandonner La solution à la malédiction \\ Abandonner Le destin d'Agmond \\ Abandonner Rechercher les composants à Uldaman \\ Abandonner Des Trésors à recouvrer \\ (si Guidelime réaffiche une ligne antérieure qui accepte *La solution à la malédiction*, *Le destin d'Agmond*, *Rechercher les composants à Uldaman* ou *Des Trésors à recouvrer* après abandon : cocher cette ligne)

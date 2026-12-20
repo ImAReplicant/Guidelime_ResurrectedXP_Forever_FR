@@ -1,5 +1,5 @@
 Guidelime.registerGuide([==[
-[N 52-52 Western Plaguelands][GL OFF]
+[N 52-52 Maleterres de l'Ouest][GL OFF]
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 52-53 Gangrebois]
@@ -16,7 +16,7 @@ Guidelime.registerGuide([==[
 [A Paladin][G 23.13,6.15 Ironforge]Parler à *Brandur Martel-de-fer* \\ Apprendre vos sorts de classe \\ Accepter [QA8415 La pointe du Noroît]
 [A Priest][G 24.73,8.14 Ironforge]Parler à *Grand prêtre Rohan* \\ Apprendre vos sorts de classe \\ Accepter [QA8254 Aider le Cercle]
 [OC][G 35.9,60.17 Ironforge]Aller à l'endroit indiqué
-[O][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer les objets suivants de votre banque : \\ *Plume d'Indomptable* \\ *Le Preneur d'images FX* \\ *Photo de Gammerita* \\ *Vilebranch Totem*[TAR2461-]
+[O][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer les objets suivants de votre banque : \\ *Plume d'Indomptable* \\ *Le Preneur d'images FX* \\ *Photo de Gammerita* \\ *Totem vilebranche*[TAR2461-]
 [O][L 74.08,48.21 Ironforge]Parler à *Bubulo Acerbus* \\ Faire les quêtes de tissu de Gnomeregan. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7807-][QT7807 Un don de laine] \\ Rendre [QA7808-][QT7808 Un don de soie] \\ Rendre [QA7809-][QT7809 Un don de tisse-mage] \\ Rendre [QA7811-][QT7811 Un don d'étoffe runique]
 [O][L 43.22,31.57 Ironforge]Parler à *Mistina Targe-acier* \\ Faire les quêtes de tissu de Forgefer. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7802-][QT7802 Un don de laine] \\ Rendre [QA7803-][QT7803 Un don de soie] \\ Rendre [QA7804-][QT7804 Un don de tisse-mage] \\ Rendre [QA7805-][QT7805 Un don d'étoffe runique]
 [O][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Armature en mithril* à l'hôtel des ventes. Vous en aurez besoin plus tard pour une quête dans le cratère d'Un'Goro \\ Ignorer cette étape si vous ne pouvez pas en obtenir un \\ Récupérer [CI10561,1][TAR9859-][TAR8720-][TAR8671-]
@@ -33,7 +33,7 @@ Guidelime.registerGuide([==[
 [G 11.07,46.15,220 The Hinterlands]Arrive at Aerie Peak. Tick this step if you already reached the Western Plaguelands.
 [G 9.75,44.47 The Hinterlands]Parler à *Maître des griffons Hachegriffe* \\ Rendre [QT2989 L'autel de Zul]
 [G 14.83,44.57 The Hinterlands]Parler à *Fraggar Tonnemante* \\ Rendre [QT2877 Nettoyer le rocher de l'Affût]
-[OC][G 14.32,42.59 The Hinterlands]Parler à *Farseer Maret Firetend* \\ Rendre [QT86616 Repurposed Totems]
+[OC][G 14.32,42.59 The Hinterlands]Parler à *Long-voyante Maret Gardefeu* \\ Rendre [QT86616 Reconversion de totems]
 [G 40.63,59.65 The Hinterlands]Fouiller *Tragan pourpre* sous l'eau \\ [QC2641,1 L'ingrédient secret de Sprinkle]
 [OC][G 11.07,46.15 The Hinterlands]Aller à l'endroit indiqué
 [L 11.07,46.15 The Hinterlands]Parler à *Guthrum Tonnepoing* \\ Prendre le vol vers [F]Maleterres de l'Ouest[TAR8018-]
