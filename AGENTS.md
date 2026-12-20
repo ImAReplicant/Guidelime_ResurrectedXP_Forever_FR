@@ -91,7 +91,7 @@ python3 tools/extract.py && python3 tools/build_fr.py && python3 tools/validate.
 
 La version FR suit l'amont automatiquement (`1.7.6` → `1.8.0-fr.1`) : `FR_SUFFIX` ne se bump que pour un
 changement **de traduction** à version amont identique. Le workflow `upstream.yml` fait cette vérification
-chaque lundi (sans aucun secret) et ouvre une pull request intitulée `Upstream <version>` avec les guides
+chaque mercredi (sans aucun secret) et ouvre une pull request intitulée `Upstream <version>` avec les guides
 modifiés et les restes à traduire ; si l'amont n'a pas bougé, il ne produit rien. Il remet lui-même
 `FR_SUFFIX` à `-fr.1` et ouvre la section `CHANGELOG.md` de la nouvelle version, sans quoi la PR serait
 rouge (`release.py --selftest` exige cette section). La section créée est un **gabarit** : la compléter
