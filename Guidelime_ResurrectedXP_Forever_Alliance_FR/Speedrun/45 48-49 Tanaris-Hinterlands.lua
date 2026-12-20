@@ -59,7 +59,7 @@ Guidelime.registerGuide([==[
 [OC][L 79.33,61.26 The Hinterlands]Escorter *Robot guidé OOX-09/HL* en lieu sûr \\ Cette quête peut être difficile. Vous devrez affronter des vagues de 3/4 monstres. Ignorer cette étape si c'est trop dur \\ [QC836,1 À la rescousse de OOX-09/HL !]
 [OC]Farmer jusqu'à ce que la recharge de votre pierre de foyer passe sous 6 min
 [OC]Fouiller *Portos Pupellyverbos* au sol \\ [QC580,1 La bibine perdue de Whiskey Slim]
-[G 75.91,63.81,70 The Hinterlands]Utiliser *Le Preneur d'images FX* sur *Gammerita* \\ Cela fera aggro *Gammerita*. Se préparer à fuir après utilisation \\ Si *Gammerita* est mort, vous pouvez quand même valider cela \\ [QC2944,1 Le Preneur d'images FX][UI9328-]
+[G 75.91,63.81,70 The Hinterlands]Utiliser *Le Preneur d'images FX* sur *Gammerita* \\ Cela fera aggro *Gammerita*. Se préparer à fuir après utilisation \\ En cas de mort de *Gammerita*, vous pouvez quand même valider cela \\ [QC2944,1 Le Preneur d'images FX][UI9328-]
 [G 77.9,65.5 The Hinterlands]Fouiller *Portos Pupellyverbos* au sol \\ [QC580,1 La bibine perdue de Whiskey Slim]
 [G 80.78,46.82 The Hinterlands]Cliquer sur *Trésor de Cortello* sous l'eau \\ Rendre [QT626 Devinette de Cortello]
 [OC][L 47.2,65.95 The Hinterlands]Farmer jusqu'à ce que votre pierre de foyer soit rechargée

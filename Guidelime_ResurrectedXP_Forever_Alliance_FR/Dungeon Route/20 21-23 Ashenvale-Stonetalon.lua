@@ -70,7 +70,7 @@ Guidelime.registerGuide([==[
 [O][L 36.09,44.92 Darkshore]Parler à *Gubber Blump* \\ Rendre [QT1138 Fruit de la mer]
 [O][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4740 On recherche : Fondeboue !]
 [O][G 37.44,41.83 Darkshore]Parler à *Archéologue Hollee*. Avant de fermer la fenêtre de quête, accepter sa suite *Les absences du Prospecteur* pour Darnassus. \\ Rendre [QT731 Les absences du Prospecteur]
-[O][L 37.44,41.83 Darkshore]Si vous avez déjà rendu l'escorte mais qu'il vous faut encore sa suite, demander *Archéologue Hollee* à *Les absences du Prospecteur* pour Darnassus. Cocher cette étape une fois vérifié.
+[O][L 37.44,41.83 Darkshore]Si vous avez déjà rendu l'escorte mais qu'il vous faut encore sa suite, demander à *Archéologue Hollee* *Les absences du Prospecteur* pour Darnassus. Cocher cette étape une fois vérifié.
 [A Hunter][O][L 37.44,41.83 Darkshore]Au niveau 18 ou plus, parler à *Archéologue Hollee* \\ Accepter [QA98461 Amour non partagé]
 [O][G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT98042 Rira bien qui rira le dernier]
 [A NightElf][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers Teldrassil[TAR3841-]

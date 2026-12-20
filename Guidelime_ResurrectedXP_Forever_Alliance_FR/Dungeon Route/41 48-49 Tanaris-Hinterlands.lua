@@ -46,9 +46,9 @@ Guidelime.registerGuide([==[
 [O][L 49.35,37.66 The Hinterlands]Parler à *Robot guidé OOX-09/HL* \\ Rendre [QT485 Trouver OOX-09/HL !]
 [A IT8704]Utiliser *Balise de détresse OOX-09/HL* pour lancer la quête \\ Si vous n'avez pas de chance et ne l'avez pas encore trouvé, ignorer cette étape \\ Récupérer 1x *Balise de détresse OOX-09/HL* \\ Accepter [QA485 Trouver OOX-09/HL !][UI8704-]
 [O]Fouiller *Portos Pupellyverbos* au sol \\ [QC580,1 La bibine perdue de Whiskey Slim]
-[OC]Utiliser *Le Preneur d'images FX* sur *Gammerita* \\ Cela fera aggro *Gammerita*. Se préparer à fuir après utilisation \\ Si *Gammerita* est mort, vous pouvez quand même valider cela \\ [QC2944,1 Le Preneur d'images FX][UI9328-]
+[OC]Utiliser *Le Preneur d'images FX* sur *Gammerita* \\ Cela fera aggro *Gammerita*. Se préparer à fuir après utilisation \\ En cas de mort de *Gammerita*, vous pouvez quand même valider cela \\ [QC2944,1 Le Preneur d'images FX][UI9328-]
 [G 80.78,46.82 The Hinterlands]Cliquer sur *Trésor de Cortello* sous l'eau \\ Si vous arrivez des hauteurs, vous pouvez atterrir dans l'eau sans risque \\ Rendre [QT626 Devinette de Cortello]
-[G 75.91,63.81,70 The Hinterlands]Utiliser *Le Preneur d'images FX* sur *Gammerita* \\ Cela fera aggro *Gammerita*. Se préparer à fuir après utilisation \\ Si *Gammerita* est mort, vous pouvez quand même valider cela \\ [QC2944,1 Le Preneur d'images FX][UI9328-]
+[G 75.91,63.81,70 The Hinterlands]Utiliser *Le Preneur d'images FX* sur *Gammerita* \\ Cela fera aggro *Gammerita*. Se préparer à fuir après utilisation \\ En cas de mort de *Gammerita*, vous pouvez quand même valider cela \\ [QC2944,1 Le Preneur d'images FX][UI9328-]
 [G 77.9,65.5 The Hinterlands]Fouiller *Portos Pupellyverbos* au sol \\ [QC580,1 La bibine perdue de Whiskey Slim]
 [OC]Retourner à l'auberge [H Tanaris] \\ (uniquement si votre pierre de foyer est prête)
 ]==], "RestedXP Forever Donjons (A) FR")
