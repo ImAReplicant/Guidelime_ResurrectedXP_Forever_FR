@@ -250,8 +250,9 @@ Deux fautes du guide amont sont donc corrigées au passage (`Blanco` → Blaanco
 
 ## Contenu Forever 1.10.2 vérifié sur Wowhead (noms-62)
 
-Les 78 noms de ce lot portent sur du contenu Forever absent des bases Guidelime et du dump
-client : chacun est vérifié sur la base Wowhead Forever (locale frFR), la même source que
+77 des 78 noms de ce lot portent sur du contenu Forever absent des bases Guidelime et du dump
+client ; `Infernal Sentry` y figure déjà (`Infernal Sentinelle`), sa ligne ne porte donc pas la
+mention Wowhead. Chacun est vérifié sur la base Wowhead Forever (locale frFR), la même source que
 `tools/wowhead_names.py`. La colonne « Forme composée vérifiée » donne l'entité du client et son
 identifiant Wowhead ; « pluriel de … » signale que le guide cite le pluriel, dont le singulier
 donne la forme frFR.
