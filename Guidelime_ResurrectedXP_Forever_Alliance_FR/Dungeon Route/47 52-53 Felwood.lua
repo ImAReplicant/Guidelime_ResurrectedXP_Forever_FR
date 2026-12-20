@@ -19,7 +19,7 @@ Guidelime.registerGuide([==[
 [OC][G 39.7,42.1 Darnassus]Aller à l'endroit indiqué
 [OC][L 39.7,42.1 Darnassus]Parler à *Idriana*, *Garryeth* ou *Lairn* \\ Déposer les objets suivants : \\ *Colis de Janice*[TAR4155-][TAR4209-][TAR4208-]
 [OC][L 39.7,42.1 Darnassus]Parler à *Idriana*, *Garryeth* ou *Lairn* \\ Retirer les objets suivants : \\ *Chevalière de Jer'kai* \\ *Rapport de Raschal* \\ *Rapport d'analyse d'insecte* \\ *Humus d'Un'Goro* (si vous en avez 20)[TAR4155-][TAR4209-][TAR4208-]
-[A Human,NightElf,Dwarf,Gnome][OC][L 39.7,42.1 Darnassus]Retirer les *Elixirs Noggenfoggers* de votre banque si vous en avez. Idéalement 15 à 20. Ils serviront pour une quête plus tard. Ce n'est pas grave si vous n'en avez pas \\ Récupérer [CI8529,20] \\ (Only if you turned in Noggenfogger Elixir)[TAR4155-][TAR4209-][TAR4208-]
+[A Human,NightElf,Dwarf,Gnome][OC][L 39.7,42.1 Darnassus]Retirer les *Elixirs Noggenfoggers* de votre banque si vous en avez. Idéalement 15 à 20. Ils serviront pour une quête plus tard. Ce n'est pas grave si vous n'en avez pas \\ Récupérer [CI8529,20] \\ (uniquement si vous avez rendu Elixir Noggenfogger)[TAR4155-][TAR4209-][TAR4208-]
 [A Hunter][G 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe[TAR4146-]
 [A Hunter][G 42.2,7.27 Darnassus]Parler à *Dorion* à l'étage \\ Accepter [QA8151 Le charme du chasseur]
 [A Warrior][G 58.72,34.91 Darnassus]Parler à *Arias'ta Chantelame* \\ [T]Apprendre vos sorts de classe[TAR4087-]
@@ -65,10 +65,10 @@ Guidelime.registerGuide([==[
 [G 41.54,43.01,50 Felwood][G 41.1,41.06 Felwood]Tuer *Bêtes d'entropie* et *Horreurs d'entropie* \\ [QC5156,1 Enquête sur la corruption] \\ [QC5156,2 Enquête sur la corruption] \\ [QC5156,3 Enquête sur la corruption]
 [G 38.98,22.31 Felwood]Tuer *Xavaric*. Le fouiller pour *Flûte de Xavaric* \\ Utiliser *Flûte de Xavaric* pour lancer la quête \\ [QC4906,4 Plus de corruption] \\ Accepter [QA939 Flûte de Xavaric][UI11668-]
 [G 38.98,22.31,70 Felwood]Tuer *Implorateurs de l'enfer Jadefeus*, *Traîtres Jadefeus* et *Entourloupeurs Jadefeus*. Les fouiller pour leurs *Liens maudits jadefeus* \\ [QC4906,1 Plus de corruption] \\ [QC4906,2 Plus de corruption] \\ [QC4906,3 Plus de corruption] \\ [QC939,1 Flûte de Xavaric]
-[A Warlock][O][L 46.4,24.6 Felwood]Tuer *Arbrefers marteleurs*, *Arbrefers errants* et *Protecteurs flétris*. Les fouiller pour leur *Bois pourri* \\ [QC8421,1 L'anti-étoffe des héros] \\ Tick this step if you are skipping the collection.
+[A Warlock][O][L 46.4,24.6 Felwood]Tuer *Arbrefers marteleurs*, *Arbrefers errants* et *Protecteurs flétris*. Les fouiller pour leur *Bois pourri* \\ [QC8421,1 L'anti-étoffe des héros] \\ Cocher cette étape si vous ignorez la collecte.
 [G 57.3,17.79 Felwood]Tuer *Ecorcheurs Crochebois* et *Déchireurs Crochebois*. Les fouiller pour leurs *Ambres de sang* \\ [QC4101,1 Purifie Gangrebois]
 [A Warlock][O][L 41.52,44.99 Felwood]Quand vous avez le bois pourrissant et l'essence de venin de sang, retourner voir *Démonet* pour rendre [QT8421 L'anti-étoffe des héros]. Cocher cette étape si vous reportez le retour.
-[OC][G 54.14,86.83,100 Felwood]Return to southern Felwood
+[OC][G 54.14,86.83,100 Felwood]Retourner dans le sud de Gangrebois
 [A Softcore][G 54.14,86.83 Felwood]Parler à *Arathandris Argeciel* \\ Rendre [QT4101 Purifie Gangrebois]
 [A Softcore][OC][L 54.14,86.83 Felwood]Parler à *Arathandris Argeciel* \\ Sélectionner l'option : « J'ai besoin d'une balise du Cercle cenarien. » \\ Récupérer [CI11511,1][TAR9528-]
 [G 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5157 Recueillir de l'eau souillée] \\ Accepter [QA5158 À la recherche de soutien spirituel]

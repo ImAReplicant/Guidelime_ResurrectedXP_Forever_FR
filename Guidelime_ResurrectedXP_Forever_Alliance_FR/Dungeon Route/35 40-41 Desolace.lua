@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 41-42 Terres ingrates]
-[OC][G 67.48,51.3 Dustwallow Marsh]Aller à l'endroit indiqué \\ (If you are already in Desolace, tick this step off)
+[OC][G 67.48,51.3 Dustwallow Marsh]Aller à l'endroit indiqué \\ (si vous êtes déjà en Désolace, cocher cette étape)
 [OC][L 67.48,51.3 Dustwallow Marsh]Parler à *Baldruc* \\ Prendre le vol vers [F]Désolace[TAR4321-]
 [G 66.27,6.55 Desolace]Parler à *Aubergiste Lyshaerya* \\ Lier votre pierre de foyer à [S Desolace][TAR11103-]
 [G 66.52,7.91 Desolace]Parler à *Frère Anton* \\ Accepter [QA261 Sur le chemin écarlate]
@@ -36,7 +36,7 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][L 30.24,43.25 Feralas]Parler à *Fyldren Plumelune* \\ Prendre le vol vers [F]Tanaris[TAR8019-]
 [A Hardcore][OC]Se rendre au comptoir de Nijel
 [A Hardcore][OC][L 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Ne pas se soucier encore des rendus, vous retournerez bientôt à la Désolace par la pierre de foyer \\ Prendre le vol vers [F]Tanaris[TAR6706-]
-[G 51.01,29.34,150 Tanaris]Arrive in Gadgetzan. Tick this step if you already reached the Shimmering Flats.
+[G 51.01,29.34,150 Tanaris]Arriver à Gadgetzan. Cocher cette étape si vous avez déjà atteint les Salines.
 [A Hunter][O][L 52.25,28 Tanaris]Aller à l'endroit indiqué \\ (ignorer si vous connaissez déjà Griffe (rang 6))
 [A Hunter][O][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Scorpide chasseur* bientôt \\ (ignorer si vous connaissez déjà Griffe (rang 6))[TAR9985-]
 [A Hunter][O][L 54.07,32.21 Tanaris]Lancer *Apprivoiser une bête* sur un *Scorpide chasseur* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 6)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
@@ -54,7 +54,7 @@ Guidelime.registerGuide([==[
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1466 Des réactifs pour les Récupérateurs] \\ Accepter [QA1467 Des réactifs pour les Récupérateurs]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 64.66,10.53 Desolace]Aller à l'endroit indiqué
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F]Theramore[TAR6706-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 71.46,56.3 Dustwallow Marsh]Go to the Theramore dock. Tick this step if you already reached Menethil Harbor or Ironforge.
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 71.46,56.3 Dustwallow Marsh]Aller au quai de Theramore. Cocher cette étape si vous avez déjà atteint le Port de Menethil ou Forgefer.
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 71.46,56.3 Dustwallow Marsh]Prendre le bateau vers le port de Menethil
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]

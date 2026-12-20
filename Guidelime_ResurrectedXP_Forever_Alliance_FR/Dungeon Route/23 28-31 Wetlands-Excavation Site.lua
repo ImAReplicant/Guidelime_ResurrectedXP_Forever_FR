@@ -119,9 +119,9 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 35.05,52.55 Wetlands]Utiliser *Pierre de Goaz* près de *Gardien de Goaz* pour l'activer, puis le tuer et le fouiller pour *Pierre-clé titanesque* \\ Il se trouve sur le rebord inférieur, derrière l'endroit où se tient normalement *Grondecroc* \\ Ignorer cette étape si vous ne trouvez pas de groupe pour le tuer \\ [QC98216,1 Comprendre notre présent] \\ (uniquement si vous êtes au site de fouilles de Whelgar) \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)[UI279996-]
 [A Hunter][OC][L 38.81,52.39 Wetlands]Parler à *Prospecteur Whelgar* \\ Rendre [QT98216 Comprendre notre présent]
 [G 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Accepter [QA98245 Travail d'aiguille tranchegueule] \\ Accepter [QA98246 Période de disette]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Druid][G 47.45,47.01 Wetlands]Clear nearby mobs first so they don't interrupt the cast. \\ Click on the *Dragonmaw Catapult* and finish the cast to turn in the quest. \\ Rendre [QT465 La manœuvre de Nek'rosh]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Druid][G 47.45,47.01 Wetlands]Nettoyer les monstres proches d'abord pour qu'ils n'interrompent pas l'incantation. \\ Cliquer sur *Catapulte des Gueules-de-dragon* et terminer l'incantation pour rendre la quête. \\ Rendre [QT465 La manœuvre de Nek'rosh]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Druid][O][L 47.45,47.01 Wetlands]Accepter [QA474 Vaincre Nek'rosh] à la catapulte si vous êtes en groupe.
-[A Hunter,Mage,Warlock][G 47.45,47.01 Wetlands]Clear nearby mobs first so they don't interrupt the cast. \\ Click on the *Dragonmaw Catapult* and finish the cast to turn in the quest. \\ Rendre [QT465 La manœuvre de Nek'rosh] \\ Accepter [QA474 Vaincre Nek'rosh]
+[A Hunter,Mage,Warlock][G 47.45,47.01 Wetlands]Nettoyer les monstres proches d'abord pour qu'ils n'interrompent pas l'incantation. \\ Cliquer sur *Catapulte des Gueules-de-dragon* et terminer l'incantation pour rendre la quête. \\ Rendre [QT465 La manœuvre de Nek'rosh] \\ Accepter [QA474 Vaincre Nek'rosh]
 [A Hunter][G 53.2,56,40 Wetlands]Tuer *Chef Nek'rosh*. Le fouiller pour sa *Tête* \\ N'aggro que *Chef Nek'rosh* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ *Chef Nek'rosh* peut être ralenti \\ [QC474,1 Vaincre Nek'rosh] \\ Vidéo explicative : https://youtu.be/8PkbHJr4oH0
 [A Mage][G 53.2,56,40 Wetlands]Tuer *Chef Nek'rosh*. Le fouiller pour sa *Tête* \\ N'aggro que *Chef Nek'rosh* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ Vous pouvez split pull Nek'Rosh en l'isolant des monstres autour de lui avec *Blizzard* \\ *Chef Nek'rosh* peut être ralenti \\ *Chef Nek'rosh* est immunisé aux dégâts de Feu \\ [QC474,1 Vaincre Nek'rosh]
 [A Warlock][G 53.2,56,40 Wetlands]Tuer *Chef Nek'rosh*. Le fouiller pour sa *Tête* \\ N'aggro que *Chef Nek'rosh* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ Vous pouvez split pull Nek'Rosh en l'isolant des monstres autour de lui avec *Pluie de feu* \\ *Chef Nek'rosh* peut être ralenti \\ *Chef Nek'rosh* peut être *Effrayé* \\ *Chef Nek'rosh* est immunisé aux dégâts de Feu \\ [QC474,1 Vaincre Nek'rosh] \\ Vidéo explicative : https://youtu.be/MG-n3xRq-oo
@@ -142,7 +142,7 @@ Guidelime.registerGuide([==[
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT98283 Carnage] \\ (quête de groupe : facultative, à ignorer en solo)
 [G 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Rendre [QT98246 Période de disette]
 [G 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Rendre [QT98245 Travail d'aiguille tranchegueule]
-[OC][L 49.35,42.11 Wetlands]Talk to *Howin Kindfeather* after the roleplay. \\ Accepter [QA98291 Mort aux Gueules-de-Dragon] \\ (quête de groupe : facultative, à ignorer en solo)
+[OC][L 49.35,42.11 Wetlands]Parler à *Howin Genteplume* après le roleplay. \\ Accepter [QA98291 Mort aux Gueules-de-Dragon] \\ (quête de groupe : facultative, à ignorer en solo)
 [OC]Tuer *Récupérateurs gueules-de-dragon*, *Lieurs d'âme gueules-de-dragon* et *Infitrateur gueule-de-dragon* \\ Fouiller *Armement gueule-de-dragon* au sol \\ [QC98291,1 Mort aux Gueules-de-Dragon] \\ [QC98291,2 Mort aux Gueules-de-Dragon] \\ [QC98291,3 Mort aux Gueules-de-Dragon] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
 [OC][L 58.91,45.13 Wetlands]Cliquer sur *Armement gueule-de-dragon* au sol \\ Accepter [QA98293 Désarmement forcé] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
 [OC][L 60.62,44.79 Wetlands]Tuer *Récupérateurs gueules-de-dragon*, *Lieurs d'âme gueules-de-dragon* et *Infitrateur gueule-de-dragon* \\ Fouiller *Armement gueule-de-dragon* au sol \\ [QC98291,1 Mort aux Gueules-de-Dragon] \\ [QC98291,2 Mort aux Gueules-de-Dragon] \\ [QC98291,3 Mort aux Gueules-de-Dragon] \\ [QC98293,1 Désarmement forcé] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
@@ -154,7 +154,7 @@ Tuer *Raptors*. Les fouiller pour leurs *Peaux de raptor* \\ S'il en manque enco
 Parler à *Daewyn Lame-chantante* \\ Rendre [QT95772 À la recherche de Lame-chantante] \\ Accepter [QA95795 Chute dans les marais]
 Parler à *Ardin Grassman* \\ [QC95647,1 Perdu dans les fourrés] \\ Rendre [QT95647 Perdu dans les fourrés] \\ Accepter [QA95809 Cœur tressé]
 [O]Tuer *Gardien des reliques*. Le fouiller pour *Relique des Titans* \\ Utiliser *Relique des Titans* pour lancer la quête \\ Récupérer [CI270865,1] \\ Accepter [QA95810 La relique égarée][UI270865-]
-[OC]Thank your party for the run, then leave the group to be teleported to the graveyard in Wetlands after 1 minute. This is faster than running out of the dungeon
+[OC]Remercier votre groupe pour la session, puis quitter le groupe pour être téléporté au cimetière des Paluns après 1 minute. C'est plus rapide que de sortir du donjon à pied
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT95646 Horreurs dans les hautes-terres]
 [OC]Se rendre au site de fouilles de Whelgar, dans les Paluns
 [A IT270865][G 38.81,52.39 Wetlands]Parler à *Prospecteur Whelgar* \\ Rendre [QT95810 La relique égarée] \\ Accepter [QA98824 Prisme préhistorique]
@@ -214,9 +214,9 @@ Parler à *Ardin Grassman* \\ [QC95647,1 Perdu dans les fourrés] \\ Rendre [QT9
 [G 9.86,57.48 Wetlands]Parler à *Capitaine Rudepoing* au dernier niveau du donjon \\ Rendre [QT98223 Vieilles habitudes]
 [OC][L 9.86,57.48 Wetlands]Parler à *Capitaine Rudepoing* au dernier niveau du donjon \\ Rendre [QT98293 Désarmement forcé]
 [A Shaman][OC][L 9.54,69.7 Wetlands][XP30 Farmer les murlocs jusqu'au niveau 30] \\ (uniquement si L'appel de l'eau est terminée)
-[A Shaman][OC][L 65.5,76 Wetlands]Monter la rampe vers *Hervdana Saegrund* dans la grotte \\ (Only if you turned in Call of Water)
+[A Shaman][OC][L 65.5,76 Wetlands]Monter la rampe vers *Hervdana Saegrund* dans la grotte \\ (uniquement si vous avez rendu L'appel de l'eau)
 [A Shaman,Dwarf,Gnome,Skyborne][OC][L 65.77,76.54 Wetlands]Parler à *Hervdana Saegrund* \\ Rendre [QT94500 L'appel de l'eau] \\ Accepter [QA94501 L'appel de l'eau] \\ (uniquement si vous avez rendu la partie précédente)
-[A Shaman][OC][L 41.77,19.03 Loch Modan]Retourner à *Norric Lochthane*, à Loch Modan, par le sentier de Dun Algaz \\ (Only if you turned in Call of Water)
+[A Shaman][OC][L 41.77,19.03 Loch Modan]Retourner à *Norric Lochthane*, à Loch Modan, par le sentier de Dun Algaz \\ (uniquement si vous avez rendu L'appel de l'eau)
 [A Shaman,Dwarf,Skyborne][OC][L 41.77,19.03 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT94501 L'appel de l'eau] \\ Accepter [QA94502 L'appel de l'eau] \\ (uniquement si vous avez rendu la partie précédente)
 [A Shaman][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers Forgefer \\ (uniquement si vous êtes à Loch Modan)[TAR1572-]
 ]==], "RestedXP Forever Donjons (A) FR")

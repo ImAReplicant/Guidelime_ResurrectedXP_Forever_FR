@@ -19,8 +19,8 @@ Guidelime.registerGuide([==[
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoires* pour votre *Succube* ou votre *Marcheur du Vide*[TAR6382-]
 [A Priest][OC][G 23.13,15.94 Ironforge]Parler à *Harick Tambourroc* en bas \\ Acheter *Baguette de pestilence* si c'est mieux que votre baguette actuelle \\ Récupérer [CI5347,1][TAR5133-]
 [G 63.5,67.3 Ironforge]Parler à *Sara Balloo* \\ Rendre [QT637 Lettre de Sully Balloo]
-[G 63.5,67.3 Ironforge]Talk to *Sara Balloo* after the roleplay. \\ Accepter [QA683 Requête de Sara Balloo]
-[G 39.09,56.19 Ironforge]Talk to *King Magni Bronzebeard* in the throne room. \\ Rendre [QT683 Requête de Sara Balloo] \\ Accepter [QA686 Hommage royal]
+[G 63.5,67.3 Ironforge]Parler à *Sara Balloo* après le roleplay. \\ Accepter [QA683 Requête de Sara Balloo]
+[G 39.09,56.19 Ironforge]Parler à *Roi Magni Barbe-de-bronze* dans la salle du trône. \\ Rendre [QT683 Requête de Sara Balloo] \\ Accepter [QA686 Hommage royal]
 [G 39.03,88.05 Ironforge]Parler à *Maître-maçon Marbresten* \\ Rendre [QT686 Hommage royal] \\ Accepter [QA689 Hommage royal]
 [A Hunter][G 61.55,89.43 Ironforge]Parler à *Thalgus Tonnepoing* en bas \\ Acheter *Carquois lourd* \\ Récupérer [CI7371,1][TAR7976-]
 [G 72.74,94.03 Ironforge]Parler à *Pilote Barbe-longue* \\ Accepter [QA1179 Les frères Brassbolts]
@@ -127,7 +127,7 @@ Guidelime.registerGuide([==[
 [L 78.35,35.95 Duskwood]Terminer ceci avant de continuer \\ Fouiller *Larme de Tilloa* au sol \\ [QC335,1 Un noble brassage]
 [G 75.81,45.29 Duskwood]Parler à *Madame Eva* à l'intérieur \\ Rendre [QT98 La légende de Stalvan] \\ Rendre [QT101 Le Totem d'affliction]
 [O][L 79.8,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Rendre [QT181 Les yeux dans les étoiles] \\ (uniquement si vous avez rendu la partie précédente)
-[G 58.64,80,50 Duskwood]Head to the worgen area south of the Rotting Orchard
+[G 58.64,80,50 Duskwood]Se rendre dans la zone des worgens au sud du verger pourrissant
 [OC][L 62.33,81.77 Duskwood][L 61.3,74.36 Duskwood][L 65.1,73.91 Duskwood][L 64.14,68.49 Duskwood]Tuer *Worgens Plaies-de-nuit*. Les fouiller pour *Un vieux livre d'histoire* \\ Ne pas lancer encore la quête associée \\ Récupérer [CI2794,1] \\ (ignorer si vous avez déjà rendu Un vieux livre d'histoire)
 [G 62.33,81.77 Duskwood][L 71.9,72.1 Duskwood]Tuer *Crocs noirs Plaies-de-nuit* et *Contaminés Plaies-de-nuit* \\ Attention : tous les monstres de la zone réapparaissent en même temps 4,75 à 6,5 minutes après le premier kill \\ Cette zone est un spot de farm populaire pour les mages et peut être disputée. S'il y a trop de concurrence, vous pouvez valider cet objectif dans la zone de Roland's Doom (grotte, marquée sur votre carte) \\ [QC222,1 Worgens dans les bois] \\ [QC222,2 Worgens dans les bois]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][L 62.33,81.77 Duskwood][L 61.3,74.36 Duskwood][L 65.1,73.91 Duskwood][L 64.14,68.49 Duskwood][XP31+38100 Farmer jusqu'à 38100/50800 xp dans le niveau 31] \\ Tuer *Worgens Plaies-de-nuit* jusqu'à ce que la recharge de votre pierre de foyer passe sous 25 minutes \\ Si vous comptez tout faire d'une traite ou n'aurez pas beaucoup d'expérience reposée jusqu'au niveau 38, envisager de farmer jusqu'au niveau 32 : cela vous aidera à atteindre un palier d'expérience au niveau 38 requis plus tard

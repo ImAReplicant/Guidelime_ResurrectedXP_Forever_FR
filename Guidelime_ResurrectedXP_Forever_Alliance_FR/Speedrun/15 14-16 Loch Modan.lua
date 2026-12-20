@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D Route speedrun RestedXP Forever (sans donjons), 1-60. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance,NightElf]
 [NX 16-19 Sombrivage]
-[OC]This is a filler section designed to catch you up on XP so you can finish Darkshore after returning \\ You will be guided through Loch Modan quests to do so. Alternatively you could run the Hall of Thanes dungeon and skip the Loch section
+[OC]Cette section de remplissage sert à rattraper votre XP pour pouvoir finir Sombrivage au retour \\ Vous serez guidé à travers les quêtes de Loch Modan pour cela. Sinon, vous pouvez faire le donjon Hall of Thanes et ignorer la partie Loch
 [A Warrior,Rogue][OC][G 30.73,40.99 Darkshore]Monter votre *Secourisme* en attendant le bateau \\ Prendre le bateau vers Hurlevent \\ (ignorer si vous êtes déjà à Loch Modan) \\ (ignorer si vous êtes déjà à Dun Morogh) \\ (ignorer si vous êtes déjà à Forgefer) \\ (ignorer si vous êtes déjà aux Paluns) \\ (ignorer si vous êtes déjà aux Carmines)
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC][G 30.73,40.99 Darkshore]Prendre le bateau vers Hurlevent \\ (ignorer si vous êtes déjà à Loch Modan) \\ (ignorer si vous êtes déjà à Dun Morogh) \\ (ignorer si vous êtes déjà à Forgefer) \\ (ignorer si vous êtes déjà aux Paluns) \\ (ignorer si vous êtes déjà aux Carmines)
 [G 26.14,47.04 Stormwind City]Parler à *Gilbert Gray* \\ Accepter [QA95065 L'heure de la pêche] \\ Rendre [QT95065 L'heure de la pêche]
@@ -100,9 +100,9 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [G 54.72,38.15 Loch Modan]Tuer *Crocilisques du loch*. Les fouiller pour leur *Viande* et *Peau* \\ [QC385,1 Chasse aux crocilisques] \\ [QC385,2 Chasse aux crocilisques]
 [G 81.76,61.66 Loch Modan]Parler à *Marek Cœur-de-fer* \\ Rendre [QT385 Chasse aux crocilisques] \\ Rendre [QT86758 Remuer le couteau dans la plaie]
 [OC][L 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Accepter [QA258 Le défi d'un chasseur] \\ (ignorer si vous êtes déjà niveau 16 ou plus)
-[OC][L 69.45,39.18 Loch Modan]Tuer *Anciens sangliers des montagnes* \\ You must complete this quest and return to *Daryl the Youngling* within 12 minutes. If you fail the quest, abandon it and pick it up again \\ [QC258,1 Le défi d'un chasseur]
+[OC][L 69.45,39.18 Loch Modan]Tuer *Anciens sangliers des montagnes* \\ Vous devez finir cette quête et revenir voir *Daryl le Jeune* en moins de 12 minutes. En cas d'échec, abandonner la quête et la reprendre \\ [QC258,1 Le défi d'un chasseur]
 [OC][L 83.28,62.97 Loch Modan]Se diriger vers *Daryl le Jeune* \\ (si vous avez pris Le défi d'un chasseur)
-[XP16-2360 Grind until you're 2360 xp away from level 16 (12.040/14.400)]
+[XP16-2360 Farmer jusqu'à être à 2360 xp du niveau 16 (12.040/14.400)]
 [OC][L 83.49,65.4 Loch Modan]Si vous avez pris *Le défi d'un chasseur*, revenir à *Daryl le Jeune* dans les 12 minutes. Si le minuteur a expiré, abandonner la quête échouée et continuer vers Thelsamar. \\ Rendre [QT258 Le défi d'un chasseur]
 [A Softcore][OC]Sauter hors du pavillon et mourir sur les monstres en dessous \\ Mourir et réapparaître au cimetière de Thelsamar
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Parler à *Jern Casque-à-cornes* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
@@ -118,6 +118,6 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][G 52.53,40.57 Moonglade]Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
-[O]Finish the existing Ironforge training and hearth to Auberdine to continue into *16-19 Darkshore*, where *Thundris Windweaver* receives *Making Do*. \\ Pour une *La mission de Foudrepique* nouvellement acceptée que vous portez encore, livrer *Requête de Foudrepique* à *Furen Barbe-longue* aux coordonnées 64.62,37.24 à Hurlevent lors de votre prochaine visite. \\ Every class except Hunter has that turn-in step in *19-20 Redridge*. Hunters skip Redridge, so visit *Furen Longbeard* directly. \\ Garder la demande plus récente même si vous avez abandonné une ancienne copie plus tôt dans ce guide. Cocher ce rappel une fois terminé.
+[O]Terminer la formation en cours à Forgefer et utiliser la pierre de foyer vers Auberdine pour continuer vers *16-19 Sombrivage*, où *Thundris Tissevent* reçoit *Faire avec les moyens du bord*. \\ Pour une *La mission de Foudrepique* nouvellement acceptée que vous portez encore, livrer *Requête de Foudrepique* à *Furen Barbe-longue* aux coordonnées 64.62,37.24 à Hurlevent lors de votre prochaine visite. \\ Toutes les classes sauf le chasseur font ce rendu à *19-20 Les Carmines*. Les chasseurs sautent les Carmines, donc aller voir *Furen Barbe-longue* directement. \\ Garder la demande plus récente même si vous avez abandonné une ancienne copie plus tôt dans ce guide. Cocher ce rappel une fois terminé.
 [OC]Depuis Forgefer ou Reflet-de-Lune, retourner à l'auberge vers [H Auberdine]
 ]==], "RestedXP Forever Speedrun (A) FR")

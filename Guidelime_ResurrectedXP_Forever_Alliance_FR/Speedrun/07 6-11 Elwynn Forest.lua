@@ -223,8 +223,8 @@ Guidelime.registerGuide([==[
 [A Warlock][G 42.11,65.93 Elwynn Forest]Parler à *Maréchal Dughan* \\ Rendre [QT39 Remettre le rapport de Thomas] \\ Rendre [QT76 La mine Veine-de-jaspe] \\ Accepter [QA239 Au secours de la garnison du ruisseau de l'ouest !] \\ Accepter [QA59 Les armures de cuir et d'étoffe] \\ Accepter [QA109 Aller voir Gryan Stoutmantle]
 [OC][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ [V]Vendre les objets inutiles \\ (uniquement si vous avez moins de 75 pièces d'argent)[TAR54-]
 [G 41.71,65.54 Elwynn Forest]Parler à *Argus le forgeron* \\ Accepter [QA1097 La quête d'Elmore]
-[O][L 46.6,62.31 Elwynn Forest][L 46.24,62.24 Elwynn Forest]Talk to *Helene Peltskinner* in the house \\ Rendre [QT91746 La tête d'Ormepatte]
-[O][L 46.6,62.31 Elwynn Forest][L 46.24,62.24 Elwynn Forest]Talk to *Helene Peltskinner* in the house \\ Rendre [QT91751 Des peaux de loups rugueuses]
+[O][L 46.6,62.31 Elwynn Forest][L 46.24,62.24 Elwynn Forest]Parler à *Helene Tannepeau* dans la maison \\ Rendre [QT91746 La tête d'Ormepatte]
+[O][L 46.6,62.31 Elwynn Forest][L 46.24,62.24 Elwynn Forest]Parler à *Helene Tannepeau* dans la maison \\ Rendre [QT91751 Des peaux de loups rugueuses]
 [A Warrior,Hunter,Warlock][XP10 Farmer jusqu'au niveau 10]
 [A Hunter][G 41.15,66.22 Elwynn Forest]Parler à *Joséphine Carson* \\ Accepter [QA94792 Dompter la bête] \\ Apprendre vos sorts de classe
 [A Hunter][G 43.43,79,40 Elwynn Forest]Utiliser *Bâtonnet de domptage* sur un *Sanglier Rochecuir* \\ [QC94792,1 Dompter la bête][UI266158-]

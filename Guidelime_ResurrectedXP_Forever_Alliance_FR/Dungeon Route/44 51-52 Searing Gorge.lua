@@ -83,5 +83,5 @@ Guidelime.registerGuide([==[
 [A Mage][O][L 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ S'il vous manque *Rune de téléportation*, en acheter assez pour les téléportations à venir \\ Récupérer [CI17031,10][TAR5151-]
 [A Warrior,Rogue]Retourner à l'auberge [H Ironforge] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Warlock,Druid]Retourner à l'auberge [H Ironforge] \\ Acheter nourriture/eau si nécessaire
-[O]If you are below level 52 and want extra XP before Western Plaguelands, click [LI 51-51 Terres foudroyées]
+[O]Si vous êtes sous le niveau 52 et voulez de l'XP supplémentaire avant les Maleterres de l'Ouest, cliquer [LI 51-51 Terres foudroyées]
 ]==], "RestedXP Forever Donjons (A) FR")

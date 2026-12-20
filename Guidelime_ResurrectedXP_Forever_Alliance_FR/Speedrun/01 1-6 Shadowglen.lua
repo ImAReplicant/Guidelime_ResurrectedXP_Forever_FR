@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [A Druid][G 61.77,42.55 Teldrassil]Tuer *Jeunes sabres-de-nuit* et *Jeunes sangliers des chardons* \\ [QC456,1 L'Equilibre de la nature] \\ [QC456,2 L'Equilibre de la nature]
 [A Druid][OC]S'assurer d'avoir au moins 1 pièce d'argent et 2 de cuivre d'objets à vendre ; vous pouvez compter votre bâton qui se vend 9c
 [G 60.9,41.96 Teldrassil][G 59.92,42.47 Teldrassil]Parler à *Dirania Brillargent* et *Melithar Forteramure* \\ Accepter [QA4495 Un bon ami] \\ Accepter [QA458 La Protectrice sylvestre]
-[A Priest][O][L 59.6,40.7 Teldrassil]Parler à *Dellylah* \\ Vendre les objets inutiles \\ Buy up to 15 *Refreshing Spring Water* (buy what you can afford and tick this off after a partial purchase) \\ Récupérer [CI159,15][TAR6091-]
+[A Priest][O][L 59.6,40.7 Teldrassil]Parler à *Dellylah* \\ Vendre les objets inutiles \\ Acheter jusqu'à 15 *Eau de source* (acheter ce que vous pouvez et cocher l'étape après un achat partiel) \\ Récupérer [CI159,15][TAR6091-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][L 62,42.6 Teldrassil]Tuer *Jeunes sabres-de-nuit* et *Jeunes sangliers des chardons* \\ [QC456,1 L'Equilibre de la nature] \\ [QC456,2 L'Equilibre de la nature]
 [A Warrior][G 59.31,41.09 Teldrassil]Parler à *Keina* \\ [V]Vendre les objets inutiles[TAR3589-]
 [A Warrior][G 59.64,38.44 Teldrassil]Parler à *Alyissia* \\ [T]Apprendre *Cri de guerre*[TAR3593-]

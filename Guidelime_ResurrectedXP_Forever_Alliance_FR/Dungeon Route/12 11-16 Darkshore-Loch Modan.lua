@@ -30,7 +30,7 @@ Guidelime.registerGuide([==[
 [OC][G 35.74,43.71,12 Darkshore]Se diriger vers *Cerellean Blanchegriffe* sur le quai
 [G 35.74,43.71 Darkshore]Parler à *Cerellean Blanchegriffe* \\ Accepter [QA963 Un amour éternel]
 [OC][L 33.59,40.36 Darkshore][L 30.94,45.79 Darkshore][L 33.03,48.13 Darkshore]Tuer *Batteurs de Sombrivage*. Les fouiller pour leurs *Yeux de batteur* \\ [QC1001,1 Bigobox 411]
-[OC][G 31.84,46.3,40 Darkshore]Swim out to the *Skeletal Sea Turtle*
+[OC][G 31.84,46.3,40 Darkshore]Nager jusqu'à *Squelette de tortue de mer*
 [G 31.84,46.3 Darkshore]Ouvrir *Squelette de tortue de mer*. Le fouiller pour *Restes de tortue de mer* \\ [QC4681,1 Echouage]
 [G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4681 Echouage]
 [A Druid][XP12 Farmer jusqu'au niveau 12]
@@ -101,7 +101,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][OC][L 37.7,43.39 Darkshore]Retourner à Auberdine \\ (uniquement si votre pierre de foyer est en recharge)
 [A Druid][OC][L 37.7,43.39 Darkshore]Retourner à Auberdine
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4813 Les fragments à l'intérieur] (choisir *Bâton de chêne-grive* (récompense 3))
-[A Rogue][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4813 Les fragments à l'intérieur] (choose *Curvewood Dagger* (reward 2) to save a *Dagger* for your *Poisons* quest later)
+[A Rogue][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4813 Les fragments à l'intérieur] (choisir *Dague de Curvewood* (récompense 2) pour garder un *Dague* pour votre quête *Poisons* plus tard)
 [A Warrior,Druid][A IT15397][OC]Équiper *Bâton de chêne-grive* \\ (si c'est une amélioration)[UI15397-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Rendre [QT982 Océan profond, mer immense]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 39.27,53.09,50 Darkshore]Tuer *Guides Noirbois* et *Messagers du Vent Noirbois* \\ [QC985,1 Quelle est l'ampleur de la menace ?] \\ [QC985,2 Quelle est l'ampleur de la menace ?]
@@ -206,7 +206,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan \\ (ignorer si vous êtes déjà au poste d'Algaz)
 [OC][G 23.49,18.01,15 Loch Modan]Se rendre au poste d'Algaz
 [OC][G 24.28,17.96,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
-[O][L 24.76,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ If you picked up the optional quest, turn in [QT1339 La mission du Montagnard Foudrepique]. If you did not take it, tick this step.
+[O][L 24.76,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Si vous avez pris la quête facultative, rendre [QT1339 La mission du Montagnard Foudrepique]. Si vous ne l'avez pas prise, cocher cette étape.
 [G 24.76,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Rendre [QT353 Livraison pour Foudrepique] \\ Accepter [QA307 Bas les pattes !]
 [OC][G 37.71,16.84,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
 [OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine du Ru d'argent
@@ -243,10 +243,10 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [G 54.72,38.15 Loch Modan]Tuer *Crocilisques du loch*. Les fouiller pour leur *Viande* et *Peau* \\ [QC385,1 Chasse aux crocilisques] \\ [QC385,2 Chasse aux crocilisques]
 [G 81.76,61.66 Loch Modan]Parler à *Marek Cœur-de-fer* \\ Rendre [QT385 Chasse aux crocilisques] \\ Rendre [QT86758 Remuer le couteau dans la plaie]
 [OC][L 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Accepter [QA258 Le défi d'un chasseur] \\ (ignorer si vous êtes déjà niveau 16 ou plus)
-[OC][L 69.45,39.18 Loch Modan]Tuer *Anciens sangliers des montagnes* \\ You must complete this quest and return to *Daryl the Youngling* within 12 minutes. If you fail the quest, abandon it and pick it up again \\ [QC258,1 Le défi d'un chasseur]
+[OC][L 69.45,39.18 Loch Modan]Tuer *Anciens sangliers des montagnes* \\ Vous devez finir cette quête et revenir voir *Daryl le Jeune* en moins de 12 minutes. En cas d'échec, abandonner la quête et la reprendre \\ [QC258,1 Le défi d'un chasseur]
 [OC][L 83.28,62.97 Loch Modan]Se diriger vers *Daryl le Jeune* \\ (si vous avez pris Le défi d'un chasseur)
 [OC][L 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Rendre [QT258 Le défi d'un chasseur]
-[XP16-2360 Grind until you're 2360 xp away from level 16 (12.040/14.400)]
+[XP16-2360 Farmer jusqu'à être à 2360 xp du niveau 16 (12.040/14.400)]
 [A Softcore][OC]Sauter hors du pavillon et mourir sur les monstres en dessous \\ Mourir et réapparaître au cimetière de Thelsamar
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Parler à *Jern Casque-à-cornes* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
 [G 40.28,39.28,5 Loch Modan][G 39.62,39.64 Loch Modan]Parler à *Khara Eau-profonde* \\ Rendre [QT86614 L'argent des vagues]

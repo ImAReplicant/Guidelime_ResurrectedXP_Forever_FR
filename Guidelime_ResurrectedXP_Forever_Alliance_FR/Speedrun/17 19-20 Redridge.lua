@@ -168,7 +168,7 @@ Guidelime.registerGuide([==[
 [A Human,NightElf,Gnome,Skyborne,Rogue][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers Hurlevent[TAR523-]
 [A Dwarf,Rogue][OC][G 56.55,52.64 Westfall]Aller à l'endroit indiqué
 [A Dwarf,Rogue][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F]Hurlevent[TAR523-]
-[A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][O][L 53,44.67 Stormwind City]Parler à *Shaina Fuller* \\ Si vous avez un ami paladin, druide ou chaman, lui demander de retirer *Toucher de Zanzil* à votre place \\ Monter votre *Secourisme* jusqu'à 80 [SK First Aid 80] \\ (Only while you have Touch of Zanzil; tick/skip if already cured)
+[A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][O][L 53,44.67 Stormwind City]Parler à *Shaina Fuller* \\ Si vous avez un ami paladin, druide ou chaman, lui demander de retirer *Toucher de Zanzil* à votre place \\ Monter votre *Secourisme* jusqu'à 80 [SK First Aid 80] \\ (uniquement tant que vous avez Toucher de Zanzil ; cocher/ignorer si déjà soigné)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][O][L 53,44.67 Stormwind City]Parler à *Shaina Fuller* \\ Si vous avez un ami paladin, druide ou chaman, lui demander de retirer *Toucher de Zanzil* à votre place \\ Apprendre *Anti-venin* \\ (uniquement tant que vous avez Toucher de Zanzil)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][OC]Fabriquer *Anti-venin* [CI6452,1] \\ (uniquement tant que vous avez Toucher de Zanzil) \\ (uniquement si vous connaissez Anti-venin)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452][OC]Si *Toucher de Zanzil* est encore actif, utiliser *Anti-venin* dans vos sacs.[UI6452-]

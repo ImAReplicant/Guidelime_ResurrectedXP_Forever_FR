@@ -29,7 +29,7 @@ Guidelime.registerGuide([==[
 [G 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Rendre [QT1034 Les ruines de Chimétoile]
 [O]Détruire *Journal de Teronis*. Vous n'en avez plus besoin [CI5505,0-]
 [G 50.08,59.94,70 Ashenvale]Tuer *Guerriers Viles-sylve*, *Totémiques Viles-sylve*, *Ursas Viles-sylve* et un *Protecteur Vile-sylve* \\ Attention : les *Ursas Viles-sylve* peuvent *Rosser* en vous touchant 3 fois d'un coup \\ Les *Totémiques Viles-sylve* partagent leurs apparitions avec *Guerriers Viles-sylve*. Vous devrez peut-être revenir en arrière et tuer les respawns si vous n'avez pas eu de chance \\ [QC1025,4 Une défense agressive] \\ [QC1025,3 Une défense agressive] \\ [QC1025,2 Une défense agressive] \\ [QC1025,1 Une défense agressive]
-[OC][L 62.98,71.58 Ashenvale]At level 22 or higher, click the *Gleaming Crescent Necklace* in the water and accept *Gleaming Crescent Necklace*.
+[OC][L 62.98,71.58 Ashenvale]Au niveau 22 ou plus, cliquer sur *Collier en croissant luisant* dans l'eau et accepter *Collier en croissant luisant*.
 [OC][G 69.71,86.87,50 Ashenvale]Passer par ce point de passage
 [OC][G 48.98,5.42,35 The Barrens][L 69.73,86.62 Ashenvale]Se rendre aux Tarides. Suivre la flèche pour éviter *Gardes des Tarides*
 [A Warlock][G 49.31,57.09 The Barrens]Parler à *Takar le Prophète* \\ Rendre [QT1716 La dévoreuse d'âmes] \\ Accepter [QA1738 Le cœur du bois] \\ Accepter [QA65602 Qu'est-ce que l'amour ?]
@@ -38,7 +38,7 @@ Guidelime.registerGuide([==[
 [OC]Retourner à l'auberge [H Astranaar]
 [G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1025 Une défense agressive]
 [G 36.62,49.98 Ashenvale]Parler à *Maliynn* \\ Rendre [QT98027 Le collier de lune resplendissante]
-[A Warlock][A IT279981<1][G 34.85,50.87 Ashenvale]Parler à *Haljan Chênecoeur* \\ Acheter *Pierre à feu et amadou* et *Bois simple* \\ You will need this for your Warlock quest soon \\ Récupérer [CI4471,1] \\ Récupérer [CI4470,1][TAR3962-]
+[A Warlock][A IT279981<1][G 34.85,50.87 Ashenvale]Parler à *Haljan Chênecoeur* \\ Acheter *Pierre à feu et amadou* et *Bois simple* \\ Vous en aurez bientôt besoin pour votre quête de démoniste \\ Récupérer [CI4471,1] \\ Récupérer [CI4470,1][TAR3962-]
 [OC][G 34.69,44.3,30 Ashenvale][G 35.43,41.46,30 Ashenvale][G 36.28,38.48,30 Ashenvale]Suivre les points de passage lime dans l'ordre
 [OC][G 36.83,37.56,30 Ashenvale]Se rendre au village de Thistlefur. Suivre la flèche pour un raccourci
 [G 39.59,36.31 Ashenvale]Tuer *Dal Griffe-de-sang*. Le fouiller pour son *Crâne* \\ *Dal Griffe-de-sang* patrouille au village de Thistlefur \\ [QC1054,1 Diminution de la menace]
@@ -69,14 +69,14 @@ Guidelime.registerGuide([==[
 [O][G 36.62,45.59 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4730 La créature marine échouée]
 [O][L 36.09,44.92 Darkshore]Parler à *Gubber Blump* \\ Rendre [QT1138 Fruit de la mer]
 [O][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4740 On recherche : Fondeboue !]
-[O][G 37.44,41.83 Darkshore]Talk to *Archaeologist Hollee*. Before closing the quest window, accept her follow-up *The Absent Minded Prospector* for Darnassus. \\ Rendre [QT731 Les absences du Prospecteur]
-[O][L 37.44,41.83 Darkshore]If you already turned in the escort but still need its follow-up, ask *Archaeologist Hollee* for *The Absent Minded Prospector* for Darnassus. Tick this step once you've checked.
+[O][G 37.44,41.83 Darkshore]Parler à *Archéologue Hollee*. Avant de fermer la fenêtre de quête, accepter sa suite *Les absences du Prospecteur* pour Darnassus. \\ Rendre [QT731 Les absences du Prospecteur]
+[O][L 37.44,41.83 Darkshore]Si vous avez déjà rendu l'escorte mais qu'il vous faut encore sa suite, demander *Archéologue Hollee* à *Les absences du Prospecteur* pour Darnassus. Cocher cette étape une fois vérifié.
 [A Hunter][O][L 37.44,41.83 Darkshore]Au niveau 18 ou plus, parler à *Archéologue Hollee* \\ Accepter [QA98461 Amour non partagé]
 [O][G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT98042 Rira bien qui rira le dernier]
 [A NightElf][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers Teldrassil[TAR3841-]
 [A Human,Dwarf,Gnome,Skyborne][OC][G 32.75,42.21,60 Darkshore]Se rendre aux quais d'Auberdine. Attendre le bateau pour le village de Rut'theran
 [A Human,Dwarf,Gnome,Skyborne][OC][G 33.17,40.21 Darkshore]Prendre le bateau vers le village de Rut'theran
-[G 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus \\ Tick this step if you are already in Darnassus. If you are staying in Darkshore and skipping the Darnassus stop, tick both portal steps.
+[G 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus \\ Cocher cette étape si vous êtes déjà à Darnassus. Si vous restez à Sombrivage et que vous sautez l'arrêt à Darnassus, cocher les deux étapes de portail.
 [G 31.24,84.51 Darnassus]Parler à *Chef archéologue Grisemoustache* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
 [A Priest][G 37.9,82.74 Darnassus]Parler à *Jandria* \\ [T]Apprendre vos sorts de classe[TAR4091-]
 [A NightElf,Warrior][G 57.56,46.72 Darnassus]Parler à *Ilyenia Lunéclat* \\ [T]Apprendre Armes de jet[TAR11866-]

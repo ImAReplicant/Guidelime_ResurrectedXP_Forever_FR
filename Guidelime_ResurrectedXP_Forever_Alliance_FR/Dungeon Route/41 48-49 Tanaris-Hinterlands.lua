@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [G 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Rendre [QT82 Enquête au Repaire nuisible]
 [L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers [F Theramore]
 [A IT9234][O][G 46.02,57.1 Dustwallow Marsh]Parler à *Tabetha* \\ Rendre [QT2846 La tiare des abysses] \\ Pour passer ce rendu et faire avancer la flèche, cocher cette étape.
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh]Return to Theramore Isle. Take the boat to Menethil Harbor \\ (ignorer si vous êtes déjà aux Hinterlands)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh]Retourner à l'île de Theramore. Prendre le bateau vers le Port de Menethil \\ (ignorer si vous êtes déjà aux Hinterlands)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Austrivage[TAR1571-]
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
@@ -36,9 +36,9 @@ Guidelime.registerGuide([==[
 [G 14.17,45.33,25 The Hinterlands][G 14.83,44.57 The Hinterlands]Parler à *Fraggar Tonnemante* \\ Accepter [QA2880 Chasse au collier troll] \\ Rendre [QT2880 Chasse au collier troll] \\ Accepter [QA2877 Nettoyer le rocher de l'Affût]
 [G 14.32,42.59 The Hinterlands]Parler à *Long-voyante Maret Gardefeu* \\ Accepter [QA86616 Reconversion de totems]
 [G 9.75,44.47 The Hinterlands]Parler à *Maître des griffons Hachegriffe* \\ Rendre [QT2988 Les cages Witherbark] \\ Accepter [QA2989 L'autel de Zul] \\ Rendre [QT86620 À la rescousse des petits]
-[OC]Tuer *Devins Vilebranches*. Les fouiller pour leurs *Totems vilebranche* \\ *Vilebranch Totems* can also be looted from the ground \\ [QC86616,1 Reconversion de totems]
+[OC]Tuer *Devins Vilebranches*. Les fouiller pour leurs *Totems vilebranche* \\ Il est aussi possible de ramasser *Totems vilebranche* au sol \\ [QC86616,1 Reconversion de totems]
 [G 48.81,68.39 The Hinterlands]S'ouvrir un chemin jusqu'au sommet de l'autel de Zul. S'assurer d'être à fond de vie avant d'y arriver ! \\ Courir jusqu'au point d'exploration, puis sauter sur le côté pour éviter les élites en haut. Attendre sur le rebord d'être sorti du combat. Regarder la vidéo ci-dessous \\ [QC2989,1 L'autel de Zul] \\ Vidéo de référence : https://youtu.be/Z4gDpWTXaFY
-[G 44.5,65.6,65 The Hinterlands]Tuer *Devins Vilebranches*. Les fouiller pour leurs *Totems vilebranche* \\ *Vilebranch Totems* can also be looted from the ground \\ [QC86616,1 Reconversion de totems]
+[G 44.5,65.6,65 The Hinterlands]Tuer *Devins Vilebranches*. Les fouiller pour leurs *Totems vilebranche* \\ Il est aussi possible de ramasser *Totems vilebranche* au sol \\ [QC86616,1 Reconversion de totems]
 [G 57.65,42.83 The Hinterlands]Tuer *Limaces vertes* et *Limons de jade* \\ [QC2877,1 Nettoyer le rocher de l'Affût] \\ [QC2877,2 Nettoyer le rocher de l'Affût]
 [G 28.1,58.1 The Hinterlands]Fouiller *Plumes d'Indomptable* au sol \\ Ils sont dispersés au sol dans toutes les Hinterlands \\ [QC3661,1 Dans les faveurs d'Elune ?]
 [O][L 79.33,61.26 The Hinterlands]Escorter *Robot guidé OOX-09/HL* en lieu sûr \\ Cette quête peut être difficile. Vous devrez affronter des vagues de 3/4 monstres. Ignorer cette étape si c'est trop dur \\ [QC836,1 À la rescousse de OOX-09/HL !]
@@ -46,9 +46,9 @@ Guidelime.registerGuide([==[
 [O][L 49.35,37.66 The Hinterlands]Parler à *Robot guidé OOX-09/HL* \\ Rendre [QT485 Trouver OOX-09/HL !]
 [A IT8704]Utiliser *Balise de détresse OOX-09/HL* pour lancer la quête \\ Si vous n'avez pas de chance et ne l'avez pas encore trouvé, ignorer cette étape \\ Récupérer 1x *Balise de détresse OOX-09/HL* \\ Accepter [QA485 Trouver OOX-09/HL !][UI8704-]
 [O]Fouiller *Portos Pupellyverbos* au sol \\ [QC580,1 La bibine perdue de Whiskey Slim]
-[OC]Utiliser *Le Preneur d'images FX* sur *Gammerita* \\ Cela fera aggro *Gammerita*. Se préparer à fuir après utilisation \\ If *Gammerita* is dead you can still complete this \\ [QC2944,1 Le Preneur d'images FX][UI9328-]
-[G 80.78,46.82 The Hinterlands]Cliquer sur *Trésor de Cortello* sous l'eau \\ If you are arriving from the highground you can safely land in the water \\ Rendre [QT626 Devinette de Cortello]
-[G 75.91,63.81,70 The Hinterlands]Utiliser *Le Preneur d'images FX* sur *Gammerita* \\ Cela fera aggro *Gammerita*. Se préparer à fuir après utilisation \\ If *Gammerita* is dead you can still complete this \\ [QC2944,1 Le Preneur d'images FX][UI9328-]
+[OC]Utiliser *Le Preneur d'images FX* sur *Gammerita* \\ Cela fera aggro *Gammerita*. Se préparer à fuir après utilisation \\ Si *Gammerita* est mort, vous pouvez quand même valider cela \\ [QC2944,1 Le Preneur d'images FX][UI9328-]
+[G 80.78,46.82 The Hinterlands]Cliquer sur *Trésor de Cortello* sous l'eau \\ Si vous arrivez des hauteurs, vous pouvez atterrir dans l'eau sans risque \\ Rendre [QT626 Devinette de Cortello]
+[G 75.91,63.81,70 The Hinterlands]Utiliser *Le Preneur d'images FX* sur *Gammerita* \\ Cela fera aggro *Gammerita*. Se préparer à fuir après utilisation \\ Si *Gammerita* est mort, vous pouvez quand même valider cela \\ [QC2944,1 Le Preneur d'images FX][UI9328-]
 [G 77.9,65.5 The Hinterlands]Fouiller *Portos Pupellyverbos* au sol \\ [QC580,1 La bibine perdue de Whiskey Slim]
 [OC]Retourner à l'auberge [H Tanaris] \\ (uniquement si votre pierre de foyer est prête)
 ]==], "RestedXP Forever Donjons (A) FR")

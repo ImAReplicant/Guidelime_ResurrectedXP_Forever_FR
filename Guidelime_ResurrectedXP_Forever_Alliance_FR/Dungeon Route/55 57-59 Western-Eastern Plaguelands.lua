@@ -7,13 +7,13 @@ Guidelime.registerGuide([==[
 [G 51.17,58.93 Hillsbrad Foothills]Parler à *Anderson l'aubergiste* \\ Lier votre pierre de foyer à [S Southshore][TAR2352-]
 [A Softcore][OC][G 39.46,81.23,100 Alterac Mountains]Se diriger vers *Lieutenant Haggerdin* dans les monts Alterac
 [A Softcore][G 39.46,81.23 Alterac Mountains]Parler à *Lieutenant Haggerdin* \\ Rendre [QT7261 L'impératif souverain]
-[OC][L 19.45,72.87 Alterac Mountains]Se rendre à Dalaran \\ (Only if The Dragon's Journal is complete or A Taste of Home is complete)
+[OC][L 19.45,72.87 Alterac Mountains]Se rendre à Dalaran \\ (uniquement si Le journal du dragon est terminée ou Le goût de la maison est terminée)
 [O][L 15.3,73.93 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Rendre [QT96772 Le journal du dragon]
 [O][L 18.51,65.66 Alterac Mountains]Parler à *Arille Mirazur* \\ Rendre [QT96609 Le goût de la maison]
 [A Hardcore][OC][G 49.34,52.27 Hillsbrad Foothills]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)
 [A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F]Maleterres de l'Ouest \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)[TAR2432-]
 [A Softcore][OC][G 42.7,84.03 Western Plaguelands]Se rendre aux Maleterres de l'Ouest
-[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage] \\ (Requires turning in one of the three capital *A Call to Arms: The Plaguelands!* breadcrumbs, Stormwind, Ironforge or Darnassus, first)
+[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage] \\ (nécessite d'avoir d'abord rendu l'une des trois quêtes d'annonce de capitale *Un appel aux armes : les Maleterres*, Hurlevent, Forgefer ou Darnassus)
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Rendre [QT6028 Le rapport de Long-guet]
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA5401 Brevet de l'Aube d'argent] \\ Rendre [QA5401-][QT5401 Brevet de l'Aube d'argent]
 [O][L 42.97,83.55 Western Plaguelands]Au niveau 55 ou plus, parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA92842 Un cousin à l'étranger]
@@ -40,10 +40,10 @@ Guidelime.registerGuide([==[
 [G 46.16,52.43 Western Plaguelands]Tuer *Seigneur du Chaudron Malvinious*. Le fouiller pour *Clé du chaudron des Larmes de Dalson* \\ *Seigneur du Chaudron Malvinious* peut apparaître quand vous approchez de *Chaudron* \\ [QC5219,1 Cible : les Larmes de Dalson]
 [G 46.18,52.01 Western Plaguelands]Cliquer sur *Chaudron du Fléau* \\ Rendre [QT5219 Cible : les Larmes de Dalson] \\ Accepter [QA5220 Retour au camp du Noroît]
 [OC][G 38.05,54.59,12 Western Plaguelands]Entrer dans la maison
-[O][L 38.4,54.05 Western Plaguelands]Parler à *Janice* à travers le sol depuis le rez-de-chaussée \\ Rendre [QT5050 Charme porte-bonheur] \\ Accepter [QA5051 Deux moitiés deviennent Une] \\ (Only if you turned in Better Late Than Never)
-[OC][L 38.16,57.1 Western Plaguelands]Tuer *Goule jacassante*. Le fouiller pour *Autre demi-charme porte-bonheur* \\ Il patrouille autour du champ \\ Récupérer [CI12722,1] \\ (If you took Two Halves Become One)[TAR10801-]
-[OC]Utiliser *Autre demi-charme porte-bonheur* pour créer *Charme porte-bonheur* \\ Récupérer [CI12723,1] \\ (If you took Two Halves Become One)[UI12722-]
-[OC][L 38.05,54.59 Western Plaguelands]Entrer dans la maison \\ (If you took Two Halves Become One)
+[O][L 38.4,54.05 Western Plaguelands]Parler à *Janice* à travers le sol depuis le rez-de-chaussée \\ Rendre [QT5050 Charme porte-bonheur] \\ Accepter [QA5051 Deux moitiés deviennent Une] \\ (uniquement si vous avez rendu Mieux vaut tard que jamais)
+[OC][L 38.16,57.1 Western Plaguelands]Tuer *Goule jacassante*. Le fouiller pour *Autre demi-charme porte-bonheur* \\ Il patrouille autour du champ \\ Récupérer [CI12722,1] \\ (si vous avez pris Deux moitiés deviennent Une)[TAR10801-]
+[OC]Utiliser *Autre demi-charme porte-bonheur* pour créer *Charme porte-bonheur* \\ Récupérer [CI12723,1] \\ (si vous avez pris Deux moitiés deviennent Une)[UI12722-]
+[OC][L 38.05,54.59 Western Plaguelands]Entrer dans la maison \\ (si vous avez pris Deux moitiés deviennent Une)
 [O][L 38.4,54.05 Western Plaguelands]Parler à *Janice* à travers le sol depuis le rez-de-chaussée \\ Rendre [QT5051 Deux moitiés deviennent Une]
 [G 46.6,40.4,70 Western Plaguelands]Tuer *Loups malades* \\ *Loups malades* partagent leurs apparitions avec *Rôdeuses putrides*. Vous devrez peut-être les tuer pour forcer l'apparition de *Loups malades* \\ [QC4984,1 La faune et la flore souffrent aussi]
 [G 42.33,66.1 Western Plaguelands][L 42.42,66.22 Western Plaguelands]Utiliser *Torche de signal* à côté de l'entrée de la tour. Vous pouvez le faire sans aggro l'élite *Chef de guerre Squelette* à l'intérieur \\ [QC5097,2 Tout au long des tours de guet][UI12815-]
@@ -63,7 +63,7 @@ Guidelime.registerGuide([==[
 [OC][L 22.89,63.71 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Fredo)* \\ [QC6185,2 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
 [OC][L 24.27,63.65 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Turyen)* \\ [QC6185,3 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
 [OC][L 24.27,68.12 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Rutger)* \\ [QC6185,1 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
-[O][L 31.18,77.91 Eastern Plaguelands]If you still have *Sister Pamela*, talk to *Pamela Redpath* \\ Rendre [QT5601 Pamela, ma sœur] \\ Accepter [QA5149 Poupée de Pamela]
+[O][L 31.18,77.91 Eastern Plaguelands]Si vous avez encore *Pamela, ma sœur*, parler à *Pamela Senterouge* \\ Rendre [QT5601 Pamela, ma sœur] \\ Accepter [QA5149 Poupée de Pamela]
 [G 31.18,77.91 Eastern Plaguelands]Parler à *Pamela Senterouge* \\ Rendre [QT5142 La petite Pamela] \\ Accepter [QA5149 Poupée de Pamela]
 [A IT12885<1][C][G 34,77.33 Eastern Plaguelands]Fouiller *Tête de la poupée de Pamela*, *Flanc gauche de la poupée de Pamela* et *Flanc droit de la poupée de Pamela* dans les bâtiments \\ Ils apparaissent aléatoirement dans l'un des 3 bâtiments de Darrowshire \\ Récupérer [CI12886,1] \\ Récupérer [CI12887,1] \\ Récupérer [CI12888,1]
 [A IT12885<1]Utiliser *Tête de la poupée de Pamela*, *Flanc gauche de la poupée de Pamela* ou *Flanc droit de la poupée de Pamela* pour les combiner en *Poupée de Pamela* \\ [QC5149,1 Poupée de Pamela][UI12886-][UI12887-][UI12888-]

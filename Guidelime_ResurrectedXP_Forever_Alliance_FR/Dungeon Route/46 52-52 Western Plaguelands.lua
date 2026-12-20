@@ -30,7 +30,7 @@ Guidelime.registerGuide([==[
 [OC][L 18.19,84.03 Loch Modan]Parler à *Montagnarde Minigravillon* \\ Rendre [QT3201 Enfin !]
 [OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers le pic des Aigles, dans les Hinterlands \\ (uniquement si vous êtes à Loch Modan)[TAR1572-]
 [OC][L 55.49,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers le pic des Aigles, dans les Hinterlands \\ (uniquement si vous êtes à Forgefer)[TAR1573-]
-[G 11.07,46.15,220 The Hinterlands]Arrive at Aerie Peak. Tick this step if you already reached the Western Plaguelands.
+[G 11.07,46.15,220 The Hinterlands]Arriver au Pic des Aigles. Cocher cette étape si vous avez déjà atteint les Maleterres de l'Ouest.
 [G 9.75,44.47 The Hinterlands]Parler à *Maître des griffons Hachegriffe* \\ Rendre [QT2989 L'autel de Zul]
 [G 14.83,44.57 The Hinterlands]Parler à *Fraggar Tonnemante* \\ Rendre [QT2877 Nettoyer le rocher de l'Affût]
 [OC][G 14.32,42.59 The Hinterlands]Parler à *Long-voyante Maret Gardefeu* \\ Rendre [QT86616 Reconversion de totems]

@@ -61,11 +61,11 @@ Guidelime.registerGuide([==[
 [G 51.65,27.83 Tanaris]Parler à *Fizbuz Mithril*. \\ Rendre [QT95312 Recouvrement] \\ Accepter [QA95321 Les gains de Tazzik]
 [G 67.36,23.98 Tanaris]Vaincre *Tazzik confronté*. Lui parler d'abord s'il n'est pas hostile \\ [QC95321,1 Les gains de Tazzik]
 [G 67.36,23.98 Tanaris]Parler à *Tazzik confronté*. \\ Rendre [QT95321 Les gains de Tazzik]
-[OC]Use the *Crate of Radioactive Refuse* every 30 seconds as you complete the next quest \\ [QC97536,1 Déchets gnomes][UI278194-]
+[OC]Utiliser *Caisse de déchets radioactifs* toutes les 30 secondes pendant que vous faites la quête suivante \\ [QC97536,1 Déchets gnomes][UI278194-]
 [OC]Tuer les *Rocs* croisés pour *Gésiers de roc* en chassant les bandits Wastewander. Ne pas faire de trajet séparé. [QC1452,1 Le Kocktail Kalimdor de Rhapsody]
 [G 63.93,31.6 Tanaris][L 60.14,23.42 Tanaris]Tuer *Bandits Bats-le-désert* et *Larrons Bats-le-désert*. Les fouiller pour leurs *Outres de Bat-le-désert* \\ [QC1690,1 Châtier les Bat-le-désert] \\ [QC1690,2 Châtier les Bat-le-désert] \\ [QC1707,1 Prime de la poche à eau]
 [G 63.93,31.6 Tanaris]Tuer *Bandits Bats-le-désert* et *Larrons Bats-le-désert*. [QC1690,1 Châtier les Bat-le-désert] \\ [QC1690,2 Châtier les Bat-le-désert]
-[G 52.46,28.51 Tanaris]Use the *Crate of Radioactive Refuse* every 30 seconds \\ Complete this as you head back towards Gadgetzan. You must place them a little bit away from Gadgetzan \\ [QC97536,1 Déchets gnomes][UI278194-]
+[G 52.46,28.51 Tanaris]Utiliser *Caisse de déchets radioactifs* toutes les 30 secondes \\ Faire cela en retournant vers Gadgetzan. Vous devez les poser un peu à l'écart de Gadgetzan \\ [QC97536,1 Déchets gnomes][UI278194-]
 [OC][G 52.3,28.92 Tanaris]Aller à l'endroit indiqué
 [OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Déposer les objets suivants à la banque : \\ *Rapport sur la bière brune du Sot* \\ *Gésier de roc* (si vous en avez)[TAR7799-]
 [G 52.46,28.51 Tanaris][G 52.49,28.45 Tanaris]Parler à *Ingénieur en chef Vizisanie* et *Opérateur du robinet Trimballot* \\ Rendre [QT1690 Châtier les Bat-le-désert] \\ Rendre [QT1707 Prime de la poche à eau]

@@ -28,14 +28,14 @@ Guidelime.registerGuide([==[
 [A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus[TAR11800-]
 [A Druid][G 35.34,8.28 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT98397 En route vers Darnassus]
 [A Druid][OC][G 29.47,41.4,20 Darnassus]Traverser le portail violet vers le village de Rut'theran \\ Cocher cette étape si vous êtes déjà au village de Rut'theran ou à Sombrivage.
-[A Druid][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué \\ Tick this step if you are already in Darkshore.
+[A Druid][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué \\ Cocher cette étape si vous êtes déjà à Sombrivage.
 [A Druid][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Auberdine][TAR3838-]
 [G 37.04,44.13 Darkshore]Parler à *Shaussiy l'aubergiste* en bas \\ Lier votre pierre de foyer à [S Auberdine] \\ (ignorer si votre pierre de foyer est déjà liée à Auberdine : cocher l'étape)[TAR6737-]
 [G 37.32,43.64 Darkshore]Parler à *Barithras Lunombrage* \\ Accepter [QA947 La caverne aux champignons] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [G 37.44,41.84 Darkshore]Parler à *Archéologue Hollee* \\ Accepter [QA729 Les absences du Prospecteur]
 [A IT279048][O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT97926 Faire avec les moyens du bord] \\ Pour reporter cette visite facultative, cocher cette étape.
 [A Human,Dwarf,Gnome,Skyborne][O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Accepter [QA4763 La corruption des Noirbois] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
-[A IT12349][O][L 37.39,40.13 Darkshore]Talk to *Thundris Windweaver*. At level 21 or below, take his follow-up before leaving, after handing in the river sample. \\ Rendre [QT4762 La Bondissante] \\ Accepter [QA4763 La corruption des Noirbois] \\ (Skip the accept if you are above level 21) \\ Pour reporter cette visite facultative, cocher cette étape.
+[A IT12349][O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent*. Au niveau 21 ou moins, prendre sa suite avant de partir, après avoir rendu l'échantillon de rivière. \\ Rendre [QT4762 La Bondissante] \\ Accepter [QA4763 La corruption des Noirbois] \\ (sauter l'acceptation si vous êtes au-dessus du niveau 21) \\ Pour reporter cette visite facultative, cocher cette étape.
 [G 38.33,43.04 Darkshore]Parler à *Gershala Murmenuit* \\ Rendre [QT3765 La dépravation au loin]
 [A IT5386>4][O][L 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT986 Un maître perdu] \\ Pour reporter cette visite facultative, cocher cette étape.
 [G 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Accepter [QA2139 Espoir de Tharnariun]
@@ -129,7 +129,7 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ [QC731,1 Le
 [A Herbalism<1][G 31.89,22.53 Ashenvale]Ouvrir *Bottes de plantes* au sol. Les fouiller pour *Cheveus de Bathran* \\ Ils ressemblent à de petits sacs bruns, parfois à moitié enterrés. Ils sont difficiles à voir \\ [QC1010,1 Les Cheveux de Bathran]
 [G 26.43,38.59 Ashenvale]Parler à *Orendil Largefeuille* \\ Rendre [QT1010 Les Cheveux de Bathran] \\ Accepter [QA1020 Jouvence d'Orendil]
 [G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT970 La Tour d'Althalaxx] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
-[OC][QT970 -]Abandonner *La tour d'Althalaxx* (if you skipped collecting the *Gemme d'âme luminescente* above) \\ (si Guidelime réaffiche la ligne précédente qui accepte *La tour d'Althalaxx* après que vous l'ayez abandonnée : cocher cette ligne)
+[OC][QT970 -]Abandonner *La tour d'Althalaxx* (si vous avez ignoré la récupération de *Gemme d'âme luminescente* ci-dessus) \\ (si Guidelime réaffiche la ligne précédente qui accepte *La tour d'Althalaxx* après que vous l'ayez abandonnée : cocher cette ligne)
 [OC]Se rendre à Astranaar
 [G 34.4,48 Ashenvale]Parler à *Daelyshia* \\ Prendre le [P Astranaar] Point de vol[TAR4267-]
 [G 34.67,48.83 Ashenvale]Parler à *Shindrell Prestefeu* \\ Accepter [QA1008 La grève de Zoram]

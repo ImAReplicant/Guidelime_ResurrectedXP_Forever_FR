@@ -20,13 +20,13 @@ Guidelime.registerGuide([==[
 [G 73.37,47.14 Tanaris]Tuer *André Barbe-en-feu*. Le fouiller pour sa *Tête* \\ [QC2875,1 ON RECHERCHE : André Barbe-en-feu]
 [G 71.9,44.92,70 Tanaris][G 74.62,47.73,50 Tanaris][G 75.17,45.84,60 Tanaris][G 72.15,46.76 Tanaris]Tuer *Pirates des mers du Sud*, *Flibustiers des mers du Sud*, *Portefaix des mers du Sud* et *Bretteurs des mers du Sud*. Les fouiller pour leurs *Chapeaux de pirate des mers du Sud* et *Coffre de pirate* \\ Ouvrir *Coffre de pirate* jusqu'à trouver *Horaires des bateaux* \\ Ne pas lancer encore la quête pour *Horaires des bateaux* \\ [QC8366,1 Le racket des Mers du sud] \\ [QC8366,2 Le racket des Mers du sud] \\ [QC8366,3 Le racket des Mers du sud] \\ [QC8366,4 Le racket des Mers du sud] \\ [QC8365,1 Ohé, des chapeaux de pirate !] \\ Récupérer 1x *Horaires des bateaux*[UI9276-]
 [G 71.9,44.92,70 Tanaris]Tuer *Pirates des mers du Sud*, *Flibustiers des mers du Sud*, *Portefaix des mers du Sud* et *Bretteurs*. [QC8366,1 Le racket des Mers du sud] \\ [QC8366,2 Le racket des Mers du sud] \\ [QC8366,3 Le racket des Mers du sud] \\ [QC8366,4 Le racket des Mers du sud]
-[G 72.15,46.76 Tanaris][XP49 Farmer jusqu'au niveau 49] \\ Tuer n'importe quel type de *Pirate des mers du Sud*. Les fouiller pour *Balise de détresse OOX-17/TN* \\ Do not accept the quest for this yet \\ Si vous ne le trouvez pas avant le niveau 49, passer \\ Récupérer 1x *Balise de détresse OOX-17/TN*
+[G 72.15,46.76 Tanaris][XP49 Farmer jusqu'au niveau 49] \\ Tuer n'importe quel type de *Pirate des mers du Sud*. Les fouiller pour *Balise de détresse OOX-17/TN* \\ Ne pas encore accepter la quête pour cela \\ Si vous ne le trouvez pas avant le niveau 49, passer \\ Récupérer 1x *Balise de détresse OOX-17/TN*
 [G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3445 Le Temple englouti] \\ Accepter [QA3444 Le Cercle de pierres]
 [OC][G 41.5,57.8 Tanaris]Se rendre au complexe des Dunemaul
-[OC]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes*. Les fouiller pour *Bracelet brillamment poli* \\ All *Ogres* can drop the *Brilliantly Polished Bangle*, however focus on *Dunemaul Brutes* and *Dunemaul Enforcers* \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes] \\ [QC97530,1 Collecte chez les Cognedunes]
+[OC]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes*. Les fouiller pour *Bracelet brillamment poli* \\ Tous les *Ogres* peuvent lâcher *Bracelet brillamment poli*, mais se concentrer sur *Brutes Cognedunes* et *Massacreurs Cognedunes* \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes] \\ [QC97530,1 Collecte chez les Cognedunes]
 [G 41.5,57.8 Tanaris]Tuer *Gor'marok le Ravageur* \\ Attention : *Gor'marok le Ravageur* peuvent *Enrager* et infliger de gros dégâts très vite \\ [QC5863,3 La base des Cognedunes]
-[G 42.63,55.1,70 Tanaris]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes*. Les fouiller pour *Bracelet brillamment poli* \\ All *Ogres* can drop the *Brilliantly Polished Bangle*, however focus on *Dunemaul Brutes* and *Dunemaul Enforcers* \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes] \\ *Collecte chez les Cognedunes* (facultatif)
-[G 37.83,56.94,70 Tanaris]Kill all *Dunemaul Ogres*. Loot them for the *Brilliantly Polished Bangle* \\ [QC97530,1 Collecte chez les Cognedunes]
+[G 42.63,55.1,70 Tanaris]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes*. Les fouiller pour *Bracelet brillamment poli* \\ Tous les *Ogres* peuvent lâcher *Bracelet brillamment poli*, mais se concentrer sur *Brutes Cognedunes* et *Massacreurs Cognedunes* \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes] \\ *Collecte chez les Cognedunes* (facultatif)
+[G 37.83,56.94,70 Tanaris]Tuer tous les *Ogres Cognedunes*. Les fouiller pour *Bracelet brillamment poli* \\ [QC97530,1 Collecte chez les Cognedunes]
 [OC][G 54.63,70.75,20 Tanaris]Entrer dans la ruche du gouffre béant
 [G 55.96,71.16 Tanaris]Fouiller *Equipement d'analyse de Scrimshank* au sol \\ *Equipement d'analyse de Scrimshank* est à l'intérieur de la ruche \\ [QC10,1 La rédemption de Scrimshank]
 [O][L 60.23,64.71 Tanaris]Parler à *Robot guidé OOX-17/TN* \\ Rendre [QT351 Trouver OOX-17/TN !]
@@ -57,7 +57,7 @@ Guidelime.registerGuide([==[
 [OC][L 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3161 Gahz'ridian]
 [G 30.45,66.15,70 Tanaris]Tuer *Chardonniers noueux* et *Chardonniers tailles-racine* \\ Tuer *Chardonniers collecteurs de rosée*. Les fouiller pour *Glande à rosée remplie* \\ Prioriser *Chardonniers collecteurs de rosée* : le taux de chute de *Glande à rosée remplie* est faible \\ [QC3362,1 La vallée des Chardonniers] \\ [QC3362,2 La vallée des Chardonniers] \\ [QC2605,1 Le gobelin assoiffé]
 [G 30.45,66.15,70 Tanaris]Tuer *Chardonniers noueux* et *Chardonniers tailles-racine*. [QC3362,1 La vallée des Chardonniers] \\ [QC3362,2 La vallée des Chardonniers]
-[OC][L 71.63,75.95 Un'Goro Crater]Travel to Un'Goro Crater
+[OC][L 71.63,75.95 Un'Goro Crater]Se rendre au Cratère d'Un'Goro
 [OC][L 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Accepter [QA4289 Les gorilles d'Un'Goro] \\ Accepter [QA4290 La nourriture de Lar'korwi] \\ Accepter [QA87492 Cristal insolite] \\ (à partir du niveau 50)
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Accepter [QA4289 Les gorilles d'Un'Goro] \\ Accepter [QA4290 La nourriture de Lar'korwi]
 [O]Fouiller *Power Crystals* au sol en quêtant dans le cratère d'Un'Goro \\ Essayer de terminer ceci maintenant, vous monterez vers le refuge de Marshal plus tard \\ Récupérer [CI11186,7] \\ Récupérer [CI11185,7] \\ Récupérer [CI11184,7] \\ Récupérer [CI11188,7]
@@ -89,10 +89,10 @@ Guidelime.registerGuide([==[
 [G 51.06,26.87 Tanaris]Parler à *Saupoudr* \\ Rendre [QT2606 De bon goût] \\ Accepter [QA2641 L'ingrédient secret de Sprinkle]
 [G 50.21,27.48 Tanaris]Parler à *Grand Géomètre Radiésthéflop* \\ Accepter [QA162 L'ascension des silithides]
 [L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers [F Feathermoon]
-[OC]Travel north into Desolace
+[OC]Se diriger vers le nord en Désolace
 [G 43.59,84.93,50 Desolace][G 47.01,86.96,70 Desolace][G 50.48,86.66,50 Desolace]Parler à *Paria centaure* \\ *Paria centaure* patrouille un peu dans le sud de la Désolace \\ Accepter [QA7067 Les instructions du paria]
 [G 62.19,39.62 Desolace]Parler à *Saule* \\ Accepter [QA7028 Forces maléfiques retorses]
-[OC]Start looking for a group for Maraudon as you head to Nijel's Point to accept the quests for the dungeon
+[OC]Commencer à chercher un groupe pour Maraudon en allant au comptoir de Nijel accepter les quêtes du donjon
 [G 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Prendre le [P Desolace] point de vol[TAR6706-]
 [G 64.64,9.25,15 Desolace][G 63.83,10.67 Desolace]Parler à *Gardien Marandis* \\ Accepter [QA7065 Corruption de la terre et de la Graine]
 [G 66.27,6.55 Desolace]Parler à *Aubergiste Lyshaerya* \\ Lier votre pierre de foyer à [S Desolace][TAR11103-]
@@ -136,5 +136,5 @@ Retourner à l'auberge [H Nijel's Point]
 [A Hardcore][OC][G 31.78,45.5 Feralas][L 38.2,24.2 Feralas]Se rendre à Fort Plume-de-lune. Traverser à la nage est plus rapide que d'attendre le bateau
 [A Hardcore][L 30.24,43.25 Feralas][TAR8019-]Parler à *Fyldren Plumelune* \\ Prendre le vol vers [F Ratchet]
 [G 63.74,38.66 The Barrens][G 25.8,73.1,90 Stranglethorn Vale]Aux quais de Cabestan, prendre le bateau pour la baie du Butin. Cocher cette étape si vous arrivez autrement.
-[OC]Abandonner toutes les quêtes de Maraudon que vous n'avez pas terminées \\ Abandonner Fragments d'Ombréclat \\ Abandonner Corruption de la terre et de la Graine \\ Abandonner La corruption de Vylelangue \\ Abandonner Forces maléfiques retorses \\ Abandonner Les instructions du paria \\ Abandonner Légendes de Maraudon \\ (If Guidelime brings back an earlier line that accepts *Corruption of Earth and Seed*, *Vyletongue Corruption*, *Twisted Evils*, *The Pariah's Instructions* or *Legends of Maraudon* once you abandon it: tick that line off)
+[OC]Abandonner toutes les quêtes de Maraudon que vous n'avez pas terminées \\ Abandonner Fragments d'Ombréclat \\ Abandonner Corruption de la terre et de la Graine \\ Abandonner La corruption de Vylelangue \\ Abandonner Forces maléfiques retorses \\ Abandonner Les instructions du paria \\ Abandonner Légendes de Maraudon \\ (si Guidelime réaffiche une ligne antérieure qui accepte *Corruption de la terre et de la Graine*, *La corruption de Vylelangue*, *Forces maléfiques retorses*, *Les instructions du paria* ou *Légendes de Maraudon* après abandon : cocher cette ligne)
 ]==], "RestedXP Forever Donjons (A) FR")

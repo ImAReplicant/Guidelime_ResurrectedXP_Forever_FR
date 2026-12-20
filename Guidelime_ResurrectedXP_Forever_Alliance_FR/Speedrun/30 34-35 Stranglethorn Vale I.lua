@@ -116,8 +116,8 @@ Guidelime.registerGuide([==[
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
 [OC][G 39.03,88.05 Ironforge]Parler à *Maître-maçon Marbresten* \\ Rendre [QT689 Hommage royal]
 [OC]Abandonner la quête « Hommage royal » si vous n'avez pas déjà récolté les éclats de granit à Alterac
-[OC][L 39.03,88.05 Ironforge]Wait for the roleplay to finish before accepting the quest. \\ Parler à *Maître-maçon Marbresten* \\ Accepter [QA700 Hommage royal]
-[OC][L 39.09,56.19 Ironforge]Talk to *King Magni Bronzebeard* in the throne room. \\ Rendre [QT700 Hommage royal]
+[OC][L 39.03,88.05 Ironforge]Attendre la fin du roleplay avant d'accepter la quête. \\ Parler à *Maître-maçon Marbresten* \\ Accepter [QA700 Hommage royal]
+[OC][L 39.09,56.19 Ironforge]Parler à *Roi Magni Barbe-de-bronze* dans la salle du trône. \\ Rendre [QT700 Hommage royal]
 [A Hunter]Continuer avec [LI 35-36 Désolace]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Continuer avec [LI 35-37 Désolace]
 ]==], "RestedXP Forever Speedrun (A) FR")

@@ -7,7 +7,7 @@ Guidelime.registerGuide([==[
 [G 38.37,55.3 Ironforge]Parler à *Historienne royale Archesonus* \\ [QC3702,1 Les ruines fumantes de Thaurissan]
 [G 38.37,55.3 Ironforge]Parler à *Historienne royale Archesonus* \\ Rendre [QT3702 Les ruines fumantes de Thaurissan] \\ Accepter [QA3701 Les ruines fumantes de Thaurissan]
 [OC][G 35.9,60.17 Ironforge]Aller à l'endroit indiqué
-[OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Withdraw the following from your bank (skip if you already withdrew these items): \\ *Trousse de dessin* \\ *Pot de Limon maudit rempli* \\ *Pot de Limon corrompu rempli* \\ *Colis de Janice* \\ *Cuir de dragon noir* (si vous l'avez)[TAR2461-]
+[OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer les objets suivants de votre banque (ignorer si vous les avez déjà retirés) : \\ *Trousse de dessin* \\ *Pot de Limon maudit rempli* \\ *Pot de Limon corrompu rempli* \\ *Colis de Janice* \\ *Cuir de dragon noir* (si vous l'avez)[TAR2461-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 18.1,51.6 Ironforge]Parler à *Brassefeu l'aubergiste* \\ Lier votre pierre de foyer à [S Ironforge][TAR5111-]
 [A Paladin][G 23.14,6.15 Ironforge]Parler à *Brandur Martel-de-fer* \\ [T]Apprendre vos sorts de classe[TAR5149-]
 [A Priest][G 25.21,10.76 Ironforge]Parler à *Toldren Fer-du-fond* \\ [T]Apprendre vos sorts de classe[TAR5143-]
@@ -24,7 +24,7 @@ Guidelime.registerGuide([==[
 [OC][L 35.23,42.58 Searing Gorge]Descendre par le trou dans la fosse aux scories \\ Chercher des membres de groupe pendant le vol pour faire La libération et Prière à Elune. Vous les accepterez bientôt \\ (si vous avez pris La justice des nains)
 [OC][L 41.16,25.54 Searing Gorge]Parler à *Archéologue mourant* \\ Rendre [QT3371 La justice des nains] \\ Accepter [QA3372 La libération] \\ (quête de groupe : facultative, à ignorer en solo)
 [OC][L 41.16,25.54 Searing Gorge]Parler à *Archéologue mourant* \\ Accepter [QA3372 La libération] \\ (quête de groupe : facultative, à ignorer en solo)
-[OC][L 49.9,45.91 Searing Gorge]Exit the Slag Pit \\ (Only if you are in The Slag Pit)
+[OC][L 49.9,45.91 Searing Gorge]Sortir de la fosse aux scories \\ (uniquement si vous êtes dans la fosse aux scories)
 [OC][L 29.14,25.85 Searing Gorge]Ouvrir *Artefact du crépuscule*. Le fouiller pour *Artéfact mystérieux* \\ Sauter sur *Artefact du crépuscule* pour le fouiller \\ Ignorer cette étape si vous ne pouvez pas la terminer \\ [QC3372,1 La libération] \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)
 [OC][L 29.51,26.32 Searing Gorge]Parler à *Zamael Chardelune* \\ Accepter [QA3377 Prière à Elune] \\ Rendre [QA3377-][QT3377 Prière à Elune] \\ Accepter [QA3378 Prière à Elune] \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)
 [OC][L 22.98,37.82 Searing Gorge]Tuer *Chamans noirs du crépuscule*, *Gardefeus du crépuscule*, *Géomanciens du crépuscule* et *Idolâtres du crépuscule*. Les fouiller pour *Prière à Elune* \\ Ignorer cette étape si vous ne pouvez pas la terminer \\ [QC3378,1 Prière à Elune] \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)
@@ -32,9 +32,9 @@ Guidelime.registerGuide([==[
 [OC][L 41.25,25.41 Searing Gorge]Cliquer sur *Autel de Suntara* \\ Rendre [QT3372 La libération] \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)
 [OC][L 41.16,25.54 Searing Gorge]Parler à *Archéologue mourant* \\ Accepter [QA3566 Debout, Obsidion !] \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)
 [OC]Tuer *Lathoric le Noir* et *Obsidion*. Les fouiller pour *Tête de Lathoric le Noir* et *Coeur d'Obsidion* \\ [QC3566,1 Debout, Obsidion !] \\ [QC3566,2 Debout, Obsidion !] \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)
-[OC][L 49.9,45.91 Searing Gorge]Exit the Slag Pit \\ (Only if you are in The Slag Pit)
-[OC][L 37.93,30.86 Searing Gorge]Parler à *Lanie Roseau* \\ Prendre le vol vers les Steppes ardentes \\ (Only if you turned in Extinguish the Firegut) \\ (route groupe : uniquement si vous êtes en groupe)[TAR2941-]
-[OC][L 55.49,47.73 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Fly to Redridge Mountains (Lakeshire) \\ (If you already know the Burning Steppes flight path, fly to Burning Steppes instead and skip the two waypoint steps)
+[OC][L 49.9,45.91 Searing Gorge]Sortir de la fosse aux scories \\ (uniquement si vous êtes dans la fosse aux scories)
+[OC][L 37.93,30.86 Searing Gorge]Parler à *Lanie Roseau* \\ Prendre le vol vers les Steppes ardentes \\ (uniquement si vous avez rendu Exterminer les Brûlentrailles) \\ (route groupe : uniquement si vous êtes en groupe)[TAR2941-]
+[OC][L 55.49,47.73 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers les Carmines (Comté-du-Lac) \\ (si vous connaissez déjà le point de vol des Steppes ardentes, prendre le vol vers les Steppes ardentes à la place et ignorer les deux étapes d'itinéraire)
 [OC][G 78.7,81.1,60 Burning Steppes]Passer par ce point de passage
 [OC][G 77.5,68 Burning Steppes]Se rendre aux Steppes ardentes
 [G 84.33,68.33,65 Burning Steppes]Arriver à Morgan's Vigil, dans les Steppes ardentes.
@@ -45,12 +45,12 @@ Guidelime.registerGuide([==[
 [G 85.82,68.95 Burning Steppes]Parler à *Helendis Ruissecorne* \\ Accepter [QA4182 La menace des draconiens]
 [OC][G 65.24,24.01 Burning Steppes]Se rendre à Crête-de-Flammes
 [G 65.24,24.01 Burning Steppes][G 65.15,23.91 Burning Steppes]Parler à *Brikolette Toutevapeur* et *Maxwort Uberbrille* \\ Accepter [QA4726 L'essence de rejeton] \\ Accepter [QA4296 Tablette des Sept]
-[O][L 81.8,27.8 Burning Steppes][L 91.4,32.6 Burning Steppes][L 89.8,54.6 Burning Steppes][L 81.8,60 Burning Steppes]Tuer *Rejetons noirs*, *Draconides noirs*, *Wyrmides noirs* et un *Drake noir* \\ Find a group for this step if needed. It is a requirement for the Onyxia attunement and needs to be completed for when you run Blackrock Depths soon \\ [QC4182,1 La menace des draconiens] \\ [QC4182,2 La menace des draconiens] \\ [QC4182,4 La menace des draconiens] \\ [QC4182,3 La menace des draconiens]
+[O][L 81.8,27.8 Burning Steppes][L 91.4,32.6 Burning Steppes][L 89.8,54.6 Burning Steppes][L 81.8,60 Burning Steppes]Tuer *Rejetons noirs*, *Draconides noirs*, *Wyrmides noirs* et un *Drake noir* \\ Chercher un groupe pour cette étape si besoin. Elle est nécessaire pour l'attunement d'Onyxia et devra être faite avant les Profondeurs de Blackrock bientôt \\ [QC4182,1 La menace des draconiens] \\ [QC4182,2 La menace des draconiens] \\ [QC4182,4 La menace des draconiens] \\ [QC4182,3 La menace des draconiens]
 [OC][L 81.8,27.8 Burning Steppes][L 91.4,32.6 Burning Steppes][L 89.8,54.6 Burning Steppes][L 81.8,60 Burning Steppes]Utiliser *Draco-Incarcinatrix 900* sur *Rejetons noirs*, puis les tuer. Noter que subir des dégâts interrompt votre incantation \\ Fouiller *Essence de rejeton* au sol après leur mort \\ [QC4726,1 L'essence de rejeton][UI12284-]
 [A IT10575][G 95.07,31.55 Burning Steppes]Parler à *Cyrus Lerepenti* \\ Accepter [QA4022 Un goût de flammes]
 [A IT10575][G 95.07,31.55 Burning Steppes]Parler à *Cyrus Lerepenti* \\ Sélectionner l'option de dialogue : « Je vous présente la preuve de mes actes, Cyrus. » \\ [QC4022,1 Un goût de flammes] \\ Rendre [QT4022 Un goût de flammes]
 [G 90.6,43.6 Burning Steppes]Utiliser *Draco-Incarcinatrix 900* sur *Rejetons noirs*, puis les tuer. Noter que subir des dégâts interrompt votre incantation \\ Fouiller *Essence de rejeton* au sol après leur mort \\ [QC4726,1 L'essence de rejeton][UI12284-]
-[G 90.6,43.6 Burning Steppes]Tuer *Rejetons noirs*, *Draconides noirs*, *Wyrmides noirs* et un *Drake noir* \\ Find a group for this step if needed. It is a requirement for the Onyxia attunement and needs to be completed for when you run Blackrock Depths soon \\ [QC4182,1 La menace des draconiens] \\ [QC4182,2 La menace des draconiens] \\ [QC4182,4 La menace des draconiens] \\ [QC4182,3 La menace des draconiens]
+[G 90.6,43.6 Burning Steppes]Tuer *Rejetons noirs*, *Draconides noirs*, *Wyrmides noirs* et un *Drake noir* \\ Chercher un groupe pour cette étape si besoin. Elle est nécessaire pour l'attunement d'Onyxia et devra être faite avant les Profondeurs de Blackrock bientôt \\ [QC4182,1 La menace des draconiens] \\ [QC4182,2 La menace des draconiens] \\ [QC4182,4 La menace des draconiens] \\ [QC4182,3 La menace des draconiens]
 [OC]Cliquer sur *Reliques de Thaurissan* au sol \\ [QC3701,1 Les ruines fumantes de Thaurissan]
 [G 54.12,40.76 Burning Steppes]Cliquer sur *Tablette des Sept*. Le fouiller pour *Transcription de la tablette* \\ [QC4296,1 Tablette des Sept]
 [G 57.4,36.4 Burning Steppes]Cliquer sur *Reliques de Thaurissan* au sol \\ [QC3701,1 Les ruines fumantes de Thaurissan]
@@ -64,10 +64,10 @@ Guidelime.registerGuide([==[
 [OC][L 84.33,68.33 Burning Steppes]Parler à *Borgus Rudebras* \\ Prendre le vol vers les Carmines [F]Comté-du-Lac[TAR2299-]
 [G 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT4183 Les véritables maîtres] \\ Accepter [QA4184 Les véritables maîtres]
 [A Mage][OC]Se téléporter à Hurlevent
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 25.5,59.42 Redridge Mountains]Aller à l'endroit indiqué \\ (Skip if you are already in Stormwind City)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 25.5,59.42 Redridge Mountains]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Hurlevent)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le vol vers [F]Hurlevent[TAR931-]
 [OC][G 56.72,48.66,8 Stormwind City]Se diriger vers *Facteur royal Bathrilor* à l'étage
-[OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Cuir de dragon noir* \\ (Only if you have not done A Taste of Flame)[TAR2456-]
+[OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Cuir de dragon noir* \\ (uniquement si vous n'avez pas fait Un goût de flammes)[TAR2456-]
 [G 57.18,48.08 Stormwind City]Parler à *Facteur royal Bathrilor* à l'intérieur, au 2e étage \\ Rendre [QT5022 Mieux vaut tard que jamais] \\ Accepter [QA5048 Emma la bonne pâte]
 [G 60.38,56.78 Stormwind City]Parler à *La vieille Emma* à l'intérieur, au 2e étage \\ Elle patrouille parfois dans le quartier des marchands avant de rentrer chez elle (voir la ligne sur votre carte) \\ Rendre [QT5048 Emma la bonne pâte] \\ Accepter [QA5050 Charme porte-bonheur]
 [G 80.19,38.35 Stormwind City]Parler à *Généralissime Bolvar Fordragon* \\ Rendre [QT4184 Les véritables maîtres] \\ Accepter [QA4185 Les véritables maîtres]
@@ -78,14 +78,14 @@ Guidelime.registerGuide([==[
 [OC][G 80.55,70.96,5 Stormwind City]Entrer au QG du SI:7. Monter vers *Maître Mathias Shaw*
 [OC][L 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Rendre [QT6182 Le premier et le dernier] \\ Accepter [QA6183 Honorer la mort] \\ Rendre [QA6183-][QT6183 Honorer la mort] \\ Accepter [QA6184 Flint Shadowmore] \\ (à partir du niveau 56)
 [G 78.44,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Rendre [QT95264 Shaw doit savoir]
-[OC][G 70.96,72.52 Stormwind City]Aller à l'endroit indiqué \\ (Skip if you are already in Westfall)
+[OC][G 70.96,72.52 Stormwind City]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà dans la marche de l'Ouest)
 [OC][L 70.96,72.52 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F]Marche de l'Ouest[TAR352-]
-[OC]Travel to Moonbrook in Westfall
-[G 43.35,67.82 Westfall]Click the *Loose Floorboard* up stairs \\ [QC96337,1 Plus précieux que l'or]
+[OC]Se rendre à Moonbrook dans la marche de l'Ouest
+[G 43.35,67.82 Westfall]Cliquer sur *Plancher mal fixé* à l'étage \\ [QC96337,1 Plus précieux que l'or]
 [G 43.37,67.83 Westfall]Cliquer sur *Malle de Connery* \\ Rendre [QT96337 Plus précieux que l'or]
 [A Mage][OC]Se téléporter à Forgefer
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 56.55,52.64 Westfall]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Forgefer)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 56.55,52.64 Westfall][L 71.29,72.23 Stormwind City]Talk to the nearest *Flight Master* \\ Prendre le vol vers [F]Forgefer[TAR523-][TAR352-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 56.55,52.64 Westfall][L 71.29,72.23 Stormwind City]Parler au *Maître des gryphons* le plus proche \\ Prendre le vol vers [F]Forgefer[TAR523-][TAR352-]
 [G 38.37,55.3 Ironforge]Parler à *Historienne royale Archesonus* \\ Rendre [QT3701 Les ruines fumantes de Thaurissan]
 [G 39.09,56.19 Ironforge]Parler à *Roi Magni Barbe-de-bronze* \\ Accepter [QA4341 Kharan Mighthammer]
 [O][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Votre groupe a besoin de 12 *Clés du coffret à reliques* au total pour *Le Coeur de la montagne*. Acheter les clés manquantes si besoin, ou ignorer cette étape si votre groupe en a assez[TAR9859-][TAR8720-][TAR8671-]
@@ -104,13 +104,13 @@ Guidelime.registerGuide([==[
 [G 65.01,23.76 Burning Steppes]Parler à *John le Loqueteux* \\ [QC4224,1 Les véritables maîtres]
 [G 66.06,21.95 Burning Steppes]Parler à *Yuka Fermevanne* \\ Accepter [QA4136 Ribbly Screwspigot]
 [G 81,46.79 Burning Steppes]Cliquer sur *Monticule de terre* au sommet de la montagne \\ [QC3825,1 Une tête d'ogre au bout d'une pique = une fête]
-[OC]Start looking for a group for a full Blackrock Depths quest run \\ Blackrock Depths is a very convoluted dungeon. In order to complete all quests in the most efficient way, it is required to leave the dungeon midrun to turn in/accept follow up quests so it may all be completed in one run \\ Try to ensure all party members have the same quests and prequests complete, along with 2-3 hours of playtime
+[OC]Commencer à chercher un groupe pour une session complète de quêtes des Profondeurs de Blackrock \\ Les Profondeurs de Blackrock sont un donjon très tortueux. Pour faire toutes les quêtes le plus efficacement possible, il faut sortir du donjon en cours de route pour rendre et accepter les quêtes suivantes, afin de tout finir en une seule session \\ Essayer de vous assurer que tous les membres du groupe ont les mêmes quêtes et pré-quêtes faites, avec 2 à 3 heures devant eux
 [G 84.55,68.68 Burning Steppes]Parler à *Oralius* \\ Rendre [QT3825 Une tête d'ogre au bout d'une pique = une fête]
 [G 84.55,68.68 Burning Steppes]Parler à *Oralius* \\ Accepter [QA4286 Du beau matériel]
 [G 84.74,69.02 Burning Steppes]Parler à *Maréchal Maxwell* \\ Rendre [QT4224 Les véritables maîtres] \\ Accepter [QA4241 Maréchal Windsor]
 [G 85.41,70.06 Burning Steppes]Parler à *Jalinda Brindille* \\ Accepter [QA4262 Grand seigneur Pyron]
 [OC][G 84.33,68.33 Burning Steppes]Aller à l'endroit indiqué
-[OC][L 84.33,68.33 Burning Steppes]Parler à *Borgus Rudebras* \\ Only do this if you have a Mage in your group for Blackrock Depths \\ Skip this step if you do not have a Mage in your group \\ Prendre le vol vers les Carmines [F]Comté-du-Lac[TAR2299-]
+[OC][L 84.33,68.33 Burning Steppes]Parler à *Borgus Rudebras* \\ Ne faire cela que si vous avez un mage dans votre groupe pour les Profondeurs de Blackrock \\ Ignorer cette étape si vous n'avez pas de mage dans votre groupe \\ Prendre le vol vers les Carmines [F]Comté-du-Lac[TAR2299-]
 [OC][L 21.71,44.8 Redridge Mountains]Si votre groupe des Profondeurs de Blackrock a un mage, voler vers Comté-du-Lac et lier votre pierre de foyer à [S Lakeshire] à *Brianna l'aubergiste*. Sinon, garder votre lien de Forgefer.[TAR6727-]
 [O][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le vol vers les Steppes ardentes \\ (uniquement si vous êtes aux Carmines)[TAR931-]
 [A IT10575][G 95.06,31.56 Burning Steppes]Parler à *Cyrus Lerepenti* \\ Sélectionner l'option : « Je vous présente la preuve de mes actes, Cyrus. » \\ Accepter [QA4022 Un goût de flammes] \\ Rendre [QT4022 Un goût de flammes]
@@ -178,7 +178,7 @@ Parler à *Princesse Moira Barbe-de-bronze* \\ Rendre [QT4362 Le destin du Royau
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 [A Softcore][G 32.21,63.27 Ironforge]Parler à *Lieutenant Rotimer* \\ Accepter [QA7261 L'impératif souverain]
 [OC][G 35.9,60.17 Ironforge]Aller à l'endroit indiqué
-[OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Withdraw the following items from your bank, if you banked them: \\ *Everlook Report* (only if you banked it in Winterspring) \\ *Etudes sur la langue des Esprits* (si vous l'avez) \\ *Pique de Jaron* (si vous l'avez) \\ All 4 *Relic Fragments* (If you have it)[TAR2461-]
+[OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer les objets suivants de votre banque, si vous les y avez déposés : \\ *Rapport de Long-guet* (seulement si vous l'avez déposé au Berceau-de-l'Hiver) \\ *Etudes sur la langue des Esprits* (si vous l'avez) \\ *Pique de Jaron* (si vous l'avez) \\ Les 4 *Fragments de relique* (si vous l'avez)[TAR2461-]
 [OC][L 74.08,48.21 Ironforge]Parler à *Bubulo Acerbus* \\ Faire les quêtes de tissu de Gnomeregan. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7807-][QT7807 Un don de laine] \\ Rendre [QA7808-][QT7808 Un don de soie] \\ Rendre [QA7809-][QT7809 Un don de tisse-mage] \\ Rendre [QA7811-][QT7811 Un don d'étoffe runique]
 [OC][L 43.22,31.57 Ironforge]Parler à *Mistina Targe-acier* \\ Faire les quêtes de tissu de Forgefer. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7802-][QT7802 Un don de laine] \\ Rendre [QA7803-][QT7803 Un don de soie] \\ Rendre [QA7804-][QT7804 Un don de tisse-mage] \\ Rendre [QA7805-][QT7805 Un don d'étoffe runique]
 [A Paladin][G 23.14,6.15 Ironforge]Parler à *Brandur Martel-de-fer* \\ [T]Apprendre vos sorts de classe[TAR5149-]

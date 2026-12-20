@@ -5,7 +5,7 @@ Guidelime.registerGuide([==[
 [NX 36-37 Vallée de Strangleronce II]
 [G 26.35,73.56 Stranglethorn Vale]Parler à *Maître des quais Lozouïe* \\ Rendre [QT1180 Mécénat gobelin] \\ Accepter [QA1181 Mécénat gobelin]
 [G 27.6,77.48 Stranglethorn Vale]Parler à *Scooty* \\ Rendre [QT2904 Une jolie pagaille]
-[OC][L 27.37,74.08 Stranglethorn Vale]Parler à *Caravanier Ruzzgot* \\ Rendre [QT1040 Passage à Baie-du-Butin] \\ Accepter [QA1041 La route de la caravane] \\ (Only if you turned in Velinde's Effects)
+[OC][L 27.37,74.08 Stranglethorn Vale]Parler à *Caravanier Ruzzgot* \\ Rendre [QT1040 Passage à Baie-du-Butin] \\ Accepter [QA1041 La route de la caravane] \\ (uniquement si vous avez rendu Les effets personnels de Velinde)
 [A IT213127][G 28.27,76.36 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Notes mystiques partielles* pour lancer la quête \\ Accepter [QA95384 Notes mystiques partielles] \\ Rendre [QT95384 Notes mystiques partielles][UI213127-]
 [G 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Accepter [QA605 Les éclats bleus chantants] \\ (ignorer si vous êtes au-dessus du niveau 35 : cocher l'étape)
 [G 27.04,77.31 Stranglethorn Vale]Parler à *Aubergiste Tôlardier* \\ Lier votre pierre de foyer à [S Booty Bay][TAR6807-]
@@ -65,16 +65,16 @@ Guidelime.registerGuide([==[
 [G 35.66,10.81 Stranglethorn Vale][G 35.62,10.62 Stranglethorn Vale][G 35.56,10.55 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.*, *Ajeck Rouack* et *Sire S. J. Erlgadin* \\ Rendre [QT194 Contrôler la population des raptors] \\ Accepter [QA195 Contrôler la population des raptors] \\ Rendre [QT187 Maîtrise de la chasse au tigre] \\ Accepter [QA188 Maîtrise de la chasse au tigre] \\ Rendre [QT191 Maîtrise de la chasse à la panthère] \\ Accepter [QA192 Maîtrise de la chasse à la panthère]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC]Se rendre au bois de la Pénombre
 [A Mage][OC]Se rendre au bois de la Pénombre
-[OC][L 72.6,46.8 Duskwood]Parler à *Greffier Daltry* dans l'hôtel de ville \\ Rendre [QT1041 La route de la caravane] \\ Accepter [QA1042 La famille Carevin] \\ (Only if you turned in Passage to Booty Bay)
-[OC][L 75.2,48.8 Duskwood]Parler à *Jonathan Carevin* \\ Rendre [QT1042 La famille Carevin] \\ Accepter [QA1043 La Faux d'Elune] \\ (Only if you turned in Passage to Booty Bay)
-[OC][L 73.2,76.19 Duskwood]Se rendre à Roland's Doom \\ (Only if you turned in Passage to Booty Bay)
-[OC][L 73.53,79.14 Duskwood]Cliquer sur *Monticule de poussière* au fond de la grotte \\ [QC1043,1 La Faux d'Elune] \\ (Only if you turned in Passage to Booty Bay)
-[OC][L 75.2,48.8 Duskwood]Se rendre à Sombre-Comté \\ (Only if you turned in Passage to Booty Bay)
-[OC][L 75.2,48.8 Duskwood]Parler à *Jonathan Carevin* \\ Rendre [QT1043 La Faux d'Elune] \\ (Only if you turned in Passage to Booty Bay)
+[OC][L 72.6,46.8 Duskwood]Parler à *Greffier Daltry* dans l'hôtel de ville \\ Rendre [QT1041 La route de la caravane] \\ Accepter [QA1042 La famille Carevin] \\ (uniquement si vous avez rendu Passage à Baie-du-Butin)
+[OC][L 75.2,48.8 Duskwood]Parler à *Jonathan Carevin* \\ Rendre [QT1042 La famille Carevin] \\ Accepter [QA1043 La Faux d'Elune] \\ (uniquement si vous avez rendu Passage à Baie-du-Butin)
+[OC][L 73.2,76.19 Duskwood]Se rendre à Roland's Doom \\ (uniquement si vous avez rendu Passage à Baie-du-Butin)
+[OC][L 73.53,79.14 Duskwood]Cliquer sur *Monticule de poussière* au fond de la grotte \\ [QC1043,1 La Faux d'Elune] \\ (uniquement si vous avez rendu Passage à Baie-du-Butin)
+[OC][L 75.2,48.8 Duskwood]Se rendre à Sombre-Comté \\ (uniquement si vous avez rendu Passage à Baie-du-Butin)
+[OC][L 75.2,48.8 Duskwood]Parler à *Jonathan Carevin* \\ Rendre [QT1043 La Faux d'Elune] \\ (uniquement si vous avez rendu Passage à Baie-du-Butin)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 77.49,44.29 Duskwood][TAR2409-]Parler à *Felicia Maline* \\ Prendre le vol vers [F Hurlevent]
 [A Mage][OC][G 53.01,86.64 Stormwind City]Se téléporter à Hurlevent
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe[TAR5498-][TAR5497-]
-[A Mage][G 48.71,87.62 Stormwind City]Parler à *Grand sorcier Andromath* dans la tour des mages \\ Rendre [QT92489 Puissance accablante] \\ If you have not finished this quest, tick this step.
+[A Mage][G 48.71,87.62 Stormwind City]Parler à *Grand sorcier Andromath* dans la tour des mages \\ Rendre [QT92489 Puissance accablante] \\ Si vous n'avez pas terminé cette quête, cocher cette étape.
 [A Mage][O][L 31.24,62.82 Stormwind City]Parler à *Shylamiir* \\ Rendre [QT92456 Un échantillon vert]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Rapport de Farren* \\ *Lettre astucieusement codée* \\ *Granit d'Alterac* \\ *Breuvage de respiration aquatique* (si vous en avez un)[TAR2456-]
@@ -83,9 +83,9 @@ Guidelime.registerGuide([==[
 [OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Déposer tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés[TAR2456-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter *Breuvage de respiration aquatique* à l'hôtel des ventes pour *Pêche aux perles* (ignorer et cocher cette étape si vous ignorez *Pêche aux perles*, s'il n'y en a pas à l'hôtel des ventes, ou si vous groupez avec un chaman ou un démoniste) \\ Récupérer [CI5996,1][TAR15659-]
 [A Druid][OC][L 61.16,70.68 Stormwind City]La forme aquatique couvre *Pêche aux perles*, donc *Breuvage de respiration aquatique* de *Commissaire-priseur Jaxon* est facultatif
-[A Shaman][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Buy some *Shiny Fish Scales* from the Auction House (buy a stack of 20 if cheap; skip/tick if none are available) \\ Récupérer [CI17057,10][TAR15659-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 48.71,87.62 Stormwind City]Parler à *Grand sorcier Andromath* dans la tour des mages \\ Rendre [QT92489 Puissance accablante] \\ If you have not finished this quest, tick this step.
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 31.24,62.82 Stormwind City]Parler à *Shylamiir* \\ Rendre [QT92456 Un échantillon vert] \\ If you have not finished this quest, tick this step.
+[A Shaman][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter quelques *Ecailles de poisson brillantes* à l'hôtel des ventes (acheter une pile de 20 si c'est donné ; ignorer/cocher s'il n'y en a pas) \\ Récupérer [CI17057,10][TAR15659-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 48.71,87.62 Stormwind City]Parler à *Grand sorcier Andromath* dans la tour des mages \\ Rendre [QT92489 Puissance accablante] \\ Si vous n'avez pas terminé cette quête, cocher cette étape.
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 31.24,62.82 Stormwind City]Parler à *Shylamiir* \\ Rendre [QT92456 Un échantillon vert] \\ Si vous n'avez pas terminé cette quête, cocher cette étape.
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent
 [A Paladin][G 49.71,48.63,10 Stormwind City][G 49.6,49.83 Stormwind City]Parler à *Arthur le Fidèle* \\ [T]Apprendre vos sorts de classe[TAR5491-]
 [A Priest][G 49.5,45.22 Stormwind City]Parler à *Frère Joshua* \\ [T]Apprendre vos sorts de classe[TAR5489-]
@@ -110,7 +110,7 @@ Guidelime.registerGuide([==[
 [OC][G 39.03,88.05 Ironforge]Parler à *Maître-maçon Marbresten* \\ Rendre [QT689 Hommage royal]
 [OC]Abandonner la quête « Hommage royal » si vous n'avez pas déjà récolté les éclats de granit à Alterac
 [OC][L 39.03,88.05 Ironforge]Si vous venez de rendre les éclats de granit, attendre la fin du roleplay \\ Parler à *Maître-maçon Marbresten* \\ Accepter [QA700 Hommage royal]
-[OC][L 39.09,56.19 Ironforge]Talk to *King Magni Bronzebeard* in the throne room. \\ Rendre [QT700 Hommage royal]
+[OC][L 39.09,56.19 Ironforge]Parler à *Roi Magni Barbe-de-bronze* dans la salle du trône. \\ Rendre [QT700 Hommage royal]
 [A Warrior][OC]Ne faire cette étape que si vous prévoyez de terminer la chaîne de quêtes *Hache tourbillon*. Sinon l'ignorer
 [A Warrior][OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Austrivage[TAR1573-]
 [A Warrior][G 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ Rendre [QT1791 La Vigie des vents] \\ Accepter [QA1712 Cyclonien]
@@ -121,10 +121,10 @@ Guidelime.registerGuide([==[
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Booty Bay] \\ Acheter nourriture/eau si nécessaire
 [OC][G 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Rendre [QT605 Les éclats bleus chantants]
 [G 27,77.12 Stranglethorn Vale][G 26.94,77.21 Stranglethorn Vale]Parler à *Kebok* et *Krazek* à l'étage, au dernier niveau \\ Rendre [QT213 Une ponction musclée] \\ Accepter [QA189 Oreilles de Bloodscalp] \\ Rendre [QT201 L'enquête au camp] \\ Rendre [QT210 La cuisine de Krazeck]
-[O][L 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* \\ Accepter [QA622 La cocotte du caporal Kaleb] \\ (After turning in Favor for Krazek)
+[O][L 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* \\ Accepter [QA622 La cocotte du caporal Kaleb] \\ (après avoir rendu Un service pour Krazek)
 [A IT4278>3][G 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* \\ Accepter [QA627 Un service pour Krazek] \\ Rendre [QT627 Un service pour Krazek] \\ Accepter [QA622 La cocotte du caporal Kaleb]
-[G 27.23,76.87 Stranglethorn Vale]Parler à *Baron Revilgaz* \\ Rendre [QT1182 Mécénat gobelin] \\ Rendre [QT578 La Pierre des marées] \\ Accepter [QA601 Les élémentaires d'eau] \\ On the default route, tick the optional *Goblin Sponsorship* step below before speaking to *Baron Revilgaz*.
-[O][L 27.23,76.87 Stranglethorn Vale]Parler à *Baron Revilgaz* \\ Accepter [QA1183 Mécénat gobelin] \\ (Only needed if you plan to manually select the optional *35-36 Desolace* chapter; the default route skips it.)
+[G 27.23,76.87 Stranglethorn Vale]Parler à *Baron Revilgaz* \\ Rendre [QT1182 Mécénat gobelin] \\ Rendre [QT578 La Pierre des marées] \\ Accepter [QA601 Les élémentaires d'eau] \\ Sur l'itinéraire par défaut, cocher l'étape facultative *Mécénat gobelin* ci-dessous avant de parler à *Baron Revilgaz*.
+[O][L 27.23,76.87 Stranglethorn Vale]Parler à *Baron Revilgaz* \\ Accepter [QA1183 Mécénat gobelin] \\ (nécessaire seulement si vous comptez sélectionner manuellement le chapitre facultatif *35-36 Désolace* ; l'itinéraire par défaut l'ignore.)
 [A IT213127][G 28.27,76.36 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Notes mystiques partielles* pour lancer la quête \\ Accepter [QA95384 Notes mystiques partielles] \\ Rendre [QT95384 Notes mystiques partielles][UI213127-]
 [G 28.29,77.59 Stranglethorn Vale]Parler à *Drizzlik* \\ Rendre [QT575 L'offre et la demande] \\ Accepter [QA577 Un peu d'assemblage est nécessaire]
 [G 28.14,78.11 Stranglethorn Vale]Parler à *Glyx Bonbouilleur* \\ [V]Acheter *Potions de soins supérieures* chez lui s'il en a[TAR2848-]

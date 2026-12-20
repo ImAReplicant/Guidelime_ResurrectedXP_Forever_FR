@@ -65,7 +65,7 @@ Guidelime.registerGuide([==[
 [OC]Retourner en courant à Gadgetzan, à Tanaris
 [A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits de Gadgetzan une fois à Tanaris[TAR6491-]
 [G 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Rendre [QT4496 Fiasco dans la jungle]
-[OR][G 45.5,24.5 Un'Goro Crater]Return to Un'Goro Crater and loot *Un'Goro Soil* on the ground until you hold 20 (you need them for Jenal in Darnassus) \\ Récupérer [QA3764-][CI11018,20]
+[OR][G 45.5,24.5 Un'Goro Crater]Retourner au Cratère d'Un'Goro et fouiller *Humus d'Un'Goro* au sol jusqu'à en avoir 20 (vous en avez besoin pour Jenal à Darnassus) \\ Récupérer [QA3764-][CI11018,20]
 [OC][G 52.3,28.92 Tanaris]Aller à l'endroit indiqué
 [OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Retirer les objets suivants de votre banque : \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Eau de puits de lune purifiée* \\ *Plumes de chouettard lunaires* (si vous les avez) \\ *Epée d'entraînement de Linken*[TAR7799-]
 [A Warrior,Rogue]Retourner à l'auberge [H Ratchet] \\ Acheter de la nourriture si nécessaire

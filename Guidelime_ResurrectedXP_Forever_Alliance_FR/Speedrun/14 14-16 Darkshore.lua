@@ -40,7 +40,7 @@ Guidelime.registerGuide([==[
 [OC][G 35.74,43.71,12 Darkshore]Se diriger vers *Cerellean Blanchegriffe* sur le quai
 [G 35.74,43.71 Darkshore]Parler à *Cerellean Blanchegriffe* \\ Accepter [QA963 Un amour éternel]
 [O][L 33.59,40.36 Darkshore][L 30.94,45.79 Darkshore][L 33.03,48.13 Darkshore]Tuer *Batteurs de Sombrivage*. Les fouiller pour leurs *Yeux de batteur* \\ [QC1001,1 Bigobox 411]
-[OC][G 31.84,46.3,40 Darkshore]Swim out to the *Skeletal Sea Turtle*
+[OC][G 31.84,46.3,40 Darkshore]Nager jusqu'à *Squelette de tortue de mer*
 [G 31.84,46.3 Darkshore]Ouvrir *Squelette de tortue de mer*. Le fouiller pour *Restes de tortue de mer* \\ [QC4681,1 Echouage]
 [OC][L 36.1,44.93 Darkshore]Parler à *Gubber Blump* \\ Accepter [QA1138 Fruit de la mer] \\ (à partir du niveau 15)
 [G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4681 Echouage]
@@ -140,7 +140,7 @@ Guidelime.registerGuide([==[
 [A Druid][OC][L 37.7,43.39 Darkshore]Retourner à Auberdine \\ (si vous avez déjà rendu Le cristal rouge)
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Druid][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4813 Les fragments à l'intérieur] (choisir *Bâton de chêne-grive* (récompense 3))
 [A NightElf,Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4813 Les fragments à l'intérieur] (choisir *Bâton de chêne-grive* (récompense 3))
-[A NightElf,Rogue][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4813 Les fragments à l'intérieur] (choose *Curvewood Dagger* (reward 2) to save a *Dagger* for your *Poisons* quest later)
+[A NightElf,Rogue][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4813 Les fragments à l'intérieur] (choisir *Dague de Curvewood* (récompense 2) pour garder un *Dague* pour votre quête *Poisons* plus tard)
 [A Warrior,Druid][A IT15397][OC]Équiper *Bâton de chêne-grive* \\ (si c'est une amélioration)[UI15397-]
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Druid][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Rendre [QT982 Océan profond, mer immense]
 [A NightElf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Rendre [QT982 Océan profond, mer immense]

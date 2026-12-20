@@ -46,7 +46,7 @@ Guidelime.registerGuide([==[
 [G 61.21,66.28 Teldrassil]Fouiller *Les graines de sylvain* sur les petits sylvains ici. \\ [QC918,1 Les graines de sylvain]
 [G 60.9,68.49 Teldrassil]Parler à *Denalan* \\ Rendre [QT918 Les graines de sylvain] \\ Accepter [QA922 Rellian Greenspyre] \\ Rendre [QT919 Les pousses de sylvain]
 [OC][G 68.02,59.66,120 Teldrassil]Se rendre au village de Starbreeze
-[G 68.02,59.66 Teldrassil]Ouvrir *Commode de Tallonkai*. Le fouiller pour *Capturêve d'émeraude* \\ Try to finish looting the *Owl Feathers* on the owls next to the Furbolgs \\ *Les commandements de Zenn* (facultatif) \\ [QC2438,1 Le Capturêve d'émeraude]
+[G 68.02,59.66 Teldrassil]Ouvrir *Commode de Tallonkai*. Le fouiller pour *Capturêve d'émeraude* \\ Essayer de finir de fouiller *Plumes de Hibou Strigids* sur les chouettes près des furbolgs \\ *Les commandements de Zenn* (facultatif) \\ [QC2438,1 Le Capturêve d'émeraude]
 [G 66.26,58.52 Teldrassil]Parler à *Gaerolas Talvethren* à l'étage \\ Rendre [QT475 Une brise étrange] \\ Accepter [QA476 La corruption des Pins-tordus]
 [G 63.38,58.1 Teldrassil]Utiliser *Fiole de jade remplie* au puits de lune du village de Starbreeze \\ [QC929,1 La couronne de la Terre]
 [G 59.14,60.91 Teldrassil][G 58.22,56.32 Teldrassil]Tuer *Sabres-de-nuit*. Les fouiller pour leurs *Crocs* et *Peaux* \\ Tuer *Hibous Strigids*. Les fouiller pour leurs *Plumes* \\ Tuer *Rôdeuses Tissebois*. Les fouiller pour leur *Soie* \\ Garder *Petits œufs* et *Petites pattes d'araignée* pour monter *Cuisine* plus tard \\ =========================================== \\ Ignorer cette étape s'il n'y a pas de monstres à proximité pour valider l'objectif ! \\ *Fourrures soyeuses de sabre-de-nuit* (facultatif) \\ [QC488,1 Les commandements de Zenn] \\ [QC488,2 Les commandements de Zenn] \\ [QC488,3 Les commandements de Zenn]
@@ -172,7 +172,7 @@ Guidelime.registerGuide([==[
 [A NightElf,Druid][G 35.38,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* au niveau intermédiaire \\ Accepter [QA5921 Reflet-de-Lune]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 40.6,89.6 Darnassus]Parler à *Sentinelle Dalia Lamesoleil* \\ Accepter [QA98067 Regard des Sentinelles]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Parler à *Prêtresse A'moora* à l'étage \\ Accepter [QA2518 Les larmes de la Lune]
-[A Priest][L 39.52,81.2 Darnassus]Parler à *Prêtresse Alathea* à l'étage \\ Accept and turn in *Stars of Elune* to learn *Starshards* (tick when done)[TAR11401-]
+[A Priest][L 39.52,81.2 Darnassus]Parler à *Prêtresse Alathea* à l'étage \\ Accepter et rendre *Etoiles d'Elune* pour apprendre *Eclats stellaires* (cocher une fois fait)[TAR11401-]
 [A NightElf,Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ Ce sera dans votre grimoire
 [A NightElf,Druid][G 56.21,30.64 Moonglade]Parler à *Dendrite Brasétoile* à l'étage \\ Rendre [QT5921 Reflet-de-Lune] \\ Accepter [QA5929 L'esprit du Grand ours]
 [A NightElf,Druid][G 39.17,27.42 Moonglade]Parler à *Esprit du Grand ours* \\ [QC5929,1 L'esprit du Grand ours]

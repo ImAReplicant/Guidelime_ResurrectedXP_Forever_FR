@@ -28,7 +28,7 @@ Guidelime.registerGuide([==[
 [G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1054 Diminution de la menace] \\ Accepter [QA1024 Le nettoyage selon Raene] \\ Accepter [QA1025 Une défense agressive]
 [G 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Accepter [QA1035 Le lac Tombeciel]
 [G 53.53,46.21 Ashenvale]Parler à *Shael'dryn* \\ Rendre [QT1024 Le nettoyage selon Raene] \\ Accepter [QA1026 Le nettoyage selon Raene]
-[OC][L 55,32.8 Ashenvale]Tuer *Anciens flétris* et *Anciens affolés*. Les fouiller pour *Clé en bois* \\ Récupérer [CI5475,1] \\ (If you took Raene's Cleansing)
+[OC][L 55,32.8 Ashenvale]Tuer *Anciens flétris* et *Anciens affolés*. Les fouiller pour *Clé en bois* \\ Récupérer [CI5475,1] \\ (si vous avez pris Le nettoyage selon Raene)
 [G 54.42,35.4 Ashenvale]Ouvrir *Coffre usé*. Le fouiller pour *Hampe en fer* \\ [QC1026,1 Le nettoyage selon Raene]
 [OC][G 53.44,36.13,15 Ashenvale]Passer par ce point de passage
 [OC][G 52.7,37.76,20 Ashenvale]Monter ici pour un raccourci
@@ -73,7 +73,7 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [OC][L 51.44,75 Ashenvale]Se diriger vers *Krolg* \\ (uniquement si vous êtes sur Le nettoyage selon Raene)
 [OC]Utiliser *Bâtonnet de transformation de Dartol* pour vous transformer en furbolg \\ (uniquement si vous êtes sur Le nettoyage selon Raene)[UI5462-]
 [G 50.84,75.07 Ashenvale]Parler à *Krolg* \\ Vous devez utiliser *Bâtonnet de transformation de Dartol* pour vous transformer en furbolg avant de parler à *Krolg* \\ Rendre [QT1045 Le nettoyage selon Raene] \\ Accepter [QA1046 Le nettoyage selon Raene][UI5462-]
-[OC][L 36.61,49.58 Ashenvale]Travel toward *Raene Wolfrunner* in Astranaar \\ (If you took Raene's Cleansing)
+[OC][L 36.61,49.58 Ashenvale]Se diriger vers *Raene Mène-loup* à Astranaar \\ (si vous avez pris Le nettoyage selon Raene)
 [G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1046 Le nettoyage selon Raene] \\ Ce rendu donne 3050 xp et consomme *Bâtonnet de transformation de Dartol*. Si vous gardez la baguette, abandonner cette dernière partie puis cocher la récupération de *Krolg* réapparue pour Le nettoyage selon Raene. Continuer vers *Illiyana*.
 [G 21.73,53.34 Ashenvale]Parler à *Illiyana* \\ Rendre [QT1032 Mort aux satyres !]
 [O][L 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT1140 La Tour d'Althalaxx]
@@ -91,9 +91,9 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [A Rogue][OC][L 36.99,21.9 Darnassus]Parler à *Syurna* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 30)[TAR4163-]
 [A Warrior,Rogue][O]Retourner à l'auberge [H Menethil Harbor] (uniquement si votre pierre de foyer est prête et liée au port de Menethil) \\ Sinon prendre le portail violet vers le village de Rut'theran, prendre le vol vers Auberdine et le bateau vers le port de Menethil \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Warlock,Druid][O]Retourner à l'auberge [H Menethil Harbor] (uniquement si votre pierre de foyer est prête et liée au port de Menethil) \\ Sinon prendre le portail violet vers le village de Rut'theran, prendre le vol vers Auberdine et le bateau vers le port de Menethil \\ Acheter nourriture/eau si nécessaire
-[A Shaman][OC][L 65.5,76 Wetlands]Monter la rampe vers *Hervdana Saegrund* dans la grotte \\ (Only if you turned in Call of Water)
+[A Shaman][OC][L 65.5,76 Wetlands]Monter la rampe vers *Hervdana Saegrund* dans la grotte \\ (uniquement si vous avez rendu L'appel de l'eau)
 [A Shaman][OC][L 65.77,76.54 Wetlands]Parler à *Hervdana Saegrund* \\ Rendre [QT94500 L'appel de l'eau] \\ Accepter [QA94501 L'appel de l'eau] \\ (uniquement si vous avez rendu la partie précédente)
-[A Shaman][OC][L 41.77,19.03 Loch Modan]Retourner à *Norric Lochthane*, à Loch Modan, par le sentier de Dun Algaz \\ (Only if you turned in Call of Water)
+[A Shaman][OC][L 41.77,19.03 Loch Modan]Retourner à *Norric Lochthane*, à Loch Modan, par le sentier de Dun Algaz \\ (uniquement si vous avez rendu L'appel de l'eau)
 [A Shaman][OC][L 41.77,19.03 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT94501 L'appel de l'eau] \\ Accepter [QA94502 L'appel de l'eau] \\ (uniquement si vous avez rendu la partie précédente)
 [A Shaman][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers Forgefer \\ (uniquement si vous êtes à Loch Modan)[TAR1572-]
 ]==], "RestedXP Forever Donjons (A) FR")

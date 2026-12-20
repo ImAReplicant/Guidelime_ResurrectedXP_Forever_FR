@@ -56,7 +56,7 @@ Guidelime.registerGuide([==[
 [A Cooking<50][A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 27.33,56.7 Loch Modan]Continuer à farmer *Troggs* jusqu'à ce que *Pierre de foyer* soit prêt \\ (uniquement si votre pierre de foyer est en recharge)
 [A Cooking<50][A Human,Warrior][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
 [A Cooking<50][A Human,Warrior][OC][L 65.9,88.41 Ironforge]À Forgefer, parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
-[A Cooking<50][A Human,Warrior][OC][L 62,89.6 Ironforge]Parler à *Bixi Oscillognon* \\ Apprendre [LE SP2567 1] (Thrown)[TAR13084-]
+[A Cooking<50][A Human,Warrior][OC][L 62,89.6 Ironforge]Parler à *Bixi Oscillognon* \\ Apprendre [LE SP2567 1] (Armes de jet)[TAR13084-]
 [A Cooking<50][OC]Depuis Loch Modan ou Forgefer, retourner à l'auberge vers [H Stormwind City]
 [A Hunter][A Cooking<1][OC][G 61.16,70.68,180 Stormwind City]Se rendre au quartier des marchands pour vos courses à Hurlevent. Si vous êtes déjà à la marche de l'Ouest ou à Sombrivage, cocher cette étape.
 [A Hunter][A Cooking1][A Cooking<50][G 64.84,72.16 Stormwind City]Parler à *Thurman Mullby* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez lui \\ Sert à fabriquer *Feux de camp basiques* sur les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1285-]
@@ -64,13 +64,13 @@ Guidelime.registerGuide([==[
 [A Cooking50][A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 27.33,56.7 Loch Modan]Continuer à farmer *Troggs* jusqu'à ce que *Pierre de foyer* soit prêt \\ (uniquement si votre pierre de foyer est en recharge)
 [A Cooking50][A Human,Warrior][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
 [A Cooking50][A Human,Warrior][OC][L 65.9,88.41 Ironforge]À Forgefer, parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
-[A Cooking50][A Human,Warrior][OC][L 62,89.6 Ironforge]Parler à *Bixi Oscillognon* \\ Apprendre [LE SP2567 1] (Thrown)[TAR13084-]
+[A Cooking50][A Human,Warrior][OC][L 62,89.6 Ironforge]Parler à *Bixi Oscillognon* \\ Apprendre [LE SP2567 1] (Armes de jet)[TAR13084-]
 [A Cooking50][OC]Depuis Loch Modan ou Forgefer, retourner à l'auberge vers [H Stormwind City]
 [A Hunter][A Cooking50][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Acheter les objets suivants pour rendre plus vite vos quêtes à la marche de l'Ouest et à Sombrivage : \\ *Viande de trotteur* \\ *Mérou de Sombrivage* \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6][TAR15659-]
 [A Warrior,Paladin][OC][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Apprendre Épées à deux mains[TAR11867-]
 [A Rogue][OC][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Apprendre Épées à une main[TAR11867-]
 [A Priest][OC][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Apprendre Bâtons[TAR11867-]
-[A Mage,Warlock][OC][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Train 1h Swords and Staves if you skipped them earlier[TAR11867-]
+[A Mage,Warlock][OC][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Apprendre Épées à une main et Bâtons si vous les avez ignorés plus tôt[TAR11867-]
 [OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Rendre [QT6261 Dungar Longdrink] \\ (à partir du niveau 15)
 [OR][A Priest,Warlock][G 52.86,74.82 Stormwind City]Parler à *Ardwyn Cailen* \\ Acheter *Baguette de fonte* chez elle ou chercher *Grande baguette magique* à l'hôtel des ventes \\ Récupérer [CI5208,1] ou [CI11288,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR1312-]
 [A Priest,Warlock][A IT11288][O]Au niveau 13 ou plus, équiper *Grande baguette magique* si c'est l'amélioration choisie. Cocher ce rappel si vous l'avez déjà équipée ou choisi une autre baguette.[UI11288-]

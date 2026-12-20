@@ -7,9 +7,9 @@ Guidelime.registerGuide([==[
 [A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]Si *C'est dangereux d'y aller seul* est terminée, parler à *Nébul Danseciel* \\ Prendre le vol vers le cratère d'Un'Goro [F Refuge des Marshal][TAR15177-]
 [A Softcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
 [OC]Abandonner *C'est dangereux d'y aller seul* UNIQUEMENT si elle est encore incomplète et que vous l'ignorez — si elle est terminée, la garder pour le rendu facultatif de *Linken*
-[O][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* si *Le pion prend la reine* est prête ou s'il vous manque sa suite \\ Rendre [QT4507 Le pion prend la reine] \\ Accepter [QA4508 Le calme avant la tempête] \\ If you are in Silithus or Un'Goro and the Tanaris travel step is hidden, use *Cloud Skydancer* or *Gryfe* to reach Gadgetzan first.
+[O][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* si *Le pion prend la reine* est prête ou s'il vous manque sa suite \\ Rendre [QT4507 Le pion prend la reine] \\ Accepter [QA4508 Le calme avant la tempête] \\ Si vous êtes à Silithus ou à Un'Goro et que l'étape de trajet de Tanaris est masquée, utiliser *Nébul Danseciel* ou *Gryfe* pour rejoindre Gadgetzan d'abord.
 [OC]Abandonner *Le pion prend la reine* uniquement si elle est incomplète et que vous l'ignorez.
-[A IT11179<1][OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Nébul Danseciel* ou *Gryfe* \\ Choose the flight to *Gadgetzan*, Tanaris[TAR15177-][TAR10583-]
+[A IT11179<1][OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Nébul Danseciel* ou *Gryfe* \\ Choisir le vol vers *Gadgetzan*, Tanaris[TAR15177-][TAR10583-]
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Rendre [QT4504 Ultra collant]
 [A Warrior,Rogue]Retourner à l'auberge [H Everlook] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Everlook] \\ Acheter nourriture/eau si nécessaire
@@ -21,8 +21,8 @@ Guidelime.registerGuide([==[
 [O][L 61.63,38.61 Winterspring]Parler à *Felnok Ressordacier* \\ Rendre [QT4809 Cornes de Noroît]
 [O][G 60.2,24.6 Winterspring][G 61.63,38.61 Winterspring]Tuer *Petites Noroîts*, *Chimères Noroîts* et *Ravageurs Noroîts*. Les fouiller pour leurs *Cornes intactes de Noroît* \\ [QC4809,1 Cornes de Noroît] \\ Rendre [QT4809 Cornes de Noroît] \\ Parler à *Felnok Ressordacier*
 [O]Passer la quête *Chimère* et rendre les quêtes que vous avez si vous êtes prêt à passer 60 (cocher les lignes *Cornes de Noroît* facultatives ci-dessus pour les passer) \\ (inclure l'expérience des quêtes encore à rendre)
-[A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ (Only if you are on Umber, Archivist)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 62.33,36.61 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers Reflet-de-Lune \\ (Only if you are on Umber, Archivist)[TAR11138-]
+[A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ (uniquement si vous êtes sur Umber, Archiviste)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 62.33,36.61 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers Reflet-de-Lune \\ (uniquement si vous êtes sur Umber, Archiviste)[TAR11138-]
 [O][L 44.88,35.6 Moonglade]Parler à *Umber* \\ *Umber* patrouille peut-être à Havrenuit \\ Rendre [QT6844 Umber, Archiviste] \\ Accepter [QA6845 Les secrets du passé]
 [O][L 51.68,45.1 Moonglade]Si vous êtes à Everlook, prendre le vol vers Reflet-de-Lune avec *Maethrya* \\ Parler à *Rabine Saturna* \\ Rendre [QT6845 Les secrets du passé]
 [O][L 44.88,35.6 Moonglade]Parler à *Umber* \\ *Umber* patrouille peut-être à Havrenuit \\ Accepter [QA1185 Sous la chitine...] \\ Rendre [QA1185-][QT1185 Sous la chitine...]

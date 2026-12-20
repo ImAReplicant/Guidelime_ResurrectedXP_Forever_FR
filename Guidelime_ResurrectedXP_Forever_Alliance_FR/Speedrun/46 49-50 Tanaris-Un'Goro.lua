@@ -30,10 +30,10 @@ Guidelime.registerGuide([==[
 [G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3445 Le Temple englouti] \\ Accepter [QA3444 Le Cercle de pierres]
 [OC][L 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Accepter [QA3444 Le Cercle de pierres]
 [OC][G 41.5,57.8 Tanaris]Se rendre au complexe des Dunemaul
-[OC]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes*. Les fouiller pour *Bracelet brillamment poli* \\ All *Ogres* can drop the *Brilliantly Polished Bangle*, however focus on *Dunemaul Brutes* and *Dunemaul Enforcers* \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes] \\ [QC97530,1 Collecte chez les Cognedunes]
+[OC]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes*. Les fouiller pour *Bracelet brillamment poli* \\ Tous les *Ogres* peuvent lâcher *Bracelet brillamment poli*, mais se concentrer sur *Brutes Cognedunes* et *Massacreurs Cognedunes* \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes] \\ [QC97530,1 Collecte chez les Cognedunes]
 [G 41.5,57.8 Tanaris]Tuer *Gor'marok le Ravageur* \\ Attention : *Gor'marok le Ravageur* peuvent *Enrager* et infliger de gros dégâts très vite \\ [QC5863,3 La base des Cognedunes]
-[G 42.63,55.1,70 Tanaris]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes*. Les fouiller pour *Bracelet brillamment poli* \\ All *Ogres* can drop the *Brilliantly Polished Bangle*, however focus on *Dunemaul Brutes* and *Dunemaul Enforcers* \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes]
-[G 37.83,56.94,70 Tanaris]Kill all *Dunemaul Ogres*. Loot them for the *Brilliantly Polished Bangle* \\ [QC97530,1 Collecte chez les Cognedunes]
+[G 42.63,55.1,70 Tanaris]Tuer *Brutes Cognedunes* et *Massacreurs Cognedunes*. Les fouiller pour *Bracelet brillamment poli* \\ Tous les *Ogres* peuvent lâcher *Bracelet brillamment poli*, mais se concentrer sur *Brutes Cognedunes* et *Massacreurs Cognedunes* \\ [QC5863,1 La base des Cognedunes] \\ [QC5863,2 La base des Cognedunes]
+[G 37.83,56.94,70 Tanaris]Tuer tous les *Ogres Cognedunes*. Les fouiller pour *Bracelet brillamment poli* \\ [QC97530,1 Collecte chez les Cognedunes]
 [OC][G 54.63,70.75,20 Tanaris]Entrer dans la ruche du gouffre béant
 [G 55.96,71.16 Tanaris]Fouiller *Equipement d'analyse de Scrimshank* au sol \\ *Equipement d'analyse de Scrimshank* est à l'intérieur de la ruche \\ [QC10,1 La rédemption de Scrimshank]
 [O][L 60.23,64.71 Tanaris]Parler à *Robot guidé OOX-17/TN* \\ Rendre [QT351 Trouver OOX-17/TN !]

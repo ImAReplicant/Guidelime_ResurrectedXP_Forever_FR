@@ -10,7 +10,7 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 39.46,81.23,100 Alterac Mountains]Se diriger vers *Lieutenant Haggerdin* dans les monts Alterac
 [A Softcore][G 39.46,81.23 Alterac Mountains]Parler à *Lieutenant Haggerdin* \\ Rendre [QT7261 L'impératif souverain]
 [A Softcore][OC][G 42.7,84.03 Western Plaguelands]Se rendre aux Maleterres de l'Ouest
-[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage] \\ (Requires turning in one of the three capital *A Call to Arms: The Plaguelands!* breadcrumbs, Stormwind, Ironforge or Darnassus, first)
+[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage] \\ (nécessite d'avoir d'abord rendu l'une des trois quêtes d'annonce de capitale *Un appel aux armes : les Maleterres*, Hurlevent, Forgefer ou Darnassus)
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Rendre [QT6028 Le rapport de Long-guet]
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA5401 Brevet de l'Aube d'argent] \\ Rendre [QA5401-][QT5401 Brevet de l'Aube d'argent]
 [O][L 42.97,83.55 Western Plaguelands]Au niveau 55 ou plus, parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA92842 Un cousin à l'étranger]
@@ -57,7 +57,7 @@ Guidelime.registerGuide([==[
 [OC][L 22.89,63.71 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Fredo)* \\ [QC6185,2 Les Maleterres de l'Est]
 [OC][L 24.27,63.65 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Turyen)* \\ [QC6185,3 Les Maleterres de l'Est]
 [OC][L 24.27,68.12 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Rutger)* \\ [QC6185,1 Les Maleterres de l'Est]
-[O][L 31.18,77.91 Eastern Plaguelands]If you still have *Sister Pamela*, talk to *Pamela Redpath* \\ Rendre [QT5601 Pamela, ma sœur] \\ Accepter [QA5149 Poupée de Pamela]
+[O][L 31.18,77.91 Eastern Plaguelands]Si vous avez encore *Pamela, ma sœur*, parler à *Pamela Senterouge* \\ Rendre [QT5601 Pamela, ma sœur] \\ Accepter [QA5149 Poupée de Pamela]
 [G 31.18,77.91 Eastern Plaguelands]Parler à *Pamela Senterouge* \\ Rendre [QT5142 La petite Pamela] \\ Accepter [QA5149 Poupée de Pamela]
 [A IT12885<1][C][G 34,77.33 Eastern Plaguelands]Fouiller *Tête de la poupée de Pamela*, *Flanc gauche de la poupée de Pamela* et *Flanc droit de la poupée de Pamela* dans les bâtiments \\ Ils apparaissent aléatoirement dans l'un des 3 bâtiments de Darrowshire \\ Récupérer [CI12886,1] \\ Récupérer [CI12887,1] \\ Récupérer [CI12888,1]
 [A IT12885<1]Utiliser *Tête de la poupée de Pamela*, *Flanc gauche de la poupée de Pamela* ou *Flanc droit de la poupée de Pamela* pour les combiner en *Poupée de Pamela* \\ [QC5149,1 Poupée de Pamela][UI12886-][UI12887-][UI12888-]

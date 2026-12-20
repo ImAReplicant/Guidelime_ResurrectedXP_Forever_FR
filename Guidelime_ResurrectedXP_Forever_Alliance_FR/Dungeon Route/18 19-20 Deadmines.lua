@@ -53,7 +53,7 @@ Guidelime.registerGuide([==[
 [G 44.5,69.62 Westfall]Tuer *Messager défias*. Le fouiller pour son *Message mystérieux* \\ *Messager défias* apparaît à Moonbrook. Il marche sur la route au nord de Moonbrook, jusqu'à la carrière de la Côte d'or et la mine de Jangolode. Si vous ne le voyez pas sur la route, attendre qu'il apparaisse à Moonbrook \\ [QC142,1 La Confrérie défias]
 [G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Rendre [QT142 La Confrérie défias]
 [G 55.68,47.5 Westfall]Parler à *Le traître défias* \\ Vous devrez peut-être attendre l'apparition de *Le traître défias* s'il n'est pas là \\ Accepter [QA155 La Confrérie défias]
-[G 42.56,71.71 Westfall]Escort *The Defias Traitor* to the Deadmines \\ [QC155,1 La Confrérie défias]
+[G 42.56,71.71 Westfall]Escorter *Le traître défias* jusqu'aux Mortemines \\ [QC155,1 La Confrérie défias]
 [G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Rendre [QT155 La Confrérie défias] \\ Accepter [QA166 La Confrérie défias]
 [G 56.67,47.35 Westfall]Parler à *Eclaireur Riell* au sommet de la tour \\ Accepter [QA214 Les masques rouges en soie]
 [OC][G 42.65,71.38 Westfall][L 56.45,69.98 Westfall][L 56.43,74.34 Westfall][L 59.38,74.18 Westfall][L 60.87,74.36 Westfall][L 60.9,77.64 Westfall][L 63.44,77.34 Westfall][L 65.2,75.29 Westfall][L 63.59,72.86 Westfall][L 63.83,70.13 Westfall]Farmer *Gnolls* au sud de la colline des Sentinelles en formant un groupe pour les Mortemines \\ Une fois votre groupe formé, se rendre à Moonbrook
@@ -65,7 +65,7 @@ Guidelime.registerGuide([==[
 [OC][G 38.15,77.47 Westfall]Entrer dans le donjon des Mortemines
 Tuer *Déchiqueteur de Sneed*. Le fouiller pour *Indicateur Gnoam* \\ [QC2040,1 Assaut souterrain]
 Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* \\ [QC166,1 La Confrérie défias]
-[O]If *Edwin VanCleef* dropped *An Unsent Letter*, use it to start the quest \\ Accepter [QA373 La lettre non envoyée][UI2874-]
+[O]Si *Edwin VanCleef* a lâché *Une lettre qui n'a pas été envoyée.*, l'utiliser pour lancer la quête \\ Accepter [QA373 La lettre non envoyée][UI2874-]
 [OC][G 30.01,86.02,40 Westfall]Se rendre au phare de la marche de l'Ouest
 [A IT814>4][G 30.01,86.02 Westfall]Parler à *Capitaine Grayson* \\ Accepter [QA104 Menace sur la côte] \\ Accepter [QA103 Le gardien de la flamme] \\ Rendre [QT103 Le gardien de la flamme]
 [G 30.01,86.02 Westfall]Parler à *Capitaine Grayson* \\ Accepter [QA104 Menace sur la côte]
@@ -90,7 +90,7 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* \\ [QC166,1 La Confrérie dé
 [G 10.71,63.24,50 Redridge Mountains]Tuer *Bâtards des Carmines* et *Braconniers des Carmines* ici. \\ [QC246,1 L'appréciation du danger] \\ [QC246,2 L'appréciation du danger]
 [OC][L 72.79,86.31 Redridge Mountains]Tuer *Incinérateur Gar'im* dans la grotte. Le fouiller pour *Bâton brisé de l'incinérateur Gar'im* \\ [QC95999,1 AVIS DE RECHERCHE : incinérateur Gar'im] \\ (quête de groupe (4+ joueurs) : facultative, à ignorer en solo)
 [G 68.91,79,60 Redridge Mountains]Tuer *Grunts Rochenoires* et *Estafettes Rochenoires*. Les fouiller pour leurs *Haches* \\ Attention : *Estafettes Rochenoires* vous lanceront *Filet* \\ [QC20,1 La menace des Rochenoires]
-[G 68.91,79,60 Redridge Mountains]Fouiller *Sacs de grain* et *Cuissots de viande* au sol pour *Fournitures de Rochenoire* \\ Loot the *Weapon Racks* and *Stolen Weapons* on the ground \\ [QC98387,1 Barricade rochenoire] \\ [QC98387,2 Barricade rochenoire]
+[G 68.91,79,60 Redridge Mountains]Fouiller *Sacs de grain* et *Cuissots de viande* au sol pour *Fournitures de Rochenoire* \\ Fouiller *Râteliers d'armes* et *Armes volées* au sol \\ [QC98387,1 Barricade rochenoire] \\ [QC98387,2 Barricade rochenoire]
 [G 25.64,59.99 Redridge Mountains]Parler à *Adjoint Feldon* \\ Rendre [QT246 L'appréciation du danger] \\ Rendre [QT98407 Démonstration de force]
 [G 28.41,48.97 Redridge Mountains]Parler à *Maréchal Marris* \\ Rendre [QT20 La menace des Rochenoires] \\ Rendre [QT98387 Barricade rochenoire]
 [OC][L 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT95999 AVIS DE RECHERCHE : incinérateur Gar'im]
@@ -113,7 +113,7 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* \\ [QC166,1 La Confrérie dé
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452][OC]Utiliser *Anti-venin* dans vos sacs pour retirer le malus *Toucher de Zanzil* \\ (uniquement tant que vous avez Toucher de Zanzil)[UI6452-]
 [A Dwarf,Rogue][OC]Lancer *Forme de pierre* pour retirer le malus *Toucher de Zanzil* \\ (uniquement tant que vous avez Toucher de Zanzil)
 [A Rogue][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F Hurlevent][TAR523-]
-[A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][O][L 53,44.67 Stormwind City]Parler à *Shaina Fuller* \\ Si vous avez un ami paladin, druide ou chaman, lui demander de retirer *Toucher de Zanzil* à votre place \\ Monter votre *Secourisme* jusqu'à 80 [SK First Aid 80] \\ (Only while you have Touch of Zanzil; tick/skip if already cured)
+[A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][O][L 53,44.67 Stormwind City]Parler à *Shaina Fuller* \\ Si vous avez un ami paladin, druide ou chaman, lui demander de retirer *Toucher de Zanzil* à votre place \\ Monter votre *Secourisme* jusqu'à 80 [SK First Aid 80] \\ (uniquement tant que vous avez Toucher de Zanzil ; cocher/ignorer si déjà soigné)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][O][L 53,44.67 Stormwind City]Parler à *Shaina Fuller* \\ Si vous avez un ami paladin, druide ou chaman, lui demander de retirer *Toucher de Zanzil* à votre place \\ Apprendre *Anti-venin* \\ (uniquement tant que vous avez Toucher de Zanzil)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][OC]Fabriquer *Anti-venin* [CI6452,1] \\ (uniquement tant que vous avez Toucher de Zanzil) \\ (uniquement si vous connaissez Anti-venin)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452][OC]Utiliser *Anti-venin* dans vos sacs pour retirer le malus *Toucher de Zanzil* \\ (uniquement tant que vous avez Toucher de Zanzil)[UI6452-]

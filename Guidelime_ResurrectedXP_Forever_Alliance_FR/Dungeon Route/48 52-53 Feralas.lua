@@ -5,7 +5,7 @@ Guidelime.registerGuide([==[
 [NX 53-54 Azshara/Prison d'Alcaz]
 [A Hunter][OC][G 31.47,43.15 Feralas]Aller à l'endroit indiqué
 [A Hunter][OC][L 31.47,43.15 Feralas]Parler à *Antarius* \\ Reprendre votre familier à l'écurie[TAR10059-]
-[G 30.63,42.71 Feralas]At level 53 or higher (or if you did not turn in *The Mark of Quality*), tick this pickup to skip the yeti detour. Otherwise talk to *Pratt McGrubben* and accept [QA7733 Qualité améliorée].
+[G 30.63,42.71 Feralas]Au niveau 53 ou plus (ou si vous n'avez pas rendu *La marque de la qualité*), cocher cette prise pour ignorer le détour par les yétis. Sinon, parler à *Pratt McGrubben* et accepter [QA7733 Qualité améliorée].
 [G 31.78,45.5 Feralas]Parler à *Troyas Lunebise* \\ Rendre [QT2943 Troyas] \\ Accepter [QA2879 Le Bâton d'Equinex]
 [OC][G 44.81,43.42,60 Feralas]Nager jusqu'à *Zorbin Poudrozieu*
 [G 44.81,43.42 Feralas]Parler à *Zorbin Poudrozieu* \\ Accepter [QA7003 Géants rétrécis] \\ Accepter [QA7721 Du carburant pour la zappette]
@@ -39,6 +39,6 @@ Guidelime.registerGuide([==[
 [G 31.78,45.5 Feralas]Parler à *Troyas Lunebise* \\ Rendre [QT2942 La Pierre du matin]
 [G 30.63,42.71 Feralas]Parler à *Pratt McGrubben* et rendre [QT7733 Qualité améliorée].
 [A IT18969][O][G 30.63,42.71 Feralas]Utiliser *Peau de yéti en parfait état* pour accepter [QA7735 Une peau de yéti en parfait état], puis parler à *Pratt McGrubben* pour rendre [QT7735 Une peau de yéti en parfait état].[UI18969-]
-[L 30.24,43.25 Feralas][TAR8019-]Parler à *Fyldren Plumelune* \\ Prendre le vol vers [F Halte de Talrendis] \\ If you don't have the Azshara flight path, fly to Ashenvale and run east to Talrendis Point
+[L 30.24,43.25 Feralas][TAR8019-]Parler à *Fyldren Plumelune* \\ Prendre le vol vers [F Halte de Talrendis] \\ Si vous n'avez pas le point de vol d'Azshara, prendre le vol vers Orneval et courir vers l'est jusqu'à Halte de Talrendis
 [OC]Si vous laissez ces quêtes de Maraudon inachevées, abandonner seulement celles encore dans votre journal \\ Abandonner Corruption de la terre et de la Graine \\ Abandonner La corruption de Vylelangue \\ Abandonner Forces maléfiques retorses \\ Abandonner Les instructions du paria \\ Abandonner Légendes de Maraudon
 ]==], "RestedXP Forever Donjons (A) FR")

@@ -74,7 +74,7 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT196 Contrôler la population des raptors]
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Accepter [QA197 Contrôler la population des raptors]
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT78823 Terreur des cieux désertiques]
-[OC][L 21.55,16.57 Stranglethorn Vale]Kill an *Elder Saltwater Crocolisk*. Loot it for its *Elder Crocolisk Skin* \\ [QC628,1 L'Excelsior de chez Drizzlik]
+[OC][L 21.55,16.57 Stranglethorn Vale]Tuer un *Ancien crocilisque marin*. Le fouiller pour sa *Peau d'ancien crocilisque* \\ [QC628,1 L'Excelsior de chez Drizzlik]
 [A Warlock][OC]Se buffer avec *Respiration interminable*
 [A Shaman][A IT17057][OC]Se buffer avec *Respiration aquatique*
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage][A IT5996][OC]Utiliser *Breuvage de respiration aquatique*[UI5996-]

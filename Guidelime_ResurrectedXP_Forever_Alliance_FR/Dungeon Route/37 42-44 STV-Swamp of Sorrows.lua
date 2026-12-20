@@ -39,7 +39,7 @@ Guidelime.registerGuide([==[
 [G 27.17,77.01 Stranglethorn Vale]Parler à *Amiral Corne-de-mer* \\ Rendre [QT669 Le trésor englouti]
 [G 27.28,77.53 Stranglethorn Vale]Parler à *Catelyn la Lame* dans l'auberge \\ Rendre [QT603 La Clé d'Ansirem] \\ Accepter [QA610 Duncan \"le Beau garçon\"]
 [G 27.28,77.53 Stranglethorn Vale]Parler à *Catelyn la Lame* dans l'auberge \\ Accepter [QA610 Duncan \"le Beau garçon\"]
-[OC][L 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Accepter [QA600 La mauvaise mine de la KapitalRisk] \\ Accepter [QA621 Le secret de Zanzil] \\ (Only if you turned in Singing Blue Shards) \\ (ignorer si vous êtes au-dessus du niveau 42)
+[OC][L 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Accepter [QA600 La mauvaise mine de la KapitalRisk] \\ Accepter [QA621 Le secret de Zanzil] \\ (uniquement si vous avez rendu Les éclats bleus chantants) \\ (ignorer si vous êtes au-dessus du niveau 42)
 [G 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Accepter [QA621 Le secret de Zanzil]
 [O][L 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente*. Apporter *Plan de Kravel* ; le retirer d'abord de la banque si besoin \\ Rendre [QT1118 Retour à Baie-du-Butin] \\ Maintenir Maj aux rendus de Crank si vous reportez la suite à durée limitée. Cocher cette livraison si vous la laissez pour plus tard.
 [G 27.04,77.31 Stranglethorn Vale]Parler à *Aubergiste Tôlardier* \\ Lier votre pierre de foyer à [S Booty Bay][TAR6807-]
@@ -74,7 +74,7 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT196 Contrôler la population des raptors]
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Accepter [QA197 Contrôler la population des raptors]
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT78823 Terreur des cieux désertiques]
-[OC][G 21.55,16.57,70 Stranglethorn Vale]Kill an *Elder Saltwater Crocolisk*. Loot it for its *Elder Crocolisk Skin* \\ [QC628,1 L'Excelsior de chez Drizzlik]
+[OC][G 21.55,16.57,70 Stranglethorn Vale]Tuer un *Ancien crocilisque marin*. Le fouiller pour sa *Peau d'ancien crocilisque* \\ [QC628,1 L'Excelsior de chez Drizzlik]
 [A Warlock][OC]Se buffer avec *Respiration interminable*
 [A Shaman][A IT17057][OC]Se buffer avec *Respiration aquatique*
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage][A IT5996][OC]Utiliser *Breuvage de respiration aquatique*[UI5996-]
@@ -109,7 +109,7 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [G 26.99,83.2,70 Stranglethorn Vale]Tuer *Bretteurs de la Voile sanglantes* \\ Fouiller *Cartes de la Voile sanglante* et *Ordres de la Voile sanglante*. Ils apparaissent aléatoirement dans un des camps ou dans la petite barque \\ [QC604,1 Les boucaniers de la Voile sanglante] \\ [QC604,2 Les boucaniers de la Voile sanglante] \\ [QC604,3 Les boucaniers de la Voile sanglante]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 30.7,88.6 Stranglethorn Vale][L 29.27,88.32 Stranglethorn Vale][L 30.58,90.63 Stranglethorn Vale][L 32.89,88.23 Stranglethorn Vale]Chercher *Devinette de Cortello* sur les navires de la Voile sanglante. Il peut apparaître sur n'importe lequel des 3 navires \\ Utiliser *Devinette de Cortello* pour lancer la quête \\ Accepter [QA624 Devinette de Cortello][UI4056-]
 [A Hunter][G 30.7,88.6 Stranglethorn Vale][L 29.27,88.32 Stranglethorn Vale][L 30.58,90.63 Stranglethorn Vale][L 32.89,88.23 Stranglethorn Vale]Chercher *Devinette de Cortello* sur les navires de la Voile sanglante. Il peut apparaître sur n'importe lequel des 3 navires \\ Utiliser *Devinette de Cortello* pour lancer la quête \\ Lancer *Œil d'aigle* pour déterminer à quel emplacement il se trouve \\ Accepter [QA624 Devinette de Cortello][UI4056-]
-[OC]Tuer *Voile sanglante*. Les fouiller pour leur *Tabac à priser* et *Oeil de Dizzy* \\ Skip this step if you haven't completed it by this time \\ [QC587,1 Faire un tabac] \\ [QC576,1 Gardez un œil dehors]
+[OC]Tuer *Voile sanglante*. Les fouiller pour leur *Tabac à priser* et *Oeil de Dizzy* \\ Ignorer cette étape si ce n'est pas fini à ce stade \\ [QC587,1 Faire un tabac] \\ [QC576,1 Gardez un œil dehors]
 [OC][G 39.99,58.24 Stranglethorn Vale]Se rendre aux ruines d'Aboraz
 [OC][L 39.99,58.24 Stranglethorn Vale][L 34.92,51.84 Stranglethorn Vale]Tuer *Zanzils*. Les fouiller pour leurs *Mixtures* \\ [QC621,1 Le secret de Zanzil]
 [G 39.99,58.24 Stranglethorn Vale]Tuer *Chucky "Dix pouces"*. Le fouiller pour son *Grand anneau de Chucky* \\ [QC609,3 Gages vaudou]

@@ -3,19 +3,19 @@ Guidelime.registerGuide([==[
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 58-60 Mont Hyjal]
-[OC][G 55.49,47.73 Ironforge]Aller à l'endroit indiqué \\ (Skip if you are already in Hillsbrad Foothills) (Skip if you are already in Western Plaguelands)
-[OC][L 55.49,47.73 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Austrivage \\ (ignorer si vous êtes déjà dans les contreforts de Hillsbrad) \\ (Skip if you are already in Western Plaguelands)[TAR1573-]
+[OC][G 55.49,47.73 Ironforge]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà aux Contreforts de Hautebrande) (ignorer si vous êtes déjà aux Maleterres de l'Ouest)
+[OC][L 55.49,47.73 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Austrivage \\ (ignorer si vous êtes déjà dans les contreforts de Hillsbrad) \\ (ignorer si vous êtes déjà aux Maleterres de l'Ouest)[TAR1573-]
 [G 51.17,58.93 Hillsbrad Foothills]Parler à *Anderson l'aubergiste* \\ Lier votre pierre de foyer à [S Southshore][TAR2352-]
 [A Softcore][OC][G 39.46,81.23,100 Alterac Mountains]Se diriger vers *Lieutenant Haggerdin* dans les monts Alterac
 [A Softcore][G 39.46,81.23 Alterac Mountains]Parler à *Lieutenant Haggerdin* \\ Rendre [QT7261 L'impératif souverain]
-[OC][L 19.45,72.87 Alterac Mountains]Se rendre à Dalaran \\ (Only if The Dragon's Journal is complete or A Taste of Home is complete)
+[OC][L 19.45,72.87 Alterac Mountains]Se rendre à Dalaran \\ (uniquement si Le journal du dragon est terminée ou Le goût de la maison est terminée)
 [O][L 15.3,73.93 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Rendre [QT96772 Le journal du dragon]
 [O][G 18.51,65.66 Alterac Mountains]Parler à *Arille Mirazur* \\ Rendre [QT96609 Le goût de la maison]
 [A Hardcore][OC][G 49.34,52.27 Hillsbrad Foothills]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)
 [A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F]Maleterres de l'Ouest \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)[TAR2432-]
-[OC][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Fly to Western Plaguelands \\ (Only if you are in Southshore)[TAR2432-]
+[OC][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers les Maleterres de l'Ouest \\ (uniquement si vous êtes à Austrivage)[TAR2432-]
 [A Softcore][OC][G 42.7,84.03 Western Plaguelands]Se rendre aux Maleterres de l'Ouest
-[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage] \\ (Requires turning in one of the three capital *A Call to Arms: The Plaguelands!* breadcrumbs, Stormwind, Ironforge or Darnassus, first)
+[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage] \\ (nécessite d'avoir d'abord rendu l'une des trois quêtes d'annonce de capitale *Un appel aux armes : les Maleterres*, Hurlevent, Forgefer ou Darnassus)
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Rendre [QT6028 Le rapport de Long-guet]
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA5401 Brevet de l'Aube d'argent] \\ Rendre [QT5401 Brevet de l'Aube d'argent]
 [O][L 42.97,83.55 Western Plaguelands]Au niveau 55 ou plus, parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA92842 Un cousin à l'étranger]
@@ -45,7 +45,7 @@ Guidelime.registerGuide([==[
 [OC][L 38.05,54.59 Western Plaguelands]Entrer dans la maison
 [O][L 38.4,54.05 Western Plaguelands]Parler à *Janice* à travers le sol depuis le rez-de-chaussée \\ Rendre [QT5051 Deux moitiés deviennent Une]
 [G 46.6,40.4,70 Western Plaguelands]Tuer *Loups malades* \\ *Loups malades* partagent leurs apparitions avec *Rôdeuses putrides*. Vous devrez peut-être les tuer pour forcer l'apparition de *Loups malades* \\ [QC4984,1 La faune et la flore souffrent aussi]
-[OC][G 51.92,28.06,40 Western Plaguelands]Travel north toward *Kirsta Deepshadow*
+[OC][G 51.92,28.06,40 Western Plaguelands]Se diriger vers le nord en direction de *Kirsta Fondombre*
 [G 51.92,28.06 Western Plaguelands]Parler à *Kirsta Fondombre* \\ Accepter [QA6004 Un travail inachevé]
 [G 50.85,40.68,60 Western Plaguelands]Tuer *Médecins écarlates*, *Chasseurs écarlates*, *Mages écarlates* et *Chevaliers écarlates* \\ *Médecins écarlates* et *Chasseurs écarlates* partagent leurs apparitions \\ *Mages écarlates* et *Chevaliers écarlates* partagent leurs apparitions \\ [QC6004,1 Un travail inachevé] \\ [QC6004,2 Un travail inachevé] \\ [QC6004,3 Un travail inachevé] \\ [QC6004,4 Un travail inachevé]
 [G 51.92,28.06 Western Plaguelands]Parler à *Kirsta Fondombre* \\ Rendre [QT6004 Un travail inachevé] \\ Accepter [QA6023 Un travail inachevé]
@@ -58,14 +58,14 @@ Guidelime.registerGuide([==[
 [OC]Abandonner Un travail inachevé \\ (si Guidelime réaffiche la ligne précédente qui accepte *Un travail inachevé* après que vous l'ayez abandonnée : cocher cette ligne)
 [G 42.33,66.1 Western Plaguelands][L 42.42,66.22 Western Plaguelands]Utiliser *Torche de signal* à côté de l'entrée de la tour. Vous pouvez le faire sans aggro l'élite *Chef de guerre Squelette* à l'intérieur \\ [QC5097,2 Tout au long des tours de guet][UI12815-]
 [G 40.12,71.56 Western Plaguelands][L 40.04,71.71 Western Plaguelands]Utiliser *Torche de signal* à côté de l'entrée de la tour. Vous pouvez le faire sans aggro l'élite *Chef de guerre Squelette* à l'intérieur \\ [QC5097,1 Tout au long des tours de guet][UI12815-]
-[OC]Return to Chillwind Camp
+[OC]Retourner au camp du Souffle-glacé
 [G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5097 Tout au long des tours de guet] \\ Accepter [QA5533 Scholomance]
 [G 42.67,83.77 Western Plaguelands]Parler à *Alchimiste Arbington* \\ Rendre [QT5533 Scholomance]
 [G 42.97,84.5 Western Plaguelands]Parler à *Grande prêtresse MacDonnell* \\ Rendre [QT5220 Retour au camp du Noroît] \\ Accepter [QA5222 Cible : le Repaire putride]
 [O]Supprimer *Torche de signal* [CI12815,0-]
 [G 53.02,66.05 Western Plaguelands]Tuer *Seigneur du Chaudron Razarch*. Le fouiller pour *Clé du chaudron du Repaire putride* \\ *Seigneur du Chaudron Razarch* peut apparaître quand vous approchez de *Chaudron* \\ *Goules glaciales* lancent *Gel instantané*. Ce sort étourdit 5 secondes. Éviter d'en aggro plusieurs à la fois \\ [QC5222,1 Cible : le Repaire putride]
 [G 53.02,65.72 Western Plaguelands]Cliquer sur *Chaudron du Fléau* \\ Rendre [QT5222 Cible : le Repaire putride] \\ Accepter [QA5223 Retour au camp du Noroît]
-[OC]Return to Chillwind Camp
+[OC]Retourner au camp du Souffle-glacé
 [G 42.97,84.5 Western Plaguelands]Parler à *Grande prêtresse MacDonnell* \\ Rendre [QT5223 Retour au camp du Noroît] \\ Accepter [QA5225 Cible : la Flétrissure de Gahrron]
 [G 53.73,64.66 Western Plaguelands]Parler à *Mulgris Rivière-profonde* \\ *Goules glaciales* lancent *Gel instantané*. Ce sort étourdit 5 secondes. Éviter d'en aggro plusieurs à la fois \\ Rendre [QT4984 La faune et la flore souffrent aussi]
 [G 62.64,58.94 Western Plaguelands]Tuer *Seigneur du Chaudron Irâme*. Le fouiller pour *Clé du chaudron de la Flétrissure de Gahrron* \\ *Seigneur du Chaudron Irâme* peut apparaître quand vous approchez de *Chaudron* \\ [QC5225,1 Cible : la Flétrissure de Gahrron]
@@ -74,9 +74,9 @@ Guidelime.registerGuide([==[
 [OC][L 22.89,63.71 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Fredo)* \\ [QC6185,2 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
 [OC][L 24.27,63.65 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Turyen)* \\ [QC6185,3 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
 [OC][L 24.27,68.12 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Rutger)* \\ [QC6185,1 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
-[OC]Retourner à l'auberge [H Southshore] \\ (Only if you are in Eastern Plaguelands)
+[OC]Retourner à l'auberge [H Southshore] \\ (uniquement si vous êtes aux Maleterres de l'Est)
 [OC][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F]Maleterres de l'Ouest[TAR2432-]
-[OC]Return to Chillwind Camp
+[OC]Retourner au camp du Souffle-glacé
 [OC][L 43.61,84.51 Western Plaguelands]Parler à *Flint Ombrelongue* \\ Rendre [QT6185 Les Maleterres de l'Est] \\ Accepter [QA6186 La venue du Flétrisseur] \\ (uniquement si vous avez rendu Honorer la mort)
 [G 42.97,84.5 Western Plaguelands]Parler à *Grande prêtresse MacDonnell* \\ Rendre [QT5226 Retour au camp du Noroît]
 [A Alliance][G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5237 Mission accomplie !] \\ Rendre [QA5237-][QT5237 Mission accomplie !]

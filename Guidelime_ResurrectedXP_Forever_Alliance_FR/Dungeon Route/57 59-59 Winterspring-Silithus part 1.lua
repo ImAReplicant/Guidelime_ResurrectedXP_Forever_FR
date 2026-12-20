@@ -16,7 +16,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Berceau-de-l'Hiver)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Baie-du-Butin] \\ (ignorer si vous êtes déjà à Berceau-de-l'Hiver)[TAR352-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 25.8,73.1 Stranglethorn Vale]Prendre le bateau vers Cabestan \\ (ignorer si vous êtes déjà à Berceau-de-l'Hiver)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][G 63.08,37.16 The Barrens]After the boat arrives in Ratchet, walk to Bragok at the flight point. \\ If you are already in Winterspring, tick this step and skip the Ratchet flight.
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][G 63.08,37.16 The Barrens]Une fois le bateau arrivé à Cabestan, marcher jusqu'à Bragok au point de vol. \\ Si vous êtes déjà au Berceau-de-l'Hiver, cocher cette étape et ignorer le vol depuis Cabestan.
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 63.08,37.16 The Barrens]Parler à *Bragok* \\ Prendre le vol vers [F Long-guet] \\ (ignorer si vous êtes déjà à Berceau-de-l'Hiver)[TAR16227-]
 [A Hunter][OC][L 60.39,37.92 Winterspring]Parler à *Azzleby* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Hurleur du Berceau-de-l'Hiver* bientôt[TAR11119-]
 [A Hunter][OC][L 59.6,18 Winterspring]Lancer *Apprivoiser une bête* sur un *Hurleur du Berceau-de-l'Hiver* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 8)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
@@ -32,7 +32,7 @@ Guidelime.registerGuide([==[
 [G 60.88,37.62 Winterspring]Parler à *Umi Sarcafroisse* \\ Rendre [QT3783 Yéti ? Y es-tu ?] \\ Accepter [QA977 Yéti ? Y es-tu ?]
 [OC][G 68,37.71 Winterspring]Tuer *Chamans Tombes-hiver*, *Protecteurs Tombes-hiver* et *Ursas Tombes-hiver* \\ Abandonner cette quête si le village est trop bondé \\ [QC8464,1 Les Tombe-hiver s'agitent] \\ [QC8464,2 Les Tombe-hiver s'agitent] \\ [QC8464,3 Les Tombe-hiver s'agitent]
 [G 69.75,38.24 Winterspring]Tuer *Grand chef Tombe-hiver*. Le fouiller pour son *Journal mal écrit* \\ [QC5121,1 Le grand chef Tombe-hiver]
-[O][L 69.75,38.24 Winterspring]If *High Chief Winterfall* dropped the *Crudely-written Log*, use it to start the quest \\ Accepter [QA5123 Le dernier morceau][UI12842-]
+[O][L 69.75,38.24 Winterspring]Si *Grand chef Tombe-hiver* a lâché *Journal mal écrit*, l'utiliser pour lancer la quête \\ Accepter [QA5123 Le dernier morceau][UI12842-]
 [G 68,37.71 Winterspring]Tuer *Chamans Tombes-hiver*, *Protecteurs Tombes-hiver* et *Ursas Tombes-hiver* \\ Abandonner cette quête si le village est trop bondé \\ [QC8464,1 Les Tombe-hiver s'agitent] \\ [QC8464,2 Les Tombe-hiver s'agitent] \\ [QC8464,3 Les Tombe-hiver s'agitent]
 [OC][G 67.59,42.96,35 Winterspring]Passer par ce point de passage
 [OC][G 67.97,41.44,30 Winterspring]Entrer dans la grotte des yétis
@@ -78,7 +78,7 @@ Guidelime.registerGuide([==[
 [A IT11516>1][OC][L 63.34,22.61 Felwood][L 55.81,10.44 Felwood][L 50.58,13.92 Felwood][L 40.14,44.35 Felwood][L 40.14,56.52 Felwood][L 48.26,75.65 Felwood][L 45.94,85.22 Felwood][L 52.89,87.82 Felwood]Chercher un *Fleur-de-chant corrompue*. Cliquer dessus pour le purifier. Cliquer sur *Fleur-de-chant purifiée* pour recevoir le buff *Sérénade de fleur-de-chant* d'une heure \\ Leurs emplacements sont marqués sur votre carte. Ne pas faire un gros détour pour en trouver un
 [A Softcore][OC]Aggro un monstre à Gangrebois et l'emmener en Orneval pour deathskip jusqu'à Astranaar \\ Mourir et réapparaître auprès du Gardien des esprits \\ Ignorer cette étape si vous avez le buff *Sérénade de fleur-de-chant*[TAR6491-]
 [L 34.41,47.99 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Gadgetzan]
-[OC][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Accepter [QA4507 Le pion prend la reine] \\ (Only if you turned in Bungle in the Jungle)
+[OC][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Accepter [QA4507 Le pion prend la reine] \\ (uniquement si vous avez rendu Fiasco dans la jungle)
 [G 51.06,26.87 Tanaris]Utiliser *Yéti mécanique d'Umi* sur *Saupoudr* \\ [QC5163,2 Yéti ? Y es-tu ?][UI12928-]
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Accepter [QA4504 Ultra collant]
 [A Softcore][OC]Ouvrir *Fournitures d'Eridan* pour *Livre d'Aquor*, *Griffes argentées* et *Coeur d'arbrefer* \\ Récupérer [CI11169,1] \\ Récupérer [CI11172,11] \\ Récupérer [CI11173,1] \\ (uniquement si vous avez rendu Coeur d'argent)[UI11617-]
@@ -104,8 +104,8 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC]Monter au sommet de la crête de la Colonne de feu \\ Équiper *Totem en argent d'Aquementas* en main gauche \\ Utiliser *Totem en argent d'Aquementas* sur *Coursembrase* pour dissiper son aura. Son aura vous repousse et il peut la relancer périodiquement en combat. S'assurer que vous ou un membre du groupe êtes toujours prêt à utiliser *Totem en argent d'Aquementas* \\ (si vous avez pris C'est dangereux d'y aller seul)[UI11522-]
 [A Hardcore][OC][L 49.4,49.31 Un'Goro Crater]Utiliser *Totem en argent d'Aquementas* sur *Coursembrase* pour dissiper son aura \\ Tuer *Coursembrase* \\ [QC3962,1 C'est dangereux d'y aller seul][UI11522-]
 [A Hardcore][O][L 50.28,49.97 Un'Goro Crater]Ouvrir *Coffre orné*. Le fouiller pour *Flamme dorée* \\ [QC3962,2 C'est dangereux d'y aller seul]
-[OC][L 49.93,81.7 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante \\ (If you took Pawn Captures Queen)
-[OC]Utiliser *Appât de Reine Gorishi* sur *Cristal de silithide Gorishi* dans la Cicatrice glissante. Vous devrez vaincre 3 vagues de *Gorishi* attaquants. Si vous tuez le dernier monstre de chaque vague À L'EXTÉRIEUR de la salle principale, vous pourrez boire/manger entre les vagues \\ (If you took Pawn Captures Queen)[UI11833-]
+[OC][L 49.93,81.7 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante \\ (si vous avez pris Le pion prend la reine)
+[OC]Utiliser *Appât de Reine Gorishi* sur *Cristal de silithide Gorishi* dans la Cicatrice glissante. Vous devrez vaincre 3 vagues de *Gorishi* attaquants. Si vous tuez le dernier monstre de chaque vague À L'EXTÉRIEUR de la salle principale, vous pourrez boire/manger entre les vagues \\ (si vous avez pris Le pion prend la reine)[UI11833-]
 [OC][L 43.52,81.08 Un'Goro Crater]Vaincre les 3 vagues de *Gorishi* attaquants. Utiliser la salle extérieure comme point de repli pour manger/boire entre les vagues si besoin \\ Tuer *Reine Gorishi*. La fouiller pour son *Cerveau de reine gorishi* \\ [QC4507,1 Le pion prend la reine][UI11833-]
 [OC][G 28.71,21.43,40 Un'Goro Crater][G 29.78,10.25,40 Un'Goro Crater]Suivre les points de passage lime dans l'ordre
 [OC][G 88.4,23.81,60 Silithus]Se rendre à Silithus
@@ -127,7 +127,7 @@ Guidelime.registerGuide([==[
 [G 81.87,18.93 Silithus]Parler à *Layo Heurtétoile* \\ Rendre [QT1125 Les esprits de Sudevent] \\ Accepter [QA1126 Une ruche dans la tour]
 [G 60.35,52.56 Silithus]Monter dans la tour du village de Southwind. Entrer dans la tour fait apparaître 3 *Bourdons de la Ruche'Ashi* que vous devrez tuer \\ Cliquer sur *Alvéole de la Ruche'Ashi* au sommet de la tour. Cela fera apparaître 2 *Embusquées de la Ruche'Ashi* \\ Tuer *Embusquées de la Ruche'Ashi*. Les fouiller pour *Objet silithide incrusté* \\ [QC1126,1 Une ruche dans la tour]
 [G 81.87,18.93 Silithus]Parler à *Layo Heurtétoile* \\ Rendre [QT1126 Une ruche dans la tour] \\ Accepter [QA6844 Umber, Archiviste]
-[O]Supprimer *Bave de silithide*. Il ne sert à rien [CI17345,0-] \\ (Only if you turned in Hive in the Tower)
+[O]Supprimer *Bave de silithide*. Il ne sert à rien [CI17345,0-] \\ (uniquement si vous avez rendu Une ruche dans la tour)
 [OC]Se rendre au val de Cristal. Éviter les *Ruche'Ashi* élites en chemin
 [G 21.8,10.4,70 Silithus]Fouiller *Fragments de la tablette du Crépuscule* au sol \\ [QC8284,1 Le mystère du Crépuscule]
 [A Cooking285][G 58.2,23.8 Silithus][L 36.8,33 Silithus]Tuer *Frappeurs térébrants*. Les fouiller pour leur *Viande de ver des sables* \\ Tuer *Glisseuses du sable*. Les fouiller pour leurs *Crocs de glisseuse du sable* \\ Tuer *Scorpides Cinglepierres*. Les fouiller pour leurs *Dards de scorpide* \\ Inutile de réunir tous les *Viande de ver des sables* maintenant \\ [QC8280,1 Sécuriser les lignes d'approvisionnement] \\ Récupérer 10x *Viande de ver des sables* \\ [QC8277,2 Venin mortel du désert] \\ [QC8277,1 Venin mortel du désert]

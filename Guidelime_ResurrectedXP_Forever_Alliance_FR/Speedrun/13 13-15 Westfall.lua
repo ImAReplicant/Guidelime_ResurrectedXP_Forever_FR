@@ -7,7 +7,7 @@ Guidelime.registerGuide([==[
 [A Skyborne][OC](si vous êtes au-dessus du niveau 14, passer directement à : Prendre le tram des profondeurs)
 [A Dwarf,Gnome,Rogue][OC](si vous êtes au-dessus du niveau 14, passer directement à : Parler à Osborne)
 [A Human,Dwarf,Gnome,Warrior][OC](si vous êtes au-dessus du niveau 14, passer directement à : Parler à Wu ou Ilsa)
-[A Human,Dwarf,Gnome,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC](If you are above level 14, skip ahead to: Talk to Catherine Leland)
+[A Human,Dwarf,Gnome,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC](si vous êtes au-dessus du niveau 14, passer directement à : Parler à Catherine Leland)
 [G 60.39,75.27 Stormwind City]Parler à *Aubergiste Allison* \\ Lier votre pierre de foyer à [S Stormwind City] \\ (ignorer si votre pierre de foyer est déjà liée à Hurlevent : cocher l'étape)[TAR6740-]
 [A Human,Skyborne][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre les quêtes plus vite à la marche de l'Ouest : \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ *Viande filandreuse de vautour* \\ *Oeil de murloc* \\ *Groin de broche-tripes* \\ *Okra* \\ *Foie de broche-tripes* \\ *Isoressort de golem* \\ Récupérer [CI729,3] \\ Récupérer [CI730,3] \\ Récupérer [CI731,3] \\ Récupérer [CI732,3] \\ Récupérer [CI723,8] \\ Récupérer [CI255007,14]
 [A Dwarf,Gnome,Hunter][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre les quêtes plus vite à la marche de l'Ouest : \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ *Viande filandreuse de vautour* \\ *Oeil de murloc* \\ *Groin de broche-tripes* \\ *Okra* \\ *Foie de broche-tripes* \\ *Isoressort de golem* \\ Récupérer [CI729,3] \\ Récupérer [CI730,3] \\ Récupérer [CI731,3] \\ Récupérer [CI732,3] \\ Récupérer [CI723,8] \\ Récupérer [CI255007,14]
@@ -38,7 +38,7 @@ Guidelime.registerGuide([==[
 [O]Tuer *Trappeurs défias* et *Contrebandiers défias*. Les fouiller pour leurs *masques en cuir rouge* \\ [QC12,1 La milice du peuple] \\ [QC12,2 La milice du peuple] \\ [QC153,1 Les masques en cuir rouge]
 [OC][L 40.4,52.7 Westfall]Se rendre à la ferme d'Alexston \\ Avancer les autres objectifs de quête en vous déplaçant \\ (uniquement si vous êtes sur Débuts modestes)
 [G 36.24,54.52 Westfall]Ouvrir *Coffre d'Alexston*. Le fouiller pour *Une simple boussole* \\ Éviter les monstres devant le bâtiment brûlé. Fouiller par derrière, près de la cheminée. Utiliser la cheminée pour LoS les sorts de *Pilleurs* si besoin \\ [QC399,1 Débuts modestes]
-[OC][L 37.41,50.7 Westfall]Cliquer sur *Restes brûlés* au sol \\ Accepter [QA79008 … et cette note que vous avez trouvée] \\ (Only if you are in Alexston Farmstead)
+[OC][L 37.41,50.7 Westfall]Cliquer sur *Restes brûlés* au sol \\ Accepter [QA79008 … et cette note que vous avez trouvée] \\ (uniquement si vous êtes à la ferme Alexston)
 [G 46.07,38.18 Westfall]Utiliser *Échantillon d'eau du puits* au puits de la ferme Molsen \\ [QC92742,2 Tester les puits][UI254545-]
 [A IT255007>9][G 51.52,32.31 Westfall]Parler à *Ozwin Pignondefer* dans la grange \\ Accepter [QA92909 La moisson des moissonneurs]
 [O]Si vous avez accepté *La moisson des moissonneurs*, fouiller les guetteurs des moissons, golems et faucheurs pour 14 *Isoressorts de golem* et 5 *Gyrostabiliseurs de moissonneur*. Cocher ce rappel si vous reportez la collecte. [QC92909,1 La moisson des moissonneurs][QC92909,2-]

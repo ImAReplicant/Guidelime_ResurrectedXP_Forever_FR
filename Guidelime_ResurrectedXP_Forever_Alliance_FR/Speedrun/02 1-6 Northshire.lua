@@ -110,7 +110,7 @@ Guidelime.registerGuide([==[
 [A Dwarf,Gnome,NightElf,Skyborne,Hunter,Rogue][G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* à l'intérieur \\ Rendre [QT21 La bataille de la Crête aux échos] (choisir la récompense 1)
 [A Human,Priest,Shaman,Mage,Warlock,Druid][G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* à l'intérieur \\ Rendre [QT21 La bataille de la Crête aux échos] (choisir la récompense 3) \\ Accepter [QA54 Rapport pour Comté-de-l'Or] \\ Accepter [QA96627 L'aventurière]
 [A Dwarf,Gnome,NightElf,Skyborne,Priest,Shaman,Mage,Warlock,Druid][G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* à l'intérieur \\ Rendre [QT21 La bataille de la Crête aux échos] (choisir la récompense 3)
-[O][G 49.6,40.41 Elwynn Forest]Parler à *Frère Paxton* \\ Rendre [QT91743 Rongeurs retors] \\ Accepter [QA91745 Consultant en minage] \\ If you are skipping the Mining Consultant chain, tick this step.
+[O][G 49.6,40.41 Elwynn Forest]Parler à *Frère Paxton* \\ Rendre [QT91743 Rongeurs retors] \\ Accepter [QA91745 Consultant en minage] \\ Si vous ignorez la chaîne Consultant en minage, cocher cette étape.
 [A Priest,Mage][OC][G 49.6,41.6,15 Elwynn Forest]Passer par ce point de passage
 [A Priest,Mage][OC][G 48.9,41.3,10 Elwynn Forest]Monter à l'étage
 [A Priest,Mage][G 49.47,41.59 Elwynn Forest]Parler à *Frère Neals* à l'étage \\ Rendre [QT3905 Manifeste des vendanges] (choisir la récompense 1)

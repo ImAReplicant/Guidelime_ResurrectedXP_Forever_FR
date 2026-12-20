@@ -63,7 +63,7 @@ Guidelime.registerGuide([==[
 [G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres*. Les fouiller pour leurs *Artéfacts non étudiés* \\ Ils peuvent aussi lâcher un *Dessin primitif*. L'utiliser pour lancer la quête. Ne pas s'inquiéter si vous ne le trouvez pas maintenant \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc] \\ [QC97617,1 Contrôles de sécurité] \\ Récupérer 1x *Dessin primitif* \\ Accepter *Terreur des cieux désertiques* (facultatif)[UI211269-]
 [G 49.26,68.22 Badlands]Fouiller *Piolet en parfait état* au sol \\ [QC97617,3 Contrôles de sécurité]
 [G 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Accepter [QA709 La solution à la malédiction]
-[OC][L 54.66,83.91 Badlands]Tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres*. Les fouiller pour leur *Indurium* \\ *Indurium* (facultatif) \\ (If you took Indurium)
+[OC][L 54.66,83.91 Badlands]Tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres*. Les fouiller pour leur *Indurium* \\ *Indurium* (facultatif) \\ (si vous avez pris Indurium)
 [G 53,72.2,50 Badlands]Tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres*. Les fouiller pour leur *Indurium* \\ [QC1108,1 Indurium]
 [G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Rendre [QT1108 Indurium] \\ Accepter [QA1137 Des nouvelles pour Fizzle] \\ Vous devrez peut-être attendre la fin du roleplay
 [G 54.62,12.85 Badlands]Parler à *Dorgaron* \\ Rendre [QT97617 Contrôles de sécurité]

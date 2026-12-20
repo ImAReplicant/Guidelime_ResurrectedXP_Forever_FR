@@ -23,7 +23,7 @@ Guidelime.registerGuide([==[
 [A Softcore][G 45.24,24.65 Dustwallow Marsh]Parler à *Soldat Hendel* \\ Rendre [QT1266 Un diplomate a disparu] \\ Accepter [QA1324 Un diplomate a disparu] \\ (maintenir Maj en parlant à Hendel jusqu'à être prêt à combattre. Accepter le fait attaquer avec deux sentinelles de Theramore.)
 [G 45.24,24.65 Dustwallow Marsh]Vaincre *Soldat Hendel*. Il vous attaquera avec 2 *Sentinelles de Theramore* \\ Les deux se réinitialiseront une fois *Soldat Hendel* maîtrisé \\ [QC1324,1 Un diplomate a disparu]
 [G 45.19,24.29 Dustwallow Marsh]Parler d'abord à *Archimage Tervosh* puis à *Dame Jaina Portvaillant* \\ Rendre [QT1324 Un diplomate a disparu] \\ Rendre [QA1267-][QT1267 Un diplomate a disparu]
-[OC]If you skipped or failed defeating *Private Hendel*, abandon *The Missing Diplomat* \\ (si Guidelime réaffiche la ligne précédente qui accepte *Un diplomate a disparu* après que vous l'ayez abandonnée : cocher cette ligne)
+[OC]Si vous avez ignoré ou échoué à vaincre *Soldat Hendel*, abandonner *Un diplomate a disparu* \\ (si Guidelime réaffiche la ligne précédente qui accepte *Un diplomate a disparu* après que vous l'ayez abandonnée : cocher cette ligne)
 [G 35.15,38.26 Dustwallow Marsh]Parler à *Pilebou Piessale* \\ Accepter [QA1177 Faim !]
 [G 29.7,47.65 Dustwallow Marsh][G 29.83,48.24 Dustwallow Marsh][G 29.63,48.61 Dustwallow Marsh]Cliquer sur *Traces de sabot* au sol \\ Cliquer sur *Insigne de la garde de Theramore* sur la planche en bois \\ Cliquer sur *Bouclier noir* accroché à la cheminée \\ Accepter [QA1284 Des empreintes de sabots suspectes] \\ Accepter [QA1252 Lieutenant Paval Reethe] \\ Accepter [QA1253 Le Bouclier noir]
 [O][L 46.36,73.86 The Barrens]Cliquer sur *Restes brûlés* au sol près de la tour. \\ Rendre [QT79008 … et cette note que vous avez trouvée]
@@ -72,9 +72,9 @@ Utiliser *Journal d'Henrig Lonebrow* pour lancer la quête \\ Accepter [QA1100 J
 [G 62.68,36.23 The Barrens]Parler à *Gazleu* \\ Rendre [QT1178 Mécénat gobelin] \\ Accepter [QA1180 Mécénat gobelin]
 [A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Taillevide* \\ Rendre [QT4738 À la recherche de Menara Voidrender]
 [A Warlock][G 62.63,35.5 The Barrens]Parler à *Strahad Farsan* \\ Rendre [QT1798 À la recherche de Strahad] \\ Accepter [QA1758 Tome de la Cabale]
-[O][L 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Rendre [QT1039 Le port des Tarides] \\ Accepter [QA1040 Passage à Baie-du-Butin] \\ (Only if you turned in Velinde's Effects)
-[G 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Rendre [QT1111 Maître des quais Dizzywig] \\ On the default route, tick the optional *Parts for Kravel* step below before speaking to *Wharfmaster Dizzywig*.
-[O][L 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Accepter [QA1112 Les pièces détachées de Kravel] \\ (Only needed if you plan to manually select the optional *35-36 Desolace* chapter; the default route skips it.)
+[O][L 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Rendre [QT1039 Le port des Tarides] \\ Accepter [QA1040 Passage à Baie-du-Butin] \\ (uniquement si vous avez rendu Les effets personnels de Velinde)
+[G 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Rendre [QT1111 Maître des quais Dizzywig] \\ Sur l'itinéraire par défaut, cocher l'étape facultative *Les pièces détachées de Kravel* ci-dessous avant de parler à *Maître des quais Tournoupette*.
+[O][L 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Accepter [QA1112 Les pièces détachées de Kravel] \\ (nécessaire seulement si vous comptez sélectionner manuellement le chapitre facultatif *35-36 Désolace* ; l'itinéraire par défaut l'ignore.)
 [OC][G 63.68,38.62 The Barrens]Aller au quai de Cabestan
 [L 63.68,38.62 The Barrens]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers la baie du Butin \\ (cocher l'étape une fois arrivé à la baie du Butin)
 ]==], "RestedXP Forever Donjons (A) FR")

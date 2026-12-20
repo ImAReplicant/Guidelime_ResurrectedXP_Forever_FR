@@ -37,19 +37,19 @@ Guidelime.registerGuide([==[
 [A Mage][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT3661 Dans les faveurs d'Elune ?]
 [A Mage][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Ignorer cette étape si vous êtes sous le niveau 52. Vous le ferez plus tard \\ Accepter [QA978 Les Indomptables lunaires] \\ (à partir du niveau 52)
 [A Mage][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Calmevent* à l'étage \\ Rendre [QT2944 Le Preneur d'images FX]
-[A Warrior,Paladin,Hunter,Rogue,Shaman,Druid][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ If you don't have the Azshara flight path, fly to Ashenvale and run east[TAR3838-]
-[A Priest,Mage,Warlock][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué \\ (Skip if you are already in Azshara) (Skip if you are already in Ashenvale)
-[A Priest,Mage,Warlock][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ If you don't have the Azshara flight path, fly to Ashenvale and run east[TAR3838-]
+[A Warrior,Paladin,Hunter,Rogue,Shaman,Druid][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ Si vous n'avez pas le point de vol d'Azshara, prendre le vol vers Orneval et courir vers l'est[TAR3838-]
+[A Priest,Mage,Warlock][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Azshara) (ignorer si vous êtes déjà à Orneval)
+[A Priest,Mage,Warlock][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ Si vous n'avez pas le point de vol d'Azshara, prendre le vol vers Orneval et courir vers l'est[TAR3838-]
 [G 11.37,78.17 Azshara]Parler à *Loh'atu* \\ Accepter [QA5535 Agitation spirituelle] \\ Accepter [QA5536 Un pays plein de haine] \\ Depuis Auberdine, prendre *Caylais Plumelune* pour *Halte de Talrendis* si vous connaissez son point de vol. Sinon suivre la route au sud par Sombrivage, puis à l'est par Orneval jusqu'à Azshara
 [G 11.78,78.3 Azshara]Parler à *Commandante Chantevrai* \\ Accepter [QA88807 Tuer les Nagas fouette-bile]
-[G 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Lier votre pierre de foyer à [S Talrendis Point] \\ (Skip this if your Hearthstone is already set to Talrendis Point: tick it off)[TAR240482-]
+[G 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Lier votre pierre de foyer à [S Talrendis Point] \\ (ignorer si votre pierre de foyer est déjà liée à Halte de Talrendis : cocher l'étape)[TAR240482-]
 [G 12.58,77.33 Azshara]Parler à *Berdun Brasse-Falaise* \\ Accepter [QA89001 Foyer en chantier]
-[A IT13755>9][O][L 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise*. \\ Accepter [QA89228 Pêche hivernale à la frontière] \\ Rendre [QT89228 Pêche hivernale à la frontière] \\ (Available after turning in Home on the Range)
-[OC][L 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise*. \\ Accepter [QA89015 Prise mortelle] \\ (Only if you turned in Winter Frontier Fishery)
+[A IT13755>9][O][L 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise*. \\ Accepter [QA89228 Pêche hivernale à la frontière] \\ Rendre [QT89228 Pêche hivernale à la frontière] \\ (disponible après avoir rendu Foyer en chantier)
+[OC][L 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise*. \\ Accepter [QA89015 Prise mortelle] \\ (uniquement si vous avez rendu Pêche hivernale à la frontière)
 [O][L 17.12,69 Azshara][L 14.22,72.74 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle] \\ (ignorer si vous êtes déjà au campement de Haldarr)
 [O]Tuer *Satyres Haldarrs*, *Entourloupeurs Haldarrs* et *Gangreliges Haldarrs* \\ [QC5536,1 Un pays plein de haine] \\ [QC5536,2 Un pays plein de haine] \\ [QC5536,3 Un pays plein de haine]
 [G 20.6,61.8 Azshara]Parler à *Sentinelle Keldara Lamesoleil* \\ C'est une quête d'escorte : nettoyer la zone avant de commencer \\ Accepter [QA88857 Sauvetage d'une sentinelle]
-[L 20.6,61.8 Azshara]Be careful, as you escort the NPC, 3 waves of mobs will spawn. \\ [QC88857,1 Sauvetage d'une sentinelle]
+[L 20.6,61.8 Azshara]Attention, pendant l'escorte du PNJ, 3 vagues de monstres apparaîtront. \\ [QC88857,1 Sauvetage d'une sentinelle]
 [G 19.66,61.52,35 Azshara]Tuer *Satyres Haldarrs*, *Entourloupeurs Haldarrs* et *Gangreliges Haldarrs* \\ [QC5536,1 Un pays plein de haine] \\ [QC5536,2 Un pays plein de haine] \\ [QC5536,3 Un pays plein de haine]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock,Druid][G 17.12,69,60 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle]
 [A Priest][G 17.12,69,60 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ S'il manque encore *Ichor de non-mort* à Ogtinc, en garder un s'il tombe. \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle]
@@ -59,41 +59,41 @@ Guidelime.registerGuide([==[
 [G 21.9,47.6,60 Azshara][L 19.9,58.1 Azshara]Tuer et fouiller *Coureurs Sabots-de-mousse* \\ [QC89001,1 Foyer en chantier]
 [G 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89001 Foyer en chantier] \\ Accepter [QA89013 En faire son miel]
 [G 11.8,78.31 Azshara]Parler à *Commandante Chantevrai* \\ Rendre [QT88807 Tuer les Nagas fouette-bile] \\ Rendre [QT88857 Sauvetage d'une sentinelle] \\ Accepter [QA88809 Pour la sauvegarde d'Eldarath] \\ Accepter [QA88812 Récupérer Crête-du-corbeau] \\ Accepter [QA88821 Prise de contact]
-[G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Look for a purple/brown colored wasp nest hanging by the tree trunks, right click it to summon a *Honey Wasp*. Kill it and loot it for its *Wild Honey* \\ [QC89013,1 En faire son miel]
+[G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Chercher un nid de guêpes violet/marron suspendu aux troncs d'arbres, faire un clic droit dessus pour invoquer *Guêpe à miel*. Le tuer et le fouiller pour son *Miel sauvage* \\ [QC89013,1 En faire son miel]
 [G 12.63,77.3 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89013 En faire son miel]
 [G 42.02,38.9 Azshara]Parler à *Ekkal*. \\ Accepter [QA86746 La menace legashi]
 [G 53.45,21.82 Azshara]Parler à *Kim'jael* \\ Accepter [QA3601 Kim'jael évidemment !]
 [G 55.97,29.98,30 Azshara]Ouvrir *Equipement de Kim'jael*. Le fouiller pour *Boussole de Kim'Jael*, *Lunette de Kim'Jael*, *Poulet farci de Kim'Jael* et *Wizzlegoober de Kim'Jael* \\ Les caisses de *Equipement de Kim'jael* sont dispersées dans le camp *Elfe de sang* \\ [QC3601,1 Kim'jael évidemment !] \\ [QC3601,2 Kim'jael évidemment !] \\ [QC3601,3 Kim'jael évidemment !] \\ [QC3601,4 Kim'jael évidemment !]
 [G 58.39,22.58,40 Azshara]Tuer *Satyres Legashis*, *Voleurs Legashis* et *Prêtres noirs Legashis*. \\ [QC86746,1 La menace legashi] \\ [QC86746,2 La menace legashi] \\ [QC86746,3 La menace legashi]
-[G 53.45,21.82 Azshara]Talk to *Kim'jael* on the mountain \\ Rendre [QT3601 Kim'jael évidemment !] \\ Accepter [QA5534 L'équipement "manquant" de Kim'jael]
-[OC][L 51.14,39.52 Azshara]Carefully drop down the mountainside. \\ (If you still have Making Contact)
+[G 53.45,21.82 Azshara]Parler à *Kim'jael* sur la montagne \\ Rendre [QT3601 Kim'jael évidemment !] \\ Accepter [QA5534 L'équipement "manquant" de Kim'jael]
+[OC][L 51.14,39.52 Azshara]Descendre prudemment le long de la montagne. \\ (si vous avez encore Prise de contact)
 [G 50.6,42.7 Azshara]Parler à *Saria Lunepâle*. \\ Rendre [QT88821 Prise de contact] \\ Accepter [QA88917 Pillards rampants]
-[O]Tuer *Gardes-serpent Fouettes-bile*, *Sirènes Fouettes-bile* et *Myrmidons Fouettes-bile*. \\ Loot them for *Eldarath Relic*. Loot the *Spitelash Sirens* and *Spitelash Myrmidons* for *Some Rune*. \\ [QC88809,1 Pour la sauvegarde d'Eldarath] \\ [QC5534,1 L'équipement "manquant" de Kim'jael]
-[OC][L 45.07,36.94 Azshara]Leave the ruins \\ (If you still have The Legashi Threat)
+[O]Tuer *Gardes-serpent Fouettes-bile*, *Sirènes Fouettes-bile* et *Myrmidons Fouettes-bile*. \\ Les fouiller pour *Relique d'Eldarath*. Fouiller *Sirènes Fouettes-bile* et *Myrmidons Fouettes-bile* pour *Une rune*. \\ [QC88809,1 Pour la sauvegarde d'Eldarath] \\ [QC5534,1 L'équipement "manquant" de Kim'jael]
+[OC][L 45.07,36.94 Azshara]Quitter les ruines \\ (si vous avez encore La menace legashi)
 [G 42.01,38.87 Azshara]Parler à *Ekkal*. \\ Rendre [QT86746 La menace legashi]
 [A IT235256>4][OC][L 42.01,38.87 Azshara]Parler à *Ekkal*. \\ Rendre *Cornes legashi*[TAR235903-]
-[OC]Tuer *Gardes-serpent Fouettes-bile* et *Sirènes Fouettes-bile*. \\ Loot them for *Eldarath Relic*. Loot the *Spitelash Sirens* for *Some Rune*. \\ [QC88809,1 Pour la sauvegarde d'Eldarath] \\ [QC5534,1 L'équipement "manquant" de Kim'jael]
+[OC]Tuer *Gardes-serpent Fouettes-bile* et *Sirènes Fouettes-bile*. \\ Les fouiller pour *Relique d'Eldarath*. Fouiller *Sirènes Fouettes-bile* pour *Une rune*. \\ [QC88809,1 Pour la sauvegarde d'Eldarath] \\ [QC5534,1 L'équipement "manquant" de Kim'jael]
 [OC]Tuer *Dame Sesspira*. La fouiller pour *Clé de dame Sesspira*. \\ Récupérer [CI238345,1]
 [G 36.95,53.22 Azshara]Cliquer sur *Rune de Beth'Amara*. \\ [QC3449,2 Les runes des arcanes]
 [G 34.78,54.33,30 Azshara]Tuer *Dame Sesspira*. La fouiller pour *Clé de dame Sesspira*. \\ Récupérer [CI238345,1]
 [G 39.58,50.2 Azshara]Cliquer sur *Rune de Jin'yael*. \\ [QC3449,1 Les runes des arcanes]
-[G 41,50.55 Azshara]Click on the *Chest* in the small building north of the large round building in the Ruins of Eldarath. \\ [QC88917,1 Pillards rampants]
+[G 41,50.55 Azshara]Cliquer sur *Butin de Lamora* dans le petit bâtiment au nord du grand bâtiment rond des ruines d'Eldarath. \\ [QC88917,1 Pillards rampants]
 [G 39.41,55.45 Azshara]Cliquer sur *Rune de Markri*. \\ [QC3449,3 Les runes des arcanes]
 [G 38.1,55.84,40 Azshara]Tuer *Seigneur Sarthiss*. Le fouiller pour *Tête du seigneur Sarthiss*. \\ [QC88809,2 Pour la sauvegarde d'Eldarath]
 [G 42.34,64.14 Azshara]Cliquer sur *Rune de Sael'hai*. \\ [QC3449,4 Les runes des arcanes]
-[O]Tuer *Gardes-serpent Fouettes-bile*, *Sirènes Fouettes-bile* et *Myrmidons Fouettes-bile*. \\ Loot them for *Eldarath Relic*. Loot the *Spitelash Sirens* and *Spitelash Myrmidons* for *Some Rune*. \\ [QC88809,1 Pour la sauvegarde d'Eldarath] \\ [QC5534,1 L'équipement "manquant" de Kim'jael]
+[O]Tuer *Gardes-serpent Fouettes-bile*, *Sirènes Fouettes-bile* et *Myrmidons Fouettes-bile*. \\ Les fouiller pour *Relique d'Eldarath*. Fouiller *Sirènes Fouettes-bile* et *Myrmidons Fouettes-bile* pour *Une rune*. \\ [QC88809,1 Pour la sauvegarde d'Eldarath] \\ [QC5534,1 L'équipement "manquant" de Kim'jael]
 [G 50.6,42.7 Azshara]Parler à *Saria Lunepâle*. \\ Rendre [QT88917 Pillards rampants] \\ Accepter [QA88884 Tablettes de Bien-nés]
-[G 49.17,49.59 Azshara]Click on the *Highborne Tablet* to collect the *Tablet of Creation*. \\ [QC88884,1 Tablettes de Bien-nés]
-[G 48.84,55.19 Azshara]Click on the *Highborne Tablet* to collect the *Tablet of Manipulation*. \\ [QC88884,2 Tablettes de Bien-nés]
-[G 50,63.78 Azshara]Click on the *Highborne Tablet* to collect the *Tablet of Power*. \\ [QC88884,3 Tablettes de Bien-nés]
+[G 49.17,49.59 Azshara]Cliquer sur *Tablette de Bien-né* pour récupérer *Tablette de création*. \\ [QC88884,1 Tablettes de Bien-nés]
+[G 48.84,55.19 Azshara]Cliquer sur *Tablette de Bien-né* pour récupérer *Tablette de manipulation*. \\ [QC88884,2 Tablettes de Bien-nés]
+[G 50,63.78 Azshara]Cliquer sur *Tablette de Bien-né* pour récupérer *Tablette de pouvoir*. \\ [QC88884,3 Tablettes de Bien-nés]
 [G 50.56,42.71 Azshara]Parler à *Saria Lunepâle*. \\ Rendre [QT88884 Tablettes de Bien-nés] \\ Accepter [QA89037 Voleurs murlocs]
-[G 47.82,46.9,40 Azshara]Tuer *Gardes-serpent Fouettes-bile*, *Sirènes Fouettes-bile* et *Myrmidons Fouettes-bile*. \\ Loot them for *Eldarath Relic*. Loot the *Spitelash Sirens* and *Spitelash Myrmidons* for *Some Rune*. \\ [QC88809,1 Pour la sauvegarde d'Eldarath] \\ [QC5534,1 L'équipement "manquant" de Kim'jael]
-[OC][L 45.13,36.85 Azshara]Leave the Ruins \\ (If you still have Kim'jael's "Missing" Equipment)
+[G 47.82,46.9,40 Azshara]Tuer *Gardes-serpent Fouettes-bile*, *Sirènes Fouettes-bile* et *Myrmidons Fouettes-bile*. \\ Les fouiller pour *Relique d'Eldarath*. Fouiller *Sirènes Fouettes-bile* et *Myrmidons Fouettes-bile* pour *Une rune*. \\ [QC88809,1 Pour la sauvegarde d'Eldarath] \\ [QC5534,1 L'équipement "manquant" de Kim'jael]
+[OC][L 45.13,36.85 Azshara]Quitter les ruines \\ (si vous avez encore L'équipement "manquant" de Kim'jael)
 [G 53.45,21.82 Azshara]Parler à *Kim'jael*. \\ Rendre [QT5534 L'équipement "manquant" de Kim'jael]
 [G 88.5,32.94,40 Azshara]Tuer *Tranche-branchie*. Le fouiller pour *Cristal de mémoire*. \\ [QC89037,1 Voleurs murlocs]
 [G 50.56,42.71 Azshara]Parler à *Saria Lunepâle*. \\ Rendre [QT89037 Voleurs murlocs] \\ Accepter [QA89038 Une tâche monumentale]
 [OC]Retourner à l'auberge [H Talrendis Point]
 [G 11.81,78.36 Azshara]Parler à *Commandante Chantevrai*. \\ Rendre [QT88809 Pour la sauvegarde d'Eldarath] \\ Accepter [QA88812 Récupérer Crête-du-corbeau]
 [OC][G 87.79,43.63,40 Ashenvale][G 83.5,48.46,40 Ashenvale][G 72.72,48.05,40 Ashenvale][G 69.17,50.33,40 Ashenvale][G 54.61,91.95,40 Felwood]Suivre les points de passage lime dans l'ordre
-[OC][G 54.14,86.83 Felwood]Se rendre à Gangrebois \\ Follow the road west from Talrendis Point through Ashenvale, then take the Felwood road north
+[OC][G 54.14,86.83 Felwood]Se rendre à Gangrebois \\ Suivre la route vers l'ouest depuis Halte de Talrendis à travers Orneval, puis prendre la route de Gangrebois vers le nord
 ]==], "RestedXP Forever Speedrun (A) FR")

@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][L 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 38)[TAR5495-]
 [A Warlock][OC][L 39.54,84.52 Stormwind City]Parler à *Crépi Roncebaie* \\ [V]Acheter *Grimoires* pour vos familiers \\ (à partir du niveau 38)[TAR5520-]
 [G 51.79,93.6 Stormwind City]Parler à *Angus Stern* \\ Accepter [QA1260 Morgan Stern]
-[G 51.18,73.03,25 Stormwind City][G 51.8,74.23 Stormwind City]Talk to *Mazen Mac'Nadir* inside a house outside of the Mage Quarter. \\ Accepter [QA1363 Les ordres de Mazen]
+[G 51.18,73.03,25 Stormwind City][G 51.8,74.23 Stormwind City]Parler à *Mazen Mac'Nadir* dans une maison à l'extérieur du Quartier des mages. \\ Accepter [QA1363 Les ordres de Mazen]
 [G 51.4,73.81 Stormwind City]Parler à *Acolyte Dellis* à l'étage \\ Rendre [QT1363 Les ordres de Mazen] \\ Accepter [QA1364 Les ordres de Mazen] \\ (au-dessus du niveau 40, rendre la première partie, puis cocher cette étape si vous passez la suite.)
 [A Paladin,Priest][OC][L 52.57,50.36 Stormwind City]Se rendre à la cathédrale de Hurlevent \\ (à partir du niveau 38)
 [A Paladin][OC][L 49.6,49.83 Stormwind City]Parler à *Arthur le Fidèle* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 38)[TAR5491-]
@@ -23,7 +23,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier \\ (à partir du niveau 38)[TAR2879-]
 [A Mage][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
 [A Mage][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard[TAR2456-]
-[O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Buy the following items for faster turn ins at Riverglades shortly \\ Ignorer cette étape si vous ne voulez rien acheter \\ *Etoffe de tisse-mage* \\ *Pierre à aiguiser solide* \\ Récupérer [CI4338,20] \\ Récupérer [CI7964,8][TAR15659-]
+[O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre plus vite les quêtes à Riverglades bientôt \\ Ignorer cette étape si vous ne voulez rien acheter \\ *Etoffe de tisse-mage* \\ *Pierre à aiguiser solide* \\ Récupérer [CI4338,20] \\ Récupérer [CI7964,8][TAR15659-]
 [OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
 [L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Darkshire]
 [G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT228 Mor'Ladim] \\ Accepter [QA229 La fille qui survécut]
@@ -36,7 +36,7 @@ Guidelime.registerGuide([==[
 [O]Tuer *Maraistreurs*, *Anciens Maraistreurs*, *Horreurs enchevêtrées* et *Seigneurs du bourbier*. Les fouiller pour *Essais de Khadgar* \\ Le taux de chute de cet objet est très faible. Ne pas faire de détour pour cette quête \\ [QC1364,1 Les ordres de Mazen] \\ (ignorer si vous êtes au-dessus du niveau 40)
 [G 22.35,50.44 Swamp of Sorrows]Parler à *Père Tuttle* \\ Cela lancera une quête d'escorte \\ Accepter [QA93585 Ma Lumière à moi]
 [G 25.98,31.41 Swamp of Sorrows]Escorter *Père Tuttle* jusqu'au Havre \\ [QC93585,1 Ma Lumière à moi]
-[G 26.06,31.44 Swamp of Sorrows]Talk to *Magtoor* after the roleplay. \\ Rendre [QT93585 Ma Lumière à moi] \\ Accepter [QA1389 Les cristaux de draenéthyste]
+[G 26.06,31.44 Swamp of Sorrows]Parler à *Magtoor* après le roleplay. \\ Rendre [QT93585 Ma Lumière à moi] \\ Accepter [QA1389 Les cristaux de draenéthyste]
 [OC][G 26.12,31.78 Swamp of Sorrows]Parler à *Karana* \\ Accepter [QA93429 Le sang de mon sang]
 [G 26.51,30.38 Swamp of Sorrows]Parler à *Pelluk* \\ Accepter [QA93430 Récupération de l'appât]
 [G 26.12,31.78 Swamp of Sorrows]Parler à *Karana* \\ Accepter [QA93429 Le sang de mon sang]
@@ -56,7 +56,7 @@ Guidelime.registerGuide([==[
 [G 57.43,26.08,70 Swamp of Sorrows]Tuer *Perdus* \\ Tuer *Pêcheurs Perdus*. Les fouiller pour leur *Appât porte-bonheur* \\ [QC93429,1 Le sang de mon sang] \\ [QC93430,1 Récupération de l'appât]
 [G 57.43,26.08,70 Swamp of Sorrows]Tuer *Perdus* dans le sanctuaire en friche. [QC93429,1 Le sang de mon sang]
 [OC][L 55.5,36.75 Swamp of Sorrows]Tuer *Noboru le Gourdin*. Le fouiller pour *Casse-tête de Noboru* \\ Utiliser *Casse-tête de Noboru* pour lancer la quête \\ *Noboru le Gourdin* patrouille sur une grande partie du marais des Chagrins. Le repère de la carte marque le début de sa patrouille à l'est (55.5,36.75) ; l'itinéraire complet est indiqué à l'étape de nettoyage de Noboru plus loin. \\ Accepter [QA1392 Noboru le Gourdin][UI6196-]
-[G 47.81,39.76 Swamp of Sorrows]Click on the *Galen's Strongbox* while out of combat. \\ Clicking it starts a cast. Stay out of combat until it finishes. \\ Rendre [QT1393 L'évasion de Galen]
+[G 47.81,39.76 Swamp of Sorrows]Cliquer sur *Coffre de Galen* hors combat. \\ Cliquer dessus lance une incantation. Rester hors combat jusqu'à la fin. \\ Rendre [QT1393 L'évasion de Galen]
 [G 32.81,38.68,70 Swamp of Sorrows][L 34.88,45.88 Swamp of Sorrows][L 38.34,38.75 Swamp of Sorrows][L 40.53,32.83 Swamp of Sorrows][L 45.18,36.7 Swamp of Sorrows][L 50.58,39.02 Swamp of Sorrows][L 55.5,36.75 Swamp of Sorrows]Tuer *Noboru le Gourdin*. Le fouiller pour *Casse-tête de Noboru* \\ Utiliser *Casse-tête de Noboru* pour lancer la quête \\ *Noboru le Gourdin* patrouille sur une grande partie du marais des Chagrins. Son parcours est marqué sur votre carte. Il apparaît là où commence la patrouille, à l'est \\ Accepter [QA1392 Noboru le Gourdin][UI6196-]
 [G 25.98,31.41 Swamp of Sorrows]Parler à *Magtoor* \\ Rendre [QT1389 Les cristaux de draenéthyste] \\ Rendre [QT1392 Noboru le Gourdin]
 [A IT6190][O][L 36.23,79.25 Desolace]Retour facultatif en Désolace : apporter *Fragment de draenéthyste* à *Uthek la Sage* au village Gelkis. \\ Rendre [QT1373 Ongeku]

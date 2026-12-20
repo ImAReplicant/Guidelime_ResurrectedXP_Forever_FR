@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [G 34.83,49.28 Loch Modan]Parler à *Vidra Poêlâtre* \\ Accepter [QA418 Les boudins de Thelsamar]
 [G 36.77,46.2 Loch Modan]Si vous êtes passé devant lui plus tôt, parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat] \\ Accepter [QA1339 La mission du Montagnard Foudrepique]
 [G 36.77,46.2 Loch Modan]Parler à *Montagnard Kadrell* \\ Rendre [QT414 Bière à Kadrell]
-[G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ Lier votre pierre de foyer à [S Thelsamar] \\ (Skip this if your Hearthstone is already set to Thelsamar: tick it off)[TAR6734-]
+[G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ Lier votre pierre de foyer à [S Thelsamar] \\ (ignorer si votre pierre de foyer est déjà liée à Thelsamar : cocher l'étape)[TAR6734-]
 [G 37.02,47.81 Loch Modan]Parler à *Brock Cherchepierre* \\ Accepter [QA6387 L'honneur des étudiants]
 [G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Rendre [QT6387 L'honneur des étudiants] \\ Accepter [QA6391 Voyage vers Forgefer]
 [OC][G 33.94,50.95 Loch Modan][G 55.5,47.74,100 Ironforge]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
