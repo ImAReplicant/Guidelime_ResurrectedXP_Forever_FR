@@ -17,11 +17,11 @@ Guidelime.registerGuide([==[
 Kill *Houndmaster Loksey*, *Herod*, *High Inquisitor Whitemane* and *Scarlet Commander Mograine* \\ *Houndmaster Loksey* is located in the Library \\ *Herod* is located in the Armory \\ *High Inquisitor Whitemane* and *Scarlet Commander Mograine* are located in the Cathedral \\ [QC1053,4 In the Name of the Light] \\ [QC1053,3 In the Name of the Light] \\ [QC1053,1 In the Name of the Light] \\ [QC1053,2 In the Name of the Light] \\ If you are on Mythology of the Titans, check the Library floor and bookshelves for the book while clearing the wing.
 Loot the *Mythology of the Titans* \\ This can spawn randomly on the ground or in bookshelves throughout the Library wing \\ [QC1050,1 Mythology of the Titans] \\ If you are only running the Library and your group still needs the Scarlet Key, open *Doan's Strongbox* after killing Arcanist Doan.
 [OC]If you are still in the Library and your group needs the Scarlet Key, open *Doan's Strongbox* after killing Arcanist Doan. \\ Collect [CI7146,1]
-[G 83.06,32.62,25 Tirisfal Glades]Leave Scarlet Monastery when your party is finished. Tick this step if your party has finished the run, you hearth out, or you leave by another route.
+[OC][G 83.06,32.62,25 Tirisfal Glades]Leave Scarlet Monastery when your party is finished. Tick this step if your party has finished the run, you hearth out, or you leave by another route.
 [A Warrior,Rogue][OC]If bound to Southshore, hearth to [H Southshore]; otherwise travel there. \\ Buy food if needed
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]If bound to Southshore, hearth to [H Southshore]; otherwise travel there. \\ Buy food/water if needed
 [G 51.47,58.35 Hillsbrad Foothills]Talk to *Raleigh the Devout* up stairs \\ Turn in [QT1053 In the Name of the Light]
-[OC][L 49.34,52.27 Hillsbrad Foothills]Talk to *Darla Harris* \\ Fly to [F]Ironforge[TAR2432-]
+[OC][L 49.34,52.27 Hillsbrad Foothills]Talk to *Darla Harris* \\ Fly to [F Ironforge][TAR2432-]
 [G 74.98,12.49 Ironforge]Talk to *Librarian Mae Paledust* \\ Turn in [QT1050 Mythology of the Titans]
 You have completed the Scarlet Monastery quest guide. Please select a new guide
 ]==], "RestedXP Forever Dungeon Quests (A)")

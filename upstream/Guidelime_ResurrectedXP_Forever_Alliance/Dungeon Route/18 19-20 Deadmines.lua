@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 19-20 Deadmines][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 20-21 Darkshore/Ashenvale]
 [G 60.39,75.27 Stormwind City]Talk to *Innkeeper Allison* \\ Set your Hearthstone to [S Stormwind City] \\ (Skip this if your Hearthstone is already set to Stormwind City: tick it off)[TAR6740-]
@@ -53,7 +53,7 @@ Guidelime.registerGuide([==[
 [G 44.5,69.62 Westfall]Kill the *Defias Messenger*. Loot him for his *Mysterious Message* \\ The *Defias Messenger* spawns in Moonbrook. He walks along the road north of Moonbrook, to the Gold Coast Quarry and Jangolode Mine. If you don't see him along the road, wait for him to spawn in Moonbrook \\ [QC142,1 The Defias Brotherhood]
 [G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Turn in [QT142 The Defias Brotherhood]
 [G 55.68,47.5 Westfall]Talk to *The Defias Traitor* \\ You may need to wait for *The Defias Traitor* to spawn if he's not there \\ Accept [QA155 The Defias Brotherhood]
-[G 42.56,71.71 Westfall]Escort the *The Defias Traitor* to the Deadmines \\ [QC155,1 The Defias Brotherhood]
+[G 42.56,71.71 Westfall]Escort *The Defias Traitor* to the Deadmines \\ [QC155,1 The Defias Brotherhood]
 [G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Turn in [QT155 The Defias Brotherhood] \\ Accept [QA166 The Defias Brotherhood]
 [G 56.67,47.35 Westfall]Talk to *Scout Riell* atop the Tower \\ Accept [QA214 Red Silk Bandanas]
 [OC][G 42.65,71.38 Westfall][L 56.45,69.98 Westfall][L 56.43,74.34 Westfall][L 59.38,74.18 Westfall][L 60.87,74.36 Westfall][L 60.9,77.64 Westfall][L 63.44,77.34 Westfall][L 65.2,75.29 Westfall][L 63.59,72.86 Westfall][L 63.83,70.13 Westfall]Grind *Gnolls* south of Sentinel Hill whilst assembling a Deadmines group \\ When your group has been assembled, travel to Moonbrook
@@ -64,34 +64,33 @@ Guidelime.registerGuide([==[
 [OC][G 40.79,79.3,25 Westfall][G 39.98,77.89,20 Westfall]Follow the lime waypoints in order
 [OC][G 38.15,77.47 Westfall]Enter The Deadmines Dungeon
 Kill *Sneed's Shredder*. Loot it for the *Gnoam Sprecklesprocket* \\ [QC2040,1 Underground Assault]
-Kill *Edwin VanCleef*. Loot him for his *Head* and *An Unsent Letter* \\ Use *An Unsent Letter* to start the quest \\ [QC166,1 The Defias Brotherhood] \\ Accept [QA373 The Unsent Letter][UI2874-]
+Kill *Edwin VanCleef*. Loot him for his *Head* \\ [QC166,1 The Defias Brotherhood]
+[O]If *Edwin VanCleef* dropped *An Unsent Letter*, use it to start the quest \\ Accept [QA373 The Unsent Letter][UI2874-]
 [OC][G 30.01,86.02,40 Westfall]Travel to the Westfall Lighthouse
 [A IT814>4][G 30.01,86.02 Westfall]Talk to *Captain Grayson* \\ Accept [QA104 The Coastal Menace] \\ Accept [QA103 Keeper of the Flame] \\ Turn in [QT103 Keeper of the Flame]
 [G 30.01,86.02 Westfall]Talk to *Captain Grayson* \\ Accept [QA104 The Coastal Menace]
 [G 34.43,83.93 Westfall]Kill *Old Murk-Eye*. Loot him for his *Scale* \\ [QC104,1 The Coastal Menace]
-[O][L 30.01,86.02 Westfall]Talk to *Captain Grayson* \\ Turn in [QT104 The Coastal Menace]
+[G 30.01,86.02 Westfall]Talk to *Captain Grayson* \\ Turn in [QT104 The Coastal Menace]
 [A Druid][G 37.41,50.7 Westfall]Click the *Burned-Out Remains* on the ground \\ Accept [QA79008 ...and that note you found]
 [A Druid][OC][G 17.93,33.1,50 Westfall]Swim out to sea
 [A Druid][G 17.93,33.1 Westfall]Open the *Strange Lockbox*. Loot it for the *Half Pendant of Aquatic Endurance* \\ Collect [CI15882,1]
-[A Druid][OC]Cast Teleport: Moonglade
-[A Druid][G 52.53,40.57 Moonglade]Talk to *Loganaar* \\ [T]Train your class spells[TAR12042-]
 [A Druid]Hearth to [H Sentinel Hill]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 37.41,50.7 Westfall]Click the *Burned-Out Remains* on the ground \\ Accept [QA79008 ...and that note you found]
 [OC][G 56.33,47.52,100 Westfall]Travel to Sentinel Hill
 [G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Turn in [QT166 The Defias Brotherhood]
 [O][L 56.67,47.35 Westfall]Talk to *Scout Riell* atop the tower \\ Turn in [QT214 Red Silk Bandanas]
 [OC](If you are above level 19, skip ahead to: Talk to Ariena Stormfeather or Thor)
-[L 56.55,52.64 Westfall][TAR523-]Talk to *Thor* \\ Fly to Redridge Mountains [F Lakeshire]
-[A Human,Gnome][G 10.37,71.26 Redridge Mountains]Talk to *Guard Parker* \\ Accept [QA244 Encroaching Gnolls]
-[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 10.37,71.26 Redridge Mountains]Talk to *Guard Parker* \\ Accept [QA244 Encroaching Gnolls]
-[G 25.64,59.99 Redridge Mountains]Talk to *Deputy Feldon* \\ Turn in [QT244 Encroaching Gnolls] \\ Accept [QA246 Assessing the Threat] \\ Accept [QA98407 Show of Force]
-[G 28.41,48.97 Redridge Mountains]Talk to *Marshal Marris* \\ Accept [QA20 Blackrock Menace] \\ Accept [QA98387 Blackrock Blockade]
+[L 56.55,52.64 Westfall][TAR523-]Talk to *Thor* \\ Fly to Redridge Mountains [F Lakeshire] \\ (Skip if you are above level 19: tick it off)
+[A Human,Gnome][G 10.37,71.26 Redridge Mountains]Talk to *Guard Parker* \\ Accept [QA244 Encroaching Gnolls] \\ (Skip if you are above level 19: tick it off)
+[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 10.37,71.26 Redridge Mountains]Talk to *Guard Parker* \\ Accept [QA244 Encroaching Gnolls] \\ (Skip if you are above level 19: tick it off)
+[G 25.64,59.99 Redridge Mountains]Talk to *Deputy Feldon* \\ Turn in [QT244 Encroaching Gnolls] \\ Accept [QA246 Assessing the Threat] \\ Accept [QA98407 Show of Force] \\ (Skip if you are above level 19: tick it off)
+[G 28.41,48.97 Redridge Mountains]Talk to *Marshal Marris* \\ Accept [QA20 Blackrock Menace] \\ Accept [QA98387 Blackrock Blockade] \\ (Skip if you are above level 19: tick it off)
 [OC][L 24.29,46.17 Redridge Mountains]Click the *Wanted Poster* \\ Accept [QA95999 WANTED: Incinerator Gar'im] \\ (Group quest: optional, skip it when solo)
 [G 10.71,63.24,50 Redridge Mountains]Kill *Redridge Mongrels* and *Redridge Poachers* \\ Kill *Redridge Thrashers*. Loot them for their *Spiked Collars* \\ [QC246,1 Assessing the Threat] \\ [QC246,2 Assessing the Threat] \\ [QC98407,1 Show of Force]
 [G 10.71,63.24,50 Redridge Mountains]Kill *Redridge Mongrels* and *Redridge Poachers* here. \\ [QC246,1 Assessing the Threat] \\ [QC246,2 Assessing the Threat]
 [OC][L 72.79,86.31 Redridge Mountains]Kill *Incinerator Gar'im* inside the cave. Loot him for the *Broken Staff of Incinerator Gar'im* \\ [QC95999,1 WANTED: Incinerator Gar'im] \\ (Group quest (4+ players): optional, skip it when solo)
 [G 68.91,79,60 Redridge Mountains]Kill *Blackrock Grunts* and *Blackrock Outrunners*. Loot them for their *Axes* \\ Be aware the *Blackrock Outrunners* will cast *Net* on you \\ [QC20,1 Blackrock Menace]
-[G 68.91,79,60 Redridge Mountains]Loot the *Grain Sacks* and *Meat Haunches* on the ground for *Stolen Supplies* \\ Loot the *Weapon Racks* and *Stolen Weapons* the ground \\ [QC98387,1 Blackrock Blockade] \\ [QC98387,2 Blackrock Blockade]
+[G 68.91,79,60 Redridge Mountains]Loot the *Grain Sacks* and *Meat Haunches* on the ground for *Blackrock Supplies* \\ Loot the *Weapon Racks* and *Stolen Weapons* on the ground \\ [QC98387,1 Blackrock Blockade] \\ [QC98387,2 Blackrock Blockade]
 [G 25.64,59.99 Redridge Mountains]Talk to *Deputy Feldon* \\ Turn in [QT246 Assessing the Threat] \\ Turn in [QT98407 Show of Force]
 [G 28.41,48.97 Redridge Mountains]Talk to *Marshal Marris* \\ Turn in [QT20 Blackrock Menace] \\ Turn in [QT98387 Blackrock Blockade]
 [OC][L 24.89,44.45 Redridge Mountains]Talk to *Magistrate Solomon* \\ Turn in [QT95999 WANTED: Incinerator Gar'im]
@@ -114,10 +113,8 @@ Kill *Edwin VanCleef*. Loot him for his *Head* and *An Unsent Letter* \\ Use *An
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452][OC]Use the *Anti-Venom* in your bags to remove the *Touch of Zanzil* debuff \\ (Only while you have Touch of Zanzil)[UI6452-]
 [A Dwarf,Rogue][OC]Cast *Stoneform* to remove the *Touch of Zanzil* debuff \\ (Only while you have Touch of Zanzil)
 [A Rogue][OC][L 56.55,52.64 Westfall]Talk to *Thor* \\ Fly to [F Stormwind][TAR523-]
-[A Human,NightElf,Gnome,Skyborne,Rogue][OC][G 52.9,50.65,20 Stormwind City][G 51.82,48.68,20 Stormwind City][G 51.93,46.14,20 Stormwind City]Follow the lime waypoints in order
-[A Human,NightElf,Gnome,Skyborne,Rogue][OC][G 53,44.67,15 Stormwind City]Travel toward *Shaina Fuller* \\ (Only while you have Touch of Zanzil)
-[A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][G 53,44.67 Stormwind City]Talk to *Shaina Fuller* \\ If you have a Paladin, Druid or Shaman friend, ask them to remove the *Touch of Zanzil* for you instead \\ Level your *First Aid* to 80 [SK First Aid 80] \\ (Only while you have Touch of Zanzil)
-[A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][OC][G 53,44.67 Stormwind City]Talk to *Shaina Fuller* \\ If you have a Paladin, Druid or Shaman friend, ask them to remove the *Touch of Zanzil* for you instead \\ Train *Anti-Venom* \\ (Only while you have Touch of Zanzil)
+[A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][O][L 53,44.67 Stormwind City]Talk to *Shaina Fuller* \\ If you have a Paladin, Druid or Shaman friend, ask them to remove the *Touch of Zanzil* for you instead \\ Level your *First Aid* to 80 [SK First Aid 80] \\ (Only while you have Touch of Zanzil; tick/skip if already cured)
+[A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][O][L 53,44.67 Stormwind City]Talk to *Shaina Fuller* \\ If you have a Paladin, Druid or Shaman friend, ask them to remove the *Touch of Zanzil* for you instead \\ Train *Anti-Venom* \\ (Only while you have Touch of Zanzil)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][OC]Craft an *Anti-Venom* [CI6452,1] \\ (Only while you have Touch of Zanzil) \\ (Only if you know Anti-Venom)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452][OC]Use the *Anti-Venom* in your bags to remove the *Touch of Zanzil* debuff \\ (Only while you have Touch of Zanzil)[UI6452-]
 [A Rogue][OC][G 77.63,66.22,20 Stormwind City]Go via this waypoint
@@ -126,17 +123,17 @@ Kill *Edwin VanCleef*. Loot him for his *Head* and *An Unsent Letter* \\ Use *An
 [A Rogue][OC][G 80.55,70.96,10 Stormwind City]Enter the SI:7 Headquarters. Travel up stairs toward *Master Mathias Shaw*
 [A Rogue][G 78.31,70.74 Stormwind City]Talk to *Master Mathias Shaw* \\ Remember to re-equip your main weapon if you switched to a *Dagger* earlier \\ Turn in [QT2359 Klaven's Tower]
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Talk to *Wu* or *Ilsa* \\ [T]Train your class spells[TAR5479-][TAR5480-]
-[OC][G 70.31,40.81 Stormwind City]Talk to *Wilder Thistlenettle* \\ Turn in [QT167 Oh Brother. . .]
-[OC][G 70.31,40.81 Stormwind City]Talk to *Wilder Thistlenettle* \\ Turn in [QT168 Collecting Memories]
+[G 70.31,40.81 Stormwind City]Talk to *Wilder Thistlenettle* \\ Turn in [QT167 Oh Brother. . .]
+[O][L 70.31,40.81 Stormwind City]Talk to *Wilder Thistlenettle* \\ Turn in [QT168 Collecting Memories]
 [A Hunter][G 67.35,36.25 Stormwind City]Talk to *Einris Brightspear* \\ [T]Train your class spells[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* \\ [T]Train your pet spells[TAR2879-]
-[OC][G 62.63,34.11 Stormwind City]Talk to *Shoni the Shilent* \\ Turn in [QT2040 Underground Assault]
+[G 62.63,34.11 Stormwind City]Talk to *Shoni the Shilent* \\ Turn in [QT2040 Underground Assault]
 [A Shaman][OC][G 66.99,33.38,25 Stormwind City]Go via this waypoint
 [A Shaman][OC][G 69.2,30.7 Stormwind City]Enter the Deeprun Tram. Take the Tram to Ironforge
 [A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ Accept [QA94494 Call of Water]
 [A Shaman][OC][L 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells[TAR258098-]
 [A Shaman][OC][G 78,52,5 Ironforge]Enter the Deeprun Tram. Take the tram to Stormwind
-[G 57.74,47.87 Stormwind City]Talk to *Baros Alexston* \\ Turn in [QT373 The Unsent Letter] \\ Accept [QA389 Bazil Thredd]
+[O][L 57.74,47.87 Stormwind City]Talk to *Baros Alexston* \\ Turn in [QT373 The Unsent Letter] \\ Accept [QA389 Bazil Thredd]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Go via this waypoint
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Travel to The Slaughtered Lamb and go downstairs
 [A Warlock][G 39.89,84.19 Stormwind City]Talk to *Ursula Deline* \\ [T]Train your class spells[TAR5495-]

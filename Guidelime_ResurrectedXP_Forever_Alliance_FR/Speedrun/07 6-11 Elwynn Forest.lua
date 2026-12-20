@@ -9,9 +9,6 @@ Guidelime.registerGuide([==[
 [A IT247840][OC]Utiliser *Mining for Dummies* pour monter votre compétence *Minage* de 2 ou pour apprendre *Minage* si vous n'avez pas déjà deux métiers[UI247840-]
 [G 44.9,63.3 Elwynn Forest]Parler à *Sam Sarsaparilla* \\ Rendre [QT96627 L'aventurière] \\ Accepter [QA95998 Les grands espaces sauvages]
 [G 44.9,63.2 Elwynn Forest]Taper « /sit » dans le chat et attendre une minute près du feu de camp \\ [QC95998,1 Les grands espaces sauvages] \\ [QC95998,2 Les grands espaces sauvages]
-[A Skinning1][G 44.9,63.3 Elwynn Forest]Parler à *Sam Sarsaparilla* \\ Rendre [QT95998 Les grands espaces sauvages] \\ Accepter [QA96626 Introduction au camping : la cuisine] \\ Accepter [QA97924 Introduction au camping : le dépeçage]
-[A Herbalism1][G 44.9,63.3 Elwynn Forest]Parler à *Sam Sarsaparilla* \\ Rendre [QT95998 Les grands espaces sauvages] \\ Accepter [QA96626 Introduction au camping : la cuisine] \\ Accepter [QA97921 Introduction au camping : l'herboristerie]
-[A Mining1][G 44.9,63.3 Elwynn Forest]Parler à *Sam Sarsaparilla* \\ Rendre [QT95998 Les grands espaces sauvages] \\ Accepter [QA96626 Introduction au camping : la cuisine] \\ Accepter [QA97923 Introduction au camping : le minage]
 [G 44.9,63.3 Elwynn Forest]Parler à *Sam Sarsaparilla* \\ Rendre [QT95998 Les grands espaces sauvages] \\ Accepter [QA96626 Introduction au camping : la cuisine]
 [G 46.47,51.9,55 Elwynn Forest]Cliquer sur les *Traces de kobolds* verts au sol \\ Utiliser *Kit de pistage des kobolds* pour les suivre sur votre minicarte \\ [QC91772,1 Chut, on chasse le Kobold][UI247970-]
 [A Warrior,Rogue][G 41.71,65.54 Elwynn Forest]Parler à *Argus le forgeron* \\ Cela vous permettra de fabriquer *Pierres à aiguiser grossières* qui augmentent vos dégâts de mêlée de 2 \\ Si vous ne voulez pas faire ceci, ignorer cette étape \\ Apprendre *Forge* [SK Blacksmithing 1 -] (cocher si vous n'apprenez pas Forge)[TAR514-]
@@ -52,7 +49,7 @@ Guidelime.registerGuide([==[
 [A Hunter][A IT2506][OC]Équiper *Arc recourbé en bois de corne*[UI2506-]
 [A Hunter][G 41.15,66.22 Elwynn Forest]Parler à *Joséphine Carson* \\ [T]Apprendre vos sorts de classe
 [A Priest][G 48.15,68.05 Elwynn Forest]Lancer *Soins inférieurs (rang 2)* et *Mot de pouvoir : Robustesse* sur *Garde Roberts* \\ [QC5624,1 Vêtements de la Lumière]
-[O][G 31.15,85.36,40 Elwynn Forest][L 32.52,85.44 Elwynn Forest][L 31.08,81.49 Elwynn Forest][L 36.18,87.8 Elwynn Forest][L 41.73,86.99 Elwynn Forest][L 37.74,78.26 Elwynn Forest][L 41.58,69.5 Elwynn Forest]Tuer *Sangliers Brocherocs*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,4]
+[O][L 31.15,85.36 Elwynn Forest][L 32.52,85.44 Elwynn Forest][L 31.08,81.49 Elwynn Forest][L 36.18,87.8 Elwynn Forest][L 41.73,86.99 Elwynn Forest][L 37.74,78.26 Elwynn Forest][L 41.58,69.5 Elwynn Forest]Tuer *Sangliers Brocherocs*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,4]
 [A Cooking<50][O][L 32.52,85.44 Elwynn Forest][L 31.08,81.49 Elwynn Forest][L 36.18,87.8 Elwynn Forest][L 41.73,86.99 Elwynn Forest][L 37.74,78.26 Elwynn Forest][L 41.58,69.5 Elwynn Forest]Tuer *Sangliers Brocherocs*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Servira à monter votre *Cuisine* plus tard \\ Vous aurez besoin de 50 *Cuisine* pour une quête à Sombre-Comté plus tard. \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50]
 [G 34.49,84.25 Elwynn Forest][G 34.66,84.48 Elwynn Forest]Parler à *"Tatie" Bernice Stonefield* et *Maman Champierreux* \\ Accepter [QA85 Le collier perdu] \\ Accepter [QA88 Princesse doit mourir !]
 [A Warrior,Rogue][A IT2862<1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
@@ -132,10 +129,10 @@ Guidelime.registerGuide([==[
 [A Softcore][G 47.6,62.3 Elwynn Forest]Parler à *Lee Brown* \\ Accepter [QA99143 Appâts de pacotille]
 [G 48.5,58.3,40 Elwynn Forest]Fouiller *Pièges à poissons* dans l'eau pour *Poisson à moitié dévoré* \\ Ils sont difficiles à voir \\ [QC99127,1 Filet sans arêtes]
 [G 47.5,62.2 Elwynn Forest]Parler à *Jason Mathers* \\ Rendre [QT99127 Filet sans arêtes] \\ Accepter [QA99128 Menace visqueuse]
-[A Softcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs*. Les fouiller pour *Feuilles de varech cristallins* \\ Fouiller *Tas de camelote* au sol pour *Camelote rutilante*. Si vous ne pouvez pas les fouiller à cause de trop de *Murlocs*, passer cet objectif \\ [QC99128,2 Menace visqueuse] \\ [QC99128,1 Menace visqueuse] \\ [QC112,1 À la recherche du varech] \\ *Appâts de pacotille* (facultatif)
-[A Softcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs* ici. \\ [QC99128,2 Menace visqueuse] \\ [QC99128,1 Menace visqueuse]
-[A Hardcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs*. Les fouiller pour *Feuilles de varech cristallins* \\ [QC99128,2 Menace visqueuse] \\ [QC99128,1 Menace visqueuse] \\ [QC112,1 À la recherche du varech]
-[A Hardcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs* ici. \\ [QC99128,2 Menace visqueuse] \\ [QC99128,1 Menace visqueuse]
+[A Softcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs*. Les fouiller pour *Feuilles de varech cristallins* \\ Fouiller *Tas de camelote* au sol pour *Camelote rutilante*. Si vous ne pouvez pas les fouiller à cause de trop de *Murlocs*, passer cet objectif \\ [QC99128,1 Menace visqueuse] \\ [QC99128,2 Menace visqueuse] \\ [QC112,1 À la recherche du varech] \\ *Appâts de pacotille* (facultatif)
+[A Softcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs* ici. \\ [QC99128,1 Menace visqueuse] \\ [QC99128,2 Menace visqueuse]
+[A Hardcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs*. Les fouiller pour *Feuilles de varech cristallins* \\ [QC99128,1 Menace visqueuse] \\ [QC99128,2 Menace visqueuse] \\ [QC112,1 À la recherche du varech]
+[A Hardcore][G 50.83,65.45,50 Elwynn Forest]Tuer *Murlocs* et *Ruisseliers murlocs* ici. \\ [QC99128,1 Menace visqueuse] \\ [QC99128,2 Menace visqueuse]
 [A Softcore][G 50.83,65.45,50 Elwynn Forest]Fouiller *Tas de camelote* au sol pour *Camelote rutilante* \\ Si vous ne pouvez pas les fouiller à cause de trop de *Murlocs*, ignorer cette étape \\ [QC99143,1 Appâts de pacotille]
 [OC][L 47.6,62.3 Elwynn Forest]Parler à *Lee Brown* \\ Rendre [QT99143 Appâts de pacotille]
 [G 47.5,62.2 Elwynn Forest]Parler à *Jason Mathers* \\ Rendre [QT99128 Menace visqueuse] \\ Accepter [QA99129 Solution anti-Murloc]
@@ -226,11 +223,8 @@ Guidelime.registerGuide([==[
 [A Warlock][G 42.11,65.93 Elwynn Forest]Parler à *Maréchal Dughan* \\ Rendre [QT39 Remettre le rapport de Thomas] \\ Rendre [QT76 La mine Veine-de-jaspe] \\ Accepter [QA239 Au secours de la garnison du ruisseau de l'ouest !] \\ Accepter [QA59 Les armures de cuir et d'étoffe] \\ Accepter [QA109 Aller voir Gryan Stoutmantle]
 [OC][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ [V]Vendre les objets inutiles \\ (uniquement si vous avez moins de 75 pièces d'argent)[TAR54-]
 [G 41.71,65.54 Elwynn Forest]Parler à *Argus le forgeron* \\ Accepter [QA1097 La quête d'Elmore]
-[A Herbalism1][O][L 39.96,48.41 Elwynn Forest]Parler à *Herboriste Pomeroy* \\ Rendre [QT97921 Introduction au camping : l'herboristerie] \\ Si vous reportez cette visite de métier, cocher cette étape.
-[OC][L 46.6,62.31 Elwynn Forest]Se diriger vers *Helene Tannepeau* dans la maison \\ (uniquement si La tête d'Ormepatte, Introduction au camping : le dépeçage ou Des peaux de loups rugueuses est terminée)
-[O][L 46.24,62.24 Elwynn Forest]Parler à *Helene Tannepeau* \\ Rendre [QT91746 La tête d'Ormepatte]
-[O][L 46.24,62.24 Elwynn Forest]Parler à *Helene Tannepeau* \\ Rendre [QT97924 Introduction au camping : le dépeçage]
-[O][L 46.24,62.24 Elwynn Forest]Parler à *Helene Tannepeau* \\ Rendre [QT91751 Des peaux de loups rugueuses]
+[O][L 46.6,62.31 Elwynn Forest][L 46.24,62.24 Elwynn Forest]Parler à *Helene Tannepeau* dans la maison \\ Rendre [QT91746 La tête d'Ormepatte]
+[O][L 46.6,62.31 Elwynn Forest][L 46.24,62.24 Elwynn Forest]Parler à *Helene Tannepeau* dans la maison \\ Rendre [QT91751 Des peaux de loups rugueuses]
 [A Warrior,Hunter,Warlock][XP10 Farmer jusqu'au niveau 10]
 [A Hunter][G 41.15,66.22 Elwynn Forest]Parler à *Joséphine Carson* \\ Accepter [QA94792 Dompter la bête] \\ Apprendre vos sorts de classe
 [A Hunter][G 43.43,79,40 Elwynn Forest]Utiliser *Bâtonnet de domptage* sur un *Sanglier Rochecuir* \\ [QC94792,1 Dompter la bête][UI266158-]
@@ -272,7 +266,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC]Abandonner Le collecteur
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 59.95,19.35 Westfall][L 59.92,19.42 Westfall]Parler à *Froncebouille le fermier* et *Verna Froncebouille* \\ Accepter [QA64 Le cadeau oublié] \\ Rendre [QT184 Titre de propriété de Froncebouille] \\ Accepter [QA151 Pauvre Vieille Blanchy !] \\ Accepter [QA36 Le ragoût de la marche de l'Ouest] \\ (si vous avez pris Titre de propriété de Froncebouille)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Parler à *Froncebouille le fermier* et *Verna Froncebouille* \\ Accepter [QA64 Le cadeau oublié] \\ Accepter [QA151 Pauvre Vieille Blanchy !] \\ Accepter [QA36 Le ragoût de la marche de l'Ouest]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][G 56.04,31.23 Westfall]Parler à *Saldean le fermier* \\ Accepter [QA9 Les champs de mort]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 56.04,31.23 Westfall]Parler à *Saldean le fermier* \\ Accepter [QA9 Les champs de mort]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Ne pas fouiller encore les *Sacs d'avoine* sauf si vous vous êtes envoyé de grands sacs: vous devez garder de la place pour le segment à venir
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 56.42,30.52 Westfall]Parler à *Salma Saldean* à l'intérieur \\ Rendre [QT36 Le ragoût de la marche de l'Ouest] \\ Accepter [QA38 Le ragoût de la marche de l'Ouest] \\ Accepter [QA22 La tourte au foie de Broche-tripes]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 56.33,47.52 Westfall][XP9+5775 Farmer jusqu'à 5775+/6500 xp] \\ (ignorer si vous êtes déjà à la colline des Sentinelles : cocher l'étape)
@@ -283,7 +277,6 @@ Guidelime.registerGuide([==[
 [A Human][G 56.55,52.64 Westfall]Parler à *Thor* \\ Rendre [QT6181 Un message rapide] \\ Accepter [QA6281 Continuer vers Hurlevent]
 [L 56.55,52.64 Westfall][TAR523-]Parler à *Thor* \\ Prendre le vol vers [F Hurlevent]
 [G 63.16,74.41 Stormwind City]Parler à *Morgan Pilon* \\ Rendre [QT61 Une cargaison pour Hurlevent] \\ On choisit *Roquettes explosives* en récompense. Il fait de bons dégâts et permet le « split pulling », très utile \\ Vidéo sur l'usage des roquettes pour séparer les ennemis : https://www.youtube.com/watch?v=H-IwZ6P-ldY
-[A Mining1][O][L 59.29,37.83 Stormwind City]Parler à *Gelman Main-de-pierre* \\ Rendre [QT97923 Introduction au camping : le minage] \\ Si vous reportez cette visite de métier, cocher cette étape.
 [A Rogue][OC][L 64.83,72.16 Stormwind City]Parler à *Thurman Mullby* \\ Acheter *Couteaux de lancer aiguisés* chez lui \\ Récupérer [CI3107,1] \\ (niveau 10 avec au moins 5 890 xp, ou niveau 11 ou plus) \\ (si c'est une amélioration)[TAR1285-]
 [A Rogue][OC][L 64.83,72.16 Stormwind City]Parler à *Thurman Mullby* \\ Acheter *Dagues de lancer équilibrées* chez lui \\ Récupérer [CI2946,1] \\ (sous le niveau 10, ou niveau 10 avec moins de 5 890 xp) \\ (si c'est une amélioration)[TAR1285-] Cocher cette étape une fois terminé.
 [A Rogue][A IT3107][OC]Équiper *Couteaux de lancer aiguisés* \\ (si c'est une amélioration) \\ (à partir du niveau 11)[UI3107-]
@@ -295,7 +288,7 @@ Guidelime.registerGuide([==[
 [A Mage][O][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Apprendre Épées à une main [LE OneHandedSwords 1 -] \\ (uniquement si vous avez au moins 20 pièces d'argent)[TAR11867-]
 [A Warlock][OC][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Apprendre Épées à une main et Bâtons \\ (uniquement si vous avez au moins 20 pièces d'argent)[TAR11867-]
 [A Warlock][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Bâtons[TAR11867-]
-[A Priest,Mage,Warlock][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter ce qui suit si vous en avez les moyens : \\ *Huile de sorcier mineure* et *Saugepoisson fumé* \\ Vérifier aussi les améliorations de *Baguette* à haut DPS utilisables maintenant ou bientôt \\ Cela apporte un gros gain de DPS dans les premiers niveaux. Si vous ne voulez pas ou ne pouvez pas, ignorer cette étape \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20][TAR15659-]
+[A Priest,Mage,Warlock][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter ce qui suit si vous en avez les moyens : \\ *Huile de sorcier mineure* et *Saugepoisson fumé* \\ Vérifier aussi les améliorations de *Baguette* à haut DPS utilisables maintenant ou bientôt \\ Cela apporte un gros gain de DPS dans les premiers niveaux. Si vous ne voulez pas ou ne pouvez pas, ignorer cette étape \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20][TAR15659-]
 [A Rogue][OC][L 64.2,68.6 Stormwind City]Parler à *Gunther Weller* \\ Acheter *Hachette* chez lui. L'équiper au niveau 11 \\ Sinon, regarder à l'hôtel des ventes pour quelque chose de mieux ou moins cher \\ Garder 6 pièces d'argent pour vos sorts plus tard \\ Récupérer [CI853,1] \\ (si c'est une amélioration) \\ (ignorer si vous êtes déjà niveau 11 ou plus)[TAR1289-]
 [A Rogue][OC][L 64.2,68.6 Stormwind City]Parler à *Gunther Weller* \\ Acheter *Hachette* chez lui \\ Sinon, regarder à l'hôtel des ventes pour quelque chose de mieux ou moins cher \\ Garder 6 pièces d'argent pour vos sorts plus tard \\ Récupérer [CI853,1] \\ (si c'est une amélioration) \\ (à partir du niveau 11)[TAR1289-]
 [A Rogue][A IT853][OC]Équiper *Hachette* \\ (si c'est une amélioration) \\ (à partir du niveau 11)[UI853-]
@@ -345,7 +338,7 @@ Guidelime.registerGuide([==[
 [A Priest][O][L 49.53,44.60 Stormwind City]Parler à *Grande prêtresse Laurena* et rendre [QT94774 Grâce divine].[TAR376-]
 [A Priest][G 49.53,44.60 Stormwind City]Parler à *Grande prêtresse Laurena* \\ [T]Apprendre vos sorts de classe[TAR376-]
 [G 59.72,33.79 Stormwind City]Parler à *Grimand Elmore* \\ Rendre [QT1097 La quête d'Elmore] \\ Accepter [QA353 Livraison pour Foudrepique]
-[A Warrior,Paladin,Rogue][A Blacksmithing1][O][G 63.24,37.59 Stormwind City]Parler à *Kaita Forge-profonde* \\ Acheter *Pioche de mineur* chez elle [CI2901,1] \\ Vous apprendrez *Minage* plus tard[TAR5512-]
+[A Warrior,Paladin,Rogue][A Blacksmithing1][O][L 63.24,37.59 Stormwind City]Parler à *Kaita Forge-profonde* \\ Acheter *Pioche de mineur* chez elle [CI2901,1] \\ Vous apprendrez *Minage* plus tard[TAR5512-]
 [OC][G 66.8,33.62,20 Stormwind City]Passer par ce point de passage
 [OC][G 69.12,30.76 Stormwind City]Prendre le tram des profondeurs
 [A Warrior][OC]Placer *Fracasser armure* sur votre barre d'action et l'utiliser en continu. C'est plus efficace que d'utiliser *Frappe héroïque*

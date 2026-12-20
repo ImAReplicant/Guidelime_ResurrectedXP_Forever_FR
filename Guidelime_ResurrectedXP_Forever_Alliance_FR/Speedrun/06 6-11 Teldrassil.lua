@@ -47,7 +47,7 @@ Guidelime.registerGuide([==[
 [G 61.21,66.28 Teldrassil]Fouiller *Les graines de sylvain* sur les petits sylvains ici. \\ [QC918,1 Les graines de sylvain]
 [G 60.9,68.49 Teldrassil]Parler à *Denalan* \\ Rendre [QT918 Les graines de sylvain] \\ Accepter [QA922 Rellian Greenspyre] \\ Rendre [QT919 Les pousses de sylvain]
 [OC][G 68.02,59.66,120 Teldrassil]Se rendre au village de Starbreeze
-[G 68.02,59.66 Teldrassil]Ouvrir *Commode de Tallonkai*. Le fouiller pour *Capturêve d'émeraude* \\ Terminer de fouiller *Plumes de Hibou Strigids* sur les hiboux à côté des furbolgs \\ *Les commandements de Zenn* (facultatif) \\ [QC2438,1 Le Capturêve d'émeraude]
+[G 68.02,59.66 Teldrassil]Ouvrir *Commode de Tallonkai*. Le fouiller pour *Capturêve d'émeraude* \\ Essayer de finir de fouiller *Plumes de Hibou Strigids* sur les chouettes près des furbolgs \\ *Les commandements de Zenn* (facultatif) \\ [QC2438,1 Le Capturêve d'émeraude]
 [G 66.26,58.52 Teldrassil]Parler à *Gaerolas Talvethren* à l'étage \\ Rendre [QT475 Une brise étrange] \\ Accepter [QA476 La corruption des Pins-tordus]
 [G 63.38,58.1 Teldrassil]Utiliser *Fiole de jade remplie* au puits de lune du village de Starbreeze \\ [QC929,1 La couronne de la Terre]
 [G 59.14,60.91 Teldrassil][G 58.22,56.32 Teldrassil]Tuer *Sabres-de-nuit*. Les fouiller pour leurs *Crocs* et *Peaux* \\ Tuer *Hibous Strigids*. Les fouiller pour leurs *Plumes* \\ Tuer *Rôdeuses Tissebois*. Les fouiller pour leur *Soie* \\ Garder *Petits œufs* et *Petites pattes d'araignée* pour monter *Cuisine* plus tard \\ =========================================== \\ Ignorer cette étape s'il n'y a pas de monstres à proximité pour valider l'objectif ! \\ *Fourrures soyeuses de sabre-de-nuit* (facultatif) \\ [QC488,1 Les commandements de Zenn] \\ [QC488,2 Les commandements de Zenn] \\ [QC488,3 Les commandements de Zenn]
@@ -169,11 +169,10 @@ Guidelime.registerGuide([==[
 [A NightElf,Priest,Druid][OC][L 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* \\ Rendre [QT940 Teldrassil] \\ Accepter [QA952 Bosquet des Anciens] \\ (ignorer si vous êtes déjà niveau 10 ou plus)
 [A NightElf,Druid][OC][L 34.59,7.44 Darnassus]Parler à *Denatharion* \\ Accepter [QA5923 Écouter l'appel]
 [A NightElf,Druid][OC][L 35.38,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* au niveau intermédiaire \\ Rendre [QT5923 Écouter l'appel] \\ Accepter [QA5921 Reflet-de-Lune] \\ Apprendre vos sorts de classe
-[A NightElf,Druid][OC][L 35.38,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* au niveau intermédiaire \\ Accepter [QA5921 Reflet-de-Lune] \\ Apprendre vos sorts de classe
 [A NightElf,Druid][G 35.38,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* au niveau intermédiaire \\ Accepter [QA5921 Reflet-de-Lune]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 40.6,89.6 Darnassus]Parler à *Sentinelle Dalia Lamesoleil* \\ Accepter [QA98067 Regard des Sentinelles]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Parler à *Prêtresse A'moora* à l'étage \\ Accepter [QA2518 Les larmes de la Lune]
-[A Priest][G 40,80 Darnassus]Parler à *Prêtresse Alathea* à l'étage \\ Accepter [QA5627 Etoiles d'Elune] \\ Rendre [QT5627 Etoiles d'Elune]
+[A Priest][L 39.52,81.2 Darnassus]Parler à *Prêtresse Alathea* à l'étage \\ Accepter et rendre *Etoiles d'Elune* pour apprendre *Eclats stellaires* (cocher une fois fait)[TAR11401-]
 [A NightElf,Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ Ce sera dans votre grimoire
 [A NightElf,Druid][G 56.21,30.64 Moonglade]Parler à *Dendrite Brasétoile* à l'étage \\ Rendre [QT5921 Reflet-de-Lune] \\ Accepter [QA5929 L'esprit du Grand ours]
 [A NightElf,Druid][G 39.17,27.42 Moonglade]Parler à *Esprit du Grand ours* \\ [QC5929,1 L'esprit du Grand ours]
@@ -210,8 +209,8 @@ Guidelime.registerGuide([==[
 [A IT280087>5][A Hunter][OC][L 61.21,66.28 Teldrassil]Finir de tuer *Pousses de flagellant*. Les fouiller pour *Frondes de flagellant humides* \\ [QC99050,1 La bonté du Grand arbre] \\ (si vous avez pris Dompter la bête)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Farmer jusqu'au [XP10-1475] \\ (uniquement si Fourrures soyeuses de sabre-de-nuit est terminée)
 [A Hunter][OC]Farmer jusqu'au [XP10-625] \\ (uniquement si Fourrures soyeuses de sabre-de-nuit est terminée)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 55.62,59.79 Teldrassil]Parler à *Keldamyr l'aubergiste* \\ Acheter *Eau de source* chez lui \\ Récupérer [CI159,1] \\ (ignorer si vous êtes déjà niveau 10 ou plus)[TAR6736-]
-[OC][L 55.33,56.8 Teldrassil]Parler à *Byancie* \\ Rendre [QT99050 La bonté du Grand arbre] \\ Accepter [QA99073 Soulager le mal] \\ (ignorer si vous êtes déjà niveau 10 ou plus)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 55.62,59.79 Teldrassil]Parler à *Keldamyr l'aubergiste* \\ Acheter *Eau de source* chez lui \\ Récupérer [CI159,1][TAR6736-]
+[OC][L 55.33,56.8 Teldrassil]Parler à *Byancie* \\ Rendre [QT99050 La bonté du Grand arbre] \\ Accepter [QA99073 Soulager le mal]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 55.51,57.15 Teldrassil]Parler à *Aldia* à l'étage \\ Rendre [QT87288 Fourrures soyeuses de sabre-de-nuit]
 [A Druid][O][L 55.51,57.15 Teldrassil]Parler à *Aldia* à l'étage \\ Rendre [QT87288 Fourrures soyeuses de sabre-de-nuit]
 [A Warrior][G 56.22,59.2 Teldrassil]Parler à *Kyra Lamevent* \\ Accepter [QA1684 Elanaria] \\ Apprendre vos sorts de classe
@@ -260,7 +259,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Hardcore][OC][G 82.01,36.7 Darnassus]Se rendre à Darnassus
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 87.8,35.67 Darnassus]Aller aux portes de Darnassus et utiliser *Pendentif lunaire* \\ [QC98067,4 Regard des Sentinelles][UI279378-]
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 70.68,45.38 Darnassus]Parler à *Mydrannul* \\ Accepter [QA6344 Nessa Shadowsong]
-[A Softcore][OC][G 82.01,36.7 Darnassus]Se rendre à Darnassus
+[A Warrior][A Softcore][OC][G 82.01,36.7 Darnassus]Se rendre à Darnassus
 [A Warrior][G 57.3,34.61 Darnassus]Parler à *Elanaria* \\ Rendre [QT1684 Elanaria] \\ Accepter [QA1683 Vorlus Vilehoof]
 [A Warrior][G 70.68,45.38 Darnassus]Parler à *Mydrannul* \\ Accepter [QA6344 Nessa Shadowsong]
 [A Warrior][G 87.8,35.67 Darnassus]Aller aux portes de Darnassus et utiliser *Pendentif lunaire* \\ [QC98067,4 Regard des Sentinelles][UI279378-]
@@ -284,9 +283,9 @@ Guidelime.registerGuide([==[
 [G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Parler à *Prêtresse A'moora* \\ Rendre [QT2518 Les larmes de la Lune] \\ Accepter [QA2520 Sacrifice de Sathrah]
 [G 39.7,85.8 Darnassus]Utiliser *Sacrifice de Sathrah* à la fontaine \\ [QC2520,1 Sacrifice de Sathrah][UI8155-]
 [G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Parler à *Prêtresse A'moora* \\ Rendre [QT2520 Sacrifice de Sathrah]
-[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Acheter les objets suivants pour rendre instantanément vos quêtes à Sombrivage plus tard : \\ *Mérou de Sombrivage* \\ *Viande de trotteur* \\ Ignorer cette étape si vous ne voulez rien acheter \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6][TAR8669-][TAR8723-]
-[A Priest][G 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Acheter les objets suivants pour rendre instantanément vos quêtes à Sombrivage plus tard : \\ *Mérou de Sombrivage* \\ *Viande de trotteur* \\ *Huile de sorcier mineure* \\ *Saugepoisson fumé* \\ *Huile de sorcier mineure* et *Saugepoisson fumé* apporteront un gros gain de DPS dans les premiers niveaux \\ Vérifier aussi les améliorations de *Baguette* à haut DPS utilisables maintenant ou bientôt \\ Ignorer cette étape si vous ne voulez rien acheter \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6] \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20][TAR8669-][TAR8723-]
-[A Druid][G 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Acheter les objets suivants pour rendre instantanément vos quêtes à Sombrivage plus tard : \\ *Mérou de Sombrivage* \\ *Viande de trotteur* \\ *Huile de sorcier mineure* \\ *Saugepoisson fumé* \\ *Huile de sorcier mineure* et *Saugepoisson fumé* apporteront un gros gain de DPS dans les premiers niveaux \\ Ignorer cette étape si vous ne voulez rien acheter \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6] \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20][TAR8669-][TAR8723-]
+[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Acheter les objets suivants pour rendre instantanément vos quêtes à Sombrivage plus tard : \\ *Mérou de Sombrivage* \\ *Viande de trotteur* \\ Ignorer cette étape si vous ne voulez rien acheter \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6][TAR8669-][TAR8723-]
+[A Priest][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Acheter les objets suivants pour rendre instantanément vos quêtes à Sombrivage plus tard : \\ *Mérou de Sombrivage* \\ *Viande de trotteur* \\ *Huile de sorcier mineure* \\ *Saugepoisson fumé* \\ *Huile de sorcier mineure* et *Saugepoisson fumé* apporteront un gros gain de DPS dans les premiers niveaux \\ Vérifier aussi les améliorations de *Baguette* à haut DPS utilisables maintenant ou bientôt \\ Ignorer cette étape si vous ne voulez rien acheter \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6] \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20][TAR8669-][TAR8723-]
+[A Druid][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Acheter les objets suivants pour rendre instantanément vos quêtes à Sombrivage plus tard : \\ *Mérou de Sombrivage* \\ *Viande de trotteur* \\ *Huile de sorcier mineure* \\ *Saugepoisson fumé* \\ *Huile de sorcier mineure* et *Saugepoisson fumé* apporteront un gros gain de DPS dans les premiers niveaux \\ Ignorer cette étape si vous ne voulez rien acheter \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6] \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20][TAR8669-][TAR8723-]
 [A Hunter][G 64.2,63 Darnassus]Chercher *Jaeana*, elle patrouille autour de la terrasse des Marchands \\ Acheter une pile de *Viande séchée coriace* chez elle. \\ Il vous en faudra pour nourrir votre chouette : elles ne mangent que de la viande et il n'y a aucun vendeur de viande à Sombrivage \\ Récupérer [CI117,15][TAR4169-]
 [A Warrior,Priest][G 57.56,46.73 Darnassus]Parler à *Ilyenia Lunéclat* \\ [T]Apprendre Bâtons[TAR11866-]
 [A Hunter][O][L 57.56,46.73 Darnassus]Parler à *Ilyenia Lunéclat* \\ S'il vous manque Bâtons, l'apprendre maintenant. [SK Staves 1 -] \\ Si vous avez un bâton dans vos sacs, l'équiper[TAR11866-]

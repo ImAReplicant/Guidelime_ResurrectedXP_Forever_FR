@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 31-31 Ashenvale][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 31-33 Duskwood/Gnomeregan]
 [OC][G 5.43,57.49,25 Wetlands]Travel to the Menethil Harbor Dock
@@ -28,7 +28,7 @@ Guidelime.registerGuide([==[
 [G 36.61,49.58 Ashenvale]Talk to *Raene Wolfrunner* \\ Turn in [QT1054 Culling the Threat] \\ Accept [QA1024 Raene's Cleansing] \\ Accept [QA1025 An Aggressive Defense]
 [G 37.36,51.79 Ashenvale]Talk to *Pelturas Whitemoon* \\ Accept [QA1035 Fallen Sky Lake]
 [G 53.53,46.21 Ashenvale]Talk to *Shael'dryn* \\ Turn in [QT1024 Raene's Cleansing] \\ Accept [QA1026 Raene's Cleansing]
-[OC][L 55,32.8 Ashenvale]Kill *Withered Ancients* and *Crazed Ancients*. Loot them for a *Wooden Key* \\ Collect [CI5475,1]
+[OC][L 55,32.8 Ashenvale]Kill *Withered Ancients* and *Crazed Ancients*. Loot them for a *Wooden Key* \\ Collect [CI5475,1] \\ (If you took Raene's Cleansing)
 [G 54.42,35.4 Ashenvale]Open the *Worn Chest*. Loot it for the *Iron Shaft* \\ [QC1026,1 Raene's Cleansing]
 [OC][G 53.44,36.13,15 Ashenvale]Go via this waypoint
 [OC][G 52.7,37.76,20 Ashenvale]Run up here for a shortcut
@@ -42,9 +42,9 @@ Guidelime.registerGuide([==[
 [G 53.53,46.21 Ashenvale]Talk to *Shael'dryn* \\ Turn in [QT1026 Raene's Cleansing] \\ Accept [QA1027 Raene's Cleansing]
 [OC][G 53.75,63.49,70 Ashenvale][G 54.17,61.69,70 Ashenvale]Follow the lime waypoints in order
 [OC][G 50.08,59.94,70 Ashenvale]Go to the marked location
-[OC][L 50.08,59.94 Ashenvale]Kill a few *Foulweald Warriors* and *Foulweald Totemics* before heading south toward the *Water Elementals* \\ Be careful as the *Foulweald Ursas* can *Thrash* hitting you 3 times at once \\ You will kill the rest after finishing the Elemental Bracers quest \\ [QC1025,4 An Aggressive Defense] (5 are enough for now) \\ [QC1025,3 An Aggressive Defense] (4 are enough for now) \\ *An Aggressive Defense* (optional) \\ (Tick this line off at that count: the rest is done later)
+[OC][L 50.08,59.94 Ashenvale]Kill a few *Foulweald Warriors* and *Foulweald Totemics* before heading south toward the *Water Elementals* \\ Be careful as the *Foulweald Ursas* can *Thrash* hitting you 3 times at once \\ You will kill the rest after finishing the Elemental Bracers quest \\ [QC1025,4 An Aggressive Defense] (5 are enough for now) \\ [QC1025,3 An Aggressive Defense] (4 are enough for now) \\ (Tick this line off at that count: the rest is done later)
 [G 49.79,67.21 Ashenvale]Talk to *Sentinel Velene Starstrike* \\ Accept [QA1016 Elemental Bracers]
-[OC][L 48.9,70.05 Ashenvale]Kill *Befouled Water Elementals*. Loot them for their *Bracers* \\ Collect [CI12220,5] \\ (Skip if you already turned in Elemental Bracers)
+[G 48.9,70.05,60 Ashenvale]Kill *Befouled Water Elementals*. Loot them for their *Bracers* \\ Collect [CI12220,5]
 Use the *Divining Scroll* to create the *Divined Scroll* \\ [QC1016,1 Elemental Bracers][UI5456-]
 [G 49.79,67.21 Ashenvale]Talk to *Sentinel Velene Starstrike* \\ Turn in [QT1016 Elemental Bracers]
 [G 50.08,59.94,70 Ashenvale]Kill *Foulweald Warriors*, *Foulweald Totemics*, *Foulweald Ursas* and a *Foulweald Den Watcher* \\ Be careful as the *Foulweald Ursas* can *Thrash* hitting you 3 times at once \\ The *Foulweald Totemics* share spawns with *Foulweald Warriors*. You may have to backtrack and kill respawns if you weren't lucky with the spawns \\ [QC1025,4 An Aggressive Defense] \\ [QC1025,3 An Aggressive Defense] \\ [QC1025,2 An Aggressive Defense] \\ [QC1025,1 An Aggressive Defense]
@@ -73,6 +73,7 @@ Use the *Divining Scroll* to create the *Divined Scroll* \\ [QC1016,1 Elemental 
 [OC][L 51.44,75 Ashenvale]Travel toward *Krolg* \\ (Only if you are on Raene's Cleansing)
 [OC]Use *Dartol's Rod of Transformation* to turn into a Furbolg \\ (Only if you are on Raene's Cleansing)[UI5462-]
 [G 50.84,75.07 Ashenvale]Talk to *Krolg* \\ You must use *Dartol's Rod of Transformation* to turn into a Furbolg before talking to *Krolg* \\ Turn in [QT1045 Raene's Cleansing] \\ Accept [QA1046 Raene's Cleansing][UI5462-]
+[OC][L 36.61,49.58 Ashenvale]Travel toward *Raene Wolfrunner* in Astranaar \\ (If you took Raene's Cleansing)
 [G 36.61,49.58 Ashenvale]Talk to *Raene Wolfrunner* \\ Turn in [QT1046 Raene's Cleansing] \\ This hand-in grants 3,050 XP and consumes *Dartol's Rod of Transformation*. If you decide to keep the rod, abandon this final part, then tick off the reappearing *Krolg* pickup for Raene's Cleansing. Continue to *Illiyana*.
 [G 21.73,53.34 Ashenvale]Talk to *Illiyana* \\ Turn in [QT1032 Satyr Slaying!]
 [O][L 26.19,38.69 Ashenvale]Talk to *Delgren the Purifier* \\ Turn in [QT1140 The Tower of Althalaxx]
@@ -90,9 +91,9 @@ Use the *Divining Scroll* to create the *Divined Scroll* \\ [QC1016,1 Elemental 
 [A Rogue][OC][L 36.99,21.9 Darnassus]Talk to *Syurna* \\ [T]Train your class spells \\ (From level 30)[TAR4163-]
 [A Warrior,Rogue][O]Hearth to [H Menethil Harbor] (only if your Hearthstone is ready and bound to Menethil Harbor) \\ Otherwise take the purple portal to Rut'theran Village, fly to Auberdine, and take the boat to Menethil Harbor \\ Buy food if needed
 [A Paladin,Hunter,Priest,Shaman,Warlock,Druid][O]Hearth to [H Menethil Harbor] (only if your Hearthstone is ready and bound to Menethil Harbor) \\ Otherwise take the purple portal to Rut'theran Village, fly to Auberdine, and take the boat to Menethil Harbor \\ Buy food/water if needed
-[A Shaman][OC][L 65.5,76 Wetlands]Travel up the ramp toward *Hervdana Saegrund* inside the cave
-[A Shaman][OC][L 65.77,76.54 Wetlands]Talk to *Hervdana Saegrund* \\ Turn in [QT94500 Call of Water] \\ Accept [QA94501 Call of Water]
-[A Shaman][OC][L 41.77,19.03 Loch Modan]Return to *Norric Lochthane* in Loch Modan via the Dun Algaz path
-[A Shaman][OC][L 41.77,19.03 Loch Modan]Talk to *Norric Lochthane* \\ Turn in [QT94501 Call of Water] \\ Accept [QA94502 Call of Water]
-[A Shaman][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to [F]Ironforge[TAR1572-]
+[A Shaman][OC][L 65.5,76 Wetlands]Travel up the ramp toward *Hervdana Saegrund* inside the cave \\ (Only if you turned in Call of Water)
+[A Shaman][OC][L 65.77,76.54 Wetlands]Talk to *Hervdana Saegrund* \\ Turn in [QT94500 Call of Water] \\ Accept [QA94501 Call of Water] \\ (Only if you turned in the previous part)
+[A Shaman][OC][L 41.77,19.03 Loch Modan]Return to *Norric Lochthane* in Loch Modan via the Dun Algaz path \\ (Only if you turned in Call of Water)
+[A Shaman][OC][L 41.77,19.03 Loch Modan]Talk to *Norric Lochthane* \\ Turn in [QT94501 Call of Water] \\ Accept [QA94502 Call of Water] \\ (Only if you turned in the previous part)
+[A Shaman][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to Ironforge \\ (Only if you are in Loch Modan)[TAR1572-]
 ]==], "RestedXP Forever Dungeon Route (A)")

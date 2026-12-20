@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 41-42 Terres ingrates][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 42-44 Strangleronce/Marais des Chagrins]
 [A Mage][OC]Se téléporter à Forgefer
@@ -8,14 +8,13 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 71.4,56.1 Dustwallow Marsh]Prendre le bateau vers le port de Menethil \\ (ignorer si vous êtes déjà à Forgefer)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Aller à l'emplacement indiqué (ignorer si vous êtes déjà à Forgefer)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Forgefer \\ (ignorer si vous êtes déjà à Forgefer : cocher l'étape)[TAR1571-]
-[G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Accepter [QA707 Ironband a besoin de vous !]
+[G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Accepter [QA707 Ironband a besoin de vous !] \\ Rendre [QT554 Foudrepique décode]
 [O][L 69.93,21.25 Ironforge]Parler à *Roetten Martel-de-pierre*, qui patrouille dans la salle des Explorateurs. Apporter *Caisse de Leftwitch* ; le retirer d'abord de la banque si besoin \\ Rendre [QT1467 Des réactifs pour les Récupérateurs] \\ Cocher cette livraison si vous la laissez pour plus tard.
-[O][L 50.83,5.62 Ironforge]Parler à *Gerrig Poigne-d'os* \\ Rendre [QT653 Les alliés de Myzrael] \\ Accepter [QA687 Theldurin l'Egaré]
+[O][L 69.93,21.25 Ironforge]Parler à *Roetten Martel-de-pierre*, qui patrouille dans la salle des Explorateurs. Apporter *Sacoche de Karnitol* ; le retirer d'abord de la banque si besoin \\ Rendre [QT1457 L'épave de Karnitol] \\ Cocher cette livraison si vous la laissez pour plus tard.
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
 [A Paladin][G 23.14,6.15 Ironforge]Parler à *Brandur Martel-de-fer* \\ [T]Apprendre vos sorts de classe[TAR5149-]
 [A Rogue][G 51.49,15.33 Ironforge]Parler à *Phenwick* \\ [T]Apprendre vos sorts de classe[TAR5167-]
 [A Priest][G 25.21,10.76 Ironforge]Parler à *Toldren Fer-du-fond* \\ [T]Apprendre vos sorts de classe[TAR5143-]
-[A Shaman][T]Apprendre vos sorts de classe
 [A Mage][G 27.18,8.6 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantin* \\ [T]Apprendre vos sorts de classe[TAR5172-]
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoires* pour vos familiers[TAR6382-]
@@ -26,13 +25,13 @@ Guidelime.registerGuide([==[
 [OC][G 35.9,60.17 Ironforge]Aller à l'endroit indiqué
 [OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Déposer les objets suivants à la banque : \\ *Lance-hydroglycérine* \\ *Plan de Kravel* \\ *Echantillon de gemme elfique* \\ *Tiare de Perenolde* \\ *Tomes d'Alterac*[TAR2461-]
 [OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer 9 *Perles bleues* de votre banque si vous en avez.[TAR2461-]
-[OC][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter ce qui suit à l'hôtel des ventes. Cette étape est facultative et vous permettra de faire quelques quêtes en plus si vous avez les objets \\ *Perle bleue* \\ *Huile glaciale* \\ *Gyrochronatome* (ne l'acheter pas sans *Huile glaciale*) \\ *Brassards guillochés en bronze* (ne l'acheter pas sans *Gyrochronatome* et *Huile glaciale*) \\ *Potion de soins* et *Potion d'invisibilité inférieure* (ne les acheter pas sans *Gyrochronatome* et *Huile glaciale*) \\ Récupérer [CI4611,9] \\ Récupérer [CI3829,1] \\ Récupérer [CI4389,1] \\ Récupérer [CI2868,1] \\ Récupérer [CI929,1] \\ Récupérer [CI3823,1][TAR9859-][TAR8720-][TAR8671-]
+[OC][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter ce qui suit à l'hôtel des ventes. Cette étape est facultative et vous permettra de faire quelques quêtes en plus si vous avez les objets \\ *Perle bleue* \\ *Huile glaciale* \\ *Gyrochronatome* (ne l'acheter pas sans *Huile glaciale*) \\ *Brassards guillochés en bronze* \\ *Potion de soins* et *Potion d'invisibilité inférieure* (ne les acheter pas sans *Gyrochronatome* et *Huile glaciale*) \\ Récupérer [CI4611,9] \\ Récupérer [CI3829,1] \\ Récupérer [CI4389,1] \\ Récupérer [CI2868,1] \\ Récupérer [CI929,1] \\ Récupérer [CI3823,1][TAR9859-][TAR8720-][TAR8671-]
 [A Human,NightElf,Dwarf,Gnome][OC][G 55.5,47.74 Ironforge]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Loch Modan) (ignorer si vous êtes déjà aux Terres ingrates)
 [A Human,NightElf,Dwarf,Gnome][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan \\ (ignorer si vous êtes déjà aux Terres ingrates)[TAR1573-]
 [A Skyborne][OC][G 53.5,34.9 Dun Morogh]Sortir de Forgefer \\ (ignorer si vous êtes déjà à Loch Modan) \\ (ignorer si vous êtes déjà aux Terres ingrates)
 [A Skyborne][OC][G 16.49,58.42,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 20.75,64.33,20 Loch Modan][G 21.39,66.36,20 Loch Modan]Suivre les points de passage lime dans l'ordre
 [A Skyborne][OC][G 21.5,67.84 Loch Modan]Passer par le col de la porte sud vers Loch Modan \\ (ignorer si vous êtes déjà aux Terres ingrates)
-[A Skyborne][G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le [P Thelsamar] point de vol \\ (ignorer si vous êtes déjà à Loch Modan : cocher l'étape) \\ (ignorer si vous êtes déjà aux Terres ingrates : cocher l'étape)[TAR1572-]
+[A Skyborne][G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le [P Thelsamar] point de vol[TAR1572-]
 [G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ Lier votre pierre de foyer à [S Thelsamar][TAR6734-]
 [G 36.5,48.35,15 Loch Modan][G 37.07,49.38 Loch Modan]Parler à *Ghak Touchesoins* \\ Accepter [QA2500 Les réactifs des Terres ingrates]
 [OC][G 65.93,65.62,80 Loch Modan]Se rendre au site de fouilles d'Ironband
@@ -59,15 +58,14 @@ Guidelime.registerGuide([==[
 [G 61.94,54.26 Badlands]Parler à *Garek* \\ Accepter [QA732 Tremblement de terre]
 [O]Tuer *Boss Tho'grun*. Le fouiller pour son *Signe de la Terre* \\ *Boss Tho'grun* patrouille dans toutes les Terres ingrates \\ [QC732,1 Tremblement de terre]
 [G 50.89,62.4 Badlands]Cliquer sur *Squelette de nain décrépi* \\ Rendre [QT738 Trouver Agmond] \\ Accepter [QA739 Murdaloc]
-[OC]Tuer *Troggs Cavepierres*. Les fouiller pour leur *Indurium* \\ Ne pas faire de détour pour réunir tous les *Indurium* maintenant. Vous terminerez bientôt \\ [QC1108,1 Indurium]
-[G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres*. Les fouiller pour leurs *Artéfacts non étudiés* \\ Ils peuvent aussi lâcher un *Dessin primitif*. L'utiliser pour lancer la quête. Ne pas s'inquiéter si vous ne le trouvez pas maintenant \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc] \\ [QC97617,1 Contrôles de sécurité] \\ Récupérer 1x *Dessin primitif* \\ Accepter *Terreur des cieux désertiques* (facultatif)
+[O]Tuer *Troggs Cavepierres*. Les fouiller pour leur *Indurium* \\ Ne pas faire de détour pour réunir tous les *Indurium* maintenant. Vous terminerez bientôt \\ [QC1108,1 Indurium]
+[O][G 49.26,68.22 Badlands]Fouiller *Piolet en parfait état* au sol \\ [QC97617,3 Contrôles de sécurité]
+[G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres*. Les fouiller pour leurs *Artéfacts non étudiés* \\ Ils peuvent aussi lâcher un *Dessin primitif*. L'utiliser pour lancer la quête. Ne pas s'inquiéter si vous ne le trouvez pas maintenant \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc] \\ [QC97617,1 Contrôles de sécurité] \\ Récupérer 1x *Dessin primitif* \\ Accepter *Terreur des cieux désertiques* (facultatif)[UI211269-]
 [G 49.26,68.22 Badlands]Fouiller *Piolet en parfait état* au sol \\ [QC97617,3 Contrôles de sécurité]
-[O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT687 Theldurin l'Egaré] \\ Accepter [QA692 Les fragments perdus] \\ Accepter [QA709 La solution à la malédiction] \\ Prendre La solution à la malédiction même si vous passez Les fragments perdus ; cocher les étapes facultatives de la chaîne passée.
-[O][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragés*. Les fouiller pour leurs *Fragments de parchemin* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus] \\ Si vous avez pris Indurium, tuer aussi *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour *Indurium* en allant des élémentaires aux troggs.
-[O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT692 Les fragments perdus]
+[G 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Accepter [QA709 La solution à la malédiction]
+[OC][L 54.66,83.91 Badlands]Tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres*. Les fouiller pour leur *Indurium* \\ *Indurium* (facultatif) \\ (si vous avez pris Indurium)
 [G 53,72.2,50 Badlands]Tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres*. Les fouiller pour leur *Indurium* \\ [QC1108,1 Indurium]
-[G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Rendre [QT1108 Indurium] \\ Accepter [QA1137 Des nouvelles pour Fizzle]
-[G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Vous devrez peut-être attendre la fin du roleplay \\ Accepter [QA1137 Des nouvelles pour Fizzle]
+[G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Rendre [QT1108 Indurium] \\ Accepter [QA1137 Des nouvelles pour Fizzle] \\ Vous devrez peut-être attendre la fin du roleplay
 [G 54.62,12.85 Badlands]Parler à *Dorgaron* \\ Rendre [QT97617 Contrôles de sécurité]
 [A IT3829][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA713 La tête froide l'emporte toujours] \\ Rendre [QT713 La tête froide l'emporte toujours]
 [A IT4389][O][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA714 Un Gyro... quoi ?] \\ Rendre [QT714 Un Gyro... quoi ?]
@@ -85,13 +83,13 @@ Guidelime.registerGuide([==[
 [G 55.8,60.2 Badlands]Fouiller *Gésiers de busard* sur les vautours et *Crocs de coyote des rochers* sur les coyotes. [QC2500,1 Les réactifs des Terres ingrates] \\ [QC2500,2 Les réactifs des Terres ingrates]
 [G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT712 Étude des éléments : la roche]
 [O][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA734 Grandes difficultés]
-[OC][L 25.82,44.24 Badlands]Parler à *Lucien Torsaclef* \\ Rendre [QT734 Grandes difficultés] \\ Accepter [QA777 Grandes difficultés] \\ (uniquement si vous avez rendu Un Gyro... quoi ?)
-[A IT2868][OC]Parler à *Lucien Torsaclef* \\ Accepter [QA716 Mieux est la pierre que le tissu] \\ Rendre [QT716 Mieux est la pierre que le tissu] \\ (uniquement si vous avez rendu Un Gyro... quoi ?)
-[O][L 25.82,44.24 Badlands]Si vous avez rendu *Un Gyro... quoi ?* et possédez à la fois *Potion de soins* et *Potion d'invisibilité inférieure*, accepter *Pierre liquide* auprès de *Lucien Torsaclef*. Cocher ce rappel si vous avez déjà la quête ou voulez la passer.
+[O][L 25.82,44.24 Badlands]Parler à *Lucien Torsaclef* \\ Rendre [QT734 Grandes difficultés] \\ Accepter [QA777 Grandes difficultés] \\ (uniquement si vous avez rendu Un Gyro... quoi ?)
+[A IT2868][O][L 25.82,44.24 Badlands]Parler à *Lucien Torsaclef* \\ Accepter [QA716 Mieux est la pierre que le tissu] \\ Rendre [QT716 Mieux est la pierre que le tissu]
+[A IT3823][O][L 25.82,44.24 Badlands]Si vous avez rendu *Un Gyro... quoi ?* et possédez à la fois *Potion de soins* et *Potion d'invisibilité inférieure*, accepter *Pierre liquide* auprès de *Lucien Torsaclef*. Cocher ce rappel si vous avez déjà la quête ou voulez la passer.
 [O][L 25.82,44.24 Badlands]Donner les deux potions à *Lucien Torsaclef*. \\ Rendre [QT715 Pierre liquide]
-[OC][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT777 Grandes difficultés] \\ Accepter [QA778 Grandes difficultés] \\ (uniquement si vous avez rendu Un Gyro... quoi ?)
-[OC][L 26.07,46.69 Badlands]Tuer *Gardien Fam'retor*. Le fouiller pour ses *Menottes* \\ [QC778,1 Grandes difficultés] \\ (uniquement si vous avez rendu Un Gyro... quoi ?)
-[OC][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT778 Grandes difficultés] \\ (uniquement si vous avez rendu Un Gyro... quoi ?)
+[O][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT777 Grandes difficultés] \\ Accepter [QA778 Grandes difficultés] \\ (uniquement si vous avez rendu Un Gyro... quoi ?)
+[O][L 26.07,46.69 Badlands]Tuer *Gardien Fam'retor*. Le fouiller pour ses *Menottes* \\ [QC778,1 Grandes difficultés] \\ (uniquement si vous avez rendu Un Gyro... quoi ?)
+[O][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT778 Grandes difficultés] \\ (uniquement si vous avez rendu Un Gyro... quoi ?)
 [G 42.39,52.93 Badlands]Parler à *Rigglefuzz* \\ Rendre [QT703 Ailes de busard grillées]
 [G 53.8,43.3 Badlands]Parler à *Sigrun Taillefer* \\ Rendre [QT733 Demandes variées]
 [G 36.37,71.63,60 Badlands]Tuer *Boss Tho'grun*. Le fouiller pour son *Signe de la Terre* \\ *Boss Tho'grun* patrouille dans toutes les Terres ingrates \\ [QC732,1 Tremblement de terre]

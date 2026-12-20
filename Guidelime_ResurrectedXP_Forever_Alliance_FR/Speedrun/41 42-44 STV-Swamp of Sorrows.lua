@@ -73,7 +73,8 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [G 35.56,10.55 Stranglethorn Vale]Parler à *Sire S. J. Erlgadin* \\ Rendre [QT193 Maîtrise de la chasse à la panthère]
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT196 Contrôler la population des raptors]
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Accepter [QA197 Contrôler la population des raptors]
-[OC][L 21.55,16.57 Stranglethorn Vale]Tuer *Ancien crocilisque marin*. Le fouiller pour sa *Peau d'ancien crocilisque* \\ [QC628,1 L'Excelsior de chez Drizzlik]
+[G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT78823 Terreur des cieux désertiques]
+[OC][L 21.55,16.57 Stranglethorn Vale]Tuer un *Ancien crocilisque marin*. Le fouiller pour sa *Peau d'ancien crocilisque* \\ [QC628,1 L'Excelsior de chez Drizzlik]
 [A Warlock][OC]Se buffer avec *Respiration interminable*
 [A Shaman][A IT17057][OC]Se buffer avec *Respiration aquatique*
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage][A IT5996][OC]Utiliser *Breuvage de respiration aquatique*[UI5996-]
@@ -83,7 +84,8 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Booty Bay] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Booty Bay] \\ Acheter nourriture/eau si nécessaire
 [O][L 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Rendre [QT600 La mauvaise mine de la KapitalRisk]
-[A Warlock][G 26.92,77.35 Stranglethorn Vale][G 27,77.12 Stranglethorn Vale]Parler à *Deeg* et *Kebok* \\ Accepter [QA587 Faire un tabac] \\ Rendre [QT209 Les défenses Skullsplitter]
+[A Warlock][G 26.92,77.35 Stranglethorn Vale]Parler à *Deeg* \\ Accepter [QA587 Faire un tabac]
+[A Warlock][G 27,77.12 Stranglethorn Vale]Parler à *Kebok* \\ Rendre [QT209 Les défenses Skullsplitter]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 27,77.12 Stranglethorn Vale]Parler à *Kebok* \\ Rendre [QT209 Les défenses Skullsplitter]
 [G 27.17,77.01 Stranglethorn Vale]Parler à *Amiral Corne-de-mer* \\ Accepter [QA604 Les boucaniers de la Voile sanglante]
 [G 27.23,76.87 Stranglethorn Vale]Parler à *Baron Revilgaz* \\ Rendre [QT611 La malédiction des marées] \\ (uniquement si vous êtes sur La malédiction des marées : sinon cocher l'étape)

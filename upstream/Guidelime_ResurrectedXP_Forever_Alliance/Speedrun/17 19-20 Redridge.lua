@@ -13,7 +13,7 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Go via this waypoint
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Travel to The Slaughtered Lamb and go downstairs
 [A Warlock][G 39.88,84.19 Stormwind City]Talk to *Ursula Deline* \\ [T]Train your class spells[TAR5495-]
-[A Priest,Warlock][G 52.86,74.82 Stormwind City]Talk to *Ardwyn Cailen* \\ Buy a *Burning Wand* if it's an upgrade \\ It's important to buy a non-shadow damage wand. You'll have to deal with mobs resistant to shadow damage later \\ Collect [CI5210,1][TAR1312-]
+[A Priest,Warlock][O][L 52.86,74.82 Stormwind City]Talk to *Ardwyn Cailen* \\ Buy a *Burning Wand* if it's an upgrade \\ It's important to buy a non-shadow damage wand. You'll have to deal with mobs resistant to shadow damage later \\ Collect [CI5210,1][TAR1312-]
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Travel to the Stormwind Cathedral
 [A Paladin][G 49.71,48.63,10 Stormwind City][G 49.6,49.83 Stormwind City]Talk to *Arthur the Faithful* \\ [T]Train your class spells[TAR5491-]
 [A Human,Paladin][G 50.48,47.48 Stormwind City]Talk to *Duthorian Rall* \\ Turn in [QT1780 The Tome of Divinity] \\ Accept [QA1781 The Tome of Divinity]
@@ -35,9 +35,9 @@ Guidelime.registerGuide([==[
 [A Druid][G 63.87,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train Daggers[TAR11867-]
 [A Rogue][OC][L 64.07,68.36 Stormwind City]Talk to *Marda Weller* \\ Buy a *Kris* or something better from the Auction House \\ Equip it once you're level 19 \\ Collect [CI2209,1] \\ (Only if you have at least 71s 15c) \\ (If it is an upgrade)[TAR1287-]
 [A Rogue][A IT2209][OC]Equip the *Kris* \\ (If it is an upgrade) \\ (From level 19)[UI2209-]
-[A Human,NightElf,Gnome,Skyborne,Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Redridge Mountains shortly \\ This will save you time as you won't need to run around looking for mobs to kill. Skip this step if you wish to not buy any \\ *Tough Condor Meat* \\ *Crisp Spider Meat* \\ Collect [CI1080,5] \\ Collect [CI1081,5][TAR15659-]
-[A Dwarf][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Redridge Mountains shortly \\ This will save you time as you won't need to run around looking for mobs to kill. Skip this step if you wish to not buy any \\ *Tough Condor Meat* \\ *Crisp Spider Meat* \\ Collect [CI1080,5] \\ Collect [CI1081,5][TAR15659-]
-[A Human,NightElf,Gnome,Skyborne,Rogue][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the *Anti-Venom* for your *Poisons* quest later, and the rest for faster turn ins at Redridge Mountains shortly \\ This will save you time as you won't need to run around looking for mobs to kill. Skip this step if you wish to not buy any \\ *Anti-Venom* \\ *Tough Condor Meat* \\ *Crisp Spider Meat* \\ Collect [CI6452,1] \\ Collect [CI1080,5] \\ Collect [CI1081,5][TAR15659-]
+[A Human,NightElf,Gnome,Skyborne,Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Redridge Mountains shortly \\ This will save you time as you won't need to run around looking for mobs to kill. Skip this step if you wish to not buy any \\ *Tough Condor Meat* \\ *Crisp Spider Meat* \\ Collect [CI1080,5] \\ Collect [CI1081,5][TAR15659-]
+[A Dwarf][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Redridge Mountains shortly \\ This will save you time as you won't need to run around looking for mobs to kill. Skip this step if you wish to not buy any \\ *Tough Condor Meat* \\ *Crisp Spider Meat* \\ Collect [CI1080,5] \\ Collect [CI1081,5][TAR15659-]
+[A Human,NightElf,Gnome,Skyborne,Rogue][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the *Anti-Venom* for your *Poisons* quest later, and the rest for faster turn ins at Redridge Mountains shortly \\ This will save you time as you won't need to run around looking for mobs to kill. Skip this step if you wish to not buy any \\ *Anti-Venom* \\ *Tough Condor Meat* \\ *Crisp Spider Meat* \\ Collect [CI6452,1] \\ Collect [CI1080,5] \\ Collect [CI1081,5][TAR15659-]
 [G 66.55,73.35 Stormwind City]Talk to *Elaine Trias* \\ Turn in [QT97220 Philmor's Favor] \\ Accept [QA97222 Gatehouse Goods]
 [G 66.45,74.79 Stormwind City]Use the *Gatehouse Shipment* in front of the *Gatehouse Door* upstairs \\ [QC97222,1 Gatehouse Goods][UI277198-]
 [G 66.55,73.35 Stormwind City]Talk to *Elaine Trias* \\ Turn in [QT97222 Gatehouse Goods]
@@ -168,10 +168,8 @@ Guidelime.registerGuide([==[
 [A Human,NightElf,Gnome,Skyborne,Rogue][OC][L 56.55,52.64 Westfall]Talk to *Thor* \\ Fly to Stormwind[TAR523-]
 [A Dwarf,Rogue][OC][G 56.55,52.64 Westfall]Go to the marked location
 [A Dwarf,Rogue][OC][L 56.55,52.64 Westfall]Talk to *Thor* \\ Fly to [F]Stormwind[TAR523-]
-[A Human,NightElf,Gnome,Skyborne,Rogue][OC][G 52.9,50.65,20 Stormwind City][G 51.82,48.68,20 Stormwind City][G 51.93,46.14,20 Stormwind City]Follow the lime waypoints in order
-[A Human,NightElf,Gnome,Skyborne,Rogue][OC][G 53,44.67,15 Stormwind City]Travel toward *Shaina Fuller* \\ (Only while you have Touch of Zanzil)
-[A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][G 53,44.67 Stormwind City]Talk to *Shaina Fuller* \\ If you have a Paladin, Druid or Shaman friend, ask them to remove the *Touch of Zanzil* for you instead \\ Level your *First Aid* to 80 [SK First Aid 80] \\ (Only while you have Touch of Zanzil)
-[A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][OC][G 53,44.67 Stormwind City]Talk to *Shaina Fuller* \\ If you have a Paladin, Druid or Shaman friend, ask them to remove the *Touch of Zanzil* for you instead \\ Train *Anti-Venom* \\ (Only while you have Touch of Zanzil)
+[A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][O][L 53,44.67 Stormwind City]Talk to *Shaina Fuller* \\ If you have a Paladin, Druid or Shaman friend, ask them to remove the *Touch of Zanzil* for you instead \\ Level your *First Aid* to 80 [SK First Aid 80] \\ (Only while you have Touch of Zanzil; tick/skip if already cured)
+[A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][O][L 53,44.67 Stormwind City]Talk to *Shaina Fuller* \\ If you have a Paladin, Druid or Shaman friend, ask them to remove the *Touch of Zanzil* for you instead \\ Train *Anti-Venom* \\ (Only while you have Touch of Zanzil)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][OC]Craft an *Anti-Venom* [CI6452,1] \\ (Only while you have Touch of Zanzil) \\ (Only if you know Anti-Venom)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452][OC]If *Touch of Zanzil* is still active, use the *Anti-Venom* in your bags.[UI6452-]
 [A Rogue][OC][G 77.63,66.22,20 Stormwind City][G 80.36,70.98,20 Stormwind City]Follow the lime waypoints in order
@@ -194,6 +192,7 @@ Guidelime.registerGuide([==[
 [G 16.14,36.17,60 Redridge Mountains][G 29.11,39.7,60 Redridge Mountains][G 34.52,31.46,60 Redridge Mountains][L 17.41,35.7 Redridge Mountains]Kill *Redridge Brutes* and *Redridge Mystics*. Loot them for their *Iron Pikes* and *Iron Rivets* \\ [QC124,1 A Baying of Gnolls] \\ [QC124,2 A Baying of Gnolls] \\ [QC89,1 The Everstill Bridge] \\ [QC89,2 The Everstill Bridge]
 [G 34.52,31.46,60 Redridge Mountains]Kill *Redridge Brutes* and *Redridge Mystics* here. \\ [QC124,1 A Baying of Gnolls] \\ [QC124,2 A Baying of Gnolls]
 [G 31.49,73.93 Redridge Mountains]Kill *Black Dragon Whelps*. Loot them for their *Scales* \\ [QC122,1 Underbelly Scales]
+[A IT2296>4][G 17.58,43.83 Redridge Mountains]Talk to *Chef Breanna* \\ Turn in [QT92 Redridge Goulash] \\ (Only if you have 5 Tough Condor Meat: otherwise tick it off) \\ (Only if you have 5 Crisp Spider Meat: otherwise tick it off)
 [A Cooking<50][OC][G 21.43,44.95 Redridge Mountains]Go to the marked location
 [A Cooking<50][OC][L 21.43,44.95 Redridge Mountains][L 10.46,50.06 Redridge Mountains][L 14.15,41.53 Redridge Mountains][L 11.81,55.02 Redridge Mountains]Level up your *Cooking* using the Chunks of Boar Meat you farmed earlier. You need level 50 *Cooking* \\ If you need more Chunks of Boar Meat travel to the west near *Bellygrub* and kill more *Great Goretusks*
 [G 25.91,47.3 Redridge Mountains]Talk to *Verner Osgood* \\ Turn in [QT124 A Baying of Gnolls] \\ Turn in [QT122 Underbelly Scales]

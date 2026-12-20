@@ -1,7 +1,7 @@
 Guidelime.registerGuide([==[
 [N 12-14 Loch Modan (Nain/Gnome)][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
-[GA Alliance,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[GA Alliance,Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock]
 [NX 13-15 Marche de l'Ouest]
 [A Dwarf,Paladin][OC][G 35.24,32.79,20 Ironforge][G 27.21,12.55,20 Ironforge]Suivre les points de passage lime dans l'ordre
 [A Dwarf,Paladin][OC][G 23.13,6.14,12 Ironforge]Se diriger vers *Brandur Martel-de-fer*
@@ -37,8 +37,8 @@ Guidelime.registerGuide([==[
 [A Shaman][OC][G 33.42,59.2,20 Loch Modan][G 31.93,60.94,20 Loch Modan]Suivre les points de passage lime dans l'ordre
 [A Shaman][OC][G 30.9,63.61,15 Loch Modan]Monter le sentier vers *Braldir Houppecendre*
 [A Shaman][G 32.16,65.99 Loch Modan]Parler à *Braldir Houppecendre* \\ Rendre [QT94465 L'appel du feu] \\ Accepter [QA94466 L'appel du feu]
-[A Cooking<10][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10] \\ (ignorer si vous êtes déjà au barrage de Stonewrought) \\ (ignorer si vous êtes déjà dans la mine du Ru d'argent)
-[A Cooking<50][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50] \\ (ignorer si vous êtes déjà au barrage de Stonewrought) \\ (ignorer si vous êtes déjà dans la mine du Ru d'argent)
+[A Cooking<10][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10]
+[A Cooking10][A Cooking<50][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50]
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ (ignorer si vous avez déjà rendu Les boudins de Thelsamar)
 [G 41.8,19 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT86667 Enneigement]
 [A Shaman][G 46.9,20.68,45 Loch Modan]Tuer *Prophètes Brisepierres*. Les fouiller pour leur *Bourse de réactifs* \\ [QC94466,2 L'appel du feu]
@@ -52,26 +52,19 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin][A IT4777][OC]Équiper *Maillet en bois de fer* \\ (si c'est une amélioration) \\ (à partir du niveau 13)[UI4777-]
 [A Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][G 35.48,16.82,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
 [A Shaman][G 35.48,16.82,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ Tuer *Géomanciens Rats des tunnels*. Les fouiller pour leur *Goudron de feu* \\ Les *Géomanciens Rats des tunnels* ne se trouvent que dans la mine \\ [QC416,1 Chasse au rat] \\ [QC94466,1 L'appel du feu]
-[A Dwarf,Shaman][G 35.48,16.82,50 Loch Modan]Fouiller *Oreilles de Rat des tunnels* sur les *Rats des tunnels* ici. \\ [QC416,1 Chasse au rat]
-[A Cooking<10][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10] \\ (ignorer si vous êtes déjà au poste d'Algaz)
-[A Cooking<50][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50] \\ (ignorer si vous êtes déjà au poste d'Algaz)
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ (ignorer si vous avez déjà rendu Les boudins de Thelsamar)
 [OC][G 23.49,18.01,15 Loch Modan]Passer par ce point de passage
 [OC][G 24.28,17.96,15 Loch Modan]Entrer dans le bunker
 [OC][G 24.13,18.21 Loch Modan]Parler à *Gothor Brumn* \\ [V]Vendre et réparer si nécessaire[TAR1362-]
 [G 24.77,18.4 Loch Modan]Parler à *Montagnard Foudrepique* \\ Rendre [QT307 Bas les pattes !] \\ Rendre [QT353 Livraison pour Foudrepique]
-[A Cooking<10][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10] \\ (ignorer si vous êtes déjà à Thelsamar) \\ (ignorer si vous êtes déjà au poste d'Algaz)
-[A Cooking<50][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50] \\ (ignorer si vous êtes déjà à Thelsamar) \\ (ignorer si vous êtes déjà au poste d'Algaz)
-[A Human,NightElf,Skyborne][OC][L 26.9,10.7 Loch Modan][L 38,34.9 Loch Modan][L 31.9,16.4 Loch Modan]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ Récupérer [CI3173,3] \\ Récupérer [CI3172,3] \\ Récupérer [CI3174,3] \\ (ignorer si vous avez déjà rendu Les boudins de Thelsamar)
 [A Dwarf,Gnome][G 26.9,10.7,90 Loch Modan][G 38,34.9,90 Loch Modan][G 31.9,16.4,90 Loch Modan]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ Récupérer 3x *Viande d'ours* \\ Récupérer 3x *Tripes de sanglier* \\ Récupérer 3x *Ichor d'araignée* \\ [QC418 Les boudins de Thelsamar]
 [O]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT416 Chasse au rat]
 [OC][G 35.27,47.75,10 Loch Modan]Passer par ce point de passage
 [OC][G 35.43,48.24,12 Loch Modan]Entrer à l'auberge Stoutlager
 [G 34.83,49.28 Loch Modan]Parler à *Vidra Poêlâtre* \\ Rendre [QT418 Les boudins de Thelsamar]
-[A Cooking<50][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez elle \\ Sert à fabriquer *Feux de camp basiques* sur les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1682-]
+[A Cooking1][A Cooking<50][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez elle \\ Sert à fabriquer *Feux de camp basiques* sur les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1682-]
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT416 Chasse au rat]
 [G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres*. Les fouiller pour leurs *Dents de pierre de trogg* \\ Attention : *Eclaireurs Brisepierres* lancent *Tir* (sort à distance : 14-20 dégâts) \\ Zone à respawn rapide. Vous ne devriez pas avoir besoin de bouger d'ici \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi] \\ [QC267,1 La menace trogg]
-[G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres* ici. \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi]
 [OC][L 26.67,56.94 Loch Modan][XP13+9600 Farmer jusqu'à 9600+/11400 xp] \\ Si vous prévoyez de faire le donjon Hall of Thanes à Forgefer plus tard, ignorer cette étape
 [A Shaman][OC][G 33.42,59.2,20 Loch Modan][G 31.93,60.94,20 Loch Modan]Suivre les points de passage lime dans l'ordre
 [A Shaman][OC][G 30.9,63.61,15 Loch Modan]Remonter le sentier vers *Braldir Houppecendre*
@@ -82,7 +75,7 @@ Guidelime.registerGuide([==[
 [A Shaman][G 31.79,64.53 Loch Modan]Cliquer sur *Brasero de la Flamme Dormante* \\ Rendre [QT94467 L'appel du feu] \\ Accepter [QA94468 L'appel du feu]
 [OC][G 24.78,70.17,10 Loch Modan]Passer par ce point de passage
 [OC][G 23.73,75.52,15 Loch Modan]Monter le chemin de terre puis sauter dans le bunker
-[OC][G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Rendre [QT267 La menace trogg]
+[O][G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Rendre [QT267 La menace trogg]
 [O][L 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Rendre [QT224 À la défense des terres du roi]
 [A Shaman][OC][G 19.15,62.16,20 Loch Modan]Passer par ce point de passage
 [A Shaman][OC][G 86.08,50.94,20 Dun Morogh]Passer par le col de la porte sud
@@ -92,7 +85,7 @@ Guidelime.registerGuide([==[
 [A Shaman][OC][L 23.47,48.28 Loch Modan]Descendre prudemment la montagne jusqu'à Loch Modan
 [OC][L 48.07,39.69 Loch Modan]Cliquer sur *Boîte de pêche abandonnée* au fond du lac \\ NOTE : cela peut apparaître à plusieurs endroits différents. Nager dans les environs jusqu'à voir le point d'exclamation sur votre minicarte \\ Attention aux *Jeune Battrodon* de haut niveau \\ Accepter [QA86614 L'argent des vagues] \\ (à partir du niveau 13)
 [OC][L 39.62,39.64 Loch Modan]Parler à *Khara Eau-profonde* \\ Rendre [QT86614 L'argent des vagues] \\ (à partir du niveau 13)
-[A Human,NightElf,Gnome,Skyborne][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
+[A Gnome][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
 [A Dwarf,Warrior,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
 [A Dwarf,Paladin][OC][G 21.5,67.84,20 Loch Modan][G 21.39,66.36,20 Loch Modan][G 21.11,65.01,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 16.34,58.52,20 Loch Modan]Suivre les points de passage lime dans l'ordre
 [A Dwarf,Paladin][OC][G 84.26,51.37 Dun Morogh]Se rendre à Dun Morogh
@@ -120,12 +113,12 @@ Guidelime.registerGuide([==[
 [A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
 [OC][G 67.84,42.46 Ironforge]Parler à *Coupebraquet Tournepignon* \\ [V]Acheter *Tube en bronze* chez lui si c'est disponible[TAR5175-]
 [OC][G 78,51.4 Ironforge]Prendre le tram des profondeurs
-[A Human,NightElf,Gnome,Skyborne,Warrior,Paladin][OC]Monter votre *Secourisme* en attendant le tram vers Hurlevent si besoin \\ Prendre le tram des profondeurs vers Hurlevent
+[A Gnome,Warrior,Paladin][OC]Monter votre *Secourisme* en attendant le tram vers Hurlevent si besoin \\ Prendre le tram des profondeurs vers Hurlevent
 [A Dwarf,Warrior,Paladin,Rogue][OC]Monter votre *Secourisme* en attendant le tram vers Hurlevent si besoin \\ Prendre le tram des profondeurs vers Hurlevent
-[A Human,NightElf,Gnome,Skyborne,Rogue][OC]Monter votre *Secourisme* en attendant le tram vers Hurlevent si besoin \\ Il vous faudra 80 en *Secourisme* pour une quête au niveau 24 \\ Prendre le tram des profondeurs vers Hurlevent
+[A Gnome,Rogue][OC]Monter votre *Secourisme* en attendant le tram vers Hurlevent si besoin \\ Il vous faudra 80 en *Secourisme* pour une quête au niveau 24 \\ Prendre le tram des profondeurs vers Hurlevent
 [A Priest,Shaman,Mage,Warlock,Druid][OC]Prendre le tram des profondeurs vers Hurlevent
 [OC][G 62.4,29.88 Stormwind City]Parler à *Billibub Tournepignon* \\ [V]Acheter *Tube en bronze* chez lui si c'est disponible[TAR5519-]
-[OC][L 57.74,47.87 Stormwind City]Parler à *Baros Alexston* \\ Accepter [QA399 Débuts modestes] \\ (à partir du niveau 15)
+[OC][L 57.74,47.87 Stormwind City]Parler à *Baros Alexston* \\ Accepter [QA399 Débuts modestes] \\ (uniquement si vous êtes niveau 15 ou plus ; la quête elle-même est disponible à partir du niveau 10)
 [A Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ Acheter jusqu'à 2 *Cimeterres* chez elle si vous en avez les moyens, ou mieux à l'hôtel des ventes \\ Récupérer [CI2027,1] \\ (uniquement si vous avez au moins 38 pièces d'argent et 15 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
 [A Rogue][A IT2027][OC]Équiper *Cimeterre* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI2027-]
 [A Priest,Mage,Warlock][OC][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter *Grande baguette magique* si vous en avez les moyens \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Récupérer [CI11288,1] \\ (si c'est une amélioration)[TAR15659-]

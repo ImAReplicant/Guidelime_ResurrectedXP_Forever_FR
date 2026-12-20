@@ -9,9 +9,9 @@ Guidelime.registerGuide([==[
 [A Priest][G 46.73,53.83 Dun Morogh][XP5+1325 Travel to Kharanos. Grind to 1325+/2800xp killing Crag Boars en-route] \\ (Skip if you are already in Kharanos: tick it off)
 [A Hardcore][OC][G 46.73,53.83 Dun Morogh]Travel to Kharanos
 [A Softcore][OC]Make sure your subzone is NOT Coldridge Pass \\ Die and respawn at the *Spirit Healer*[TAR6491-]
-[G 46.71,53.95 Dun Morogh]Talk to *Eric Brighthammer* \\ Turn in [QT96628 The Adventurer] \\ Accept [QA96608 The Great Outdoors]
-[G 46.71,53.95 Dun Morogh]Type "/sit" in chat and wait for one minute around the campfire \\ [QC96608,1 The Great Outdoors] \\ [QC96608,2 The Great Outdoors]
-[G 46.71,53.95 Dun Morogh]Talk to *Eric Brighthammer* \\ Turn in [QT96608 The Great Outdoors] \\ Accept [QA96629 Camping 101: Cooking]
+[O][L 46.71,53.95 Dun Morogh]Talk to *Eric Brighthammer* \\ Turn in [QT96628 The Adventurer] \\ Accept [QA96608 The Great Outdoors] \\ (Skip/tick this step if you already completed *The Great Outdoors* in another starting zone)
+[O][L 46.71,53.95 Dun Morogh]Type "/sit" in chat and wait for one minute around the campfire \\ [QC96608,1 The Great Outdoors] \\ [QC96608,2 The Great Outdoors] \\ (Skip/tick this step if you already completed *The Great Outdoors* in another starting zone)
+[O][L 46.71,53.95 Dun Morogh]Talk to *Eric Brighthammer* \\ Turn in [QT96608 The Great Outdoors] \\ Accept [QA96629 Camping 101: Cooking] \\ (Skip/tick this step if you already completed *Camping 101: Cooking* in another starting zone)
 [G 46.77,53.81 Dun Morogh]Talk to *Senir Whitebeard* \\ Turn in [QT420 Senir's Observations] \\ Accept [QA98322 Secure the Mountain]
 [A Warlock][G 47.33,53.69 Dun Morogh]Talk to *Gimrizz Shadowcog* \\ [T]Train your class spells[TAR5612-]
 [A Warlock][OC][L 47.27,53.68 Dun Morogh]Talk to *Dannie Fizzwizzle* \\ [V]Buy the *Grimoire of Blood Pact (Rank 1)* if you can afford it. If not you can buy it later \\ (Only if you have at least 1s)[TAR6328-]
@@ -177,7 +177,7 @@ Guidelime.registerGuide([==[
 [OC]Press ESCAPE to cancel the Farsight
 [G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Press ESCAPE to cancel the Farsight \\ Turn in [QT96392 Farsen's Watch] \\ Accept [QA96390 Nip 'Em in the Bud]
 [OC][G 68.38,54.49,60 Dun Morogh]Travel to Gol'Bolar Quarry
-[G 68.38,54.49 Dun Morogh]Talk to *Cook Ghilm* \\ Train *Cooking* [SK Cooking 1 -][TAR1355-]
+[G 68.38,54.49 Dun Morogh]Talk to *Cook Ghilm* \\ Train *Cooking* [SK Cooking 1 -] (Tick this off if you do not learn Cooking)[TAR1355-]
 [A Warrior,Rogue][OC][G 68.6,54.7 Dun Morogh]Talk to *Kazan Mogosh* \\ [V]Buy up to 10 *Freshly Baked Bread* from him if needed[TAR1237-]
 [A Paladin,Priest,Mage,Warlock,Druid][OC][G 68.6,54.7 Dun Morogh]Talk to *Kazan Mogosh* \\ [V]Buy up to 5 *Freshly Baked Bread* and *Ice Cold Milk* from him if needed[TAR1237-]
 [A Shaman][OC][G 68.6,54.7 Dun Morogh]Talk to *Kazan Mogosh* \\ [V]Buy up to 10 *Freshly Baked Bread* and *Ice Cold Milk* from him if needed[TAR1237-]
@@ -217,8 +217,8 @@ Guidelime.registerGuide([==[
 [OC][G 35.27,47.75,10 Loch Modan]Go via this waypoint
 [OC][G 35.43,48.24,12 Loch Modan]Enter the Stoutlager Inn
 [G 34.83,49.28 Loch Modan]Talk to *Vidra Hearthstove* inside \\ Accept [QA418 Thelsamar Blood Sausages]
-[A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][A Cooking<50][G 34.76,48.62 Loch Modan]Talk to *Yanni Stoutheart* \\ Buy a *Simple Wood* and a *Flint and Tinder* from her \\ Buy a *Small Brown Pouch* too from her if needed \\ This is used to make *Basic Campfires* while waiting for Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR1682-]
-[A Rogue][A Cooking<50][G 34.76,48.62 Loch Modan]Talk to *Yanni Stoutheart* \\ Buy a *Simple Wood* and a *Flint and Tinder* from her \\ This is used to make *Basic Campfires* while waiting for Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR1682-]
+[A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][A Cooking1][A Cooking<50][G 34.76,48.62 Loch Modan]Talk to *Yanni Stoutheart* \\ Buy a *Simple Wood* and a *Flint and Tinder* from her \\ Buy a *Small Brown Pouch* too from her if needed \\ This is used to make *Basic Campfires* while waiting for Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR1682-]
+[A Rogue][A Cooking1][A Cooking<50][G 34.76,48.62 Loch Modan]Talk to *Yanni Stoutheart* \\ Buy a *Simple Wood* and a *Flint and Tinder* from her \\ This is used to make *Basic Campfires* while waiting for Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR1682-]
 [G 35.53,48.4 Loch Modan]Talk to *Innkeeper Hearthstove* inside \\ Set your Hearthstone to [S Thelsamar][TAR6734-]
 [OC][G 35.27,47.75,10 Loch Modan]Exit the Stoutlager Inn
 [A Hunter][G 36.6,48.3 Loch Modan]Talk to *Grenhild Darktalon* \\ Accept [QA86667 Snowbound]

@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 15-17 Sombrivage][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance,Human,Dwarf,Gnome,Skyborne]
 [NX 17-18 Hall of Thanes]
 [G 35.74,43.71 Darkshore]Parler à *Cerellean Blanchegriffe* \\ Accepter [QA963 Un amour éternel]
@@ -26,7 +26,7 @@ Guidelime.registerGuide([==[
 [OC][G 35.74,43.71,12 Darkshore]Se diriger vers *Cerellean Blanchegriffe* sur le quai
 [G 35.74,43.71 Darkshore]Parler à *Cerellean Blanchegriffe* \\ Accepter [QA963 Un amour éternel]
 [OC][L 33.59,40.36 Darkshore][L 30.94,45.79 Darkshore][L 33.03,48.13 Darkshore]Tuer *Batteurs de Sombrivage*. Les fouiller pour leurs *Yeux de batteur* \\ [QC1001,1 Bigobox 411]
-[OC][G 32.43,43.74,15 Darkshore]Aller au bout du quai, puis sauter dans l'eau
+[OC][G 31.84,46.3,40 Darkshore]Nager jusqu'à *Squelette de tortue de mer*
 [G 31.84,46.3 Darkshore]Ouvrir *Squelette de tortue de mer*. Le fouiller pour *Restes de tortue de mer* \\ [QC4681,1 Echouage]
 [G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4681 Echouage]
 [G 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Rendre [QT2118 Terres malades] \\ Accepter [QA2138 Nettoyage de l'infection]
@@ -49,7 +49,7 @@ Guidelime.registerGuide([==[
 [OC][L 44.17,36.29 Darkshore]Parler à *Asterion* \\ Éviter de tuer *Grells sauvages* et *Fées viles* en chemin \\ Rendre [QT954 Bashal'Aran]
 [OC][L 44.17,36.29 Darkshore]Accepter [QA955 Bashal'Aran] si vous êtes sous le niveau 16.
 [OC][L 44.53,36.59 Darkshore]Tuer *Grells sauvages* et *Fées viles*. Les fouiller pour leurs *Boucles d'oreille de grell* \\ Éviter de tuer *Satyres Deth'ryll* pour l'instant \\ [QC955,1 Bashal'Aran]
-[O][G 44.17,36.29 Darkshore]Parler à *Asterion* \\ Rendre [QT955 Bashal'Aran] \\ Accepter [QA956 Bashal'Aran]
+[O][L 44.17,36.29 Darkshore]Parler à *Asterion* \\ Rendre [QT955 Bashal'Aran] \\ Accepter [QA956 Bashal'Aran]
 [OC][L 45.39,36.47 Darkshore]Tuer *Satyres Deth'ryll*. Les fouiller pour *Ancien sceau de pierre de lune* \\ Attention : ils n'ont pas de respawn dynamique \\ [QC956,1 Bashal'Aran] \\ (uniquement si vous avez rendu la partie précédente)
 [O][L 44.17,36.29 Darkshore]Parler à *Asterion* \\ Rendre [QT956 Bashal'Aran] \\ Accepter [QA957 Bashal'Aran]
 [G 47.31,48.68 Darkshore]Monter jusqu'à *Cristal rouge mystérieux* \\ Attention aux deux groupes de 2 *Séléniens déchaînés* à l'ouest de *Cristal rouge mystérieux* : les duos les plus proches sont liés entre eux \\ [QC4811,1 Le cristal rouge]
@@ -76,7 +76,7 @@ Guidelime.registerGuide([==[
 [G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Rendre [QT982 Océan profond, mer immense]
 [A IT5469>4][A Cooking10][G 37.7,40.7 Darkshore]Parler à *Alanndarian Chantenuit* \\ Accepter [QA2178 Brouet de trotteur] \\ Rendre [QT2178 Brouet de trotteur]
 [OC][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT958 Les outils des Bien-nés]
-[O][G 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Rendre [QT2138 Nettoyage de l'infection] \\ Accepter [QA2139 Espoir de Tharnariun]
+[O][L 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Rendre [QT2138 Nettoyage de l'infection] \\ Accepter [QA2139 Espoir de Tharnariun]
 [G 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT985 Quelle est l'ampleur de la menace ?]
 [OC][G 39.28,43.12,6 Darkshore]Passer par ce point de passage
 [OC][G 39.16,43.19,6 Darkshore]Monter à l'étage
@@ -101,11 +101,13 @@ Guidelime.registerGuide([==[
 [G 37.32,43.64 Darkshore]Parler à *Barithras Lunombrage* \\ Rendre [QT947 La caverne aux champignons] \\ Accepter [QA948 Onu]
 [G 37.21,44.22 Darkshore]Cliquer sur *Avis de recherche* \\ Accepter [QA4740 On recherche : Fondeboue !]
 [G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4725 La tortue de mer échouée]
-[A Druid][OC][G 33.21,39.88 Darkshore]Prendre le bateau vers Darnassus
-[A Druid][OC][G 55.95,89.88 Teldrassil]Prendre le portail violet vers Darnassus
+[A Druid][OC]Lancer Téléportation : Reflet-de-Lune
+[A Druid][OC][G 44.15,45.23 Moonglade]Aller à l'endroit indiqué
+[A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus[TAR11800-]
 [A Druid,Human,Dwarf,Gnome,Skyborne][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Accepter [QA26 Une leçon à apprendre] \\ Apprendre vos sorts de classe
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid,Human,Dwarf,Gnome,Skyborne][G 56.1,30.7 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT26 Une leçon à apprendre] \\ Accepter [QA29 L'épreuve du lac]
+[A Skyborne,Druid][O][L 56.1,30.7 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT94914 Reflet-de-Lune]
 [A Druid][G 52.6,51.6 Moonglade]Nager jusqu'au lac Elune'Ara \\ Ouvrir *Conteneur de babioles*. Le fouiller pour *Colifichet du sanctuaire* \\ Il peut apparaître à différents endroits sous l'eau \\ Récupérer [CI15877,1]
 [A Druid][A IT15877][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid,Human,Dwarf,Gnome,Skyborne][G 36.03,41.37 Moonglade]Utiliser *Colifichet du sanctuaire* à l'arbre du sanctuaire de Remulos \\ [QC29,1 L'épreuve du lac][UI15877-]

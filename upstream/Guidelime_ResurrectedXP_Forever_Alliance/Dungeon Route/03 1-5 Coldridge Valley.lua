@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 1-5 Coldridge Valley][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 5-11 Dun Morogh]
 [A Human,NightElf,Skyborne][OC]You have selected a guide meant for Gnomes and Dwarves. You should choose the same starter zone that you start in
@@ -117,7 +117,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Rogue,Priest,Shaman,Mage,Druid][OC][G 26.49,68.27,20 Dun Morogh]Go via this waypoint
 [A Warrior,Rogue,Priest,Shaman,Mage,Druid][OC][G 27.09,65.05,20 Dun Morogh]Travel up to the hills in northern Coldridge Valley
 [A Warrior,Rogue,Priest,Shaman,Mage,Druid][G 27.5,62.89 Dun Morogh][G 27.28,62.85 Dun Morogh]Kill the *Snow Leopard Prowler* \\ Loot *Gozwin's Mechanic's Log* on the ground \\ [QC97277,2 Grund and Gozwin] \\ [QC97277,1 Grund and Gozwin]
-[A Dwarf,Shaman][OC][L 24.77,61.85 Dun Morogh]Use the *Earth Sapta* at the *Spirit Stone* to summon the *Minor Manifestation of Earth*[UI6635-]
+[A Shaman][OC][L 24.77,61.85 Dun Morogh]Use the *Earth Sapta* at the *Spirit Stone* to summon the *Minor Manifestation of Earth*[UI6635-]
 [A Dwarf,Shaman][G 24.88,61.86 Dun Morogh]Talk to *Minor Manifestation of Earth* \\ Turn in [QT94374 Call of Earth] \\ Accept [QA94375 Call of Earth]
 [A Dwarf,Shaman][G 28.8,66.19 Dun Morogh]Enter Anvilmar [L 28.8,68.73 Dun Morogh] and talk to *Teo Hammerstorm* \\ Turn in [QT94375 Call of Earth]
 [A Warrior,Rogue,Priest,Mage,Druid][A Softcore][G 25.07,75.72 Dun Morogh]Talk to *Grelin Whitebeard* \\ Turn in [QT218 The Stolen Journal] \\ Accept [QA282 Senir's Observations]

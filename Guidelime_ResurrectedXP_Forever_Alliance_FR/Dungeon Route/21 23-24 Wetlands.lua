@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 23-24 Les Paluns][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 24-28 Bois de la Pénombre/Les Carmines/La Prison]
 [OC]Abandonner toutes les quêtes des Mortemines que vous n'avez pas pu terminer \\ Abandonner La Confrérie défias \\ Abandonner Les masques rouges en soie \\ Abandonner Assaut souterrain \\ Abandonner Oh, mon frère… \\ Abandonner À la recherche de Cartes du Syndicat des Mineurs
@@ -8,15 +8,15 @@ Guidelime.registerGuide([==[
 [G 7.95,56.38 Wetlands]Parler à *Dewin Scintillaube* \\ [V]Acheter autant de *Potions de soins* que possible \\ Objet à stock limité. Ignorer cette étape si *Dewin Scintillaube* n'en a pas[TAR1453-]
 [G 8.36,58.53 Wetlands]Parler à *Karl Boran* \\ Accepter [QA279 Griffes des profondeurs]
 [A Paladin,Shaman,Mage][OC][G 9.49,59.69 Wetlands]Aller à l'endroit indiqué
-[A Paladin,Shaman,Mage][OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Forgefer[TAR1571-]
-[A Paladin,Shaman,Mage][A IT5352][OC][L 50.83,5.61 Ironforge]Parler à *Gerrig Poigne-d'os* \\ Utiliser *Livre : Les puissances d'en-bas* pour lancer la quête \\ Accepter [QA968 Les puissances d'en-bas] \\ Rendre [QA968-][QT968 Les puissances d'en-bas][UI5352-]
+[A Paladin,Shaman,Mage][OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer][TAR1571-]
+[A Paladin,Shaman,Mage][A IT5352][OC][L 50.83,5.61 Ironforge]Parler à *Gerrig Poigne-d'os* \\ Utiliser *Livre : Les puissances d'en-bas* pour lancer la quête \\ Accepter [QA968 Les puissances d'en-bas] \\ Rendre [QT968 Les puissances d'en-bas][UI5352-]
 [A Paladin][G 23.14,6.15 Ironforge]Parler à *Brandur Martel-de-fer* \\ [T]Apprendre vos sorts de classe[TAR5149-]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
 [A Mage][G 27.18,8.6 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 [A Mage][G 25.5,7.08 Ironforge]Parler à *Milituus Cyclonoeil* \\ [T]Apprendre *Téléportation : Forgefer*[TAR2489-]
 [A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter 3 *Rune de téléportation* chez elle \\ Récupérer [CI17031,3][TAR5151-]
 [A Paladin,Shaman,Mage][OC][G 55.51,47.75 Ironforge]Aller à l'endroit indiqué
-[A Paladin,Shaman,Mage][OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Les Paluns[TAR1573-]
+[A Paladin,Shaman,Mage][OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Port de Menethil][TAR1573-]
 [G 10.89,59.66 Wetlands]Parler à *Premier officier Fitzsimmons* \\ Accepter [QA288 La IIIe flotte] \\ Accepter [QA463 Le Gouverneur vert]
 [G 10.69,60.95 Wetlands]Parler à *Helbrek l'aubergiste* \\ Lier votre pierre de foyer à [S Menethil Harbor][TAR1464-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 10.69,60.95 Wetlands]Parler à *Helbrek l'aubergiste* \\ Acheter *Cruche d'hydromiel nain* \\ [QC288,1 La IIIe flotte]
@@ -79,11 +79,10 @@ Guidelime.registerGuide([==[
 [A Shaman][G 65.77,76.54 Wetlands]Parler à *Hervdana Saegrund* \\ Rendre [QT94497 L'appel de l'eau] \\ Accepter [QA94499 L'appel de l'eau]
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Menethil Harbor] \\ Acheter de la nourriture si nécessaire \\ (uniquement si votre pierre de foyer est prête)
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Menethil Harbor] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête)
-[A Hunter][OC][L 10.84,60.44 Wetlands]Parler à *Archéologue Outrepanse* à l'étage \\ Rendre [QT943 Les absences du Prospecteur] \\ (uniquement si Les absences du Prospecteur est terminée) \\ (uniquement si vous êtes à la taverne des Eaux profondes)
 [OC]Retourner au port de Menethil
 [G 11.89,58.83 Wetlands]Parler à *Caitlin Grassman* \\ Rendre [QT98282 Dangers alchimiques]
-[OC][L 11.8,57.99 Wetlands]Parler à *Sidonie* \\ Rendre [QT470 En creusant dans la vase]
-[A Hunter][OC][L 10.84,60.44 Wetlands]Parler à *Archéologue Outrepanse* à l'étage \\ Rendre [QT943 Les absences du Prospecteur] \\ (uniquement si Les absences du Prospecteur est terminée)
+[A Hunter][O][L 11.8,57.99 Wetlands]Parler à *Sidonie* \\ Rendre [QT470 En creusant dans la vase]
+[A Hunter][O][L 10.84,60.44 Wetlands]Parler à *Archéologue Outrepanse* à l'étage \\ Rendre [QT943 Les absences du Prospecteur] \\ (uniquement si Les absences du Prospecteur est terminée)
 [G 8.36,58.53 Wetlands]Parler à *Karl Boran* \\ Rendre [QT279 Griffes des profondeurs]
 [G 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Rendre [QT484 Les peaux de jeune crocilisque]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer]

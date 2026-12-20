@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 6-11 Teldrassil][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 11-16 Darkshore/Loch Modan]
 [G 60.5,56.3 Teldrassil]Talk to *Zenn Foulhoof* \\ Accept [QA488 Zenn's Bidding]
@@ -40,14 +40,13 @@ Guidelime.registerGuide([==[
 [A IT6889][A Cooking1][L 57.2,61.2 Teldrassil]Talk to *Nyoma* \\ Buy 5 *Mild Spices* from her, use *Cooking* to cook *Herb Baked Eggs* until you run out of *Small Eggs* \\ Collect 5x *Mild Spices*[TAR4265-]
 [A IT6888][OC]Eat the *Herb Baked Eggs* for 10 seconds to receive a 5% mob kill experience buff for 15 minutes. \\ Remember to reapply this food buff when it expires
 [O]Kill *Nightsabers*. Loot them for their *Fangs* and *Pelts* \\ Kill *Strigid Owls*. Loot them for their *Feathers* \\ Kill *Webwood Lurkers*. Loot them for their *Silk* \\ Be careful as the *Nightsabers* and *Strigid Owls* move very fast! *Strigid Owls* will also social aggro other *Owls* if you run past them while in combat with one \\ [QC488,1 Zenn's Bidding] \\ [QC87288,1 Soft Saber Pelts] \\ [QC488,2 Zenn's Bidding] \\ [QC488,3 Zenn's Bidding]
-[A Druid][A Herbalism15][O]Collect 5 *Earthroot* via *Herbalism* and rarely *Battered Chests* for a future class quest \\ Collect [CI2449,5]
 [A Priest][G 57.24,63.51 Teldrassil]Target *Sentinel Shaya* \\ Cast *Lesser Heal (Rank 2)* and *Power Word: Fortitude* on *Sentinel Shaya* \\ [QC5621,1 Garments of the Moon]
 [G 60.9,68.49 Teldrassil]Talk to *Denalan* \\ Turn in [QT997 Denalan's Earth] \\ Accept [QA918 Timberling Seeds] \\ Accept [QA919 Timberling Sprouts]
 [G 61.21,66.28 Teldrassil]Kill *Timberlings*. Loot them for their *Seeds* \\ Loot the *Timberling Sprouts* on the ground \\ [QC918,1 Timberling Seeds] \\ [QC919,1 Timberling Sprouts]
 [G 61.21,66.28 Teldrassil]Loot *Timberling Seeds* from the timberlings here. \\ [QC918,1 Timberling Seeds]
 [G 60.9,68.49 Teldrassil]Talk to *Denalan* \\ Turn in [QT918 Timberling Seeds] \\ Accept [QA922 Rellian Greenspyre] \\ Turn in [QT919 Timberling Sprouts]
 [OC][G 68.02,59.66,120 Teldrassil]Travel to Starbreeze Village
-[G 68.02,59.66 Teldrassil]Open *Tallonkai's Dresser*. Loot it for the *Emerald Dreamcatcher* \\ Try to finish looting the *Owl Feathers* on the owls next to the furlbogs \\ *Zenn's Bidding* (optional) \\ [QC2438,1 The Emerald Dreamcatcher]
+[G 68.02,59.66 Teldrassil]Open *Tallonkai's Dresser*. Loot it for the *Emerald Dreamcatcher* \\ Try to finish looting the *Owl Feathers* on the owls next to the Furbolgs \\ *Zenn's Bidding* (optional) \\ [QC2438,1 The Emerald Dreamcatcher]
 [G 66.26,58.52 Teldrassil]Talk to *Gaerolas Talvethren* up stairs \\ Turn in [QT475 A Troubling Breeze] \\ Accept [QA476 Gnarlpine Corruption]
 [G 63.38,58.1 Teldrassil]Use the *Jade Phial* at the Starbreeze Village Moonwell \\ [QC929,1 Crown of the Earth]
 [G 59.14,60.91 Teldrassil][G 58.22,56.32 Teldrassil]Kill *Nightsabers*. Loot them for their *Fangs* and *Pelts* \\ Kill *Strigid Owls*. Loot them for their *Feathers* \\ Kill *Webwood Lurkers*. Loot them for their *Silk* \\ Save any *Small Eggs* and *Small Spider Legs* to use for leveling *Cooking* later \\ =========================================== \\ Skip this step if there aren't any mobs nearby to complete the objective! \\ *Soft Saber Pelts* (optional) \\ [QC488,1 Zenn's Bidding] \\ [QC488,2 Zenn's Bidding] \\ [QC488,3 Zenn's Bidding]
@@ -173,7 +172,7 @@ Guidelime.registerGuide([==[
 [A NightElf,Druid][G 35.38,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* on the middle level \\ Accept [QA5921 Moonglade]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 40.6,89.6 Darnassus]Talk to *Sentinel Dalia Sunblade* \\ Accept [QA98067 Eyes of the Sentinels]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Talk to *Priestess A'moora* upstairs \\ Accept [QA2518 Tears of the Moon]
-[A Priest][G 40,80 Darnassus]Talk to *Priestess Alathea* upstairs \\ Accept [QA5627 Stars of Elune] \\ Turn in [QT5627 Stars of Elune]
+[A Priest][L 39.52,81.2 Darnassus]Talk to *Priestess Alathea* upstairs \\ Accept and turn in *Stars of Elune* to learn *Starshards* (tick when done)[TAR11401-]
 [A NightElf,Druid][OC]Cast Teleport: Moonglade \\ It will be in your spellbook
 [A NightElf,Druid][G 56.21,30.64 Moonglade]Talk to *Dendrite Starblaze* up stairs \\ Turn in [QT5921 Moonglade] \\ Accept [QA5929 Great Bear Spirit]
 [A NightElf,Druid][G 39.17,27.42 Moonglade]Talk to the *Great Bear Spirit* \\ [QC5929,1 Great Bear Spirit]
@@ -228,7 +227,7 @@ Guidelime.registerGuide([==[
 [A Rogue][G 56.38,60.14 Teldrassil]Talk to *Jannok Breezesong* \\ Accept [QA2241 The Apple Falls]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 55.62,59.79 Teldrassil]Talk to *Innkeeper Keldamyr* \\ Buy *Refreshing Spring Water* from him \\ Collect [CI159,1] \\ (If you still have The Great Tree Provides)[TAR6736-]
 [A Priest][G 55.56,56.75 Teldrassil]Talk to *Laurna Morninglight* \\ [T]Train your class spells[TAR3600-]
-[A Hunter][G 55.33,56.8 Teldrassil]Talk to *Byancie* \\ Turn in [QT99050 The Great Tree Provides] \\ Accept [QA99073 Easing Suffering]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 55.33,56.8 Teldrassil]Talk to *Byancie* \\ Turn in [QT99050 The Great Tree Provides] \\ Accept [QA99073 Easing Suffering]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 55.83,58.31,40 Teldrassil][G 50.22,53.83 Teldrassil]Talk to *Moon Priestess Amara* \\ *Moon Priestess Amara* patrols the road west of Dolanaar \\ Turn in [QT487 The Road to Darnassus]
 [A Rogue][A Hardcore][OC][G 82.01,36.7,100 Darnassus]Travel to Darnassus
 [OC]Abandon Soft Saber Pelts you won't be returning to Dolanaar \\ (If Guidelime brings back the earlier line that accepts *Soft Saber Pelts* once you abandon it: tick that line off)
@@ -284,7 +283,7 @@ Guidelime.registerGuide([==[
 [G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Talk to *Priestess A'moora* \\ Turn in [QT2518 Tears of the Moon] \\ Accept [QA2520 Sathrah's Sacrifice]
 [G 39.7,85.8 Darnassus]Use *Sathrah's Sacrifice* at the fountain \\ [QC2520,1 Sathrah's Sacrifice][UI8155-]
 [G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Talk to *Priestess A'moora* \\ Turn in [QT2520 Sathrah's Sacrifice]
-[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Talk to a *Darnassus Auctioneer* \\ Buy the following items for instant turn ins at Darkshore later: \\ *Darkshore Grouper* \\ *Strider Meat* \\ Skip this step if you wish to not buy any \\ Collect [CI5469,5] \\ Collect [CI12238,6][TAR8669-][TAR8723-]
+[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Talk to a *Darnassus Auctioneer* \\ Buy Darkshore quest turn-in items if desired: *Strider Meat* and *Darkshore Grouper* \\ Tick this off to proceed after a partial purchase or if skipping \\ Collect [CI5469,5] \\ Collect [CI12238,6][TAR8669-][TAR8723-]
 [A Priest][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Talk to a *Darnassus Auctioneer* \\ Buy Darkshore quest turn-in items if desired: *Strider Meat* and *Darkshore Grouper* \\ Tick this off to proceed after a partial purchase or if skipping \\ Collect [CI5469,5] \\ Collect [CI12238,6][TAR8669-][TAR8723-]
 [A Priest][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Optional combat consumables at the *Darnassus Auctioneer*: *Minor Wizard Oil* and *Smoked Sagefish* provide a high DPS increase in early levels; also check for any high DPS *Wand* upgrades \\ Tick this off if skipping \\ Collect [CI20744,1] \\ Collect [CI21072,20][TAR8669-][TAR8723-]
 [A Druid][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Talk to a *Darnassus Auctioneer* \\ Buy Darkshore quest turn-in items if desired: *Strider Meat* and *Darkshore Grouper* \\ Tick this off to proceed after a partial purchase or if skipping \\ Collect [CI5469,5] \\ Collect [CI12238,6][TAR8669-][TAR8723-]

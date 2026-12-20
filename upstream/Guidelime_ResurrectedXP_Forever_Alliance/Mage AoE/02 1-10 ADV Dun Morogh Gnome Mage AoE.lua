@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D RestedXP Forever advanced AoE-farming route for Human and Gnome Mages, 1-22; continue with RestedXP Forever Mage AoE (A). Converted from the RestedXP guide for Guidelime.]
 [GA Alliance,Gnome,Mage]
 [NX 10-12 ADV Darkshore 1 Mage AoE]
-[O]Delete the *Hearthstone* from your bags, as it's no longer needed [CI6948,0-]
+[OC]Delete the *Hearthstone* from your bags, as it's no longer needed [CI6948,0-]
 [OC]You have selected the Advanced guide. This is the fastest guide for the fastest class in the game (Alliance Mage). As such, there will be a lot of niche mechanics used as well as highly difficult AoE pulls. Stay persistent while you learn! Good Luck!
 [G 29.93,71.2 Dun Morogh]Talk to *Sten Stoutarm* \\ Accept [QA179 Dwarven Outfitters]
 [G 29.53,73.29,60 Dun Morogh][G 28.56,75.78,60 Dun Morogh][G 27.56,74.33,60 Dun Morogh][G 28.56,72.49,60 Dun Morogh]Kill *Ragged Young Wolves*. Loot them for their *Tough Wolf Meat* \\ [QC179,1 Dwarven Outfitters]
@@ -25,17 +25,17 @@ Guidelime.registerGuide([==[
 [OC][L 28.63,68.43 Dun Morogh]Enter Anvilmar
 [OC][L 28.66,67.74 Dun Morogh]Talk to *Rybrad Coldbank* \\ [V]Vendor Trash (only after turning in *Scalding Mornbrew Delivery* or if you have plenty of time left on the 5-minute timer)[TAR945-]
 [G 28.77,66.37 Dun Morogh][G 28.71,66.37 Dun Morogh]Talk to *Durnan Furcutter* and *Marryk Nurribit* \\ Turn in [QT3364 Scalding Mornbrew Delivery] \\ Accept [QA3365 Bring Back the Mug] \\ Turn in [QT3114 Glyphic Memorandum] \\ Train your class spells (Arcane Intellect, Frostbolt)
-[O][G 27.86,76.48,50 Dun Morogh]Kill ALL *Rockjaw Troggs* you see and *Burly Rockjaw Troggs* \\ [QC170,1 A New Threat] \\ [QC170,2 A New Threat]
+[O][L 27.86,76.48 Dun Morogh]Kill ALL *Rockjaw Troggs* you see and *Burly Rockjaw Troggs* \\ [QC170,1 A New Threat] \\ [QC170,2 A New Threat]
 [OC][L 29.71,71.25 Dun Morogh]Talk to *Balir Frosthammer* \\ Turn in [QT170 A New Threat] (choose reward 3)
 [G 24.98,75.96 Dun Morogh]Talk to *Nori Pridedrift* \\ Turn in [QT3365 Bring Back the Mug]
 [OC][L 29.71,71.25 Dun Morogh]Talk to *Balir Frosthammer* \\ Turn in [QT170 A New Threat] (choose reward 3)
 [G 33.48,71.84 Dun Morogh][G 33.85,72.24 Dun Morogh]Talk to *Mountaineer Thalos* and *Hands Springsprocket* \\ Turn in [QT282 Senir's Observations] \\ Accept [QA420 Senir's Observations] \\ Accept [QA2160 Supplies to Tannok]
-[O][G 36.51,62.94,40 Dun Morogh]Kill *Crag Boars*. Loot them for Chunks of Boar Meat and *Crag Boar Ribs* \\ Be careful as they cast *Charge* (Self Instant: Increases movespeed for 3 seconds, dealing 25-70 melee damage on hit. Only castable at range) \\ Collect [CI769,4] \\ Collect [CI2886,6]
-[OC][G 43.44,55.64,50 Dun Morogh][G 44.14,52.64,50 Dun Morogh]Follow the lime waypoints in order
-[OC][G 46.02,51.68,20 Dun Morogh]Travel toward *Tharek*
+[O][L 36.51,62.94 Dun Morogh]Kill *Crag Boars*. Loot them for Chunks of Boar Meat and *Crag Boar Ribs* \\ Be careful as they cast *Charge* (Self Instant: Increases movespeed for 3 seconds, dealing 25-70 melee damage on hit. Only castable at range) \\ Collect [CI769,4] \\ Collect [CI2886,6]
 [OC]Abandon A New Threat \\ (If Guidelime brings back the earlier line that accepts *A New Threat* once you abandon it: tick that line off)
 [OC][L 35.65,65.79 Dun Morogh]Travel through Coldridge Pass
 [OC][L 39.89,59.26 Dun Morogh]Deal 51%+ damage to nearby *Juvenile Snow Leopards* and *Young Black Bears*, then pull them to the *Ironforge Mountaineer* to kill them more efficiently[TAR727-]
+[OC][G 43.44,55.64,50 Dun Morogh][G 44.14,52.64,50 Dun Morogh]Follow the lime waypoints in order
+[OC][G 46.02,51.68,20 Dun Morogh]Travel toward *Tharek*
 [G 46.02,51.68 Dun Morogh]Talk to *Tharek* \\ Accept [QA400 Tools for Steelgrill]
 [G 49.43,48.41 Dun Morogh]Kite *Young Black Bears* en route (make sure to deal 51%+ damage to get credit) \\ Talk to *Bellowfiz* \\ Accept [QA317 Stocking Jetsteam]
 [G 49.62,48.61 Dun Morogh][G 50.45,49.09 Dun Morogh][G 50.08,49.42 Dun Morogh]Talk to *Stonegear*, *Beldin*, and *Loslor* \\ Kite *Young Black Bears* to the *Ironforge Mountaineer* if you pulled any (make sure to deal 51%+ damage to get credit) \\ Accept [QA313 The Grizzled Den] \\ Turn in [QT400 Tools for Steelgrill] \\ Accept [QA5541 Ammo for Rumbleshot] \\ Vendor Trash
@@ -50,13 +50,13 @@ Guidelime.registerGuide([==[
 [OC][G 46.97,51.99,10 Dun Morogh]Go via this waypoint
 [OC][G 47.5,52.08,12 Dun Morogh]Go inside
 [O][L 47.22,52.2 Dun Morogh]Talk to *Tannok* \\ Turn in [QT2160 Supplies to Tannok] (choose reward 2)
-[O][G 46.77,53.72 Dun Morogh]Talk to *Golorn* \\ Buy a *Skinning Knife* from him \\ Collect [CI7005,1][TAR1692-]
 [OC][L 47.5,52.08 Dun Morogh]Talk to *Magis* upstairs \\ [T]Train your class spells (Fireball R2, Fire Blast)[TAR1228-]
 [G 47.38,52.52 Dun Morogh]Talk to *Belm* \\ Set your Hearthstone to [S Thunderbrew Distillery][TAR1247-] \\ If it is already set here, tick this step off.
 [A IT2886>5][OC][L 47.38,52.52 Dun Morogh]Talk to *Belm* \\ Buy a *Rhapsody Malt* from him \\ [QC384,2 Beer Basted Boar Ribs] \\ (Only if you have at least 50c)
 [OC][L 46.83,52.36 Dun Morogh]Talk to *Ragnar* \\ Turn in [QT384 Beer Basted Boar Ribs]
 [OC][L 47.38,52.52 Dun Morogh]Talk to *Belm* \\ Buy up to 20 *Ice Cold Milk*, as many as you can afford. \\ Collect [CI1179,20] \\ Tick this step if you buy fewer or skip the purchase.[TAR1247-]
 [A IT1179<1][OC][L 47.38,52.52 Dun Morogh]Talk to *Belm* \\ Buy up to 20 *Refreshing Spring Water*, as many as you can afford. \\ Collect [CI159,20] \\ Tick this step if you buy fewer or skip the purchase.[TAR1247-]
+[O][L 46.77,53.72 Dun Morogh]Talk to *Golorn* \\ Buy a *Skinning Knife* from him \\ Collect [CI7005,1][TAR1692-]
 [G 46.73,53.83 Dun Morogh]Talk to *Senir* \\ Turn in [QT420 Senir's Observations] \\ Accept [QA98322 Secure the Mountain]
 [A IT7005][OC]Equip the *Skinning Knife* \\ (If it is an upgrade)[UI7005-]
 [G 44.13,56.95 Dun Morogh]Talk to *Mountaineer Gretchen* \\ Turn in [QT98322 Secure the Mountain] \\ Accept [QA98319 Secure the Mountain]
@@ -76,8 +76,8 @@ Guidelime.registerGuide([==[
 [G 46.73,53.83 Dun Morogh]Talk to *Senir* \\ Turn in [QT98323 Secure the Mountain] \\ Accept [QA287 Frostmane Hold]
 [OC][G 46.97,51.99,10 Dun Morogh]Go via this waypoint
 [OC][G 47.19,52.02,12 Dun Morogh]Go inside
-[A IT2886>5][OC][L 47.38,52.52 Dun Morogh]Talk to *Belm* \\ Buy *Rhapsody Malt* and *Thunder Ale* from him \\ [QC384,2 Beer Basted Boar Ribs] \\ Collect [CI2686,1]
-[A IT2886<6][G 47.38,52.52 Dun Morogh]Talk to *Belm* \\ Buy a *Thunder Ale* from him \\ Collect [CI2686,1][TAR1247-]
+[G 47.38,52.52 Dun Morogh]Talk to *Belm* \\ Buy a *Thunder Ale* from him \\ (Also buy a *Rhapsody Malt* if you have 6+ *Crag Boar Ribs* for *Beer Basted Boar Ribs*) \\ Collect [CI2686,1][TAR1247-]
+[A IT2886>5][OC][L 47.38,52.52 Dun Morogh]Talk to *Belm* \\ Buy a *Rhapsody Malt* from him \\ [QC384,2 Beer Basted Boar Ribs][TAR1247-]
 [OC][G 47.5,52.4,8 Dun Morogh]Go via this waypoint
 [OC][G 47.72,52.43,8 Dun Morogh]Go Downstairs
 [OC][L 47.65,52.66 Dun Morogh]Talk to *Jarven* downstairs \\ Turn in *Distracting Jarven*[TAR1373-]
@@ -105,11 +105,11 @@ Guidelime.registerGuide([==[
 [OC][G 24.94,50.61,12 Dun Morogh]Enter the cave from the north side
 [G 23.31,51.36 Dun Morogh]Kill *Frostmane Headhunters* inside the cave \\ Be careful as they cast *Shoot* (Ranged Cast: Deals 8-15 damage) \\ Be careful of the patrolling *Frostmane Headhunter* inside \\ [QC287,1 Frostmane Hold]
 [G 22.9,52.09 Dun Morogh]Carefully WALK down onto the nook below (do NOT fall down). Walk carefully down the nook until you get credit \\ Be careful of the *Frostmane Hideskinner* below, as he may be able to attack you on the nook if he's close to it \\ Get ready to cast *Hearthstone* \\ CLICK HERE If you're struggling: https://youtu.be/Zg4FNWw-P5k?t=3619 \\ [QC287,2 Frostmane Hold]
-[OC]Hearth to [H Kharanos]
+[O]Hearth to [H Kharanos]
 [G 47.38,52.52 Dun Morogh]Talk to *Belm* \\ Buy a *Rhapsody Malt* from him \\ [QC384,2 Beer Basted Boar Ribs]
-[OC][L 47.5,52.08 Dun Morogh]Talk to *Magis* upstairs \\ [T]Train your class spells (Frostbolt r2, Polymorph)[TAR1228-]
-[OC]Remember to save Chunks of Boar Meat you get for leveling *Cooking* to 50 later
+[L 47.5,52.08 Dun Morogh]Talk to *Magis* upstairs \\ [T]Train your class spells (Frostbolt r2, Polymorph)[TAR1228-]
 [G 46.83,52.36 Dun Morogh]Talk to *Ragnar* \\ Turn in [QT384 Beer Basted Boar Ribs]
+[OC]Remember to save Chunks of Boar Meat you get for leveling *Cooking* to 50 later
 [G 46.73,53.83 Dun Morogh]Talk to *Senir* \\ Turn in [QT287 Frostmane Hold] (choose reward 2) \\ Accept [QA291 The Reports]
 [OC]Rebuff *Arcane Intellect* \\ Rebuff *Frost Armor*
 [G 49.43,48.41 Dun Morogh][G 49.62,48.61 Dun Morogh]Talk to *Bellowfiz* and *Stonegear* \\ Turn in [QT320 Return to Bellowfiz] (choose reward 2) \\ Turn in [QT313 The Grizzled Den]
@@ -162,7 +162,7 @@ Guidelime.registerGuide([==[
 [G 37.18,47.13,10 Loch Modan][G 37.02,47.8 Loch Modan]Talk to *Brock* \\ He can be inside or outside the building \\ Accept [QA6387 Honor Students]
 [G 33.94,50.96 Loch Modan]Talk to *Thorgrum* \\ Get the [P Thelsamar] flight path \\ If you already know this flight path, tick this step off.[TAR1572-]
 [G 33.94,50.96 Loch Modan]Talk to *Thorgrum* \\ Turn in [QT6387 Honor Students] \\ Accept [QA6391 Ride to Ironforge]
-[G 55.5,47.74,100 Ironforge][L 33.94,50.96 Loch Modan]Talk to *Thorgrum* \\ Fly to [F]Ironforge[TAR1572-]
+[G 55.5,47.74,100 Ironforge][L 33.94,50.96 Loch Modan]Talk to *Thorgrum* \\ Fly to [F Ironforge][TAR1572-]
 [OC][G 55.81,38.35,30 Ironforge][G 51.83,29.77,15 Ironforge][G 49.67,28.23,12 Ironforge]Follow the lime waypoints in order
 [OC][G 51.54,26.3,10 Ironforge]Go inside the building \\ Travel toward *Golnir*
 [G 51.54,26.3 Ironforge]Talk to *Golnir* \\ Turn in [QT6391 Ride to Ironforge] \\ Accept [QA6388 Gryth Thurden] \\ Vendor Trash

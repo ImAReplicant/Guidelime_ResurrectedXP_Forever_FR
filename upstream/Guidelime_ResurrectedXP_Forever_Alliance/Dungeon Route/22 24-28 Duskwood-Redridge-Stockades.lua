@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 24-28 Duskwood/Redridge/Stockades][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 28-31 Wetlands/Excavation Site]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A IT4371<1][C][G 62.4,29.88 Stormwind City]Talk to *Billibub Cogspinner*. Buy one *Bronze Tube* if he has it in stock. \\ If he has none in stock, tick this step and continue. \\ Collect [CI4371,1][TAR5519-]
@@ -15,11 +15,17 @@ Guidelime.registerGuide([==[
 [A Rogue,Warlock][G 63.87,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train 1h Swords[TAR11867-]
 [A Priest,Druid][G 63.87,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train Daggers[TAR11867-]
 [A Mage][G 63.87,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train 1h Swords \\ Train Daggers[TAR11867-]
-[A Cooking<50][A Mage][OC][G 63.11,74.9 Stormwind City]Talk to *Kyra Boucher* \\ Buy a few *Rune of Teleportation* from her \\ Collect [CI17031,3][TAR1275-]
-[A Cooking50][A Mage][OC][G 63.11,74.9 Stormwind City]Talk to *Kyra Boucher* \\ Buy a few *Rune of Teleportation* from her \\ Collect [CI17031,3][TAR1275-]
+[A Cooking<50][A Mage][G 63.11,74.9 Stormwind City]Talk to *Kyra Boucher* \\ Buy a few *Rune of Teleportation* from her \\ If you cannot or do not want to buy them, tick this step. \\ Collect [CI17031,3][TAR1275-]
+[A Cooking50][A Mage][G 63.11,74.9 Stormwind City]Talk to *Kyra Boucher* \\ Buy a few *Rune of Teleportation* from her \\ If you cannot or do not want to buy them, tick this step. \\ Collect [CI17031,3][TAR1275-]
 [A Cooking<50][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Duskwood/Redridge shortly \\ This will save you time as you won't need to run around looking for mobs to kill. Skip this step if you wish to not buy any \\ Note: You should also level your *Cooking* to 50 for an easy 2,000XP quest in Duskwood. Buy as many *Chunk of Boar Meat* or Stringy Wolf Meat as you need to level it to 50. You can cook them once you get to the Inn at Duskwood \\ *Lean Wolf Flank* \\ *Gooey Spider Leg* \\ *Murloc Fin* \\ Collect [CI1015,10] \\ Collect [CI2251,6] \\ Collect [CI1468,8][TAR15659-] \\ If you have no *Bronze Tube* and still need to give one to *Viktori Prism'Antras* for *Look To The Stars*, check the auction house for one while you are here.
 [A Cooking50][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Duskwood/Redridge shortly \\ This will save you time as you won't need to run around looking for mobs to kill. Skip this step if you wish to not buy any \\ *Lean Wolf Flank* \\ *Gooey Spider Leg* \\ *Murloc Fin* \\ Collect [CI1015,10] \\ Collect [CI2251,6] \\ Collect [CI1468,8][TAR15659-] \\ If you have no *Bronze Tube* and still need to give one to *Viktori Prism'Antras* for *Look To The Stars*, check the auction house for one while you are here.
 [OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to Redridge Mountains [F]Lakeshire \\ (From level 25)[TAR352-]
+[OC][L 25.76,46.44 Redridge Mountains]Talk to *Dorin Songblade* \\ Accept [QA95772 Songblade Search] \\ (From level 25)
+[OC][L 21.17,46.58 Redridge Mountains]Talk to *Guard Berton* \\ Accept [QA386 What Comes Around...] \\ (From level 25)
+[OC][L 16.76,46.32 Redridge Mountains]Talk to *Martie Jainrose* \\ Accept [QA34 An Unwelcome Guest] \\ (From level 25)
+[OC][L 10.59,49.3 Redridge Mountains]Kill *Bellygrub*. Loot him for his *Tusk* \\ [QC34,1 An Unwelcome Guest] \\ (From level 25)
+[OC][L 16.76,46.32 Redridge Mountains]Talk to *Martie Jainrose* \\ Turn in [QT34 An Unwelcome Guest] \\ (From level 25)
+[A IT1468>7][OC][L 22.64,47.38 Redridge Mountains]Talk to *Dockmaster Baren* \\ Accept [QA150 Murloc Poachers] \\ Turn in [QT150 Murloc Poachers] \\ (From level 25)
 [OC]Travel to Darkshire \\ (From level 25)
 [OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to Westfall \\ (Skip if you are above level 24)[TAR352-]
 [G 7.72,33.3 Duskwood]Talk to *Lars* \\ Do NOT accept the quest Sven's Revenge from *Sven Yorgen* \\ Accept [QA226 Wolves at Our Heels] \\ (Skip if you are above level 24: tick it off)
@@ -27,7 +33,7 @@ Guidelime.registerGuide([==[
 [A Cooking<50][O]Kill *Starving Dire Wolves* and *Rabid Dire Wolves* en route \\ Be careful as *Starving Dire Wolves* have *Increased Aggro Range* and *Rabid Dire Wolves* cast *Rabies* (Reduces ALL health regen by 50%) \\ You don't have to kill all *Wolves* now \\ [QC226,1 Wolves at Our Heels] \\ [QC226,2 Wolves at Our Heels] \\ (Skip if you are already in Darkshire)
 [OC][L 75.81,45.29 Duskwood][L 28.1,28.7 Duskwood]Travel to Darkshire \\ (If you took Wolves at Our Heels)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 67.9,31.1 Duskwood]Be on the lookout for the *Lost Stalker* a spectral ghost NPC. You might find it just north of Darkshire, the location is marked on your map \\ If you find it, kill it and loot it for *Ira's Dagger*. Use it to accept the quest \\ Accept [QA96137 Ira's Dagger][UI281143-]
-[A Hunter][OC][L 67.9,31.1 Duskwood]Be on the lookout for the *Lost Stalker* a spectral ghost NPC. You might find it just north of Darkshire, the location is marked on your map \\ Use *Eagle Eye* and *Track Humanoids* to look for it \\ If you find it, kill it and loot it for *Ira's Dagger*. Use it to accept the quest \\ Accept [QA96137 Ira's Dagger][UI281143-]
+[A Hunter][OC][L 67.9,31.1 Duskwood]Be on the lookout for the *Lost Stalker* a spectral ghost NPC. You might find it just north of Darkshire, the location is marked on your map \\ Use *Eagle Eye* and *Track Undead* to look for it \\ If you find it, kill it and loot it for *Ira's Dagger*. Use it to accept the quest \\ Accept [QA96137 Ira's Dagger][UI281143-]
 [G 75.81,45.29 Duskwood]Talk to *Madame Eva* inside \\ Accept [QA66 The Legend of Stalvan] \\ Accept [QA101 The Totem of Infliction]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 73.87,44.41 Duskwood]Talk to *Innkeeper Trelayne* \\ Set your Hearthstone to [S Duskwood][TAR6790-]
 [A Cooking50][A IT1015>9][G 73.83,44.05 Duskwood]Talk to *Chef Grual* in the inn's kitchen \\ You need 50 skill in cooking to accept this quest \\ Accept [QA90 Seasoned Wolf Kabobs] \\ Turn in [QT90 Seasoned Wolf Kabobs]
@@ -41,7 +47,7 @@ Guidelime.registerGuide([==[
 [OC]Abandon Sven's Revenge
 [G 75.33,48.69 Duskwood]Talk to *Elaine Carevin* \\ Accept [QA164 Deliveries to Sven] \\ If you can't pick up this quest you need to abandon Sven's Revenge from your quest log
 [G 77.49,44.29 Duskwood]Talk to *Felicia Maline* \\ Get the [P Duskwood] Flight Path[TAR2409-]
-[A IT4371<1][OC][G 77.99,48.33 Duskwood]Talk to *Herble Baubbletump*. Buy one *Bronze Tube* if he has it in stock. \\ If he has none in stock, tick this step. \\ Collect [CI4371,1][TAR3133-]
+[A IT4371<1][G 77.99,48.33 Duskwood]Talk to *Herble Baubbletump*. Buy one *Bronze Tube* if he has it in stock. \\ If he has none in stock, tick this step. \\ Collect [CI4371,1][TAR3133-]
 [A IT4371][G 79.8,48.02 Duskwood]Talk to *Viktori Prism'Antras* \\ Accept [QA174 Look To The Stars] \\ Turn in [QT174 Look To The Stars]
 [O]Keep an eye out for *An Old History Book*. This is a zone-wide drop in Duskwood \\ Don't start the quest for it yet \\ Collect [CI2794,1] \\ Tick this reminder if you have already given the book to Milton Sheaf.
 [OC][L 79.8,48.02 Duskwood]Talk to *Viktori Prism'Antras* \\ Accept [QA175 Look To The Stars] \\ (Only if you turned in the previous part)
@@ -49,12 +55,12 @@ Guidelime.registerGuide([==[
 [OC][L 80.98,71.65 Duskwood]Kill the *Insane Ghoul*. Loot him for *Mary's Looking Glass* \\ The *Insane Ghoul* may be inside of the chapel or walking around outside \\ [QC177,1 Look To The Stars] \\ (Only if you turned in the previous part)
 [G 79.38,70.28 Duskwood]Kill *Skeletal Warriors* and *Skeletal Mages* \\ *Skeletal Warriors* apply *Hamstring* \\ *Skeletal Mages* cast *Frostbolt* and also snare with *Frost Armor* \\ [QC56,1 The Night Watch] \\ [QC56,2 The Night Watch]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 59.8,59.6 Duskwood]Be on the lookout for the *Lost Stalker* a spectral ghost NPC. You might find it NORTH of the road leading to Raven Hill, the location is marked on your map \\ If you find it, kill it and loot it for *Ira's Dagger*. Use it to accept the quest \\ Accept [QA96137 Ira's Dagger][UI281143-]
-[A Hunter][OC][L 59.8,59.6 Duskwood]Be on the lookout for the *Lost Stalker* a spectral ghost NPC. You might find it NORTH of the road leading to Raven Hill, the location is marked on your map \\ Use *Eagle Eye* and *Track Humanoids* to look for it \\ If you find it, kill it and loot it for *Ira's Dagger*. Use it to accept the quest \\ Accept [QA96137 Ira's Dagger][UI281143-]
+[A Hunter][OC][L 59.8,59.6 Duskwood]Be on the lookout for the *Lost Stalker* a spectral ghost NPC. You might find it NORTH of the road leading to Raven Hill, the location is marked on your map \\ Use *Eagle Eye* and *Track Undead* to look for it \\ If you find it, kill it and loot it for *Ira's Dagger*. Use it to accept the quest \\ Accept [QA96137 Ira's Dagger][UI281143-]
 [OC]Be careful not to run into *Stitches* the Abomination who may be patrolling the road between Raven Hill and Darkshire \\ He spawns after a player completes the Hermit questline and is extremely lethal if pulled
 [OC]Kill *Young Black Ravagers* and *Black Ravagers* on the way to Raven Hill. You don't have to complete this now \\ [QC96137,1 Ira's Dagger] \\ [QC96137,2 Ira's Dagger]
 [G 45.12,67.03 Duskwood]Talk to *Watcher Dodds* \\ If *Watcher Dodds* has been killed due to *Stitches*, skip this step \\ Accept [QA245 Eight-Legged Menaces] \\ (Skip if you are above level 23: tick it off)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 40.61,65.7 Duskwood][L 30.6,60.6 Duskwood][L 16.4,60.8 Duskwood]Be on the lookout for the *Lost Watcher* a spectral ghost NPC. You might find it SOUTH of the road leading to Raven Hill, the possible locations are marked on your map \\ If you find it, kill it and loot it for *Merrick's Bow*. Use it to accept the quest \\ Accept [QA96138 Merrick's Bow][UI281142-]
-[A Hunter][O][L 40.61,65.7 Duskwood][L 30.6,60.6 Duskwood][L 16.4,60.8 Duskwood]Be on the lookout for the *Lost Watcher* a spectral ghost NPC. You might find it SOUTH of the road leading to Raven Hill, the possible locations are marked on your map \\ Use *Eagle Eye* and *Track Humanoids* to look for it \\ If you find it, kill it and loot it for *Merrick's Bow*. Use it to accept the quest \\ Accept [QA96138 Merrick's Bow][UI281142-]
+[A Hunter][O][L 40.61,65.7 Duskwood][L 30.6,60.6 Duskwood][L 16.4,60.8 Duskwood]Be on the lookout for the *Lost Watcher* a spectral ghost NPC. You might find it SOUTH of the road leading to Raven Hill, the possible locations are marked on your map \\ Use *Eagle Eye* and *Track Undead* to look for it \\ If you find it, kill it and loot it for *Merrick's Bow*. Use it to accept the quest \\ Accept [QA96138 Merrick's Bow][UI281142-]
 [OC]Travel to Raven Hill
 [OC][G 20.93,55.67,15 Duskwood]Enter the small house
 [G 21.19,55.69 Duskwood]Open the *Memory of Valor*. Loot it for the *Raven Hill Tome* \\ [QC96139,1 The Valor Family]
@@ -103,12 +109,13 @@ Guidelime.registerGuide([==[
 [G 72.53,46.85 Duskwood]Talk to *Clerk Daltry* in the town hall building \\ Turn in [QT68 The Legend of Stalvan] \\ Accept [QA69 The Legend of Stalvan]
 [G 72.61,47.61 Duskwood]Talk to *Sirra Von'Indi* \\ Turn in [QT96139 The Valor Family]
 [G 75.81,45.29 Duskwood]Talk to *Madame Eva* \\ Turn in [QT148 Supplies from Darkshire] \\ Accept [QA149 Ghost Hair Thread]
-[O]Destroy the *Memories of Valor*. You no longer need it [CI281149,0-]
 [OC][L 79.8,48.02 Duskwood]Talk to *Viktori Prism'Antras* \\ Turn in [QT177 Look To The Stars]
-[OC][L 77.49,44.29 Duskwood]Talk to *Felicia Maline* \\ Fly to Redridge Mountains [F]Lakeshire \\ (Skip if you are above level 25)[TAR2409-]
+[OC][G 77.49,44.29 Duskwood]Go to the marked location
+[OC][L 77.49,44.29 Duskwood]Talk to *Felicia Maline* \\ Fly to Redridge Mountains [F]Lakeshire[TAR2409-]
 [G 16.76,46.32 Redridge Mountains]Talk to *Martie Jainrose* \\ Accept [QA34 An Unwelcome Guest] \\ (Skip if you are above level 25: tick it off)
-[G 10.59,49.3 Redridge Mountains]Kill *Bellygrub*. Loot him for his *Tusk* \\ [QC34,1 An Unwelcome Guest]
-[G 16.76,46.32 Redridge Mountains]Talk to *Martie Jainrose* \\ Turn in [QT34 An Unwelcome Guest]
+[O]Destroy the *Memories of Valor*. You no longer need it [CI281149,0-]
+[G 10.59,49.3 Redridge Mountains]Kill *Bellygrub*. Loot him for his *Tusk* \\ [QC34,1 An Unwelcome Guest] \\ (Only if you are on An Unwelcome Guest: otherwise tick it off)
+[OC][G 16.76,46.32 Redridge Mountains]Talk to *Martie Jainrose* \\ Turn in [QT34 An Unwelcome Guest]
 [G 21.17,46.58 Redridge Mountains]Talk to *Guard Berton* \\ Accept [QA386 What Comes Around...]
 [A Priest,Mage,Warlock][OC][L 21.71,44.8 Redridge Mountains]Talk to *Innkeeper Brianna* \\ Buy some *Sweet Nectar* from her if you need level 25 water \\ Collect [CI1708,20] \\ (From level 25)[TAR6727-]
 [A IT1468>7][G 22.64,47.38 Redridge Mountains]Talk to *Dockmaster Baren* \\ Accept [QA150 Murloc Poachers] \\ Turn in [QT150 Murloc Poachers] \\ (Skip if you are above level 25: tick it off)
@@ -118,11 +125,11 @@ Guidelime.registerGuide([==[
 [A Cooking50][OC]Kill *Wolves* throughout Duskwood. Loot them for their *Lean Wolf Flanks* \\ Collect [CI1015,10] \\ (Skip if you already turned in Seasoned Wolf Kabobs)
 [G 81.98,59.08 Duskwood]Talk to *Blind Mary* \\ Turn in [QT149 Ghost Hair Thread] \\ Accept [QA154 Return the Comb]
 [G 75.81,45.29 Duskwood]Talk to *Madame Eva* inside \\ Turn in [QT154 Return the Comb] \\ Accept [QA157 Deliver the Thread]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid,Human,NightElf,Dwarf,Gnome,Skyborne][O]Be on the lookout for the *Lost Defender* a spectral ghost NPC. You might find it on Sven's Farm or the Rotting Orchard \\ If you find it, kill it and loot it for *Silvia's Sword*. Use it to accept the quest \\ Accept [QA79363 Silvia's Sword][UI281145-]
-[A Hunter,Human,NightElf,Dwarf,Gnome,Skyborne][O]Be on the lookout for the *Lost Defender* a spectral ghost NPC. You might find it on Sven's Farm or the Rotting Orchard \\ Use *Eagle Eye* and *Track Humanoids* to look for it \\ If you find it, kill it and loot it for *Silvia's Sword*. Use it to accept the quest \\ Accept [QA79363 Silvia's Sword][UI281145-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O]Be on the lookout for the *Lost Defender* a spectral ghost NPC. You might find it on Sven's Farm or the Rotting Orchard \\ If you find it, kill it and loot it for *Silvia's Sword*. Use it to accept the quest \\ Accept [QA79363 Silvia's Sword][UI281145-]
+[A Hunter][O]Be on the lookout for the *Lost Defender* a spectral ghost NPC. You might find it on Sven's Farm or the Rotting Orchard \\ Use *Eagle Eye* and *Track Undead* to look for it \\ If you find it, kill it and loot it for *Silvia's Sword*. Use it to accept the quest \\ Accept [QA79363 Silvia's Sword][UI281145-]
 [OC]Be careful not to run into *Stitches* the Abomination who may be patrolling the road between Raven Hill and Darkshire \\ He spawns after a player completes the Hermit questline and is extremely lethal if pulled
 [OC]Kill *Young Black Ravagers* and *Black Ravagers* on the way to Sven's Farm. You don't have to complete this now \\ [QC96137,1 Ira's Dagger] \\ [QC96137,2 Ira's Dagger]
-[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Kill *Defias Night Blades* and *Defias Enchanters* on the way to the next quest. You don't have to complete this now \\ [QC79363,1 Silvia's Sword] \\ [QC79363,2 Silvia's Sword]
+[OC]Kill *Defias Night Blades* and *Defias Enchanters* on the way to the next quest. You don't have to complete this now \\ [QC79363,1 Silvia's Sword] \\ [QC79363,2 Silvia's Sword]
 [G 49.85,77.71 Duskwood]Click the *Mound of loose dirt* on the ground \\ Turn in [QT95 Sven's Revenge] \\ Accept [QA230 Sven's Camp]
 [OC][L 45.12,67.03 Duskwood]Talk to *Watcher Dodds* \\ Turn in [QT245 Eight-Legged Menaces]
 [OC]Abandon Eight-Legged Menaces if you haven't killed all 15 spiders \\ (If Guidelime brings back the earlier line that accepts *Eight-Legged Menaces* once you abandon it: tick that line off)
@@ -146,9 +153,10 @@ Guidelime.registerGuide([==[
 [G 73.26,55.1,40 Stormwind City][G 74.83,56.45,40 Stormwind City][G 76.41,59.76,40 Stormwind City][G 75.73,61.34,40 Stormwind City]Talk to *Nikova Raskol* \\ *Nikova Raskol* patrols in Old Town \\ Accept [QA388 The Color of Blood]
 [G 52.51,70.27,10 Stormwind City][G 51.48,69.39 Stormwind City]Talk to *Warden Thelwater* \\ Accept [QA387 Quell The Uprising] \\ Turn in [QT389 Bazil Thredd] \\ Accept [QA391 The Stockade Riots]
 [OC][L 50.5,66.5 Stormwind City]Find a group for The Stockades. Zone in once your group is ready
-[O]Kill the *Defias*. Loot them for their *Bandanas* \\ [QC387,1 Quell The Uprising] \\ [QC387,2 Quell The Uprising] \\ [QC387,3 Quell The Uprising] \\ [QC388,1 The Color of Blood]
+[O]Loot *Red Wool Bandanas* from the *Defias* \\ [QC388,1 The Color of Blood]
+Kill the *Defias*. Loot them for their *Bandanas* \\ [QC387,1 Quell The Uprising] \\ [QC387,2 Quell The Uprising] \\ [QC387,3 Quell The Uprising]
 Kill *Bazil Thredd* on the east prison wing. Loot him for his *Head* \\ Note: you will need 3 *Silk Cloth* later in Stormwind for the follow-up chain (you can buy them from the Auction House later) \\ [QC391,1 The Stockade Riots]
-Finish this before you go on \\ Kill *Targorr the Dread*. Loot him for his *Head*. *Targorr* has a random spawn location \\ Kill *Dextren Ward* on the west prison wing. Loot him for his *Hand* \\ [QC386,1 What Comes Around...] \\ [QC377,1 Crime and Punishment]
+[O]Kill *Targorr the Dread*. Loot him for his *Head*. *Targorr* has a random spawn location \\ Kill *Dextren Ward* on the west prison wing. Loot him for his *Hand* \\ [QC386,1 What Comes Around...] \\ [QC377,1 Crime and Punishment]
 [G 51.48,69.39 Stormwind City]Talk to *Warden Thelwater* \\ Turn in [QT387 Quell The Uprising] \\ Turn in [QT391 The Stockade Riots] \\ Accept [QA392 The Curious Visitor]
 [G 42.53,72.35 Stormwind City]Talk to *Caretaker Folsom* \\ Turn in [QT70 The Legend of Stalvan] \\ Accept [QA72 The Legend of Stalvan]
 [G 42.46,72.04 Stormwind City]Click the *Sealed Crate* on the ground \\ Turn in [QT72 The Legend of Stalvan] \\ Accept [QA74 The Legend of Stalvan]
@@ -188,7 +196,7 @@ Finish this before you go on \\ Kill *Targorr the Dread*. Loot him for his *Head
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.29,72.23 Stormwind City]Go to the marked location
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][O][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to Duskwood [F Darkshire][TAR352-] \\ If you are already in Duskwood, tick this flight.
 [A Mage][O][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to Duskwood [F Darkshire][TAR352-] \\ If you are already in Duskwood, tick this flight.
-[A IT4371<1][OC][G 77.99,48.33 Duskwood]Talk to *Herble Baubbletump*. Buy one *Bronze Tube* if he has it in stock. \\ If he has none in stock, tick this step. \\ Collect [CI4371,1][TAR3133-]
+[A IT4371<1][G 77.99,48.33 Duskwood]Talk to *Herble Baubbletump*. Buy one *Bronze Tube* if he has it in stock. \\ If he has none in stock, tick this step. \\ Collect [CI4371,1][TAR3133-]
 [A IT4371][G 79.8,48.02 Duskwood]Talk to *Viktori Prism'Antras* \\ Accept [QA174 Look To The Stars] \\ Turn in [QT174 Look To The Stars]
 [OC][L 79.8,48.02 Duskwood]Talk to *Viktori Prism'Antras* \\ Accept [QA175 Look To The Stars] \\ (Only if you turned in the previous part)
 [OC][L 81.98,59.08 Duskwood]Talk to *Blind Mary* \\ Turn in [QT175 Look To The Stars] \\ Accept [QA177 Look To The Stars] \\ (Only if you turned in the previous part)
@@ -204,21 +212,21 @@ Finish this before you go on \\ Kill *Targorr the Dread*. Loot him for his *Head
 [A Cooking50][OC]Kill *Wolves* throughout Duskwood. Loot them for their *Lean Wolf Flanks* \\ Collect [CI1015,10] \\ (Skip if you already turned in Seasoned Wolf Kabobs)
 [OC]Be careful not to run into *Stitches* the Abomination who may be patrolling the road between Raven Hill and Darkshire \\ He spawns after a player completes the Hermit questline and is extremely lethal if pulled
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 59.8,59.6 Duskwood]Look for the *Lost Stalker* a spectral ghost NPC. You might find it north of the road leading to Raven Hill, the location is marked on your map \\ If you find it, kill it and loot it for *Ira's Dagger*. Use it to accept the quest \\ Skip this step if you can't find it \\ Accept [QA96137 Ira's Dagger][UI281143-]
-[A Hunter][G 59.8,59.6 Duskwood]Look for the *Lost Stalker* a spectral ghost NPC. You might find it north of the road leading to Raven Hill, the location is marked on your map \\ Use *Eagle Eye* and *Track Humanoids* to look for it \\ If you find it, kill it and loot it for *Ira's Dagger*. Use it to accept the quest \\ Skip this step if you can't find it \\ Accept [QA96137 Ira's Dagger][UI281143-]
+[A Hunter][G 59.8,59.6 Duskwood]Look for the *Lost Stalker* a spectral ghost NPC. You might find it north of the road leading to Raven Hill, the location is marked on your map \\ Use *Eagle Eye* and *Track Undead* to look for it \\ If you find it, kill it and loot it for *Ira's Dagger*. Use it to accept the quest \\ Skip this step if you can't find it \\ Accept [QA96137 Ira's Dagger][UI281143-]
 [G 54.8,63.4 Duskwood]Finish killing *Young Black Ravagers* and *Black Ravagers* \\ [QC96137,1 Ira's Dagger] \\ [QC96137,2 Ira's Dagger] \\ (Only if you are on Ira's Dagger: otherwise tick it off)
 [OC][G 18.37,56.36,150 Duskwood]Travel to Raven Hill Cemetery
 [G 18.37,56.36 Duskwood]Talk to *Jitters* \\ Turn in [QT453 Finding the Shadowy Figure] \\ Accept [QA268 Return to Sven] \\ Turn in [QT240 Return to Jitters]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid,Human,NightElf,Dwarf,Gnome,Skyborne][O]Look for the *Lost Knight* a spectral ghost NPC. You might find it anywhere at the Raven Hill Cementary \\ If you find it, kill it and loot it for *Grant's Shield*. Use it to aaccept the quest \\ Accept [QA79362 Grant's Shield][UI281147-]
-[A Hunter,Human,NightElf,Dwarf,Gnome,Skyborne][O]Look for the *Lost Knight* a spectral ghost NPC. You might find it anywhere at the Raven Hill Cementary \\ Use *Eagle Eye* and *Track Humanoids* to look for it \\ If you find it, kill it and loot it for *Grant's Shield*. Use it to aaccept the quest \\ Accept [QA79362 Grant's Shield][UI281147-]
-[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][QC79362,1 Grant's Shield] \\ Kill *Skeletal Fiends* and *Skeletal Horrors*. Loot them for *Grant's Mace*
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O]Look for the *Lost Knight* a spectral ghost NPC. You might find it anywhere at the Raven Hill Cemetery \\ If you find it, kill it and loot it for *Grant's Shield*. Use it to accept the quest \\ Accept [QA79362 Grant's Shield][UI281147-]
+[A Hunter][O]Look for the *Lost Knight* a spectral ghost NPC. You might find it anywhere at the Raven Hill Cemetery \\ Use *Eagle Eye* and *Track Undead* to look for it \\ If you find it, kill it and loot it for *Grant's Shield*. Use it to accept the quest \\ Accept [QA79362 Grant's Shield][UI281147-]
+[OC]Kill *Skeletal Fiends* and *Skeletal Horrors*. Loot them for *Grant's Mace* \\ [QC79362,1 Grant's Shield]
 [G 21.21,47.07 Duskwood]Kill *Skeletal Fiends* and *Skeletal Horrors*. Loot them for their *Rot Blossoms* \\ [QC57,1 The Night Watch] \\ [QC57,2 The Night Watch] \\ [QC156,1 Gather Rot Blossoms]
 [G 21.21,47.07 Duskwood]Kill *Skeletal Fiends* and *Skeletal Horrors*. [QC57,1 The Night Watch] \\ [QC57,2 The Night Watch]
-[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 21.21,47.07 Duskwood]Kill *Skeletal Fiends* and *Skeletal Horrors*. Loot them for *Grant's Mace* \\ [QC79362,1 Grant's Shield]
+[OC][L 21.21,47.07 Duskwood]Kill *Skeletal Fiends* and *Skeletal Horrors*. Loot them for *Grant's Mace* \\ [QC79362,1 Grant's Shield]
 [G 7.78,34.06 Duskwood]Talk to *Sven Yorgen* \\ Turn in [QT268 Return to Sven] \\ Accept [QA323 Proving Your Worth]
 [G 16.01,38.79 Duskwood]Kill *Skeletal Raiders*, *Skeletal Healers* and *Skeletal Warders* \\ Enter the Dawning Wood Catacombs for the *Skeletal Warders* \\ *Mor'Ladim* a level 35 Elite patrols around the cemetery. Be cautious of him \\ [QC323,1 Proving Your Worth] \\ [QC323,2 Proving Your Worth] \\ [QC323,3 Proving Your Worth]
 [OC]Grind mobs until your *Hearthstone* is off cooldown. Don't hearth before turning in Proving Your Worth and accepting the follow-up!
 [G 7.78,34.06 Duskwood]Talk to *Sven Yorgen* \\ Turn in [QT323 Proving Your Worth] \\ Accept [QA269 Seeking Wisdom]
-[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 21.21,47.07 Duskwood]Kill *Skeletal Fiends* and *Skeletal Horrors*. Loot them for *Grant's Mace* \\ [QC79362,1 Grant's Shield]
+[OC][L 21.21,47.07 Duskwood]Kill *Skeletal Fiends* and *Skeletal Horrors*. Loot them for *Grant's Mace* \\ [QC79362,1 Grant's Shield]
 [A Warrior,Rogue][OC]Grind mobs until your Hearthstone is off cooldown \\ Hearth to [H Darkshire] \\ Buy food if needed
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Grind mobs until your Hearthstone is off cooldown \\ Hearth to [H Darkshire] \\ Buy food/water if needed
 [A Softcore][A IT4371<1][OC]If you still need a *Bronze Tube* for *Look To The Stars* and are in Westfall, save your Hearthstone cooldown and fly to Darkshire instead of hearthing. Otherwise tick this reminder.
@@ -226,21 +234,19 @@ Finish this before you go on \\ Kill *Targorr the Dread*. Loot him for his *Head
 [A Cooking50][A IT1015>9][G 73.83,44.05 Duskwood]Talk to *Chef Grual* in the inn's kitchen \\ You need 50 skill in cooking to accept this quest \\ Accept [QA90 Seasoned Wolf Kabobs] \\ Turn in [QT90 Seasoned Wolf Kabobs]
 [G 73.59,46.89 Duskwood]Talk to *Commander Althea Ebonlocke* \\ She may be dead or busy fighting *Stitches* if he attacks Darkshire. If that happens consider grinding mobs near the town until she respawns or changing your layer (if possible) \\ Turn in [QT57 The Night Watch] \\ Accept [QA58 The Night Watch]
 [OC][G 72.63,47.64 Duskwood]Talk to *Sirra Von'Indi* \\ Turn in [QT96137 Ira's Dagger]
-[A Human,NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 72.63,47.64 Duskwood]Talk to *Sirra Von'Indi* \\ Turn in [QT79362 Grant's Shield]
+[OC][L 72.63,47.64 Duskwood]Talk to *Sirra Von'Indi* \\ Turn in [QT79362 Grant's Shield]
 [O][L 77.49,44.29 Duskwood]Talk to *Felicia Maline* \\ Fly to Redridge Mountains [F Lakeshire] \\ (Skip if you are already in Redridge Mountains)[TAR2409-]
-[A Softcore][A IT4371<1][OR][OC]If you still need to deliver a *Bronze Tube* for *Look To The Stars*, set your Hearthstone to [S Redridge] for the tube detour. If you are already bound there or are skipping the detour, tick this step. \\ (Skip if you are above level 27) [QC174-]
 [G 26.44,57.85 Redridge Mountains]Talk to *Guard Howe* \\ Accept [QA128 Blackrock Bounty] \\ (Skip if you are above level 27: tick it off)
 [G 24.62,44.26 Redridge Mountains]Talk to *Bailiff Conacher* \\ Accept [QA91 Solomon's Law] \\ (Skip if you are above level 27: tick it off)
 [G 21.66,46.43 Redridge Mountains]Click on *The Wanted Poster* \\ Accept [QA180 Wanted: Lieutenant Fangore] \\ (Skip if you are above level 27: tick it off)
 [O][L 21.17,46.58 Redridge Mountains]Talk to *Guard Berton* \\ Turn in [QT386 What Comes Around...]
 [G 16.76,46.32 Redridge Mountains]Talk to *Martie Jainrose* \\ Accept [QA34 An Unwelcome Guest] \\ (Skip if you are above level 27: tick it off)
-[G 10.59,49.3 Redridge Mountains]Kill *Bellygrub*. Loot him for his *Tusk* \\ [QC34,1 An Unwelcome Guest]
+[G 10.59,49.3 Redridge Mountains]Kill *Bellygrub*. Loot him for his *Tusk* \\ [QC34,1 An Unwelcome Guest] \\ (Only if you are on An Unwelcome Guest: otherwise tick it off)
 [OC][G 16.76,46.32 Redridge Mountains]Talk to *Martie Jainrose* \\ Turn in [QT34 An Unwelcome Guest]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Druid][O][G 75.08,37.05 Redridge Mountains]Kill *Lieutenant Fangore*. Loot him for his *Paw* \\ *Lieutenant Fangore* will engage with 2 additional *Gnolls* \\ [QC180,1 Wanted: Lieutenant Fangore]
-[A Priest,Warlock][O][G 75.08,37.05 Redridge Mountains]Kill *Lieutenant Fangore*. Loot him for his *Paw* \\ *Lieutenant Fangore* will engage with 2 additional *Gnolls* \\ *Lieutenant Fangore* is immune to Shadow damage. Ensure you have party members that can help, otherwise you may skip this step \\ [QC180,1 Wanted: Lieutenant Fangore]
+[A Priest,Warlock][O][L 75.08,37.05 Redridge Mountains]Kill *Lieutenant Fangore*. Loot him for his *Paw* \\ *Lieutenant Fangore* will engage with 2 additional *Gnolls* \\ *Lieutenant Fangore* is immune to Shadow damage. Ensure you have party members that can help, otherwise you may skip this step \\ [QC180,1 Wanted: Lieutenant Fangore]
 [G 72.43,36.31 Redridge Mountains]Kill the *Shadowhides*. Loot them for their *Pendants* \\ [QC91,1 Solomon's Law]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Druid][G 75.08,37.05 Redridge Mountains]Kill *Lieutenant Fangore*. Loot him for his *Paw* \\ *Lieutenant Fangore* will engage with 2 additional *Gnolls* \\ [QC180,1 Wanted: Lieutenant Fangore]
-[A Priest,Warlock][G 75.08,37.05 Redridge Mountains]Kill *Lieutenant Fangore*. Loot him for his *Paw* \\ *Lieutenant Fangore* will engage with 2 additional *Gnolls* \\ *Lieutenant Fangore* is immune to Shadow damage. Ensure you have party members that can help, otherwise you may skip this step \\ [QC180,1 Wanted: Lieutenant Fangore]
 [A Shaman][G 66.33,62.85 Redridge Mountains]Use the *Unfilled Red Waterskin* at Stonewatch Falls \\ [QC94499,1 Call of Water][UI265747-]
 [OC][G 35.21,14.66,40 Redridge Mountains]Go via this waypoint
 [OC][G 28.76,7.21,20 Redridge Mountains]Travel to Render's Camp in northern Redridge Mountains

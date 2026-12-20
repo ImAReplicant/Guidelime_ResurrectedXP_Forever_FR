@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 11-16 Sombrivage/Loch Modan][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance,NightElf]
 [NX 17-18 Hall of Thanes]
 [G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Accepter [QA3524 Echouage]
@@ -19,8 +19,6 @@ Guidelime.registerGuide([==[
 [O][L 43.51,33.21 Darkshore]Tuer *Jeunes trotteurs des forêts*. Les fouiller pour leur *Viande de trotteur* \\ Attention : ils lancent *Fuite* sous 30% de vie \\ Récupérer [CI5469,5]
 [G 36.09,51.5,60 Darkshore]Tuer *Clampants des marées pygmées* et *Jeunes clampants des récifs*. Les fouiller pour leurs *Pattes de clampant* \\ Vous devrez peut-être aller dans l'eau pour eux \\ [QC983,1 Bigobox 827]
 [G 36.37,50.92 Darkshore]Ouvrir *Créature marine échouée*. Le fouiller pour *Os de créature marine* \\ [QC3524,1 Echouage]
-[A Druid][O]Monter votre *Herboristerie* à 15 pour pouvoir cueillir *Terrestrine* pour une quête de classe importante bientôt. Vous pourrez l'oublier ensuite [SK Herbalism 15] \\ Si vous préférez acheter 5 *Terrestrine* à l'hôtel des ventes plus tard, ignorer cette étape \\ Récupérer 5x *Terrestrine*
-[A Druid][A Herbalism15][O]Récolter 5 *Terrestrine* via *Herboristerie* et rarement *Coffres endommagés* pour une future quête de classe \\ Récupérer [CI2449,5]
 [OC]Utiliser *Espoir de Tharnariun* sur *Ours des chardons enragé* \\ Vous pouvez gâcher le piège et rendre la quête impossible à terminer ! Si ça vous arrive, retourner voir le donneur de quête pour demander un autre piège \\ [QC2118,1 Terres malades][UI7586-]
 [G 38.9,53.59 Darkshore]Courir vers la limite du camp des furbolgs \\ [QC984,1 Quelle est l'ampleur de la menace ?]
 [OC][G 38.23,52.78,50 Darkshore]Utiliser *Espoir de Tharnariun* sur *Ours des chardons enragé* \\ Vous pouvez gâcher le piège et rendre la quête impossible à terminer ! Si ça vous arrive, retourner voir le donneur de quête pour demander un autre piège \\ [QC2118,1 Terres malades][UI7586-]
@@ -32,7 +30,7 @@ Guidelime.registerGuide([==[
 [OC][G 35.74,43.71,12 Darkshore]Se diriger vers *Cerellean Blanchegriffe* sur le quai
 [G 35.74,43.71 Darkshore]Parler à *Cerellean Blanchegriffe* \\ Accepter [QA963 Un amour éternel]
 [OC][L 33.59,40.36 Darkshore][L 30.94,45.79 Darkshore][L 33.03,48.13 Darkshore]Tuer *Batteurs de Sombrivage*. Les fouiller pour leurs *Yeux de batteur* \\ [QC1001,1 Bigobox 411]
-[OC][G 32.43,43.74,15 Darkshore]Aller au bout du quai, puis sauter dans l'eau
+[OC][G 31.84,46.3,40 Darkshore]Nager jusqu'à *Squelette de tortue de mer*
 [G 31.84,46.3 Darkshore]Ouvrir *Squelette de tortue de mer*. Le fouiller pour *Restes de tortue de mer* \\ [QC4681,1 Echouage]
 [G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4681 Echouage]
 [A Druid][XP12 Farmer jusqu'au niveau 12]
@@ -80,33 +78,30 @@ Guidelime.registerGuide([==[
 [OC][L 44.17,36.29 Darkshore]Parler à *Asterion* \\ Éviter de tuer *Grells sauvages* et *Fées viles* en chemin \\ Rendre [QT954 Bashal'Aran]
 [OC][L 44.53,36.59 Darkshore]Tuer *Grells sauvages* et *Fées viles*. Les fouiller pour leurs *Boucles d'oreille de grell* \\ Éviter de tuer *Satyres Deth'ryll* pour l'instant \\ [QC955,1 Bashal'Aran]
 [OC][L 44.17,36.29 Darkshore]Parler à *Asterion* \\ Rendre [QT955 Bashal'Aran] \\ Accepter [QA956 Bashal'Aran]
-[O][G 44.17,36.29 Darkshore]Parler à *Asterion* \\ Accepter [QA956 Bashal'Aran]
 [OC]Abandonner *Bashal'Aran* (the *Boucles d'oreille de grell* part) \\ (uniquement si vous ne l'avez pas rendue)
 [OC][L 45.39,36.47 Darkshore]Tuer *Satyres Deth'ryll*. Les fouiller pour *Ancien sceau de pierre de lune* \\ Attention : ils n'ont pas de respawn dynamique \\ [QC956,1 Bashal'Aran] \\ (uniquement si vous avez rendu la partie précédente)
 [OC][L 44.17,36.29 Darkshore]Parler à *Asterion* \\ Rendre [QT956 Bashal'Aran] \\ Accepter [QA957 Bashal'Aran]
-[OC][L 44.17,36.29 Darkshore]Parler à *Asterion* \\ Accepter [QA957 Bashal'Aran] \\ (uniquement si vous avez rendu la partie précédente)
 [G 44.53,36.59,50 Darkshore][G 44.44,38.2,50 Darkshore][G 44.82,39.71,50 Darkshore][G 45.17,38.65,50 Darkshore][G 45.5,37.02,50 Darkshore][G 46.91,36.17,50 Darkshore][G 47.17,37.58,50 Darkshore][G 45.83,36.81,50 Darkshore][XP13 Farmer jusqu'au niveau 13]
-[A Cooking<10][OC]Tuer *Sélénien*. Les fouiller pour leurs Petits œufs \\ Servira à monter votre *Cuisine* jusqu'au niveau 10 plus tard \\ Récupérer [CI6889,10] \\ (uniquement si vous connaissez Cuisine)
+[A Cooking1][A Cooking<10][OC]Tuer *Sélénien*. Les fouiller pour leurs Petits œufs \\ Servira à monter votre *Cuisine* jusqu'au niveau 10 plus tard \\ Récupérer [CI6889,10] \\ (uniquement si vous connaissez Cuisine)
 [A Cooking10][O]Tuer *Sélénien*. Les fouiller pour leurs Petits œufs \\ Servira à monter votre *Cuisine* jusqu'à 50 plus tard \\ Ne pas faire de détour pour farmer ça maintenant. Garder simplement les œufs et commencer à calculer combien de points il vous manque pour atteindre 50 en Cuisine \\ Récupérer [CI6889,50] \\ (uniquement si votre compétence Cuisine est inférieure à 50)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 47.31,48.68 Darkshore]Monter jusqu'à *Cristal rouge mystérieux* \\ Attention aux deux groupes de 2 *Séléniens déchaînés* à l'ouest de *Cristal rouge mystérieux* : les duos les plus proches sont liés entre eux \\ [QC4811,1 Le cristal rouge]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est prête)
 [A Druid][OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est prête)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 37.7,43.39 Darkshore]Retourner à Auberdine \\ (uniquement si votre pierre de foyer est en recharge)
 [A Druid][OC][G 37.7,43.39 Darkshore]Retourner à Auberdine
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade]
-[A Hunter][OC][L 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade] \\ (ignorer si vous êtes déjà niveau 14 ou plus)
-[A Hunter][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)
-[A Hunter,Druid][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Accepter [QA4812 Comme l'eau tombe en cascade]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Hunter][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade]
+[A Druid][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Accepter [QA4812 Comme l'eau tombe en cascade]
 [G 37.77,44 Darkshore]Utiliser *Tube d'eau vide* au puits de lune d'Auberdine \\ [QC4812,1 Comme l'eau tombe en cascade][UI14338-]
-[A Cooking<10][OC]Tuer *Sélénien*. Les fouiller pour leurs Petits œufs \\ Servira à monter votre *Cuisine* jusqu'au niveau 10 plus tard \\ Récupérer [CI6889,10] \\ (si vous avez déjà rendu Le cristal rouge) \\ (uniquement si vous connaissez Cuisine)
+[A Cooking1][A Cooking<10][OC]Tuer *Sélénien*. Les fouiller pour leurs Petits œufs \\ Servira à monter votre *Cuisine* jusqu'au niveau 10 plus tard \\ Récupérer [CI6889,10] \\ (si vous avez déjà rendu Le cristal rouge) \\ (uniquement si vous connaissez Cuisine)
 [A Cooking10][OC]Tuer *Sélénien*. Les fouiller pour leurs Petits œufs \\ Servira à monter votre *Cuisine* jusqu'à 50 plus tard \\ Ne pas faire de détour pour farmer ça maintenant. Garder simplement les œufs et commencer à calculer combien de points il vous manque pour atteindre 50 en Cuisine \\ Récupérer [CI6889,50] \\ (si vous avez déjà rendu Le cristal rouge) \\ (uniquement si votre compétence Cuisine est inférieure à 50)
 [G 47.31,48.68 Darkshore]Cliquer sur *Cristal rouge mystérieux* \\ Attention aux deux groupes de 2 *Séléniens déchaînés* à l'ouest de *Cristal rouge mystérieux* : les duos les plus proches sont liés entre eux \\ Rendre [QT4812 Comme l'eau tombe en cascade] \\ Accepter [QA4813 Les fragments à l'intérieur]
-[A Cooking<10][OC][L 46.92,48.63 Darkshore]Tuer *Sélénien*. Les fouiller pour leurs Petits œufs \\ Servira à monter votre *Cuisine* jusqu'au niveau 10 plus tard \\ Récupérer [CI6889,10] \\ (si vous avez déjà rendu Le cristal rouge) \\ (uniquement si vous connaissez Cuisine)
+[A Cooking1][A Cooking<10][OC][L 46.92,48.63 Darkshore]Tuer *Sélénien*. Les fouiller pour leurs Petits œufs \\ Servira à monter votre *Cuisine* jusqu'au niveau 10 plus tard \\ Récupérer [CI6889,10] \\ (si vous avez déjà rendu Le cristal rouge) \\ (uniquement si vous connaissez Cuisine)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est prête)
 [A Druid][OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est prête)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][OC][L 37.7,43.39 Darkshore]Retourner à Auberdine \\ (uniquement si votre pierre de foyer est en recharge)
 [A Druid][OC][L 37.7,43.39 Darkshore]Retourner à Auberdine
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4813 Les fragments à l'intérieur] (choisir *Bâton de chêne-grive* (récompense 3))
+[A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4813 Les fragments à l'intérieur] (choisir *Bâton de chêne-grive* (récompense 3))
+[A Rogue][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4813 Les fragments à l'intérieur] (choisir *Dague de Curvewood* (récompense 2) pour garder un *Dague* pour votre quête *Poisons* plus tard)
 [A Warrior,Druid][A IT15397][OC]Équiper *Bâton de chêne-grive* \\ (si c'est une amélioration)[UI15397-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Rendre [QT982 Océan profond, mer immense]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 39.27,53.09,50 Darkshore]Tuer *Guides Noirbois* et *Messagers du Vent Noirbois* \\ [QC985,1 Quelle est l'ampleur de la menace ?] \\ [QC985,2 Quelle est l'ampleur de la menace ?]
@@ -132,18 +127,15 @@ Guidelime.registerGuide([==[
 [A Hunter][A IT15397][OC]Équiper *Bâton de chêne-grive* \\ (si c'est une amélioration)[UI15397-]
 [G 37.77,44 Darkshore]Utiliser *Tube d'eau vide* au puits de lune d'Auberdine \\ [QC4812,1 Comme l'eau tombe en cascade][UI14338-]
 [OC][L 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Rendre [QT2138 Nettoyage de l'infection] \\ Accepter [QA2139 Espoir de Tharnariun]
-[O][G 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Accepter [QA2139 Espoir de Tharnariun]
 [G 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT985 Quelle est l'ampleur de la menace ?] \\ Accepter [QA986 Un maître perdu]
 [OC][G 39.28,43.12,6 Darkshore]Passer par ce point de passage
 [OC][G 39.16,43.19,6 Darkshore]Monter à l'étage
 [G 39.04,43.56 Darkshore]Parler à *Sentinelle Elissa Brise-stellaire* à l'étage \\ Accepter [QA965 La Tour d'Althalaxx]
-[A Cooking<50][A IT6889][OC][G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ [V]Acheter *Épices douces* chez lui jusqu'à avoir au moins autant de *Épices douces* que de *Petits œufs* actuellement \\ Récupérer 50x *Épices douces* \\ Récupérer 50x *Petit œuf*[TAR6301-]
+[A Cooking1][A Cooking<50][A IT6889][OC][G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ [V]Acheter *Épices douces* chez lui jusqu'à avoir au moins autant de *Épices douces* que de *Petits œufs* actuellement \\ Récupérer 50x *Épices douces* \\ Récupérer 50x *Petit œuf*[TAR6301-]
 [G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Acheter *Verroterie brillante* et trois *Asticots* chez lui. Vous en aurez bientôt besoin pour une quête à Hurlevent \\ Récupérer [CI6529,1] \\ Récupérer [CI6530,3][TAR6301-]
-[O][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Rendre [QT982 Océan profond, mer immense] \\ Ne faire ceci que si la quête est prête avec les deux coffrets ; sinon cocher cette étape de retour.
-[G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Accepter [QA982 Océan profond, mer immense]
 [OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Rendre [QT982 Océan profond, mer immense]
-[A Cooking<50][A IT6889][OC][G 37.51,41.67 Darkshore]Aller à l'endroit indiqué
-[A Cooking<50][A IT6889][L 37.51,41.67 Darkshore]Se diriger vers *Feu de camp* au sol \\ Commencer *Cuisine* *Œufs cuits aux herbes*. Le faire jusqu'à ce que votre *Cuisine* atteigne au moins le niveau 10 \\ Continuer à monter votre *Cuisine* jusqu'à épuisement des *Petits œufs* \\ Une quête du bois de la Pénombre exigera 50 ou plus en *Cuisine*. Vous pourrez aussi cuisiner sur le bateau bientôt \\ Cocher cette étape une fois tous les *Œufs cuits aux herbes* fabriqués
+[A Cooking1][A Cooking<50][A IT6889][OC][G 37.51,41.67 Darkshore]Aller à l'endroit indiqué
+[A Cooking1][A Cooking<50][A IT6889][OC][L 37.51,41.67 Darkshore]Se diriger vers *Feu de camp* au sol \\ Commencer *Cuisine* *Œufs cuits aux herbes*. Le faire jusqu'à ce que votre *Cuisine* atteigne au moins le niveau 10 \\ Continuer à monter votre *Cuisine* jusqu'à épuisement des *Petits œufs* \\ Une quête du bois de la Pénombre exigera 50 ou plus en *Cuisine*. Vous pourrez aussi cuisiner sur le bateau bientôt \\ Cocher cette étape une fois tous les *Œufs cuits aux herbes* fabriqués
 [A IT5469>4][A Cooking10][G 37.7,40.7 Darkshore]Parler à *Alanndarian Chantenuit* \\ Accepter [QA2178 Brouet de trotteur] \\ Rendre [QT2178 Brouet de trotteur]
 [OC][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT958 Les outils des Bien-nés]
 [G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Accepter [QA97914 Vers de nouveaux horizons]
@@ -191,9 +183,8 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [G 62.8,54.6,10 Dun Morogh]Kiter *Vagash* dans *Montagnard de Dun Morogh* \\ S'assurer de lui infliger au moins 50% des dégâts \\ [QC314,1 Protection du troupeau]
 [G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Rendre [QT314 Protection du troupeau]
 [G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Accepter [QA96392 Le guet de Farsen]
-[OC][L 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* pour voir sa vision lointaine \\ Vous pouvez annuler la vision lointaine dès que l'objectif est validé
-[OC]Appuyer sur ÉCHAP pour annuler la vision lointaine
-[G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Appuyer sur ÉCHAP pour annuler la vision lointaine \\ Rendre [QT96392 Le guet de Farsen]
+[G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* et choisir l'option de vision lointaine. Une fois l'objectif validé, appuyer sur Échap pour fermer. \\ [QC96392,1 Le guet de Farsen]
+[G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96392 Le guet de Farsen]
 [G 77.9,62.3 Dun Morogh]Tuer *Espions sombrefer*. Les fouiller pour *Carte sombrefer* \\ Utiliser *Carte sombrefer* pour lancer la quête \\ Accepter [QA96391 La carte souterraine][UI274268-]
 [G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96391 La carte souterraine] \\ Accepter [QA96393 Incursion dans le Vieux Forgefer]
 [OC][G 16.49,58.42,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 20.75,64.33,20 Loch Modan][G 21.39,66.36,20 Loch Modan]Suivre les points de passage lime dans l'ordre
@@ -203,9 +194,8 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC][G 23.12,73.93,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
 [G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Accepter [QA267 La menace trogg]
 [G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres*. Les fouiller pour leurs *Dents de pierre de trogg* \\ Attention : *Eclaireurs Brisepierres* lancent *Tir* (sort à distance : 14-20 dégâts) \\ Zone à respawn rapide. Vous ne devriez pas avoir besoin de bouger d'ici \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi] \\ [QC267,1 La menace trogg]
-[G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres* ici. \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi]
 [OC]Se rendre à Thelsamar
-[O][L 36.72,41.97 Loch Modan]Si *Montagnard Kadrell* le propose, accepter [QA1339 La mission du Montagnard Foudrepique]. Cocher cette étape s'il ne le propose pas.
+[OC][L 36.72,41.97 Loch Modan]Si *Montagnard Kadrell* le propose, accepter [QA1339 La mission du Montagnard Foudrepique]. Cocher cette étape s'il ne le propose pas.
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat]
 [G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le [P Thelsamar] point de vol[TAR1572-]
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan
@@ -216,7 +206,8 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan \\ (ignorer si vous êtes déjà au poste d'Algaz)
 [OC][G 23.49,18.01,15 Loch Modan]Se rendre au poste d'Algaz
 [OC][G 24.28,17.96,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
-[G 24.76,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Rendre [QT1339 La mission du Montagnard Foudrepique] \\ Rendre [QT353 Livraison pour Foudrepique] \\ Accepter [QA307 Bas les pattes !]
+[O][L 24.76,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Si vous avez pris la quête facultative, rendre [QT1339 La mission du Montagnard Foudrepique]. Si vous ne l'avez pas prise, cocher cette étape.
+[G 24.76,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Rendre [QT353 Livraison pour Foudrepique] \\ Accepter [QA307 Bas les pattes !]
 [OC][G 37.71,16.84,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
 [OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine du Ru d'argent
 [G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs* dans la mine. Les fouiller pour *Equipement de mineur* \\ [QC307,1 Bas les pattes !]
@@ -252,7 +243,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [G 54.72,38.15 Loch Modan]Tuer *Crocilisques du loch*. Les fouiller pour leur *Viande* et *Peau* \\ [QC385,1 Chasse aux crocilisques] \\ [QC385,2 Chasse aux crocilisques]
 [G 81.76,61.66 Loch Modan]Parler à *Marek Cœur-de-fer* \\ Rendre [QT385 Chasse aux crocilisques] \\ Rendre [QT86758 Remuer le couteau dans la plaie]
 [OC][L 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Accepter [QA258 Le défi d'un chasseur] \\ (ignorer si vous êtes déjà niveau 16 ou plus)
-[OC][L 69.45,39.18 Loch Modan]Tuer *Anciens sangliers des montagnes* \\ Vous devez terminer cette quête et revenir vers *Daryl le Jeune* en 12 minutes. En cas d'échec, l'abandonner et la reprendre \\ [QC258,1 Le défi d'un chasseur]
+[OC][L 69.45,39.18 Loch Modan]Tuer *Anciens sangliers des montagnes* \\ Vous devez finir cette quête et revenir voir *Daryl le Jeune* en moins de 12 minutes. En cas d'échec, abandonner la quête et la reprendre \\ [QC258,1 Le défi d'un chasseur]
 [OC][L 83.28,62.97 Loch Modan]Se diriger vers *Daryl le Jeune* \\ (si vous avez pris Le défi d'un chasseur)
 [OC][L 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Rendre [QT258 Le défi d'un chasseur]
 [XP16-2360 Farmer jusqu'à être à 2360 xp du niveau 16 (12.040/14.400)]

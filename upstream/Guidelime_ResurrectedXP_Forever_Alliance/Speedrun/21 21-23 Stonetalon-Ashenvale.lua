@@ -39,7 +39,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][G 37.44,41.83 Darkshore]Talk to *Archaeologist Hollee* \\ Accept [QA741 The Absent Minded Prospector]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][L 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* if you have defeated Murkdeep. \\ Turn in [QT4740 WANTED: Murkdeep!]
 [A !Warlock][O][L 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT98042 It's All Fun and Games Until...]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][L 23.7,64.51 Teldrassil]In Darnassus, talk to *Chief Archaeologist Greywhisker* \\ Turn in [QT741 The Absent Minded Prospector] \\ Accept [QA942 The Absent Minded Prospector]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][L 31.24,84.51 Darnassus]In Darnassus, talk to *Chief Archaeologist Greywhisker* \\ Turn in [QT741 The Absent Minded Prospector] \\ Accept [QA942 The Absent Minded Prospector]
 [A NightElf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][L 36.34,45.57 Darkshore]Talk to *Caylais Moonfeather* \\ Fly to Teldrassil[TAR3841-]
 [A NightElf,Warlock][OC][G 36.34,45.57 Darkshore]Go to the marked location
 [A NightElf,Warlock][OC][L 36.34,45.57 Darkshore]Talk to *Caylais Moonfeather* \\ Fly to [F]Teldrassil[TAR3841-]
@@ -106,15 +106,14 @@ Guidelime.registerGuide([==[
 [A Warlock][O][L 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT98042 It's All Fun and Games Until...]
 [A Warlock][OC][G 32.75,42.21,60 Darkshore]Travel to the Auberdine Docks. Wait for the Rut'theran Village boat
 [A Warlock][OC][G 33.17,40.21 Darkshore]Take the boat to Rut'theran Village
-[A Warlock][OC][L 23.7,64.51 Teldrassil]Talk to *Chief Archaeologist Greywhisker* \\ Turn in [QT741 The Absent Minded Prospector] \\ Accept [QA942 The Absent Minded Prospector]
-[A Warlock][O][G 23.7,64.51 Teldrassil]Talk to *Chief Archaeologist Greywhisker* \\ Accept [QA942 The Absent Minded Prospector]
+[A Warlock][OC][L 31.24,84.51 Darnassus]Talk to *Chief Archaeologist Greywhisker* \\ Turn in [QT741 The Absent Minded Prospector] \\ Accept [QA942 The Absent Minded Prospector]
+[A Warlock][O][G 31.24,84.51 Darnassus]Talk to *Chief Archaeologist Greywhisker* \\ Accept [QA942 The Absent Minded Prospector]
 [A Warlock][OC][G 29.47,41.4 Darnassus]Travel through the purple portal to Rut'theran Village
 [A Warlock][OC][G 58.39,94.01 Teldrassil]Go to the marked location
 [A Warlock][OC][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Get the Rut'theran Village flight path \\ Fly to [F]Ashenvale[TAR3838-]
 [G 34.67,48.83 Ashenvale]Talk to *Shindrell Swiftfire* \\ Turn in [QT1134 Pridewings of Stonetalon]
 [G 36.61,49.58 Ashenvale]Talk to *Raene Wolfrunner* \\ Accept [QA1054 Culling the Threat]
-[OC][G 53.75,63.49,70 Ashenvale][G 54.17,61.69,70 Ashenvale]Follow the lime waypoints in order
-[OC][G 50.08,59.94,70 Ashenvale]Go to the marked location
+[A Warlock][A IT279981<1][OC][L 34.85,50.87 Ashenvale]Talk to *Haljan Oakheart* \\ Buy *Flint and Tinder* and *Simple Wood* \\ You will need this for your Warlock quest soon \\ Collect [CI4471,1] \\ Collect [CI4470,1][TAR3962-]
 [OC][L 50.08,59.94 Ashenvale]Kill a few *Foulweald Warriors* and *Foulweald Totemics* before heading south toward the *Water Elementals* \\ Be careful as the *Foulweald Ursas* can *Thrash* hitting you 3 times at once \\ You will kill the rest after finishing the Elemental Bracers quest \\ [QC1025,4 An Aggressive Defense] (5 are enough for now) \\ [QC1025,3 An Aggressive Defense] (4 are enough for now) \\ (Tick this line off at that count: the rest is done later)
 [G 49.79,67.21 Ashenvale]Talk to *Sentinel Velene Starstrike* \\ Accept [QA1016 Elemental Bracers]
 [A IT5996][OC]Use your *Draught of Water Breathing*[UI5996-]

@@ -8,7 +8,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][OC]Retourner à l'auberge [H Auberdine] si votre pierre de foyer est prête et liée là-bas. Sinon, aller au port de Menethil et prendre le bateau pour Auberdine.
 [A Druid][OC][L 48.11,67.35 Moonglade]Parler à *Sindrayl* \\ Prendre le vol vers [F Auberdine] à Sombrivage. Si le vol est indisponible, prendre le vol de druide avec *Silva Fil'naveth* [L 44.15,45.23 Moonglade] jusqu'au village de Rut'theran et prendre le bateau pour Auberdine.[TAR10897-]
 [G 35.3,44,270 Darkshore]Rejoindre Auberdine. Si vous passez volontairement cette ville, cocher cette étape.
-[O]Abandonner Assaut souterrain \\ Abandonner Oh, mon frère… \\ Abandonner À la recherche de Cartes du Syndicat des Mineurs
+[O]Abandonner Assaut souterrain \\ Abandonner Oh, mon frère… \\ Abandonner À la recherche de Cartes du Syndicat des Mineurs \\ Abandonner Incursion dans le Vieux Forgefer
 [G 37.21,44.22 Darkshore]Cliquer sur *Avis de recherche* \\ Accepter [QA4740 On recherche : Fondeboue !]
 [G 37.32,43.64 Darkshore]Parler à *Barithras Lunombrage* \\ Accepter [QA948 Onu]
 [G 37.44,41.83 Darkshore]Parler à *Archéologue Hollee* \\ Accepter [QA729 Les absences du Prospecteur]
@@ -48,13 +48,11 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quêt
 [O][G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT951 Les Reliques de Mathystra]
 [G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT950 La page qui rend fou]
 [G 44.4,76.42 Darkshore]Parler à *Kerlonian Eternombre* pour lancer l'escorte \\ Ignorer cette étape s'il n'est pas là. Son respawn peut prendre jusqu'à 25 minutes \\ Quête à durée limitée : vous devez l'escorter jusqu'à son sac en 20 minutes \\ Accepter [QA5321 Le dormeur s'est éveillé]
-[G 44.38,76.3 Darkshore]Ouvrir *Coffre de Kerlonian*. Le fouiller pour *Corne de l'éveil* \\ [QC5321,1 Le dormeur s'est éveillé]
 [OC][L 27.26,35.58 Ashenvale]*Kerlonian* vous suit et aide parfois au combat. Ne pas le perdre : il s'arrête quand il s'endort. Rejoindre son sac avant l'expiration du minuteur de quête. \\ Utiliser *Corne de l'éveil* dès que *Kerlonian* s'endort à côté de vous pour le réveiller \\ Éviter de courir sur la route principale autant que possible. Les ennemis n'apparaissent que si vous êtes sur la route \\ (si vous avez pris Le dormeur s'est éveillé)[UI13536-]
 [OC][L 45,85.3 Darkshore]Se diriger vers *Volcor* dans la grotte
 [OC][L 45,85.3 Darkshore]Parler à *Volcor* \\ Rendre [QT993 Un maître perdu] \\ Accepter [QA995 Évasion par la ruse]
-[OC][L 45,85.3 Darkshore]Parler à *Volcor* \\ Accepter [QA995 Évasion par la ruse]
 [O][L 44.44,84.69 Darkshore]Attendre la fin du roleplay \\ [QC995,1 Évasion par la ruse]
-[G 41.76,90.02 Darkshore]Escorter *Kerlonian* jusqu'à son sac à Sombrivage \\ Utiliser *Corne de l'éveil* dès que *Kerlonian* s'endort à côté de lui \\ Éviter de courir sur la route principale autant que possible. Les ennemis n'apparaissent que si vous êtes sur la route \\ [QC5321,2 Le dormeur s'est éveillé][UI13536-]
+[G 41.76,90.02 Darkshore]Escorter *Kerlonian* jusqu'à son sac à Sombrivage \\ Utiliser *Corne de l'éveil* dès que *Kerlonian* s'endort à côté de lui \\ Éviter de courir sur la route principale autant que possible. Les ennemis n'apparaissent que si vous êtes sur la route \\ [QC5321,1 Le dormeur s'est éveillé][UI13536-]
 [OC][G 29.7,13.6 Ashenvale]Partir vers le sud en Orneval
 [G 27.26,35.58 Ashenvale]Parler à *Liladris Ondelune* \\ Rendre [QT5321 Le dormeur s'est éveillé]
 [G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT967 La Tour d'Althalaxx] \\ Accepter [QA970 La Tour d'Althalaxx]

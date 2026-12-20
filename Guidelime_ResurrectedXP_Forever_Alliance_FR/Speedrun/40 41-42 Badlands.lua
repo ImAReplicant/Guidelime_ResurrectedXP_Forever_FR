@@ -31,13 +31,15 @@ Guidelime.registerGuide([==[
 [G 36.5,48.35,15 Loch Modan][G 37.07,49.38 Loch Modan]Parler à *Ghak Touchesoins* \\ Accepter [QA2500 Les réactifs des Terres ingrates]
 [OC][G 65.93,65.62,80 Loch Modan]Se rendre au site de fouilles d'Ironband
 [G 65.93,65.62 Loch Modan]Parler à *Prospecteur Baguefer* \\ Rendre [QT707 Ironband a besoin de vous !] \\ Accepter [QA738 Trouver Agmond]
-[O]Tuer *Busards*. Les fouiller pour leurs *Gésiers* et *Ailes* \\ Tuer *Coyotes*. Les fouiller pour leurs *Crocs* \\ [QC2500,1 Les réactifs des Terres ingrates] \\ Récupérer [CI3404,4] \\ [QC2500,2 Les réactifs des Terres ingrates]
 [OC][G 46.71,76.9,65 Loch Modan]Passer par ce point de passage
 [OC][G 49.23,7.8 Badlands][L 47.04,79.27 Loch Modan]Se rendre aux Terres ingrates
+[G 54.62,12.85 Badlands]Parler à *Dorgaron* \\ Accepter [QA97617 Contrôles de sécurité]
+[O]Tuer *Busards*. Les fouiller pour leurs *Gésiers* et *Ailes* \\ Tuer *Coyotes*. Les fouiller pour leurs *Crocs* \\ [QC2500,1 Les réactifs des Terres ingrates] \\ Récupérer [CI3404,4] \\ [QC2500,2 Les réactifs des Terres ingrates]
 [G 53.42,43.39 Badlands][G 53.8,43.3 Badlands]Parler à *Prospecteur Ryedol* et *Sigrun Taillefer* \\ Accepter [QA719 Un nain et ses outils] \\ Accepter [QA718 Mirages]
-[OC][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Tuer *Nains Ombreforge*. Les fouiller pour *Pioche porte-bonheur de Ryedol* \\ [QC719,1 Un nain et ses outils]
+[O][L 53.2,30.57 Badlands][L 43.46,30.54 Badlands]Tuer *Nains Ombreforge*. Les fouiller pour *Pioche porte-bonheur de Ryedol* et *Artéfacts non étudiés* \\ Vous n'êtes pas obligé de fouiller tous les *Artéfacts non étudiés* maintenant \\ [QC719,1 Un nain et ses outils]
 [G 53.03,33.94 Badlands]Cliquer sur *Carte chiffonnée* au sol \\ Accepter [QA720 Un signe d'espoir]
-[G 43.46,30.54,40 Badlands]Tuer *Nains Ombreforge*. Les fouiller pour *Pioche porte-bonheur de Ryedol* \\ [QC719,1 Un nain et ses outils]
+[G 53.03,34.66 Badlands]Cliquer sur *Fournitures de la Ligue des explorateurs* dans la tente. Le fouiller pour *Casque de mineur de la Ligue des explorateurs* \\ [QC97617,2 Contrôles de sécurité]
+[G 43.46,30.54,40 Badlands]Tuer *Nains Ombreforge*. Les fouiller pour *Pioche porte-bonheur de Ryedol* et *Artéfacts non étudiés* \\ Vous n'êtes pas obligé de fouiller tous les *Artéfacts non étudiés* maintenant \\ [QC719,1 Un nain et ses outils]
 [OC][G 66.92,23.45,50 Badlands]Se rendre au camp Kosh
 [G 66.92,23.45 Badlands][L 66.6,21.49 Badlands][L 66.6,22.03 Badlands][L 66.16,21.89 Badlands]Fouiller *Caisse de fournitures* au sol \\ Les *Caisse de fournitures* peuvent apparaître à quelques endroits du camp Kosh \\ [QC718,1 Mirages]
 [G 53.8,43.3 Badlands][G 53.42,43.39 Badlands]Parler à *Sigrun Taillefer* et *Prospecteur Ryedol* \\ Rendre [QT718 Mirages] \\ Accepter [QA733 Demandes variées] \\ Rendre [QT719 Un nain et ses outils] \\ Rendre [QT720 Un signe d'espoir]
@@ -49,16 +51,19 @@ Guidelime.registerGuide([==[
 [G 61.94,54.26 Badlands]Parler à *Garek* \\ Accepter [QA732 Tremblement de terre]
 [O]Tuer *Boss Tho'grun*. Le fouiller pour son *Signe de la Terre* \\ *Boss Tho'grun* patrouille dans toutes les Terres ingrates \\ [QC732,1 Tremblement de terre]
 [G 50.89,62.4 Badlands]Cliquer sur *Squelette de nain décrépi* \\ Rendre [QT738 Trouver Agmond] \\ Accepter [QA739 Murdaloc]
-[OC]Tuer *Troggs Cavepierres*. Les fouiller pour leur *Indurium* \\ Ne pas faire de détour pour réunir tous les *Indurium* maintenant. Vous terminerez bientôt \\ [QC1108,1 Indurium]
-[G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres* \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc]
+[O]Tuer *Troggs Cavepierres*. Les fouiller pour leur *Indurium* \\ Ne pas faire de détour pour réunir tous les *Indurium* maintenant. Vous terminerez bientôt \\ [QC1108,1 Indurium]
+[OC][L 49.26,68.22 Badlands]Fouiller *Piolet en parfait état* au sol \\ [QC97617,3 Contrôles de sécurité]
+[G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres*. Les fouiller pour leurs *Artéfacts non étudiés* \\ Ils peuvent aussi lâcher un *Dessin primitif*. L'utiliser pour lancer la quête. Ne pas s'inquiéter si vous ne le trouvez pas maintenant \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc] \\ [QC97617,1 Contrôles de sécurité] \\ Récupérer 1x *Dessin primitif* \\ Accepter *Terreur des cieux désertiques* (facultatif)[UI211269-]
+[G 49.26,68.22 Badlands]Fouiller *Piolet en parfait état* au sol \\ [QC97617,3 Contrôles de sécurité]
 [OC][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT687 Theldurin l'Egaré] \\ Accepter [QA692 Les fragments perdus] \\ Accepter [QA709 La solution à la malédiction]
 [OC][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragés*. Les fouiller pour leurs *Fragments de parchemin* \\ Si vous êtes aussi sur *Indurium*, tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour leur *Indurium*. \\ Faire cette étape en allant de *Elémentaires de roche* à *Troggs* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus]
-[OC][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT692 Les fragments perdus]
+[O][G 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT692 Les fragments perdus]
 [G 53,72.2,50 Badlands]Tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres*. Les fouiller pour leur *Indurium* \\ [QC1108,1 Indurium]
 [G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Rendre [QT1108 Indurium] \\ Accepter [QA1137 Des nouvelles pour Fizzle] \\ Vous devrez peut-être attendre la fin du roleplay avant d'accepter *Des nouvelles pour Fizzle*.
 [O][L 39.32,18.82 Badlands]Si vous avez pris *La solution à la malédiction*, ouvrir *Coffre ancien* devant l'instance d'Uldaman et fouiller *Tablette de Ryun'eh*. \\ [QC709,1 La solution à la malédiction]
 [O][L 51.39,76.87 Badlands]Apporter *Tablette de Ryun'eh* à *Theldurin l'Egaré*. \\ Rendre [QT709 La solution à la malédiction]
 [O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Accepter [QA727 Aller à Forgefer chercher le « Sommaire de Yagyin »]
+[OC][G 54.62,12.85 Badlands]Parler à *Dorgaron* \\ Rendre [QT97617 Contrôles de sécurité]
 [A IT3829][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA713 La tête froide l'emporte toujours] \\ Rendre [QT713 La tête froide l'emporte toujours]
 [A IT4389][O][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA714 Un Gyro... quoi ?] \\ Rendre [QT714 Un Gyro... quoi ?]
 [G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA710 Étude des éléments : la roche]
@@ -79,9 +84,9 @@ Guidelime.registerGuide([==[
 [A IT2868][OC]Parler à *Lucien Torsaclef* \\ Accepter [QA716 Mieux est la pierre que le tissu] \\ Rendre [QT716 Mieux est la pierre que le tissu]
 [O][L 25.82,44.24 Badlands]Si vous avez rendu *Un Gyro... quoi ?* et possédez à la fois *Potion de soins* et *Potion d'invisibilité inférieure*, accepter *Pierre liquide* auprès de *Lucien Torsaclef*. Cocher ce rappel si vous avez déjà la quête ou voulez la passer.
 [O][L 25.82,44.24 Badlands]Donner les deux potions à *Lucien Torsaclef*. \\ Rendre [QT715 Pierre liquide]
-[OC][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT777 Grandes difficultés] \\ Accepter [QA778 Grandes difficultés]
-[OC][L 26.07,46.69 Badlands]Tuer *Gardien Fam'retor*. Le fouiller pour ses *Menottes* \\ [QC778,1 Grandes difficultés]
-[OC][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT778 Grandes difficultés]
+[O][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT777 Grandes difficultés] \\ Accepter [QA778 Grandes difficultés]
+[O][L 26.07,46.69 Badlands]Tuer *Gardien Fam'retor*. Le fouiller pour ses *Menottes* \\ [QC778,1 Grandes difficultés]
+[O][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT778 Grandes difficultés]
 [G 42.39,52.93 Badlands]Parler à *Rigglefuzz* \\ Rendre [QT703 Ailes de busard grillées]
 [G 53.8,43.3 Badlands]Parler à *Sigrun Taillefer* \\ Rendre [QT733 Demandes variées]
 [G 36.37,71.63,60 Badlands]Tuer *Boss Tho'grun*. Le fouiller pour son *Signe de la Terre* \\ *Boss Tho'grun* patrouille dans toutes les Terres ingrates \\ [QC732,1 Tremblement de terre]
@@ -101,6 +106,6 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC][L 68.47,62.82 Loch Modan]Mourir volontairement et réapparaître auprès du Gardien des esprits de Thelsamar[TAR6491-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 33.94,50.95 Loch Modan][TAR1572-]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer]
 [A Mage][OC]Se téléporter à Forgefer
-[O][L 50.83,5.62 Ironforge]Une fois à Forgefer, passer par Forlorn Cavern et parler à *Gerrig Poigne-d'os* \\ Rendre [QT727 Aller à Forgefer chercher le « Sommaire de Yagyin »]
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
+[O][L 50.83,5.62 Ironforge]Une fois à Forgefer, passer par Forlorn Cavern et parler à *Gerrig Poigne-d'os* \\ Rendre [QT727 Aller à Forgefer chercher le « Sommaire de Yagyin »]
 ]==], "RestedXP Forever Speedrun (A) FR")

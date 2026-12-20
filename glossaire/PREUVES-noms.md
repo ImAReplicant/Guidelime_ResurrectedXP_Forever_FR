@@ -5,7 +5,7 @@ quand le nom seul n'existe pas dans les bases, on cherche une entité qui le con
 (« Scalding Whelp ») et son nom français donne le mot (« Dragonnet »). Le JSON du glossaire ne porte
 pas de commentaire, d'où ce fichier : c'est la trace de la vérification.
 
-couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`, `noms-58.json`, `noms-59.json`, `noms-60.json`, `noms-61.json`
+couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`, `noms-58.json`, `noms-59.json`, `noms-60.json`, `noms-61.json`, `noms-62.json`
 
 Les lots antérieurs (`noms-05` à `noms-47`) précèdent cette trace et n'y figurent pas : leurs noms
 viennent des bases Guidelime ou d'un appariement par identifiant, sans forme composée à citer.
@@ -144,7 +144,8 @@ est identique en frFR. Quand seul le prénom est conservé (`Kaylaena Springwhis
 
 ## Titres de guides cités comme noms
 
-`16-19 Darkshore` -> « 16-19 Sombrivage » : `resolve_name()` reconnaît le préfixe de
+`16-19 Darkshore` -> « 16-19 Sombrivage » et `46-48 Feralas/Zul'Farrak` -> « 46-48
+Feralas/Zul'Farrak » (nom de zone déjà en français) : `resolve_name()` reconnaît le préfixe de
 niveau et reprend la section `guides`. Une seule source pour le nom de zone, donc
 aucune dérive possible entre la prose et les balises `[N]`.
 
@@ -247,6 +248,105 @@ tranché `Stoutlager Inn` ; elle couvre les zones, objets, créatures et quêtes
 
 Deux fautes du guide amont sont donc corrigées au passage (`Blanco` → Blaanco, `Dawwyn` → Daewyn).
 
+## Contenu Forever 1.10.2 vérifié sur Wowhead (noms-62)
+
+77 des 78 noms de ce lot portent sur du contenu Forever absent des bases Guidelime et du dump
+client ; `Infernal Sentry` y figure déjà (`Infernal Sentinelle`), sa ligne ne porte donc pas la
+mention Wowhead. Chacun est vérifié sur la base Wowhead Forever (locale frFR), la même source que
+`tools/wowhead_names.py`. La colonne « Forme composée vérifiée » donne l'entité du client et son
+identifiant Wowhead ; « pluriel de … » signale que le guide cite le pluriel, dont le singulier
+donne la forme frFR.
+
+| Nom du guide | Forme composée vérifiée | Preuve | Nom frFR du client |
+|---|---|---|---|
+| `Aanders` | Skypriest Aanders (Wowhead Forever, absent des bases) | `npc:256966` | Aanders |
+| `Al'Aketh Guardians` | pluriel de Al'Aketh Guardian (Wowhead Forever, absent des bases) | `npc:252762` | Gardiens al'aketh |
+| `Al'Akeths` | Al'Aketh Pillager (Wowhead Forever, absent des bases) | `npc:253511` | Al'aketh |
+| `Attuned` | Attuned (Wowhead Forever, absent des bases) | `spell:1259691` | Harmonisation |
+| `Belandiel Farflight` | Belandiel Farflight (Wowhead Forever, absent des bases) | `npc:254360` | Belandiel Longvol |
+| `Blackrock Supplies` | Blackrock Supplies (Wowhead Forever, absent des bases) | `item:280839` | Fournitures de Rochenoire |
+| `Blazeroar` | Blazeroar (Wowhead Forever, absent des bases) | `npc:255702` | Rugiflamme |
+| `Brilliantly Polished Bangle` | Brilliantly Polished Bangle (Wowhead Forever, absent des bases) | `item:278186` | Bracelet brillamment poli |
+| `Ca'zass's Head` | Ca'zass's Head (Wowhead Forever, absent des bases) | `item:273883` | Tête de Ca'zass |
+| `Connery's Trunk` | Connery's Trunk (Wowhead Forever, absent des bases) | `object:611086` | Malle de Connery |
+| `Converted Farmer` | Converted Farmer (Wowhead Forever, absent des bases) | `npc:259258` | Fermière convertie |
+| `Crate of Radioactive Refuse` | Crate of Radioactive Refuse (Wowhead Forever, absent des bases) | `item:278194` | Caisse de déchets radioactifs |
+| `Daewyn Songblade` | Daewyn Songblade (Wowhead Forever, absent des bases) | `npc:262465` | Daewyn Lame-chantante |
+| `Duke Anvillaxx` | Duke Anvillaxx (Wowhead Forever, absent des bases) | `npc:256617` | Duc Anvillaxx |
+| `Dunemaul Dues` | Dunemaul Dues (Wowhead Forever, absent des bases) | `quest:97530` | Collecte chez les Cognedunes |
+| `Ekkal` | Ekkal (Wowhead Forever, absent des bases) | `npc:235903` | Ekkal |
+| `Eldarath Relic` | Eldarath Relic (Wowhead Forever, absent des bases) | `item:280608` | Relique d'Eldarath |
+| `Eldarath Relics` | pluriel de Eldarath Relic (Wowhead Forever, absent des bases) | `item:280608` | Reliques d'Eldarath |
+| `Embroidered Scabbard` | Embroidered Scabbard (Wowhead Forever, absent des bases) | `item:274795` | Fourreau brodé |
+| `Farseer Maret Firetend` | Farseer Maret Firetend (Wowhead Forever, absent des bases) | `npc:270263` | Long-voyante Maret Gardefeu |
+| `Genn Fairweather` | Genn Fairweather (Wowhead Forever, absent des bases) | `npc:265756` | Genn Beautemps |
+| `Halaan Hawk-Eye` | Halaan Hawk-Eye (Wowhead Forever, absent des bases) | `npc:257554` | Halaan Oeil-de-Faucon |
+| `Highborne Tablet` | Highborne Tablet (Wowhead Forever, absent des bases) | `object:524260` | Tablette de Bien-né |
+| `Highborne Tablets` | pluriel de Highborne Tablets (Wowhead Forever, absent des bases) | `quest:88884` | Tablettes de Bien-nés |
+| `Hyusaa Quickbreeze` | Hyusaa Quickbreeze (Wowhead Forever, absent des bases) | `npc:253576` | Hyusaa Vivebrise |
+| `Infernal Sentries` | pluriel de Infernal Sentry | `npc:7136` | Infernal Sentinelle |
+| `Krellian's Head` | Krellian's Head (Wowhead Forever, absent des bases) | `item:238057` | Tête de Krellian |
+| `Lady Sesspira's Key` | Lady Sesspira's Key (Wowhead Forever, absent des bases) | `item:238345` | Clé de dame Sesspira |
+| `Legashi Horns` | Legashi Horns (Wowhead Forever, absent des bases) | `quest:86747` | Cornes legashi |
+| `Limited Invulnerability Potion` | Limited Invulnerability Potion (Wowhead Forever, absent des bases) | `item:3387` | Potion d'invulnérabilité limitée |
+| `Loose Floorboard` | Loose Floorboard (Wowhead Forever, absent des bases) | `object:653847` | Plancher mal fixé |
+| `Lord Sarthiss` | Lord Sarthiss (Wowhead Forever, absent des bases) | `npc:239939` | Seigneur Sarthiss |
+| `Lord Sarthiss' Head` | Lord Sarthiss' Head (Wowhead Forever, absent des bases) | `item:280610` | Tête du seigneur Sarthiss |
+| `Lorthuna` | High Priestess Lorthuna (Wowhead Forever, absent des bases) | `npc:264712` | Lorthuna |
+| `Lost Gryphon Eggs` | pluriel de Lost Gryphon Egg (Wowhead Forever, absent des bases) | `item:279229` | Œufs de griffon perdus |
+| `Malevolent Storms` | pluriel de Malevolent Storm (Wowhead Forever, absent des bases) | `npc:255830` | Tempêtes malveillantes |
+| `Mammoth Shark` | Mammoth Shark (Wowhead Forever, absent des bases) | `npc:12125` | Requin mammouth |
+| `Mammoth Shark Steak` | Mammoth Shark Steak (Wowhead Forever, absent des bases) | `item:238507` | Steak de requin mammouth |
+| `Mana Echoes` | pluriel de Mana Echo (Wowhead Forever, absent des bases) | `npc:246600` | Echos de mana |
+| `Mark of the Queen` | Mark of the Queen (Wowhead Forever, absent des bases) | `item:238517` | Marque de la reine |
+| `Marla Bell` | Marla Bell (Wowhead Forever, absent des bases) | `npc:272437` | Marla Bell |
+| `Mason Connery` | Mason Connery (Wowhead Forever, absent des bases) | `npc:264770` | Mason Connery |
+| `Memory Crystal` | Memory Crystal (Wowhead Forever, absent des bases) | `item:238385` | Cristal de mémoire |
+| `Mosshoof Hides` | pluriel de Mosshoof Hide (Wowhead Forever, absent des bases) | `item:238463` | Peaux de sabot-de-mousse |
+| `Nullifying Ward` | Nullifying Ward (Wowhead Forever, absent des bases) | `item:238449` | Protection neutralisante |
+| `Ornate Shackle Key` | Ornate Shackle Key (Wowhead Forever, absent des bases) | `item:274029` | Clé de menottes ouvragée |
+| `Paige Armstrong` | Paige Armstrong (Wowhead Forever, absent des bases) | `npc:259861` | Paige Lapoigne |
+| `Perfumed Note` | Perfumed Note (Wowhead Forever, absent des bases) | `object:630604` | Note parfumée |
+| `Putrescent Bear Organs` | Putrescent Bear Organs (Wowhead Forever, absent des bases) | `item:277958` | Organes d'ours putrides |
+| `Putrescent Wolf Organs` | Putrescent Wolf Organs (Wowhead Forever, absent des bases) | `item:277959` | Organes de loup putrides |
+| `Razorgill` | Razorgill (Wowhead Forever, absent des bases) | `npc:239971` | Tranche-branchie |
+| `Rod of Deep Dominion` | Rod of Deep Dominion (Wowhead Forever, absent des bases) | `item:280686` | Bâtonnet de domination profonde |
+| `SI:7 Disguise Kit` | SI:7 Disguise Kit (Wowhead Forever, absent des bases) | `item:269000` | Déguisement du SI:7 |
+| `Saria Fairmoon` | Saria Fairmoon (Wowhead Forever, absent des bases) | `npc:239831` | Saria Lunepâle |
+| `Saria's Knapsack` | Saria's Knapsack (Wowhead Forever, absent des bases) | `item:239609` | Sac à dos de Saria |
+| `Saving Fillion Flamebreeze` | Saving Fillion Flamebreeze (Wowhead Forever, absent des bases) | `spell:1258428` | Sauvetage de Fillion Flammebrise |
+| `Sesspira's Hoard` | Sesspira's Hoard (Wowhead Forever, absent des bases) | `object:524759` | Trésor de Sesspira |
+| `Silvermoon Shimmerwine` | Silvermoon Shimmerwine (Wowhead Forever, absent des bases) | `item:274966` | Vin chatoyant de Lune-d'Argent |
+| `Staff of Archmage Selwyn` | Staff of Archmage Selwyn (Wowhead Forever, absent des bases) | `item:260207` | Bâton de l'archimage Selwyn |
+| `Starshards` | Starshards (Wowhead Forever, absent des bases) | `spell:10797` | Eclats stellaires |
+| `Stormscale Beastmistress` | Stormscale Beastmistress (Wowhead Forever, absent des bases) | `npc:271903` | Maîtresse des bêtes tempécaille |
+| `Strashaz Enchantresses` | pluriel de Strashaz Enchantress (Wowhead Forever, absent des bases) | `npc:255373` | Enchanteresses strashaz |
+| `Strashaz Soldiers` | pluriel de Strashaz Soldier (Wowhead Forever, absent des bases) | `npc:255995` | Soldats strashaz |
+| `Sully McCleary` | Sully McCleary (Wowhead Forever, absent des bases) | `npc:260271` | Sully McLeary |
+| `Tablet of Creation` | Tablet of Creation (Wowhead Forever, absent des bases) | `item:238244` | Tablette de création |
+| `Tablet of Manipulation` | Tablet of Manipulation (Wowhead Forever, absent des bases) | `item:238245` | Tablette de manipulation |
+| `Tablet of Power` | Tablet of Power (Wowhead Forever, absent des bases) | `item:238246` | Tablette de pouvoir |
+| `The Questioner` | The Questioner (Wowhead Forever, absent des bases) | `npc:256236` | L'Interrogateur |
+| `Tidemistress Ca'zass` | Tidemistress Ca'zass (Wowhead Forever, absent des bases) | `npc:255997` | Maîtresse des marées Ca'zass |
+| `Twilight Charm` | Twilight Charm (Wowhead Forever, absent des bases) | `item:266425` | Charme du Crépuscule |
+| `Twilight Ritualist` | Twilight Ritualist (Wowhead Forever, absent des bases) | `npc:262169` | Ritualiste du Crépuscule |
+| `Unmarked Grave` | Unmarked Grave (Wowhead Forever, absent des bases) | `object:651262` | Tombe sans nom |
+| `Vilebranch Totem` | Vilebranch Totem (Wowhead Forever, absent des bases) | `item:279225` | Totem vilebranche |
+| `Vilebranch Totems` | pluriel de Vilebranch Totem (Wowhead Forever, absent des bases) | `item:279225` | Totems vilebranche |
+| `Wasp Nests` | pluriel de Wasp Nest (Wowhead Forever, absent des bases) | `spell:1225486` | Nids de guêpes |
+| `Witherbark Mallet` | Witherbark Mallet (Wowhead Forever, absent des bases) | `item:216483` | Massette fânécorce |
+| `Your First Riding Galestrider` | Your First Riding Galestrider (Wowhead Forever, absent des bases) | `quest:96996` | Première virée à dos de trotteur des trombes |
+| `Zarla's Journal` | Zarla's Journal (Wowhead Forever, absent des bases) | `item:276890` | Journal de Zarla |
+
+Cinq noms de ce lot ne sont pas des entités : `Crosshair` -> **Réticule** (icône du curseur en
+jeu), `Demons` -> **Démons** (nom commun), `Flight Master` -> **Maître des gryphons** (titre des
+PNJ de vol de l'Alliance, cf. `Le Maître des gryphons Talonaxe`), `Guardians` -> **Gardiens**
+(forme courte de `Al'Aketh Guardians`) et `Power Stone` -> **Pierre de puissance** (cf.
+`Pierre de puissance Dentrium` et `Pierre de puissance An'Alleum` des bases).
+
+`Sully McCleary` devient **Sully McLeary** : le client écrit `McLeary`, comme `Benny Blaanco` et
+`Daewyn Lame-chantante` corrigent deux fautes du guide amont.
+
 ## Formes du client tranchées par le mainteneur (noms-05, noms-28)
 
 | Nom du guide | Retenu | Preuve |
@@ -295,8 +395,10 @@ fait foi, pas `-Vanilla` (qui garde « Stormwind, Elwynn » là où Camelot dit 
 | `Lakeshire` | Comté-du-Lac | `FlightmasterDB_Locales-Camelot.lua` frFR[5] : « Comté-du-Lac, les Carmines » |
 | `Loch Modan` | Thelsamar | `FlightmasterDB_Locales-Camelot.lua` frFR[8] : « Thelsamar, Loch Modan » |
 | `Marshal's Refuge` | Refuge des Marshal | `FlightmasterDB_Locales-Camelot.lua` frFR[79] : « Refuge des Marshal, cratère d'Un'Goro » |
+| `Moonglade` | Reflet-de-Lune | `FlightmasterDB_Locales-Camelot.lua` frFR[49] : « Reflet-de-Lune » |
 | `Ratchet` | Ratchet | `FlightmasterDB_Locales-Camelot.lua` frFR[80] : « Ratchet, les Tarides » |
 | `Refuge Pointe` | Refuge de l'Ornière | `FlightmasterDB_Locales-Camelot.lua` frFR[16] : « Refuge de l'Ornière, Arathi » |
+| `Rut'theran Village` | Rut'theran | `FlightmasterDB_Locales-Camelot.lua` frFR[27] : « Rut'theran, Teldrassil » |
 | `Southshore` | Austrivage | `FlightmasterDB_Locales-Camelot.lua` frFR[14] : « Austrivage, Hillsbrad » |
 | `Stonetalon Peak` | Pic des Serres-Rocheuses | `FlightmasterDB_Locales-Camelot.lua` frFR[33] : « Pic des Serres-Rocheuses, Serres-Rocheuses » |
 | `Stormwind` | Hurlevent | `FlightmasterDB_Locales-Camelot.lua` frFR[2] : « Hurlevent, Elwynn » |
@@ -310,7 +412,7 @@ fait foi, pas `-Vanilla` (qui garde « Stormwind, Elwynn » là où Camelot dit 
 | `Westfall` | Colline des sentinelles | `FlightmasterDB_Locales-Camelot.lua` frFR[4] : « Colline des sentinelles, marche de l'Ouest » |
 | `Wetlands` | Port de Menethil | `FlightmasterDB_Locales-Camelot.lua` frFR[7] : « Port de Menethil, les Paluns » |
 
-Les 35 noms sont vérifiés de la même façon : chacun résout vers le maître de vol Alliance que la
+Les 37 noms sont vérifiés de la même façon : chacun résout vers le maître de vol Alliance que la
 balise anglaise visait, ou vers le seul maître de la zone pour les balises qui nomment une zone.
 Les entrées d'identité (`Ratchet`, `Darkshire`, `Theramore`…) sont listées pour que la couverture
 soit lisible dans `RAPPORT-traduction.md` : le client les nomme déjà en anglais.

@@ -7,7 +7,7 @@ Guidelime.registerGuide([==[
 [OC][G 62.46,77.18,10 Stormwind City]Enter the Stormwind Bank
 [OC][G 63.8,80.9 Stormwind City]Go to *Newton* at the bank.[TAR2456-]
 [L 63.8,80.9 Stormwind City]At *Newton*, withdraw *A Simple Compass* for Baros if you banked it, along with any stored *Bronze Tube*, *Scrolls* and *Cask of Merlot*. Tick this step when you have checked your bank.
-[OC][L 63.8,80.9 Stormwind City]Talk to *Newton* \\ NOTE: You need 12 stacks of each cloth (*Wool Cloth*, *Silk Cloth*, *Mageweave Cloth*, and *Runecloth*) to do the cloth turnins later. You'll get these naturally as you level \\ Deposit the following items into the bank: \\ *Light Feather* \\ *Wool Cloth* \\ *Lean Wolf Flank* \\ *Mysterious Fossil*[TAR2456-]
+[OC][L 63.8,80.9 Stormwind City]Talk to *Newton* \\ NOTE: You need 12 stacks of each cloth (*Wool Cloth*, *Silk Cloth*, *Mageweave Cloth*, and *Runecloth*) to do the cloth turnins later. You'll get these naturally as you level \\ Deposit the following items into the bank: \\ *Light Feather* \\ *Wool Cloth* \\ *Mysterious Fossil*[TAR2456-]
 [OC][G 60.04,71.98,12 Stormwind City][G 57.91,73.5,12 Stormwind City]Follow the lime waypoints in order
 [OC][G 59.26,77.31,12 Stormwind City]Travel toward *Roberto*
 [G 59.95,77.02 Stormwind City]Go inside the building \\ Talk to *Roberto* \\ Buy a *Cask of Merlot* from him \\ Collect [CI1941,1][TAR277-]
@@ -33,9 +33,9 @@ Guidelime.registerGuide([==[
 [OC][G 73.08,46.4,30 Stormwind City][G 75.85,42.39,20 Stormwind City][G 73.67,37.26,20 Stormwind City][G 74.1,33.31,20 Stormwind City]Follow the lime waypoints in order
 [OC][G 77.08,30.2,12 Stormwind City]Travel toward *Milton*
 [G 77.08,30.2 Stormwind City]Talk to *Milton* \\ Turn in [QT343 Speaking of Fortitude] \\ Accept [QA344 Brother Paxton]
+[O][L 69.33,71.33 Stormwind City]Talk to *Felicia* \\ Only if you plan to do *Seasoned Wolf Kabobs* (needs Cooking 50) in Darkshire on your own: buy the *Stormwind Seasoning Herbs* from her. This guide does not accept that quest, so otherwise tick this step off. \\ Collect [CI2665,1][TAR1303-]
 [OC][G 74.1,33.31,20 Stormwind City][G 73.67,37.26,20 Stormwind City][G 75.85,42.39,20 Stormwind City][G 73.22,46.94,30 Stormwind City][G 67.45,57.2,20 Stormwind City][G 69.82,71.13,12 Stormwind City]Follow the lime waypoints in order
 [OC][G 69.33,71.33,12 Stormwind City]Travel toward *Felicia*
-[G 69.33,71.33 Stormwind City]Talk to *Felicia* \\ Buy the *Stormwind Seasoning Herbs* from her \\ Collect [CI2665,1][TAR1303-]
 [OC][G 69.9,69.69,30 Stormwind City][G 66.03,64.36,30 Stormwind City][G 64.42,66.98,30 Stormwind City][G 68.63,73.52,20 Stormwind City][G 70.7,75.1,12 Stormwind City]Follow the lime waypoints in order
 [OC][G 70.14,82.92,40 Stormwind City]Drop down to the ledge below *Dungar*
 [OC][G 42.96,65.62,30 Elwynn Forest]Travel toward the Goldshire Inn
@@ -56,7 +56,7 @@ Guidelime.registerGuide([==[
 [OC][G 73.79,45.98,10 Duskwood]Exit the Inn
 [OC][G 75.22,48.26,12 Duskwood]Go inside the building
 [G 75.34,48.74 Duskwood]Talk to *Elaine* \\ Accept [QA163 Raven Hill] \\ Accept [QA164 Deliveries to Sven] \\ Accept [QA165 The Hermit]
-[OC][L 78,48.3 Duskwood]Talk to *Herble* \\ If you still need a *Bronze Tube* for Viktori, buy one if it is in stock. You can continue if it is sold out.[TAR3133-] \\ Collect [CI4371,1]
+[A IT4371<1][O][L 78,48.3 Duskwood]Talk to *Herble* \\ If you still need a *Bronze Tube* for Viktori, buy one if it is in stock. Tick this step off if it is sold out.[TAR3133-] \\ Collect [CI4371,1]
 [A IT4371][G 79.78,48.06 Duskwood]Talk to *Viktori* \\ Accept [QA174 Look To The Stars] \\ Turn in [QT174 Look To The Stars]
 [OC][L 79.78,48.06 Duskwood]If you already delivered the *Bronze Tube*, talk to *Viktori* \\ Accept [QA175 Look To The Stars]
 [O][L 81.46,59.02 Duskwood]Talk to *Mary* \\ Turn in [QT175 Look To The Stars] \\ (If you took the delivery to Mary; otherwise tick this step off)
@@ -65,17 +65,14 @@ Guidelime.registerGuide([==[
 [G 77.48,44.29 Duskwood]Talk to *Felicia* \\ Get the [P Duskwood] flight path
 [OC][G 76.66,23.49,60 Duskwood]Go via this waypoint
 [OC][G 81.82,19.76,20 Duskwood]Travel toward *Kzixx*
-[A IT4827][G 81.82,19.76 Duskwood]Talk to *Kzixx* \\ [V]Buy *Lesser Mana Potions* and *Healing Potions* from him (if they're up)[TAR3134-]
-[A IT4828][G 81.82,19.76 Duskwood]Talk to *Kzixx* \\ [V]Buy *Lesser Mana Potions* and *Healing Potions* from him (if they're up)[TAR3134-]
-[A IT4829][G 81.82,19.76 Duskwood]Talk to *Kzixx* \\ [V]Buy *Lesser Mana Potions* and *Healing Potions* from him (if they're up)[TAR3134-]
+[G 81.82,19.76 Duskwood]Talk to *Kzixx* \\ [V]Buy *Lesser Mana Potions* and *Healing Potions* from him (if they're up), plus a *Cloth Belt* if you don't already have *Wizard's Belt*, *Nightwind Belt*, or *Dreamer's Belt*[TAR3134-]
 [A Cooking<50][OC]AoE *Tarantulas*. Loot them for *Crisp Spider Meat* \\ AoE *Great Goretusks*. Loot them for *Great Goretusk Snouts* and Chunks of Boar Meat \\ Collect [CI1081,5] \\ Collect [CI2296,5] \\ Collect 50x *Chunk of Boar Meat*
 [A Cooking50][OC]AoE *Tarantulas*. Loot them for *Crisp Spider Meat* \\ AoE *Great Goretusks*. Loot them for *Great Goretusk Snouts* \\ Collect [CI1081,5] \\ Collect [CI2296,5]
-[A IT4827<1][OC][L 81.82,19.76 Duskwood]Talk to *Kzixx* \\ [V]Buy *Lesser Mana Potions*, *Healing Potions*, and a *Cloth Belt* from him (if they're up, and if needed) \\ (Only if you don't have Nightwind Belt) \\ (Only if you don't have Dreamer's Belt)[TAR3134-]
 [G 10.43,72.58,60 Redridge Mountains][G 9.78,70.3,60 Redridge Mountains][G 11.84,70.2 Redridge Mountains]Talk to *Parker* \\ Accept [QA244 Encroaching Gnolls]
 [G 25.65,59.99 Redridge Mountains]Talk to *Feldon* \\ Turn in [QT244 Encroaching Gnolls] \\ Accept [QA246 Assessing the Threat]
 [G 25.5,59.4 Redridge Mountains]Talk to *Ariena* \\ Get the [P Redridge Mountains] flight path
 [G 28.42,48.96 Redridge Mountains][G 27.05,48.64 Redridge Mountains]Talk to *Marris* and *Oslow* \\ Accept [QA20 Blackrock Menace] \\ Accept [QA125 The Lost Tools] \\ Turn in [QT345 Ink Supplies] \\ Accept [QA347 Rethban Ore]
-[G 24.8,47.36 Redridge Mountains]Talk to *Karen* \\ Buy a *Mining Pick* from her \\ You'll need this for later \\ Collect [CI2901,1][TAR790-]
+[A Mining1][G 24.8,47.36 Redridge Mountains]Talk to *Karen* \\ Buy a *Mining Pick* from her \\ You'll need this for later (Tick this off if you are skipping Mining) \\ Collect [CI2901,1][TAR790-]
 [G 24.63,44.26 Redridge Mountains]Talk to *Conacher* \\ Accept [QA91 Solomon's Law]
 [G 22.63,47.38 Redridge Mountains][G 21.66,46.42 Redridge Mountains]Talk to *Baren* and the *Wanted Poster* \\ Accept [QA127 Selling Fish] \\ Accept [QA180 Wanted: Lieutenant Fangore]
 [G 21.83,44.95 Redridge Mountains]Go Inside the Inn \\ Talk to *Darcy* \\ Accept [QA129 A Free Lunch]
@@ -102,13 +99,13 @@ Guidelime.registerGuide([==[
 [OC][L 11,53.08 Redridge Mountains]AoE *Great Goretusks*. Loot them for *Great Goretusk Snouts* \\ Collect [CI2296,5] \\ (Skip if you already turned in Redridge Goulash)
 [G 10.57,49.31 Redridge Mountains]Kill *Bellygrub* \\ Kite her toward the fence north of *Lamar*. Jump back and forth to safespot her without taking any damage \\ Be careful as *Bellygrub* casts *Charge* and *Tremor* \\ [QC34,1 An Unwelcome Guest]
 [G 16.77,46.33 Redridge Mountains]Talk to *Martie* \\ Turn in [QT34 An Unwelcome Guest]
-[OC][L 11,53.08 Redridge Mountains]AoE *Great Goretusks*. Loot them for *Great Goretusk Snouts* \\ Collect [CI2296,5] \\ (Skip if you already turned in Redridge Goulash)
+[OR][G 11,53.08 Redridge Mountains]AoE *Great Goretusks*. Loot them for *Great Goretusk Snouts* \\ Collect [CI2296,5][QA92-]
 [OC][G 16.26,36.34,60 Redridge Mountains]AoE *Redridge Mystics* and *Redridge Brutes* Loot them for their *Iron Pikes* and *Iron Rivets* \\ [QC89,1 The Everstill Bridge] \\ [QC89,2 The Everstill Bridge]
 [OC][L 15.49,28.29 Redridge Mountains]Travel to the Rethban Caverns
 [G 13.86,24.5,20 Redridge Mountains]AoE *Redridge Drudgers*. Loot them for their *Rethban Ore*, *Iron Pikes*, and *Iron Rivets* \\ AoE *Redridge Bashers*. Loot them for their *Iron Pikes* and *Iron Rivets* \\ Mine the *Copper Veins* in the cave. Loot them for the *Rethban Ore* \\ [QC347,1 Rethban Ore] \\ [QC89,1 The Everstill Bridge] \\ [QC89,2 The Everstill Bridge]
 [G 13.86,24.5,20 Redridge Mountains]Loot *Rethban Ore* from *Redridge Drudgers* or mine it from *Copper Veins* inside the cave. \\ [QC347,1 Rethban Ore]
-[OC][L 13.86,24.5 Redridge Mountains][XP21+14365 Grind to 14365+/25200xp] \\ (Only if you have not done Redridge Goulash)
-[OC][L 13.86,24.5 Redridge Mountains][XP21+15715 Grind to 15715+/25200xp] \\ (Only if you turned in Redridge Goulash)
+[G 13.86,24.5 Redridge Mountains][XP21+14365 Grind to 14365+/25200xp] \\ (Grind to 15715+/25200xp if you already turned in *Redridge Goulash*)
+[G 13.86,24.5 Redridge Mountains][XP21+15715 Grind to 15715+/25200xp] \\ (Only if you turned in *Redridge Goulash* at the Breanna stop earlier; otherwise tick this step off)
 [OC]Return to Lakeshire
 [G 28.42,48.96 Redridge Mountains][G 27.05,48.64 Redridge Mountains]Talk to *Marris* and *Oslow* \\ Turn in [QT20 Blackrock Menace] \\ Turn in [QT89 The Everstill Bridge] (choose reward 1)
 [G 25.85,47.24 Redridge Mountains]Talk to *Verner* \\ Accept [QA118 The Price of Shoes]
@@ -129,24 +126,21 @@ Guidelime.registerGuide([==[
 [OC][G 48.1,88.23,10 Stormwind City][G 49.01,87.82,10 Stormwind City][G 49.44,86.81,8 Stormwind City][G 45.72,87.56,15 Stormwind City][G 43.76,85.89,15 Stormwind City][G 44.49,87.5,10 Stormwind City][G 44.93,86.82,8 Stormwind City]Follow the lime waypoints in order
 [G 44.56,86.22,35 Stormwind City]Exit the Mage Tower \\ Travel toward *Charys* \\ Tick this step if you have already left the Mage Quarter.
 [OC]DON'T Go below 1g 43s 30c \\ (Skip if you are already level 22 or higher)
-[A IT4827][G 44.56,86.22 Stormwind City]Enter the building \\ Talk to *Charys* \\ [V]Buy *Lesser Mana Potions* and *Healing Potions* from him (if they're up)[TAR1307-]
-[A IT4828][G 44.56,86.22 Stormwind City]Enter the building \\ Talk to *Charys* \\ [V]Buy *Lesser Mana Potions* and *Healing Potions* from him (if they're up)[TAR1307-]
-[A IT4829][G 44.56,86.22 Stormwind City]Enter the building \\ Talk to *Charys* \\ [V]Buy *Lesser Mana Potions* and *Healing Potions* from him (if they're up)[TAR1307-]
-[A IT4827<1][OC][L 44.56,86.22 Stormwind City]Enter the building \\ Talk to *Charys* \\ [V]Buy *Lesser Mana Potions*, *Healing Potions*, and a *Cloth Belt* from him (if they're up, and if needed) \\ (Only if you don't have Nightwind Belt) \\ (Only if you don't have Dreamer's Belt)[TAR1307-]
+[G 44.56,86.22 Stormwind City]Enter the building \\ Talk to *Charys* \\ [V]Buy *Lesser Mana Potions* and *Healing Potions* from her (if they're up), plus a *Cloth Belt* if you don't already have *Wizard's Belt*, *Nightwind Belt*, or *Dreamer's Belt*[TAR1307-]
 [OC][G 50.1,79.79,20 Stormwind City][G 51.45,78.17,20 Stormwind City][G 53.74,78.45,20 Stormwind City][G 55.52,76.23,20 Stormwind City][G 52.52,72.22,20 Stormwind City][G 51.53,73.76,15 Stormwind City]Follow the lime waypoints in order
 [OC][G 51.84,75.09,10 Stormwind City]Travel toward *Adair*
 [G 51.84,75.09 Stormwind City]Enter the building \\ Talk to *Adair* \\ [V]Buy non-intellect *Scrolls* from him (if they're up)[TAR1316-]
 [OC][G 48.96,69.7,5 Stormwind City]Go via this waypoint
 [OC][G 48.93,59.27,20 Stormwind City]Run up the edge of the wall instead of going around
 [G 55.04,54.16 Stormwind City]Talk to *Kristoff* \\ Turn in [QT346 Return to Kristoff]
-[A IT4371<1][OC][L 62.43,29.9 Stormwind City]Talk to *Billibub* \\ [V]Buy a *Bronze Tube* from him if its up \\ (Only if you have not done Look To The Stars)[TAR5519-]
+[A IT4371<1][OC][L 62.43,29.9 Stormwind City]Talk to *Billibub* \\ Buy a *Bronze Tube* from him if its up \\ (Only if you have not done Look To The Stars)[TAR5519-]
 [OC][G 69.11,30.82,20 Stormwind City]Travel to the Deeprun Tram
 [OC]Ride the Deeprun Tram whilst spam casting *Conjure Water r3*
-[OC]Take the Deeprun Tram to Ironforge
-[A IT4371<1][OC][L 67.83,42.47 Ironforge]Talk to *Cogspinner* \\ [V]Buy a *Bronze Tube* from him if its up \\ (Only if you have not done Look To The Stars)[TAR5175-]
+[G 76.41,51.22,50 Ironforge]Take the Deeprun Tram to Ironforge
+[A IT4371<1][OC][L 67.83,42.47 Ironforge]Talk to *Cogspinner* \\ Buy a *Bronze Tube* from him if its up \\ (Only if you have not done Look To The Stars)[TAR5175-]
 [OC][G 33.44,63.56,30 Ironforge]Enter the Ironforge Bank
 [OC][G 35.93,60.13 Ironforge]Go to the marked location
-[OC][L 35.93,60.13 Ironforge]Talk to *Bailey* \\ NOTE: You need 12 stacks of each cloth (*Wool Cloth*, *Silk Cloth*, *Mageweave Cloth*, and *Runecloth*) to do the cloth turnins later. You'll get these naturally as you level \\ Deposit the following items into the bank: \\ *Light Feather* \\ *Wool Cloth* \\ *Lean Wolf Flank* \\ *Glyph of Azora* \\ *Stormwind Seasoning Herbs* \\ *Supplies for Sven* \\ *Crate of Horseshoes*[TAR2461-]
+[OC][L 35.93,60.13 Ironforge]Talk to *Bailey* \\ NOTE: You need 12 stacks of each cloth (*Wool Cloth*, *Silk Cloth*, *Mageweave Cloth*, and *Runecloth*) to do the cloth turnins later. You'll get these naturally as you level \\ Deposit the following items into the bank: \\ *Light Feather* \\ *Wool Cloth* \\ *Glyph of Azora* \\ *Supplies for Sven* \\ *Crate of Horseshoes*[TAR2461-]
 [OC][L 35.93,60.13 Ironforge]Withdraw the following items from your bank: \\ *Mysterious Fossil*[TAR2461-]
 [G 25.5,7.04 Ironforge]Talk to *Milstaff* \\ [T]Train *Teleport: Ironforge*[TAR2489-]
 [OC]===PAY ATTENTION=== \\ Respec to the Frost AoE spec

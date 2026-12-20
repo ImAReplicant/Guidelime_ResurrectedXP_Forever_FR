@@ -19,8 +19,7 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quêt
 [G 42,81.69 Darkshore]Escorter *Volcor* \\ Après avoir passé la 3e torche en sortant de la grotte, un *Furbolg* apparaîtra des deux côtés et attaquera *Volcor* \\ À mi-chemin de la route, un *Furbolgs* apparaîtra des deux côtés et attaquera *Volcor* \\ [QC994,1 Évasion par la force]
 [G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT951 Les Reliques de Mathystra]
 [A IT13536<1][G 44.4,76.42 Darkshore]Parler à *Kerlonian Eternombre* pour lancer l'escorte \\ Ignorer cette étape s'il n'est pas là. Son respawn peut prendre jusqu'à 25 minutes \\ Quête à durée limitée : vous devez l'escorter jusqu'à son sac en 20 minutes \\ Accepter [QA5321 Le dormeur s'est éveillé]
-[A IT13536<1][G 44.38,76.3 Darkshore]Ouvrir *Coffre de Kerlonian*. Le fouiller pour *Corne de l'éveil* \\ [QC5321,1 Le dormeur s'est éveillé]
-[G 41.76,90.02 Darkshore]Escorter *Kerlonian* jusqu'à son sac à Sombrivage \\ Utiliser *Corne de l'éveil* dès que *Kerlonian* s'endort à côté de lui \\ Éviter de courir sur la route principale autant que possible. Les ennemis n'apparaissent que si vous êtes sur la route \\ [QC5321,2 Le dormeur s'est éveillé][UI13536-]
+[G 41.76,90.02 Darkshore]Escorter *Kerlonian* jusqu'à son sac à Sombrivage \\ Utiliser *Corne de l'éveil* dès que *Kerlonian* s'endort à côté de lui \\ Éviter de courir sur la route principale autant que possible. Les ennemis n'apparaissent que si vous êtes sur la route \\ [QC5321,1 Le dormeur s'est éveillé][UI13536-]
 [OC][G 29.7,13.6 Ashenvale]Partir vers le sud en Orneval
 [OC]Tuer et fouiller les coureurs Patte-fantôme croisés en quêtant. Garder les *Steaks de loup* obtenus. Il vous en faudra 10 pour une quête de cuisine plus tard \\ Récupérer [CI1015,10]
 [G 27.26,35.58 Ashenvale]Parler à *Liladris Ondelune* \\ Rendre [QT5321 Le dormeur s'est éveillé]
@@ -60,7 +59,7 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quêt
 [G 14.2,20.64 Ashenvale]Fouiller *Ancienne statuette* au sol \\ [QC1007,1 L'ancienne statuette]
 [G 14.79,31.29 Ashenvale]Parler à *Talen* \\ Rendre [QT1007 L'ancienne statuette] \\ Accepter [QA1009 Ruuzel]
 [A Engineering1][G 6.53,13.36 Ashenvale]Tuer *Ruuzel*. La fouiller pour *Anneau de Zoram* \\ *Ruuzel* patrouille sur l'île avec un *Myrmidon Irequeue* et un *Sorcière des mers Irequeue*. Tuer l'un des deux puis les réinitialiser si besoin \\ Si vous avez des *Bombes*/*Grenades*, vous pouvez aussi les utiliser pour split pull *Ruuzel* \\ *Dame Vespia* est un rare qui peut aussi lâcher *Anneau de Zoram* si vous la croisez \\ Vidéo de référence sur le « split pulling » : https://www.youtube.com/watch?v=H-IwZ6P-ldY \\ [QC1009,1 Ruuzel]
-[G 6.53,13.36 Ashenvale]Tuer *Ruuzel*. La fouiller pour *Anneau de Zoram* \\ *Ruuzel* patrouille sur l'île avec un *Myrmidon Irequeue* et un *Sorcière des mers Irequeue*. Tuer l'un des deux puis les réinitialiser si besoin \\ *Dame Vespia* est un rare qui peut aussi lâcher *Anneau de Zoram* si vous la croisez \\ [QC1009,1 Ruuzel]
+[A Engineering<1][G 6.53,13.36 Ashenvale]Tuer *Ruuzel*. La fouiller pour *Anneau de Zoram* \\ *Ruuzel* patrouille sur l'île avec un *Myrmidon Irequeue* et un *Sorcière des mers Irequeue*. Tuer l'un des deux puis les réinitialiser si besoin \\ *Dame Vespia* est un rare qui peut aussi lâcher *Anneau de Zoram* si vous la croisez \\ [QC1009,1 Ruuzel]
 [G 7,15.2,70 Ashenvale][G 14.46,17.15,70 Ashenvale][G 14.86,21.06,70 Ashenvale][G 13.13,25.03,70 Ashenvale][G 10.89,30.03,70 Ashenvale]Tuer *Nagas Irequeue*. Les fouiller pour leurs *Têtes* \\ [QC1008,1 La grève de Zoram]
 [G 14.79,31.29 Ashenvale]Parler à *Talen* \\ Rendre [QT1009 Ruuzel]
 [G 20.31,42.33 Ashenvale]Parler à *Cadavre de Teronis* \\ Rendre [QT991 Le nettoyage selon Raene] \\ Accepter [QA1023 Le nettoyage selon Raene]
@@ -77,11 +76,11 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quêt
 [G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4730 La créature marine échouée] \\ Rendre [QT4731 La tortue de mer échouée] \\ Rendre [QT4732 La tortue de mer échouée] \\ Rendre [QT4733 La créature marine échouée]
 [L 36.34,45.57 Darkshore][TAR3841-]Parler à *Caylais Plumelune* \\ Prendre le vol vers [F Rut'theran]
 [OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus
-[OC][L 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 22)[TAR4146-]
+[O][L 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 22)[TAR4146-]
 [OC][G 40,42.2 Darnassus]Aller à l'endroit indiqué
-[OC][L 40,42.2 Darnassus]Parler à *Garryeth* \\ Déposer les objets suivants à la banque \\ *Breuvage de respiration aquatique* \\ *Ailerons de murloc* \\ *Pattes d'araignée fondantes* \\ *Steaks de loup*[TAR4209-]
+[O][L 40,42.2 Darnassus]Parler à *Garryeth* \\ Déposer les objets suivants à la banque \\ *Breuvage de respiration aquatique* \\ *Ailerons de murloc* \\ *Pattes d'araignée fondantes* \\ *Steaks de loup*[TAR4209-]
 [A Human,Dwarf,Skyborne][O][L 57.56,46.72 Darnassus]Parler à *Ilyenia Lunéclat* \\ Apprendre *Arcs* [LE BOWS -] ou *Bâtons* [LE STAVES -] s'il vous en manque encore un des deux.[TAR11866-]
-[G 23.7,64.51 Teldrassil]Parler à *Chef archéologue Grisemoustache* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
+[G 31.24,84.51 Darnassus]Parler à *Chef archéologue Grisemoustache* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
 [A NightElf]Retourner à l'auberge [H Astranaar]
 [A Human,Dwarf,Skyborne][OC][G 29.47,41.4 Darnassus]Traverser le portail violet vers le village de Rut'theran
 [A Human,Dwarf,Skyborne][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué

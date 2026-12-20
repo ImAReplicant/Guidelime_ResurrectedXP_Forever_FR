@@ -8,14 +8,14 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 
 | Element | Distincts | Traduits | Reste | Occurrences restantes |
 |---|---|---|---|---|
-| Clauses | 4440 | 4440 | 0 | 0 / 39769 (0.0%) |
-| Noms | 4117 | 4117 | 0 | 0 / 25581 (0.0%) |
-| Titres de quetes | 1507 | 1507 | 0 | 0 / 14622 (0.0%) |
-| Titres de quetes cites dans la prose | 229 | 229 | 0 | 0 / 753 (0.0%) |
-| Descriptions de guides | 4 | 4 | 0 | 0 / 123 (0.0%) |
-| Vols | 35 | 35 | 0 | 0 / 222 (0.0%) |
+| Clauses | 4644 | 4644 | 0 | 0 / 40178 (0.0%) |
+| Noms | 4201 | 4201 | 0 | 0 / 25907 (0.0%) |
+| Titres de quetes | 1533 | 1533 | 0 | 0 / 14810 (0.0%) |
+| Titres de quetes cites dans la prose | 260 | 260 | 0 | 0 / 843 (0.0%) |
+| Descriptions de guides | 4 | 4 | 0 | 0 / 125 (0.0%) |
+| Vols | 37 | 37 | 0 | 0 / 239 (0.0%) |
 
-## Noms abreges resolus par suffixe (29)
+## Noms abreges resolus par suffixe (31)
 
 | Nom du guide | Nom des bases | Traduction retenue |
 |---|---|---|
@@ -26,6 +26,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | `Dew Gland` | `laden dew gland` | Glande à rosée remplie |
 | `Dock Workers` | `southsea dock worker` | Portefaix des mers du Sud |
 | `Family Ring` | `mistmantle family ring` | Chevalière des Mantebrume |
+| `Fel'dan` | `shadow lord fel'dan` | Seigneur des ténèbres Gangr'dan |
 | `Fingers` | `skeleton finger` | Doigts de squelette |
 | `Freebooters` | `southsea freebooter` | Flibustiers des mers du Sud |
 | `Golden Spyglass` | `jon-jon's golden spyglass` | Longue-vue dorée de Jon-Jon |
@@ -37,6 +38,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | `Memory Core` | `techbot's memory core` | Mémoire de Techbot |
 | `Monocle` | `ogre's monocle` | Monocle d'ogre |
 | `Owl Feathers` | `strigid owl feather` | Plumes de Hibou Strigids |
+| `Pearl` | `blue pearl` | Perle bleue |
 | `Pirate Hats` | `southsea pirate hat` | Chapeaux de pirate des mers du Sud |
 | `Skitterer Fangs` | `sand skitterer fang` | Crocs de glisseuse du sable |
 | `Slitherblades` | `accursed slitherblade` | Ondulames maudits |

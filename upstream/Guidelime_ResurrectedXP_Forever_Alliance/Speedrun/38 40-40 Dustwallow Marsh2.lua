@@ -26,7 +26,7 @@ Guidelime.registerGuide([==[
 [G 64.6,40,70 Dustwallow Marsh][G 62.6,33.6,70 Dustwallow Marsh][G 61.8,26.4,70 Dustwallow Marsh][G 60.2,17,70 Dustwallow Marsh][G 55.2,16.6,70 Dustwallow Marsh]Kill *Mudrock Spikeshells* and *Mudrock Tortoises*. Loot them for their *Tongues* \\ [QC1204,1 Mudrock Soup and Bugs]
 [G 55.44,26.27 Dustwallow Marsh]Talk to *"Swamp Eye" Jarl* \\ Accept [QA1206 Jarl Needs Eyes] \\ (Skip if you are above level 41: tick it off)
 [G 34.49,22.06 Dustwallow Marsh]Kill *Darkmist Spiders*, *Darkmist Silkspinners*, *Darkmist Lurkers* and *Darkmist Recluses*. Loot them for their *Eyes* \\ Be careful as all the *Spiders* *Poison* and there are *Stealthed* *Darkmist Lurkers* inside the mine \\ [QC1206,1 Jarl Needs Eyes]
-[G 46.88,17.52 Dustwallow Marsh]Talk to *"Stinky" Ignatz* \\ This will start an escort quest \\ Accept [QA1222 Stinky's Escape] \\ (Skip if you are above level 41: tick it off)
+[G 46.88,17.52 Dustwallow Marsh]Talk to *"Stinky" Ignatz* \\ This will start an escort quest \\ Accept [QA1222 Stinky's Escape] \\ (Skip if you are above level 41: tick it off) \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
 [L 48.76,24.49 Dustwallow Marsh]Follow *"Stinky" Ignatz* through the Marshlands \\ [QC1222,1 Stinky's Escape]
 [OC][G 55.44,26.27 Dustwallow Marsh]Talk to *"Swamp Eye" Jarl* \\ Turn in [QT1206 Jarl Needs Eyes]
 [A IT3853][O][G 55.44,26.27 Dustwallow Marsh]Talk to *"Swamp Eye" Jarl* \\ Accept [QA1203 Jarl Needs a Blade] \\ Turn in [QT1203 Jarl Needs a Blade]

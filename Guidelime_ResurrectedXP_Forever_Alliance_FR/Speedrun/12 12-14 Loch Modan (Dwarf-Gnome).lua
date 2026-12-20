@@ -38,8 +38,8 @@ Guidelime.registerGuide([==[
 [A Shaman][OC][G 33.42,59.2,20 Loch Modan][G 31.93,60.94,20 Loch Modan]Suivre les points de passage lime dans l'ordre
 [A Shaman][OC][G 30.9,63.61,15 Loch Modan]Monter le sentier vers *Braldir Houppecendre*
 [A Shaman][G 32.16,65.99 Loch Modan]Parler à *Braldir Houppecendre* \\ Rendre [QT94465 L'appel du feu] \\ Accepter [QA94466 L'appel du feu]
-[A Cooking<10][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10] \\ (ignorer si vous êtes déjà au barrage de Stonewrought) \\ (ignorer si vous êtes déjà dans la mine du Ru d'argent)
-[A Cooking<50][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50] \\ (ignorer si vous êtes déjà au barrage de Stonewrought) \\ (ignorer si vous êtes déjà dans la mine du Ru d'argent)
+[A Cooking<10][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10]
+[A Cooking10][A Cooking<50][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50]
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ (ignorer si vous avez déjà rendu Les boudins de Thelsamar)
 [G 41.8,19 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT86667 Enneigement]
 [A Shaman][G 46.9,20.68,45 Loch Modan]Tuer *Prophètes Brisepierres*. Les fouiller pour leur *Bourse de réactifs* \\ [QC94466,2 L'appel du feu]
@@ -54,15 +54,11 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][G 35.48,16.82,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
 [A Shaman][G 35.48,16.82,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ Tuer *Géomanciens Rats des tunnels*. Les fouiller pour leur *Goudron de feu* \\ Les *Géomanciens Rats des tunnels* ne se trouvent que dans la mine \\ [QC416,1 Chasse au rat] \\ [QC94466,1 L'appel du feu]
 [A Dwarf,Shaman][G 35.48,16.82,50 Loch Modan]Fouiller *Oreilles de Rat des tunnels* sur les *Rats des tunnels* ici. \\ [QC416,1 Chasse au rat]
-[A Cooking<10][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10] \\ (ignorer si vous êtes déjà au poste d'Algaz)
-[A Cooking<50][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50] \\ (ignorer si vous êtes déjà au poste d'Algaz)
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ (ignorer si vous avez déjà rendu Les boudins de Thelsamar)
 [OC][G 23.49,18.01,15 Loch Modan]Passer par ce point de passage
 [OC][G 24.28,17.96,15 Loch Modan]Entrer dans le bunker
 [OC][G 24.13,18.21 Loch Modan]Parler à *Gothor Brumn* \\ [V]Vendre et réparer si nécessaire[TAR1362-]
 [G 24.77,18.4 Loch Modan]Parler à *Montagnard Foudrepique* \\ Rendre [QT307 Bas les pattes !] \\ Rendre [QT353 Livraison pour Foudrepique]
-[A Cooking<10][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10] \\ (ignorer si vous êtes déjà à Thelsamar) \\ (ignorer si vous êtes déjà au poste d'Algaz)
-[A Cooking<50][O]Tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50] \\ (ignorer si vous êtes déjà à Thelsamar) \\ (ignorer si vous êtes déjà au poste d'Algaz)
 [A Human,NightElf,Skyborne][OC][L 26.9,10.7 Loch Modan][L 38,34.9 Loch Modan][L 31.9,16.4 Loch Modan]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ Récupérer [CI3173,3] \\ Récupérer [CI3172,3] \\ Récupérer [CI3174,3] \\ (ignorer si vous avez déjà rendu Les boudins de Thelsamar)
 [A Dwarf,Gnome][G 26.9,10.7,90 Loch Modan][G 38,34.9,90 Loch Modan][G 31.9,16.4,90 Loch Modan]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ Récupérer 3x *Viande d'ours* \\ Récupérer 3x *Tripes de sanglier* \\ Récupérer 3x *Ichor d'araignée* \\ [QC418 Les boudins de Thelsamar]
 [O]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT416 Chasse au rat]
@@ -83,7 +79,7 @@ Guidelime.registerGuide([==[
 [A Shaman][G 31.79,64.53 Loch Modan]Cliquer sur *Brasero de la Flamme Dormante* \\ Rendre [QT94467 L'appel du feu] \\ Accepter [QA94468 L'appel du feu]
 [OC][G 24.78,70.17,10 Loch Modan]Passer par ce point de passage
 [OC][G 23.73,75.52,15 Loch Modan]Monter le chemin de terre puis sauter dans le bunker
-[OC][G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Rendre [QT267 La menace trogg]
+[O][G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Rendre [QT267 La menace trogg]
 [O][L 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Rendre [QT224 À la défense des terres du roi]
 [A Shaman][OC][G 19.15,62.16,20 Loch Modan]Passer par ce point de passage
 [A Shaman][OC][G 86.08,50.94,20 Dun Morogh]Passer par le col de la porte sud

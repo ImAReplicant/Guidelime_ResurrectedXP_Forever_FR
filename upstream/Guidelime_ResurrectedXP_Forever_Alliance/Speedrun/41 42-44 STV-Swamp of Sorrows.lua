@@ -73,7 +73,8 @@ Kill *Kurzen Elites* and *Kurzen Subchiefs* \\ Kill *Colonel Kurzen*. Loot him f
 [G 35.56,10.55 Stranglethorn Vale]Talk to *Sir S. J. Erlgadin* \\ Turn in [QT193 Panther Mastery]
 [G 35.66,10.81 Stranglethorn Vale]Talk to *Hemet Nesingwary* \\ Turn in [QT196 Raptor Mastery]
 [G 35.66,10.81 Stranglethorn Vale]Talk to *Hemet Nesingwary* \\ Accept [QA197 Raptor Mastery]
-[OC][L 21.55,16.57 Stranglethorn Vale]Kill a *Elder Saltwater Crocolisk*. Loot it for its *Elder Crocolisk Skin* \\ [QC628,1 Excelsior]
+[G 35.66,10.81 Stranglethorn Vale]Talk to *Hemet Nesingwary* \\ Turn in [QT78823 Terror of the Desert Skies]
+[OC][L 21.55,16.57 Stranglethorn Vale]Kill an *Elder Saltwater Crocolisk*. Loot it for its *Elder Crocolisk Skin* \\ [QC628,1 Excelsior]
 [A Warlock][OC]Buff yourself with *Unending Breath*
 [A Shaman][A IT17057][OC]Buff yourself with *Water Breathing*
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage][A IT5996][OC]Use your *Draught of Water Breathing*[UI5996-]
@@ -83,7 +84,8 @@ Kill *Kurzen Elites* and *Kurzen Subchiefs* \\ Kill *Colonel Kurzen*. Loot him f
 [A Warrior,Rogue][OC]Hearth to [H Booty Bay] \\ Buy food if needed
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Hearth to [H Booty Bay] \\ Buy food/water if needed
 [O][L 27.12,77.21 Stranglethorn Vale]Talk to *Crank Fizzlebub* \\ Turn in [QT600 Venture Company Mining]
-[A Warlock][G 26.92,77.35 Stranglethorn Vale][G 27,77.12 Stranglethorn Vale]Talk to *Deeg* and *Kebok* \\ Accept [QA587 Up to Snuff] \\ Turn in [QT209 Skullsplitter Tusks]
+[A Warlock][G 26.92,77.35 Stranglethorn Vale]Talk to *Deeg* \\ Accept [QA587 Up to Snuff]
+[A Warlock][G 27,77.12 Stranglethorn Vale]Talk to *Kebok* \\ Turn in [QT209 Skullsplitter Tusks]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 27,77.12 Stranglethorn Vale]Talk to *Kebok* \\ Turn in [QT209 Skullsplitter Tusks]
 [G 27.17,77.01 Stranglethorn Vale]Talk to *Fleet Master Seahorn* \\ Accept [QA604 The Bloodsail Buccaneers]
 [G 27.23,76.87 Stranglethorn Vale]Talk to *Baron Revilgaz* \\ Turn in [QT611 The Curse of the Tides] \\ (Only if you are on The Curse of the Tides: otherwise tick it off)

@@ -1,8 +1,8 @@
 Guidelime.registerGuide([==[
 [N 46-46 Uldaman][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
-[NX 46-47 Tanaris/Zul'Farrak]
+[NX 46-48 Feralas/Zul'Farrak]
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Accepter [QA2398 Les nains perdus]
 [G 74.18,9.37 Ironforge]Parler à *Krom Rudebras* \\ Accepter [QA1360 Des Trésors à recouvrer]
 [L 55.5,47.74 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Thelsamar]
@@ -42,8 +42,8 @@ Cliquer sur *Les disques de Norgannon* \\ Rendre [QT2278 Les Disques de platine]
 [O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Accepter [QA727 Aller à Forgefer chercher le « Sommaire de Yagyin »]
 [G 53.42,43.39 Badlands]Parler à *Prospecteur Ryedol* \\ Rendre [QT723 Espérance en la foi] \\ Accepter [QA724 Espérance en la foi]
 [OC][G 46.78,78.09 Loch Modan][L 49.52,9.83 Badlands]Se rendre à Loch Modan
-[O][G 65.93,65.62 Loch Modan]Parler à *Prospecteur Baguefer* \\ Rendre [QT704 Le destin d'Agmond]
-[O][G 37.07,49.38 Loch Modan]Parler à *Ghak Touchesoins* \\ Rendre [QT17 Rechercher les composants à Uldaman]
+[O][G 65.93,65.62 Loch Modan]Parler à *Prospecteur Baguefer* \\ Rendre [QT704 Le destin d'Agmond] \\ Si cette quête n'est pas finie ou que vous ignorez Loch Modan, cocher cette étape.
+[O][G 37.07,49.38 Loch Modan]Parler à *Ghak Touchesoins* \\ Rendre [QT17 Rechercher les composants à Uldaman] \\ Si cette quête n'est pas finie ou que vous ignorez Loch Modan, cocher cette étape.
 [A Mage][A IT17031][OC]Se téléporter à Forgefer
 [OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F]Forgefer[TAR1572-]
 [G 69.93,18.55 Ironforge]Parler à *Grand Explorateur Magellas* \\ Rendre [QT2279 Les Disques de platine] \\ Accepter [QA2439 Les Disques de platine]
@@ -62,7 +62,8 @@ Cliquer sur *Les disques de Norgannon* \\ Rendre [QT2278 Les Disques de platine]
 [G 19.45,72.87,25 Alterac Mountains]Se rendre à Dalaran
 [O][G 15.29,73.94 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Rendre [QT96773 L'œil du Porte-froid] \\ Si cette quête est inachevée ou que vous passez ce rendu, cocher cette étape.
 [G 15.29,73.94 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Accepter [QA96770 La tête du féticheur]
-[OC][L 17.79,65.95 Alterac Mountains]Parler à *Ranath Foulenuit*. \\ Rendre [QT96771 La vengeance des Bien-nés]
+[O][L 17.79,65.95 Alterac Mountains]Parler à *Ranath Foulenuit*. \\ Rendre [QT96771 La vengeance des Bien-nés]
+[OC][L 15.3,73.93 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Accepter [QA96772 Le journal du dragon] \\ (à partir du niveau 46)
 [OC][L 49.34,52.27 Hillsbrad Foothills][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* ou *Darla Harris* \\ Prendre le vol vers [F]Les Paluns[TAR1573-][TAR2432-]
 [OC][G 5.08,63.41 Wetlands]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers Theramore
 [OC]Abandonner toutes les quêtes d'Uldaman que vous n'avez pas terminées \\ Abandonner La solution à la malédiction \\ Abandonner Le destin d'Agmond \\ Abandonner Rechercher les composants à Uldaman \\ Abandonner Des Trésors à recouvrer \\ (si Guidelime réaffiche une ligne antérieure qui accepte *La solution à la malédiction*, *Le destin d'Agmond*, *Rechercher les composants à Uldaman* ou *Des Trésors à recouvrer* après abandon : cocher cette ligne)

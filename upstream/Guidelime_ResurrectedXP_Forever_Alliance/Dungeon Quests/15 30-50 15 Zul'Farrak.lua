@@ -40,7 +40,6 @@ Kill *Scarabs*. Loot them for their *Uncracked Scarab Shell* \\ [QC2865,1 Scarab
 Defend *Sergeant Bly* and his band. Move down with them and kill *Nekrum Gutchewer*. Loot his medallion if you need it. [QC2991,1 Nekrum's Medallion] \\ For the rod, eat and drink, speak to *Sergeant Bly*, then defeat him and loot it. [QC2768,1 Divino-matic Rod] \\ If you are deferring the medallion and do not need the rod, tick this step.
 [OC]Loot *Troll Temper* from trolls as your group progresses. [QC3042,1 Troll Temper]
 Kill *Hydromancer Velratha*. Loot her for the *Tiara of the Deep* and the *Second Mosh'aru Tablet* \\ [QC2846,1 Tiara of the Deep] \\ [QC3527,2 The Prophecy of Mosh'aru]
-[OC]Loot *Troll Temper* from trolls as your group progresses. [QC3042,1 Troll Temper]
 [O]Use the *Mallet of Zul'Farrak* on the *Gong of Zul'Farrak* to summon *Gahz'rilla* \\ Kill *Gahz'rilla*. Loot him for *Gahz'rilla's Electrified Scale* \\ If no one in your party has the *Mallet of Zul'Farrak*, skip or tick off this step \\ [QC2770,1 Gahz'rilla]
 Kill *Trolls*. Loot them for their *Troll Temper* \\ [QC3042,1 Troll Temper]
 [OC]Leave Zul'Farrak
@@ -54,7 +53,7 @@ Kill *Trolls*. Loot them for their *Troll Temper* \\ [QC3042,1 Troll Temper]
 [OC]Travel to Dustwallow Marsh
 [G 46.02,57.1 Dustwallow Marsh]Talk to *Tabetha* \\ Turn in [QT2846 Tiara of the Deep]
 [OC]Travel to Blasted Lands
-[OC][L 66.9,19.47 Blasted Lands]Talk to *Thadius Grimshade* atop the Tower \\ Turn in [QT2991 Nekrum's Medallion] \\ Accept [QA2992 The Divination] \\ Turn in [QA2992-][QT2992 The Divination] \\ Accept [QA2993 Return to the Hinterlands]
+[OC][G 66.9,19.47 Blasted Lands]Talk to *Thadius Grimshade* atop the Tower \\ Turn in [QT2991 Nekrum's Medallion] \\ Accept [QA2992 The Divination] \\ Turn in [QT2992 The Divination] \\ Accept [QA2993 Return to the Hinterlands]
 Finish the existing Zul'Farrak visits, then tick this step to check the optional Return to the Hinterlands delivery below. Otherwise select another guide.
-[O]If you are carrying Return to the Hinterlands, travel to Aerie Peak in The Hinterlands. Talk to *Gryphon Master Talonaxe* at 9.75,44.47 \\ Turn in [QT2993 Return to the Hinterlands] \\ Tick this step off if you leave this delivery for later.
+[O][G 9.75,44.47 The Hinterlands]If you are carrying Return to the Hinterlands, travel to Aerie Peak in The Hinterlands. Talk to *Gryphon Master Talonaxe* \\ Turn in [QT2993 Return to the Hinterlands] \\ Tick this step off if you leave this delivery for later.
 ]==], "RestedXP Forever Dungeon Quests (A)")

@@ -24,7 +24,7 @@ Guidelime.registerGuide([==[
 [G 59.52,67.15 Stonetalon Mountains]Parler à *Gaxim Larguerouille* \\ Accepter [QA1071 Du répit pour un gnome] \\ (si vous êtes au-dessus du niveau 22, cocher et passer Du répit pour un gnome)
 [O][G 62.36,53,60 Stonetalon Mountains]Tuer *Opérateurs de la KapitalRisk*. Les fouiller pour *Plans* \\ [QC1093,1 Super-Découpeur 6000]
 [G 62.36,53,60 Stonetalon Mountains]Tuer *Défricheurs de la KapitalRisk* et *Déboiseurs de la KapitalRisk* \\ [QC1071,1 Du répit pour un gnome] \\ [QC1071,2 Du répit pour un gnome]
-[OC][L 58.99,62.6 Stonetalon Mountains]Parler à *Ziz Fizzik* \\ Rendre [QT1093 Super-Découpeur 6000]
+[O][G 58.99,62.6 Stonetalon Mountains]Parler à *Ziz Fizzik* \\ Rendre [QT1093 Super-Découpeur 6000]
 [OC][G 59.52,67.15 Stonetalon Mountains]Parler à *Gaxim Larguerouille* \\ Rendre [QT1071 Du répit pour un gnome]
 [OC]Parler à *Gaxim Larguerouille* \\ Accepter [QA1072 Un vieux collègue] \\ Accepter [QA1075 Un parchemin de Collin Mauren]
 [G 51.02,47.51,100 Stonetalon Mountains]Aller au nord jusqu'au lac de Mirkfallon
@@ -60,9 +60,9 @@ Guidelime.registerGuide([==[
 [O]Tuer et fouiller les coureurs Patte-fantôme croisés en quêtant. Garder les *Steaks de loup* obtenus. Il vous en faudra 10 pour une quête de cuisine plus tard \\ Récupérer [CI1015,10]
 [OC][G 27.5,60.76,8 Ashenvale]Monter la colline à côté du grand arbre, à droite de l'entrée du sanctuaire de la Cicatrice de feu \\ Sauter par-dessus la racine et longer la droite pour éviter d'aggro les monstres
 [G 25.27,60.68 Ashenvale]Tuer *Ilkrud Magthrull*. Le fouiller pour son *Grimoire* \\ *Ilkrud Magthrull* lance *Gardiens d'Ilkrud*, un sort de 5 secondes qui invoque 2 marcheurs du Vide. L'interrompre si possible \\ S'ouvrir une sortie si besoin pour pouvoir tout réinitialiser avec *Succube* \\ [QC973,1 La Tour d'Althalaxx]
-[OC][G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT973 La Tour d'Althalaxx]
+[G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT973 La Tour d'Althalaxx]
 [A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
-[OC][G 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Rendre [QT1035 Le lac Tombeciel]
+[G 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Rendre [QT1035 Le lac Tombeciel]
 [G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1054 Diminution de la menace]
 [O][A Cooking<50][L 34.85,50.87 Ashenvale]Parler à *Haljan Chênecoeur* \\ Acheter *Pierre à feu et amadou* et *Bois simple* \\ N'acheter ceci que si vous avez de la viande à cuisiner en attendant le bateau des Paluns. Sinon cocher cette étape. Une quête du bois de la Pénombre exige 50 en *Cuisine* \\ Récupérer [CI4471,1] \\ Récupérer [CI4470,1][TAR3962-]
 [O][L 34.98,48.47 Ashenvale]Parler à *Llana* \\ Accepter [QA95737 À la recherche de Caitlin] \\ (niveau 24 ou plus. La prendre avant le vol vers Sombrivage ou cocher cette étape.)

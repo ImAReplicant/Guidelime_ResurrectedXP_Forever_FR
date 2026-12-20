@@ -38,8 +38,8 @@ Guidelime.registerGuide([==[
 [A Shaman][OC][G 33.42,59.2,20 Loch Modan][G 31.93,60.94,20 Loch Modan]Follow the lime waypoints in order
 [A Shaman][OC][G 30.9,63.61,15 Loch Modan]Travel up the mountain trail toward *Braldir Ashmantle*
 [A Shaman][G 32.16,65.99 Loch Modan]Talk to *Braldir Ashmantle* \\ Turn in [QT94465 Call of Fire] \\ Accept [QA94466 Call of Fire]
-[A Cooking<10][O]Kill *Mountain Boars* in Loch Modan. Loot them for their Chunks of Boar Meat \\ Collect [CI769,10] \\ (Skip if you are already in Stonewrought Dam) \\ (Skip if you are already in Silver Stream Mine)
-[A Cooking<50][O]Kill *Mountain Boars* in Loch Modan. Loot them for their Chunks of Boar Meat \\ Don't go out of your way to farm this now. Simply kill and loot all the boars you're passing by \\ Collect [CI769,50] \\ (Skip if you are already in Stonewrought Dam) \\ (Skip if you are already in Silver Stream Mine)
+[A Cooking<10][O]Kill *Mountain Boars* in Loch Modan. Loot them for their Chunks of Boar Meat \\ Collect [CI769,10]
+[A Cooking10][A Cooking<50][O]Kill *Mountain Boars* in Loch Modan. Loot them for their Chunks of Boar Meat \\ Don't go out of your way to farm this now. Simply kill and loot all the boars you're passing by \\ Collect [CI769,50]
 [OC]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ (Skip if you already turned in Thelsamar Blood Sausages)
 [G 41.8,19 Loch Modan]Talk to *Norric Lochthane* \\ Turn in [QT86667 Snowbound]
 [A Shaman][G 46.9,20.68,45 Loch Modan]Kill *Stonesplinter Seers*. Loot them for their *Reagent Pouch* \\ [QC94466,2 Call of Fire]
@@ -54,15 +54,11 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][G 35.48,16.82,50 Loch Modan]Kill *Tunnel Rats*. Loot them for their *Ears* \\ [QC416,1 Rat Catching]
 [A Shaman][G 35.48,16.82,50 Loch Modan]Kill *Tunnel Rats*. Loot them for their *Ears* \\ Kill *Tunnel Rat Geomancers*. Loot them for their *Fire Tar* \\ *Tunnel Rat Geomancers* are only found inside the mine \\ [QC416,1 Rat Catching] \\ [QC94466,1 Call of Fire]
 [A Dwarf,Shaman][G 35.48,16.82,50 Loch Modan]Loot *Tunnel Rat Ears* from the *Tunnel Rats* here. \\ [QC416,1 Rat Catching]
-[A Cooking<10][O]Kill *Mountain Boars* in Loch Modan. Loot them for their Chunks of Boar Meat \\ Collect [CI769,10] \\ (Skip if you are already in Algaz Station)
-[A Cooking<50][O]Kill *Mountain Boars* in Loch Modan. Loot them for their Chunks of Boar Meat \\ Don't go out of your way to farm this now. Simply kill and loot all the boars you're passing by \\ Collect [CI769,50] \\ (Skip if you are already in Algaz Station)
 [OC]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ (Skip if you already turned in Thelsamar Blood Sausages)
 [OC][G 23.49,18.01,15 Loch Modan]Go via this waypoint
 [OC][G 24.28,17.96,15 Loch Modan]Enter the Bunker
 [OC][G 24.13,18.21 Loch Modan]Talk to *Gothor Brumn* \\ [V]Vendor and repair if needed[TAR1362-]
 [G 24.77,18.4 Loch Modan]Talk to *Mountaineer Stormpike* \\ Turn in [QT307 Filthy Paws] \\ Turn in [QT353 Stormpike's Delivery]
-[A Cooking<10][O]Kill *Mountain Boars* in Loch Modan. Loot them for their Chunks of Boar Meat \\ Collect [CI769,10] \\ (Skip if you are already in Thelsamar) \\ (Skip if you are already in Algaz Station)
-[A Cooking<50][O]Kill *Mountain Boars* in Loch Modan. Loot them for their Chunks of Boar Meat \\ Don't go out of your way to farm this now. Simply kill and loot all the boars you're passing by \\ Collect [CI769,50] \\ (Skip if you are already in Thelsamar) \\ (Skip if you are already in Algaz Station)
 [A Human,NightElf,Skyborne][OC][L 26.9,10.7 Loch Modan][L 38,34.9 Loch Modan][L 31.9,16.4 Loch Modan]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Ichor* \\ Collect [CI3173,3] \\ Collect [CI3172,3] \\ Collect [CI3174,3] \\ (Skip if you already turned in Thelsamar Blood Sausages)
 [A Dwarf,Gnome][G 26.9,10.7,90 Loch Modan][G 38,34.9,90 Loch Modan][G 31.9,16.4,90 Loch Modan]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Ichor* \\ Collect 3x *Bear Meat* \\ Collect 3x *Boar Intestines* \\ Collect 3x *Spider Ichor* \\ [QC418 Thelsamar Blood Sausages]
 [O]Talk to *Mountaineer Kadrell* \\ *Mountaineer Kadrell* patrols the road through Thelsamar \\ Turn in [QT416 Rat Catching]
@@ -83,7 +79,7 @@ Guidelime.registerGuide([==[
 [A Shaman][G 31.79,64.53 Loch Modan]Click the *Brazier of the Dormant Flame* \\ Turn in [QT94467 Call of Fire] \\ Accept [QA94468 Call of Fire]
 [OC][G 24.78,70.17,10 Loch Modan]Go via this waypoint
 [OC][G 23.73,75.52,15 Loch Modan]Run up the dirt path then drop down into the bunker
-[OC][G 23.23,73.67 Loch Modan]Talk to *Captain Rugelfuss* inside the bunker \\ Turn in [QT267 The Trogg Threat]
+[O][G 23.23,73.67 Loch Modan]Talk to *Captain Rugelfuss* inside the bunker \\ Turn in [QT267 The Trogg Threat]
 [O][L 22.07,73.13 Loch Modan]Talk to *Mountaineer Cobbleflint* \\ Turn in [QT224 In Defense of the King's Lands]
 [A Shaman][OC][G 19.15,62.16,20 Loch Modan]Go via this waypoint
 [A Shaman][OC][G 86.08,50.94,20 Dun Morogh]Travel through the South Gate Pass

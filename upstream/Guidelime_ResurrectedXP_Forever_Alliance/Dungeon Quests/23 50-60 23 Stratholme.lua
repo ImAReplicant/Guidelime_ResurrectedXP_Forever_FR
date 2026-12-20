@@ -8,8 +8,7 @@ If you have not finished Kirtonos the Herald, run Scholomance first to start the
 [OC]Travel to Western Plaguelands
 [OC]Equip the *Spectral Essence* you received from the previous quest to be able to see *Magistrate Marduke* \\ If you lost it you can ask *Eva Sarkhoff* for another[UI13544-]
 [G 70.54,73.99 Western Plaguelands]Talk to *Magistrate Marduke* \\ Turn in [QT5461 The Human, Ras Frostwhisper] \\ Accept [QA5462 The Dying, Ras Frostwhisper][UI13544-] \\ If you are leaving the Ras Frostwhisper chain for later, tick this step.
-[OC][L 65.7,75.4 Western Plaguelands]Talk to *Artist Renfray* \\ Turn in [QT5846 Of Love and Family] \\ Accept [QA5848 Of Love and Family]
-[O][G 65.7,75.4 Western Plaguelands]Talk to *Artist Renfray* \\ Accept [QA5848 Of Love and Family]
+[O][G 65.7,75.4 Western Plaguelands]Talk to *Artist Renfray* \\ Turn in [QT5846 Of Love and Family] \\ Accept [QA5848 Of Love and Family]
 [OC]Travel to Light's Hope Chapel
 [G 69.97,53.73 Eastern Plaguelands]Talk to *Alen* \\ Accept [QA5281 The Restless Souls]
 [G 71.63,50.08 Eastern Plaguelands]Talk to *Duke Nicholas Zverenhoff* \\ Accept [QA5251 The Archivist]
@@ -28,21 +27,18 @@ Take a left into the alleyway coming from the entrance of the living side \\ Cli
 Kill *Archivist Galford*. Click the *Scarlet Archive* on the table \\ [QC5251,1 The Archivist] \\ [QC5251,2 The Archivist]
 [O]Loot the *painting* on the wall in *Archivist Galford's* room \\ [QC5848,1 Of Love and Family] \\ If you skipped Of Love and Family, tick off its remaining optional steps.
 [OC]If possible, return to Light's Hope Chapel now to turn in "The Archivist" BEFORE killing *Grand Crusader Dathrohan* *(Balnazzar)* as this will allow you to loot *Head of Balnazzar*
-[O][L 71.63,50.08 Eastern Plaguelands]Talk to *Duke Nicholas Zverenhoff* \\ Turn in [QT5251 The Archivist] \\ You can deliver The Archivist now or after the run. If you leave the Balnazzar and Baron follow-ups for later, tick off their optional steps.
+[O][L 71.63,50.08 Eastern Plaguelands]Talk to *Duke Nicholas Zverenhoff* \\ Turn in [QT5251 The Archivist] \\ You can deliver The Archivist now or after the run; this step stays listed until you do. If you skip the Balnazzar and Baron follow-ups, tick off their optional steps.
 [O]Kill *Grand Crusader Dathrohan* *(Balnazzar)*. Loot him for *Head of Balnazzar*. Use it to start the quest \\ Collect 1x *Head of Balnazzar* \\ Accept [QA5262 The Truth Comes Crashing Down]
 [OC]If possible, return to Light's Hope Chapel once more to get the follow-up quest to kill *Baron Rivendare*
 [O][L 71.63,50.08 Eastern Plaguelands]Talk to *Duke Nicholas Zverenhoff* \\ Turn in [QT5262 The Truth Comes Crashing Down] \\ Accept [QA5263 Above and Beyond]
 [O]Kill *Baron Rivendare*. Loot him for his *Head* \\ [QC5263,1 Above and Beyond]
 [OC]Use *Egan's Blaster* on *Spectral Citizens* and *Ghostly Citizen*. \\ *Restless Souls* will appear. Use it on them too \\ [QC5282,1 The Restless Souls][UI13289-] \\ Kill *Undead*. Loot them for their *Plagued Flesh Samples* \\ [QC5212,1 The Flesh Does Not Lie]
 Kill *Baron Rivendare*. Afterwards, click *Menethil's Gift* in the orange circle on the ground \\ Turn in [QT5463 Menethil's Gift] \\ Accept [QA5464 Menethil's Gift]
-[OC]Use *Egan's Blaster* on *Spectral Citizens* and *Ghostly Citizen*. \\ *Restless Souls* will appear. Use it on them too \\ [QC5282,1 The Restless Souls][UI13289-] \\ Kill *Undead*. Loot them for their *Plagued Flesh Samples* \\ [QC5212,1 The Flesh Does Not Lie]
 Use *Egan's Blaster* on *Spectral Citizens* and *Ghostly Citizen*. \\ *Restless Souls* will appear. Use it on them too \\ [QC5282,1 The Restless Souls][UI13289-]
 Kill *Undead*. Loot them for their *Plagued Flesh Samples* \\ [QC5212,1 The Flesh Does Not Lie]
 [OC]Travel to Terrordale
 [G 11.35,26.6 Eastern Plaguelands]Talk to *Egan* \\ Turn in [QT5282 The Restless Souls]
 [O]Hearth to [H Light's Hope Chapel] \\ (Only if your Hearthstone is ready) \\ If you return another way, tick off this step.
-[O][L 71.63,50.08 Eastern Plaguelands]Talk to *Duke Nicholas Zverenhoff* \\ Turn in [QT5251 The Archivist]
-[O][L 71.63,50.08 Eastern Plaguelands]Talk to *Duke Nicholas Zverenhoff* \\ Turn in [QT5262 The Truth Comes Crashing Down] \\ Accept [QA5263 Above and Beyond]
 [O][L 71.63,50.08 Eastern Plaguelands]Talk to *Duke Nicholas Zverenhoff* \\ Turn in [QT5263 Above and Beyond] \\ Accept [QA5264 Lord Maxwell Tyrosus]
 [O][L 71.9,48.41 Eastern Plaguelands]Talk to *Lord Maxwell Tyrosus* \\ Turn in [QT5264 Lord Maxwell Tyrosus] \\ Accept [QA5265 The Argent Hold]
 [O][L 71.96,48.41 Eastern Plaguelands]Click on *The Argent Hold* a small chest next to Maxwell \\ Turn in [QT5265 The Argent Hold]

@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 15-17 Darkshore][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance,Human,Dwarf,Gnome,Skyborne]
 [NX 17-18 Hall of Thanes]
 [G 35.74,43.71 Darkshore]Talk to *Cerellean Whiteclaw* \\ Accept [QA963 For Love Eternal]
@@ -26,7 +26,7 @@ Guidelime.registerGuide([==[
 [OC][G 35.74,43.71,12 Darkshore]Travel toward *Cerellean Whiteclaw* on the dock
 [G 35.74,43.71 Darkshore]Talk to *Cerellean Whiteclaw* \\ Accept [QA963 For Love Eternal]
 [OC][L 33.59,40.36 Darkshore][L 30.94,45.79 Darkshore][L 33.03,48.13 Darkshore]Kill *Darkshore Threshers*. Loot them for their *Thresher Eyes* \\ [QC1001,1 Buzzbox 411]
-[OC][G 32.43,43.74,15 Darkshore]Travel to the end of the dock, then jump into the water
+[OC][G 31.84,46.3,40 Darkshore]Swim out to the *Skeletal Sea Turtle*
 [G 31.84,46.3 Darkshore]Open the *Skeletal Sea Turtle*. Loot it for the *Sea Turtle Remains* \\ [QC4681,1 Washed Ashore]
 [G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4681 Washed Ashore]
 [G 38.84,43.42 Darkshore]Talk to *Tharnariun Treetender* \\ Turn in [QT2118 Plagued Lands] \\ Accept [QA2138 Cleansing of the Infected]
@@ -49,7 +49,7 @@ Guidelime.registerGuide([==[
 [OC][L 44.17,36.29 Darkshore]Talk to *Asterion* \\ Avoid killing *Wild Grells* and *Vile Sprites* en-route \\ Turn in [QT954 Bashal'Aran]
 [OC][L 44.17,36.29 Darkshore]Accept [QA955 Bashal'Aran] if you are below level 16.
 [OC][L 44.53,36.59 Darkshore]Kill *Wild Grells* and *Vile Sprites*. Loot them for their *Grell Earrings* \\ Avoid killing *Deth'ryll Satyrs* for now \\ [QC955,1 Bashal'Aran]
-[O][G 44.17,36.29 Darkshore]Talk to *Asterion* \\ Turn in [QT955 Bashal'Aran] \\ Accept [QA956 Bashal'Aran]
+[O][L 44.17,36.29 Darkshore]Talk to *Asterion* \\ Turn in [QT955 Bashal'Aran] \\ Accept [QA956 Bashal'Aran]
 [OC][L 45.39,36.47 Darkshore]Kill *Deth'ryll Satyrs*. Loot them for the *Ancient Moonstone Seal* \\ Be aware that they do not have dynamic respawns \\ [QC956,1 Bashal'Aran] \\ (Only if you turned in the previous part)
 [O][L 44.17,36.29 Darkshore]Talk to *Asterion* \\ Turn in [QT956 Bashal'Aran] \\ Accept [QA957 Bashal'Aran]
 [G 47.31,48.68 Darkshore]Travel up to the *Mysterious Red Crystal* \\ Be careful of the two group of 2 *Raging Moonkins* west of the *Mysterious Red Crystal* as the duos closest to each other are leashed together \\ [QC4811,1 The Red Crystal]
@@ -76,7 +76,7 @@ Guidelime.registerGuide([==[
 [G 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Turn in [QT982 Deep Ocean, Vast Sea]
 [A IT5469>4][A Cooking10][G 37.7,40.7 Darkshore]Talk to *Alanndarian Nightsong* \\ Accept [QA2178 Easy Strider Living] \\ Turn in [QT2178 Easy Strider Living]
 [OC][L 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT958 Tools of the Highborne]
-[O][G 38.84,43.42 Darkshore]Talk to *Tharnariun Treetender* \\ Turn in [QT2138 Cleansing of the Infected] \\ Accept [QA2139 Tharnariun's Hope]
+[O][L 38.84,43.42 Darkshore]Talk to *Tharnariun Treetender* \\ Turn in [QT2138 Cleansing of the Infected] \\ Accept [QA2139 Tharnariun's Hope]
 [G 39.37,43.48 Darkshore]Talk to *Terenthis* \\ Turn in [QT985 How Big a Threat?]
 [OC][G 39.28,43.12,6 Darkshore]Go via this waypoint
 [OC][G 39.16,43.19,6 Darkshore]Go upstairs
@@ -101,11 +101,13 @@ Guidelime.registerGuide([==[
 [G 37.32,43.64 Darkshore]Talk to *Barithras Moonshade* \\ Turn in [QT947 Cave Mushrooms] \\ Accept [QA948 Onu]
 [G 37.21,44.22 Darkshore]Click the *Wanted Poster* \\ Accept [QA4740 WANTED: Murkdeep!]
 [G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4725 Beached Sea Turtle]
-[A Druid][OC][G 33.21,39.88 Darkshore]Take the boat to Darnassus
-[A Druid][OC][G 55.95,89.88 Teldrassil]Take the purple portal into Darnassus
+[A Druid][OC]Cast Teleport: Moonglade
+[A Druid][OC][G 44.15,45.23 Moonglade]Go to the marked location
+[A Druid][OC][L 44.15,45.23 Moonglade]Talk to *Silva Fil'naveth* \\ Fly to Darnassus[TAR11800-]
 [A Druid,Human,Dwarf,Gnome,Skyborne][G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ Accept [QA26 A Lesson to Learn] \\ Train your class spells
 [A Druid][OC]Cast Teleport: Moonglade
 [A Druid,Human,Dwarf,Gnome,Skyborne][G 56.1,30.7 Moonglade]Talk to *Dendrite Starblaze* \\ Turn in [QT26 A Lesson to Learn] \\ Accept [QA29 Trial of the Lake]
+[A Skyborne,Druid][O][L 56.1,30.7 Moonglade]Talk to *Dendrite Starblaze* \\ Turn in [QT94914 Moonglade]
 [A Druid][G 52.6,51.6 Moonglade]Swim into Lake Elune'Ara \\ Open a *Bauble Container*. Loot it for a *Shrine Bauble* \\ It may spawn in different locations underwater \\ Collect [CI15877,1]
 [A Druid][A IT15877][OC]Cast Teleport: Moonglade
 [A Druid,Human,Dwarf,Gnome,Skyborne][G 36.03,41.37 Moonglade]Use the *Shrine Bauble* at the Shrine of Remulos tree \\ [QC29,1 Trial of the Lake][UI15877-]

@@ -1,7 +1,7 @@
 Guidelime.registerGuide([==[
 [N 11-13 Loch Modan (Hunter)][GL OFF]
 [D RestedXP Forever speedrun route (no dungeons), 1-60. Converted from the RestedXP guide for Guidelime.]
-[GA Alliance,Hunter]
+[GA Alliance,Dwarf,Hunter]
 [NX 14-16 Darkshore]
 [OC][G 86.2,51.26,15 Dun Morogh]Go via this waypoint
 [OC][G 22.07,73.13,20 Loch Modan]Travel to Loch Modan
@@ -11,20 +11,19 @@ Guidelime.registerGuide([==[
 [G 34.83,49.28 Loch Modan]Talk to *Vidra Hearthstove* \\ Accept [QA418 Thelsamar Blood Sausages]
 [G 36.77,46.2 Loch Modan]If you passed him earlier, talk to *Mountaineer Kadrell* \\ *Mountaineer Kadrell* patrols the road through Thelsamar \\ Accept [QA416 Rat Catching] \\ Accept [QA1339 Mountaineer Stormpike's Task]
 [G 36.77,46.2 Loch Modan]Talk to *Mountaineer Kadrell* \\ Turn in [QT414 Stout to Kadrell]
-[G 35.53,48.4 Loch Modan]Talk to *Innkeeper Hearthstove* \\ Set your Hearthstone to [S Thelsamar][TAR6734-]
+[G 35.53,48.4 Loch Modan]Talk to *Innkeeper Hearthstove* \\ Set your Hearthstone to [S Thelsamar] \\ (Skip this if your Hearthstone is already set to Thelsamar: tick it off)[TAR6734-]
 [G 37.02,47.81 Loch Modan]Talk to *Brock Stoneseeker* \\ Accept [QA6387 Honor Students]
 [G 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Turn in [QT6387 Honor Students] \\ Accept [QA6391 Ride to Ironforge]
 [OC][G 33.94,50.95 Loch Modan][G 55.5,47.74,100 Ironforge]Talk to *Thorgrum Borrelson* \\ Fly to [F Ironforge][TAR1572-]
 [G 51.52,26.31 Ironforge]Talk to *Golnir Bouldertoe* \\ Turn in [QT6391 Ride to Ironforge] \\ Accept [QA6388 Gryth Thurden]
-[A Human,NightElf,Gnome,Skyborne][G 43.64,50.63,20 Ironforge][G 39.55,57.49 Ironforge]Talk to *Senator Barin Redstone* \\ Turn in [QT291 The Reports]
 [G 70.86,85.83 Ironforge]Talk to *Belia Thundergranite* \\ Turn in [QT6086 Training the Beast]
 [G 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Turn in [QT6388 Gryth Thurden] \\ Accept [QA6392 Return to Brock]
 [OC][G 55.5,47.74 Ironforge][G 33.94,50.95,100 Loch Modan]Talk to *Gryth Thurden* \\ Fly to [F Loch Modan][TAR1573-]
 [G 37.02,47.81,150 Loch Modan]Arrive in Thelsamar.
 [G 37.02,47.81 Loch Modan]Talk to *Brock Stoneseeker* \\ Turn in [QT6392 Return to Brock]
 [OC]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Ichor* \\ Gather three of each for [QC418 Thelsamar Blood Sausages].
-[A IT2511<1][OC][L 35.83,43.46 Loch Modan]Talk to *Vrok Blunderblast* \\ Buy a *Hunter's Boomstick* if you have at least 13s and it upgrades your weapon.[TAR1469-]
-[A IT2511][OC]Equip the *Hunter's Boomstick*[UI2511-]
+[A IT2511<1][O][L 35.83,43.46 Loch Modan]Talk to *Vrok Blunderblast* \\ Buy a *Hunter's Boomstick* if you have at least 13s and it upgrades your weapon.[TAR1469-]
+[A IT2511][O]Equip the *Hunter's Boomstick*[UI2511-]
 [OC][G 23.85,17.92,100 Loch Modan]Travel north to the Algaz Station
 [G 24.77,18.4 Loch Modan]Talk to *Mountaineer Stormpike* inside the bunker \\ Turn in [QT1339 Mountaineer Stormpike's Task] \\ Accept [QA1338 Stormpike's Order] \\ Accept [QA307 Filthy Paws]
 [OC]On the way to the Silver Stream Mine, hunt *Elder Black Bears*, *Mountain Boars* and *Forest Lurkers* for any sausage ingredients you still need. [QC418 Thelsamar Blood Sausages]

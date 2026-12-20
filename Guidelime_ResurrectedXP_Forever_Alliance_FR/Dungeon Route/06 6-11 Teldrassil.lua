@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 6-11 Teldrassil][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 11-16 Sombrivage/Loch Modan]
 [G 60.5,56.3 Teldrassil]Parler à *Zenn Vilsabot* \\ Accepter [QA488 Les commandements de Zenn]
@@ -40,14 +40,13 @@ Guidelime.registerGuide([==[
 [A IT6889][A Cooking1][L 57.2,61.2 Teldrassil]Parler à *Nyoma* \\ Acheter 5 *Épices douces* chez elle, utiliser *Cuisine* pour cuisiner *Œufs cuits aux herbes* jusqu'à épuisement des *Petits œufs* \\ Récupérer 5x *Épices douces*[TAR4265-]
 [A IT6888][OC]Manger *Œufs cuits aux herbes* pendant 10 secondes pour obtenir un buff de +5% d'expérience sur les kills pendant 15 minutes. \\ Penser à réappliquer ce buff de nourriture quand il expire
 [O]Tuer *Sabres-de-nuit*. Les fouiller pour leurs *Crocs* et *Peaux* \\ Tuer *Hibous Strigids*. Les fouiller pour leurs *Plumes* \\ Tuer *Rôdeuses Tissebois*. Les fouiller pour leur *Soie* \\ Attention : les *Sabres-de-nuit* et *Hibous Strigids* sont très rapides ! *Hibous Strigids* aggro aussi les autres *Chouettes* si vous passez à côté en combat contre l'un d'eux \\ [QC488,1 Les commandements de Zenn] \\ [QC87288,1 Fourrures soyeuses de sabre-de-nuit] \\ [QC488,2 Les commandements de Zenn] \\ [QC488,3 Les commandements de Zenn]
-[A Druid][A Herbalism15][O]Récolter 5 *Terrestrine* via *Herboristerie* et rarement *Coffres endommagés* pour une future quête de classe \\ Récupérer [CI2449,5]
 [A Priest][G 57.24,63.51 Teldrassil]Cibler *Sentinelle Shaya* \\ Lancer *Soins inférieurs (rang 2)* et *Mot de pouvoir : Robustesse* sur *Sentinelle Shaya* \\ [QC5621,1 Vêtements de la lune]
 [G 60.9,68.49 Teldrassil]Parler à *Denalan* \\ Rendre [QT997 La terre de Denalan] \\ Accepter [QA918 Les graines de sylvain] \\ Accepter [QA919 Les pousses de sylvain]
 [G 61.21,66.28 Teldrassil]Tuer *Sylvains*. Les fouiller pour leur *Graine de zéphyr* \\ Fouiller *Les pousses de sylvain* au sol \\ [QC918,1 Les graines de sylvain] \\ [QC919,1 Les pousses de sylvain]
 [G 61.21,66.28 Teldrassil]Fouiller *Les graines de sylvain* sur les petits sylvains ici. \\ [QC918,1 Les graines de sylvain]
 [G 60.9,68.49 Teldrassil]Parler à *Denalan* \\ Rendre [QT918 Les graines de sylvain] \\ Accepter [QA922 Rellian Greenspyre] \\ Rendre [QT919 Les pousses de sylvain]
 [OC][G 68.02,59.66,120 Teldrassil]Se rendre au village de Starbreeze
-[G 68.02,59.66 Teldrassil]Ouvrir *Commode de Tallonkai*. Le fouiller pour *Capturêve d'émeraude* \\ Terminer de fouiller *Plumes de Hibou Strigids* sur les hiboux à côté des furbolgs \\ *Les commandements de Zenn* (facultatif) \\ [QC2438,1 Le Capturêve d'émeraude]
+[G 68.02,59.66 Teldrassil]Ouvrir *Commode de Tallonkai*. Le fouiller pour *Capturêve d'émeraude* \\ Essayer de finir de fouiller *Plumes de Hibou Strigids* sur les chouettes près des furbolgs \\ *Les commandements de Zenn* (facultatif) \\ [QC2438,1 Le Capturêve d'émeraude]
 [G 66.26,58.52 Teldrassil]Parler à *Gaerolas Talvethren* à l'étage \\ Rendre [QT475 Une brise étrange] \\ Accepter [QA476 La corruption des Pins-tordus]
 [G 63.38,58.1 Teldrassil]Utiliser *Fiole de jade remplie* au puits de lune du village de Starbreeze \\ [QC929,1 La couronne de la Terre]
 [G 59.14,60.91 Teldrassil][G 58.22,56.32 Teldrassil]Tuer *Sabres-de-nuit*. Les fouiller pour leurs *Crocs* et *Peaux* \\ Tuer *Hibous Strigids*. Les fouiller pour leurs *Plumes* \\ Tuer *Rôdeuses Tissebois*. Les fouiller pour leur *Soie* \\ Garder *Petits œufs* et *Petites pattes d'araignée* pour monter *Cuisine* plus tard \\ =========================================== \\ Ignorer cette étape s'il n'y a pas de monstres à proximité pour valider l'objectif ! \\ *Fourrures soyeuses de sabre-de-nuit* (facultatif) \\ [QC488,1 Les commandements de Zenn] \\ [QC488,2 Les commandements de Zenn] \\ [QC488,3 Les commandements de Zenn]
@@ -173,7 +172,7 @@ Guidelime.registerGuide([==[
 [A NightElf,Druid][G 35.38,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* au niveau intermédiaire \\ Accepter [QA5921 Reflet-de-Lune]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 40.6,89.6 Darnassus]Parler à *Sentinelle Dalia Lamesoleil* \\ Accepter [QA98067 Regard des Sentinelles]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Parler à *Prêtresse A'moora* à l'étage \\ Accepter [QA2518 Les larmes de la Lune]
-[A Priest][G 40,80 Darnassus]Parler à *Prêtresse Alathea* à l'étage \\ Accepter [QA5627 Etoiles d'Elune] \\ Rendre [QT5627 Etoiles d'Elune]
+[A Priest][L 39.52,81.2 Darnassus]Parler à *Prêtresse Alathea* à l'étage \\ Accepter et rendre *Etoiles d'Elune* pour apprendre *Eclats stellaires* (cocher une fois fait)[TAR11401-]
 [A NightElf,Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ Ce sera dans votre grimoire
 [A NightElf,Druid][G 56.21,30.64 Moonglade]Parler à *Dendrite Brasétoile* à l'étage \\ Rendre [QT5921 Reflet-de-Lune] \\ Accepter [QA5929 L'esprit du Grand ours]
 [A NightElf,Druid][G 39.17,27.42 Moonglade]Parler à *Esprit du Grand ours* \\ [QC5929,1 L'esprit du Grand ours]
@@ -228,7 +227,7 @@ Guidelime.registerGuide([==[
 [A Rogue][G 56.38,60.14 Teldrassil]Parler à *Jannok Chantebrise* \\ Accepter [QA2241 Pomme d'amour]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 55.62,59.79 Teldrassil]Parler à *Keldamyr l'aubergiste* \\ Acheter *Eau de source* chez lui \\ Récupérer [CI159,1] \\ (si vous avez encore La bonté du Grand arbre)[TAR6736-]
 [A Priest][G 55.56,56.75 Teldrassil]Parler à *Laurna Clairematin* \\ [T]Apprendre vos sorts de classe[TAR3600-]
-[A Hunter][G 55.33,56.8 Teldrassil]Parler à *Byancie* \\ Rendre [QT99050 La bonté du Grand arbre] \\ Accepter [QA99073 Soulager le mal]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 55.33,56.8 Teldrassil]Parler à *Byancie* \\ Rendre [QT99050 La bonté du Grand arbre] \\ Accepter [QA99073 Soulager le mal]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 55.83,58.31,40 Teldrassil][G 50.22,53.83 Teldrassil]Parler à *Prêtresse de la lune Amara* \\ *Prêtresse de la lune Amara* patrouille sur la route à l'ouest de Dolanaar \\ Rendre [QT487 La route de Darnassus]
 [A Rogue][A Hardcore][OC][G 82.01,36.7,100 Darnassus]Se rendre à Darnassus
 [OC]Abandonner Fourrures soyeuses de sabre-de-nuit, vous ne retournerez pas à Dolanaar \\ (si Guidelime réaffiche la ligne précédente qui accepte *Fourrures soyeuses de sabre-de-nuit* après que vous l'ayez abandonnée : cocher cette ligne)
@@ -284,7 +283,7 @@ Guidelime.registerGuide([==[
 [G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Parler à *Prêtresse A'moora* \\ Rendre [QT2518 Les larmes de la Lune] \\ Accepter [QA2520 Sacrifice de Sathrah]
 [G 39.7,85.8 Darnassus]Utiliser *Sacrifice de Sathrah* à la fontaine \\ [QC2520,1 Sacrifice de Sathrah][UI8155-]
 [G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Parler à *Prêtresse A'moora* \\ Rendre [QT2520 Sacrifice de Sathrah]
-[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Acheter les objets suivants pour rendre instantanément vos quêtes à Sombrivage plus tard : \\ *Mérou de Sombrivage* \\ *Viande de trotteur* \\ Ignorer cette étape si vous ne voulez rien acheter \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6][TAR8669-][TAR8723-]
+[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Acheter les objets de rendu des quêtes de Sombrivage si souhaité : *Viande de trotteur* et *Mérou de Sombrivage* \\ Cocher l'étape pour continuer après un achat partiel, ou si vous la passez \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6][TAR8669-][TAR8723-]
 [A Priest][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Acheter les objets de rendu des quêtes de Sombrivage si souhaité : *Viande de trotteur* et *Mérou de Sombrivage* \\ Cocher l'étape pour continuer après un achat partiel, ou si vous la passez \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6][TAR8669-][TAR8723-]
 [A Priest][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Consommables de combat facultatifs chez *Commissaire-priseur de Darnassus* : *Huile de sorcier mineure* et *Saugepoisson fumé* apportent un gros gain de dégâts aux bas niveaux ; vérifier aussi les améliorations de *Baguette* à fort apport de dégâts \\ Cocher l'étape si vous la passez \\ Récupérer [CI20744,1] \\ Récupérer [CI21072,20][TAR8669-][TAR8723-]
 [A Druid][O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Acheter les objets de rendu des quêtes de Sombrivage si souhaité : *Viande de trotteur* et *Mérou de Sombrivage* \\ Cocher l'étape pour continuer après un achat partiel, ou si vous la passez \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6][TAR8669-][TAR8723-]

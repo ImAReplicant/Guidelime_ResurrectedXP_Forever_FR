@@ -1,18 +1,21 @@
 Guidelime.registerGuide([==[
 [N 57-59 Maleterres de l'Ouest/de l'Est][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 59-59 Berceau-de-l'Hiver/Silithus partie 1]
 [L 55.49,47.73 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Austrivage]
 [G 51.17,58.93 Hillsbrad Foothills]Parler à *Anderson l'aubergiste* \\ Lier votre pierre de foyer à [S Southshore][TAR2352-]
-[A Hardcore][OC][G 49.34,52.27 Hillsbrad Foothills]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)
-[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F]Maleterres de l'Ouest \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)[TAR2432-]
 [A Softcore][OC][G 39.46,81.23,100 Alterac Mountains]Se diriger vers *Lieutenant Haggerdin* dans les monts Alterac
 [A Softcore][G 39.46,81.23 Alterac Mountains]Parler à *Lieutenant Haggerdin* \\ Rendre [QT7261 L'impératif souverain]
+[OC][L 19.45,72.87 Alterac Mountains]Se rendre à Dalaran \\ (uniquement si Le journal du dragon est terminée ou Le goût de la maison est terminée)
+[O][L 15.3,73.93 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Rendre [QT96772 Le journal du dragon]
+[O][L 18.51,65.66 Alterac Mountains]Parler à *Arille Mirazur* \\ Rendre [QT96609 Le goût de la maison]
+[A Hardcore][OC][G 49.34,52.27 Hillsbrad Foothills]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)
+[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F]Maleterres de l'Ouest \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)[TAR2432-]
 [A Softcore][OC][G 42.7,84.03 Western Plaguelands]Se rendre aux Maleterres de l'Ouest
-[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage]
+[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage] \\ (nécessite d'avoir d'abord rendu l'une des trois quêtes d'annonce de capitale *Un appel aux armes : les Maleterres*, Hurlevent, Forgefer ou Darnassus)
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Rendre [QT6028 Le rapport de Long-guet]
-[G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA5401 Brevet de l'Aube d'argent] \\ Rendre [QT5401 Brevet de l'Aube d'argent]
+[G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA5401 Brevet de l'Aube d'argent] \\ Rendre [QA5401-][QT5401 Brevet de l'Aube d'argent]
 [O][L 42.97,83.55 Western Plaguelands]Au niveau 55 ou plus, parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA92842 Un cousin à l'étranger]
 [OC]Équiper *Brevet de l'Aube d'argent* pour commencer à récolter *Brevet de l'Aube d'argent*[UI12846-]
 [G 50.01,76.9 Western Plaguelands]Tuer *Ecorcheurs Squelettes* et *Goules écumantes* \\ [QC5092,1 Nettoyer le passage] \\ [QC5092,2 Nettoyer le passage]
@@ -37,11 +40,11 @@ Guidelime.registerGuide([==[
 [G 46.16,52.43 Western Plaguelands]Tuer *Seigneur du Chaudron Malvinious*. Le fouiller pour *Clé du chaudron des Larmes de Dalson* \\ *Seigneur du Chaudron Malvinious* peut apparaître quand vous approchez de *Chaudron* \\ [QC5219,1 Cible : les Larmes de Dalson]
 [G 46.18,52.01 Western Plaguelands]Cliquer sur *Chaudron du Fléau* \\ Rendre [QT5219 Cible : les Larmes de Dalson] \\ Accepter [QA5220 Retour au camp du Noroît]
 [OC][G 38.05,54.59,12 Western Plaguelands]Entrer dans la maison
-[OC][L 38.4,54.05 Western Plaguelands]Parler à *Janice* à travers le sol depuis le rez-de-chaussée \\ Rendre [QT5050 Charme porte-bonheur] \\ Accepter [QA5051 Deux moitiés deviennent Une]
-[OC][L 38.16,57.1 Western Plaguelands]Tuer *Goule jacassante*. Le fouiller pour *Autre demi-charme porte-bonheur* \\ Il patrouille autour du champ \\ Récupérer [CI12722,1][TAR10801-]
-[OC]Utiliser *Autre demi-charme porte-bonheur* pour créer *Charme porte-bonheur* \\ Récupérer [CI12723,1][UI12722-]
-[OC][L 38.05,54.59 Western Plaguelands]Entrer dans la maison
-[OC][L 38.4,54.05 Western Plaguelands]Parler à *Janice* à travers le sol depuis le rez-de-chaussée \\ Rendre [QT5051 Deux moitiés deviennent Une]
+[O][L 38.4,54.05 Western Plaguelands]Parler à *Janice* à travers le sol depuis le rez-de-chaussée \\ Rendre [QT5050 Charme porte-bonheur] \\ Accepter [QA5051 Deux moitiés deviennent Une] \\ (uniquement si vous avez rendu Mieux vaut tard que jamais)
+[OC][L 38.16,57.1 Western Plaguelands]Tuer *Goule jacassante*. Le fouiller pour *Autre demi-charme porte-bonheur* \\ Il patrouille autour du champ \\ Récupérer [CI12722,1] \\ (si vous avez pris Deux moitiés deviennent Une)[TAR10801-]
+[OC]Utiliser *Autre demi-charme porte-bonheur* pour créer *Charme porte-bonheur* \\ Récupérer [CI12723,1] \\ (si vous avez pris Deux moitiés deviennent Une)[UI12722-]
+[OC][L 38.05,54.59 Western Plaguelands]Entrer dans la maison \\ (si vous avez pris Deux moitiés deviennent Une)
+[O][L 38.4,54.05 Western Plaguelands]Parler à *Janice* à travers le sol depuis le rez-de-chaussée \\ Rendre [QT5051 Deux moitiés deviennent Une]
 [G 46.6,40.4,70 Western Plaguelands]Tuer *Loups malades* \\ *Loups malades* partagent leurs apparitions avec *Rôdeuses putrides*. Vous devrez peut-être les tuer pour forcer l'apparition de *Loups malades* \\ [QC4984,1 La faune et la flore souffrent aussi]
 [G 42.33,66.1 Western Plaguelands][L 42.42,66.22 Western Plaguelands]Utiliser *Torche de signal* à côté de l'entrée de la tour. Vous pouvez le faire sans aggro l'élite *Chef de guerre Squelette* à l'intérieur \\ [QC5097,2 Tout au long des tours de guet][UI12815-]
 [G 40.12,71.56 Western Plaguelands][L 40.04,71.71 Western Plaguelands]Utiliser *Torche de signal* à côté de l'entrée de la tour. Vous pouvez le faire sans aggro l'élite *Chef de guerre Squelette* à l'intérieur \\ [QC5097,1 Tout au long des tours de guet][UI12815-]
@@ -60,6 +63,7 @@ Guidelime.registerGuide([==[
 [OC][L 22.89,63.71 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Fredo)* \\ [QC6185,2 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
 [OC][L 24.27,63.65 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Turyen)* \\ [QC6185,3 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
 [OC][L 24.27,68.12 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Rutger)* \\ [QC6185,1 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
+[O][L 31.18,77.91 Eastern Plaguelands]Si vous avez encore *Pamela, ma sœur*, parler à *Pamela Senterouge* \\ Rendre [QT5601 Pamela, ma sœur] \\ Accepter [QA5149 Poupée de Pamela]
 [G 31.18,77.91 Eastern Plaguelands]Parler à *Pamela Senterouge* \\ Rendre [QT5142 La petite Pamela] \\ Accepter [QA5149 Poupée de Pamela]
 [A IT12885<1][C][G 34,77.33 Eastern Plaguelands]Fouiller *Tête de la poupée de Pamela*, *Flanc gauche de la poupée de Pamela* et *Flanc droit de la poupée de Pamela* dans les bâtiments \\ Ils apparaissent aléatoirement dans l'un des 3 bâtiments de Darrowshire \\ Récupérer [CI12886,1] \\ Récupérer [CI12887,1] \\ Récupérer [CI12888,1]
 [A IT12885<1]Utiliser *Tête de la poupée de Pamela*, *Flanc gauche de la poupée de Pamela* ou *Flanc droit de la poupée de Pamela* pour les combiner en *Poupée de Pamela* \\ [QC5149,1 Poupée de Pamela][UI12886-][UI12887-][UI12888-]
@@ -67,7 +71,7 @@ Guidelime.registerGuide([==[
 [O]Tuer *Larves putrides* et *Dévoreurs putrides*. Les fouiller pour leur *Chair de ver putride* \\ [QC5544,1 Larve putride]
 [G 26.79,60.69 Eastern Plaguelands][G 47.48,49.35 Eastern Plaguelands]Tuer *Chauve-souris pestiférées* \\ Tuer *Chiens pestiférés chétifs* et *Chiens pestiférés* \\ [QC5543,1 Ciel couleur de sang] \\ [QC5542,1 Chiens-démons] \\ [QC5542,2 Chiens-démons]
 [G 26.79,60.69 Eastern Plaguelands]Tuer *Chauve-souris pestiférées*. [QC5543,1 Ciel couleur de sang]
-[G 71.63,50.08 Eastern Plaguelands]Parler à *Duc Nicholas Zverenhoff* \\ Rendre [QT6030 Le duc Nicholas Zverenhoff]
+[O][L 71.63,50.08 Eastern Plaguelands]Parler à *Duc Nicholas Zverenhoff* \\ Rendre [QT6030 Le duc Nicholas Zverenhoff]
 [G 71.7,50.04 Eastern Plaguelands]Parler à *Carlin Senterouge* \\ Rendre [QT5241 Oncle Carlin] \\ Accepter [QA5211 Défenseurs de Darrowshire]
 [A IT12359>1][G 70.88,48.43 Eastern Plaguelands]Parler à *Smokey LaRue* \\ Accepter [QA6026 Cela demande beaucoup] \\ Rendre [QT6026 Cela demande beaucoup] \\ (hôtel des ventes) \\ (uniquement si vous avez une baguette dorée : sinon cocher l'étape) \\ (uniquement si vous avez 8 bombes très explosives : sinon cocher l'étape) \\ (uniquement si vous avez 8 détentes instables : sinon cocher l'étape)
 [G 71.81,49.6 Eastern Plaguelands]Parler à *Khaelyn Aile-d'acier* \\ Prendre le [P Light's Hope Chapel] point de vol[TAR12617-]
@@ -75,7 +79,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 69.8,53.83 Eastern Plaguelands]Parler à *Conservateur Alen* \\ Accepter [QA5281 Âmes tourmentées] \\ Accepter [QA6021 Zaeldarr le Banni] \\ Racheter *Flèches dentelées* si nécessaire
 [O][L 52.88,57.81 Eastern Plaguelands][L 59.27,33.59 Eastern Plaguelands][L 66.29,42.32 Eastern Plaguelands][L 35.96,23.59 Eastern Plaguelands][L 23.86,21.87 Eastern Plaguelands]Tuer *Ecorcheurs maladifs*, *Goules bredouillantes* et *Goules cannibales*. Parler aux *Esprits de Darrowshire* qui apparaissent sur leurs cadavres \\ [QC5211,1 Défenseurs de Darrowshire]
 [O][G 44.15,30.71 Eastern Plaguelands]Tuer *Chiens pestiférés frénétiques* \\ [QC5542,3 Chiens-démons]
-[G 46.5,16.03 Eastern Plaguelands]Parler à *Aurora Mandeciel* \\ Rendre [QT5245 Les Esprits troublés de Kel'Theril]
+[O][L 46.5,16.03 Eastern Plaguelands]Parler à *Aurora Mandeciel* \\ Rendre [QT5245 Les Esprits troublés de Kel'Theril]
 [G 26.61,22.87 Eastern Plaguelands]Ouvrir *Grandes termitières* dans tout le bois de la Peste. Les fouiller pour *Termites des Maleterres* \\ [QC5903,1 Une Plaie sur la Croisade]
 [G 11.35,26.6 Eastern Plaguelands]Parler à *Egan* \\ Rendre [QT5281 Âmes tourmentées]
 [OC][L 52.88,57.81 Eastern Plaguelands][L 59.27,33.59 Eastern Plaguelands][L 66.29,42.32 Eastern Plaguelands][L 35.96,23.59 Eastern Plaguelands][L 23.86,21.87 Eastern Plaguelands][L 57.74,31.52 Eastern Plaguelands]Tuer *Ecorcheurs maladifs*, *Goules bredouillantes* et *Goules cannibales*. Parler aux *Esprits de Darrowshire* qui apparaissent sur leurs cadavres \\ [QC5211,1 Défenseurs de Darrowshire]
@@ -124,9 +128,9 @@ Guidelime.registerGuide([==[
 [G 44.34,41.19 Eastern Plaguelands]Fouiller *Crâne d'Horgus* sous l'eau \\ [QC5181,1 Vilains de Darrowshire]
 [G 57.74,31.52,80 Eastern Plaguelands][L 52.88,57.81 Eastern Plaguelands][L 59.27,33.59 Eastern Plaguelands][L 66.29,42.32 Eastern Plaguelands][L 35.96,23.59 Eastern Plaguelands]Tuer *Ecorcheurs maladifs*, *Goules bredouillantes* et *Goules cannibales*. Parler aux *Esprits de Darrowshire* qui apparaissent sur leurs cadavres \\ [QC5211,1 Défenseurs de Darrowshire]
 [G 46.86,55.43 Eastern Plaguelands]Fouiller *Epée brisée de Marduk* au sol \\ [QC5181,2 Vilains de Darrowshire]
-[OC][G 23.58,73.8 Eastern Plaguelands]Cliquer sur *Monticule de poussière* \\ Rendre [QT6024 L'appel d'Hameya]
+[O][G 23.58,73.8 Eastern Plaguelands]Cliquer sur *Monticule de poussière* \\ Rendre [QT6024 L'appel d'Hameya]
 [OC]Abandonner L'appel d'Hameya \\ (si Guidelime réaffiche la ligne précédente qui accepte *L'appel d'Hameya* après que vous l'ayez abandonnée : cocher cette ligne)
-[OC][L 5.18,35.45 Eastern Plaguelands]Parler à *Tirion Fordring* \\ Rendre [QT5845 De l'honneur perdu] \\ Accepter [QA5846 L'amour et la famille]
+[O][L 5.18,35.45 Eastern Plaguelands]Parler à *Tirion Fordring* \\ Rendre [QT5845 De l'honneur perdu] \\ Accepter [QA5846 L'amour et la famille]
 [OC]Tuer *Grizzlis malades* \\ *Grizzlis malades* partagent leurs apparitions avec *Rôdeuses pestilentielles*. Vous devrez peut-être les tuer pour forcer l'apparition de *Grizzlis malades* \\ [QC4985,1 La faune et la flore souffrent aussi]
 [O][G 63.79,57.19 Western Plaguelands]Fouiller *Bouclier de Senterouge* au sol \\ L'autre objectif de cette quête demande d'aller à Âtreval. Si vous ne prévoyez pas d'y aller en groupe plus tard, cocher cette étape et garder *Héros du Darrowshire* pour plus tard \\ [QC5168,2 Héros du Darrowshire]
 [G 62.64,58.94 Western Plaguelands]Tuer *Seigneur du Chaudron Irâme*. Le fouiller pour *Clé du chaudron de la Flétrissure de Gahrron* \\ *Seigneur du Chaudron Irâme* peut apparaître quand vous approchez de *Chaudron* \\ [QC5225,1 Cible : la Flétrissure de Gahrron]

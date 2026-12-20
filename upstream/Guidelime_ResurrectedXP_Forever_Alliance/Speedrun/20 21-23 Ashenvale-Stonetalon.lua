@@ -24,7 +24,7 @@ Guidelime.registerGuide([==[
 [G 59.52,67.15 Stonetalon Mountains]Talk to *Gaxim Rustfizzle* \\ Accept [QA1071 A Gnome's Respite] \\ (If you are above level 22, tick this off and skip A Gnome's Respite)
 [O][G 62.36,53,60 Stonetalon Mountains]Kill *Venture Co. Operators*. Loot them for the *Blueprints* \\ [QC1093,1 Super Reaper 6000]
 [G 62.36,53,60 Stonetalon Mountains]Kill *Venture Co. Deforesters* and *Venture Co. Loggers* \\ [QC1071,1 A Gnome's Respite] \\ [QC1071,2 A Gnome's Respite]
-[OC][L 58.99,62.6 Stonetalon Mountains]Talk to *Ziz Fizziks* \\ Turn in [QT1093 Super Reaper 6000]
+[O][G 58.99,62.6 Stonetalon Mountains]Talk to *Ziz Fizziks* \\ Turn in [QT1093 Super Reaper 6000]
 [OC][G 59.52,67.15 Stonetalon Mountains]Talk to *Gaxim Rustfizzle* \\ Turn in [QT1071 A Gnome's Respite]
 [OC]Talk to *Gaxim Rustfizzle* \\ Accept [QA1072 An Old Colleague] \\ Accept [QA1075 A Scroll from Mauren]
 [G 51.02,47.51,100 Stonetalon Mountains]Head north to the Mirkfallon Lake
@@ -60,9 +60,9 @@ Guidelime.registerGuide([==[
 [O]Kill and loot Ghostpaw Runners you encounter while questing. Keep any *Lean Wolf Flanks* you get. You will need 10 for a cooking quest later \\ Collect [CI1015,10]
 [OC][G 27.5,60.76,8 Ashenvale]Climb the hill next to the big tree to the right of the Fire Scar Shrine entrance \\ Jump over the tree root and hug the right to avoid aggroing mobs
 [G 25.27,60.68 Ashenvale]Kill *Ilkrud Magthrull*. Loot him for his *Tome* \\ *Ilkrud Magthrull* will cast *Ilkrud's Guardians* which is a 5 second long cast and will summon 2 Voidwalkers. Stop this cast if you're able to \\ Clear an exit path if needed so you can reset them along with the *Succubus* if needed \\ [QC973,1 The Tower of Althalaxx]
-[OC][G 26.19,38.69 Ashenvale]Talk to *Delgren the Purifier* \\ Turn in [QT973 The Tower of Althalaxx]
+[G 26.19,38.69 Ashenvale]Talk to *Delgren the Purifier* \\ Turn in [QT973 The Tower of Althalaxx]
 [A Softcore][OC]Die and respawn at the Spirit Healer[TAR6491-]
-[OC][G 37.36,51.79 Ashenvale]Talk to *Pelturas Whitemoon* \\ Turn in [QT1035 Fallen Sky Lake]
+[G 37.36,51.79 Ashenvale]Talk to *Pelturas Whitemoon* \\ Turn in [QT1035 Fallen Sky Lake]
 [G 36.61,49.58 Ashenvale]Talk to *Raene Wolfrunner* \\ Turn in [QT1054 Culling the Threat]
 [O][A Cooking<50][L 34.85,50.87 Ashenvale]Talk to *Haljan Oakheart* \\ Buy *Flint and Tinder* and *Simple Wood* \\ Buy these only if you have meat to cook while waiting for the Wetlands boat. Otherwise tick this step. There is a quest in Duskwood which requires your *Cooking* to be 50 \\ Collect [CI4471,1] \\ Collect [CI4470,1][TAR3962-]
 [O][L 34.98,48.47 Ashenvale]Talk to *Llana* \\ Accept [QA95737 Seeking Caitlin] \\ (Level 24 or above. Take it before the Darkshore flight or tick this step.)

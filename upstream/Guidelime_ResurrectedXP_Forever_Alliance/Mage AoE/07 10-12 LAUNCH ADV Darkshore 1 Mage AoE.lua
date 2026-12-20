@@ -16,9 +16,8 @@ Guidelime.registerGuide([==[
 [OC][G 6.09,58.45,20 Wetlands]Go via this waypoint
 [OC][G 4.5,57.02,20 Wetlands]Travel toward the Darkshore Boat
 [OC][G 4.25,57.21 Wetlands]Take the boat to Darkshore
-[OC][G 35.73,45.23,60 Darkshore]Jump off the boat when you're closest to the shore
+[OC][G 35.73,45.23,60 Darkshore]While aboard, cast *Conjure Water (Rank 2)* to stock up. \\ Jump off the boat when you're closest to the shore
 [OC][G 36.72,44.52,20 Darkshore]Go via this waypoint
-[OC]Start spam casting *Conjure Water r2* to conjure as much water as possible
 [OC]Kite 2-3 *Pygmy Tide Crawlers* toward *Wizbang* (Remember to use *Frost Nova*) Kill them when you accept the quest
 [OC][L 36.77,44.28 Darkshore]Talk to *Laird* \\ Buy up to 20 *Longjaw Mud Snappers* from him \\ Vendor Trash \\ Collect [CI4592,20]
 [OC][G 36.71,43.87,10 Darkshore]Go via this waypoint
@@ -27,10 +26,9 @@ Guidelime.registerGuide([==[
 [OC]Kill the *Pygmy Tide Crawlers* you kited. Loot them for their *Crawler Legs* \\ [QC983,1 Buzzbox 827]
 [A IT4592<20][OC][L 36.77,44.28 Darkshore]Talk to *Laird* \\ Buy up to 20 *Longjaw Mud Snappers* from him \\ Vendor Trash \\ Collect [CI4592,20]
 [G 39.37,43.49 Darkshore][L 38.84,43.41 Darkshore]Talk to *Terenthis* and *Tharnariun* \\ Accept [QA984 How Big a Threat?] \\ Accept [QA2118 Plagued Lands]
-[A Cooking<10][OC][L 37.45,40.5 Darkshore]Talk to *Dalmond* \\ [V]Buy as many *Small Brown Pouches* as you need/can \\ (Only if you have at least 5s)[TAR4182-]
-[A Cooking<10][G 37.39,40.13 Darkshore]Talk to *Thundris* \\ Accept [QA954 Bashal'Aran] \\ Accept [QA958 Tools of the Highborne]
-[A Cooking10][OC][L 37.45,40.5 Darkshore]Talk to *Dalmond* \\ [V]Buy as many *Small Brown Pouches* as you need/can \\ (Only if you have at least 5s)[TAR4182-]
-[A Cooking10][G 37.39,40.13 Darkshore][L 37.69,40.66 Darkshore]Talk to *Thundris* and *Alanndarian* \\ Accept [QA954 Bashal'Aran] \\ Accept [QA958 Tools of the Highborne] \\ Accept [QA2178 Easy Strider Living]
+[OC][L 37.45,40.5 Darkshore]Talk to *Dalmond* \\ [V]Buy as many *Small Brown Pouches* as you need/can \\ (Only if you have at least 5s)[TAR4182-]
+[G 37.39,40.13 Darkshore]Talk to *Thundris* \\ Accept [QA954 Bashal'Aran] \\ Accept [QA958 Tools of the Highborne]
+[A Cooking10][G 37.69,40.66 Darkshore]Talk to *Alanndarian* \\ Accept [QA2178 Easy Strider Living]
 [G 46.71,34.64 Darkshore]If you find a *Rabid Thistle Bear*, use *Tharnariun's Hope* then aggro it \\ Be careful as they cast *Rabies* (Instant Melee: Reduces ALL health regen by 50% for 10 Minutes) \\ [QC2118,1 Plagued Lands][UI7586-]
 [OC]Kite 2-3 *Vile Sprites* toward *Asterion* (Remember to use *Frost Nova*) Kill them when you accept the quest
 [G 44.17,36.29 Darkshore]Talk to *Asterion* \\ Turn in [QT954 Bashal'Aran] \\ Accept [QA955 Bashal'Aran]
@@ -68,7 +66,7 @@ Guidelime.registerGuide([==[
 [G 36.72,45.07,12 Darkshore][G 36.62,45.59 Darkshore]Talk to *Gwennyth* \\ Turn in [QT3524 Washed Ashore] \\ Accept [QA4681 Washed Ashore]
 [G 36.77,44.28 Darkshore]Talk to *Laird* \\ Buy enough *Longjaw Mud Snappers* to have at least 40 in your bags \\ Collect [CI4592,40][TAR4200-]
 [G 36.68,44.05,12 Darkshore][G 35.74,43.7 Darkshore]Talk to *Cerellean* \\ Turn in [QT963 For Love Eternal]
-[O]Kill *Darkshore Threshers* \\ Do NOT go out of your way for these \\ [QC1001,1 Buzzbox 411]
+[OC]Kill *Darkshore Threshers* \\ Do NOT go out of your way for these \\ [QC1001,1 Buzzbox 411]
 [OC][G 32.91,42.24,15 Darkshore]Go via this waypoint
 [OC][G 32.41,43.82,25 Darkshore]Run along the dock toward the *Sea Turtle Remains*
 [G 31.86,46.33 Darkshore]Swim underwater \\ Loot the *Sea Turtle Remains* \\ [QC4681,1 Washed Ashore]

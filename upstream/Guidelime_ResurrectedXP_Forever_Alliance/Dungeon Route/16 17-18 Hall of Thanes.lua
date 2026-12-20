@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 17-18 Hall of Thanes][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 18-19 Ruins of Lordaeron]
 [A Skyborne][G 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Get the [P Ironforge] flight path[TAR1573-]
@@ -12,8 +12,7 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Gnome,Skyborne][G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Turn in [QT96392 Farsen's Watch]
 [A Human,Dwarf,Gnome,Skyborne][G 77.9,62.3 Dun Morogh]Kill *Dark Iron Spies*. Loot them for the *Dark Iron Map* \\ Use the *Dark Iron Map* to start the quest \\ Accept [QA96391 Underground Map][UI274268-]
 [A Human,Dwarf,Gnome,Skyborne][G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Turn in [QT96391 Underground Map] \\ Accept [QA96393 Old Ironforge Incursion]
-[A Gnome,Hunter][OC][L 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Turn in [QT96390 Nip 'Em in the Bud]
-[A Skyborne][OC][L 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Turn in [QT96390 Nip 'Em in the Bud]
+[A Human,Dwarf,Gnome,Skyborne][OC][L 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Turn in [QT96390 Nip 'Em in the Bud]
 [OC][G 43.09,51.93,10 Ironforge][G 46.58,53.23,10 Ironforge][G 46.7,60.04,10 Ironforge][G 47.32,47.89,10 Ironforge]Follow the lime waypoints in order
 [OC][G 37.53,53.38,10 Ironforge]Travel down into Old Ironforge via *King Magni's* room
 [OC]Start looking for a group for the Hall of Thanes
@@ -39,7 +38,7 @@ Loot the *Dwarven Heirlooms* on the ground through the Hall of Thanes \\ [QC9640
 [OC][G 35.47,51.91,10 Ironforge]Return to *Afadra Dunwall* up the ramp
 [G 32.66,47.66 Ironforge]Talk to *Afadra Dunwall* \\ Turn in [QT96394 The Restless Dead]
 [OC][G 40.05,49.61,10 Ironforge][G 47.72,49.5,10 Ironforge][G 46.29,59.68,10 Ironforge]Follow the lime waypoints in order
-[OC][G 43.56,51.79,10 Ironforge]Travel up to ramp to toward *King Magni Bronzebeard*
+[OC][G 43.56,51.79,10 Ironforge]Travel up the ramp toward *King Magni Bronzebeard*
 [G 39.08,56.19 Ironforge]Talk to *King Magni Bronzebeard* \\ Turn in [QT96393 Old Ironforge Incursion] \\ Turn in [QT98423 The Treaty of Understanding]
 [A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells[TAR258098-]
 [A Paladin][G 23.14,6.15 Ironforge]Talk to *Brandur Ironhammer* \\ [T]Train your class spells[TAR5149-]

@@ -47,10 +47,10 @@ Guidelime.registerGuide([==[
 [OC][L 58.8,59 Feralas]Tuer *Ours Ferpoils*, *Vieils ours Ferpoils* et *Singes Groddocs*. Les fouiller pour leurs *Foies* \\ [QC1452,2 Le Kocktail Kalimdor de Rhapsody] \\ [QC1452,3 Le Kocktail Kalimdor de Rhapsody]
 [OC][G 45.07,44.89,150 Feralas]Nager jusqu'au continent
 [G 53.5,55.47 Feralas]Tuer *Yétis Griffes farouches*, *Enragés Griffes farouches* et *Griffes farouches massifs*. Les fouiller pour leurs *Peaux de yéti épaisses* \\ [QC2821,1 La marque de la qualité]
+[O][L 53.35,55.7 Feralas]Parler à *Robot guidé OOX-22/FE* \\ Rendre [QT2766 Trouvez OOX-22/FE !]
+[O][L 53.35,55.7 Feralas]Parler à *Robot guidé OOX-22/FE* \\ Accepter [QA2767 Sauvez OOX-22/FE !] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
+[O][L 45.67,43.38 Feralas]Escorter *Robot guidé OOX-22/FE* en lieu sûr \\ Cette quête peut être difficile. Vous devrez affronter des vagues de 3/4 monstres. Ignorer cette étape si c'est trop dur \\ [QC2767,1 Sauvez OOX-22/FE !]
 [A IT8705]Utiliser *Balise de détresse OOX-22/FE* pour lancer la quête \\ Accepter [QA2766 Trouvez OOX-22/FE !][UI8705-]
-[OC][L 53.35,55.7 Feralas]Parler à *Robot guidé OOX-22/FE* \\ Rendre [QT2766 Trouvez OOX-22/FE !]
-[OC][L 53.35,55.7 Feralas]Parler à *Robot guidé OOX-22/FE* \\ Accepter [QA2767 Sauvez OOX-22/FE !] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
-[OC][L 45.67,43.38 Feralas]Escorter *Robot guidé OOX-22/FE* en lieu sûr \\ Cette quête peut être difficile. Vous devrez affronter des vagues de 3/4 monstres. Ignorer cette étape si c'est trop dur \\ [QC2767,1 Sauvez OOX-22/FE !]
 [OR][G 53.66,74.36,10 Feralas][L 55.91,76.03 Feralas]Fouiller *Oeuf d'hippogriffe* dans un nid \\ Récupérer [CI8564,1][QA2741-]
 [G 59.54,63.13,60 Feralas][G 59.48,66.77 Feralas][G 61.02,56.1,60 Feralas][L 61.7,73.09 Feralas][L 59.11,69.93 Feralas]Tuer *Chamans Gordunnis*, *Démonistes Gordunnis* et *Brutes Gordunnis* \\ Priorité : tuer *Chamans Gordunnis*. Vous devrez peut-être tuer d'autres *Ogres Gordunnis* pour forcer l'apparition de *Chamans Gordunnis* \\ [QC2982,2 Les Plateaux sauvages] \\ [QC2982,1 Les Plateaux sauvages] \\ [QC2982,3 Les Plateaux sauvages]
 [OC][L 58.4,55.57 Feralas][L 57.29,54.1 Feralas][L 55.4,53.49 Feralas][L 56.94,60.64 Feralas][L 59.28,60.55 Feralas]Tuer *Ours Ferpoils*, *Vieils ours Ferpoils* et *Singes Groddocs*. Les fouiller pour leurs *Foies* \\ [QC1452,2 Le Kocktail Kalimdor de Rhapsody] \\ [QC1452,3 Le Kocktail Kalimdor de Rhapsody]
@@ -112,7 +112,6 @@ Guidelime.registerGuide([==[
 [A Priest][OC][L 37.9,82.74 Darnassus]Parler à *Jandria* \\ [T]Apprendre vos sorts de classe[TAR4091-]
 [G 39.26,92.84,10 Darnassus][G 41.83,85.62 Darnassus]Parler à *Gracina Forcesprit* à l'étage \\ Rendre [QT4267 L'ascension des silithides]
 [G 39.09,81.58 Darnassus]Parler à *Tyrande Murmevent* \\ Rendre [QT2972 Justice de châtiment]
-[A Skyborne][O][L 39.09,81.58 Darnassus]Parler à *Tyrande Murmevent* pour votre présentation. \\ [QC93963,4 À la découverte de l'Alliance]
 [O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Acheter ceux des objets suivants que vous voulez pour vos rendus futurs. Cocher cette étape une fois vos achats faits, ou si vous passez l'hôtel des ventes \\ Vérifier votre banque pour *Crocs de gorille* avant d'en acheter : vous en avez peut-être déjà trouvé \\ *Collier tribal troll* \\ *Croc de gorille* \\ *Cristal de puissance rouge* \\ *Cristal de puissance vert* \\ *Cristal de puissance bleu* \\ *Cristal de puissance jaune* \\ Récupérer [CI9259,5] \\ Récupérer [CI2799,10] \\ Récupérer [CI11186,7] \\ Récupérer [CI11185,7] \\ Récupérer [CI11184,7] \\ Récupérer [CI11188,7][TAR8669-][TAR8723-]
 [A Warrior][OC][L 58.72,34.92 Darnassus]Parler à *Arias'ta Chantelame* \\ [T]Apprendre vos sorts de classe[TAR4087-]
 [A Rogue][OC][L 37,21.92 Darnassus]Parler à *Syurna* \\ [T]Apprendre vos sorts de classe[TAR4163-]

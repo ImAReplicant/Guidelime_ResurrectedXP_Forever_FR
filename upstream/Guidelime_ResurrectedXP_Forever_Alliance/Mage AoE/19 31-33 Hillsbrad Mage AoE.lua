@@ -14,12 +14,12 @@ Guidelime.registerGuide([==[
 [G 10.85,55.9 Wetlands]Talk to *Harlo Barnaby* \\ Accept [QA472 Fall of Dun Modr]
 [G 15.49,23.5 Wetlands]Run up the back of the ship. Kill Captain Halyndor. Don't cast on him when he has the green shield around him, as it reflects spells \\ [QC290,1 Lifting the Curse]
 [G 14.36,24.04 Wetlands]Swim under the ship on the north side. Open the grey strongbox \\ Turn in [QT290 Lifting the Curse] \\ Accept [QA292 The Eye of Paleth]
-[G 47.49,46.92 Wetlands]Right click on the catapult \\ Turn in [QT465 Nek'rosh's Gambit]
+[G 47.49,46.92 Wetlands]Clear nearby mobs first so they don't interrupt the cast. \\ Click on the *Dragonmaw Catapult* and finish the cast to turn in the quest. \\ Turn in [QT465 Nek'rosh's Gambit]
 [G 49.8,18.26 Wetlands]Talk to *Longbraid the Grim* \\ Turn in [QT472 Fall of Dun Modr]
 [G 49.9,18.23 Wetlands]Talk to *Rhag Garmason* \\ Accept [QA631 The Thandol Span]
 [G 51.28,7.96 Wetlands]Go into the doorway at the bridge. Avoid fighting mobs \\ Loot the corpse on the bottom floor \\ Turn in [QT631 The Thandol Span] \\ Accept [QA632 The Thandol Span]
 [G 49.9,18.23 Wetlands]Talk to *Rhag Garmason* \\ Turn in [QT632 The Thandol Span] \\ Accept [QA633 The Thandol Span]
-[G 43.99,88.24,40 Arathi Highlands][G 42.91,91.46,20 Arathi Highlands][G 43.24,92.64 Arathi Highlands]Cross the bridge into Arathi. Get on the edge of the broken bridge, then cast Slow Fall on yourself with the feather you took out the bank earlier. Jump across \\ If you failed the jump, skip this quest \\ Accepting this quest will start a 15 minute timer. Be quick and focused \\ Talk to *Foggy MacKreel* \\ Accept [QA647 MacKreel's Moonshine]
+[OC][G 43.99,88.24,40 Arathi Highlands][G 42.91,91.46,20 Arathi Highlands][G 43.24,92.64 Arathi Highlands]Cross the bridge into Arathi. Get on the edge of the broken bridge, then cast Slow Fall on yourself with the feather you took out the bank earlier. Jump across \\ If you failed the jump, skip this quest \\ Accepting this quest will start a 15 minute timer. Be quick and focused \\ Talk to *Foggy MacKreel* \\ Accept [QA647 MacKreel's Moonshine]
 [G 44.29,92.89 Arathi Highlands]Loot the letter near the dwarf corpse underwater \\ Collect 1x *Waterlogged Envelope* \\ Accept [QA637 Sully Balloo's Letter]
 [OC][G 52.5,90.4,45 Arathi Highlands]Swim east toward the ramp here
 [G 48.87,88.14 Arathi Highlands]Click on the Wagon \\ [QC633,1 The Thandol Span]
@@ -28,7 +28,7 @@ Guidelime.registerGuide([==[
 [G 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Turn in [QT690 Malin's Request]
 [OC][G 46.34,47.03 Arathi Highlands][V]Buy potions from Drovnar if you want
 [G 45.73,46.1 Arathi Highlands]Get the [P Refuge Pointe] flight path
-[OC][G 19.72,29.04,40 Arathi Highlands][G 50.71,58.76,15 Hillsbrad Foothills][G 52.09,58.7 Hillsbrad Foothills]Run to Southshore, into the inn, then into the basement. If you fail the timed quest, abandon it and skip this step \\ If Guidelime brings back the earlier line that accepts *MacKreel's Moonshine* once you abandon it: tick that line off \\ Talk to *Brewmeister Bilger* \\ Turn in [QT647 MacKreel's Moonshine]
+[OC][G 19.72,29.04,40 Arathi Highlands][G 50.71,58.76,15 Hillsbrad Foothills][G 52.09,58.7 Hillsbrad Foothills]Run to Southshore, into the inn, then into the basement. If you fail the timed quest, abandon it and skip this step \\ Talk to *Brewmeister Bilger* \\ Turn in [QT647 MacKreel's Moonshine]
 [G 51.89,58.68 Hillsbrad Foothills]go back upstairs \\ Talk to *Chef Jessen* \\ Accept [QA555 Soothing Turtle Bisque]
 [G 50.34,59.05 Hillsbrad Foothills]Go back out the Inn \\ Talk to *Phin Odelic* \\ Accept [QA659 Hints of a New Plague?]
 [G 49.47,58.73 Hillsbrad Foothills]Talk to *Marshal Redpath* \\ Accept [QA500 Crushridge Bounty]
@@ -70,7 +70,8 @@ Hearth to [H Darkshire] \\ Buy food/water if needed
 [G 43.1,28,24 Hillsbrad Foothills][G 43.9,31.4,24 Hillsbrad Foothills][G 44.1,29,24 Hillsbrad Foothills][G 43.6,30.2,24 Hillsbrad Foothills][G 43,32.9,24 Hillsbrad Foothills][G 41.6,31.9,24 Hillsbrad Foothills][G 45.1,28.3,24 Hillsbrad Foothills][G 45.2,25.2,24 Hillsbrad Foothills][G 46.3,31.9,24 Hillsbrad Foothills]Loot the lighter, highlighted shards of granite against the wall. There can only be 2-3 up at a time (so you'll likely backtrack for spawns) \\ AoE the Yetis in the area \\ [QC689,1 A King's Tribute]
 [G 35.25,23.37 Hillsbrad Foothills]AoE Lions that you see. Focus on the Hulking ones if possible \\ [QC564,1 Costly Menace] \\ [QC564,2 Costly Menace]
 [G 18.36,51.3,100 Alterac Mountains][G 36.9,20.14,100 Alterac Mountains]Run along the shore, AoEing turtles for their meat \\ Collect [CI3712,10]
-Hearth to Southshore \\ [V]Buy up to 120 level 35 drink from the Innkeeper
+Hearth to [H Southshore]
+[OC][L 51.17,58.93 Hillsbrad Foothills][V]Buy up to 120 level 35 drink from *Innkeeper Anderson* if needed.[TAR2352-]
 [G 51.89,58.68 Hillsbrad Foothills]At the back of the Inn \\ Talk to *Chef Jessen* \\ Turn in [QT555 Soothing Turtle Bisque]
 [G 49.47,58.73 Hillsbrad Foothills]Talk to *Marshal Redpath* \\ Turn in [QT500 Crushridge Bounty]
 [G 48.14,59.1 Hillsbrad Foothills]Inside the keep \\ Talk to *Magistrate Henry Maleb* \\ Turn in [QT505 Syndicate Assassins] \\ Turn in [QT510 Foreboding Plans]

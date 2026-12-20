@@ -6,8 +6,8 @@ Guidelime.registerGuide([==[
 [G 74.18,9.37 Ironforge]Talk to *Krom Stoutarm* \\ Accept [QA1360 Reclaimed Treasures]
 [G 74.64,11.74 Ironforge]Talk to *Prospector Stormpike* \\ Accept [QA2398 The Lost Dwarves] \\ Accept [QA707 Ironband Wants You!]
 [OC][G 55.5,47.74 Ironforge]Go to the marked location \\ (Skip if you are already in Loch Modan or Badlands)
-[OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan[TAR1573-]
-[O][L 37.07,49.38 Loch Modan]Talk to *Ghak Healtouch* \\ Accept [QA17 Uldaman Reagent Run] \\ (Requires *Badlands Reagent Run* already completed)
+[L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F Loch Modan][TAR1573-]
+[O][G 37.07,49.38 Loch Modan]Talk to *Ghak Healtouch* \\ Accept [QA17 Uldaman Reagent Run] \\ (Requires *Badlands Reagent Run* already completed)
 [G 36.5,48.35,15 Loch Modan][G 37.07,49.38 Loch Modan]Talk to *Ghak Healtouch* \\ This quest is a prerequisite that requires killing mobs in Badlands for a follow up quest in Uldaman. If you wish to not complete it, skip this step \\ Accept [QA2500 Badlands Reagent Run]
 [OC][G 65.93,65.62,80 Loch Modan]Travel to Ironband's Excavation Site
 [G 65.93,65.62 Loch Modan]Talk to *Prospector Ironband* \\ Turn in [QT707 Ironband Wants You!] \\ Accept [QA738 Find Agmond]
@@ -33,23 +33,21 @@ Guidelime.registerGuide([==[
 [G 35.55,23.51 Badlands]Loot *Krom Stoutarm's Treasure* on the ground \\ This is completed OUTSIDE of Uldaman \\ [QC1360,1 Reclaimed Treasures]
 [G 37.9,10.6 Badlands]Talk to *Hammertoe Grez* \\ Turn in [QT722 Amulet of Secrets] \\ Accept [QA723 Prospect of Faith]
 [G 35.22,12.65,55 Badlands]Loot the *Carved Stone Urns* on the ground \\ Collect all four urns in the tunnels outside the Uldaman instance \\ [QC704,1 Agmond's Fate]
-[O]Loot the *Magenta Fungus Caps* on the ground \\ [QC17,1 Uldaman Reagent Run]
 [OC][G 35.22,10.26 Badlands]Zone into Uldaman
 Talk to *Baelog* \\ Turn in [QT2398 The Lost Dwarves] \\ Accept [QA2240 The Hidden Chamber]
 [OC]Open *Baelog's Chest*. Loot it for the *Gni'kiv Medallion* \\ Kill *Revelosh*. Loot him for *The Shaft of Tsol* \\ Note other party members can loot these items, and then combine them to create the *Staff of Prehistoria*. Only one person in the group needs to do this \\ Collect [CI7740,1] \\ Collect [CI7741,1][UI7740-][UI7741-]
 Use the *Gni'kiv Medallion* and *The Shaft of Tsol* to combine them into the *Staff of Prehistoria* \\ Use the *Staff of Prehistoria* on the *Keystone* to summon *Ironaya* \\ Kill *Ironaya*. Run into the Hidden Chamber she came from after \\ [QC2240,1 The Hidden Chamber][UI7740-][UI7741-][UI7733-]
-[OC]Loot the *Magenta Fungus Caps* on the ground \\ [QC17,1 Uldaman Reagent Run]
 Kill *Archaedas* \\ Click *The Discs of Norgannon* \\ Accept [QA2278 The Platinum Discs]
 Talk to *Lore Keeper of Norgannon* \\ [QC2278,1 The Platinum Discs]
 Click *The Discs of Norgannon* \\ Turn in [QT2278 The Platinum Discs] \\ Accept [QA2279 The Platinum Discs]
 [OC]Zone out of Uldaman together as a group to turn in quests in Badlands. The closest exit is the Uldaman backdoor \\ (Skip if you are already in Badlands)
 [G 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Turn in [QT709 Solution to Doom]
-[OC][L 42.39,52.93 Badlands]Talk to *Rigglefuzz* \\ Turn in [QT2418 Power Stones]
+[OC][G 42.39,52.93 Badlands]Talk to *Rigglefuzz* \\ Turn in [QT2418 Power Stones]
 [OC]Abandon Power Stones if you did not complete it or if you don't plan on running Uldaman again \\ (If Guidelime brings back the earlier line that accepts *Power Stones* once you abandon it: tick that line off)
 [G 53.42,43.39 Badlands]Talk to *Prospector Ryedol* \\ Turn in [QT723 Prospect of Faith] \\ Accept [QA724 Prospect of Faith]
 [OC][G 46.78,78.09 Loch Modan][L 49.52,9.83 Badlands]Travel to Loch Modan
 [G 65.93,65.62 Loch Modan]Talk to *Prospector Ironband* \\ Turn in [QT704 Agmond's Fate]
-[OC][L 37.07,49.38 Loch Modan]Talk to *Ghak Healtouch* \\ Turn in [QT17 Uldaman Reagent Run]
+[A IT8047>11][G 37.07,49.38 Loch Modan]Talk to *Ghak Healtouch* \\ Turn in [QT17 Uldaman Reagent Run] \\ Tick this step if you did not finish *Uldaman Reagent Run*.
 [L 33.94,50.95 Loch Modan][TAR1572-]Talk to *Thorgrum Borrelson* \\ Fly to [F Ironforge]
 [G 69.93,18.55 Ironforge]Talk to *High Explorer Magellas* \\ Turn in [QT2279 The Platinum Discs] \\ Accept [QA2439 The Platinum Discs]
 [G 74.64,11.74 Ironforge]Talk to *Prospector Stormpike* \\ Turn in [QT2240 The Hidden Chamber]

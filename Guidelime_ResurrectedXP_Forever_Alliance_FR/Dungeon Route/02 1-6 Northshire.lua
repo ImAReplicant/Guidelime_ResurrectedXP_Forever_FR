@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 1-6 Comté-du-Nord][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 6-11 Forêt d'Elwynn]
 [A NightElf,Dwarf,Gnome,Skyborne][OC]Vous avez choisi un guide prévu pour les humains. Choisir la même zone de départ que celle où vous commencez
@@ -83,13 +83,12 @@ Guidelime.registerGuide([==[
 [A Rogue,Warlock][G 48.17,42.94 Elwynn Forest]Parler à *Adjoint Willem* \\ Rendre [QT18 La confrérie des voleurs] (choisir la récompense 1) \\ Accepter [QA3903 Milly Osworth] \\ Accepter [QA6 La prime pour Garrick Padfoot]
 [A Priest][G 48.17,42.94 Elwynn Forest]Parler à *Adjoint Willem* \\ Rendre [QT18 La confrérie des voleurs] (choisir la récompense 2) \\ Accepter [QA3903 Milly Osworth] \\ Accepter [QA6 La prime pour Garrick Padfoot]
 [A Mage][G 48.17,42.94 Elwynn Forest]Parler à *Adjoint Willem* \\ Rendre [QT18 La confrérie des voleurs] (choisir la récompense 5) \\ Accepter [QA3903 Milly Osworth] \\ Accepter [QA6 La prime pour Garrick Padfoot]
+[OC][L 47.19,32.18 Elwynn Forest]Parler à *Kelsey Fond* \\ Rendre [QT91745 Consultant en minage] \\ Accepter [QA91752 Un peu de recul]
+[OC][L 49.21,28 Elwynn Forest]Tuer *Trouve-qui-brille Narf*. Le fouiller pour *Sac de livres « d'images »* \\ [QC91752,1 Un peu de recul]
 [A Paladin][A IT5579][OC]Équiper *Marteau de guerre de la milice*[UI5579-]
 [A Rogue][A IT2224][OC]Équiper *Dague de la milice* \\ (si c'est une amélioration)[UI2224-]
 [A Warrior][A IT1161][OC]Équiper *Epée courte de la milice*[UI1161-]
-[OC][G 47.63,32.07,20 Elwynn Forest]Entrer dans la mine d'Echo Ridge
-[OC][L 47.19,32.18 Elwynn Forest]Parler à *Kelsey Fond* \\ Rendre [QT91745 Consultant en minage] \\ Accepter [QA91752 Un peu de recul]
-[OC][L 49.21,28 Elwynn Forest]Tuer *Trouve-qui-brille Narf*. Le fouiller pour *Sac de livres « d'images »* \\ [QC91752,1 Un peu de recul]
-[OC]Tuer *Travailleurs kobolds* et *Ouvriers kobolds*. Les fouiller pour leurs *Livres dérobés* \\ [QC91743,1 Rongeurs retors]
+[OC][G 47.63,32.07,10 Elwynn Forest]Entrer dans la mine d'Echo Ridge
 [G 47.78,31.54,30 Elwynn Forest]Tuer *Travailleurs kobolds* dans la mine d'Echo Ridge \\ [QC21,1 La bataille de la Crête aux échos]
 [G 47.78,31.54,30 Elwynn Forest]Tuer *Travailleurs kobolds* et *Ouvriers kobolds*. Les fouiller pour leurs *Livres dérobés* \\ [QC91743,1 Rongeurs retors]
 [OC][L 49.21,28 Elwynn Forest]Tuer *Trouve-qui-brille Narf*. Le fouiller pour *Sac de livres « d'images »* \\ [QC91752,1 Un peu de recul]
@@ -111,13 +110,13 @@ Guidelime.registerGuide([==[
 [A Dwarf,Gnome,NightElf,Skyborne,Hunter,Rogue][G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* à l'intérieur \\ Rendre [QT21 La bataille de la Crête aux échos] (choisir la récompense 1)
 [A Human,Priest,Shaman,Mage,Warlock,Druid][G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* à l'intérieur \\ Rendre [QT21 La bataille de la Crête aux échos] (choisir la récompense 3) \\ Accepter [QA54 Rapport pour Comté-de-l'Or] \\ Accepter [QA96627 L'aventurière]
 [A Dwarf,Gnome,NightElf,Skyborne,Priest,Shaman,Mage,Warlock,Druid][G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* à l'intérieur \\ Rendre [QT21 La bataille de la Crête aux échos] (choisir la récompense 3)
-[O][L 49.6,40.41 Elwynn Forest]Parler à *Frère Paxton* \\ Rendre [QT91743 Rongeurs retors] \\ Accepter [QA91745 Consultant en minage]
+[O][G 49.6,40.41 Elwynn Forest]Parler à *Frère Paxton* \\ Rendre [QT91743 Rongeurs retors] \\ Accepter [QA91745 Consultant en minage] \\ Si vous ignorez la chaîne Consultant en minage, cocher cette étape.
 [A Priest,Mage][OC][G 49.6,41.6,15 Elwynn Forest]Passer par ce point de passage
 [A Priest,Mage][OC][G 48.9,41.3,10 Elwynn Forest]Monter à l'étage
 [A Priest,Mage][G 49.47,41.59 Elwynn Forest]Parler à *Frère Neals* à l'étage \\ Rendre [QT3905 Manifeste des vendanges] (choisir la récompense 1)
 [A Human,Priest][G 49.81,39.49 Elwynn Forest]Parler à *Prêtresse Anetta* à l'intérieur \\ Accepter [QA5623 Au service de la Lumière]
-[OC][G 47.63,32.07,20 Elwynn Forest]Entrer dans la mine d'Echo Ridge
 [OC][G 47.19,32.18 Elwynn Forest]Parler à *Kelsey Fond* \\ Rendre [QT91745 Consultant en minage] \\ Accepter [QA91752 Un peu de recul]
+[OC][G 47.63,32.07,10 Elwynn Forest]Entrer dans la mine d'Echo Ridge
 [OC][L 49.21,28 Elwynn Forest]Tuer *Trouve-qui-brille Narf*. Le fouiller pour *Sac de livres « d'images »* \\ [QC91752,1 Un peu de recul]
 [A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes* \\ (uniquement si vous êtes sur Un peu de recul)[TAR6491-]
 [OC][G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* à l'intérieur \\ Rendre [QT91752 Un peu de recul] \\ Accepter [QA91758 Suivez ce Kobold !]

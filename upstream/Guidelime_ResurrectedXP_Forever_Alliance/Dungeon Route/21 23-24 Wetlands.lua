@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 23-24 Wetlands][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 24-28 Duskwood/Redridge/Stockades]
 [OC]Abandon any of the quests you were unable to finish from Deadmines \\ Abandon The Defias Brotherhood \\ Abandon Red Silk Bandanas \\ Abandon Underground Assault \\ Abandon Oh Brother. . . \\ Abandon Collecting Memories
@@ -8,15 +8,15 @@ Guidelime.registerGuide([==[
 [G 7.95,56.38 Wetlands]Talk to *Dewin Shimmerdawn* \\ [V]Buy as many *Healing Potions* that are available \\ This is a limited supply item. Skip this step if *Dewin Shimmerdawn* doesn't have any[TAR1453-]
 [G 8.36,58.53 Wetlands]Talk to *Karl Boran* \\ Accept [QA279 Claws from the Deep]
 [A Paladin,Shaman,Mage][OC][G 9.49,59.69 Wetlands]Go to the marked location
-[A Paladin,Shaman,Mage][OC][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to [F]Ironforge[TAR1571-]
-[A Paladin,Shaman,Mage][A IT5352][OC][L 50.83,5.61 Ironforge]Talk to *Gerrig Bonegrip* \\ Use the *Book: The Powers Below* to start the quest \\ Accept [QA968 The Powers Below] \\ Turn in [QA968-][QT968 The Powers Below][UI5352-]
+[A Paladin,Shaman,Mage][OC][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to [F Ironforge][TAR1571-]
+[A Paladin,Shaman,Mage][A IT5352][OC][L 50.83,5.61 Ironforge]Talk to *Gerrig Bonegrip* \\ Use the *Book: The Powers Below* to start the quest \\ Accept [QA968 The Powers Below] \\ Turn in [QT968 The Powers Below][UI5352-]
 [A Paladin][G 23.14,6.15 Ironforge]Talk to *Brandur Ironhammer* \\ [T]Train your class spells[TAR5149-]
 [A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells[TAR258098-]
 [A Mage][G 27.18,8.6 Ironforge]Talk to *Dink* \\ [T]Train your class spells[TAR7312-]
 [A Mage][G 25.5,7.08 Ironforge]Talk to *Milstaff Stormeye* \\ [T]Train *Teleport: Ironforge*[TAR2489-]
 [A Mage][G 31.33,27.8 Ironforge]Talk to *Ginny Longberry* \\ Buy 3 *Rune of Teleportation* from her \\ Collect [CI17031,3][TAR5151-]
 [A Paladin,Shaman,Mage][OC][G 55.51,47.75 Ironforge]Go to the marked location
-[A Paladin,Shaman,Mage][OC][L 55.51,47.75 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Wetlands[TAR1573-]
+[A Paladin,Shaman,Mage][OC][L 55.51,47.75 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F Wetlands][TAR1573-]
 [G 10.89,59.66 Wetlands]Talk to *First Mate Fitzsimmons* \\ Accept [QA288 The Third Fleet] \\ Accept [QA463 The Greenwarden]
 [G 10.69,60.95 Wetlands]Talk to *Innkeeper Helbrek* \\ Set your Hearthstone to [S Menethil Harbor][TAR1464-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 10.69,60.95 Wetlands]Talk to *Innkeeper Helbrek* \\ Buy a *Flagon of Dwarven Honeymead* \\ [QC288,1 The Third Fleet]
@@ -79,11 +79,10 @@ Guidelime.registerGuide([==[
 [A Shaman][G 65.77,76.54 Wetlands]Talk to *Hervdana Saegrund* \\ Turn in [QT94497 Call of Water] \\ Accept [QA94499 Call of Water]
 [A Warrior,Rogue][OC]Hearth to [H Menethil Harbor] \\ Buy food if needed \\ (Only if your Hearthstone is ready)
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Hearth to [H Menethil Harbor] \\ Buy food/water if needed \\ (Only if your Hearthstone is ready)
-[A Hunter][OC][L 10.84,60.44 Wetlands]Talk to *Archaeologist Flagongut* up stairs \\ Turn in [QT943 The Absent Minded Prospector] \\ (Only if The Absent Minded Prospector is complete) \\ (Only if you are in Deepwater Tavern)
 [OC]Return to Menethil Harbor
 [G 11.89,58.83 Wetlands]Talk to *Caitlin Grassman* \\ Turn in [QT98282 Alchemical Hazards]
-[OC][L 11.8,57.99 Wetlands]Talk to *Sida* \\ Turn in [QT470 Digging Through the Ooze]
-[A Hunter][OC][L 10.84,60.44 Wetlands]Talk to *Archaeologist Flagongut* up stairs \\ Turn in [QT943 The Absent Minded Prospector] \\ (Only if The Absent Minded Prospector is complete)
+[A Hunter][O][L 11.8,57.99 Wetlands]Talk to *Sida* \\ Turn in [QT470 Digging Through the Ooze]
+[A Hunter][O][L 10.84,60.44 Wetlands]Talk to *Archaeologist Flagongut* up stairs \\ Turn in [QT943 The Absent Minded Prospector] \\ (Only if The Absent Minded Prospector is complete)
 [G 8.36,58.53 Wetlands]Talk to *Karl Boran* \\ Turn in [QT279 Claws from the Deep]
 [G 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Turn in [QT484 Young Crocolisk Skins]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][TAR1571-]Talk to *Shellei Brondir* \\ Fly to [F Ironforge]

@@ -16,14 +16,14 @@ Guidelime.registerGuide([==[
 [OC][G 63.54,69.13,12 Stormwind City]Go via this waypoint
 [OC][G 63.88,69.08,10 Stormwind City]Travel toward *Woo Ping*
 [G 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train *Daggers*[TAR11867-]
-[A Human,Gnome][OC][G 63.91,69.96,12 Stormwind City][G 68.75,73.77,20 Stormwind City]Follow the lime waypoints in order
-[A Human,Gnome][OC][G 70.95,72.5,10 Stormwind City]Travel toward *Dungar*
+[A Human,Gnome,Skyborne][OC][G 63.91,69.96,12 Stormwind City][G 68.75,73.77,20 Stormwind City]Follow the lime waypoints in order
+[A Human,Gnome,Skyborne][OC][G 70.95,72.5,10 Stormwind City]Travel toward *Dungar*
 [A Human][G 70.95,72.5 Stormwind City]Talk to *Dungar* \\ Turn in [QT6261 Dungar Longdrink] \\ Accept [QA6285 Return to Lewis]
 [A Human][OC][L 70.95,72.5 Stormwind City]Talk to *Dungar* \\ Fly to [F]Westfall[TAR352-]
-[A Gnome][G 70.95,72.5 Stormwind City]Talk to *Dungar* \\ Get the [P Stormwind City] flight path[TAR352-]
-[A Gnome][OC][G 70.7,75.1,12 Stormwind City]Go via this waypoint
-[A Gnome][OC][G 70.14,82.92,40 Stormwind City]Drop down to the ledge below *Dungar*
-[A Gnome][OC][G 32.1,50.32,40 Elwynn Forest]Exit Stormwind
+[A Gnome,Skyborne][G 70.95,72.5 Stormwind City]Talk to *Dungar* \\ Get the [P Stormwind City] flight path[TAR352-]
+[A Gnome,Skyborne][OC][G 70.7,75.1,12 Stormwind City]Go via this waypoint
+[A Gnome,Skyborne][OC][G 70.14,82.92,40 Stormwind City]Drop down to the ledge below *Dungar*
+[A Gnome,Skyborne][OC][G 32.1,50.32,40 Elwynn Forest]Exit Stormwind
 [A Gnome][G 28.98,61.5 Elwynn Forest]Use *Jennea's Flask* at the waterfall \\ This has a 5 second cast time \\ [QC1861,1 Mirror Lake][UI7207-]
 [G 59.95,19.35 Westfall][G 59.91,19.41 Westfall]Talk to *Farmer Furlbrow* and *Verna* \\ Accept [QA64 The Forgotten Heirloom] \\ Accept [QA109 Report to Gryan Stoutmantle] \\ Accept [QA36 Westfall Stew] \\ Accept [QA151 Poor Old Blanchy]
 [A Gnome][OC]Open the *Sacks of Oats* on the ground. Loot them for *Handfuls of Oats* \\ This has a 5 second cast time \\ [QC151,1 Poor Old Blanchy]
@@ -31,7 +31,7 @@ Guidelime.registerGuide([==[
 [A Gnome][OC][G 53.54,31.72,60 Westfall]AoE *Harvest Watchers* and *Harvest Golems*. Loot them for their *Flasks of Oil* and *Hops* \\ Remember to *Flamestrike*/*Arcane Explosion* AoE now \\ [QC9,1 The Killing Fields] \\ Collect [CI814,5] \\ Collect [CI1274,5]
 [A Gnome][OC]AoE *Young Goretusks*. Loot them for their *Goretusk Livers* and *Goretusk Snouts* \\ AoE *Young Fleshrippers*. Loot them for their *Stringy Vulture Meat* \\ Collect [CI723,8] \\ Collect [CI731,3] \\ Collect [CI729,3]
 [A Human][G 56.33,47.52 Westfall][G 57,47.17 Westfall]Talk to *Gryan* and then *Lewis* inside \\ Accept [QA65 The Defias Brotherhood] \\ Turn in [QT6285 Return to Lewis]
-[A NightElf,Dwarf,Skyborne][G 56.33,47.52 Westfall][G 56.42,47.62 Westfall]Talk to *Gryan Stoutmantle* and *Captain Danuvin* \\ Accept [QA65 The Defias Brotherhood] \\ Accept [QA102 Patrolling Westfall]
+[A NightElf,Dwarf,Skyborne][G 56.33,47.52 Westfall][G 56.42,47.62 Westfall]Talk to *Gryan Stoutmantle* and *Captain Danuvin* \\ Turn in [QT109 Report to Gryan Stoutmantle] \\ Accept [QA65 The Defias Brotherhood] \\ Accept [QA12 The People's Militia] \\ Accept [QA102 Patrolling Westfall]
 [A Gnome][G 56.33,47.52 Westfall][G 56.42,47.62 Westfall]Talk to *Gryan* and *Danuvin* \\ Turn in [QT109 Report to Gryan Stoutmantle] \\ Accept [QA65 The Defias Brotherhood] \\ Accept [QA12 The People's Militia] \\ Accept [QA102 Patrolling Westfall]
 [G 53.98,52.99 Westfall]Talk to *Galiaan* \\ Accept [QA153 Red Leather Bandanas]
 [OC][L 52.86,53.72 Westfall]Talk to *Heather* \\ Buy up to 45 *Melon Juice* at 1s each, as your budget allows. \\ Collect [CI1205,45][TAR8931-]
@@ -55,9 +55,9 @@ Guidelime.registerGuide([==[
 [G 30.02,86.02 Westfall]Talk to *Grayson* \\ Accept [QA103 Keeper of the Flame] \\ Turn in [QT103 Keeper of the Flame] (choose reward 1) \\ Turn in [QT104 The Coastal Menace] (choose reward 3)
 [OC]AoE *Defias Knuckledusters* and *Defias Highwaymen*. Loot them for their *Red Leather Bandanas* \\ Be careful as the *Defias Highwaymen* cast *Backstab* (deals double damage from behind) \\ [QC153,1 Red Leather Bandanas]
 [G 44.62,80.26 Westfall]Talk to *Grimbooze* \\ Accept [QA117 Thunderbrew] \\ Turn in [QT117 Thunderbrew]
+[OC][G 48.77,77.7,60 Westfall][G 51.73,74.67,60 Westfall][G 52.56,72.87,60 Westfall]AoE *Defias Knuckledusters* and *Defias Highwaymen*. Loot them for their *Red Leather Bandanas* \\ Be careful as the *Defias Highwaymen* cast *Backstab* (deals double damage from behind) \\ [QC153,1 Red Leather Bandanas]
 [OC][L 52.08,71.94 Westfall]Travel toward the end of The Dagger Hills
 [OC][L 44.54,34.71 Westfall]Travel toward The Molsen Farm
-[OC][G 48.77,77.7,60 Westfall][G 51.73,74.67,60 Westfall][G 52.56,72.87,60 Westfall]AoE *Defias Knuckledusters* and *Defias Highwaymen*. Loot them for their *Red Leather Bandanas* \\ Be careful as the *Defias Highwaymen* cast *Backstab* (deals double damage from behind) \\ [QC153,1 Red Leather Bandanas]
 [OC][L 44.54,34.71 Westfall]Open *Sacks of Oats* for *Poor Old Blanchy* [QC151 Poor Old Blanchy]. Loot Goretusks for livers and snouts and Fleshrippers for meat [CI723,8][CI731,3][CI729,3]. At the Molsen Farm, kill any *Harvest Watchers* you still need [QC9 The Killing Fields]. On the approach, keep any *Red Leather Bandanas* you loot [CI829,15-].
 [G 48.74,20.79 Westfall]AoE *Defias Trappers* and *Defias Smugglers*. Loot them for their *Red Leather Bandanas* \\ Be careful as the *Defias Trappers* cast *Backstab* and *Net* \\ Skip this step if you're not at least 10/15 on both *Defias Trappers* and *Defias Smugglers* \\ *Red Leather Bandanas* (1 is enough for now) \\ [QC12,1 The People's Militia] \\ [QC12,2 The People's Militia]
 [OC][G 48.74,20.79,60 Westfall]AoE *Defias Trappers* and *Defias Smugglers*. Loot them for their *Red Leather Bandanas* \\ Be careful as the *Defias Trappers* cast *Backstab* and *Net* \\ [QC153,1 Red Leather Bandanas]

@@ -28,6 +28,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][G 52.25,28 Tanaris]Aller à l'endroit indiqué
 [A Hunter][OC][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Brûlepatte affamée* bientôt[TAR9985-]
 [G 52.36,26.9 Tanaris]Parler à *Gruzouille Sautelevier* \\ Accepter [QA3022 À manipuler avec soin]
+[G 52.3,26.9 Tanaris]Parler à *Jhordy Lanforge* \\ Accepter [QA97536 Déchets gnomes]
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Rendre [QT2864 Tran'rek]
 [A IT5862<1][OC][L 52.3,28.92 Tanaris][G 52.3,28.92 Tanaris]Parler à *Vribleronce* et retirer *Lance-hydroglycérine* pour *La sécurité d'abord* si vous l'avez déposé à la banque. \\ Si le booster n'est pas dans votre banque, cocher cette étape pour continuer sans le rendu. \\ Retirer [CI5862,1][TAR7799-]
 [G 50.96,27.24 Tanaris]Parler à *Shreev* \\ Rendre [QT1188 La sécurité d'abord] \\ Si vous reportez le rendu parce que le booster manque, cocher cette étape.
@@ -54,16 +55,19 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Reprendre votre familier principal à l'écurie \\ Cocher le rappel d'apprentissage de Ruée quand vous reprenez votre familier.[TAR9985-]
 [G 66.56,22.26 Tanaris]Parler à *Hautaine Lamodiste* \\ Accepter [QA8365 Ohé, des chapeaux de pirate !]
 [G 66.99,22.35 Tanaris]Parler à *Yeh'kinya* \\ Accepter [QA3520 Esprits de Hurleurs]
-[G 67.06,23.89 Tanaris][G 67.11,23.98 Tanaris]Parler à *Chef de la sécurité Vizisanie* et *Stoley* \\ Accepter [QA8366 Le racket des Mers du sud] \\ Rendre [QT2872 Les dettes de Stoley] \\ Accepter [QA2873 Chargement de Stoley]
+[G 67.06,23.89 Tanaris][G 67.11,23.98 Tanaris]Parler à *Chef de la sécurité Vizisanie* et *Stoley* \\ Accepter [QA8366 Le racket des Mers du sud] \\ Accepter [QA97530 Collecte chez les Cognedunes] \\ Rendre [QT2872 Les dettes de Stoley] \\ Accepter [QA2873 Chargement de Stoley]
 [G 67.59,23.15 Tanaris]Parler à *Maître des quais Pétivape*. \\ Rendre [QT95296 Transport et manutention] \\ Accepter [QA95383 Transport et manutention]
 [G 67.37,23.98 Tanaris]Parler à *Tazzik confronté*. \\ Rendre [QT95383 Transport et manutention] \\ Accepter [QA95312 Recouvrement]
 [G 51.65,27.83 Tanaris]Parler à *Fizbuz Mithril*. \\ Rendre [QT95312 Recouvrement] \\ Accepter [QA95321 Les gains de Tazzik]
 [G 67.36,23.98 Tanaris]Vaincre *Tazzik confronté*. Lui parler d'abord s'il n'est pas hostile \\ [QC95321,1 Les gains de Tazzik]
 [G 67.36,23.98 Tanaris]Parler à *Tazzik confronté*. \\ Rendre [QT95321 Les gains de Tazzik]
+[OC]Utiliser *Caisse de déchets radioactifs* toutes les 30 secondes pendant que vous faites la quête suivante \\ [QC97536,1 Déchets gnomes][UI278194-]
 [OC]Tuer les *Rocs* croisés pour *Gésiers de roc* en chassant les bandits Wastewander. Ne pas faire de trajet séparé. [QC1452,1 Le Kocktail Kalimdor de Rhapsody]
 [G 63.93,31.6 Tanaris][L 60.14,23.42 Tanaris]Tuer *Bandits Bats-le-désert* et *Larrons Bats-le-désert*. Les fouiller pour leurs *Outres de Bat-le-désert* \\ [QC1690,1 Châtier les Bat-le-désert] \\ [QC1690,2 Châtier les Bat-le-désert] \\ [QC1707,1 Prime de la poche à eau]
 [G 63.93,31.6 Tanaris]Tuer *Bandits Bats-le-désert* et *Larrons Bats-le-désert*. [QC1690,1 Châtier les Bat-le-désert] \\ [QC1690,2 Châtier les Bat-le-désert]
+[G 52.46,28.51 Tanaris]Utiliser *Caisse de déchets radioactifs* toutes les 30 secondes \\ Faire cela en retournant vers Gadgetzan. Vous devez les poser un peu à l'écart de Gadgetzan \\ [QC97536,1 Déchets gnomes][UI278194-]
 [OC][G 52.3,28.92 Tanaris]Aller à l'endroit indiqué
 [OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Déposer les objets suivants à la banque : \\ *Rapport sur la bière brune du Sot* \\ *Gésier de roc* (si vous en avez)[TAR7799-]
 [G 52.46,28.51 Tanaris][G 52.49,28.45 Tanaris]Parler à *Ingénieur en chef Vizisanie* et *Opérateur du robinet Trimballot* \\ Rendre [QT1690 Châtier les Bat-le-désert] \\ Rendre [QT1707 Prime de la poche à eau]
+[G 52.3,26.9 Tanaris]Parler à *Jhordy Lanforge* \\ Rendre [QT97536 Déchets gnomes]
 ]==], "RestedXP Forever Speedrun (A) FR")

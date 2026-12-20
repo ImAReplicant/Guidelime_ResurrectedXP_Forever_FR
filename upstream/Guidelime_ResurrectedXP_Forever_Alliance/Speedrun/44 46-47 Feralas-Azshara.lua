@@ -47,10 +47,10 @@ Guidelime.registerGuide([==[
 [OC][L 58.8,59 Feralas]Kill *Ironfur Bears*, *Grizzled Ironfur Bears* and *Groddoc Apes*. Loot them for their *Livers* \\ [QC1452,2 Rhapsody's Kalimdor Kocktail] \\ [QC1452,3 Rhapsody's Kalimdor Kocktail]
 [OC][G 45.07,44.89,150 Feralas]Swim to the mainland
 [G 53.5,55.47 Feralas]Kill *Feral Scar Yetis*, *Enraged Feral Scars* and *Hulking Feral Scars*. Loot them for their *Thick Yeti Hides* \\ [QC2821,1 The Mark of Quality]
+[O][L 53.35,55.7 Feralas]Talk to the *Homing Robot OOX-22/FE* \\ Turn in [QT2766 Find OOX-22/FE!]
+[O][L 53.35,55.7 Feralas]Talk to the *Homing Robot OOX-22/FE* \\ Accept [QA2767 Rescue OOX-22/FE!] \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
+[O][L 45.67,43.38 Feralas]Escort the *Homing Robot OOX-22/FE* to safety \\ This quest can be hard. You have to fight waves of 3/4 mobs along the way. Skip this step if its too difficult \\ [QC2767,1 Rescue OOX-22/FE!]
 [A IT8705]Use the *OOX-22/FE Distress Beacon* to start the quest \\ Accept [QA2766 Find OOX-22/FE!][UI8705-]
-[OC][L 53.35,55.7 Feralas]Talk to the *Homing Robot OOX-22/FE* \\ Turn in [QT2766 Find OOX-22/FE!]
-[OC][L 53.35,55.7 Feralas]Talk to the *Homing Robot OOX-22/FE* \\ Accept [QA2767 Rescue OOX-22/FE!] \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
-[OC][L 45.67,43.38 Feralas]Escort the *Homing Robot OOX-22/FE* to safety \\ This quest can be hard. You have to fight waves of 3/4 mobs along the way. Skip this step if its too difficult \\ [QC2767,1 Rescue OOX-22/FE!]
 [OR][G 53.66,74.36,10 Feralas][L 55.91,76.03 Feralas]Loot a *Hippogryph Egg* from a nest \\ Collect [CI8564,1][QA2741-]
 [G 59.54,63.13,60 Feralas][G 59.48,66.77 Feralas][G 61.02,56.1,60 Feralas][L 61.7,73.09 Feralas][L 59.11,69.93 Feralas]Kill *Gordunni Shamans*, *Gordunni Warlocks* and *Gordunni Brutes* \\ Prioritize killing *Gordunni Shamans*. You may need to kill other *Gordunni Ogres* to force *Gordunni Shamans* to spawn \\ [QC2982,2 The High Wilderness] \\ [QC2982,1 The High Wilderness] \\ [QC2982,3 The High Wilderness]
 [OC][L 58.4,55.57 Feralas][L 57.29,54.1 Feralas][L 55.4,53.49 Feralas][L 56.94,60.64 Feralas][L 59.28,60.55 Feralas]Kill *Ironfur Bears*, *Grizzled Ironfur Bears* and *Groddoc Apes*. Loot them for their *Livers* \\ [QC1452,2 Rhapsody's Kalimdor Kocktail] \\ [QC1452,3 Rhapsody's Kalimdor Kocktail]
@@ -112,7 +112,6 @@ Guidelime.registerGuide([==[
 [A Priest][OC][L 37.9,82.74 Darnassus]Talk to *Jandria* \\ [T]Train your class spells[TAR4091-]
 [G 39.26,92.84,10 Darnassus][G 41.83,85.62 Darnassus]Talk to *Gracina Spiritmight* up stairs \\ Turn in [QT4267 Rise of the Silithid]
 [G 39.09,81.58 Darnassus]Talk to *Tyrande Whisperwind* \\ Turn in [QT2972 Doling Justice]
-[A Skyborne][O][L 39.09,81.58 Darnassus]Speak with *Tyrande Whisperwind* about your introduction. \\ [QC93963,4 Exploring the Alliance]
 [O][L 56.25,54.04 Darnassus][L 56.37,51.82 Darnassus]Talk to a *Darnassus Auctioneer* \\ Buy any of the following items you want for later turn-ins. Tick this step when you are done shopping or if you are skipping the auction house \\ Remember to check your bank for *Gorilla Fangs* before you buy any as you may have found some earlier \\ *Troll Tribal Necklace* \\ *Gorilla Fang* \\ *Red Power Crystal* \\ *Green Power Crystal* \\ *Blue Power Crystal* \\ *Yellow Power Crystal* \\ Collect [CI9259,5] \\ Collect [CI2799,10] \\ Collect [CI11186,7] \\ Collect [CI11185,7] \\ Collect [CI11184,7] \\ Collect [CI11188,7][TAR8669-][TAR8723-]
 [A Warrior][OC][L 58.72,34.92 Darnassus]Talk to *Arias'ta Bladesinger* \\ [T]Train your class spells[TAR4087-]
 [A Rogue][OC][L 37,21.92 Darnassus]Talk to *Syurna* \\ [T]Train your class spells[TAR4163-]

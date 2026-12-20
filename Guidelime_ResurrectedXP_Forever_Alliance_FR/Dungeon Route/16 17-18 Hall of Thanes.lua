@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 17-18 Hall of Thanes][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 18-19 Ruines de Lordaeron]
 [A Skyborne][G 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le [P Ironforge] point de vol[TAR1573-]
@@ -12,8 +12,7 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Gnome,Skyborne][G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96392 Le guet de Farsen]
 [A Human,Dwarf,Gnome,Skyborne][G 77.9,62.3 Dun Morogh]Tuer *Espions sombrefer*. Les fouiller pour *Carte sombrefer* \\ Utiliser *Carte sombrefer* pour lancer la quête \\ Accepter [QA96391 La carte souterraine][UI274268-]
 [A Human,Dwarf,Gnome,Skyborne][G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96391 La carte souterraine] \\ Accepter [QA96393 Incursion dans le Vieux Forgefer]
-[A Gnome,Hunter][OC][L 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96390 Étouffer le mal dans l'œuf]
-[A Skyborne][OC][L 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96390 Étouffer le mal dans l'œuf]
+[A Human,Dwarf,Gnome,Skyborne][OC][L 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96390 Étouffer le mal dans l'œuf]
 [OC][G 43.09,51.93,10 Ironforge][G 46.58,53.23,10 Ironforge][G 46.7,60.04,10 Ironforge][G 47.32,47.89,10 Ironforge]Suivre les points de passage lime dans l'ordre
 [OC][G 37.53,53.38,10 Ironforge]Descendre dans le vieux Forgefer par la salle *du roi Magni*
 [OC]Commencer à chercher un groupe pour le Hall of Thanes

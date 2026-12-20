@@ -7,6 +7,34 @@ où la version amont est celle de l'addon anglais (`## Version` de son `.toc`).
 La section d'une version est lue par les joueurs : les détails d'outillage (`glossaire/`, `tools/`, `CI`,
 `RAPPORT-`) vont dans le corps du commit, pas ici.
 
+## [1.10.2-fr.1] — 2026-12-20
+
+Guides anglais mis à jour : nouveau donjon **la Prison d'Alcaz**, nouvelles zones Forever, plages de
+niveaux revues. La traduction française suit et **plus aucun texte anglais ne reste** dans les guides.
+
+### Nouveau
+- Guides de **la Prison d'Alcaz** (quêtes de donjon 30-50 et route Azshara 53-54) et des **quêtes de
+  donjon de Shaper's Terrace** (50-60).
+- Routes : **Feralas/Zul'Farrak** (46-48, à la place de Tanaris/Zul'Farrak et Feralas),
+  **Gangrebois/Berceau-de-l'Hiver** (55-56), **Maleterres de l'Ouest** (52-52 et 57-58), et les
+  guides speedrun Azshara 52, Gangrebois 52-53, Azshara/Gangrebois 53, Gangrebois/Berceau-de-l'Hiver
+  54-55, Maleterres de l'Ouest 56-57.
+- Plages de niveaux ajustées : Riverglades 38-40, Mont Hyjal 57-60, Loch Modan 14-16,
+  Tanaris/Un'Goro/Maraudon 49-51, Strangleronce 51-51, Gorges des Sillons de feu 51-52.
+
+### Traduit
+- Les 385 instructions restées en anglais : consignes (« Utiliser X près de la ligne tellurique »,
+  « Fouiller X sur Y », « Attirer X séparément »), conditions (« uniquement si… », « ignorer si vous
+  êtes déjà à… ») et rappels de trajet.
+- Les noms de points de vol (Reflet-de-Lune, Rut'theran), les titres de guides, 38 titres de quêtes
+  et 84 noms du contenu Forever (objets, PNJ, lieux).
+
+### Corrigé
+- PNJ **Sully McLeary** (le guide anglais écrit « McCleary ») et **Daewyn Lame-chantante**.
+- Objets et lieux nommés comme dans le jeu : *Charme du Crépuscule*, *Bracelet brillamment poli*,
+  *Massette fânécorce*, *Potion d'invulnérabilité limitée*, *Eclats stellaires*, la fosse aux
+  scories, le fort des Ombres, la Cicatrice glissante, le village de Pluie-d'Étoiles.
+
 ## [1.9.3-fr.3] — 2026-12-19
 
 ### Corrigé

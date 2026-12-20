@@ -47,14 +47,14 @@ Guidelime.registerGuide([==[
 [G 77.5,74.52,55 Elwynn Forest]Kill *Prowlers* and *Young Forest Bears* \\ [QC52,1 Protect the Frontier] \\ [QC52,2 Protect the Frontier]
 [G 73.97,72.18 Elwynn Forest]Talk to *Guard Thomas* \\ Turn in [QT52 Protect the Frontier] \\ Turn in [QT71 Report to Thomas] \\ Accept [QA39 Deliver Thomas' Report] \\ Accept [QA109 Report to Gryan Stoutmantle]
 [G 76.5,71.9 Elwynn Forest]Talk to *Ormin Pelford* \\ Turn in [QT91733 Downstream]
-[O]If you looted *Croaky's Head*, travel to Ridgepoint Tower
-[O][L 84.75,79.32 Elwynn Forest]Talk to *Merell Ross* \\ Turn in [QT91740 Croaky's Head]
+[OC]If you looted *Croaky's Head*, travel to Ridgepoint Tower
+[OC][L 84.75,79.32 Elwynn Forest]Talk to *Merell Ross* \\ Turn in [QT91740 Croaky's Head]
 [OC][G 12.31,69.6 Redridge Mountains]Travel to Redridge Mountains
 [G 10.37,71.26 Redridge Mountains]Talk to *Guard Parker* \\ Accept [QA244 Encroaching Gnolls]
 [G 25.65,60 Redridge Mountains]Talk to *Deputy Feldon* \\ Be careful of high level mobs en route \\ Turn in [QT244 Encroaching Gnolls]
 [L 25.5,59.42 Redridge Mountains][TAR931-]Talk to *Ariena Stormfeather* \\ Get the Redridge Mountains flight path \\ Fly to [F Stormwind]
 [G 63.16,74.41 Stormwind City]Talk to *Morgan Pestle* \\ Turn in [QT61 Shipment to Stormwind] (choose reward 1) \\ We choose the *Explosive Rockets* as the reward. It deals decent damage, and can be used for "Split pulling" which is incredibly useful \\ Click here for video reference on "Split pulling". It is a short video and invaluable to learn: https://www.youtube.com/watch?v=H-IwZ6P-ldY
-[G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Westfall: \\ If you don't want to or can't do this, skip this step \\ *Stringy Vulture Meat* \\ *Murloc Eye* \\ *Goretusk Snout* \\ *Okra* \\ *Goretusk Liver* \\ Collect [CI729,3] \\ Collect [CI730,3] \\ Collect [CI731,3] \\ Collect [CI732,3] \\ Collect [CI723,8][TAR15659-]
+[O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Westfall: \\ If you don't want to or can't do this, skip this step \\ *Stringy Vulture Meat* \\ *Murloc Eye* \\ *Goretusk Snout* \\ *Okra* \\ *Goretusk Liver* \\ Collect [CI729,3] \\ Collect [CI730,3] \\ Collect [CI731,3] \\ Collect [CI732,3] \\ Collect [CI723,8][TAR15659-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Go via this waypoint
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Travel to The Slaughtered Lamb and go downstairs
 [A Warlock][G 39.89,84.19 Stormwind City]Talk to *Ursula Deline* \\ [T]Train your class spells[TAR5495-]
@@ -78,8 +78,8 @@ Guidelime.registerGuide([==[
 [G 34.66,84.48 Elwynn Forest]Talk to *Ma Stonefield* \\ Turn in [QT88 Princess Must Die!]
 [A Dwarf,Paladin][G 27,86.7,70 Elwynn Forest]Kill *Riverpaw Runts* and *Riverpaw Outrunners*. Loot them for *Linen Cloth* \\ Ensure you have 10 *Linen Cloth* for your upcoming Paladin class quest \\ Collect [CI2589,10]
 [OC][G 59.95,19.35 Westfall]Travel to Westfall
-[G 59.95,19.35 Westfall]Talk to *Farmer Furlbrow* \\ Turn in [QT184 Furlbrow's Deed]
 [G 59.95,19.35 Westfall][G 59.92,19.42 Westfall]Talk to *Farmer Furlbrow* and *Verna Furlbrow* \\ Accept [QA64 The Forgotten Heirloom] \\ Accept [QA151 Poor Old Blanchy] \\ Accept [QA36 Westfall Stew]
+[O][L 59.95,19.35 Westfall]Talk to *Farmer Furlbrow* \\ Turn in [QT184 Furlbrow's Deed]
 [G 56.04,31.23 Westfall]Talk to *Farmer Saldean* \\ Accept [QA9 The Killing Fields]
 [G 56.4,30.5 Westfall]Talk to *Salma Saldean* \\ Turn in [QT36 Westfall Stew] \\ Accept [QA38 Westfall Stew] \\ Accept [QA22 Goretusk Liver Pie]
 [OC][L 56.4,30.5 Westfall]Talk to *Salma Saldean* \\ Turn in [QT38 Westfall Stew]

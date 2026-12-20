@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 1-6 Shadowglen][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 6-11 Teldrassil]
 [A Human,Dwarf,Gnome,Skyborne][OC]You have selected a guide meant for Night Elves. You should choose the same starter zone that you start in
@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [A Druid][G 61.77,42.55 Teldrassil]Kill *Young Nightsabers* and *Young Thistle Boars* \\ [QC456,1 The Balance of Nature] \\ [QC456,2 The Balance of Nature]
 [A Druid][OC]Make sure that you have at least 1 silver 2 copper worth of vendor trash, you can count your staff that vendors for 9c
 [G 60.9,41.96 Teldrassil][G 59.92,42.47 Teldrassil]Talk to *Dirania Silvershine* and *Melithar Staghelm* \\ Accept [QA4495 A Good Friend] \\ Accept [QA458 The Woodland Protector]
-[A Priest][G 59.6,40.7 Teldrassil]Talk to *Dellylah* \\ Vendor trash \\ Buy 15 *Refreshing Spring Water* \\ Collect [CI159,15][TAR6091-]
+[A Priest][O][L 59.6,40.7 Teldrassil]Talk to *Dellylah* \\ Vendor trash \\ Buy up to 15 *Refreshing Spring Water* (buy what you can afford and tick this off after a partial purchase) \\ Collect [CI159,15][TAR6091-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][L 62,42.6 Teldrassil]Kill *Young Nightsabers* and *Young Thistle Boars* \\ [QC456,1 The Balance of Nature] \\ [QC456,2 The Balance of Nature]
 [A Warrior][G 59.31,41.09 Teldrassil]Talk to *Keina* \\ [V]Vendor trash[TAR3589-]
 [A Warrior][G 59.64,38.44 Teldrassil]Talk to *Alyissia* \\ [T]Train *Battle Shout*[TAR3593-]

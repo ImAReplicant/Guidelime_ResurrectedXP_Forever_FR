@@ -8,7 +8,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][OC]Hearth to [H Auberdine] if your hearthstone is ready and bound there. Otherwise, travel to Menethil Harbor and take the boat to Auberdine.
 [A Druid][OC][L 48.11,67.35 Moonglade]Talk to *Sindrayl* \\ Fly to [F Auberdine] in Darkshore. If the flight is unavailable, take the Druid flight with *Silva Fil'naveth* [L 44.15,45.23 Moonglade] to Rut'theran Village and take the boat to Auberdine.[TAR10897-]
 [G 35.3,44,270 Darkshore]Reach Auberdine. If you are deliberately skipping this town, tick this step.
-[O]Abandon Underground Assault \\ Abandon Oh Brother. . . \\ Abandon Collecting Memories
+[O]Abandon Underground Assault \\ Abandon Oh Brother. . . \\ Abandon Collecting Memories \\ Abandon Old Ironforge Incursion
 [G 37.21,44.22 Darkshore]Click the *Wanted Poster* \\ Accept [QA4740 WANTED: Murkdeep!]
 [G 37.32,43.64 Darkshore]Talk to *Barithras Moonshade* \\ Accept [QA948 Onu]
 [G 37.44,41.83 Darkshore]Talk to *Archaeologist Hollee* \\ Accept [QA729 The Absent Minded Prospector]
@@ -48,13 +48,11 @@ Escort *Prospector Remtravel* through the Excavation \\ This quest is VERY diffi
 [O][G 43.56,76.29 Darkshore]Talk to *Onu* \\ Turn in [QT951 Mathystra Relics]
 [G 43.56,76.29 Darkshore]Talk to *Onu* \\ Turn in [QT950 Return to Onu]
 [G 44.4,76.42 Darkshore]Talk to *Kerlonian Evershade* to start the escort \\ Skip this step if he is not there. It can take up to 25 minutes for him to respawn \\ This is a timed quest, you have to escort him to his bag in 20 minutes \\ Accept [QA5321 The Sleeper Has Awakened]
-[G 44.38,76.3 Darkshore]Open *Kerlonian's Chest*. Loot it for the *Horn of Awakening* \\ [QC5321,1 The Sleeper Has Awakened]
 [OC][L 27.26,35.58 Ashenvale]*Kerlonian* will follow you and occasionally help in combat. Make sure you don't lose him as he will stop moving when he falls asleep. Reach his bag before the quest timer expires. \\ Use the *Horn of Awakening* whenever *Kerlonian* falls asleep while standing next to him to wake him up \\ Avoid running on the main road as much as possible. Enemies will only spawn if you're on the road \\ (If you took The Sleeper Has Awakened)[UI13536-]
 [OC][L 45,85.3 Darkshore]Travel toward *Volcor* in the Cave
 [OC][L 45,85.3 Darkshore]Talk to *Volcor* \\ Turn in [QT993 A Lost Master] \\ Accept [QA995 Escape Through Stealth]
-[OC][L 45,85.3 Darkshore]Talk to *Volcor* \\ Accept [QA995 Escape Through Stealth]
 [O][L 44.44,84.69 Darkshore]Wait out the RP \\ [QC995,1 Escape Through Stealth]
-[G 41.76,90.02 Darkshore]Escort *Kerlonian* to his bag in Darkshore \\ Use the *Horn of Awakening* whenever *Kerlonian* falls asleep next to him \\ Avoid running on the main road as much as possible. Enemies will only spawn if you're on the road \\ [QC5321,2 The Sleeper Has Awakened][UI13536-]
+[G 41.76,90.02 Darkshore]Escort *Kerlonian* to his bag in Darkshore \\ Use the *Horn of Awakening* whenever *Kerlonian* falls asleep next to him \\ Avoid running on the main road as much as possible. Enemies will only spawn if you're on the road \\ [QC5321,1 The Sleeper Has Awakened][UI13536-]
 [OC][G 29.7,13.6 Ashenvale]Travel south to Ashenvale
 [G 27.26,35.58 Ashenvale]Talk to *Liladris Moonriver* \\ Turn in [QT5321 The Sleeper Has Awakened]
 [G 26.19,38.69 Ashenvale]Talk to *Delgren the Purifier* \\ Turn in [QT967 The Tower of Althalaxx] \\ Accept [QA970 The Tower of Althalaxx]
