@@ -36,7 +36,7 @@ NAME = re.compile(r"\*([^*]+)\*")
 QUEST_TAG = re.compile(r"^(Q[AATCS])([0-9/?]+)((?:,[0-9]*)?)(\s*)(.*)$")
 XP_TAG = re.compile(r"^(XP)\s*(\d+)([+\-.]?)(\d*)\s*(.*)$")
 GUIDE_TAG = re.compile(r"^(NX|LI|N)(\s*)(.*)$")
-FR_SUFFIX = "-fr.1"  # suffixe de la version FR, a bumper avec le guide
+FR_SUFFIX = "-fr.2"  # suffixe de la version FR, a bumper avec le guide
 # projets : CurseForge https://www.curseforge.com/wow/addons/guidelime-resurrectedxp-forever-alliance-fr
 #            Wago      https://addons.wago.io/addons/guidelime-resurrectedxp-forever-alliance-fr
 WEBSITE = "https://github.com/ImAReplicant/Guidelime_ResurrectedXP_Forever_FR"
@@ -641,6 +641,134 @@ def strip_wow_codes(text):
     return text.replace("|", "")
 
 
+# un {N} est substitue par position : l'ordre des {N} du FR doit suivre celui de la cle EN.
+# Ces trois signaux d'inversion sont des avertissements, pas des erreurs (voir ordre_suspect).
+POSSESSIF_EN = re.compile(r"\{N\}['\u2019]s?\s+(?:[A-Za-z'-]+\s+){0,3}\{N\}")
+GENITIF_FIN = re.compile(r"(?:^|\s)(?:de|des|du|d'|de la|de l')\s*$")
+VERBES = {"kill": "tuer", "cast": "lancer", "use": "utiliser", "loot": "fouiller",
+          "summon": "invoquer", "buy": "acheter", "sell": "vendre", "open": "ouvrir",
+          "hunt": "chasser", "accept": "accepter", "click": "cliquer", "abandon": "abandonner",
+          "learn": "apprendre", "talk": "parler", "turn": "rendre", "hand": "rendre",
+          "escort": "escorter", "collect": "récupérer", "mine": "miner", "delete": "supprimer",
+          "equip": "équiper", "bring": "apporter", "take": "prendre", "find": "trouver",
+          "finish": "finir", "complete": "terminer", "destroy": "détruire", "wait": "attendre",
+          "tick": "cocher", "skip": "ignorer"}
+QUETE = {"abandonner", "accepter", "rendre", "terminer", "finir"}
+OBJET = {"supprimer", "détruire", "équiper", "acheter", "vendre", "fouiller", "utiliser",
+         "ouvrir", "miner", "cliquer"}
+
+
+def _radical(mot):
+    """« lancent », « lancer », « lancé » se rejoignent ; idem « killing » / « kill »,
+    « equipping » / « equip », « d'utiliser » / « utiliser »."""
+    r = re.sub(r"(ings?|ed|es|s|er|ant|é|ée|és|ez|e)$", "", mot.lower().rsplit("'", 1)[-1])
+    r = re.sub(r"(.)\1$", r"\1", r)
+    return r or mot.lower()
+
+
+VERBE_EN = {_radical(k): v for k, v in VERBES.items()}
+GROUPE_FR = dict([(_radical(v), "quete") for v in QUETE] +
+                 [(_radical(v), "objet") for v in OBJET])
+GROUPE_EN = {_radical(k): GROUPE_FR[_radical(v)] for k, v in VERBES.items()
+             if _radical(v) in GROUPE_FR}
+CONNUS_EN = set(VERBE_EN)
+CONNUS_FR = {_radical(v) for v in VERBES.values()}
+
+
+def _verbe_avant(txt, connus):
+    """Verbe connu le plus proche avant un {N} : « qu'apres avoir equipe » se lit « equiper ».
+    Fenetre de 6 mots : au-dela, le verbe d'un autre {N} se melangerait a celui-ci."""
+    for mot in reversed(re.findall(r"[A-Za-zÀ-ÿ']+", txt)[-6:]):
+        r = _radical(mot)
+        if r in connus:
+            return r
+    return ""
+
+
+def ordre_suspect(cle, fr):
+    """L'ordre des {N} du FR a-t-il ete inverse par rapport a la cle EN ? Trois signaux :
+    possessif anglais adjacent, role quete/objet croise, verbes croises entre deux {N}.
+    Un possessif anglais ne peut pas se rendre par « {N} de {N} » : la substitution par
+    position mettrait le possesseur devant, donc toute genitive devant un {N} est suspecte."""
+    if cle.count("{N}") < 2 or fr.count("{N}") != cle.count("{N}"):
+        return False
+    ks = [m.start() for m in re.finditer(r"\{N\}", cle)]
+    vs = [m.start() for m in re.finditer(r"\{N\}", fr)]
+    if POSSESSIF_EN.search(cle) and any(GENITIF_FIN.search(fr[:v]) for v in vs):
+        return True
+    en = [_verbe_avant(cle[max(0, k - 45):k], CONNUS_EN) for k in ks]
+    tr = [_verbe_avant(fr[max(0, v - 45):v], CONNUS_FR) for v in vs]
+    for mot_en, mot_fr in zip(en, tr):
+        ge, gf = GROUPE_EN.get(mot_en), GROUPE_FR.get(mot_fr)
+        if ge and gf and ge != gf:
+            return True
+    for i in range(len(en)):
+        for j in range(i + 1, len(en)):
+            attendu_i, attendu_j = VERBE_EN.get(en[i]), VERBE_EN.get(en[j])
+            if attendu_i and attendu_j and _radical(attendu_i) == tr[j] \
+                    and _radical(attendu_j) == tr[i] and tr[i] != tr[j]:
+                return True
+    return False
+
+
+def selftest_ordre():
+    """Le controle d'ordre attrape les inversions connues et laisse passer les autres."""
+    for cle, fr in [
+        ("Be aware of {N}' {N} damage, they can also heal with {N}",
+         "Attention aux dégâts de {N} infligés par {N}, ils peuvent aussi se soigner avec {N}"),
+        ("Be aware of {N}' {N} ability. You can take 200 damage instantly from their melee hits",
+         "Attention à la capacité {N} de {N}. Leurs coups de mêlée peuvent infliger 200 dégâts "
+         "instantanément"),
+        ("You can LoS (Line of Sight) the {N}' {N} around the sunken ship to avoid taking its "
+         "damage",
+         "Vous pouvez LoS {N} de {N} autour du navire coulé pour éviter ses dégâts"),
+        ("You can LoS (Line of Sight) the {N}' {N} around the sunken ship to avoid taking its "
+         "damage",
+         "Vous pouvez LoS les {N} des {N} autour du navire coulé pour éviter leurs dégâts"),
+        ("Only after turning in or permanently abandoning {N}, delete {N} from your bags. Keep it "
+         "and tick/skip this step if {N} is still in your quest log.",
+         "Ne supprimer {N} de vos sacs qu'après avoir rendu ou définitivement abandonné {N}. "
+         "Le garder et cocher cette étape si {N} est encore dans votre journal."),
+        ("Only after equipping the {N}, delete the {N} from your bags (keep them if you skipped "
+         "the purchase)",
+         "Ne supprimer {N} de vos sacs qu'après avoir équipé {N} (les garder si vous avez sauté "
+         "l'achat)"),
+        # faux positif assume : les deux verbes sont volontairement croises par « qu'apres avoir »
+        ("Only after equipping the {N}, delete the {N} from your bags (keep them if you skipped "
+         "the purchase)",
+         "Supprimer {N} de vos sacs après avoir équipé {N} (les garder si vous avez sauté "
+         "l'achat)"),
+    ]:
+        assert ordre_suspect(cle, fr), cle
+    for cle, fr in [
+        ("Wait for {N}'s diversion roleplay to finish if the plans are still guarded, then click "
+         "{N} on the ground",
+         "Attendre la fin du roleplay de diversion de {N} si les plans sont encore gardés, puis "
+         "cliquer sur {N} au sol"),
+        ("Talk to {N} and {N}", "Parler à {N} et {N}"),
+        ("Kill {N}. Loot them for {N}", "Tuer {N}. Les fouiller pour {N}"),
+        ("Buy {N} from {N}", "Acheter {N} chez {N}"),
+        ("Be aware of {N}' {N} damage, they can also heal with {N}",
+         "Attention : les {N} infligent des dégâts avec {N} ; ils peuvent aussi se soigner avec "
+         "{N}"),
+        ("Be aware of {N}' {N} ability. You can take 200 damage instantly from their melee hits",
+         "Attention : les {N} peuvent lancer {N}. Leurs coups de mêlée peuvent infliger 200 dégâts "
+         "instantanément"),
+        ("You can LoS (Line of Sight) the {N}' {N} around the sunken ship to avoid taking its "
+         "damage",
+         "Vous pouvez LoS les {N} autour du navire coulé pour éviter leurs {N}"),
+        ("Only after turning in or permanently abandoning {N}, delete {N} from your bags. Keep it "
+         "and tick/skip this step if {N} is still in your quest log.",
+         "Après avoir rendu ou définitivement abandonné {N}, supprimer {N} de vos sacs. La garder "
+         "et cocher cette étape si {N} est encore dans votre journal."),
+        ("Only after equipping the {N}, delete the {N} from your bags (keep them if you skipped "
+         "the purchase)",
+         "Après avoir équipé {N}, supprimer {N} de vos sacs (les garder si vous avez sauté "
+         "l'achat)"),
+    ]:
+        assert not ordre_suspect(cle, fr), cle
+
+
 def selftest_heuristiques():
     """Pluriels, possessifs et comparaison des noms anglais."""
     t = Translator()
@@ -898,6 +1026,7 @@ def selftest():
     selftest_merge_trad()
     selftest_aucune_ecriture()
     selftest_preuves()
+    selftest_ordre()
     print("selftest : OK")
 
 
@@ -939,6 +1068,13 @@ def main():
         for b in t.bad[:20]:
             print("   ", b)
         return 1
+
+    # avertissement seulement : un {N} inverse peut etre une tournure volontaire, la relecture tranche
+    suspects = [c for c, fr in t.clauses.items() if ordre_suspect(c, fr)]
+    if suspects:
+        print("ordre des {N} suspect (avertissement) :", len(suspects))
+        for c in suspects[:20]:
+            print("   ", c)
 
     for d, entries in plan.items():
         outdir = os.path.join(OUT, d)

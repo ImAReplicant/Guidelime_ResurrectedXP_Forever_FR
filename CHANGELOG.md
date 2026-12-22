@@ -7,6 +7,19 @@ où la version amont est celle de l'addon anglais (`## Version` de son `.toc`).
 La section d'une version est lue par les joueurs : les détails d'outillage (`glossaire/`, `tools/`, `CI`,
 `RAPPORT-`) vont dans le corps du commit, pas ici.
 
+## [1.10.2-fr.2] — 2026-12-22
+
+### Corrigé
+- Sombrivage, quête *La recherche de Gyromast* : les consignes de combat nomment de nouveau les
+  bons adversaires et les bons sorts — « les *Oracles Grisebrumes* infligent des dégâts avec
+  *Éclair* », « les *Clampants des récifs déchaînés* peuvent lancer *Rosser* » — et l'astuce pour
+  éviter les éclairs se lit « LoS les *Oracles Grisebrumes* autour du navire coulé pour éviter
+  leurs *Éclairs* ».
+- Les deux rappels d'inventaire disent enfin quoi faire de quoi : « Après avoir rendu ou
+  définitivement abandonné *La vengeance de Gyromast*, supprimer *Clé de Gyromast* de vos sacs »
+  et, à Dun Morogh, « Après avoir équipé *Dagues de lancer équilibrées*, supprimer *Petit couteau
+  de lancer* de vos sacs ».
+
 ## [1.10.2-fr.1] — 2026-12-20
 
 Guides anglais mis à jour : nouveau donjon **la Prison d'Alcaz**, nouvelles zones Forever, plages de
