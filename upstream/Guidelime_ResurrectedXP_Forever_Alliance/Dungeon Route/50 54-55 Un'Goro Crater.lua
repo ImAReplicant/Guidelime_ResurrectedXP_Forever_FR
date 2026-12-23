@@ -9,12 +9,12 @@ Guidelime.registerGuide([==[
 [G 52.71,45.92 Tanaris]Talk to *Marvon Rivetseeker* \\ Turn in [QT3444 The Stone Circle]
 [L 51.01,29.34 Tanaris][TAR7823-]Talk to *Bera Stonehammer* \\ Fly to Un'Goro [F Marshal's Refuge]
 [G 43.95,7.14 Un'Goro Crater][G 43.89,7.24 Un'Goro Crater]Talk to *Williden Marshal* and *Hol'anyee Marshal* \\ Accept [QA3881 Expedition Salvation] \\ Accept [QA3883 Alien Ecology]
-[A IT11186>6][O][L 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Accept [QA4284 Crystals of Power] \\ Turn in [QT4284 Crystals of Power] \\ (Only if you have 7 Green Power Crystal: otherwise tick it off) \\ (Only if you have 7 Blue Power Crystal: otherwise tick it off) \\ (Only if you have 7 Yellow Power Crystal: otherwise tick it off)
+[G 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Accept [QA4285 The Northern Pylon] \\ Accept [QA4287 The Eastern Pylon] \\ Accept [QA4288 The Western Pylon]
+[A IT11186>6][OC][L 41.92,2.7 Un'Goro Crater]If you already have 7 of each *Power Crystal*, talk to *J.D. Collie* \\ Accept [QA4284 Crystals of Power] \\ Turn in [QT4284 Crystals of Power]
 [G 43.53,8.44 Un'Goro Crater]Click the *Wanted Poster* \\ Accept [QA4501 Beware of Pterrordax]
 [G 43.61,8.5 Un'Goro Crater]Talk to *Spraggle Frock* \\ Accept [QA4492 Lost!]
 [OC][L 45.5,24.5 Un'Goro Crater]Loot *Power Crystals* on the ground \\ Complete this now if you haven't done so already. They are scattered on the ground throughout Un'Goro \\ Collect [CI11186,7] \\ Collect [CI11185,7] \\ Collect [CI11184,7] \\ Collect [CI11188,7] \\ (Skip if you already turned in Crystals of Power)
-[G 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Accept [QA4284 Crystals of Power] \\ Turn in [QT4284 Crystals of Power] \\ (Only if you have 7 Green Power Crystal: otherwise tick it off) \\ (Only if you have 7 Blue Power Crystal: otherwise tick it off) \\ (Only if you have 7 Yellow Power Crystal: otherwise tick it off)
-[G 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Accept [QA4285 The Northern Pylon] \\ Accept [QA4287 The Eastern Pylon] \\ Accept [QA4288 The Western Pylon]
+[G 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Accept [QA4284 Crystals of Power] \\ Turn in [QT4284 Crystals of Power] \\ Tick this step if you don't have 7 of each *Power Crystal*.
 [OC]Kill *Pterrordaxes* \\ [QC4501,1 Beware of Pterrordax]
 [G 56.5,12.49 Un'Goro Crater]Click the *Northern Crystal Pylon* \\ [QC4285,1 The Northern Pylon]
 [G 65.47,16.48 Un'Goro Crater]Kill *Un'Goro Gorillas*, *Un'Goro Stompers* and *Un'Goro Thunderer*. Loot them for their *Pelts* \\ [QC4289,1 The Apes of Un'Goro] \\ [QC4289,2 The Apes of Un'Goro] \\ [QC4289,3 The Apes of Un'Goro]
@@ -24,7 +24,6 @@ Guidelime.registerGuide([==[
 [A IT11510<1][OR][G 79.93,49.9 Un'Goro Crater]Open *Torwa's Pouch* and take the *Preserved Pheromone Mixture* for the stone slab. [QC4292,1 -][CI11570,1][UI11568-]
 [OR][G 79.93,49.9 Un'Goro Crater]Use the *Preserved Threshadon Meat* on the stone-slab, then use the *Preserved Pheromone Mixture* on it to summon *Lar'korwi* \\ Kill *Lar'korwi*. Loot him for his *Head* \\ [QC4292,1 The Bait for Lar'korwi][CI11510,1-][UI11568-][UI11569-][UI11570-]
 [G 71.64,75.96 Un'Goro Crater]Talk to *Torwa Pathfinder* \\ Turn in [QT4289 The Apes of Un'Goro] \\ Accept [QA4301 The Mighty U'cha] \\ Turn in [QT4292 The Bait for Lar'korwi]
-[A IT280459][G 71.64,75.96 Un'Goro Crater]Talk to *Torwa Pathfinder* \\ Use the *Crystal Infused Scale* to start the quest \\ Accept [QA87494 Microcrystal Contamination] \\ Turn in [QT87494 Microcrystal Contamination][UI280459-]
 [G 71.64,75.96 Un'Goro Crater]Talk to *Torwa Pathfinder* \\ Accept [QA87492 Uncanny Crystal]
 [G 66.17,75.16 Un'Goro Crater]Loot the *Damaged Blue Crystal* on the ground \\ [QC87492,1 Uncanny Crystal]
 [G 44.3,90.4,40 Un'Goro Crater]Kill *Pterrordaxes* \\ [QC4501,1 Beware of Pterrordax]

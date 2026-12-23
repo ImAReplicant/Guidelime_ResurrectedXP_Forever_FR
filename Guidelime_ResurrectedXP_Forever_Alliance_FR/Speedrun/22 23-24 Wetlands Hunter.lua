@@ -12,7 +12,6 @@ Guidelime.registerGuide([==[
 [G 10.69,60.95 Wetlands]Parler à *Helbrek l'aubergiste* \\ Lier votre pierre de foyer à [S Menethil Harbor][TAR1464-]
 [G 10.69,60.95 Wetlands]Parler à *Helbrek l'aubergiste* \\ Acheter *Cruche d'hydromiel nain* chez lui \\ Racheter nourriture et eau si nécessaire \\ Acheter quelques *Côtelettes de mouton* en plus comme nourriture pour familier si besoin \\ [QC288,1 La IIIe flotte]
 [G 10.84,60.44 Wetlands]Parler à *Archéologue Outrepanse* à l'étage \\ Rendre [QT942 Les absences du Prospecteur] \\ Accepter [QA943 Les absences du Prospecteur]
-[G 10.84,60.44 Wetlands]Parler à *Archéologue Outrepanse* à l'étage \\ Accepter [QA943 Les absences du Prospecteur]
 [G 10.5,60.2 Wetlands]Parler à *Samor Festivus* à l'étage \\ [V]Acheter autant de *Potions de soins* que possible \\ Objet à stock limité. Ignorer cette étape si *Samor Festivus* n'en a pas[TAR1457-]
 [G 10.89,59.66 Wetlands]Parler à *Premier officier Fitzsimmons* \\ Rendre [QT288 La IIIe flotte]
 [G 11,58.6 Wetlands]Parler à *Edwina Monzor*. [V]Remplir votre carquois de *Flèches aiguisées* sous le niveau 25. Si vous approchez de 25, vous pouvez acheter *Flèches rasoir* pour plus tard. À partir du niveau 25, remplir votre carquois de *Flèches rasoir* et faire clic droit pour les équiper. Ignorer cette visite si vous êtes déjà approvisionné.[TAR1462-]

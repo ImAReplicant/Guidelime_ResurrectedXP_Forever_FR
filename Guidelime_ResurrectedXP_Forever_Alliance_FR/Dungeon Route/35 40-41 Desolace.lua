@@ -39,8 +39,8 @@ Guidelime.registerGuide([==[
 [G 51.01,29.34,150 Tanaris]Arriver à Gadgetzan. Cocher cette étape si vous avez déjà atteint les Salines.
 [A Hunter][O][L 52.25,28 Tanaris]Aller à l'endroit indiqué \\ (ignorer si vous connaissez déjà Griffe (rang 6))
 [A Hunter][O][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Scorpide chasseur* bientôt \\ (ignorer si vous connaissez déjà Griffe (rang 6))[TAR9985-]
-[A Hunter][O][L 54.07,32.21 Tanaris]Lancer *Apprivoiser une bête* sur un *Scorpide chasseur* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 6)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
-[A Hunter][O][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Abandonner *Scorpide chasseur* \\ Reprendre votre familier principal[TAR9985-]
+[A Hunter][O][L 54.07,32.21 Tanaris]Lancer *Apprivoiser une bête* sur un *Scorpide chasseur* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 6)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php \\ Tick this step off once you have learned it \\ (ignorer si vous connaissez déjà Griffe (rang 6))
+[A Hunter][O][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Abandonner *Scorpide chasseur* \\ Reprendre votre familier principal \\ Tick this step off when done \\ (ignorer si vous connaissez déjà Claw (Rank 6) or didn't stable your main pet)[TAR9985-]
 [G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes
 [G 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Accepter [QA1106 Martek l'Exilé]
 [O][L 78.14,77.12 Thousand Needles]Parler à *Lachnouf Zéboulon* \\ Rendre [QT1107 Les nageoires incrustées]

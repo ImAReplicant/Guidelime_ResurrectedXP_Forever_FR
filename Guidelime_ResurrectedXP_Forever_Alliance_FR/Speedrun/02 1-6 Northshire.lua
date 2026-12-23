@@ -26,9 +26,9 @@ Guidelime.registerGuide([==[
 [G 49.05,38.27,45 Elwynn Forest]Finir de tuer *Jeunes loups* et *Loups des bois* pour leur *Viande de loup coriace* \\ [QC33,1 Les loups derrière la frontière]
 [A Warrior,Paladin,Hunter,Rogue][G 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 2)
 [A Priest,Shaman,Mage,Warlock,Druid][G 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 1)
-[A Priest,Mage][O][L 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ [V]Vendre les objets inutiles[TAR152-]
+[A Priest,Mage][OC][L 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ [V]Vendre les objets inutiles[TAR152-]
 [A Priest,Mage][G 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ Compléter *Eau de source* jusqu'à 10 en tout \\ Garder au moins 10 pièces de cuivre pour plus tard \\ Récupérer [CI159,10][TAR152-]
-[A Warlock][O][L 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ [V]Vendre les objets inutiles[TAR152-]
+[A Warlock][OC][L 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ [V]Vendre les objets inutiles[TAR152-]
 [A Warlock][G 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ Compléter *Eau de source* jusqu'à 10 en tout \\ Récupérer [CI159,10][TAR152-]
 [A Warrior,Paladin,Hunter,Shaman,Druid][G 47.69,41.42 Elwynn Forest]Parler à *Godric Rothgar* \\ [V]Vendre les objets inutiles[TAR1213-]
 [A Rogue][OC][L 47.24,41.9 Elwynn Forest]Parler à *Janos Maillepogne* \\ [V]Acheter *Miséricorde* ou *Hache courte* chez lui si vous en avez les moyens \\ (uniquement si c'est une amélioration ; garder votre arme équipée si elle est plus forte)[TAR78-]
@@ -44,7 +44,8 @@ Guidelime.registerGuide([==[
 [A Human,Mage][G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* \\ Rendre [QT7 Nettoyer le camp des kobolds] \\ Accepter [QA15 Enquête sur la crête aux échos] \\ Accepter [QA3104 Lettre glyphée]
 [A Human,Warlock][G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* \\ Rendre [QT7 Nettoyer le camp des kobolds] \\ Accepter [QA15 Enquête sur la crête aux échos] \\ Accepter [QA3105 Lettre contaminée]
 [A Warlock][G 48.17,42.94 Elwynn Forest]Parler à *Adjoint Willem* dehors \\ Accepter [QA18 La confrérie des voleurs]
-[A Human,Warlock][G 49.87,42.65 Elwynn Forest]Parler à *Drusilla La Salle* \\ Rendre [QT3105 Lettre contaminée] \\ Accepter [QA1598 Le Tome dérobé] \\ Apprendre *Immolation*
+[A Human,Warlock][G 49.87,42.65 Elwynn Forest]Parler à *Drusilla La Salle* \\ Rendre [QT3105 Lettre contaminée] \\ Accepter [QA1598 Le Tome dérobé]
+[A Human,Warlock][A IMMOLATE<1][O][L 49.87,42.65 Elwynn Forest]Parler à *Drusilla La Salle* \\ Apprendre *Immolation* \\ Tick this step if you skip the training.[TAR459-]
 [A Human,Warlock][A Hardcore][G 56.7,44 Elwynn Forest]Ouvrir *Livres dérobés*. Le fouiller pour *Puissance du Vide* \\ [QC1598,1 Le Tome dérobé]
 [A Human,Warlock][A Softcore][G 56.7,44 Elwynn Forest]Ouvrir *Livres dérobés*. Le fouiller pour *Puissance du Vide* \\ [QC1598,1 Le Tome dérobé]
 [A Human,Warlock][A Softcore][OC][L 49.53,43.49 Elwynn Forest]Mourir et réapparaître auprès du Gardien des esprits \\ S'il n'y a pas de *Défias* à proximité, revenir en courant[TAR6491-]
@@ -61,18 +62,23 @@ Guidelime.registerGuide([==[
 [OC][L 49.6,40.41 Elwynn Forest]Parler à *Frère Paxton* \\ Rendre [QT91743 Rongeurs retors] \\ Accepter [QA91745 Consultant en minage]
 [A Mage][OC][G 48.79,41.58,12 Elwynn Forest][G 49.26,40.63,12 Elwynn Forest][G 49.51,40.1,6 Elwynn Forest][G 49.69,40.23,6 Elwynn Forest][G 49.59,40.67,6 Elwynn Forest][G 49.32,40.49,6 Elwynn Forest][G 49.44,39.88,10 Elwynn Forest]Suivre les points de passage lime dans l'ordre
 [A Mage][OC][G 49.66,39.4,12 Elwynn Forest]Se diriger vers *Khelden Bremen* à l'étage
-[A Human,Mage][G 49.66,39.4 Elwynn Forest]Parler à *Khelden Bremen* à l'intérieur, à l'étage \\ Rendre [QT3104 Lettre glyphée] \\ Apprendre vos sorts de classe
+[A Human,Mage][G 49.66,39.4 Elwynn Forest]Parler à *Khelden Bremen* à l'intérieur, à l'étage \\ Rendre [QT3104 Lettre glyphée]
+[A Human,Mage][O][L 49.66,39.4 Elwynn Forest]Parler à *Khelden Bremen* à l'intérieur, à l'étage \\ [T]Apprendre vos sorts de classe \\ Tick this step if you skip the training.[TAR198-]
 [A !Human,Mage][G 49.66,39.4 Elwynn Forest]Parler à *Khelden Bremen* à l'intérieur, à l'étage \\ [T]Apprendre vos sorts de classe
-[A Human,Priest][G 49.81,39.49 Elwynn Forest]Parler à *Prêtresse Anetta* à l'intérieur, en bas \\ Rendre [QT3103 Lettre bénie] \\ Apprendre vos sorts de classe
+[A Human,Priest][G 49.81,39.49 Elwynn Forest]Parler à *Prêtresse Anetta* à l'intérieur, en bas \\ Rendre [QT3103 Lettre bénie]
+[A Human,Priest][O][L 49.81,39.49 Elwynn Forest]Parler à *Prêtresse Anetta* à l'intérieur, en bas \\ [T]Apprendre vos sorts de classe \\ Tick this step if you skip the training.[TAR375-]
 [A !Human,Priest][G 49.81,39.49 Elwynn Forest]Parler à *Prêtresse Anetta* à l'intérieur, en bas \\ [T]Apprendre vos sorts de classe
 [A Warrior][OC][G 49.6,41.8,15 Elwynn Forest]Se diriger vers *Llane Beshere* à l'intérieur, en bas
 [A Paladin][OC][G 49.6,41.8,15 Elwynn Forest]Se diriger vers *Frère Sammuel* à l'intérieur, en bas
-[A Human,Warrior][G 50.24,42.29 Elwynn Forest]Parler à *Llane Beshere* à l'intérieur, en bas \\ Rendre [QT3100 Lettre simple] \\ Apprendre vos sorts de classe
+[A Human,Warrior][G 50.24,42.29 Elwynn Forest]Parler à *Llane Beshere* à l'intérieur, en bas \\ Rendre [QT3100 Lettre simple]
+[A Human,Warrior][O][L 50.24,42.29 Elwynn Forest]Parler à *Llane Beshere* à l'intérieur, en bas \\ [T]Apprendre vos sorts de classe \\ Tick this step if you skip the training.[TAR911-]
 [A !Human,Warrior][G 50.24,42.29 Elwynn Forest]Parler à *Llane Beshere* à l'intérieur, en bas \\ [T]Apprendre vos sorts de classe
-[A Human,Paladin][G 50.43,42.12 Elwynn Forest]Parler à *Frère Sammuel* \\ Rendre [QT3101 Lettre consacrée] \\ Apprendre vos sorts de classe
+[A Human,Paladin][G 50.43,42.12 Elwynn Forest]Parler à *Frère Sammuel* \\ Rendre [QT3101 Lettre consacrée]
+[A Human,Paladin][O][L 50.43,42.12 Elwynn Forest]Parler à *Frère Sammuel* \\ [T]Apprendre vos sorts de classe \\ Tick this step if you skip the training.[TAR925-]
 [A !Human,Paladin][G 50.43,42.12 Elwynn Forest]Parler à *Frère Sammuel* \\ [T]Apprendre vos sorts de classe
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 48.17,42.94 Elwynn Forest]Parler à *Adjoint Willem* dehors \\ Accepter [QA18 La confrérie des voleurs]
-[A Human,Hunter][G 51.21,40.81 Elwynn Forest]Parler à *Tordrin Durelame* \\ Rendre [QT92479 Une lettre écrite à la hâte] \\ Apprendre vos sorts de classe
+[A Human,Hunter][G 51.21,40.81 Elwynn Forest]Parler à *Tordrin Durelame* \\ Rendre [QT92479 Une lettre écrite à la hâte]
+[A Human,Hunter][O][L 51.21,40.81 Elwynn Forest]Parler à *Tordrin Durelame* \\ [T]Apprendre vos sorts de classe \\ Tick this step if you skip the training.[TAR248415-]
 [A !Human,Hunter][G 51.21,40.81 Elwynn Forest]Parler à *Tordrin Durelame* \\ [T]Apprendre vos sorts de classe
 [A Warlock][G 49.87,42.65 Elwynn Forest]Parler à *Drusilla La Salle* \\ [T]Apprendre *Corruption*[TAR459-]
 [G 52.55,48.79,30 Elwynn Forest]Tuer *Nervis défias*. Les fouiller pour leurs *Masques rouges* \\ [QC18,1 La confrérie des voleurs]
@@ -84,17 +90,17 @@ Guidelime.registerGuide([==[
 [A Priest][G 48.17,42.94 Elwynn Forest]Parler à *Adjoint Willem* \\ Rendre [QT18 La confrérie des voleurs] (choisir la récompense 2) \\ Accepter [QA3903 Milly Osworth] \\ Accepter [QA6 La prime pour Garrick Padfoot]
 [A Mage][G 48.17,42.94 Elwynn Forest]Parler à *Adjoint Willem* \\ Rendre [QT18 La confrérie des voleurs] (choisir la récompense 5) \\ Accepter [QA3903 Milly Osworth] \\ Accepter [QA6 La prime pour Garrick Padfoot]
 [OC][L 47.19,32.18 Elwynn Forest]Parler à *Kelsey Fond* \\ Rendre [QT91745 Consultant en minage] \\ Accepter [QA91752 Un peu de recul]
-[OC][L 49.21,28 Elwynn Forest]Tuer *Trouve-qui-brille Narf*. Le fouiller pour *Sac de livres « d'images »* \\ [QC91752,1 Un peu de recul]
 [A Paladin][A IT5579][OC]Équiper *Marteau de guerre de la milice*[UI5579-]
 [A Rogue][A IT2224][OC]Équiper *Dague de la milice* \\ (si c'est une amélioration)[UI2224-]
 [A Warrior][A IT1161][OC]Équiper *Epée courte de la milice*[UI1161-]
 [OC][G 47.63,32.07,10 Elwynn Forest]Entrer dans la mine d'Echo Ridge
 [G 47.78,31.54,30 Elwynn Forest]Tuer *Travailleurs kobolds* dans la mine d'Echo Ridge \\ [QC21,1 La bataille de la Crête aux échos]
 [G 47.78,31.54,30 Elwynn Forest]Tuer *Travailleurs kobolds* et *Ouvriers kobolds*. Les fouiller pour leurs *Livres dérobés* \\ [QC91743,1 Rongeurs retors]
-[OC][L 49.21,28 Elwynn Forest]Tuer *Trouve-qui-brille Narf*. Le fouiller pour *Sac de livres « d'images »* \\ [QC91752,1 Un peu de recul]
+[OC][L 49.21,28 Elwynn Forest]Kill *Shinyfinder Narf* (level 3 elite, consider grouping). Loot him for the *Sack of "Picture" Books* \\ [QC91752,1 Un peu de recul]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Warlock,Druid][G 50.69,39.35 Elwynn Forest]Parler à *Milly Osworth* \\ Passer la suite \\ Rendre [QT3903 Milly Osworth]
 [A Priest,Mage][G 50.69,39.35 Elwynn Forest]Parler à *Milly Osworth* \\ Rendre [QT3903 Milly Osworth] \\ Accepter [QA3904 Les vendanges de Milly]
-[A Human,Rogue][G 50.31,39.92 Elwynn Forest]Parler à *Jorik Kerridan* \\ Rendre [QT3102 Lettre codée] \\ Apprendre *Camouflage* \\ Apprendre *Vol à la tire*
+[A Human,Rogue][G 50.31,39.92 Elwynn Forest]Parler à *Jorik Kerridan* \\ Rendre [QT3102 Lettre codée]
+[A Human,Rogue][O][L 50.31,39.92 Elwynn Forest]Parler à *Jorik Kerridan* \\ [T]Apprendre *Camouflage* \\ Apprendre *Vol à la tire* \\ Tick this step if you skip the training.[TAR915-]
 [A !Human,Rogue][G 50.31,39.92 Elwynn Forest]Parler à *Jorik Kerridan* \\ [T]Apprendre *Camouflage* \\ Apprendre *Vol à la tire*
 [A Priest,Mage][G 52.55,48.79,30 Elwynn Forest]Fouiller *Récolte de Milly* au sol \\ [QC3904,1 Les vendanges de Milly]
 [G 57.52,48.25 Elwynn Forest]Tuer *Garrick Ladétrousse*. Le fouiller pour sa *Tête* \\ [QC6,1 La prime pour Garrick Padfoot]
@@ -117,7 +123,7 @@ Guidelime.registerGuide([==[
 [A Human,Priest][G 49.81,39.49 Elwynn Forest]Parler à *Prêtresse Anetta* à l'intérieur \\ Accepter [QA5623 Au service de la Lumière]
 [OC][G 47.19,32.18 Elwynn Forest]Parler à *Kelsey Fond* \\ Rendre [QT91745 Consultant en minage] \\ Accepter [QA91752 Un peu de recul]
 [OC][G 47.63,32.07,10 Elwynn Forest]Entrer dans la mine d'Echo Ridge
-[OC][L 49.21,28 Elwynn Forest]Tuer *Trouve-qui-brille Narf*. Le fouiller pour *Sac de livres « d'images »* \\ [QC91752,1 Un peu de recul]
+[OC][L 49.21,28 Elwynn Forest]Kill *Shinyfinder Narf* (level 3 elite, consider grouping). Loot him for the *Sack of "Picture" Books* \\ [QC91752,1 Un peu de recul]
 [A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes* \\ (uniquement si vous êtes sur Un peu de recul)[TAR6491-]
 [OC][G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* à l'intérieur \\ Rendre [QT91752 Un peu de recul] \\ Accepter [QA91758 Suivez ce Kobold !]
 [A Human][OC][G 51.21,40.82 Elwynn Forest]Parler à *Tordrin Durelame* devant l'abbaye \\ Rendre [QT91758 Suivez ce Kobold !] \\ Accepter [QA91772 Chut, on chasse le Kobold]

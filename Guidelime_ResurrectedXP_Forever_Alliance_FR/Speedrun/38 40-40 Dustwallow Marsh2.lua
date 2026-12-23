@@ -49,4 +49,9 @@ Guidelime.registerGuide([==[
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1204 Soupe de Rochefange aux insectes]
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Accepter [QA1258 ... Et des bestioles]
 [OC][L 68.21,48.62 Dustwallow Marsh]Parler à *Capitaine Garran Vimaire* \\ Rendre [QT1287 Les déserteurs]
+[A NightElf][OC]If this is an alt character and you have over 90 gold total on your account, send yourself gold and head to Darnassus to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous connaissez déjà Apprentice Riding)
+[A NightElf][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus \\ (uniquement si vous êtes à Teldrassil) \\ (ignorer si vous connaissez déjà Apprentice Riding)
+[A NightElf][OC][L 38.69,15.86 Darnassus]Parler à *Jartsam* \\ [T]Apprendre *Apprentice Riding* \\ (Only if you are in Darnassus)[TAR4753-]
+[A NightElf][OC][L 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran \\ (Only if you are in Darnassus)
+[A NightElf][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Désolace \\ (uniquement si vous êtes à Teldrassil)[TAR3838-]
 ]==], "RestedXP Forever Speedrun (A) FR")

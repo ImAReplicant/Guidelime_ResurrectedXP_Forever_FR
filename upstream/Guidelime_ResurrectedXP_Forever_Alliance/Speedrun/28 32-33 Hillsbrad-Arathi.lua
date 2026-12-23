@@ -44,9 +44,8 @@ Guidelime.registerGuide([==[
 [G 71.4,68.6 Alterac Mountains][L 75.1,64.4 Alterac Mountains][L 78.7,61.2 Alterac Mountains][L 80.8,55.7 Alterac Mountains][L 83.1,52.2 Alterac Mountains][L 69.8,73.7 Alterac Mountains][L 68.2,77.1 Alterac Mountains][L 69.7,72.7 Alterac Mountains]Kill *Snapjaws*. Loot them for their *Turtle Meat* \\ Go up and down along the River until you've completed it \\ Be careful not to run into *Narillasanz* a level 44 elite red dragon that may be patroling around the area \\ Collect [CI3712,10][TAR2447-]
 [G 78.4,48.1 Alterac Mountains][L 78.1,52.2 Alterac Mountains][L 79.8,50.2 Alterac Mountains][L 64.6,38.3 Alterac Mountains][L 61.8,35.7 Alterac Mountains]Finish off killing *Hulking Mountain Lions*. If there's not enough spawns to complete the objective you can find more in the area north of Strahnbrad \\ Be careful not to run into *Narillasanz* a level 44 elite red dragon that may be patroling around the area \\ [QC564,2 Costly Menace]
 [G 42.92,85.06 Western Plaguelands]Talk to *Bibilfaz Featherwhistle* \\ Get the Western Plaguelands Flight Path [P Chillwind Camp][TAR12596-]
-[A IT2997][OC][L 42.92,85.06 Western Plaguelands]Talk to *Bibilfaz Featherwhistle* \\ Fly to [F]Southshore[TAR12596-]
+[L 42.92,85.06 Western Plaguelands][G 50.71,58.76,350 Hillsbrad Foothills]Talk to *Bibilfaz Featherwhistle* \\ Fly to [F Southshore][TAR12596-]
 [A IT2997][O][L 48.94,55.03 Hillsbrad Foothills]Talk to *Micha Yance* \\ If you have the *Hillman's Cloak*, *Bolt of Woolen Cloth* and 10 *Yeti Fur*, buy any remaining *Fine Thread*. \\ Collect [CI2321,1][TAR2381-]
-[A IT2997<1][OC][L 42.92,85.06 Western Plaguelands]Talk to *Bibilfaz Featherwhistle* \\ Fly to [F]Southshore[TAR12596-]
 [G 48.94,55.03 Hillsbrad Foothills]Talk to *Micha Yance* \\ Buy 1 *Soothing Spice* from him \\ Collect [CI3713,1][TAR2381-]
 [OC][L 49.43,55.53 Hillsbrad Foothills]Talk to *Bartolo Ginsetti* \\ Turn in [QT565 Bartolo's Yeti Fur Cloak]
 [G 50.57,57.09 Hillsbrad Foothills]Talk to *Loremaster Dibbs* \\ Turn in [QT511 Encrypted Letter] \\ Accept [QA514 Letter to Stormpike]
@@ -70,7 +69,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 46.4,45.6 Arathi Highlands]Talk to *Targot Jinglepocket* \\ [V]Buy up to a stack of *Wild Hog Shank* to serve as pet food[TAR15124-]
 [G 45.83,47.54 Arathi Highlands]Talk to *Captain Nials* \\ Turn in [QT681 Northfold Manor]
 [OC][L 45.83,47.54 Arathi Highlands]Talk to *Captain Nials*. \\ Accept [QA95315 The Riverglades Report] \\ (From level 36)
-[A Hunter][G 41.6,47.8,40 Arathi Highlands][G 41.8,58.6,40 Arathi Highlands][G 49,50.2,40 Arathi Highlands][G 48,58.6 Arathi Highlands]Cast *Eagle Eye* to try and find a *Plains Creeper*. Some of their locations are marked on your map \\ Cast *Tame Beast* on a *Plains Creeper* to tame it \\ Attack mobs with it to learn *Bite (Rank 5)* \\ Click here for more info about pet training: https://www.wow-petopia.com/classic/training.php[TAR2563-]
+[A Hunter][G 41.6,47.8,40 Arathi Highlands][G 41.8,58.6,40 Arathi Highlands][G 49,50.2,40 Arathi Highlands][G 48,58.6 Arathi Highlands]Cast *Eagle Eye* to try and find a *Plains Creeper*. Some of their locations are marked on your map \\ Cast *Tame Beast* on a *Plains Creeper* to tame it \\ Attack mobs with it to learn *Bite (Rank 5)* \\ Once you have learned it, abandon this temporary *Plains Creeper*. You get your regular pet back from the stable master in Theramore \\ Click here for more info about pet training: https://www.wow-petopia.com/classic/training.php[TAR2563-]
 [OC][L 60.19,53.85 Arathi Highlands]Talk to *Quae* \\ Don't go out of your way to find the *Forsaken Courier*. You can skip this step and finish it later \\ Turn in [QT658 Hints of a New Plague?]
 [A Druid][OC]Cast Teleport: Moonglade
 [A Druid][G 52.53,40.56 Moonglade]Teleport to Moonglade \\ Talk to *Loganaar* \\ [T]Train your class spells[TAR12042-]

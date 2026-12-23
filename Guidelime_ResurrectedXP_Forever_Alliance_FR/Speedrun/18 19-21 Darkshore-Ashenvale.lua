@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D Route speedrun RestedXP Forever (sans donjons), 1-60. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance,Hunter]
 [NX 21-23 Orneval/Serres-Rocheuses]
-[O][G 35.72,83.7 Darkshore]Parler à *Prospecteur Songerrance* \\ Vous devrez peut-être attendre son respawn ou que d'autres terminent l'escorte \\ Rendre [QT729 Les absences du Prospecteur]
+[G 35.72,83.7 Darkshore]Parler à *Prospecteur Songerrance* \\ Vous devrez peut-être attendre son respawn ou que d'autres terminent l'escorte \\ Rendre [QT729 Les absences du Prospecteur]
 [G 35.72,83.69 Darkshore]Parler à *Prospecteur Songerrance* \\ Cela lancera une escorte \\ Accepter [QA731 Les absences du Prospecteur] \\ Cette quête est TRÈS difficile. Ignorer cette étape si vous ne trouvez pas de groupe ou ne pouvez pas la faire en solo \\ Vidéo explicative : https://www.youtube.com/watch?v=crQAvyRIceU \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quête est TRÈS difficile. Ignorer cette étape si vous ne trouvez pas de groupe ou ne pouvez pas la faire en solo \\ Vidéo explicative : https://www.youtube.com/watch?v=crQAvyRIceU \\ [QC731,1 Les absences du Prospecteur]
 [O]Tuer *Disciples du Crépuscule* et *Nervis du crépuscule*. Les fouiller pour *Livre : Les puissances d'en-bas* \\ Attention : *Disciples du Crépuscule* lancent *Rénovation* et *Soins* de 3 secondes \\ Récupérer [CI5352,1]
@@ -78,7 +78,7 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quêt
 [OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus
 [O][L 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 22)[TAR4146-]
 [OC][G 40,42.2 Darnassus]Aller à l'endroit indiqué
-[O][L 40,42.2 Darnassus]Parler à *Garryeth* \\ Déposer les objets suivants à la banque \\ *Breuvage de respiration aquatique* \\ *Ailerons de murloc* \\ *Pattes d'araignée fondantes* \\ *Steaks de loup*[TAR4209-]
+[O][L 40,42.2 Darnassus]Parler à *Garryeth* \\ Déposer les objets suivants à la banque \\ *Breuvage de respiration aquatique* \\ *Ailerons de murloc* \\ *Pattes d'araignée fondantes* \\ *Steaks de loup* \\ Tick this step off once they are in your bank, or if you have none of them[TAR4209-]
 [A Human,Dwarf,Skyborne][O][L 57.56,46.72 Darnassus]Parler à *Ilyenia Lunéclat* \\ Apprendre *Arcs* [LE BOWS -] ou *Bâtons* [LE STAVES -] s'il vous en manque encore un des deux.[TAR11866-]
 [G 31.24,84.51 Darnassus]Parler à *Chef archéologue Grisemoustache* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
 [A NightElf]Retourner à l'auberge [H Astranaar]

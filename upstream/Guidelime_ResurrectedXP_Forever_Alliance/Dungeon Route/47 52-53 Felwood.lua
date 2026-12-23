@@ -30,8 +30,10 @@ Guidelime.registerGuide([==[
 [A IT11018>19][O][G 34.81,9.26 Darnassus]Talk to *Arch Druid Fandral Staghelm* at the top floor of the tree \\ Turn in [QT3763 Assisting Arch Druid Staghelm]
 [A IT11018>19][G 34.81,9.26 Darnassus]Talk to *Arch Druid Fandral Staghelm* at the top floor of the tree \\ Accept [QA3764 Un'Goro Soil]
 [A IT11018>19][O][G 31.48,8.24 Darnassus]Talk to *Jenal* \\ Turn in [QT3764 Un'Goro Soil]
-[A Priest][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Buy an *Ichor of Undeath* from a *Darnassus Auctioneer* if you still need one for *The Ichor of Undeath* later. \\ If you already turned in the Ichor or want to skip the purchase, tick this step and continue. \\ Collect [CI7972,1][TAR8669-][TAR8723-]
-[A Warlock][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Buy one *Felcloth* from a *Darnassus Auctioneer* if you still need it for *An Imp's Request* or *Hot and Itchy* in Felwood. \\ If you have already turned in the Felcloth or want to skip the purchase, tick this step and continue. \\ Collect [CI14256,1][TAR8669-][TAR8723-]
+[A Priest][O][L 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Buy an *Ichor of Undeath* from a *Darnassus Auctioneer* if you still need one for *The Ichor of Undeath* later. \\ If you already turned in the Ichor or want to skip the purchase, tick this step and continue. \\ Collect [CI7972,1][TAR8669-][TAR8723-]
+[A Warlock][O][L 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Buy one *Felcloth* from a *Darnassus Auctioneer* if you still need it for *An Imp's Request* or *Hot and Itchy* in Felwood. \\ If you have already turned in the Felcloth or want to skip the purchase, tick this step and continue. \\ Collect [CI14256,1][TAR8669-][TAR8723-]
+[O][L 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Talk to a *Darnassus Auctioneer* \\ Buy ten *Raw Winter Squid* from the Auction House. This is for a free quest turn in at Azshara shortly \\ If you don't want to or can't do this, skip this step \\ Collect [CI13755,10][TAR8669-][TAR8723-]
+[A IT13755>9][O][L 47.89,56.65 Darnassus]Talk to *Astaia* \\ Don't worry, you are not going to be doing any *Fishing* \\ It is a requirement to have in order to turn in the quest you just bought ten *Raw Winter Squid* for \\ [T]Train *Fishing* \\ (Skip this if you already know Fishing)[TAR4156-]
 [OC][G 29.47,41.4 Darnassus]Take the purple portal to Rut'theran Village
 [A Mage][G 55.5,92.05 Teldrassil]Talk to *Erelas Ambersky* \\ Turn in [QT3661 Favored of Elune?]
 [A Mage][OC][L 55.5,92.05 Teldrassil]Talk to *Erelas Ambersky* \\ Skip this step if you are below level 52. You'll do it later \\ Accept [QA978 Moontouched Wildkin] \\ (From level 52) \\ (Only if you turned in Favored of Elune?)
@@ -78,5 +80,4 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][L 54.14,86.83 Felwood]Talk to *Arathandris Silversky* \\ Select the option: "I need a Cenarion beacon." \\ Collect [CI11511,1][TAR9528-]
 [OC]Travel to Azshara
 [G 11.9,77.57 Azshara][L 69.92,71.43 Ashenvale][L 71.02,68.69 Ashenvale]Talk to *Jarrodenus* \\ Get the [P Azshara] flight path[TAR12577-]
-[OC]Travel to Azshara
 ]==], "RestedXP Forever Dungeon Route (A)")

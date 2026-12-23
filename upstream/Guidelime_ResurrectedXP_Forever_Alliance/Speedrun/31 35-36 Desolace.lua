@@ -87,7 +87,7 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][G 65.61,7.84 Desolace]Go to the marked location
 [A Hardcore][OC][L 65.61,7.84 Desolace]Talk to *Shelgrayn* \\ Stable your pet. You will tame a *Scorpashi Lasher* shortly[TAR11104-]
 [A Hardcore][OC][L 73.6,12.2 Desolace][L 79.6,17.6 Desolace][L 43.6,62.4 Desolace][L 78.8,15.8 Desolace]Cast *Tame Beast* on a *Scorpashi Lasher* to tame it \\ Use *Eagle Eye* to scout the spawn spots north of Sargeron (marked on your map) as they're much closer than the southern spawns \\ Attack mobs with it to learn *Claw (Rank 5)* \\ Click here for more info about pet training: https://www.wow-petopia.com/classic/training.php[TAR4697-]
-[A Hardcore][OC][L 65.61,7.84 Desolace]Talk to *Shelgrayn* \\ Withdraw your pet[TAR11104-]
+[A Hardcore][OC][L 65.61,7.84 Desolace]Talk to *Shelgrayn* \\ Once you have learned *Claw (Rank 5)*, abandon only the temporary *Scorpashi Lasher* \\ Withdraw your regular pet and use *Beast Training* to teach it *Claw (Rank 5)* before flying[TAR11104-]
 [A Hardcore][L 64.66,10.53 Desolace][TAR6706-]Talk to *Baritanas Skyriver* \\ Fly to [F Tanaris]
 [A Softcore][OC][G 45.44,3.07 Feralas][L 41.13,91.72 Desolace]Travel to Feralas
 [A Softcore][OC][G 40.6,8.6 Feralas]Go to the marked location

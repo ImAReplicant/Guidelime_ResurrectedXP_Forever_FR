@@ -31,21 +31,21 @@ Guidelime.registerGuide([==[
 [A IT11018>19][O][G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Rendre [QT3763 L'aide à l'archidruide Staghelm]
 [A IT11018>19][G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Accepter [QA3764 La terre d'Un'Goro]
 [A IT11018>19][O][G 31.48,8.24 Darnassus]Parler à *Jenal* \\ Rendre [QT3764 La terre d'Un'Goro]
-[A Priest][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Ichor de non-mort* chez *Commissaire-priseur de Darnassus* s'il vous en faut un pour *L'ichor de non-mort* plus tard. \\ Si vous avez déjà rendu l'Ichor ou voulez passer l'achat, cocher cette étape et continuer. \\ Récupérer [CI7972,1][TAR8669-][TAR8723-]
-[A Warlock][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Gangrétoffe* chez *Commissaire-priseur de Darnassus* s'il vous en faut encore pour *La demande d'un diablotin* ou *Chaud et piquant* à Gangrebois. \\ Si vous avez déjà rendu le tissu gangrené ou voulez passer l'achat, cocher cette étape et continuer. \\ Récupérer [CI14256,1][TAR8669-][TAR8723-]
+[A Priest][OC][L 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Ichor de non-mort* chez *Commissaire-priseur de Darnassus* s'il vous en faut un pour *L'ichor de non-mort* plus tard. \\ Si vous avez déjà rendu l'Ichor ou voulez passer l'achat, cocher cette étape et continuer. \\ Récupérer [CI7972,1][TAR8669-][TAR8723-]
+[A Warlock][OC][L 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Gangrétoffe* chez *Commissaire-priseur de Darnassus* s'il vous en faut encore pour *La demande d'un diablotin* ou *Chaud et piquant* à Gangrebois. \\ Si vous avez déjà rendu le tissu gangrené ou voulez passer l'achat, cocher cette étape et continuer. \\ Récupérer [CI14256,1][TAR8669-][TAR8723-]
+[O][L 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Buy ten *Raw Winter Squid* from the Auction House. This is for a free quest turn in at Azshara shortly \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Récupérer [CI13755,10][TAR8669-][TAR8723-]
+[A IT13755>9][OC][G 47.89,56.65 Darnassus]Parler à *Astaia* \\ Don't worry, you are not going to be doing any *Fishing* \\ It is a requirement to have in order to turn in the quest you just bought ten *Raw Winter Squid* for \\ [T]Apprendre *Pêche* \\ (ignorer si vous connaissez déjà Fishing)[TAR4156-]
 [OC][G 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran
 [A Mage][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT3661 Dans les faveurs d'Elune ?]
 [A Mage][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Ignorer cette étape si vous êtes sous le niveau 52. Vous le ferez plus tard \\ Accepter [QA978 Les Indomptables lunaires] \\ (à partir du niveau 52)
 [A Mage][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Calmevent* à l'étage \\ Rendre [QT2944 Le Preneur d'images FX]
-[A Warrior,Paladin,Hunter,Rogue,Shaman,Druid][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ Si vous n'avez pas le point de vol d'Azshara, prendre le vol vers Orneval et courir vers l'est[TAR3838-]
-[A Priest,Mage,Warlock][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Azshara) (ignorer si vous êtes déjà à Orneval)
-[A Priest,Mage,Warlock][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ Si vous n'avez pas le point de vol d'Azshara, prendre le vol vers Orneval et courir vers l'est[TAR3838-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ Si vous n'avez pas le point de vol d'Azshara, prendre le vol vers Orneval et courir vers l'est[TAR3838-]
+[A Mage][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Azshara) (ignorer si vous êtes déjà à Orneval)
+[A Mage][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ Si vous n'avez pas le point de vol d'Azshara, prendre le vol vers Orneval et courir vers l'est[TAR3838-]
 [G 11.37,78.17 Azshara]Parler à *Loh'atu* \\ Accepter [QA5535 Agitation spirituelle] \\ Accepter [QA5536 Un pays plein de haine] \\ Depuis Auberdine, prendre *Caylais Plumelune* pour *Halte de Talrendis* si vous connaissez son point de vol. Sinon suivre la route au sud par Sombrivage, puis à l'est par Orneval jusqu'à Azshara
 [G 11.78,78.3 Azshara]Parler à *Commandante Chantevrai* \\ Accepter [QA88807 Tuer les Nagas fouette-bile]
 [G 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Lier votre pierre de foyer à [S Talrendis Point] \\ (ignorer si votre pierre de foyer est déjà liée à Halte de Talrendis : cocher l'étape)[TAR240482-]
 [G 12.58,77.33 Azshara]Parler à *Berdun Brasse-Falaise* \\ Accepter [QA89001 Foyer en chantier]
-[A IT13755>9][O][L 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise*. \\ Accepter [QA89228 Pêche hivernale à la frontière] \\ Rendre [QT89228 Pêche hivernale à la frontière] \\ (disponible après avoir rendu Foyer en chantier)
-[OC][L 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise*. \\ Accepter [QA89015 Prise mortelle] \\ (uniquement si vous avez rendu Pêche hivernale à la frontière)
 [O][L 17.12,69 Azshara][L 14.22,72.74 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle] \\ (ignorer si vous êtes déjà au campement de Haldarr)
 [O]Tuer *Satyres Haldarrs*, *Entourloupeurs Haldarrs* et *Gangreliges Haldarrs* \\ [QC5536,1 Un pays plein de haine] \\ [QC5536,2 Un pays plein de haine] \\ [QC5536,3 Un pays plein de haine]
 [G 20.6,61.8 Azshara]Parler à *Sentinelle Keldara Lamesoleil* \\ C'est une quête d'escorte : nettoyer la zone avant de commencer \\ Accepter [QA88857 Sauvetage d'une sentinelle]
@@ -58,8 +58,10 @@ Guidelime.registerGuide([==[
 [G 25.4,60,60 Azshara][L 30.7,55.9 Azshara]Tuer *Hurleuse Fouette-bile* et *Guerrier Fouette-bile* \\ [QC88807,1 Tuer les Nagas fouette-bile] \\ [QC88807,2 Tuer les Nagas fouette-bile]
 [G 21.9,47.6,60 Azshara][L 19.9,58.1 Azshara]Tuer et fouiller *Coureurs Sabots-de-mousse* \\ [QC89001,1 Foyer en chantier]
 [G 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89001 Foyer en chantier] \\ Accepter [QA89013 En faire son miel]
+[A IT13755>9][A Fishing1][O][L 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise*. \\ Accepter [QA89228 Pêche hivernale à la frontière] \\ Rendre [QT89228 Pêche hivernale à la frontière] \\ Accepter [QA89015 Prise mortelle]
+[A Fishing1][OC][L 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise*. \\ Accepter [QA89015 Prise mortelle] \\ (uniquement si vous avez rendu Pêche hivernale à la frontière)
 [G 11.8,78.31 Azshara]Parler à *Commandante Chantevrai* \\ Rendre [QT88807 Tuer les Nagas fouette-bile] \\ Rendre [QT88857 Sauvetage d'une sentinelle] \\ Accepter [QA88809 Pour la sauvegarde d'Eldarath] \\ Accepter [QA88812 Récupérer Crête-du-corbeau] \\ Accepter [QA88821 Prise de contact]
-[G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Chercher un nid de guêpes violet/marron suspendu aux troncs d'arbres, faire un clic droit dessus pour invoquer *Guêpe à miel*. Le tuer et le fouiller pour son *Miel sauvage* \\ [QC89013,1 En faire son miel]
+[G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Look for a purple/brown colored wasp nest hanging by the tree trunks. Use the *Pellet Gun* from *Berdun Cliffbrew* to shoot it down and summon a *Honey Wasp*. Kill it and loot it for its *Wild Honey* \\ [QC89013,1 En faire son miel][UI238501-]
 [G 12.63,77.3 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89013 En faire son miel]
 [G 42.02,38.9 Azshara]Parler à *Ekkal*. \\ Accepter [QA86746 La menace legashi]
 [G 53.45,21.82 Azshara]Parler à *Kim'jael* \\ Accepter [QA3601 Kim'jael évidemment !]
@@ -93,7 +95,7 @@ Guidelime.registerGuide([==[
 [G 88.5,32.94,40 Azshara]Tuer *Tranche-branchie*. Le fouiller pour *Cristal de mémoire*. \\ [QC89037,1 Voleurs murlocs]
 [G 50.56,42.71 Azshara]Parler à *Saria Lunepâle*. \\ Rendre [QT89037 Voleurs murlocs] \\ Accepter [QA89038 Une tâche monumentale]
 [OC]Retourner à l'auberge [H Talrendis Point]
-[G 11.81,78.36 Azshara]Parler à *Commandante Chantevrai*. \\ Rendre [QT88809 Pour la sauvegarde d'Eldarath] \\ Accepter [QA88812 Récupérer Crête-du-corbeau]
+[G 11.81,78.36 Azshara]Parler à *Commandante Chantevrai*. \\ Rendre [QT88809 Pour la sauvegarde d'Eldarath]
 [OC][G 87.79,43.63,40 Ashenvale][G 83.5,48.46,40 Ashenvale][G 72.72,48.05,40 Ashenvale][G 69.17,50.33,40 Ashenvale][G 54.61,91.95,40 Felwood]Suivre les points de passage lime dans l'ordre
 [OC][G 54.14,86.83 Felwood]Se rendre à Gangrebois \\ Suivre la route vers l'ouest depuis Halte de Talrendis à travers Orneval, puis prendre la route de Gangrebois vers le nord
 ]==], "RestedXP Forever Speedrun (A) FR")

@@ -5,24 +5,24 @@ Guidelime.registerGuide([==[
 [NX 59-60 Berceau-de-l'Hiver/Silithus partie 2]
 [OC][L 80.19,38.35 Stormwind City]Parler à *Généralissime Bolvar Fordragon* \\ Rendre [QT6186 La venue du Flétrisseur]
 [OC][L 53.93,81.68 Stormwind City]Parler à *Clavicus Knavingham* à l'étage \\ Faire les quêtes de tissu à Hurlevent. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7791-][QT7791 Un don de laine] \\ Rendre [QA7793-][QT7793 Un don de soie] \\ Rendre [QA7794-][QT7794 Un don de tisse-mage] \\ Rendre [QA7795-][QT7795 Un don d'étoffe runique]
-[A Mage][OC][L 38.33,80.95 Darnassus]Parler à *Astarii Cherchétoile* \\ Rendre [QT3378 Prière à Elune]
+[A Mage][O][G 38.33,80.95,520 Darnassus]Se téléporter à Darnassus \\ (Tick this off if you travel to Winterspring another way)
+[A Mage][O][L 38.33,80.95 Darnassus]Parler à *Astarii Cherchétoile* \\ Rendre [QT3378 Prière à Elune] \\ (Tick this off if you are not handing it in now)
 [A Mage][OC][G 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran
-[A Mage][OC]Se téléporter à Darnassus
-[A Mage][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Berceau-de-l'Hiver[TAR3838-]
+[A Mage][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Long-guet][TAR3838-]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Druid][OC][G 48,67.2 Moonglade]Aller à l'endroit indiqué
-[A Druid][OC][L 48,67.2 Moonglade]Parler à *Sindrayl* \\ Prendre le vol vers [F]Berceau-de-l'Hiver[TAR10897-]
+[A Druid][OC][L 48,67.2 Moonglade]Parler à *Sindrayl* \\ Prendre le vol vers [F Long-guet][TAR10897-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F]Baie du Butin[TAR352-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Baie-du-Butin][TAR352-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 25.8,73.1 Stranglethorn Vale]Prendre le bateau vers Cabestan
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 63.08,37.16 The Barrens]Aller à l'endroit indiqué
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 63.08,37.16 The Barrens]Parler à *Bragok* \\ Prendre le vol vers Berceau-de-l'Hiver[TAR16227-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][G 63.08,37.16,30 The Barrens]Une fois le bateau arrivé à Cabestan, marcher jusqu'à Bragok au point de vol. \\ Si vous êtes déjà au Berceau-de-l'Hiver, cocher cette étape et ignorer le vol depuis Cabestan.
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 63.08,37.16 The Barrens]Parler à *Bragok* \\ Prendre le vol vers [F Long-guet][TAR16227-]
 [A Hunter][OC][L 60.39,37.92 Winterspring]Parler à *Azzleby* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Hurleur du Berceau-de-l'Hiver* bientôt[TAR11119-]
 [A Hunter][OC][L 59.6,18 Winterspring]Lancer *Apprivoiser une bête* sur un *Hurleur du Berceau-de-l'Hiver* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 8)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [A Hunter][OC]Se rendre à Everlook
 [A Hunter][OC][L 60.39,37.92 Winterspring]Parler à *Azzleby* \\ Sortir votre familier[TAR11119-]
-[OC][L 61.45,36.97 Winterspring]Parler à *Izzy Fauchsou* \\ Retirer les objets suivants de votre banque : \\ *Lettre de Brikolette* \\ (uniquement si vous êtes sur Felnok Steelspring)[TAR13917-]
+[OC][L 61.45,36.97 Winterspring]Parler à *Izzy Fauchsou* \\ Retirer les objets suivants de votre banque : \\ *Tinkee's Letter*, if you banked it \\ (uniquement si vous êtes sur Felnok Steelspring)[TAR13917-]
 [G 61.36,38.84 Winterspring]Parler à *Aubergiste Vizzie* \\ Lier votre pierre de foyer à [S Everlook][TAR11118-]
 [G 61.63,38.61 Winterspring]Parler à *Felnok Ressordacier* \\ Rendre [QT4808 Felnok Steelspring] \\ Accepter [QA4809 Cornes de Noroît]
 [A Hunter][G 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Accepter [QA969 Que la chance soit avec vous]
@@ -64,12 +64,13 @@ Guidelime.registerGuide([==[
 [A Hardcore][L 48.1,67.35 Moonglade][TAR10897-]Parler à *Sindrayl* \\ Prendre le vol vers Gangrebois [F Clairière de Griffebranche]
 [O][L 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5242 Un coup final]
 [A Softcore][OC][L 49.4,31 Felwood]Retourner dans la grotte *Furbolg* \\ Ouvrir votre panneau de réputation et cocher « *En guerre* » avec le fort des Timbermaw \\ Dès que le canal Général passe à Gangrebois, mourir volontairement sur les *Furbolgs* \\ Mourir et réapparaître auprès du Gardien des esprits à Gangrebois[TAR6491-]
+[A Softcore][O]Après avoir réapparu à Gangrebois, ouvrir votre panneau de réputation et décocher « *En guerre* » avec le fort des Timbermaw si vous l'aviez coché pour ce raccourci et qu'il l'est encore \\ (Tick this off once you have done so, or if you did not use the shortcut)
 [A Softcore][OC][G 40.84,66.78 Felwood]Aller à l'endroit indiqué
 [A Softcore][OC][L 40.84,66.78 Felwood]Continuer vers le sud jusqu'à la mare de gelée. S'assurer d'être à l'emplacement de la flèche \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [G 51.35,82.01 Felwood]Parler à *Jessir Arquelune* \\ Rendre [QT5385 Les restes de Trey Lightforge]
 [O][L 51.14,81.75 Felwood]Parler à *Kelek Gardeciel* \\ Rendre [QT5128 Paroles du Grand Chef]
 [A Softcore][OC][L 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QA4084-][QT4084 Coeur d'argent] \\ Accepter [QA4005 Aquementas]
-[A Hardcore][OC][L 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QT4084 Coeur d'argent] \\ Accepter [QA4005 Aquementas]
+[A Hardcore][OC][L 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QA4084-][QT4084 Coeur d'argent] \\ Accepter [QA4005 Aquementas]
 [A IT11516>1][OC][G 52.89,87.82,25 Felwood][G 45.94,85.22,25 Felwood][G 48.26,75.65,25 Felwood][G 40.14,56.52,25 Felwood][G 40.14,44.35,25 Felwood][G 50.58,13.92,25 Felwood][G 55.81,10.44,25 Felwood]Suivre les points de passage lime dans l'ordre
 [A IT11516>1][OC][G 63.34,22.61,25 Felwood]Aller à l'endroit indiqué
 [A IT11516>1][OC][L 63.34,22.61 Felwood][L 55.81,10.44 Felwood][L 50.58,13.92 Felwood][L 40.14,44.35 Felwood][L 40.14,56.52 Felwood][L 48.26,75.65 Felwood][L 45.94,85.22 Felwood][L 52.89,87.82 Felwood]Chercher un *Fleur-de-chant corrompue*. Cliquer dessus pour le purifier. Cliquer sur *Fleur-de-chant purifiée* pour recevoir le buff *Sérénade de fleur-de-chant* d'une heure \\ Leurs emplacements sont marqués sur votre carte. Ne pas faire un gros détour pour en trouver un
@@ -82,11 +83,11 @@ Guidelime.registerGuide([==[
 [A Softcore][OC]Ouvrir *Fournitures d'Eridan* pour *Livre d'Aquor*, *Griffes argentées* et *Coeur d'arbrefer* \\ Récupérer [CI11169,1] \\ Récupérer [CI11172,11] \\ Récupérer [CI11173,1] \\ (uniquement si vous avez rendu Coeur d'argent)[UI11617-]
 [A Softcore][OC][L 68.98,41.63 Tanaris]Se rendre à la crique des Rigger perdus \\ (uniquement si vous avez rendu Coeur d'argent)
 [A Softcore][OC][L 70.43,49.9 Tanaris]Utiliser *Livre d'Aquor* pour invoquer *Aquementas* au cercle d'invocation de pierre de la crique des Rigger perdus \\ (uniquement si vous avez rendu Coeur d'argent)[UI11617-][UI11169-]
-[A Softcore][OC][L 70.43,49.9 Tanaris]Tuer *Aquementas* \\ [QC4005,1 Aquementas][UI11617-][UI11169-]
+[A Softcore][O][L 70.43,49.9 Tanaris]Tuer *Aquementas* \\ [QC4005,1 Aquementas] \\ (Tick this off if you are skipping *Aquementas*)[UI11617-][UI11169-]
 [A Hardcore][OC]Ouvrir *Fournitures d'Eridan* pour *Livre d'Aquor*, *Griffes argentées* et *Coeur d'arbrefer* \\ Récupérer [CI11169,1] \\ Récupérer [CI11172,11] \\ Récupérer [CI11173,1] \\ (uniquement si vous avez rendu Coeur d'argent)[UI11617-]
 [A Hardcore][OC][L 68.98,41.63 Tanaris]Se rendre à la crique des Rigger perdus \\ (uniquement si vous avez rendu Coeur d'argent)
 [A Hardcore][OC][L 70.43,49.9 Tanaris]Utiliser *Livre d'Aquor* pour invoquer *Aquementas* au cercle d'invocation de pierre de la crique des Rigger perdus \\ (uniquement si vous avez rendu Coeur d'argent)[UI11617-][UI11169-]
-[A Hardcore][OC][L 70.43,49.9 Tanaris]Tuer *Aquementas* \\ [QC4005,1 Aquementas][UI11617-][UI11169-]
+[A Hardcore][O][L 70.43,49.9 Tanaris]Tuer *Aquementas* \\ [QC4005,1 Aquementas] \\ (Tick this off if you are skipping *Aquementas*)[UI11617-][UI11169-]
 [OC][G 51.01,29.34,30 Tanaris]Retrouver *Bera Martel-de-pierre* à Gadgetzan. Si vous êtes allé à la crique des Rigger perdus, revenir au nord-ouest vers la ville.
 [L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers le cratère d'Un'Goro [F Refuge des Marshal]
 [A Softcore][OC][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Rendre [QT4005 Aquementas] \\ Accepter [QA3961 L'aventure de Linken]
@@ -109,7 +110,7 @@ Guidelime.registerGuide([==[
 [OC][G 28.71,21.43,40 Un'Goro Crater][G 29.78,10.25,40 Un'Goro Crater]Suivre les points de passage lime dans l'ordre
 [OC][G 88.4,23.81,60 Silithus]Se rendre à Silithus
 [G 81.87,18.93 Silithus]Parler à *Layo Heurtétoile* \\ Rendre [QT1124 La dévastation] \\ Accepter [QA1125 Les esprits de Sudevent]
-[O]Passer à la partie 2 du guide dès que vous avez assez d'expérience pour passer 60 \\ (cocher une fois que votre expérience plus les quêtes encore à rendre suffisent pour le niveau 60)
+[O]Passer à la partie 2 du guide dès que vous avez assez d'expérience pour passer 60 \\ (cocher une fois que votre expérience plus les quêtes encore à rendre suffisent pour le niveau 60) \\ Continuer avec [LI 59-60 Berceau-de-l'Hiver/Silithus partie 2]
 [A Cooking285][OC]Se rendre au poste du Cercle cenarien
 [A Cooking285][G 51.89,39.16 Silithus]Parler à *Calandrath* \\ Accepter [QA8307 Recette du désert]
 [A Cooking<285][OC]Se rendre au poste du Cercle cenarien
@@ -169,7 +170,7 @@ Guidelime.registerGuide([==[
 [A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]Si *C'est dangereux d'y aller seul* est terminée, parler à *Nébul Danseciel* \\ Prendre le vol vers le cratère d'Un'Goro [F Refuge des Marshal][TAR15177-]
 [A Softcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
 [OC]Abandonner *C'est dangereux d'y aller seul* UNIQUEMENT si elle est encore incomplète et que vous l'ignorez — si elle est terminée, la garder pour le rendu facultatif de *Linken*
-[A IT11179<1][O][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Nébul Danseciel* ou *Gryfe* \\ Prendre le vol vers [F Gadgetzan][TAR15177-][TAR10583-]
+[A IT11179<1][O][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Nébul Danseciel* ou *Gryfe* \\ Choisir le vol vers *Gadgetzan*, Tanaris[TAR15177-][TAR10583-]
 [O][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* si *Le pion prend la reine* est prête ou s'il vous manque sa suite \\ Rendre [QT4507 Le pion prend la reine] \\ Accepter [QA4508 Le calme avant la tempête]
 [OC]Abandonner *Le pion prend la reine* uniquement si elle est incomplète et que vous l'ignorez.
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Rendre [QT4504 Ultra collant]

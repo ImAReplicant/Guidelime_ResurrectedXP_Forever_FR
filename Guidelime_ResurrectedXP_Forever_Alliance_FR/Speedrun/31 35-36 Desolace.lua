@@ -87,7 +87,7 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][G 65.61,7.84 Desolace]Aller à l'endroit indiqué
 [A Hardcore][OC][L 65.61,7.84 Desolace]Parler à *Shelgrayn* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Flagellant scorpashi* bientôt[TAR11104-]
 [A Hardcore][OC][L 73.6,12.2 Desolace][L 79.6,17.6 Desolace][L 43.6,62.4 Desolace][L 78.8,15.8 Desolace]Lancer *Apprivoiser une bête* sur un *Flagellant scorpashi* pour l'apprivoiser \\ Utiliser *Œil d'aigle* pour repérer les points d'apparition au nord de Sargeron (marqués sur votre carte) : ils sont bien plus proches que ceux du sud \\ Attaquer des monstres avec pour apprendre *Griffe (rang 5)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php[TAR4697-]
-[A Hardcore][OC][L 65.61,7.84 Desolace]Parler à *Shelgrayn* \\ Sortir votre familier[TAR11104-]
+[A Hardcore][OC][L 65.61,7.84 Desolace]Parler à *Shelgrayn* \\ Once you have learned *Claw (Rank 5)*, abandon only the temporary *Scorpashi Lasher* \\ Withdraw your regular pet and use *Beast Training* to teach it *Claw (Rank 5)* before flying[TAR11104-]
 [A Hardcore][L 64.66,10.53 Desolace][TAR6706-]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F Gadgetzan]
 [A Softcore][OC][G 45.44,3.07 Feralas][L 41.13,91.72 Desolace]Se rendre à Feralas
 [A Softcore][OC][G 40.6,8.6 Feralas]Aller à l'endroit indiqué

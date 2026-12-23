@@ -30,8 +30,10 @@ Guidelime.registerGuide([==[
 [A IT11018>19][O][G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Rendre [QT3763 L'aide à l'archidruide Staghelm]
 [A IT11018>19][G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Accepter [QA3764 La terre d'Un'Goro]
 [A IT11018>19][O][G 31.48,8.24 Darnassus]Parler à *Jenal* \\ Rendre [QT3764 La terre d'Un'Goro]
-[A Priest][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Ichor de non-mort* chez *Commissaire-priseur de Darnassus* s'il vous en faut un pour *L'ichor de non-mort* plus tard. \\ Si vous avez déjà rendu l'Ichor ou voulez passer l'achat, cocher cette étape et continuer. \\ Récupérer [CI7972,1][TAR8669-][TAR8723-]
-[A Warlock][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Gangrétoffe* chez *Commissaire-priseur de Darnassus* s'il vous en faut encore pour *La demande d'un diablotin* ou *Chaud et piquant* à Gangrebois. \\ Si vous avez déjà rendu le tissu gangrené ou voulez passer l'achat, cocher cette étape et continuer. \\ Récupérer [CI14256,1][TAR8669-][TAR8723-]
+[A Priest][O][L 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Ichor de non-mort* chez *Commissaire-priseur de Darnassus* s'il vous en faut un pour *L'ichor de non-mort* plus tard. \\ Si vous avez déjà rendu l'Ichor ou voulez passer l'achat, cocher cette étape et continuer. \\ Récupérer [CI7972,1][TAR8669-][TAR8723-]
+[A Warlock][O][L 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Gangrétoffe* chez *Commissaire-priseur de Darnassus* s'il vous en faut encore pour *La demande d'un diablotin* ou *Chaud et piquant* à Gangrebois. \\ Si vous avez déjà rendu le tissu gangrené ou voulez passer l'achat, cocher cette étape et continuer. \\ Récupérer [CI14256,1][TAR8669-][TAR8723-]
+[O][L 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Parler à *Commissaire-priseur de Darnassus* \\ Buy ten *Raw Winter Squid* from the Auction House. This is for a free quest turn in at Azshara shortly \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Récupérer [CI13755,10][TAR8669-][TAR8723-]
+[A IT13755>9][O][L 47.89,56.65 Darnassus]Parler à *Astaia* \\ Don't worry, you are not going to be doing any *Fishing* \\ It is a requirement to have in order to turn in the quest you just bought ten *Raw Winter Squid* for \\ [T]Apprendre *Pêche* \\ (ignorer si vous connaissez déjà Fishing)[TAR4156-]
 [OC][G 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran
 [A Mage][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT3661 Dans les faveurs d'Elune ?]
 [A Mage][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Ignorer cette étape si vous êtes sous le niveau 52. Vous le ferez plus tard \\ Accepter [QA978 Les Indomptables lunaires] \\ (à partir du niveau 52) \\ (uniquement si vous avez rendu Favored of Elune ?)
@@ -78,5 +80,4 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][L 54.14,86.83 Felwood]Parler à *Arathandris Argeciel* \\ Sélectionner l'option : « J'ai besoin d'une balise du Cercle cenarien. » \\ Récupérer [CI11511,1][TAR9528-]
 [OC]Se rendre à Azshara
 [G 11.9,77.57 Azshara][L 69.92,71.43 Ashenvale][L 71.02,68.69 Ashenvale]Parler à *Jarrodenus* \\ Prendre le [P Azshara] point de vol[TAR12577-]
-[OC]Se rendre à Azshara
 ]==], "RestedXP Forever Donjons (A) FR")

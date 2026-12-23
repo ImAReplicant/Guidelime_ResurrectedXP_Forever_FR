@@ -4,7 +4,6 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 50-51 Gorges des Sillons de feu]
 [G 26.69,73.61 Stranglethorn Vale]Parler à *Capitaine Hecklebury Smotts* \\ Accepter [QA8551 Le coffre du capitaine]
-[O][L 27.38,74.11 Stranglethorn Vale]Parler à *Caravanier Ruzzgot* à la baie du Butin \\ Rendre [QT95295 Je connais un type…] \\ Pour reporter cette visite facultative, cocher cette étape.
 [G 27.62,76.73 Stranglethorn Vale]Parler à *Fin Bulboucan* \\ Accepter [QA348 La fièvre de Strangleronce]
 [G 27.78,77.07 Stranglethorn Vale]Parler à *MacKinley "Loup des mers"* \\ Rendre [QT2874 Livraison à MacKinley]
 [G 27.14,77.45 Stranglethorn Vale]Parler à *Whiskey Slim* \\ Rendre [QT580 La bibine perdue de Whiskey Slim]
@@ -27,8 +26,8 @@ Guidelime.registerGuide([==[
 [A Hunter][G 38.53,80.58 Stranglethorn Vale]Parler à *Princesse Poobah* \\ Accepter [QA630 Message dans une bouteille]
 [A Hunter][G 40.94,83.89 Stranglethorn Vale]Tuer *Roi Mukla*. Le fouiller pour *Clé de chaîne* \\ Vous pouvez kiter *Roi Mukla* autour du grand arbre \\ [QC630,1 Message dans une bouteille] \\ Vidéo de référence : https://youtu.be/SafLjdv2l24
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 40.94,83.89 Stranglethorn Vale]Tuer *Roi Mukla*. Le fouiller pour *Clé de chaîne* \\ Vous pouvez kiter *Roi Mukla* autour du grand arbre \\ Vidéo de référence : https://youtu.be/SafLjdv2l24 \\ [QC630,1 Message dans une bouteille]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.53,80.58 Stranglethorn Vale]Parler à *Princesse Poobah* \\ Rendre [QT630 Message dans une bouteille]
-[A Hunter][OC][G 38.53,80.58 Stranglethorn Vale]Parler à *Princesse Poobah* \\ Rendre [QT630 Message dans une bouteille]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 38.53,80.58 Stranglethorn Vale]Parler à *Princesse Poobah* \\ Rendre [QT630 Message dans une bouteille] \\ Tick this step if you skip this quest.
+[A Hunter][G 38.53,80.58 Stranglethorn Vale]Parler à *Princesse Poobah* \\ Rendre [QT630 Message dans une bouteille]
 [A Warrior,Paladin,Rogue][G 36.95,69.73 Stranglethorn Vale]Tuer *Gorlash*. Le fouiller pour *Coffre de Smotts* \\ Ne pas essayer de le faire en solo sauf si vous êtes en groupe ou avez vos cooldowns et potions prêts \\ Le kiter si besoin jusqu'à l'entrée de la baie du Butin pour que les gardes vous aident \\ Vidéo de référence : https://www.youtube.com/watch?v=u6mK4UjYWiA \\ [QC8551,1 Le coffre du capitaine]
 [A Hunter,Priest,Shaman,Mage,Warlock,Druid][G 36.95,69.73 Stranglethorn Vale]Tuer *Gorlash*. Le fouiller pour *Coffre de Smotts* \\ Le kiter si besoin jusqu'à l'entrée de la baie du Butin pour que les gardes vous aident \\ Vidéo de référence : https://www.youtube.com/watch?v=u6mK4UjYWiA \\ [QC8551,1 Le coffre du capitaine]
 [G 35.27,60.41 Stranglethorn Vale]Parler à *Sorcier-docteur Unbagwa* \\ Rendre vos 10 *Crocs de gorille* pour invoquer *Mokk le Sauvage* \\ Tuer *Mokk le Sauvage*. Le fouiller pour *Coeur de Mokk* \\ Vous devrez gérer 3 vagues de *Gorilles* attaquants. Se concentrer sur *Mokk le Sauvage* puis fuir à la dernière vague \\ C'est difficile en solo. Chercher un groupe si besoin \\ [QC348,1 La fièvre de Strangleronce] \\ Récupérer 10x *Croc de gorille* \\ Vidéo de référence : https://youtu.be/dss87zJPA4k
@@ -68,7 +67,7 @@ Guidelime.registerGuide([==[
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantin* \\ [T]Apprendre vos sorts de classe[TAR5172-]
 [A Hardcore][L 55.5,47.74 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Thelsamar]
 [A Hardcore][G 31.16,56.48,50 Loch Modan]Aller vers le sud jusqu'au tunnel menant aux Gorges des Sillons de feu
-[A Hardcore][G 78.6,16.4,15 Searing Gorge]Traverser le tunnel jusqu'aux Gorges des Sillons de feu \\ ==ATTENTION À LA SECTION SUIVANTE== \\ Appuyer sur Échap, puis aller dans -> Options -> Commandes \\ Cocher « Activer la touche d'interaction » et assigner l'option « Interagir avec la cible » à une touche \\ Traverser le tunnel de Loch Modan vers les Gorges des Sillons de feu. L'ouvrir avec le bouton d'interaction. Vous n'avez PAS besoin de la clé \\ Ouvrir « Modifier le guide » et copier l'URL complète de la vidéo : https://youtu.be/m_7xE_T2Zes
+[A Hardcore][G 78.6,16.4,15 Searing Gorge]Traverser le tunnel jusqu'aux Gorges des Sillons de feu \\ ==ATTENTION À LA SECTION SUIVANTE== \\ Appuyer sur Échap, puis aller dans -> Options -> Commandes \\ Cocher « Activer la touche d'interaction » et assigner l'option « Interagir avec la cible » à une touche \\ Cross through the tunnel leading from Loch Modan to Searing Gorge. Open it using the interact button. You DO NOT need to have the key \\ Ouvrir « Modifier le guide » et copier l'URL complète de la vidéo : https://youtu.be/m_7xE_T2Zes
 [A Hardcore][G 32.6,32.6,40 Searing Gorge][G 37.93,30.86 Searing Gorge]Parler à *Lanie Roseau* \\ Prendre le [P Searing Gorge] Point de vol[TAR2941-]
 [A Softcore][L 55.5,47.74 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers les Gorges des Sillons de feu [F Halte du Thorium]
 ]==], "RestedXP Forever Speedrun (A) FR")

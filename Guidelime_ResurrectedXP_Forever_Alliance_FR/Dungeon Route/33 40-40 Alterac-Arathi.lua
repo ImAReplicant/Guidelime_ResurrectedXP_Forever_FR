@@ -22,7 +22,7 @@ Guidelime.registerGuide([==[
 [O][L 54.75,81.87 Arathi Highlands]Tuer *Kor'gresh Froiderage*. Le fouiller pour *Baguette de Trelane* (ignorer et cocher cette étape si vous préférez ne pas nettoyer la grotte en solo) \\ Il lance *Toucher glacial de Trelane*, un sort de 3 secondes qui vous réduit au silence 12 secondes et ralentit votre vitesse d'attaque de 25% \\ [QC693,1 La baguette au poing]
 [O][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Rendre [QT693 La baguette au poing] (cocher cette étape si vous avez ignoré *La baguette au poing*)
 [OC][G 45.73,46.09 Arathi Highlands]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà dans les contreforts de Hillsbrad)
-[OC][L 45.73,46.09 Arathi Highlands]Parler à *Cedrik Prose* \\ Prendre le vol vers [F Austrivage] \\ (ignorer si vous êtes déjà dans les contreforts de Hillsbrad)[TAR2835-]
+[L 45.73,46.09 Arathi Highlands][G 50.71,58.76,350 Hillsbrad Foothills]Parler à *Cedrik Prose* \\ Prendre le vol vers [F Austrivage][TAR2835-]
 [G 50.57,57.09 Hillsbrad Foothills]Parler à *Maître des traditions Dibbs* \\ Rendre [QT538 Austrivage] \\ Accepter [QA540 L'entretien des connaissances]
 [O]L'attaque de *Assassin ténébreux* sur Austrivage est un événement aléatoire \\ Si vous voyez un *Assassin ténébreux* à Austrivage, le tuer. Le fouiller pour *Contrat de l'assassin* \\ Utiliser *Contrat de l'assassin* pour lancer la quête \\ Ignorer cette étape si vous ne voyez pas l'événement \\ Accepter [QA522 Contrat de l'assassin][UI3668-]
 [OC][L 50.34,59.04 Hillsbrad Foothills]Si vous avez la suite d'Austrivage dans votre journal, parler à *Phin Odelic* \\ Rendre [QT661 Les indices d'une Peste nouvelle ?]
@@ -147,7 +147,7 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [O][L 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Rendre [QT694 Les défenses de Trelane]
 [O][L 46.2,47.75 Arathi Highlands]Parler à *Apprenti Kryten* \\ Accepter [QA695 Enchantement d'Apprenti]
 [O][L 46.65,47.01 Arathi Highlands]Parler à *Skuerto* \\ Rendre [QT695 Enchantement d'Apprenti]
-[A IT4529][O]Supprimer *Agate enchantée* de vos sacs. Vous n'en aurez plus besoin. [CI4529,0-]
+[A IT4529][O]GARDER *Agate enchantée* si vous comptez poursuivre *Attaque sur la tour* (696). Supprimer *Agate enchantée* de vos sacs UNIQUEMENT si vous refusez délibérément *Attaque sur la tour* (696), sinon cocher cette étape pour le garder. [CI4529,0-]
 [OC][L 45.73,46.09 Arathi Highlands]Parler à *Cedrik Prose* \\ Prendre le vol vers [F]Austrivage \\ (uniquement si vous êtes sur Les indices d'une Peste nouvelle ?)[TAR2835-]
 [OC][L 50.34,59.04 Hillsbrad Foothills]Parler à *Phin Odelic* \\ Rendre [QT661 Les indices d'une Peste nouvelle ?]
 [A Paladin][OC][L 49.34,52.27 Hillsbrad Foothills][L 45.73,46.09 Arathi Highlands]Parler à *Darla Harris* ou *Cedrik Prose* \\ Prendre le vol vers Forgefer \\ (uniquement si vous n'avez pas fait Le Tome de noblesse)[TAR2432-][TAR2835-]

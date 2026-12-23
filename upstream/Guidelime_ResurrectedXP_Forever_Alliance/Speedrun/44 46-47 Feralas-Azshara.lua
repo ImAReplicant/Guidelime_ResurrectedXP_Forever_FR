@@ -15,8 +15,8 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][G 29.8,49.19 Feralas]Go to the *Longtooth Runner* area
 [A Hunter][O][L 29.8,49.19 Feralas]Cast *Tame Beast* on a *Longtooth Runner* to tame it \\ Attack mobs with it to learn *Bite (Rank 6)* \\ Tick this step off once learned or if you are skipping the tame \\ More info about pet training: https://www.wow-petopia.com/classic/training.php
 [OC][G 31.04,43.12 Feralas]Talk to *Mardrack Greenwell* \\ Restock on Food/Water. There is a long grind section ahead \\ [V]Buy 5 stacks of food/water[TAR7941-]
-[A Hunter][OC][G 30.64,43.43 Feralas]Talk to *Faralorn* \\ [V]Buy 25 stacks of Ammo[TAR7942-]
-[G 30.97,43.49 Feralas]Talk to *Innkeeper Shyria* \\ Set your Hearthstone to [S Feralas][TAR7736-]
+[A Hunter][G 30.64,43.43 Feralas][G 30.97,43.49 Feralas]Talk to *Faralorn* \\ Buy 25 stacks of Ammo \\ Talk to *Innkeeper Shyria* \\ Set your Hearthstone to [S Feralas][TAR7942-][TAR7736-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 30.97,43.49 Feralas]Talk to *Innkeeper Shyria* \\ Set your Hearthstone to [S Feralas][TAR7736-]
 [A Hunter][OC][L 31.47,43.15 Feralas]Talk to *Antarius* \\ After learning *Bite (Rank 6)*, withdraw the regular pet you stabled[TAR10059-]
 [G 30.38,46.17 Feralas][G 30.28,46.17 Feralas]Talk to *Latronicus Moonspear* and *Shandris Feathermoon* \\ Accept [QA4124 The Missing Courier] \\ Accept [QA2866 The Ruins of Solarsal]
 [G 31.78,45.5 Feralas][G 31.83,45.61 Feralas]Talk to *Troyas Moonbreeze* and *Angelas Moonbreeze* \\ Accept [QA2939 In Search of Knowledge] \\ Accept [QA2982 The High Wilderness]
@@ -28,7 +28,7 @@ Guidelime.registerGuide([==[
 [OC][G 25.49,64.92,40 Feralas]Go via this waypoint
 [OC][G 26.13,67.41,30 Feralas]Travel to the Isle of Dread. Enter Shalzaru's Lair
 [G 28.51,70.59 Feralas]Kill *Lord Shalzaru*. Loot him for the *Mysterious Relic* \\ [QC2870,1 Against Lord Shalzaru]
-[A Softcore][OR]Do loops around the cave grinding *Nagas* until you get the *OOX-22/FE Distress Beacon* \\ Don't start the quest for this yet \\ Collect [CI8705,1][QA2766-]
+[A Softcore][OR]Do loops around the cave grinding *Nagas* until you get the *OOX-22/FE Distress Beacon* \\ Don't start the quest for this yet \\ Tick this step if it does not drop. \\ Collect [CI8705,1][QA2766-]
 [G 27.58,69.02 Feralas][XP45+87500 Do loops around the cave, grinding Nagas to level 45+87500xp]
 [OC][G 38.72,75.07,40 Feralas][G 41.24,74.54,40 Feralas]Exit the naga cave and head southeast towards the ocean \\ Swim to the mainland
 [G 45.44,64.96 Feralas]Click on the *Wrecked Row Boat* in the water \\ Turn in [QT4125 The Missing Courier] \\ Accept [QA4127 Boat Wreckage]
@@ -91,9 +91,9 @@ Guidelime.registerGuide([==[
 [G 25.4,60,60 Azshara][L 30.7,55.9 Azshara]Kill *Spitelash Screamer* and *Spitelash Warrior* \\ [QC88807,1 Slay the Spitelash] \\ [QC88807,2 Slay the Spitelash]
 [G 21.9,47.6,60 Azshara][L 19.9,58.1 Azshara]Kill and loot *Mosshoof Runners* \\ [QC89001,1 Home on the Range]
 [G 12.58,77.34 Azshara]Talk to *Berdun Cliffbrew* \\ Turn in [QT89001 Home on the Range] \\ Accept [QA89013 Gettin' Buzzed]
-[O][L 11.8,78.31 Azshara]Once the escort is complete, talk to *Commander Truesong* \\ Turn in [QT88857 Saving a Sentinel] \\ If unfinished, retry the escort at *Keldara Sunblade* or continue with *Slay the Spitelash*.
 [G 11.8,78.31 Azshara]Talk to *Commander Truesong* \\ Turn in [QT88807 Slay the Spitelash]
-[G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Look for a purple/brown colored wasp nest hanging by the treek trunks, right click it to summon a *Honey Wasp*. Kill it and loot it for its *Wild Honey* \\ [QC89013,1 Gettin' Buzzed]
+[O][L 11.8,78.31 Azshara]Once the escort is complete, talk to *Commander Truesong* \\ Turn in [QT88857 Saving a Sentinel] \\ If unfinished, retry the escort at *Keldara Sunblade* or continue with *Slay the Spitelash*.
+[G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Look for a purple/brown colored wasp nest hanging by the tree trunks. Use the *Pellet Gun* from *Berdun Cliffbrew* to shoot it down and summon a *Honey Wasp*. Kill it and loot it for its *Wild Honey* \\ [QC89013,1 Gettin' Buzzed][UI238501-]
 [G 12.63,77.3 Azshara]Talk to *Berdun Cliffbrew* \\ Turn in [QT89013 Gettin' Buzzed]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 11.9,77.57 Azshara][TAR12577-]Talk to *Jarrodenus* \\ Fly to [F Teldrassil]
 [A Druid][OC]Cast Teleport: Moonglade

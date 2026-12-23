@@ -4,6 +4,8 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 44-46 Riverglades/Krol'dok]
 [O][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter les objets suivants pour un rendu de quête à 3300 xp, uniquement si vous comptez faire le donjon Krol'dok Stronghold bientôt \\ Ignorer cette étape si vous ne voulez rien acheter \\ Récupérer [CI4304,4] \\ Récupérer [CI3575,12][TAR9859-][TAR8720-][TAR8671-]
+[A Hunter][OC][L 69.87,82.89 Ironforge]Parler à *Regnus Tonnegranit* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous êtes déjà niveau 42 ou plus)[TAR5117-]
+[A Hunter][O][L 70.86,85.84 Ironforge]After your class spells, talk to *Belia Thundergranite* \\ S'assurer que *Résistance au Givre* de votre familier est au maximum \\ (ignorer si vous êtes déjà niveau 42 ou plus) \\ Tick this step when you are done or if you skip it.[TAR10090-]
 [OC][G 35.9,60.17 Ironforge]Aller à l'endroit indiqué
 [OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer les objets suivants de votre banque : \\ *Plan de Kravel* \\ *Echantillon de gemme elfique* \\ *Tiare de Perenolde* (si vous l'avez) \\ *Tomes d'Alterac* (si vous l'avez)[TAR2461-]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
@@ -14,8 +16,6 @@ Guidelime.registerGuide([==[
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantin* \\ [T]Apprendre vos sorts de classe[TAR5172-]
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoires* pour vos familiers[TAR6382-]
 [A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
-[A Hunter][OC][L 69.87,82.89 Ironforge]Parler à *Regnus Tonnegranit* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous êtes déjà niveau 42 ou plus)[TAR5117-]
-[A Hunter][OC][L 70.86,85.84 Ironforge]Parler à *Belia Tonnegranit* \\ [T]S'assurer que *Résistance au Givre* de votre familier est au maximum \\ (ignorer si vous êtes déjà niveau 42 ou plus)[TAR10090-]
 [A Hunter][A IT11307<1][G 71.6,66.6 Ironforge]Parler à *Skolmin Furidor* à l'intérieur, au niveau supérieur \\ Vérifier si *Skolmin* a *Arc long massif* en stock (objet à stock limité, il n'en a pas toujours). Si oui, l'acheter. C'est une arme TRÈS PUISSANTE niveau 42+ \\ Racheter *Flèches dentelées* si nécessaire \\ Ignorer cette étape s'il n'en a pas \\ Récupérer [CI11307,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR5122-]
 [A Mage][OC]Se téléporter à Hurlevent
 [A Mage][G 48.71,87.62 Stormwind City]Parler à *Grand sorcier Andromath* \\ Accepter [QA1477 Fournitures vitales]
@@ -27,10 +27,9 @@ Guidelime.registerGuide([==[
 [O][L 77.07,30.21 Stormwind City]Parler à *Milton Sheaf* \\ Rendre [QT542 Les livres de Milton]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][O][L 50.31,45.48 Stormwind City]Parler à *Archevêque Benedictus* \\ Rendre [QT3636 Apportez la Lumière]
 [A Hunter][OC][L 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* à l'intérieur \\ [T]Apprendre les sorts de votre familier \\ (à partir du niveau 42)[TAR2879-]
-[A Hunter][OC][L 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* à l'intérieur \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 42)[TAR5515-]
+[A Hunter][O][L 67.35,36.25 Stormwind City]After your pet spells, talk to *Einris Brightspear* inside \\ Apprendre vos sorts de classe \\ (à partir du niveau 42) \\ Tick this step when you are done or if you skip it.[TAR5515-]
 [A Hunter][A IT11307<1][G 58.52,69.01 Stormwind City]Parler à *Frederick Stover* à l'intérieur, au niveau supérieur \\ Vérifier si *Frederick* a *Arc long massif* en stock (objet à stock limité, il n'en a pas toujours). Si oui, l'acheter. C'est une arme TRÈS PUISSANTE niveau 42+ \\ Racheter *Flèches dentelées* si nécessaire \\ Ignorer cette étape s'il n'en a pas \\ Récupérer [CI11307,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR1298-]
-[OC][G 63.83,80.96 Stormwind City][G 61.16,70.68 Stormwind City]Aller à l'endroit indiqué \\ (hôtel des ventes)
-[L 63.83,80.96 Stormwind City][L 61.16,70.68 Stormwind City]Vérifier votre banque pour les *Collines vertes de Strangleronce - Pages* manquants et acheter ceux qu'il vous faut à l'hôtel des ventes \\ Chapitre 1 : pages 1,4,6,8 \\ Chapitre 2 : pages 10,11,14,16 \\ Chapitre 3 : pages 18,20,21,24 \\ Chapitre 4 : pages 25,26,27 \\ Déposer les pages nouvellement achetées à la banque. Ignorer cette étape si vous ne pouvez pas les obtenir[TAR2456-][TAR15659-]
+[O][L 63.83,80.96 Stormwind City][L 61.16,70.68 Stormwind City]Vérifier votre banque pour les *Collines vertes de Strangleronce - Pages* manquants et acheter ceux qu'il vous faut à l'hôtel des ventes \\ Chapitre 1 : pages 1,4,6,8 \\ Chapitre 2 : pages 10,11,14,16 \\ Chapitre 3 : pages 18,20,21,24 \\ Chapitre 4 : pages 25,26,27 \\ Place any newly bought Pages into your bank. Tick this step off when you are done or if you aren't able to acquire them[TAR2456-][TAR15659-]
 [L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Baie-du-Butin]
 [A IT5803>9][O][L 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* à l'étage \\ Rendre [QT1116 De la Poussière de rêve dans les marécages]
 [A IT4278>3][G 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* \\ Accepter [QA627 Un service pour Krazek] \\ Rendre [QT627 Un service pour Krazek] \\ Accepter [QA622 La cocotte du caporal Kaleb]
@@ -89,10 +88,9 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [O][L 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Rendre [QT600 La mauvaise mine de la KapitalRisk]
 [G 27.17,77.01 Stranglethorn Vale]Parler à *Amiral Corne-de-mer* \\ Accepter [QA604 Les boucaniers de la Voile sanglante]
 [G 27.23,76.87 Stranglethorn Vale]Parler à *Baron Revilgaz* \\ Rendre [QT611 La malédiction des marées] \\ (uniquement si vous êtes sur La malédiction des marées : sinon cocher l'étape)
-[OC][G 26.54,76.57 Stranglethorn Vale]Aller à l'endroit indiqué
+[OC][G 26.54,76.57 Stranglethorn Vale]Go to the marked location. Tick this step if you skip the bank.
 [OC][L 26.54,76.57 Stranglethorn Vale][L 26.52,76.47 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Retirer les objets suivants de votre banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Essais de Khadgar sur la convergence dimensionnelle* (si vous l'avez)[TAR2625-][TAR8123-]
-[OC][G 26.59,76.35 Stranglethorn Vale]Aller à l'endroit indiqué \\ (hôtel des ventes)
-[L 26.59,76.35 Stranglethorn Vale]Parler à *Commissaire-priseur O'reely* \\ Acheter les *Collines vertes de Strangleronce - Pages* qui vous manquent \\ Ch.1 : 1,4,6,8 \\ Ch.2 : 10,11,14,16 \\ Ch.3 : 18,20,21,24 \\ Ch.4 : 25,26,27 \\ Ignorer cette étape si vous ne pouvez pas les obtenir[TAR15681-]
+[O][L 26.59,76.35 Stranglethorn Vale]Parler à *Commissaire-priseur O'reely* \\ Acheter les *Collines vertes de Strangleronce - Pages* qui vous manquent \\ Ch.1 : 1,4,6,8 \\ Ch.2 : 10,11,14,16 \\ Ch.3 : 18,20,21,24 \\ Ch.4 : 25,26,27 \\ Tick this step off when you are done or if you aren't able to acquire them[TAR15681-]
 [G 26.9,73.59 Stranglethorn Vale]Parler à *Phillippe le Chancelant* \\ Rendre [QT606 Effrayer Philippe le Chancelant] \\ Accepter [QA607 De retour chez MacKinley]
 [G 27.78,77.07 Stranglethorn Vale]Parler à *MacKinley "Loup des mers"* \\ Rendre [QT607 De retour chez MacKinley] \\ Accepter [QA609 Gages vaudou]
 [O][L 28.29,77.59 Stranglethorn Vale]Parler à *Drizzlik* \\ Rendre [QT628 L'Excelsior de chez Drizzlik]
@@ -129,7 +127,7 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [O][L 35.66,10.53 Stranglethorn Vale]Si vous avez les pages du chapitre IV (25, 26, 27), parler à *Barnil Potepierre* \\ Accepter [QA342 Chapitre IV] \\ Rendre [QT342 Chapitre IV]
 [O][L 35.66,10.53 Stranglethorn Vale]Une fois les quatre chapitres terminés, parler à *Barnil Potepierre* \\ Rendre [QT338 « Les vertes collines de Strangleronce »]
 [A IT4852][OC]Utiliser *Bombe aveuglante* sur *Roi Bangalash* quand il est à 55%[UI4852-]
-[G 38.2,35.57 Stranglethorn Vale]Tuer *Roi Bangalash*. Le fouiller pour *Tête de Bangalash* \\ *Roi Bangalash* fait apparaître 2 *Panthères* à 50% de vie. Essayer de le contrôler juste avant 50% pour l'empêcher d'en invoquer \\ Si vous avez gardé *Bombe aveuglante* des Terres ingrates, vous pouvez l'utiliser pour le *Peur*. Cette peur NE se rompt PAS aux dégâts, ce qui est très utile pour le descendre sous 50% pendant qu'il est contrôlé \\ [QC208,1 La chasse au gros gibier] \\ (uniquement si vous êtes sur La chasse au gros gibier : sinon cocher l'étape)[UI4852-]
+[G 38.2,35.57 Stranglethorn Vale]Tuer *Roi Bangalash*. Le fouiller pour *Tête de Bangalash* \\ *Roi Bangalash* fait apparaître 2 *Panthères* à 50% de vie. Essayer de le contrôler juste avant 50% pour l'empêcher d'en invoquer \\ Si vous avez gardé *Bombe aveuglante* des Terres ingrates, vous pouvez l'utiliser pour le *Peur*. Cette peur NE se rompt PAS aux dégâts, ce qui est très utile pour le descendre sous 50% pendant qu'il est contrôlé \\ [QC208,1 La chasse au gros gibier] \\ (uniquement si vous êtes sur La chasse au gros gibier : sinon cocher l'étape)
 [OC][G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT208 La chasse au gros gibier]
 [OC]Retourner à l'auberge [H Booty Bay]
 [G 27.14,77.45 Stranglethorn Vale][G 27.12,77.21 Stranglethorn Vale]Parler à *Whiskey Slim* et *Grincheux Bullévente* \\ Accepter [QA580 La bibine perdue de Whiskey Slim] \\ Rendre [QT621 Le secret de Zanzil]
@@ -140,7 +138,7 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Colonel Ku
 [G 26.76,76.38 Stranglethorn Vale]Parler à *Corsaire Bloads* \\ Rendre [QT617 De derrière les fagots] \\ Accepter [QA623 De derrière les fagots]
 [OC][G 26.52,76.47 Stranglethorn Vale]Aller à l'endroit indiqué
 [OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Déposer les objets suivants à la banque : \\ *Crocs de gorille* (si vous en avez) \\ *Une note soigneusement pliée* (si vous l'avez)[TAR2625-][TAR8123-]
-[OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Retirer les objets suivants de votre banque : \\ *Lance-hydroglycérine*[TAR2625-][TAR8123-]
+[OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Retirer les objets suivants de votre banque : \\ *Lance-hydroglycérine* \\ *Caisse perdue* \\ *Fizzgrimble's Mysterious Crate* \\ *Twice Reordered Package* \\ *Pierre d'âme d'Ambrehall* \\ *Rapport sur les Gnolls de la garde du Sud*[TAR2625-][TAR8123-]
 [G 27.78,77.07 Stranglethorn Vale]Parler à *MacKinley "Loup des mers"* \\ Rendre [QT609 Gages vaudou] \\ Accepter [QA2872 Les dettes de Stoley]
 [A IT217161][G 28.38,76.25 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Parchemin mystique déchiré* pour lancer la quête \\ Accepter [QA95385 Parchemin mystique déchiré] \\ Rendre [QT95385 Parchemin mystique déchiré][UI217161-]
 [OC][L 28.59,75.9 Stranglethorn Vale]Parler à *Dizzy le Borgne* \\ Rendre [QT576 Gardez un œil dehors]

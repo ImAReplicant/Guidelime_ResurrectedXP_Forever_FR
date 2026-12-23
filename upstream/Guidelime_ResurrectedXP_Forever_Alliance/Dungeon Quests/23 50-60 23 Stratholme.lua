@@ -16,7 +16,6 @@ If you have not finished Kirtonos the Herald, run Scholomance first to start the
 [O][L 71.89,48.28 Eastern Plaguelands]If you want to collect Holy Water in Stratholme, talk to *Leonid* and accept [QA5243 Houses of the Holy]. Tick this step to skip the quest.
 [G 71.89,48.28 Eastern Plaguelands]Talk to *Leonid* \\ Turn in [QT5462 The Dying, Ras Frostwhisper] \\ Accept [QA5463 Menethil's Gift] \\ If you are skipping this chain, tick this step before entering Stratholme.
 [G 70.88,48.43 Eastern Plaguelands]Talk to *Smokey LaRue* \\ Accept [QA5214 The Great Ezra Grimm]
-[OC][L 71.8,48.52 Eastern Plaguelands]Talk to *Jessica Chambers* \\ Set your Hearthstone to [S Light's Hope Chapel] \\ (Skip this if your Hearthstone is already set to Light's Hope Chapel)[TAR16256-]
 [OC]Travel to Terrordale
 [G 11.35,26.6 Eastern Plaguelands]Talk to *Egan* \\ Turn in [QT5281 The Restless Souls] \\ Accept [QA5282 The Restless Souls]
 [OC][G 26.69,10.44 Eastern Plaguelands]Enter Stratholme
@@ -38,7 +37,7 @@ Use *Egan's Blaster* on *Spectral Citizens* and *Ghostly Citizen*. \\ *Restless 
 Kill *Undead*. Loot them for their *Plagued Flesh Samples* \\ [QC5212,1 The Flesh Does Not Lie]
 [OC]Travel to Terrordale
 [G 11.35,26.6 Eastern Plaguelands]Talk to *Egan* \\ Turn in [QT5282 The Restless Souls]
-[O]Hearth to [H Light's Hope Chapel] \\ (Only if your Hearthstone is ready) \\ If you return another way, tick off this step.
+[OC]Travel to Light's Hope Chapel in Eastern Plaguelands
 [O][L 71.63,50.08 Eastern Plaguelands]Talk to *Duke Nicholas Zverenhoff* \\ Turn in [QT5263 Above and Beyond] \\ Accept [QA5264 Lord Maxwell Tyrosus]
 [O][L 71.9,48.41 Eastern Plaguelands]Talk to *Lord Maxwell Tyrosus* \\ Turn in [QT5264 Lord Maxwell Tyrosus] \\ Accept [QA5265 The Argent Hold]
 [O][L 71.96,48.41 Eastern Plaguelands]Click on *The Argent Hold* a small chest next to Maxwell \\ Turn in [QT5265 The Argent Hold]

@@ -65,7 +65,7 @@ Guidelime.registerGuide([==[
 [OC][G 35.27,47.75,10 Loch Modan]Go via this waypoint
 [OC][G 35.43,48.24,12 Loch Modan]Enter the Stoutlager Inn
 [G 34.83,49.28 Loch Modan]Talk to *Vidra Hearthstove* \\ Turn in [QT418 Thelsamar Blood Sausages]
-[A Cooking<50][G 34.76,48.62 Loch Modan]Talk to *Yanni Stoutheart* \\ Buy a *Simple Wood* and a *Flint and Tinder* from her \\ This is used to make *Basic Campfires* on Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR1682-]
+[A Cooking1][A Cooking<50][G 34.76,48.62 Loch Modan]Talk to *Yanni Stoutheart* \\ Buy a *Simple Wood* and a *Flint and Tinder* from her \\ This is used to make *Basic Campfires* on Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR1682-]
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Talk to *Mountaineer Kadrell* \\ *Mountaineer Kadrell* patrols the road through Thelsamar \\ Turn in [QT416 Rat Catching]
 [G 26.67,56.94 Loch Modan]Kill *Stonesplinter Troggs* and *Stonesplinter Scouts*. Loot them for their *Trogg Stone Teeth* \\ Be careful as *Stonesplinter Scouts* cast *Shoot* (Ranged Cast: Deals 14-20 damage) \\ This is a hyperspawn area. You should not need to move from here \\ [QC224,1 In Defense of the King's Lands] \\ [QC224,2 In Defense of the King's Lands] \\ [QC267,1 The Trogg Threat]
 [G 26.67,56.94 Loch Modan]Kill *Stonesplinter Troggs* and *Stonesplinter Scouts* here. \\ [QC224,1 In Defense of the King's Lands] \\ [QC224,2 In Defense of the King's Lands]
@@ -121,7 +121,7 @@ Guidelime.registerGuide([==[
 [A Dwarf,Warrior,Paladin,Rogue][OC]Level your *First Aid* while waiting for the Tram to Stormwind City if needed \\ Take the Deeprun Tram to Stormwind City
 [A Human,NightElf,Gnome,Skyborne,Rogue][OC]Level your *First Aid* while waiting for the Tram to Stormwind City if needed \\ You will need your *First Aid* to be 80 for a quest at level 24 \\ Take the Deeprun Tram to Stormwind City
 [A Priest,Shaman,Mage,Warlock,Druid][OC]Take the Deeprun Tram to Stormwind City
-[OC][G 62.4,29.88 Stormwind City]Talk to *Billibub Cogspinner* \\ [V]Buy a *Bronze Tube* from him if it's available[TAR5519-]
+[OC][G 62.4,29.88 Stormwind City]Talk to *Billibub Cogspinner* \\ Buy a *Bronze Tube* from him if it's available[TAR5519-]
 [OC][L 57.74,47.87 Stormwind City]Talk to *Baros Alexston* \\ Accept [QA399 Humble Beginnings] \\ (From level 15)
 [A Rogue][OC][L 64.07,68.36 Stormwind City]Talk to *Marda Weller* \\ Buy up to 2 *Scimitars* from her if you can afford it or something better from the Auction House \\ Collect [CI2027,1] \\ (Only if you have at least 38s 15c) \\ (If it is an upgrade)[TAR1287-]
 [A Rogue][A IT2027][OC]Equip the *Scimitar* \\ (If it is an upgrade) \\ (From level 14)[UI2027-]

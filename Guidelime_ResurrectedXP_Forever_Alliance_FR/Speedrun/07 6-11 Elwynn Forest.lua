@@ -13,12 +13,12 @@ Guidelime.registerGuide([==[
 [G 46.47,51.9,55 Elwynn Forest]Cliquer sur les *Traces de kobolds* verts au sol \\ Utiliser *Kit de pistage des kobolds* pour les suivre sur votre minicarte \\ [QC91772,1 Chut, on chasse le Kobold][UI247970-]
 [A Warrior,Rogue][G 41.71,65.54 Elwynn Forest]Parler à *Argus le forgeron* \\ Cela vous permettra de fabriquer *Pierres à aiguiser grossières* qui augmentent vos dégâts de mêlée de 2 \\ Si vous ne voulez pas faire ceci, ignorer cette étape \\ Apprendre *Forge* [SK Blacksmithing 1 -] (cocher si vous n'apprenez pas Forge)[TAR514-]
 [A Paladin][G 41.71,65.54 Elwynn Forest]Parler à *Argus le forgeron* \\ Cela vous permettra de fabriquer *Pierres de lest grossières* qui augmentent vos dégâts de mêlée de 2 \\ Si vous ne voulez pas faire ceci, ignorer cette étape \\ Apprendre *Forge* [SK Blacksmithing 1 -] (cocher si vous n'apprenez pas Forge)[TAR514-]
-[A Warrior][OC][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ [V]Acheter *Glaive* chez elle si vous en avez les moyens \\ Récupérer 1x *Glaive* \\ (uniquement si vous avez au moins 5 pièces d'argent et 36 de cuivre) \\ (si c'est une amélioration)[TAR54-]
+[A Warrior][A IT2488<1][O][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ Buy a *Gladius* from her if you can afford it (5s 36c) \\ Récupérer [CI2488,1] \\ Ne l'acheter que si c'est une amélioration. Cocher cette étape si vous n'en avez pas les moyens ou l'ignorer.[TAR54-]
 [A Warrior][A IT2488][OC]Équiper *Glaive* \\ (si c'est une amélioration)[UI2488-]
 [A Rogue][OC][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ Acheter *Tomahawk* ou *Stylet* chez elle si vous en avez les moyens \\ (si c'est une amélioration)[TAR54-] Cocher cette étape une fois terminé.
 [A Rogue][A IT2490][OC]Équiper *Tomahawk* \\ (si c'est une amélioration)[UI2490-]
 [A Rogue][A IT2494][OC]Équiper *Stylet* \\ (si c'est une amélioration)[UI2494-]
-[A Paladin][OC][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ [V]Acheter *Maillet en bois* chez elle si vous en avez les moyens \\ Récupérer 1x *Maillet en bois* \\ (si c'est une amélioration)[TAR54-]
+[A Paladin][A IT2493<1][O][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ Acheter *Maillet en bois* chez elle si vous en avez les moyens \\ Récupérer [CI2493,1] \\ Cocher cette étape si vous n'en avez pas les moyens ou passer l'amélioration.[TAR54-]
 [A Paladin][A IT2493][OC]Équiper *Maillet en bois* \\ (si c'est une amélioration)[UI2493-]
 [O][L 42.11,65.93 Elwynn Forest]Chez *Maréchal Dughan*, si la quête des kobolds est prête, rendre [QT91772 Chut, on chasse le Kobold]. Puis, si c'est proposé, accepter [QA91775 Restitution de livres]. Cocher cette étape si vous partez sans remettre le livre.
 [A Priest,Mage,Warlock][OC][L 41.71,65.79 Elwynn Forest]Parler à *Andrew Krighton* \\ [V]Vendre les objets inutiles[TAR2046-]
@@ -38,7 +38,8 @@ Guidelime.registerGuide([==[
 [A Rogue][OC][L 43.88,66.55 Elwynn Forest]Monter à l'étage de l'auberge \\ (uniquement si vous avez au moins 1 pièce d'argent)
 [A Priest,Mage][OC][G 43.88,66.55,9 Elwynn Forest]Monter à l'étage de l'auberge
 [A Mage][G 43.25,66.19 Elwynn Forest]Parler à *Zaldimar Wefhellt* \\ [T]Apprendre vos sorts de classe[TAR328-]
-[A Priest][G 43.28,65.72 Elwynn Forest]Parler à *Prêtresse Josetta* \\ Rendre [QT5623 Au service de la Lumière] \\ Accepter [QA5624 Vêtements de la Lumière] \\ Apprendre vos sorts de classe
+[A Priest][G 43.28,65.72 Elwynn Forest]Parler à *Prêtresse Josetta* \\ Rendre [QT5623 Au service de la Lumière] \\ Accepter [QA5624 Vêtements de la Lumière]
+[A Priest][O][L 43.28,65.72 Elwynn Forest]Parler à *Prêtresse Josetta* \\ Apprendre vos sorts de classe \\ Tick this step once you have trained or if you skip it.[TAR377-]
 [A Rogue][OC][L 43.87,65.94 Elwynn Forest]Parler à *Keryn Sylvius* \\ [T]Apprendre vos sorts de classe \\ (uniquement si vous avez au moins 1 pièce d'argent)[TAR917-]
 [A Warrior][A IT414<7][G 43.77,65.8 Elwynn Forest]Parler à *Aubergiste Farley* \\ [V]Acheter *Dalaran piquant* chez lui jusqu'à ne plus avoir que 1 pièce d'argent \\ Récupérer 20x *Dalaran piquant*[TAR295-]
 [A Rogue][A IT414<7][G 43.77,65.8 Elwynn Forest]Parler à *Aubergiste Farley* \\ Acheter jusqu'à 20 *Dalaran piquant* chez lui si vous en avez les moyens \\ Garder au moins [CI414,7]. Cocher cette étape si vous ne pouvez pas en acheter autant. [TAR295-]
@@ -52,33 +53,33 @@ Guidelime.registerGuide([==[
 [O][L 31.15,85.36 Elwynn Forest][L 32.52,85.44 Elwynn Forest][L 31.08,81.49 Elwynn Forest][L 36.18,87.8 Elwynn Forest][L 41.73,86.99 Elwynn Forest][L 37.74,78.26 Elwynn Forest][L 41.58,69.5 Elwynn Forest]Tuer *Sangliers Brocherocs*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,4]
 [A Cooking<50][O][L 32.52,85.44 Elwynn Forest][L 31.08,81.49 Elwynn Forest][L 36.18,87.8 Elwynn Forest][L 41.73,86.99 Elwynn Forest][L 37.74,78.26 Elwynn Forest][L 41.58,69.5 Elwynn Forest]Tuer *Sangliers Brocherocs*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Servira à monter votre *Cuisine* plus tard \\ Vous aurez besoin de 50 *Cuisine* pour une quête à Sombre-Comté plus tard. \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50]
 [G 34.49,84.25 Elwynn Forest][G 34.66,84.48 Elwynn Forest]Parler à *"Tatie" Bernice Stonefield* et *Maman Champierreux* \\ Accepter [QA85 Le collier perdu] \\ Accepter [QA88 Princesse doit mourir !]
-[A Warrior,Rogue][A IT2862<1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
-[A Paladin][A IT3239<1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres à aiguiser grossières* \\ Récupérer 5x *Pierre à aiguiser grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres de lest grossières* (facultatif) \\ Récupérer 5x *Pierre de lest grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
-[A Warrior,Rogue][A IT2862][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI2862-]
-[A Paladin][A IT3239][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI3239-]
+[A Warrior,Rogue][A IT2862<1][A Blacksmithing1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
+[A Paladin][A IT3239<1][A Blacksmithing1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Éventuellement *Forgeron* vos *Pierres brutes* en jusqu'à 5x *Pierres à aiguiser grossières* (1x *Pierre brute* chacun) \\ (uniquement si vous connaissez Forge)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Éventuellement *Forgeron* vos *Pierres brutes* en jusqu'à 5x *Pierres de lest grossières* (1x *Pierre brute* chacun) \\ (uniquement si vous connaissez Forge)
+[A Warrior,Rogue][A IT2862][A Blacksmithing1][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI2862-]
+[A Paladin][A IT3239][A Blacksmithing1][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI3239-]
 [OC][L 37.81,85.4 Elwynn Forest]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Les fouiller pour leurs *bougies de kobolds* et *Poussière d'or* \\ [QC60,1 Les bougies de kobolds] \\ [QC47,1 L'échange de poussière d'or] \\ [QC91775,2-] \\ Pendant *Restitution de livres*, fouiller aussi tous les *Livres perdus* dont vous avez encore besoin.
 [G 43.13,85.72 Elwynn Forest]Parler à *Billy Maclure* \\ Rendre [QT85 Le collier perdu] \\ Accepter [QA86 Une tourte pour Billy]
 [G 43.15,89.63 Elwynn Forest]Parler à *Maybell Maclure* \\ Accepter [QA106 Jeunes amoureux]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Druid][OC][L 42.36,89.37 Elwynn Forest]Parler à *Joshua Maclure* \\ [V]Vendre les objets inutiles[TAR258-]
 [A Priest,Mage,Warlock][OC][L 42.36,89.37 Elwynn Forest]Parler à *Joshua Maclure* \\ [V]Acheter autant de *Lait glacé* que possible[TAR258-]
-[A Warrior,Rogue][A IT2862<1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
-[A Paladin][A IT3239<1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres à aiguiser grossières* \\ Récupérer 5x *Pierre à aiguiser grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres de lest grossières* (facultatif) \\ Récupérer 5x *Pierre de lest grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
-[A Warrior,Rogue][A IT2862][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI2862-]
-[A Paladin][A IT3239][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI3239-]
+[A Warrior,Rogue][A IT2862<1][A Blacksmithing1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer 1x *Pierre brute* \\ (uniquement si vous connaissez Forge)
+[A Paladin][A IT3239<1][A Blacksmithing1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer 1x *Pierre brute* \\ (uniquement si vous connaissez Forge)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Éventuellement *Forgeron* vos *Pierres brutes* en jusqu'à 5x *Pierres à aiguiser grossières* (1x *Pierre brute* chacun) \\ (uniquement si vous connaissez Forge)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Éventuellement *Forgeron* vos *Pierres brutes* en jusqu'à 5x *Pierres de lest grossières* (1x *Pierre brute* chacun) \\ (uniquement si vous connaissez Forge)
+[A Warrior,Rogue][A IT2862][A Blacksmithing1][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI2862-]
+[A Paladin][A IT3239][A Blacksmithing1][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI3239-]
 [OC][L 37.81,85.4 Elwynn Forest]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Les fouiller pour leurs *bougies de kobolds* et *Poussière d'or* \\ [QC60,1 Les bougies de kobolds] \\ [QC47,1 L'échange de poussière d'or] \\ [QC91775,2-] \\ Pendant *Restitution de livres*, fouiller aussi tous les *Livres perdus* dont vous avez encore besoin.
 [G 29.84,86 Elwynn Forest]Parler à *Tommy Joe Champierreux* \\ Rendre [QT106 Jeunes amoureux] \\ Accepter [QA111 Discuter avec Mamie]
 [G 34.49,84.25 Elwynn Forest]Parler à *"Tatie" Bernice Stonefield* \\ Rendre [QT86 Une tourte pour Billy] \\ Accepter [QA84 Revenir voir Billy]
 [G 34.95,83.86 Elwynn Forest]Parler à *Mamie Champierreux* à l'intérieur \\ Rendre [QT111 Discuter avec Mamie] \\ Accepter [QA107 Note pour William]
-[A Warrior,Rogue][A IT2862<1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
-[A Paladin][A IT3239<1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres à aiguiser grossières* \\ Récupérer 5x *Pierre à aiguiser grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres de lest grossières* (facultatif) \\ Récupérer 5x *Pierre de lest grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
-[A Warrior,Rogue][A IT2862][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI2862-]
-[A Paladin][A IT3239][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI3239-]
+[A Warrior,Rogue][A IT2862<1][A Blacksmithing1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
+[A Paladin][A IT3239<1][A Blacksmithing1][OC]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Éventuellement *Forgeron* vos *Pierres brutes* en jusqu'à 5x *Pierres à aiguiser grossières* (1x *Pierre brute* chacun) \\ (uniquement si vous connaissez Forge)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Éventuellement *Forgeron* vos *Pierres brutes* en jusqu'à 5x *Pierres de lest grossières* (1x *Pierre brute* chacun) \\ (uniquement si vous connaissez Forge)
+[A Warrior,Rogue][A IT2862][A Blacksmithing1][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI2862-]
+[A Paladin][A IT3239][A Blacksmithing1][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI3239-]
 [OC][L 39.14,82.87 Elwynn Forest]Tuer *Tunneliers kobolds* et *Mineurs kobolds*. Les fouiller pour leurs *bougies de kobolds* et *Poussière d'or* \\ [QC60,1 Les bougies de kobolds] \\ [QC47,1 L'échange de poussière d'or] \\ [QC91775,2-] \\ Pendant *Restitution de livres*, fouiller aussi tous les *Livres perdus* dont vous avez encore besoin.
 [G 43.13,85.72 Elwynn Forest]Parler à *Billy Maclure* \\ Rendre [QT84 Revenir voir Billy] \\ Accepter [QA87 Dent-d'or]
 [G 39.92,80.11 Elwynn Forest]Entrer dans l'un des grands espaces ouverts de la mine de Fargodeep \\ [QC62,1 La mine de Fargodeep]
@@ -98,9 +99,9 @@ Guidelime.registerGuide([==[
 [A Paladin][OC][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ [V]Vendre les objets inutiles[TAR54-]
 [A Hunter,Priest,Shaman,Mage,Warlock,Druid][OC][G 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ [V]Vendre les objets inutiles[TAR54-]
 [A Rogue][OC][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ [V]Vendre les objets inutiles[TAR54-]
-[A Warrior][OC][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ [V]Acheter *Glaive* chez elle si vous en avez les moyens \\ Récupérer 1x *Glaive* \\ (si c'est une amélioration)[TAR54-]
+[A Warrior][A IT2488<1][O][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ Acheter *Glaive* chez elle si vous en avez les moyens \\ Récupérer [CI2488,1] \\ Ne l'acheter que si c'est une amélioration. Cocher cette étape si vous n'en avez pas les moyens ou l'ignorer.[TAR54-]
 [A Warrior][A IT2488][OC]Équiper *Glaive* \\ (si c'est une amélioration)[UI2488-]
-[A Rogue][OC][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ [V]Acheter *Tomahawk* chez elle si vous en avez les moyens \\ Récupérer 1x *Tomahawk* \\ (si c'est une amélioration)[TAR54-]
+[A Rogue][A IT2490<1][O][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ Acheter *Tomahawk* chez elle si vous en avez les moyens \\ Récupérer [CI2490,1] \\ Ne l'acheter que si c'est une amélioration. Cocher cette étape si vous n'en avez pas les moyens ou l'ignorer.[TAR54-]
 [A Rogue][A IT2490][OC]Équiper *Tomahawk* \\ (si c'est une amélioration)[UI2490-]
 [A Rogue,IT2494<1][O][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ Acheter *Stylet* chez elle si vous en avez les moyens \\ Récupérer [CI2494,1] \\ Ne l'acheter que si c'est une amélioration. Cocher cette étape si vous n'en avez pas les moyens ou l'ignorer.[TAR54-]
 [A Rogue][A IT2494][OC]Équiper *Stylet* \\ (si c'est une amélioration)[UI2494-]
@@ -117,7 +118,8 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin][OC][L 43.88,66.55 Elwynn Forest]Monter à l'étage de l'auberge \\ (uniquement si vous avez au moins 1 pièce d'argent)
 [A Rogue,Priest,Mage][OC][G 43.88,66.55,9 Elwynn Forest]Monter à l'étage de l'auberge
 [A Mage][G 43.25,66.19 Elwynn Forest]Parler à *Zaldimar Wefhellt* \\ [T]Apprendre vos sorts de classe[TAR328-]
-[A Priest][G 43.28,65.72 Elwynn Forest]Parler à *Prêtresse Josetta* \\ Rendre [QT5624 Vêtements de la Lumière] \\ Apprendre vos sorts de classe
+[A Priest][G 43.28,65.72 Elwynn Forest]Parler à *Prêtresse Josetta* \\ Rendre [QT5624 Vêtements de la Lumière]
+[A Priest][O][L 43.28,65.72 Elwynn Forest]Parler à *Prêtresse Josetta* \\ Apprendre vos sorts de classe \\ Tick this step once you have trained or if you skip it.[TAR377-]
 [A Rogue][G 43.87,65.94 Elwynn Forest]Parler à *Keryn Sylvius* \\ [T]Apprendre vos sorts de classe[TAR917-]
 [A Cooking<50][O][L 52.24,62.92 Elwynn Forest][L 53.84,60.95 Elwynn Forest][L 56.79,60.34 Elwynn Forest][L 59.03,60.67 Elwynn Forest]Tuer *Loups galeux*. Les fouiller pour leur Viande de loup filandreuse \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les loups que vous croisez \\ Récupérer [CI2672,50] \\ (ignorer si vous êtes déjà dans la mine de Veine-de-jaspe)
 [A Warrior,Paladin,Rogue][OC][L 43.39,65.55 Elwynn Forest]Parler à *Michelle Belle* \\ [T]Apprendre *Secourisme* \\ (uniquement si vous avez au moins 1 pièce d'argent)[TAR2329-]
@@ -136,26 +138,25 @@ Guidelime.registerGuide([==[
 [A Softcore][G 50.83,65.45,50 Elwynn Forest]Fouiller *Tas de camelote* au sol pour *Camelote rutilante* \\ Si vous ne pouvez pas les fouiller à cause de trop de *Murlocs*, ignorer cette étape \\ [QC99143,1 Appâts de pacotille]
 [OC][L 47.6,62.3 Elwynn Forest]Parler à *Lee Brown* \\ Rendre [QT99143 Appâts de pacotille]
 [G 47.5,62.2 Elwynn Forest]Parler à *Jason Mathers* \\ Rendre [QT99128 Menace visqueuse] \\ Accepter [QA99129 Solution anti-Murloc]
-[A Warrior,Rogue][A IT2862<1][OC]Tuer *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
-[A Paladin][A IT3239<1][OC]Tuer *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres à aiguiser grossières* \\ Récupérer 5x *Pierre à aiguiser grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres de lest grossières* (facultatif) \\ Récupérer 5x *Pierre de lest grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge)
-[A Warrior,Rogue][A IT2862][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI2862-]
-[A Paladin][A IT3239][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI3239-]
+[A Warrior,Rogue][A IT2862<1][A Blacksmithing1][OC]Tuer *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
+[A Paladin][A IT3239<1][A Blacksmithing1][OC]Tuer *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Éventuellement *Forgeron* vos *Pierres brutes* en jusqu'à 5x *Pierres à aiguiser grossières* (1x *Pierre brute* chacun) \\ (uniquement si vous connaissez Forge)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Éventuellement *Forgeron* vos *Pierres brutes* en jusqu'à 5x *Pierres de lest grossières* (1x *Pierre brute* chacun) \\ (uniquement si vous connaissez Forge)
+[A Warrior,Rogue][A IT2862][A Blacksmithing1][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI2862-]
+[A Paladin][A IT3239][A Blacksmithing1][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge)[UI3239-]
 [OC][G 61.65,53.61,15 Elwynn Forest]Entrer dans la mine de Veine-de-jaspe
 [G 60.39,50.16 Elwynn Forest]Suivre le sentier central pour explorer la mine de Veine-de-jaspe \\ [QC76,1 La mine Veine-de-jaspe]
 [A Cooking<50][O][L 69.35,67.45 Elwynn Forest][L 67.24,63.88 Elwynn Forest][L 63.75,64.71 Elwynn Forest]Tuer *Loups forestiers gris*. Les fouiller pour leur Viande de loup filandreuse \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les loups que vous croisez \\ Récupérer [CI2672,50]
-[OC][L 61.38,48.93 Elwynn Forest]Tuer *Géosculpteur Yip*. Le fouiller pour *La Géomancie pour les jeunes sorciers curieux* \\ Il invoque trois *Grondeurs*. Ignorer cette étape si vous ne pouvez pas le tuer \\ [QC91777,1 Des livres rares]
-[OC][L 62.11,48.01 Elwynn Forest]Tuer *Mère Croc*. La fouiller pour *Petit manuel des arcanes : La Magie en toute simplicité* \\ Elle lance Filet et Poison. Ignorer cette étape si vous ne pouvez pas la tuer \\ [QC91777,2 Des livres rares]
+[OC][L 61.38,48.93 Elwynn Forest][L 62.11,48.01 Elwynn Forest]Tuer *Géosculpteur Yip*. Le fouiller pour *La Géomancie pour les jeunes sorciers curieux* \\ He will summon three *Rumblers*. \\ [QC91777,1 Des livres rares] \\ Tuer *Mère Croc*. La fouiller pour *Petit manuel des arcanes : La Magie en toute simplicité* \\ She Nets and Poisons. \\ Skip either one if you are unable to kill it \\ [QC91777,2 Des livres rares]
 [OC][L 58.44,52.61 Elwynn Forest]Utiliser le passage marqué dans les collines pour retourner à l'abbaye de Comté-du-Nord et récupérer votre arme \\ (uniquement si Des livres rares est terminée)
 [OC][L 49.6,40.41 Elwynn Forest]Parler à *Frère Paxton* \\ Rendre [QT91777 Des livres rares]
 [OC][L 58.56,53.29 Elwynn Forest]Retourner sur les collines que vous venez de traverser pour un raccourci vers l'est de la forêt d'Elwynn \\ (uniquement si vous avez rendu Des livres rares)
-[A Warrior,Rogue][A IT2862<1][OC]Tuer *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Veine-de-jaspe)
-[A Paladin][A IT3239<1][OC]Tuer *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer [CI2835,1] \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Veine-de-jaspe)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres à aiguiser grossières* \\ Récupérer 5x *Pierre à aiguiser grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Veine-de-jaspe)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Forgeron* les Pierres brutes en *Pierres de lest grossières* (facultatif) \\ Récupérer 5x *Pierre de lest grossière* \\ Récupérer 5x *Pierre brute* \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Veine-de-jaspe)
-[A Warrior,Rogue][A IT2862][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Veine-de-jaspe)[UI2862-]
-[A Paladin][A IT3239][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Veine-de-jaspe)[UI3239-]
+[A Warrior,Rogue][A IT2862<1][A Blacksmithing1][OC]Tuer *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer 1x *Pierre brute* \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Veine-de-jaspe)
+[A Paladin][A IT3239<1][A Blacksmithing1][OC]Tuer *Mineurs kobolds*. Ouvrir *Coffres endommagés*. Les fouiller pour leurs Pierres brutes \\ Récupérer 1x *Pierre brute* \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Veine-de-jaspe)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Éventuellement *Forgeron* vos *Pierres brutes* en jusqu'à 5x *Pierres à aiguiser grossières* (1x *Pierre brute* chacun) \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Veine-de-jaspe)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Éventuellement *Forgeron* vos *Pierres brutes* en jusqu'à 5x *Pierres de lest grossières* (1x *Pierre brute* chacun) \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Veine-de-jaspe)
+[A Warrior,Rogue][A IT2862][A Blacksmithing1][OC]Utiliser *Pierre à aiguiser grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Veine-de-jaspe)[UI2862-]
+[A Paladin][A IT3239][A Blacksmithing1][OC]Utiliser *Pierre de lest grossière* sur votre arme actuelle \\ (uniquement si vous connaissez Forge) \\ (uniquement si vous êtes dans la mine de Veine-de-jaspe)[UI3239-]
 [OC][L 61.82,53.87 Elwynn Forest]Sortir de la mine de Veine-de-jaspe \\ (uniquement si vous êtes dans la mine de Veine-de-jaspe)
 [OC]Kiter *Jeune ours des forêts* vers *Garde Thomas* \\ Accepter *Protéger la frontière* auprès de *Garde Thomas* avant que les gardes ne tuent *Jeune ours des forêts* proche pour valider. S'il meurt avant, tuer les ours normalement plus tard.
 [G 73.97,72.18 Elwynn Forest]Parler à *Garde Thomas* \\ Rendre [QT35 Inquiétudes supplémentaires] \\ Accepter [QA37 Trouver les gardes disparus] \\ Accepter [QA52 Protéger la frontière]
@@ -233,7 +234,8 @@ Guidelime.registerGuide([==[
 [A Hunter][G 41.15,66.22 Elwynn Forest]Parler à *Joséphine Carson* \\ Rendre [QT94863 Dompter la bête] \\ Accepter [QA94864 Dompter la bête]
 [A Hunter][G 44.66,80.28,40 Elwynn Forest]Utiliser *Bâtonnet de domptage* sur un *Jeune ours des forêts* \\ S'assurer d'avoir renvoyé votre *Loup forestier gris* précédent \\ [QC94864,1 Dompter la bête][UI266254-]
 [A Hunter][G 41.15,66.22 Elwynn Forest]Parler à *Joséphine Carson* \\ Rendre [QT94864 Dompter la bête] \\ Accepter [QA94793 Entraîner la bête]
-[A Hunter][G 41.79,66.37 Elwynn Forest]Parler à *Isaac Chan* \\ Rendre [QT94793 Entraîner la bête] \\ Apprendre les sorts de votre familier
+[A Hunter][G 41.79,66.37 Elwynn Forest]Parler à *Isaac Chan* \\ Rendre [QT94793 Entraîner la bête]
+[A Hunter][O][L 41.79,66.37 Elwynn Forest]Parler à *Isaac Chan* \\ Apprendre les sorts de votre familier \\ Tick this step once you have trained or if you skip it.[TAR258930-]
 [A Warrior][OC][L 41.09,65.77 Elwynn Forest]Parler à *Lyria Du Lac* \\ Accepter [QA1638 L'entraînement du guerrier] \\ Apprendre vos sorts de classe \\ (uniquement si vous avez au moins 50 pièces d'argent)
 [A Warrior][G 41.09,65.77 Elwynn Forest]Parler à *Lyria Du Lac* \\ Ne pas apprendre de sorts, garder votre argent pour plus tard \\ Accepter [QA1638 L'entraînement du guerrier]
 [A Paladin][OC][L 41.1,66.04 Elwynn Forest]Parler à *Frère Wilhelm* \\ [T]Apprendre vos sorts de classe \\ (niveaux 10-11 uniquement)[TAR927-]
@@ -284,7 +286,7 @@ Guidelime.registerGuide([==[
 [A Warrior][OC][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à deux mains \\ (uniquement si vous avez au moins 30 pièces d'argent)[TAR11867-]
 [A Paladin][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à deux mains[TAR11867-]
 [A Rogue][OC][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Épées à une main \\ (uniquement si vous avez au moins 55 pièces d'argent)[TAR11867-]
-[A Priest][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Bâtons[TAR11867-]
+[A Priest][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Apprendre Bâtons [SK Staves 1 -] (cocher si vous n'apprenez pas Staves)[TAR11867-]
 [A Mage][O][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Apprendre Épées à une main [LE OneHandedSwords 1 -] \\ (uniquement si vous avez au moins 20 pièces d'argent)[TAR11867-]
 [A Warlock][OC][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Apprendre Épées à une main et Bâtons \\ (uniquement si vous avez au moins 20 pièces d'argent)[TAR11867-]
 [A Warlock][G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre Bâtons[TAR11867-]
@@ -299,9 +301,9 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][G 39.22,85.25 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1685 Convocation de Gakin] \\ Accepter [QA1688 Surena Caledon]
+[A Warlock][O][L 42.11,65.93 Elwynn Forest]In Goldshire, talk to *Marshal Dughan* \\ Rendre [QT123 Le collecteur] \\ Tick this step if you did not take *The Collector*.
 [A Warlock][A Hardcore][OC][G 42.11,65.93 Elwynn Forest]Sortir de Hurlevent
 [A Warlock][OC][G 42.11,65.93 Elwynn Forest]Se rendre à Comté-de-l'Or
-[A Warlock][OC][L 42.11,65.93 Elwynn Forest]Parler à *Maréchal Dughan* \\ Rendre [QT176 On recherche : « Lardeur »] \\ Rendre [QT123 Le collecteur] \\ (si vous avez pris Le collecteur)
 [A Warlock][G 42.11,65.93 Elwynn Forest]Parler à *Maréchal Dughan* \\ Rendre [QT176 On recherche : « Lardeur »]
 [A Warlock][A Cooking<50][O][L 49.92,72.96 Elwynn Forest][L 54.44,75.88 Elwynn Forest][L 57.62,76.21 Elwynn Forest][L 61.91,78.27 Elwynn Forest][L 65.62,78.39 Elwynn Forest]Tuer *Sangliers Rochecuirs*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50] \\ (ignorer si vous êtes déjà au champ de citrouilles de Brackwell)
 [A Warlock][A IT6215][OC]Équiper *Bâton de combat équilibré* \\ (si c'est une amélioration)[UI6215-]
@@ -394,7 +396,7 @@ Parler à *Monty* dans le tram des profondeurs \\ Rendre [QT6661 Chasse au rat d
 [G 70.7,56.4,40 Dun Morogh]Tuer *Brises-crâne Mâcherocs* dans la grotte. \\ [QC432,1 Ces satanés troggs !]
 [G 69.08,56.33 Dun Morogh][G 68.67,55.97 Dun Morogh]Parler à *Contremaître Front-de-pierre* et *Sénateur Mehr Sacrepierre* \\ Rendre [QT432 Ces satanés troggs !] \\ Rendre [QT433 Le serviteur public]
 [O]Tuer *Embusqués Mâcherocs*. Les fouiller pour *Tonnelet de poudre vide* \\ Utiliser *Tonnelet de poudre vide* pour lancer la quête \\ NOTE : cet objet a un faible taux de chute. Ignorer cette étape si vous ne le trouvez pas avant d'avoir terminé *Espions sombrefer* \\ Accepter [QA95213 Poudre explosive volée][UI268548-]
-[OC][L 69.2,54.8 Dun Morogh]Parler à *Responsable Thesten* \\ Rendre [QT95213 Poudre explosive volée] \\ Accepter [QA95214 Poudre explosive volée]
+[OC][L 69.2,54.8 Dun Morogh]If you accepted *Stolen Blasting Powder* from an *Empty Powder Keg*, talk to *Quarrymaster Thesten* \\ Rendre [QT95213 Poudre explosive volée] \\ Accepter [QA95214 Poudre explosive volée]
 [A Priest,Shaman,Mage,Warlock,Druid][OC][L 68.61,54.64 Dun Morogh]Parler à *Kazan Mogosh* \\ [V]Acheter jusqu'à 20 *Lait glacé* chez lui \\ (ignorer si vous êtes déjà niveau 15 ou plus)[TAR1237-]
 [OC]Tuer *Embusqués Mâcherocs*. Les fouiller pour leur *Poudre explosive volée* \\ [QC95214,1 Poudre explosive volée]
 [G 77.9,62.3 Dun Morogh]Tuer *Espions sombrefer*. Les fouiller pour *Carte sombrefer* \\ Utiliser *Carte sombrefer* pour lancer la quête \\ [QC96390,1 Étouffer le mal dans l'œuf] \\ Accepter [QA96391 La carte souterraine][UI274268-]
@@ -402,7 +404,7 @@ Parler à *Monty* dans le tram des profondeurs \\ Rendre [QT6661 Chasse au rat d
 [OC][L 69.2,54.8 Dun Morogh]Parler à *Responsable Thesten* \\ Rendre [QT95214 Poudre explosive volée]
 [G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96390 Étouffer le mal dans l'œuf] \\ Rendre [QT96391 La carte souterraine]
 [O]Chez *Terre-voyant Farsen*, accepter [QA96393 Incursion dans le Vieux Forgefer] si vous prévoyez de faire le donjon. Cocher cette étape si vous partez sans. \\ Le garder pour plus tard. Le speedrun passe ce donjon. Quand vous avez un groupe, ouvrir *RestedXP Forever Quêtes de donjons (A)* et sélectionner *15-30 01 Hall of Thanes*. Suivre les étapes des quêtes que vous avez déjà. Fouiller *Tête de Durgen Mornemartel* dans le donjon et le rapporter à *Roi Magni Barbe-de-bronze* à Forgefer.
-[OC][L 69.2,54.8 Dun Morogh]Parler à *Responsable Thesten* \\ Rendre [QT95213 Poudre explosive volée] \\ Accepter [QA95214 Poudre explosive volée]
+[OC][L 69.2,54.8 Dun Morogh]If you accepted *Stolen Blasting Powder* from an *Empty Powder Keg*, talk to *Quarrymaster Thesten* \\ Rendre [QT95213 Poudre explosive volée] \\ Accepter [QA95214 Poudre explosive volée]
 [OC][L 74.8,56.6 Dun Morogh]Tuer *Embusqués Mâcherocs*. Les fouiller pour leur *Poudre explosive volée* \\ [QC95214,1 Poudre explosive volée]
 [OC][L 69.2,54.8 Dun Morogh]Parler à *Responsable Thesten* \\ Rendre [QT95214 Poudre explosive volée]
 [G 81.2,42.7,45 Dun Morogh][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Accepter [QA419 Le pilote perdu]

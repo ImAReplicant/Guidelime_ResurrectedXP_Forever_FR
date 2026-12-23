@@ -91,9 +91,9 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [A Rogue][OC][L 36.99,21.9 Darnassus]Parler à *Syurna* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 30)[TAR4163-]
 [A Warrior,Rogue][O]Retourner à l'auberge [H Menethil Harbor] (uniquement si votre pierre de foyer est prête et liée au port de Menethil) \\ Sinon prendre le portail violet vers le village de Rut'theran, prendre le vol vers Auberdine et le bateau vers le port de Menethil \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Warlock,Druid][O]Retourner à l'auberge [H Menethil Harbor] (uniquement si votre pierre de foyer est prête et liée au port de Menethil) \\ Sinon prendre le portail violet vers le village de Rut'theran, prendre le vol vers Auberdine et le bateau vers le port de Menethil \\ Acheter nourriture/eau si nécessaire
-[A Shaman][OC][L 65.5,76 Wetlands]Monter la rampe vers *Hervdana Saegrund* dans la grotte \\ (uniquement si vous avez rendu L'appel de l'eau)
+[A Shaman][OC][L 65.5,76 Wetlands]Monter la rampe vers *Hervdana Saegrund* dans la grotte \\ (Only if you turned in the previous part of *Call of Water*)
 [A Shaman][OC][L 65.77,76.54 Wetlands]Parler à *Hervdana Saegrund* \\ Rendre [QT94500 L'appel de l'eau] \\ Accepter [QA94501 L'appel de l'eau] \\ (uniquement si vous avez rendu la partie précédente)
-[A Shaman][OC][L 41.77,19.03 Loch Modan]Retourner à *Norric Lochthane*, à Loch Modan, par le sentier de Dun Algaz \\ (uniquement si vous avez rendu L'appel de l'eau)
+[A Shaman][OC][L 41.77,19.03 Loch Modan]Retourner à *Norric Lochthane*, à Loch Modan, par le sentier de Dun Algaz \\ (Only if you turned in the previous part of *Call of Water*)
 [A Shaman][OC][L 41.77,19.03 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT94501 L'appel de l'eau] \\ Accepter [QA94502 L'appel de l'eau] \\ (uniquement si vous avez rendu la partie précédente)
 [A Shaman][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers Forgefer \\ (uniquement si vous êtes à Loch Modan)[TAR1572-]
 ]==], "RestedXP Forever Donjons (A) FR")

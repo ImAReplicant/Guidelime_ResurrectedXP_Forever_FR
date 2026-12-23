@@ -10,6 +10,8 @@ Guidelime.registerGuide([==[
 [G 25.4,60,60 Azshara]Kill *Spitelash Warriors* and *Spitelash Screamers* \\ [QC88807,1 Slay the Spitelash] \\ [QC88807,2 Slay the Spitelash]
 [G 21.9,47.6,60 Azshara][L 19.9,58.1 Azshara]Kill *Mosshoof Runners*. Loot them for their *Mosshoof Hides* \\ [QC89001,1 Home on the Range]
 [G 12.58,77.34 Azshara]Talk to *Berdun Cliffbrew* \\ Turn in [QT89001 Home on the Range] \\ Accept [QA89013 Gettin' Buzzed]
+[A IT13755>9][A Fishing1][O][L 12.58,77.34 Azshara]Talk to *Berdun Cliffbrew* \\ Accept [QA89228 Winter Frontier Fishery] \\ Turn in [QT89228 Winter Frontier Fishery] \\ Accept [QA89015 Deadliest Catch]
+[A Fishing1][OC][L 12.58,77.34 Azshara]Talk to *Berdun Cliffbrew* \\ Accept [QA89015 Deadliest Catch] \\ (Only if you turned in Winter Frontier Fishery)
 [G 11.8,78.31 Azshara]Talk to *Commander Truesong* \\ Turn in [QT88807 Slay the Spitelash] \\ Accept [QA88809 Preserving Eldarath] \\ Accept [QA88812 Reclaiming Ravencrest] \\ Accept [QA88821 Making Contact]
 [G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Click on *Wasp Nests* in the trees to shoot them. This will summon a *Honey Wasp* beside you \\ Kill the *Honey Wasps*. Loot them for their *Wild Honey* \\ Hover your cursor through the trees to see the *Crosshair* icon pop up sometimes \\ [QC89013,1 Gettin' Buzzed]
 [A Hunter][G 42.4,42.62 Azshara]Talk to *Ogtinc* \\ Turn in [QT8151 The Hunter's Charm]
@@ -61,14 +63,15 @@ Guidelime.registerGuide([==[
 [OC][G 77.8,91.33,60 Azshara]Make your way to the edge of the cliff
 [A Human,NightElf,Dwarf,Gnome][A IT8529][OC]Once you are at the top of the mountain, use any *Noggenfogger Elixirs* you have to try and get the *Slow Fall* buff. This isn't required as you can still drop down safely without them. If you do get the buff mount up and jump toward the small island[UI8529-]
 [A Skyborne][OC]Once you are at the top of the mountain, cast *Walk on Air* and jump toward the small island
-[OC]Use the *Standard Issue Flare Gun* on top of the landing pad to summon *Pilot Xiggs Fuselighter*.[UI10444-]
-[G 77.8,91.33 Azshara]Talk to *Pilot Xiggs Fuselighter* \\ Wait patiently for him to arrive! It can take a few minutes \\ Turn in [QT3449 Arcane Runes] \\ Accept [QA3461 Return to Tymor]
+[G 77.8,91.33 Azshara]Talk to *Pilot Xiggs Fuselighter* \\ Use the *Standard Issue Flare Gun* while on top of the Landing Pad and wait for *Pilot Xiggs Fuselighter* to arrive \\ Wait patiently for him to arrive! It can take a few minutes \\ Turn in [QT3449 Arcane Runes] \\ Accept [QA3461 Return to Tymor][UI10444-]
 [O]Destroy the *Standard Issue Flare Gun* [CI10444,0-]
+[OC][L 82.01,86.99 Azshara]Kill the *Mammoth Shark*. Loot it for the *Mammoth Shark Steak* \\ The *Shark* is a level 56 elite with 15,000 HP. Skip this step if you are unable to kill it \\ [QC89015,1 Deadliest Catch]
 [A Mage][OC]Teleport to Ironforge \\ (From level 54)
 [A Mage][OC][L 27.17,8.58 Ironforge]Talk to *Dink* \\ [T]Train your class spells \\ (From level 54)[TAR7312-]
 [A Druid][OC]Cast Teleport: Moonglade \\ (From level 54)
 [A Druid][OC][L 52.53,40.57 Moonglade]Go to Moonglade \\ Talk to *Loganaar* \\ [T]Train your class spells \\ (From level 54)[TAR12042-]
 Hearth to [H Azshara]
+[OC][L 12.58,77.34 Azshara]Talk to *Berdun Cliffbrew* \\ Turn in [QT89015 Deadliest Catch]
 [G 11.81,78.35 Azshara]Talk to *Commander Truesong* \\ Turn in [QT88812 Reclaiming Ravencrest] \\ Accept [QA88813 The Head of the Serpent]
 [G 41.03,53.06 Azshara]Kill *Warlord Krellian*. Loot him for *Krellian's Head* \\ [QC88813,1 The Head of the Serpent]
 [G 50.57,42.7 Azshara]Talk to *Saria Fairmoon* \\ Turn in [QT89038 A Monumental Task] \\ Accept [QA89053 Your Final Reward]

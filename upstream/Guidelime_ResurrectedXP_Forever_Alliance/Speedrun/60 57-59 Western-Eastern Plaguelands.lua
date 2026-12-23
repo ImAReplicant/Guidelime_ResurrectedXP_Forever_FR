@@ -1,12 +1,12 @@
 Guidelime.registerGuide([==[
 [N 57-59 Western/Eastern Plaguelands][GL OFF]
-[D RestedXP Forever speedrun route (no dungeons), 1-60. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever speedrun route (no dungeons), 1-60. Converted from the RestedXP guide for Guidelime. This chapter is not offered by the default route, which goes through 56-57 Western Plaguelands and 57-60 Mount Hyjal. It is the alternate without Mount Hyjal.]
 [GA Alliance]
 [NX 59-59 Winterspring/Silithus part 1]
 [L 55.49,47.73 Ironforge][TAR1573-]Talk to *Gryth Thurden* \\ Fly to [F Southshore]
 [G 51.17,58.93 Hillsbrad Foothills]Talk to *Innkeeper Anderson* \\ Set your Hearthstone to [S Southshore][TAR2352-]
 [A Hardcore][OC][G 49.34,52.27 Hillsbrad Foothills]Go to the marked location
-[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Talk to *Darla Harris* \\ Fly to [F]Western Plaguelands[TAR2432-]
+[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Talk to *Darla Harris* \\ Fly to [F Western Plaguelands][TAR2432-]
 [A Softcore][OC][G 39.46,81.23,100 Alterac Mountains]Travel towards *Lieutenant Haggerdin* in Alterac Mountains
 [A Softcore][G 39.46,81.23 Alterac Mountains]Talk to *Lieutenant Haggerdin* \\ Turn in [QT7261 The Sovereign Imperative]
 [A Softcore][OC][G 42.7,84.03 Western Plaguelands]Travel to Western Plaguelands

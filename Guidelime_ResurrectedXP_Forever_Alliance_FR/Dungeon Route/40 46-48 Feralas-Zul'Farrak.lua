@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Canaliser *Bandage de Triage* sur *Soldats de l'Alliance*. Priorité à *Bandage de Triage* d'abord \\ [QC6624,1 Triage][UI16991-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Parler à *Docteur Gustaf VanHowzen* \\ Rendre [QT6624 Triage]
 [OC][L 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1258 ... Et des bestioles]
-[OC][L 66.59,45.22 Dustwallow Marsh]Parler à *Janene l'aubergiste* \\ Lier votre pierre de foyer à [S Theramore][TAR6272-]
+[G 66.59,45.22 Dustwallow Marsh]Parler à *Janene l'aubergiste* \\ Lier votre pierre de foyer à [S Theramore] \\ Tick this step if you keep your Hearthstone where it is.[TAR6272-]
 [OC][G 54.95,50.7,25 Dustwallow Marsh]Nager jusqu'à la colline à l'ouest
 [G 46.02,57.1 Dustwallow Marsh]Parler à *Tabetha* \\ Accepter [QA2846 La tiare des abysses]
 [A First Aid225][A IT16991][O]Après avoir pris votre récompense de Triage, jeter les *Bandages de Triage* restants.
@@ -80,8 +80,8 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][G 29.8,49.19 Feralas]Aller dans la zone des *Coureur Longues-dents*. Si vous ignorez l'apprivoisement, cocher cette étape.
 [A Hunter][O][L 29.8,49.19 Feralas]Lancer *Apprivoiser une bête* sur un *Coureur Longues-dents* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 6)* \\ Cocher cette étape une fois appris, ou si vous passez l'apprivoisement \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [OC][G 31.04,43.12 Feralas]Parler à *Mardrack Puisevert* \\ Racheter nourriture/eau. Une longue session de farm arrive \\ [V]Acheter 5 piles de nourriture/eau[TAR7941-]
-[A Hunter][OC][G 30.64,43.43 Feralas]Parler à *Faralorn* \\ [V]Acheter 25 piles de munitions[TAR7942-]
-[G 30.97,43.49 Feralas]Parler à *Aubergiste Shyria* \\ Lier votre pierre de foyer à [S Feralas][TAR7736-]
+[A Hunter][G 30.64,43.43 Feralas][G 30.97,43.49 Feralas]Parler à *Faralorn* \\ Acheter 25 piles de munitions \\ Parler à *Aubergiste Shyria* \\ Lier votre pierre de foyer à [S Feralas][TAR7942-][TAR7736-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 30.97,43.49 Feralas]Parler à *Aubergiste Shyria* \\ Lier votre pierre de foyer à [S Feralas][TAR7736-]
 [A Hunter][OC][L 31.47,43.15 Feralas]Parler à *Antarius* \\ Après avoir appris *Morsure (rang 6)*, reprendre le familier que vous avez mis à l'écurie[TAR10059-]
 [G 30.38,46.17 Feralas][G 30.28,46.17 Feralas]Parler à *Latronicus Lancelune* et *Shandris Pennelune* \\ Accepter [QA4124 Le messager disparu] \\ Accepter [QA2866 Les ruines de Solarsal]
 [G 31.78,45.5 Feralas][G 31.83,45.61 Feralas]Parler à *Troyas Lunebise* et *Angelas Lunebise* \\ Accepter [QA2939 En savoir plus] \\ Accepter [QA2982 Les Plateaux sauvages]

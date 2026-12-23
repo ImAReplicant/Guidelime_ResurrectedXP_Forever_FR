@@ -65,7 +65,7 @@ Guidelime.registerGuide([==[
 [OC][G 35.27,47.75,10 Loch Modan]Passer par ce point de passage
 [OC][G 35.43,48.24,12 Loch Modan]Entrer à l'auberge Stoutlager
 [G 34.83,49.28 Loch Modan]Parler à *Vidra Poêlâtre* \\ Rendre [QT418 Les boudins de Thelsamar]
-[A Cooking<50][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez elle \\ Sert à fabriquer *Feux de camp basiques* sur les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1682-]
+[A Cooking1][A Cooking<50][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez elle \\ Sert à fabriquer *Feux de camp basiques* sur les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1682-]
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT416 Chasse au rat]
 [G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres*. Les fouiller pour leurs *Dents de pierre de trogg* \\ Attention : *Eclaireurs Brisepierres* lancent *Tir* (sort à distance : 14-20 dégâts) \\ Zone à respawn rapide. Vous ne devriez pas avoir besoin de bouger d'ici \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi] \\ [QC267,1 La menace trogg]
 [G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres* ici. \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi]
@@ -121,7 +121,7 @@ Guidelime.registerGuide([==[
 [A Dwarf,Warrior,Paladin,Rogue][OC]Monter votre *Secourisme* en attendant le tram vers Hurlevent si besoin \\ Prendre le tram des profondeurs vers Hurlevent
 [A Human,NightElf,Gnome,Skyborne,Rogue][OC]Monter votre *Secourisme* en attendant le tram vers Hurlevent si besoin \\ Il vous faudra 80 en *Secourisme* pour une quête au niveau 24 \\ Prendre le tram des profondeurs vers Hurlevent
 [A Priest,Shaman,Mage,Warlock,Druid][OC]Prendre le tram des profondeurs vers Hurlevent
-[OC][G 62.4,29.88 Stormwind City]Parler à *Billibub Tournepignon* \\ [V]Acheter *Tube en bronze* chez lui si c'est disponible[TAR5519-]
+[OC][G 62.4,29.88 Stormwind City]Parler à *Billibub Tournepignon* \\ Acheter *Tube en bronze* chez lui si c'est disponible[TAR5519-]
 [OC][L 57.74,47.87 Stormwind City]Parler à *Baros Alexston* \\ Accepter [QA399 Débuts modestes] \\ (à partir du niveau 15)
 [A Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ Acheter jusqu'à 2 *Cimeterres* chez elle si vous en avez les moyens, ou mieux à l'hôtel des ventes \\ Récupérer [CI2027,1] \\ (uniquement si vous avez au moins 38 pièces d'argent et 15 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
 [A Rogue][A IT2027][OC]Équiper *Cimeterre* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI2027-]

@@ -23,7 +23,6 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][G 29.37,28.29 Burning Steppes]Go to the marked location
 [A Hardcore][OC][L 29.37,28.29 Burning Steppes]Click the *Brazier of Embersight* to gain the *Emberglow Vision* debuff
 [A Hardcore][G 28.98,28.91 Burning Steppes]Talk to *Franclorn Forgewright* \\ You must have the *Emberglow Vision* debuff to see him \\ Accept [QA3801 Dark Iron Legacy] \\ Turn in [QT3801 Dark Iron Legacy] \\ Accept [QA3802 Dark Iron Legacy]
-[G 26.4,24.45 Burning Steppes]Talk to *Lothos Riftwaker* \\ Accept [QA7848 Attunement to the Core]
 Kill *Overmaster Pyron* \\ *Overmaster Pyron* patrols outside of the BRD instance portal \\ [QC4262,1 Overmaster Pyron]
 Enter Blackrock Depths. Tick this step when you are inside.
 [O]Kill *Dwarves* inside of BRD. Loot them for their *Dark Iron Fanny Packs* \\ [QC4286,1 The Good Stuff]
@@ -51,7 +50,6 @@ Talk to *Marshal Windsor* \\ ENSURE ALL PARTY MEMBERS HAVE AUTO ACCEPT OFF FOR T
 Escort *Marshal Windsor* through BRD \\ [QC4322,1 Jail Break!]
 In the Grim Guzzler, have your tank talk to *Ribbly Screwspigot* and pull him and his cronies into the keg room on the left. Avoid attacking neutral patrons. Kill *Ribbly Screwspigot* and loot his head. [QC4136,1 Ribbly Screwspigot]
 In the Grim Guzzler's left-hand keg room, click the three *Thunderbrew Lager Kegs* to draw out *Hurley Blackbreath* and his three cronies. Kill Hurley and loot the *Lost Thunderbrew Recipe*. [QC4126,1 Hurley Blackbreath]
-Loot the *Core Fragment* on the ground outside of the Molten Core instance portal \\ [QC7848,1 Attunement to the Core]
 [OC]Kill *Emperor Dagran Thaurissan* \\ You must NOT kill *Princess Moira Bronzebeard* in order to complete and turn in this quest \\ Have a party member kite *Princess Moira Bronzebeard* while the rest of the group kills *Emperor Dagran Thaurissan* \\ [QC4362,1 The Fate of the Kingdom]
 [O]Talk to *Princess Moira Bronzebeard* \\ Turn in [QT4362 The Fate of the Kingdom] \\ Accept [QA4363 The Princess's Surprise]
 [O][L 39.09,56.19 Ironforge]Travel to Ironforge. Hearth there if it is your home, or ask a Mage for a portal. Talk to *King Magni Bronzebeard* \\ Turn in [QT4363 The Princess's Surprise]
@@ -64,7 +62,6 @@ Loot the *Core Fragment* on the ground outside of the Molten Core instance porta
 [O][L 95.06,31.56 Burning Steppes]If you still need to return to the Burning Steppes, hearth to Lakeshire if bound there or fly to Morgan’s Vigil. \\ Talk to *Cyrus Therepentous* \\ Turn in [QT4024 A Taste of Flame]
 [G 65.15,23.91 Burning Steppes]If you still need to return to the Burning Steppes, hearth to Lakeshire if bound there or fly to Morgan’s Vigil. \\ Talk to *Maxwort Uberglint* \\ Turn in [QT4123 The Heart of the Mountain]
 [G 66.06,21.95 Burning Steppes]If you still need to return to the Burning Steppes, hearth to Lakeshire if bound there or fly to Morgan’s Vigil. \\ Talk to *Yuka Screwspigot* \\ Turn in [QT4136 Ribbly Screwspigot]
-[G 26.4,24.45 Burning Steppes]If you still need to return to the Burning Steppes, hearth to Lakeshire if bound there or fly to Morgan’s Vigil. \\ Talk to *Lothos Riftwaker* \\ You can either turn this in now or the next time you are in Blackrock Mountain \\ Turn in [QT7848 Attunement to the Core]
 [OC][L 84.33,68.33 Burning Steppes]Talk to *Borgus Stoutarm* \\ Have a Mage port you if you have one in your group \\ Fly to [F]Stormwind \\ (If you skipped Jail Break! or the escort failed, skip this Stormwind trip and the Windsor chain below.)[TAR2299-]
 [O][G 73.61,91.05 Stormwind City]Talk to *Squire Rowe* and *Reginald Windsor* \\ *Squire Rowe* will call for *Reginald Windsor's* arrival after you talk to him at the Gates of Stormwind \\ IF YOU ARE IN A PARTY ENSURE NO ONE AUTO ACCEPTS The Great Masquerade. \\ Turn in [QT6402 Stormwind Rendezvous] \\ Accept [QA6403 The Great Masquerade] \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
 [O][G 79.15,40.55 Stormwind City][L 78.45,39.22 Stormwind City]Escort *Reginald Windsor* into Stormwind Keep \\ Do not assist *Reginald Windsor* in combat while inside the Keep. If you do so there is a high chance you may die. Stay back at the arrow location and let the event finish on its own. It will take a few minutes \\ [QC6403,1 The Great Masquerade]

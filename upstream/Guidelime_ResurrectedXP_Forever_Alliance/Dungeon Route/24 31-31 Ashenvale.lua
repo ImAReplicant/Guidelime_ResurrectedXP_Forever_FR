@@ -91,9 +91,9 @@ Use the *Divining Scroll* to create the *Divined Scroll* \\ [QC1016,1 Elemental 
 [A Rogue][OC][L 36.99,21.9 Darnassus]Talk to *Syurna* \\ [T]Train your class spells \\ (From level 30)[TAR4163-]
 [A Warrior,Rogue][O]Hearth to [H Menethil Harbor] (only if your Hearthstone is ready and bound to Menethil Harbor) \\ Otherwise take the purple portal to Rut'theran Village, fly to Auberdine, and take the boat to Menethil Harbor \\ Buy food if needed
 [A Paladin,Hunter,Priest,Shaman,Warlock,Druid][O]Hearth to [H Menethil Harbor] (only if your Hearthstone is ready and bound to Menethil Harbor) \\ Otherwise take the purple portal to Rut'theran Village, fly to Auberdine, and take the boat to Menethil Harbor \\ Buy food/water if needed
-[A Shaman][OC][L 65.5,76 Wetlands]Travel up the ramp toward *Hervdana Saegrund* inside the cave \\ (Only if you turned in Call of Water)
+[A Shaman][OC][L 65.5,76 Wetlands]Travel up the ramp toward *Hervdana Saegrund* inside the cave \\ (Only if you turned in the previous part of *Call of Water*)
 [A Shaman][OC][L 65.77,76.54 Wetlands]Talk to *Hervdana Saegrund* \\ Turn in [QT94500 Call of Water] \\ Accept [QA94501 Call of Water] \\ (Only if you turned in the previous part)
-[A Shaman][OC][L 41.77,19.03 Loch Modan]Return to *Norric Lochthane* in Loch Modan via the Dun Algaz path \\ (Only if you turned in Call of Water)
+[A Shaman][OC][L 41.77,19.03 Loch Modan]Return to *Norric Lochthane* in Loch Modan via the Dun Algaz path \\ (Only if you turned in the previous part of *Call of Water*)
 [A Shaman][OC][L 41.77,19.03 Loch Modan]Talk to *Norric Lochthane* \\ Turn in [QT94501 Call of Water] \\ Accept [QA94502 Call of Water] \\ (Only if you turned in the previous part)
 [A Shaman][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to Ironforge \\ (Only if you are in Loch Modan)[TAR1572-]
 ]==], "RestedXP Forever Dungeon Route (A)")

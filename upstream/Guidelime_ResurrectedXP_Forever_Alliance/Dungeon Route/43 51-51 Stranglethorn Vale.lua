@@ -4,7 +4,6 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 51-52 Searing Gorge]
 [G 26.69,73.61 Stranglethorn Vale]Talk to *Captain Hecklebury Smotts* \\ Accept [QA8551 The Captain's Chest]
-[O][L 27.38,74.11 Stranglethorn Vale]Talk to *Caravaneer Ruzzgot* in Booty Bay \\ Turn in [QT95295 I Know a Guy] \\ To postpone this optional visit, tick this step off.
 [G 27.62,76.73 Stranglethorn Vale]Talk to *Fin Fizracket* \\ Accept [QA348 Stranglethorn Fever] \\ (Skip if you are above level 51: tick it off)
 [G 27.78,77.07 Stranglethorn Vale]Talk to *"Sea Wolf" MacKinley* \\ Turn in [QT2874 Deliver to MacKinley]
 [G 27.14,77.45 Stranglethorn Vale]Talk to *Whiskey Slim* \\ Turn in [QT580 Whiskey Slim's Lost Grog]
@@ -26,7 +25,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 38.53,80.58 Stranglethorn Vale]Talk to *Princess Poobah* \\ Accept [QA630 Message in a Bottle]
 [A Hunter][G 40.94,83.89 Stranglethorn Vale]Kill *King Mukla*. Loot him for the *Shackle Key* \\ You can kite *King Mukla* around the large tree \\ [QC630,1 Message in a Bottle] \\ Click here for video reference: https://youtu.be/SafLjdv2l24
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 40.94,83.89 Stranglethorn Vale]Kill *King Mukla*. Loot him for the *Shackle Key* \\ You can kite *King Mukla* around the large tree \\ Click here for video reference: https://youtu.be/SafLjdv2l24 \\ [QC630,1 Message in a Bottle] \\ (Group quest (2+ players): optional, skip it when solo)
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.53,80.58 Stranglethorn Vale]Talk to *Princess Poobah* \\ Turn in [QT630 Message in a Bottle]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 38.53,80.58 Stranglethorn Vale]Talk to *Princess Poobah* \\ Turn in [QT630 Message in a Bottle] \\ Tick this step if you skip this quest.
 [A Hunter][G 38.53,80.58 Stranglethorn Vale]Talk to *Princess Poobah* \\ Turn in [QT630 Message in a Bottle]
 [A Warrior,Paladin,Rogue][O][L 36.95,69.73 Stranglethorn Vale]Kill *Gorlash*. Loot him for *Smotts' Chest* \\ Don't try to solo him unless you're in a group or have cooldowns/potion CDs ready \\ Try to kite him if required to the Booty Bay entrance so guards assist you \\ Tick or skip this step if you want to defer this fight \\ Click here for a video reference: https://www.youtube.com/watch?v=u6mK4UjYWiA \\ [QC8551,1 The Captain's Chest]
 [A Hunter,Priest,Shaman,Mage,Warlock,Druid][O][L 36.95,69.73 Stranglethorn Vale]Kill *Gorlash*. Loot him for *Smotts' Chest* \\ Try to kite him if required to the Booty Bay entrance so guards assist you \\ Tick or skip this step if you want to defer this fight \\ Click here for a video reference: https://www.youtube.com/watch?v=u6mK4UjYWiA \\ [QC8551,1 The Captain's Chest]
@@ -67,7 +66,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 18.1,51.6 Ironforge]Talk to *Innkeeper Firebrew* \\ Set your Hearthstone to [S Ironforge] \\ (Skip this if your Hearthstone is already set to Ironforge: tick it off)[TAR5111-]
 [A Hardcore][L 55.5,47.74 Ironforge][TAR1573-]Talk to *Gryth Thurden* \\ Fly to [F Loch Modan]
 [A Hardcore][G 31.16,56.48,50 Loch Modan]Travel south towards the tunnel leading to the Searing Gorge
-[A Hardcore][G 78.6,16.4,15 Searing Gorge]Travel through the tunnel into the Searing Gorge \\ ==PAY ATTENTION TO THE UPCOMING SECTION== \\ Press Escape, then go into -> Options -> Controls \\ Check "Enable Interact Key" and bind the "Interact with Target" option to a key \\ Cross through the tunnel leading from Loch Modan to Searing Gorge. Open it using the interact button. You DO NOT need to have they key \\ Open Edit guide and copy the full URL for video reference: https://youtu.be/m_7xE_T2Zes
+[A Hardcore][G 78.6,16.4,15 Searing Gorge]Travel through the tunnel into the Searing Gorge \\ ==PAY ATTENTION TO THE UPCOMING SECTION== \\ Press Escape, then go into -> Options -> Controls \\ Check "Enable Interact Key" and bind the "Interact with Target" option to a key \\ Cross through the tunnel leading from Loch Modan to Searing Gorge. Open it using the interact button. You DO NOT need to have the key \\ Open Edit guide and copy the full URL for video reference: https://youtu.be/m_7xE_T2Zes
 [A Hardcore][G 32.6,32.6,40 Searing Gorge][G 37.93,30.86 Searing Gorge]Talk to *Lanie Reed* \\ Get the [P Searing Gorge] Flight Path[TAR2941-]
 [A Softcore][L 55.5,47.74 Ironforge][TAR1573-]Talk to *Gryth Thurden* \\ Fly to Searing Gorge [F Thorium Point]
 ]==], "RestedXP Forever Dungeon Route (A)")

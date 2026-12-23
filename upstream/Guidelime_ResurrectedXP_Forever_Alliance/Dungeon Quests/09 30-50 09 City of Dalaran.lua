@@ -15,10 +15,9 @@ Guidelime.registerGuide([==[
 [OC][G 67.99,47.36,50 Silverpine Forest]Travel to the City of Dalaran dungeon \\ Do not go inside Dalaran. The entrance is via a sewer on the outside of Dalaran, on the western side
 [OC]Start looking for a group for the City of Dalaran dungeon
 [G 68.62,45.13 Silverpine Forest]Talk to *Image of Archmage Modera* \\ Turn in [QT92432 An Alarming Request] \\ Accept [QA92458 Heart of Disruption] \\ Accept [QA92457 Starving Arcane]
-[OC][G 9.19,60.09,15 Alterac Mountains]Enter the City of Dalaran dungeon
 [O]Kill *Seeking Remnants*, *Saturated Remnants* and *Mana Echoes* \\ NOTE: You may not be able to complete this quest in just one run. Consider running the dungeon again, or abandon the quest "Starving Arcane" \\ [QC92457,1 Starving Arcane] \\ [QC92457,2 Starving Arcane] \\ [QC92457,3 Starving Arcane]
 [OC]For *A Green Sample*, kill the *Fel Ancient* and click the *Fel Plant* afterward. For *Power Overwhelming*, kill the *Arcanic Enigma*. \\ [QC92456,1 A Green Sample] \\ [QC92489,1 Power Overwhelming]
-Kill the *Shade of the Archmage*. Loot it for the *Arcane Mote* \\ [QC92458,1 Heart of Disruption]
+[G 9.19,60.09,20 Alterac Mountains]Enter the City of Dalaran dungeon \\ Kill the *Shade of the Archmage*. Loot it for the *Arcane Mote* \\ [QC92458,1 Heart of Disruption]
 [OC]Kill the *Fel Ancient*. Click the *Fel Plant* on the ground after \\ [QC92456,1 A Green Sample]
 Kill the *Arcanic Enigma* \\ [QC92489,1 Power Overwhelming]
 Kill the *Fel Ancient*. Click the *Fel Plant* on the ground after \\ [QC92456,1 A Green Sample]

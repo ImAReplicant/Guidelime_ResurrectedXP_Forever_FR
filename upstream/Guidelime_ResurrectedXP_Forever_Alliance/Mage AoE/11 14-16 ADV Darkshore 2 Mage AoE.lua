@@ -49,8 +49,7 @@ Guidelime.registerGuide([==[
 [OC][L 37.12,43.62 Darkshore]Talk to *Allyndia* \\ Buy up to 15 *Melon Juice*, 5 for each 5s you can spare \\ Collect [CI1205,5] \\ (Only if you can spare at least 5s)[TAR4191-]
 [OC][G 37.45,43.1,20 Darkshore][G 37.47,42.4,20 Darkshore]Follow the lime waypoints in order
 [G 37.44,41.84 Darkshore]Talk to *Hollee* \\ Accept [QA729 The Absent Minded Prospector]
-[OC][L 37.45,40.5 Darkshore]Talk to *Dalmond* \\ [V]Buy as many *Small Brown Pouches* as you need/can \\ (Only if you have at least 5s) \\ (Only if you have less than 25s)[TAR4182-]
-[OC][L 37.45,40.5 Darkshore]Talk to *Dalmond* \\ [V]Buy a *Brown Leather Satchel* from him \\ (Only if you have at least 25s)[TAR4182-]
+[OC][L 37.45,40.5 Darkshore]Talk to *Dalmond* \\ [V]With at least 25s, buy a *Brown Leather Satchel* from him. With less, buy as many *Small Brown Pouches* as you need/can \\ (Only if you have at least 5s)[TAR4182-]
 [G 37.39,40.13 Darkshore]Talk to *Thundris* \\ Turn in [QT4762 The Cliffspring River] \\ Accept [QA4763 The Blackwood Corrupted]
 [A Cooking10][G 37.69,40.66 Darkshore]Talk to *Alanndarian* \\ Accept [QA2178 Easy Strider Living] \\ Turn in [QT2178 Easy Strider Living]
 [G 38.11,41.16 Darkshore]Talk to *Gorbold* \\ Turn in [QT982 Deep Ocean, Vast Sea] (choose reward 2)

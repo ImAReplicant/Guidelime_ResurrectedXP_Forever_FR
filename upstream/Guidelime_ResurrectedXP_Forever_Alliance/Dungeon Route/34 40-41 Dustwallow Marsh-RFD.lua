@@ -7,9 +7,8 @@ Guidelime.registerGuide([==[
 [A First Aid225][OC][G 5.08,63.41 Wetlands]Go to the Menethil Harbor dock
 [A First Aid225][OC][L 5.08,63.41 Wetlands]Level your *First Aid* while waiting \\ Take the boat to Theramore
 [A First Aid225][OC]You will now run Razorfen Downs. Start looking for a group for it while you travel to the dungeon shortly
-[A First Aid225][A Hunter][OC][L 67.8,49.8 Dustwallow Marsh]Talk to *Jensen Farran* \\ [V]Delete all *Razor Arrows* you have and fill your quiver with *Jagged Arrows* instead \\ (From level 40)[TAR4892-]
-[A First Aid225][A Hunter][OC][L 67.8,49.8 Dustwallow Marsh]Talk to *Jensen Farran* \\ [V]Restock on *Razor Arrows* if needed. Buy a couple stacks of *Jagged Arrows* if you're close to level 40 \\ (Skip if you are already level 40 or higher)[TAR4892-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Talk to *Doctor Gustaf VanHowzen* \\ Accept [QA6624 Triage]
+[A First Aid225][A Hunter][O][L 67.8,49.8 Dustwallow Marsh]Talk to *Jensen Farran* \\ If you are level 40 or higher, buy *Jagged Arrows* to replace your *Razor Arrows*. Below level 40, restock on *Razor Arrows* if needed and buy a couple of stacks of *Jagged Arrows* if you are close to 40. Tick this step when finished or if you skip the purchase.[TAR4892-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Channel the *Triage Bandage* on the *Alliance Soldiers*. Prioritize *Critically Injured Soldiers* first \\ [QC6624,1 Triage][UI16991-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Talk to *Doctor Gustaf VanHowzen* \\ Turn in [QT6624 Triage]
 [A First Aid225][A IT16991][O]After collecting your Triage reward, discard any leftover *Triage Bandages*.
@@ -29,7 +28,7 @@ Guidelime.registerGuide([==[
 [A Warlock][L 63.08,37.16 The Barrens][L 67.48,51.3 Dustwallow Marsh][TAR16227-][TAR4321-]Talk to *Bragok* or *Baldruc* \\ Fly to [F Thalanaar]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][L 67.48,51.3 Dustwallow Marsh][TAR4321-]Talk to *Baldruc* \\ Fly to [F Thalanaar]
 [G 49.01,94.94 The Barrens]Talk to *Myriam Moonsinger* \\ Accept [QA6626 A Host of Evil]
-[G 48.23,92.31,70 The Barrens]Kill *Razorfen Battleguards*, *Razorfen Thornweavers* and *Death's Head Cultists* \\ This quest is completed outside of the Instance \\ [QC6626,1 A Host of Evil] \\ [QC6626,2 A Host of Evil] \\ [QC6626,3 A Host of Evil]
+[G 48.23,92.31,70 The Barrens]Kill *Razorfen Battleguards*, *Razorfen Thornweavers* and *Death's Head Cultists* \\ This quest is completed outside of the Instance. They are level 33-34 elites, so bring a group \\ [QC6626,1 A Host of Evil] \\ [QC6626,2 A Host of Evil] \\ [QC6626,3 A Host of Evil]
 [G 49.01,94.94 The Barrens]Talk to *Myriam Moonsinger* \\ Turn in [QT6626 A Host of Evil]
 [OC][G 49.26,93.08,30 The Barrens]Go via this waypoint
 [OC][G 50.88,92.88 The Barrens]Enter Razorfen Downs
@@ -75,4 +74,11 @@ Loot *The Coldbringer's Eye* next to the bonfire \\ [QC96773,1 The Coldbringer's
 [O][G 66.34,45.47 Dustwallow Marsh]Talk to *Morgan Stern* \\ Turn in [QT1204 Mudrock Soup and Bugs]
 [O][L 66.34,45.47 Dustwallow Marsh]Talk to *Morgan Stern* \\ Accept [QA1258 ... and Bugs]
 [OC][L 68.21,48.62 Dustwallow Marsh]Talk to *Captain Garran Vimes* \\ Turn in [QT1287 The Deserters]
+[A NightElf][OC]If this is an alt character and you have over 90 gold total on your account, send yourself gold and head to Darnassus to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (Skip if you are already in Darnassus) \\ (Skip this if you already know Apprentice Riding)
+[A NightElf][OC][L 55.89,89.46 Teldrassil]Take the purple portal into Darnassus \\ (Only if you are in Teldrassil) \\ (Skip this if you already know Apprentice Riding)
+[A NightElf][OC][L 38.69,15.86 Darnassus]Talk to *Jartsam* \\ [T]Train *Apprentice Riding* \\ (Only if you are in Darnassus)[TAR4753-]
+[A NightElf][OC][L 29.47,41.4 Darnassus]Take the purple portal to Rut'theran Village \\ If it is possible, buy a portal from a Mage to Ironforge instead \\ (Only if you are in Darnassus)
+[A NightElf][OC][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Fly to Darkshore \\ (Only if you are in Teldrassil)[TAR3838-]
+[A NightElf][OC][G 30.73,40.99 Darkshore]Take the boat to Stormwind City \\ (Skip if you are already in Dustwallow Marsh) \\ (Skip if you are already in Wetlands) \\ (Skip if you are already in Ironforge) \\ (Skip if you are already in Badlands)
+[A NightElf][OC][G 68.99,30.96,30 Stormwind City]Take the Tram to Ironforge \\ (Skip if you are already in Dustwallow Marsh) \\ (Skip if you are already in Wetlands) \\ (Skip if you are already in Badlands)
 ]==], "RestedXP Forever Dungeon Route (A)")

@@ -129,9 +129,9 @@ Finish the escort quest \\ When you kill the last mob leading out of the glaive,
 [L 43.82,82.08 Darkshore]Finish this before you go on \\ Kill any Moonstalker Sire you find and Matriarchs if you're comfortable. Loot them for Pelts. They share spawns with Grizzled Thistle Bears \\ If you're getting super unlucky with spawns and droprates, you can skip this quest \\ [QC986,1 A Lost Master]
 [G 43.55,76.29 Darkshore]Talk to *Onu* \\ Turn in [QT950 Return to Onu]
 [OC][G 43.69,76.63 Darkshore][V]Buy food/drink from Tiyani if needed
-[G 44.4,76.42 Darkshore]Accept the Kerlonian escort quest. If he's not there, skip this step \\ Talk to *Kerlonian Evershade* \\ Accept [QA5321 The Sleeper Has Awakened]
+[G 44.4,76.42 Darkshore]Accept the Kerlonian escort quest, which requires level 17. If you are below level 17 or he's not there, skip this step \\ Talk to *Kerlonian Evershade* \\ Accept [QA5321 The Sleeper Has Awakened]
 [OC][G 44.4,76.42 Darkshore]Loot the small gray chest next to Kerlonian \\ Collect [CI13536,1]
-[G 26.84,36.74 Ashenvale]Run south to Ashenvale. Bind the Horn of Awakening to your bars, and use it on Kerlonian when he starts walking in place and falls asleep \\ [QC5321,1 The Sleeper Has Awakened]
+[G 41.76,90.02 Darkshore]Escort *Kerlonian* to his bag in Darkshore \\ Use the *Horn of Awakening* whenever *Kerlonian* falls asleep next to him \\ Avoid running on the main road as much as possible. Enemies will only spawn if you're on the road \\ [QC5321,1 The Sleeper Has Awakened][UI13536-]
 [G 27.26,35.58 Ashenvale]Talk to *Liladris Moonriver* \\ Turn in [QT5321 The Sleeper Has Awakened]
 [G 26.19,38.7 Ashenvale]Talk to *Delgren the Purifier* \\ Turn in [QT967 The Tower of Althalaxx]
 [G 22.64,51.91 Ashenvale]Run up the road south. Head toward The Shrine of Aessina \\ Talk to *Therysil* \\ Turn in [QT945 Therylune's Escape]
@@ -154,9 +154,9 @@ Hearth to [H Auberdine]
 [OC]Take the tram to Stormwind City
 [OC][G 62.4,29.88 Stormwind City][V]Buy a Bronze Tube if you haven't \\ This is a limited supply item, skip this step if the npc doesn't have it
 [A Human][OC][G 32.45,50.16 Elwynn Forest]Travel to Elwynn Forest
-[A Gnome][G 64.26,70.46,50 Stormwind City][G 70.95,72.51 Stormwind City]Run into Stormwind and get the Flight Path \\ Get the [P Stormwind City] flight path
-[A Gnome][OC][G 70.78,75.23,12 Stormwind City]Go via this waypoint
-[A Gnome][G 69.95,76.81,18 Stormwind City]Drop down to the small ledge by running into the white wall. Be careful. Run along it toward the exit of Stormwind
+[A NightElf,Dwarf,Gnome,Skyborne][G 64.26,70.46,50 Stormwind City][G 70.95,72.51 Stormwind City]Run into Stormwind and get the Flight Path \\ Get the [P Stormwind City] flight path
+[A NightElf,Dwarf,Gnome,Skyborne][OC][G 70.78,75.23,12 Stormwind City]Go via this waypoint
+[A NightElf,Dwarf,Gnome,Skyborne][G 69.95,76.81,18 Stormwind City]Drop down to the small ledge by running into the white wall. Be careful. Run along it toward the exit of Stormwind
 [G 42.97,65.65,15 Elwynn Forest][G 43.81,66.46,15 Elwynn Forest][G 43.25,66.19 Elwynn Forest]Run into the upstairs of the Goldshire Inn \\ [T]Train your class spells
 [OC][G 91.42,73.59,125 Elwynn Forest]Run all the way east to Redridge Mountains. Sort out your keybinds en route, making sure you have your spells comfortably on your bars
 ]==], "RestedXP Forever Mage AoE (A)")

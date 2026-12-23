@@ -12,7 +12,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Shaman,Mage][OC][G 55.51,47.75 Ironforge]Aller à l'endroit indiqué
 [A Paladin,Shaman,Mage][OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Les Paluns[TAR1573-]
 [G 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Accepter [QA484 Les peaux de jeune crocilisque]
-[A IT3397>3][OC][L 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Rendre [QT484 Les peaux de jeune crocilisque]
+[A IT3397>5][OC][L 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Rendre [QT484 Les peaux de jeune crocilisque]
 [G 7.95,56.38 Wetlands]Parler à *Dewin Scintillaube* \\ [V]Acheter autant de *Potions de soins* que possible \\ Objet à stock limité. Ignorer cette étape si *Dewin Scintillaube* n'en a pas[TAR1453-]
 [G 8.36,58.53 Wetlands]Parler à *Karl Boran* \\ Accepter [QA279 Griffes des profondeurs]
 [G 10.89,59.66 Wetlands]Parler à *Premier officier Fitzsimmons* \\ Accepter [QA288 La IIIe flotte] \\ Accepter [QA463 Le Gouverneur vert]
@@ -66,9 +66,9 @@ Guidelime.registerGuide([==[
 [OC][L 11.8,57.99 Wetlands]Parler à *Sidonie* \\ Rendre [QT470 En creusant dans la vase]
 [G 8.36,58.53 Wetlands]Parler à *Karl Boran* \\ Rendre [QT279 Griffes des profondeurs]
 [A IT5352][O]Utiliser *Livre : Les puissances d'en-bas* pour lancer la quête \\ Accepter [QA968 Les puissances d'en-bas][UI5352-]
-[A IT3397>3][G 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Rendre [QT484 Les peaux de jeune crocilisque]
+[A IT3397>5][G 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Rendre [QT484 Les peaux de jeune crocilisque]
 [A Mage][A IT17031][OC]Se téléporter à Forgefer
-[OC][L 9.49,59.69 Wetlands][L 33.94,50.95 Loch Modan]Parler à *Shellei Brondir* au port de Menethil ou à *Thorgrum Borrelson* à Thelsamar \\ Prendre le vol vers [F]Forgefer[TAR1571-][TAR1572-]
+[L 9.49,59.69 Wetlands][L 33.94,50.95 Loch Modan][G 50,50,480 Ironforge]Parler à *Shellei Brondir* au port de Menethil ou à *Thorgrum Borrelson* à Thelsamar \\ Prendre le vol vers [F Forgefer][TAR1571-][TAR1572-]
 [OC][L 24.94,73.66 Ironforge]Récolter 4 *Potions de mana mineures* et 2 *Elixirs de robustesse mineures* \\ Vous pouvez les acheter à l'hôtel des ventes ou les échanger avec d'autres joueurs \\ Si vous ne pouvez pas les obtenir, ignorer cette étape \\ Récupérer [CI2455,4] \\ Récupérer [CI2458,2]
 [A Human,Dwarf,Gnome,Skyborne,Warrior][G 61.18,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre* à l'intérieur \\ [T]Apprendre Haches à deux mains[TAR11865-]
 [A NightElf,Warrior][G 61.18,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre* à l'intérieur \\ [T]Apprendre Haches à deux mains \\ Apprendre Masses à deux mains[TAR11865-]

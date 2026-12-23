@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Channel the *Triage Bandage* on the *Alliance Soldiers*. Prioritize *Critically Injured Soldiers* first \\ [QC6624,1 Triage][UI16991-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Talk to *Doctor Gustaf VanHowzen* \\ Turn in [QT6624 Triage]
 [OC][L 66.34,45.47 Dustwallow Marsh]Talk to *Morgan Stern* \\ Turn in [QT1258 ... and Bugs]
-[OC][L 66.59,45.22 Dustwallow Marsh]Talk to *Innkeeper Janene* \\ Set your Hearthstone to [S Theramore][TAR6272-]
+[G 66.59,45.22 Dustwallow Marsh]Talk to *Innkeeper Janene* \\ Set your Hearthstone to [S Theramore] \\ Tick this step if you keep your Hearthstone where it is.[TAR6272-]
 [OC][G 54.95,50.7,25 Dustwallow Marsh]Swim to the hill west
 [G 46.02,57.1 Dustwallow Marsh]Talk to *Tabetha* \\ Accept [QA2846 Tiara of the Deep]
 [A First Aid225][A IT16991][O]After collecting your Triage reward, discard any leftover *Triage Bandages*.
@@ -80,8 +80,8 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][G 29.8,49.19 Feralas]Go to the *Longtooth Runner* area. If you are skipping the tame, tick this step.
 [A Hunter][O][L 29.8,49.19 Feralas]Cast *Tame Beast* on a *Longtooth Runner* to tame it \\ Attack mobs with it to learn *Bite (Rank 6)* \\ Tick this step off once learned or if you are skipping the tame \\ More info about pet training: https://www.wow-petopia.com/classic/training.php
 [OC][G 31.04,43.12 Feralas]Talk to *Mardrack Greenwell* \\ Restock on Food/Water. There is a long grind section ahead \\ [V]Buy 5 stacks of food/water[TAR7941-]
-[A Hunter][OC][G 30.64,43.43 Feralas]Talk to *Faralorn* \\ [V]Buy 25 stacks of Ammo[TAR7942-]
-[G 30.97,43.49 Feralas]Talk to *Innkeeper Shyria* \\ Set your Hearthstone to [S Feralas][TAR7736-]
+[A Hunter][G 30.64,43.43 Feralas][G 30.97,43.49 Feralas]Talk to *Faralorn* \\ Buy 25 stacks of Ammo \\ Talk to *Innkeeper Shyria* \\ Set your Hearthstone to [S Feralas][TAR7942-][TAR7736-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 30.97,43.49 Feralas]Talk to *Innkeeper Shyria* \\ Set your Hearthstone to [S Feralas][TAR7736-]
 [A Hunter][OC][L 31.47,43.15 Feralas]Talk to *Antarius* \\ After learning *Bite (Rank 6)*, withdraw the regular pet you stabled[TAR10059-]
 [G 30.38,46.17 Feralas][G 30.28,46.17 Feralas]Talk to *Latronicus Moonspear* and *Shandris Feathermoon* \\ Accept [QA4124 The Missing Courier] \\ Accept [QA2866 The Ruins of Solarsal]
 [G 31.78,45.5 Feralas][G 31.83,45.61 Feralas]Talk to *Troyas Moonbreeze* and *Angelas Moonbreeze* \\ Accept [QA2939 In Search of Knowledge] \\ Accept [QA2982 The High Wilderness]

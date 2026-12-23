@@ -10,15 +10,14 @@ Guidelime.registerGuide([==[
 [G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3444 Le Cercle de pierres]
 [L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers Un'Goro [F Refuge des Marshal]
 [G 43.95,7.14 Un'Goro Crater][G 43.89,7.24 Un'Goro Crater]Parler à *Williden Marshal* et *Hol'anyee Marshal* \\ Accepter [QA3881 Le sauvetage de l'expédition] \\ Accepter [QA3883 Ecologie étrangère]
-[A IT11186>6][G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ (uniquement si vous avez 7 cristaux de puissance verts : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance bleus : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance jaunes : sinon cocher l'étape)
-[O][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4285 Le Pylône nord] \\ Accepter [QA4287 Le Pylône est] \\ Accepter [QA4288 Le Pylône ouest]
+[G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4285 Le Pylône nord] \\ Accepter [QA4287 Le Pylône est] \\ Accepter [QA4288 Le Pylône ouest]
+[A IT11186>6][OC][L 41.92,2.7 Un'Goro Crater]If you already have 7 of each *Power Crystal*, talk to *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance]
 [G 43.5,7.5 Un'Goro Crater]Parler à *Etincelle Minerien* \\ Accepter [QA3882 Faites rouler les os]
 [G 43.53,8.44 Un'Goro Crater]Cliquer sur *Avis de recherche* \\ Accepter [QA4501 Attention aux pterreurdactyles]
 [G 43.61,8.5 Un'Goro Crater]Parler à *Spraggle Frock* \\ Accepter [QA4492 Perdu !]
 [G 44.23,11.58 Un'Goro Crater]Parler à *Shizzle* \\ Accepter [QA4503 La machine volante de Shizzle]
 [OC][L 45.5,24.5 Un'Goro Crater]Fouiller *Power Crystals* au sol \\ Terminer ceci maintenant si ce n'est pas déjà fait. Ils sont dispersés au sol dans tout Un'Goro \\ Récupérer [CI11186,7] \\ Récupérer [CI11185,7] \\ Récupérer [CI11184,7] \\ Récupérer [CI11188,7] \\ (ignorer si vous avez déjà rendu Cristaux de puissance)
-[A IT11186>6][G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ (uniquement si vous avez 7 cristaux de puissance verts : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance bleus : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance jaunes : sinon cocher l'étape)
-[O][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4285 Le Pylône nord] \\ Accepter [QA4287 Le Pylône est] \\ Accepter [QA4288 Le Pylône ouest]
+[A IT11186>6][G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ Tick this step if you don't have 7 of each *Power Crystal*.
 [OC]En chemin, chasser *Dimeurtrodons et jeunes dimeurtrodons* pour *Os de dinosaure* afin d'obtenir *Faites rouler les os* ou des écailles pour *La machine volante de Shizzle*. Chasser *Pterreurdactyles et jeunes pterreurdactyles* pour *Écailles de ptérodactyle membraneuses* du dépliant. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
 [G 56.5,12.49 Un'Goro Crater]Cliquer sur *Pylône de cristal nord* \\ [QC4285,1 Le Pylône nord]
 [OC]En traversant le cratère à l'est, fouiller *Os de dinosaure* pour *Faites rouler les os* et les écailles de dinosaure pour *La machine volante de Shizzle*. Chasser les diémétradons pour les os et écailles, ou les ptérodactyles pour leurs écailles. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
@@ -33,12 +32,11 @@ Guidelime.registerGuide([==[
 [OR][G 79.93,49.9 Un'Goro Crater]Utiliser *Viande de battrodon préservée* sur la dalle de pierre, puis *Echantillon de phéromone préservé* dessus pour invoquer *Lar'korwi* \\ Tuer *Lar'korwi*. Le fouiller pour sa *Tête* \\ [QC4292,1 Un appât pour Lar'korwi][CI11510,1-][UI11568-][UI11569-][UI11570-]
 [OC]En allant vers Torwa, chasser les diémétradons pour les os ou écailles et les ptérodactyles pour les écailles s'il vous en manque. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT4289 Les gorilles d'Un'Goro] \\ Accepter [QA4301 Le puissant U'cha] \\ Rendre [QT4292 Un appât pour Lar'korwi]
-[A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristal* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
 [OC]En approchant du camp de Torwa, récolter les os ou écailles manquants sur les diémétradons et ptérodactyles. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Accepter [QA87492 Cristal insolite]
 [G 66.17,75.16 Un'Goro Crater]Fouiller *Cristal bleu abîmé* au sol \\ [QC87492,1 Cristal insolite]
 [OC]Tuer *Dimeurtrodons* et *Jeunes dimeurtrodons*. Les fouiller pour leurs *Os de dinosaure* et *Écailles de diémétradon membraneuses* \\ [QC3882,1 Faites rouler les os] \\ [QC4503,1 La machine volante de Shizzle]
-[G 44.3,90.4,40 Un'Goro Crater]Tuer *Pterreurdactyles*. Les fouiller pour leurs *Écailles de ptérodactyle membraneuses* \\ Inutile de réunir tous les *Écailles de ptérodactyle membraneuses* maintenant \\ [QC4501,1 Attention aux pterreurdactyles] \\ *La machine volante de Shizzle*
+[G 44.3,90.4,40 Un'Goro Crater]Tuer *Pterreurdactyles*. Les fouiller pour leurs *Écailles de ptérodactyle membraneuses* \\ Inutile de réunir tous les *Écailles de ptérodactyle membraneuses* maintenant \\ [QC4501,1 Attention aux pterreurdactyles]
 [OC][G 49.93,81.7,70 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante
 [O]Dans la ruche, tuer *Gorishi* pour leur *Glande olfactive gorishi* si vous êtes sur *Fiasco dans la jungle*. Si vous êtes sur *Ecologie étrangère*, utiliser *Fiole rayée* dans la salle de couvaison circulaire avec les pontes larvaires suspendues. \\ [QC4496,1 Fiasco dans la jungle][QC3883,1-]
 [G 48.67,85.32 Un'Goro Crater]Entrer dans la ruche de la Cicatrice glissante \\ Utiliser *Fiole rayée* au centre de la salle de couvaison circulaire avec les pontes larvaires suspendues \\ [QC3883,1 Ecologie étrangère][UI11132-]

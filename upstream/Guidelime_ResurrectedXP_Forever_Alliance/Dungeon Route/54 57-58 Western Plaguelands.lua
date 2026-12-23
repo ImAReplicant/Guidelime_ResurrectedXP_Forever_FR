@@ -12,7 +12,7 @@ Guidelime.registerGuide([==[
 [O][L 15.3,73.93 Alterac Mountains]Talk to *Archmage Lan'dalock* \\ Turn in [QT96772 The Dragon's Journal]
 [O][G 18.51,65.66 Alterac Mountains]Talk to *Arille Azuregaze* \\ Turn in [QT96609 A Taste of Home]
 [A Hardcore][OC][G 49.34,52.27 Hillsbrad Foothills]Go to the marked location \\ (Skip if you are already in Ravenholdt Manor)
-[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Talk to *Darla Harris* \\ Fly to [F]Western Plaguelands \\ (Skip if you are already in Ravenholdt Manor)[TAR2432-]
+[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Talk to *Darla Harris* \\ Fly to [F Western Plaguelands] \\ (Skip if you are already in Ravenholdt Manor)[TAR2432-]
 [OC][L 49.34,52.27 Hillsbrad Foothills]Talk to *Darla Harris* \\ Fly to Western Plaguelands \\ (Only if you are in Southshore)[TAR2432-]
 [A Softcore][OC][G 42.7,84.03 Western Plaguelands]Travel to Western Plaguelands
 [G 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Accept [QA5092 Clear the Way] \\ (Requires turning in one of the three capital *A Call to Arms: The Plaguelands!* breadcrumbs, Stormwind, Ironforge or Darnassus, first)

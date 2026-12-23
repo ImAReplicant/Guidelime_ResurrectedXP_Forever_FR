@@ -7,9 +7,8 @@ Guidelime.registerGuide([==[
 [A First Aid225][OC][G 5.08,63.41 Wetlands]Aller au quai du port de Menethil
 [A First Aid225][OC][L 5.08,63.41 Wetlands]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers Theramore
 [A First Aid225][OC]Vous allez faire les Souilles de Tranchebauge. Commencer à chercher un groupe en allant vers le donjon
-[A First Aid225][A Hunter][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Supprimer tous les *Flèches rasoir* que vous avez et remplir votre carquois de *Flèches dentelées* \\ (à partir du niveau 40)[TAR4892-]
-[A First Aid225][A Hunter][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Racheter *Flèches rasoir* si besoin. Acheter deux piles de *Flèches dentelées* si vous approchez du niveau 40 \\ (ignorer si vous êtes déjà niveau 40 ou plus)[TAR4892-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Parler à *Docteur Gustaf VanHowzen* \\ Accepter [QA6624 Triage]
+[A First Aid225][A Hunter][O][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ Au niveau 40 ou plus, acheter *Flèches dentelées* pour remplacer vos *Flèches rasoir*. Sous le niveau 40, racheter *Flèches rasoir* si besoin et prendre deux piles de *Flèches dentelées* si vous approchez de 40. Cocher cette étape une fois terminé ou si vous passez l'achat.[TAR4892-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Canaliser *Bandage de Triage* sur *Soldats de l'Alliance*. Priorité à *Bandage de Triage* d'abord \\ [QC6624,1 Triage][UI16991-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Parler à *Docteur Gustaf VanHowzen* \\ Rendre [QT6624 Triage]
 [A First Aid225][A IT16991][O]Après avoir pris votre récompense de Triage, jeter les *Bandages de Triage* restants.
@@ -29,7 +28,7 @@ Guidelime.registerGuide([==[
 [A Warlock][L 63.08,37.16 The Barrens][L 67.48,51.3 Dustwallow Marsh][TAR16227-][TAR4321-]Parler à *Bragok* ou *Baldruc* \\ Prendre le vol vers [F Thalanaar]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][L 67.48,51.3 Dustwallow Marsh][TAR4321-]Parler à *Baldruc* \\ Prendre le vol vers [F Thalanaar]
 [G 49.01,94.94 The Barrens]Parler à *Myriam Chantelune* \\ Accepter [QA6626 L'hôte du mal]
-[G 48.23,92.31,70 The Barrens]Tuer *Gardes de guerre de Tranchebauge*, *Tisseurs d'épines de Tranchebauge* et *Sectateurs de la Tête de Mort* \\ Cette quête se valide à l'extérieur de l'instance \\ [QC6626,1 L'hôte du mal] \\ [QC6626,2 L'hôte du mal] \\ [QC6626,3 L'hôte du mal]
+[G 48.23,92.31,70 The Barrens]Tuer *Gardes de guerre de Tranchebauge*, *Tisseurs d'épines de Tranchebauge* et *Sectateurs de la Tête de Mort* \\ This quest is completed outside of the Instance. They are level 33-34 elites, so bring a group \\ [QC6626,1 L'hôte du mal] \\ [QC6626,2 L'hôte du mal] \\ [QC6626,3 L'hôte du mal]
 [G 49.01,94.94 The Barrens]Parler à *Myriam Chantelune* \\ Rendre [QT6626 L'hôte du mal]
 [OC][G 49.26,93.08,30 The Barrens]Passer par ce point de passage
 [OC][G 50.88,92.88 The Barrens]Entrer dans les Souilles de Tranchebauge
@@ -75,4 +74,11 @@ Fouiller *L'Œil du Porte-froid* à côté du feu de camp \\ [QC96773,1 L'œil d
 [O][G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1204 Soupe de Rochefange aux insectes]
 [O][L 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Accepter [QA1258 ... Et des bestioles]
 [OC][L 68.21,48.62 Dustwallow Marsh]Parler à *Capitaine Garran Vimaire* \\ Rendre [QT1287 Les déserteurs]
+[A NightElf][OC]If this is an alt character and you have over 90 gold total on your account, send yourself gold and head to Darnassus to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous connaissez déjà Apprentice Riding)
+[A NightElf][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus \\ (uniquement si vous êtes à Teldrassil) \\ (ignorer si vous connaissez déjà Apprentice Riding)
+[A NightElf][OC][L 38.69,15.86 Darnassus]Parler à *Jartsam* \\ [T]Apprendre *Apprentice Riding* \\ (Only if you are in Darnassus)[TAR4753-]
+[A NightElf][OC][L 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran \\ If it is possible, buy a portal from a Mage to Ironforge instead \\ (Only if you are in Darnassus)
+[A NightElf][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers Sombrivage \\ (uniquement si vous êtes à Teldrassil)[TAR3838-]
+[A NightElf][OC][G 30.73,40.99 Darkshore]Prendre le bateau vers Hurlevent \\ (ignorer si vous êtes déjà au marais de Dustwallow) \\ (ignorer si vous êtes déjà aux Paluns) \\ (ignorer si vous êtes déjà à Forgefer) \\ (ignorer si vous êtes déjà aux Terres ingrates)
+[A NightElf][OC][G 68.99,30.96,30 Stormwind City]Prendre le tram vers Forgefer \\ (ignorer si vous êtes déjà au marais de Dustwallow) \\ (ignorer si vous êtes déjà aux Paluns) \\ (ignorer si vous êtes déjà aux Terres ingrates)
 ]==], "RestedXP Forever Donjons (A) FR")

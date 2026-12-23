@@ -12,8 +12,9 @@ Guidelime.registerGuide([==[
 [G 36.6,48.3 Loch Modan]Parler à *Grenhild Sombreserre* \\ Accepter [QA86667 Enneigement]
 [G 34.83,49.28 Loch Modan]Parler à *Vidra Poêlâtre* \\ Accepter [QA418 Les boudins de Thelsamar]
 [OC][L 34.83,49.28 Loch Modan]Si *Les boudins de Thelsamar* est prête, la rendre à *Vidra Poêlâtre* dans *Auberge de la Fortebière*. Si la quête est inachevée, continuer et utiliser le rendu plus tard, après avoir réuni les composants.
-[OC][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ [V]Acheter jusqu'à 2 *Petites sacoches marron* chez elle si besoin[TAR1682-]
-[A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][L 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Lait glacé*. Viser environ 20[TAR6734-]
+[A Warrior,Hunter,Rogue][OC][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ [V]Acheter jusqu'à 2 *Petites sacoches marron* chez elle si besoin[TAR1682-]
+[A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ Acheter jusqu'à 2 *Petites sacoches marron* chez elle si besoin[TAR1682-]
+[A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][L 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ Acheter *Lait glacé*. Viser environ 20[TAR6734-]
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat]
 [OR][L 36.72,41.97 Loch Modan]Parler à *Montagnard Kadrell* \\ Accepter [QA1339 La mission du Montagnard Foudrepique][QT1338-] \\ Si Kadrell ne propose pas *La mission du Montagnard Foudrepique* et que vous avez pris *La mission de Foudrepique* trop tôt, abandonner *La mission de Foudrepique* si elle est encore dans votre journal, puis accepter la mission du Montagnard Foudrepique. Vous pourrez reprendre la mission de Foudrepique après avoir rendu celle-ci.
 [G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le [P Thelsamar] point de vol[TAR1572-]
@@ -54,18 +55,15 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][L 27.33,56.7 Loch Modan]Farmer *Troggs* jusqu'à avoir 75 pièces d'argent et 79 de cuivre d'objets à vendre ou d'argent \\ (uniquement si vous avez moins de 75 pièces d'argent et 79 de cuivre)
 [A Warlock][G 27.33,56.7 Loch Modan][XP14 Farmer jusqu'au niveau 14] \\ Prendre le vol vers Forgefer et ignorer cette étape si vous prévoyez de faire le donjon Hall of Thanes
 [A Cooking<50][A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 27.33,56.7 Loch Modan]Continuer à farmer *Troggs* jusqu'à ce que *Pierre de foyer* soit prêt \\ (uniquement si votre pierre de foyer est en recharge)
-[A Cooking<50][A Human,Warrior][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
-[A Cooking<50][A Human,Warrior][OC][L 65.9,88.41 Ironforge]À Forgefer, parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
-[A Cooking<50][A Human,Warrior][OC][L 62,89.6 Ironforge]Parler à *Bixi Oscillognon* \\ Apprendre [LE SP2567 1] (Armes de jet)[TAR13084-]
+[A Human,Warrior][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
+[A Human,Warrior][OC][L 65.9,88.41 Ironforge]À Forgefer, parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
+[A Human,Warrior][OC][L 62,89.6 Ironforge]Parler à *Bixi Oscillognon* \\ Apprendre [LE SP2567 1] (Armes de jet)[TAR13084-]
 [A Cooking<50][OC]Depuis Loch Modan ou Forgefer, retourner à l'auberge vers [H Stormwind City]
-[A Hunter][A Cooking<1][OC][G 61.16,70.68,180 Stormwind City]Se rendre au quartier des marchands pour vos courses à Hurlevent. Si vous êtes déjà à la marche de l'Ouest ou à Sombrivage, cocher cette étape.
+[A Cooking50][A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 27.33,56.7 Loch Modan]Continuer à farmer *Troggs* jusqu'à ce que *Pierre de foyer* soit prêt \\ (uniquement si votre pierre de foyer est en recharge)
+[A Cooking50][OC]Depuis Loch Modan ou Forgefer, retourner à l'auberge vers [H Stormwind City]
+[A Hunter][G 61.16,70.68,180 Stormwind City]Se rendre au quartier des marchands pour vos courses à Hurlevent. Si vous êtes déjà à la marche de l'Ouest ou à Sombrivage, cocher cette étape.
 [A Hunter][A Cooking1][A Cooking<50][G 64.84,72.16 Stormwind City]Parler à *Thurman Mullby* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez lui \\ Sert à fabriquer *Feux de camp basiques* sur les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1285-]
 [A Hunter][A Cooking<50][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter des Morceaux de viande de sanglier et/ou de la Viande de loup filandreuse pour monter votre *Cuisine* plus tard \\ Vous aurez besoin de 50 *Cuisine* pour une quête à Sombre-Comté plus tard \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Acheter les objets suivants pour rendre plus vite vos quêtes à la marche de l'Ouest et à Sombrivage : \\ *Viande de trotteur* \\ *Mérou de Sombrivage* \\ Morceaux de viande de sanglier \\ Viande de loup filandreuse \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6] \\ Récupérer 50x *Morceau de viande de sanglier* \\ Récupérer 50x *Viande de loup filandreuse*[TAR15659-]
-[A Cooking50][A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 27.33,56.7 Loch Modan]Continuer à farmer *Troggs* jusqu'à ce que *Pierre de foyer* soit prêt \\ (uniquement si votre pierre de foyer est en recharge)
-[A Cooking50][A Human,Warrior][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
-[A Cooking50][A Human,Warrior][OC][L 65.9,88.41 Ironforge]À Forgefer, parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
-[A Cooking50][A Human,Warrior][OC][L 62,89.6 Ironforge]Parler à *Bixi Oscillognon* \\ Apprendre [LE SP2567 1] (Armes de jet)[TAR13084-]
-[A Cooking50][OC]Depuis Loch Modan ou Forgefer, retourner à l'auberge vers [H Stormwind City]
 [A Hunter][A Cooking50][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Acheter les objets suivants pour rendre plus vite vos quêtes à la marche de l'Ouest et à Sombrivage : \\ *Viande de trotteur* \\ *Mérou de Sombrivage* \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6][TAR15659-]
 [A Warrior,Paladin][OC][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Apprendre Épées à deux mains[TAR11867-]
 [A Rogue][OC][L 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ Apprendre Épées à une main[TAR11867-]

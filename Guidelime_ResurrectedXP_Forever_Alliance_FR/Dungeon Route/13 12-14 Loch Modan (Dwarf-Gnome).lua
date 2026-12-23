@@ -117,7 +117,7 @@ Guidelime.registerGuide([==[
 [A Dwarf,Warrior,Paladin,Rogue][OC]Monter votre *Secourisme* en attendant le tram vers Hurlevent si besoin \\ Prendre le tram des profondeurs vers Hurlevent
 [A Gnome,Rogue][OC]Monter votre *Secourisme* en attendant le tram vers Hurlevent si besoin \\ Il vous faudra 80 en *Secourisme* pour une quête au niveau 24 \\ Prendre le tram des profondeurs vers Hurlevent
 [A Priest,Shaman,Mage,Warlock,Druid][OC]Prendre le tram des profondeurs vers Hurlevent
-[OC][G 62.4,29.88 Stormwind City]Parler à *Billibub Tournepignon* \\ [V]Acheter *Tube en bronze* chez lui si c'est disponible[TAR5519-]
+[OC][G 62.4,29.88 Stormwind City]Parler à *Billibub Tournepignon* \\ Acheter *Tube en bronze* chez lui si c'est disponible[TAR5519-]
 [OC][L 57.74,47.87 Stormwind City]Parler à *Baros Alexston* \\ Accepter [QA399 Débuts modestes] \\ (uniquement si vous êtes niveau 15 ou plus ; la quête elle-même est disponible à partir du niveau 10)
 [A Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ Acheter jusqu'à 2 *Cimeterres* chez elle si vous en avez les moyens, ou mieux à l'hôtel des ventes \\ Récupérer [CI2027,1] \\ (uniquement si vous avez au moins 38 pièces d'argent et 15 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
 [A Rogue][A IT2027][OC]Équiper *Cimeterre* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI2027-]

@@ -11,12 +11,12 @@ Guidelime.registerGuide([==[
 [G 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Rendre [QT82 Enquête au Repaire nuisible]
 [L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers [F Theramore]
 [A IT9234][O][G 46.02,57.1 Dustwallow Marsh]Parler à *Tabetha* \\ Rendre [QT2846 La tiare des abysses] \\ Pour passer ce rendu et faire avancer la flèche, cocher cette étape.
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh]Retourner à l'île de Theramore. Prendre le bateau vers le Port de Menethil \\ (ignorer si vous êtes déjà aux Hinterlands)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Austrivage[TAR1571-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh][G 9.49,59.69 Wetlands]Retourner à l'île de Theramore. Prendre le bateau vers le Port de Menethil \\ (ignorer si vous êtes déjà aux Hinterlands)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][G 50.71,58.76,350 Hillsbrad Foothills]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Austrivage] \\ Tick this step if you are already in The Hinterlands or travel another way.[TAR1571-]
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 [A Mage][OC][G 55.49,47.75 Ironforge]Aller à l'endroit indiqué
-[A Mage][OC][L 55.49,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Austrivage[TAR1573-]
+[A Mage][L 55.49,47.75 Ironforge][G 50.71,58.76,350 Hillsbrad Foothills]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Austrivage] \\ Tick this step if you travel another way.[TAR1573-]
 [OC][G 21.19,81.87,20 Alterac Mountains]Passer par ce point de passage
 [OC][G 19.45,72.87,25 Alterac Mountains]Se rendre à Dalaran
 [G 15.3,73.93 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Accepter [QA96772 Le journal du dragon]
@@ -28,7 +28,6 @@ Guidelime.registerGuide([==[
 [O]Fouiller *Œufs de griffon perdus* au sol \\ [QC86620,1 À la rescousse des petits]
 [G 26.94,48.59 The Hinterlands]Parler à *Rhapsody Croquejarret* \\ Accepter [QA1469 L'histoire de Rhapsody]
 [O]Tuer *Trolls Fânécorces*. Les fouiller pour leurs *Colliers tribaux trolls* \\ Récupérer [CI9259,5]
-[OC]Abandonner Le Kocktail Kalimdor de Rhapsody
 [G 31.98,57.31 The Hinterlands]Cliquer sur *Troisième cage Fânécorce* \\ [QC2988,3 Les cages Witherbark]
 [G 23.28,58.81 The Hinterlands][G 23.12,58.82 The Hinterlands]Cliquer sur *Première cage Fânécorce* et *Deuxième cage Fânécorce* \\ [QC2988,1 Les cages Witherbark] \\ [QC2988,2 Les cages Witherbark]
 [G 32.23,58.21 The Hinterlands]Tuer *Trolls Fânécorces*. Les fouiller pour leurs *Colliers tribaux trolls* \\ Récupérer [CI9259,5]

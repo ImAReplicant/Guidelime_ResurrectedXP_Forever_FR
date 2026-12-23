@@ -27,11 +27,11 @@ Guidelime.registerGuide([==[
 [O][L 51.68,45.1 Moonglade]Si vous êtes à Everlook, prendre le vol vers Reflet-de-Lune avec *Maethrya* \\ Parler à *Rabine Saturna* \\ Rendre [QT6845 Les secrets du passé]
 [O][L 44.88,35.6 Moonglade]Parler à *Umber* \\ *Umber* patrouille peut-être à Havrenuit \\ Accepter [QA1185 Sous la chitine...] \\ Rendre [QA1185-][QT1185 Sous la chitine...]
 [OC]Se rendre à Gangrebois
-[OC][L 48.1,67.35 Moonglade]Parler à *Sindrayl* \\ Prendre le vol vers Gangrebois \\ (uniquement si vous êtes à Reflet-de-Lune)[TAR10897-]
-[OC][L 62.33,36.61 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers Gangrebois \\ (uniquement si vous êtes à Berceau-de-l'Hiver)[TAR11138-]
+[OC][L 48.1,67.35 Moonglade]Parler à *Sindrayl* \\ Fly to *Talonbranch Glade*, Felwood \\ (uniquement si vous êtes à Reflet-de-Lune)[TAR10897-]
+[OC][L 62.33,36.61 Winterspring]Parler à *Maethrya* \\ Fly to *Talonbranch Glade*, Felwood \\ (uniquement si vous êtes à Berceau-de-l'Hiver)[TAR11138-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 62.77,10.57,70 Felwood]Aller à l'endroit indiqué
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 62.77,10.57 Felwood]Farmer *Furbolgs* au village de Felpaw jusqu'à avoir assez d'expérience pour passer 60, puis prendre le vol vers Darnassus \\ (inclure l'expérience des quêtes encore à rendre)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 48.1,67.35 Moonglade]Parler à *Sindrayl* \\ Prendre le vol vers Teldrassil \\ (uniquement si vous êtes à Reflet-de-Lune)[TAR10897-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 48.1,67.35 Moonglade]Parler à *Sindrayl* \\ Prendre le vol vers *village de Rut'theran*, à Teldrassil \\ (uniquement si vous êtes à Reflet-de-Lune)[TAR10897-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 62.49,24.24 Felwood][TAR12578-]Approcher *Mishellena* si vous arrivez en vol depuis Gangrebois \\ Cocher cette approche si vous arrivez en vol depuis Reflet-de-Lune
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 58.4,94,70 Teldrassil]Prendre le vol vers *village de Rut'theran*, à Teldrassil \\ Utiliser *Mishellena* à Gangrebois ou *Sindrayl* si vous êtes encore à Reflet-de-Lune
 [A Mage][OC][G 62.77,10.57 Felwood]Aller à l'endroit indiqué
@@ -39,9 +39,9 @@ Guidelime.registerGuide([==[
 [A Mage][G 38.33,80.95,520 Darnassus]Se téléporter à Darnassus quand vous avez assez d'expérience avec vos rendus restants. Si vous entrez en ville autrement, cocher cette étape en arrivant.
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT4901 Les gardiens de l'autel]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Accepter [QA4902 Les Indomptables d'Elune]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][O][L 38.33,80.95 Darnassus]Parler à *Astarii Cherchétoile* \\ Rendre [QT3378 Prière à Elune]
 [A Mage][G 38.33,80.95 Darnassus]Parler à *Astarii Cherchétoile* au temple de la Lune. Rendre [QT3378 Prière à Elune]. Cocher cette étape si vous reportez le rendu.
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][O][L 38.33,80.95 Darnassus]Parler à *Astarii Cherchétoile* \\ Rendre [QT3378 Prière à Elune]
 [A Mage][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT4986 La branche de chêne à glyphes]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 41.83,85.62 Darnassus]Parler à *Gracina Forcesprit* à l'étage \\ Rendre [QT4508 Le calme avant la tempête] \\ Accepter [QA4510 Le calme avant la tempête]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][O][L 39.38,42.43 Darnassus]Parler à *Idriana* \\ Rendre [QT4510 Le calme avant la tempête]
@@ -51,8 +51,8 @@ Guidelime.registerGuide([==[
 [A Mage][OC][G 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT4986 La branche de chêne à glyphes]
 [G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Rendre [QT4902 Les Indomptables d'Elune]
-[A Mage][OC][L 41.83,85.62 Darnassus]Parler à *Gracina Forcesprit* à l'étage \\ Rendre [QT4508 Le calme avant la tempête] \\ Accepter [QA4510 Le calme avant la tempête]
-[A Mage][OC][L 39.38,42.43 Darnassus]Parler à *Idriana* \\ Rendre [QT4510 Le calme avant la tempête]
+[A Mage][O][L 41.83,85.62 Darnassus]Parler à *Gracina Forcesprit* à l'étage \\ Rendre [QT4508 Le calme avant la tempête] \\ Accepter [QA4510 Le calme avant la tempête]
+[A Mage][O][L 39.38,42.43 Darnassus]Parler à *Idriana* \\ Rendre [QT4510 Le calme avant la tempête]
 [A Mage][A IT11954>9]Finir vos rendus à Darnassus. Cocher cette étape quand vous êtes prêt à quitter la ville.
 [A Mage][A IT11954>9][O][L 75.77,23.39 Ironforge]Pour votre dernière livraison, lancer *Téléportation : Forgefer* avec *Rune de téléportation*. Si vous ne pouvez pas vous téléporter, prendre le portail violet vers le village de Rut'theran, puis les bateaux vers Auberdine et le port de Menethil. Voler de Menethil à Forgefer si la liaison est disponible, ou suivre la route par Dun Algaz jusqu'à Loch Modan puis à l'ouest par Dun Morogh jusqu'à Forgefer. Parler à *Laris Bringuefourbi* dans la salle des Explorateurs. \\ Rendre [QT4513 Un grand périple pour une petite gelée]
 Félicitations, vous avez terminé le guide speedrun RestedXP 1-60 ! Merci d'utiliser RestedXP.

@@ -110,7 +110,7 @@ Guidelime.registerGuide([==[
 [OC][L 41.39,80.56 Darkshore]Cliquer sur *Bigobox 525* au sol \\ Rendre [QT1003 Bigobox 525]
 [G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT950 La page qui rend fou] \\ Accepter [QA951 Les Reliques de Mathystra]
 [A Hunter][G 38.54,86.05 Darkshore][XP17 Farmer jusqu'au niveau 17]
-[A Hunter][O][G 35.72,83.7 Darkshore]Parler à *Prospecteur Songerrance* \\ Vous devrez peut-être attendre son respawn ou que d'autres terminent l'escorte \\ Rendre [QT729 Les absences du Prospecteur]
+[A Hunter][G 35.72,83.7 Darkshore]Parler à *Prospecteur Songerrance* \\ Vous devrez peut-être attendre son respawn ou que d'autres terminent l'escorte \\ Rendre [QT729 Les absences du Prospecteur]
 [A Hunter][G 35.72,83.69 Darkshore]Parler à *Prospecteur Songerrance*. Cela lancera une escorte \\ Accepter [QA731 Les absences du Prospecteur] \\ Cette quête est TRÈS difficile. Vous pouvez ignorer cette étape et revenir au niveau 19 \\ Vidéo explicative : https://www.youtube.com/watch?v=crQAvyRIceU \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [A Hunter]Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quête est TRÈS difficile. Vous pouvez ignorer cette étape et revenir au niveau 19 \\ Vidéo explicative : https://www.youtube.com/watch?v=crQAvyRIceU \\ [QC731,1 Les absences du Prospecteur]
 [A Hunter][G 31.25,87.42 Darkshore]Cliquer sur *Créature marine échouée* \\ Accepter [QA4733 La créature marine échouée] \\ Cette quête peut être TRÈS difficile. Engager les *Murlocs* un par un, sinon vous risquez d'en aggro plusieurs à la fois \\ Attention : les *Oracles Grisebrumes* infligent des dégâts avec *Éclair* ; ils peuvent aussi se soigner avec *Vague de soins* \\ Vidéo explicative : https://youtu.be/lfQM3Q-Ag5A
@@ -130,7 +130,7 @@ Guidelime.registerGuide([==[
 [OC][G 36.81,44.14,8 Darkshore]Passer par ce point de passage
 [OC][G 35.74,43.71,12 Darkshore]Retourner vers *Cerellean Blanchegriffe* sur le quai
 [OC][G 35.74,43.71 Darkshore]Parler à *Cerellean Blanchegriffe* \\ Rendre [QT963 Un amour éternel]
-[OC]Abandonner Un amour éternel
+[OC]Si *Un amour éternel* est terminée, la rendre à *Cerellean Blanchegriffe* plus haut ; ne l'abandonner que si elle est encore inachevée et que vous choisissez de la laisser tomber
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4728 La créature marine échouée] \\ Rendre [QT4730 La créature marine échouée] \\ Rendre [QT4731 La tortue de mer échouée]
 [A Hunter][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4728 La créature marine échouée] \\ Rendre [QT4730 La créature marine échouée] \\ Rendre [QT4731 La tortue de mer échouée] \\ Rendre [QT4732 La tortue de mer échouée] \\ Rendre [QT4733 La créature marine échouée] \\ Accepter [QA87760 Plongeur sacré]
 [OC][L 36.1,44.93 Darkshore]Parler à *Gubber Blump* \\ Rendre [QT1138 Fruit de la mer]
@@ -197,8 +197,8 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Gnome,Skyborne][A IT5387][OC]Si vous équipez *Cape enchantée de traquelune*, garder votre cape actuelle : *Cape enchantée de traquelune* sera perdue lors d'un rendu ultérieur \\ Équiper *Cape enchantée de traquelune* si c'est mieux que votre cape actuelle[UI5387-]
 [A Human,Dwarf,Skyborne,Hunter][OC][G 33.17,40.18,15 Darkshore]Se rendre au quai du bateau pour Darnassus
 [A Human,Dwarf,Skyborne,Hunter][OC][G 33.21,39.88 Darkshore]Prendre le bateau vers Darnassus
-[A Human,Dwarf,Skyborne,Hunter][A IT6889][A Cooking<50][OC]En attendant le bateau sur le quai : \\ Créer *Feu de camp basique* (onglet Général de votre grimoire) \\ (uniquement si vous avez du bois simple) \\ (uniquement si vous avez une pierre à feu et de l'amadou)
-[A Human,Dwarf,Skyborne,Hunter][A IT6889][A Cooking<50][OC]Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ *Cook* les Petits œufs et *Épices douces* en *Œufs cuits aux herbes* \\ (uniquement si vous avez une pierre à feu et de l'amadou)
+[A Human,Dwarf,Skyborne,Hunter][A IT6889][A Cooking1][A Cooking<50][OC]En attendant le bateau sur le quai : \\ Créer *Feu de camp basique* (onglet Général de votre grimoire) \\ (uniquement si vous avez du bois simple) \\ (uniquement si vous avez une pierre à feu et de l'amadou)
+[A Human,Dwarf,Skyborne,Hunter][A IT6889][A Cooking1][A Cooking<50][OC]Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ *Cook* les Petits œufs et *Épices douces* en *Œufs cuits aux herbes* \\ (uniquement si vous avez une pierre à feu et de l'amadou)
 [A Human,Dwarf,Skyborne,Hunter][G 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le [P Teldrassil] Point de vol[TAR3838-]
 [A Human,Dwarf,Skyborne,Hunter][OC][G 55.95,89.88 Teldrassil]Prendre le portail violet vers Darnassus
 [A Human,Dwarf,Skyborne,Hunter][G 40.38,8.54 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe[TAR4146-]
@@ -215,25 +215,25 @@ Guidelime.registerGuide([==[
 [A Skyborne,Hunter,Druid][OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est prête)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT4727 La tortue de mer échouée]
 [A Hunter][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT87760 Plongeur sacré]
-[OC][L 36.1,44.93 Darkshore]Parler à *Gubber Blump* \\ Rendre [QT1138 Fruit de la mer]
+[O][L 36.1,44.93 Darkshore]Parler à *Gubber Blump* \\ Rendre [QT1138 Fruit de la mer] \\ If this quest is unfinished, tick this step.
 [A NightElf][G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4763 La corruption des Noirbois]
 [A NightElf][O]Supprimer l'échantillon de céréale de Blackwood de vos sacs, il n'est plus utile [CI12342,0-]
 [A NightElf][O]Supprimer l'échantillon de noix de Blackwood de vos sacs, il n'est plus utile [CI12343,0-]
 [A NightElf][O]Supprimer l'échantillon de fruit de Blackwood de vos sacs, il n'est plus utile [CI12341,0-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A IT6889][A Cooking1][A Cooking<50][G 37.45,40.5 Darkshore]Parler à *Dalmond* \\ Acheter *Pierre à feu et amadou* et *Bois simple* chez lui \\ Sert à monter votre *Cuisine* sur le bateau bientôt \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR4182-]
 [A NightElf,Hunter][G 37.45,40.5 Darkshore]Parler à *Dalmond* \\ [V]Faire le plein de *Flèches aiguisées*[TAR4182-]
 [A NightElf][G 38.84,43.42 Darkshore]Parler à *Tharnariun Soigneflore* \\ Rendre [QT2139 Espoir de Tharnariun]
 [A NightElf][OC][G 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT986 Un maître perdu] \\ Accepter [QA993 Un maître perdu]
 [A NightElf][A IT5387][OC]Si vous équipez *Cape enchantée de traquelune*, garder votre cape actuelle : *Cape enchantée de traquelune* sera perdue lors d'un rendu ultérieur \\ Équiper *Cape enchantée de traquelune* si c'est mieux que votre cape actuelle[UI5387-]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A IT6889][A Cooking<50][G 37.45,40.5 Darkshore]Parler à *Dalmond* \\ Acheter *Pierre à feu et amadou* et *Bois simple* chez lui \\ Sert à monter votre *Cuisine* sur le bateau bientôt \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR4182-]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Cooking<50][A IT6889][OC][G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ [V]Acheter *Épices douces* chez lui jusqu'à avoir au moins autant de *Épices douces* que de *Petits œufs* actuellement \\ Récupérer 50x *Épices douces* \\ Récupérer 50x *Petit œuf*[TAR6301-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Cooking1][A Cooking<50][A IT6889][OC][G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ [V]Acheter *Épices douces* chez lui jusqu'à avoir au moins autant de *Épices douces* que de *Petits œufs* actuellement \\ Récupérer 50x *Épices douces* \\ Récupérer 50x *Petit œuf*[TAR6301-]
 [A Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][OC][G 30.77,41,15 Darkshore]Se rendre au quai du bateau pour Hurlevent
 [A Shaman][OC][G 32.43,43.74,15 Darkshore]Se rendre au quai du bateau pour le port de Menethil
 [A Warrior,Paladin,Rogue][OC][G 30.73,40.99 Darkshore]Monter votre *Secourisme* en attendant le bateau \\ Prendre le bateau vers Hurlevent
 [A Priest,Mage,Warlock,Druid][OC][G 30.73,40.99 Darkshore]Prendre le bateau vers Hurlevent
 [A Shaman][OC][G 32.29,44.05 Darkshore]Prendre le bateau vers le port de Menethil
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A IT6889][A Cooking<50][OC]En attendant le bateau sur le quai : \\ Créer *Feu de camp basique* (onglet Général de votre grimoire)
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A IT6889][A Cooking<50][OC]Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ *Cook* les Petits œufs et *Épices douces* en *Œufs cuits aux herbes*
-[A Shaman][OC][L 10.76,56.72 Wetlands]Parler à *Neal Allen* \\ [V]Acheter *Tube en bronze* \\ Objet à stock limité. Ignorer cette étape si *Neal Allen* n'en a pas \\ (uniquement si vous avez au moins 8 pièces d'argent)[TAR1448-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A IT6889][A Cooking1][A Cooking<50][OC]En attendant le bateau sur le quai : \\ Créer *Feu de camp basique* (onglet Général de votre grimoire)
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A IT6889][A Cooking1][A Cooking<50][OC]Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ *Cook* les Petits œufs et *Épices douces* en *Œufs cuits aux herbes*
+[A Shaman][OC][L 10.76,56.72 Wetlands]Parler à *Neal Allen* \\ Acheter *Tube en bronze* \\ Objet à stock limité. Ignorer cette étape si *Neal Allen* n'en a pas \\ (uniquement si vous avez au moins 8 pièces d'argent)[TAR1448-]
 [A Shaman][L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
 [A Shaman][OC][L 50.83,5.61 Ironforge]Parler à *Gerrig Poigne-d'os* \\ Rendre [QT968 Les puissances d'en-bas]

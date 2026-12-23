@@ -33,12 +33,13 @@ Guidelime.registerGuide([==[
 [A Softcore][A IT11242][O]Si *L'élixir de Videre* est encore inachevée dans votre journal, parler à *Gregan Gerbebière* \\ Accepter [QA4041 L'élixir de Videre] \\ Rendre [QT4041 L'élixir de Videre] \\ [QC3909,1 L'élixir de Videre] \\ Cocher cette étape facultative si vous ignorez l'élixir.
 [A Hardcore][O][G 31.78,45.5 Feralas][L 38.2,24.2 Feralas]Se rendre à Fort Plume-de-lune. Traverser à la nage est plus rapide que d'attendre le bateau \\ Vous pouvez aussi utiliser le déblocage du site pour aller à Fort Plume-de-lune depuis le versant ouest de la montagne. L'emplacement est marqué sur votre carte \\ Cliquer ICI : https://us.battle.net/support/en/help/product/wow/197/834/solution \\ Cocher cette étape de trajet si vous avez déjà atteint Fort Plume-de-lune ou passer ses courses restantes.
 [A Hardcore][A IT17758][O][L 50.48,86.66 Desolace]Si vous avez reporté le rendu prêt, vous pouvez toujours retourner vers *Paria centaure* au sud de la Désolace pour le faire [QT7067 Les instructions du paria]. Cocher ce rappel si vous passez la récompense.
-[A Warrior,Rogue][OC][G 31.04,43.12 Feralas]Parler à *Mardrack Puisevert* \\ Une session de farm arrive \\ [V]Acheter de la nourriture si nécessaire
-[A Paladin,Priest,Shaman,Warlock,Druid][OC][G 31.04,43.12 Feralas]Parler à *Mardrack Puisevert* \\ Une session de farm arrive \\ [V]Acheter nourriture/eau si nécessaire
-[A Hunter][OC][G 31.04,43.12 Feralas][L 30.64,43.43 Feralas]Parler à *Mardrack Puisevert* et *Faralorn* \\ Une session de farm arrive \\ [V]Acheter nourriture/eau si nécessaire \\ [V]Acheter des munitions si nécessaire
 [G 31.78,45.5 Feralas]Parler à *Troyas Lunebise* \\ Rendre [QT2942 La Pierre du matin]
+[A Hunter][O][L 30.64,43.43 Feralas]Before you fly on, talk to *Faralorn* \\ Acheter des munitions si nécessaire \\ Tick this step when you are done or if you do not need any.[TAR7942-]
 [G 30.63,42.71 Feralas]Parler à *Pratt McGrubben* et rendre [QT7733 Qualité améliorée].
 [A IT18969][O][G 30.63,42.71 Feralas]Utiliser *Peau de yéti en parfait état* pour accepter [QA7735 Une peau de yéti en parfait état], puis parler à *Pratt McGrubben* pour rendre [QT7735 Une peau de yéti en parfait état].[UI18969-]
+[A Warrior,Rogue][OC][G 31.04,43.12 Feralas]Parler à *Mardrack Puisevert* \\ Une session de farm arrive \\ [V]Acheter de la nourriture si nécessaire
+[A Paladin,Priest,Shaman,Warlock,Druid][OC][G 31.04,43.12 Feralas]Parler à *Mardrack Puisevert* \\ Une session de farm arrive \\ [V]Acheter nourriture/eau si nécessaire
+[A Hunter][OC][G 31.04,43.12 Feralas]Parler à *Mardrack Puisevert* \\ Une session de farm arrive \\ [V]Acheter nourriture/eau si nécessaire
 [L 30.24,43.25 Feralas][TAR8019-]Parler à *Fyldren Plumelune* \\ Prendre le vol vers [F Halte de Talrendis] \\ Si vous n'avez pas le point de vol d'Azshara, prendre le vol vers Orneval et courir vers l'est jusqu'à Halte de Talrendis
 [OC]Si vous laissez ces quêtes de Maraudon inachevées, abandonner seulement celles encore dans votre journal \\ Abandonner Corruption de la terre et de la Graine \\ Abandonner La corruption de Vylelangue \\ Abandonner Forces maléfiques retorses \\ Abandonner Les instructions du paria \\ Abandonner Légendes de Maraudon
 ]==], "RestedXP Forever Donjons (A) FR")

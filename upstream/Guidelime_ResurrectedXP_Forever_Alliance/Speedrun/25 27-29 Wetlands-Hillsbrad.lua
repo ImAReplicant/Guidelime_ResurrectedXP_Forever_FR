@@ -5,18 +5,18 @@ Guidelime.registerGuide([==[
 [NX 29-30 Ashenvale]
 [NX 29-32 Duskwood]
 [OC]Abandon A Watchful Eye
-[A Mage][OC][L 48.21,87.22 Stormwind City]Talk to *Elsharin* \\ [T]Train your class spells \\ (From level 28)[TAR5498-]
+[A Mage][O][L 48.21,87.22 Stormwind City]Talk to *Elsharin* \\ [T]Train your class spells \\ (From level 28) \\ Tick this step if you skip the training.[TAR5498-]
 [A Mage][OC][G 42.27,81.7,20 Stormwind City]Go via this waypoint
 [A Mage][OC][G 40.72,84.87,15 Stormwind City]Head to the Slaughtered Lamb and go downstairs
 [A Mage][G 40.14,85.3 Stormwind City]Talk to *Zardeth of the Black Claw* \\ Accept [QA335 A Noble Brew]
-[OC][G 63.83,80.96 Stormwind City]Go to the marked location
-[OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Deposit the following items into your bank: \\ *A Torn Journal Page* \\ *Bottle of Zombie Juice* \\ *Skeleton Finger* \\ *Vial of Spider Venom*[TAR2456-]
-[A Hunter][OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Withdraw the following items from your bank: \\ *Stone of Relu* \\ *Flagongut's Fossil*[TAR2456-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Druid][OC][G 42.27,81.7,20 Stormwind City]Go via this waypoint
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Druid][OC][G 40.72,84.87,15 Stormwind City]Head to the Slaughtered Lamb and go downstairs
 [A Warlock][OC][L 40.72,84.87 Stormwind City]Head to the Slaughtered Lamb and go downstairs \\ (From level 28)
-[A Warlock][OC][L 39.89,84.19 Stormwind City]Talk to *Ursula Deline* \\ [T]Train your class spells \\ (From level 28)[TAR5495-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 40.14,85.3 Stormwind City]Talk to *Zardeth of the Black Claw* \\ Accept [QA335 A Noble Brew]
+[A Warlock][O][L 39.89,84.19 Stormwind City]Talk to *Ursula Deline* downstairs in the Slaughtered Lamb \\ [T]Train your class spells \\ (From level 28) \\ Tick this step if you skip the training.[TAR5495-]
+[OC][G 63.83,80.96 Stormwind City]Go to the marked location
+[OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Deposit the following items into your bank: \\ *A Torn Journal Page* \\ *Bottle of Zombie Juice* \\ *Skeleton Finger* \\ *Vial of Spider Venom*[TAR2456-]
+[A Hunter][OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Withdraw the following items from your bank: \\ *Stone of Relu* \\ *Flagongut's Fossil*[TAR2456-]
 [A Paladin,Priest][OC][L 52.57,50.36 Stormwind City]Travel to the Stormwind Cathedral \\ (From level 28)
 [A Paladin][OC][L 49.6,49.83 Stormwind City]Talk to *Arthur the Faithful* \\ [T]Train your class spells \\ (From level 28)[TAR5491-]
 [A Priest][OC][L 49.5,45.22 Stormwind City]Talk to *Brother Joshua* \\ [T]Train your class spells \\ (From level 28)[TAR5489-]
@@ -46,8 +46,9 @@ Guidelime.registerGuide([==[
 [OC][L 11.8,57.99 Wetlands]Talk to *Sida* \\ Turn in [QT470 Digging Through the Ooze]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 8.36,58.53 Wetlands]Talk to *Karl Boran* \\ Accept [QA281 Reclaiming Goods]
 [A Hunter][G 8.36,58.53 Wetlands]Talk to *Karl Boran* \\ Turn in [QT279 Claws from the Deep] \\ Accept [QA281 Reclaiming Goods]
-[G 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Turn in [QT469 Daily Delivery] \\ Turn in [QT484 Young Crocolisk Skins] \\ Accept [QA471 Apprentice's Duties]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 8.54,55.73 Wetlands]Talk to *James Halloran* \\ Accept [QA98815 Highland Hides]
+[O][L 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Turn in [QT469 Daily Delivery]
+[G 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Turn in [QT484 Young Crocolisk Skins] \\ Accept [QA471 Apprentice's Duties] \\ (If *Young Crocolisk Skins* is neither ready to hand in nor done, tick this and *Highland Hides* off and go on)
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 8.54,55.73 Wetlands]Talk to *James Halloran* \\ Accept [QA98815 Highland Hides] \\ (Only if you turned in *Young Crocolisk Skins*: otherwise tick it off)
 [A Hunter][OC][L 8.54,55.73 Wetlands]Talk to *James Halloran* \\ Accept [QA98815 Highland Hides]
 [G 7.93,55.82 Wetlands]Talk to *Sylessa Duskwhisper* upstairs \\ Accept [QA98208 Bloom of the Heavens]
 [OC][G 10.28,56.33,20 Wetlands]Go via this waypoint
@@ -156,15 +157,12 @@ Guidelime.registerGuide([==[
 [A IT270865][OC][G 38.81,52.39 Wetlands]Talk to *Prospector Whelgar* \\ Use the *Titan Relic* to start the quest \\ Accept [QA95810 Lost Relic Carry] \\ Turn in [QT95810 Lost Relic Carry] \\ Accept [QA98824 Prehistoric Prism][UI270865-]
 [OC][L 38.81,52.39 Wetlands]Talk to *Prospector Whelgar* \\ Accept [QA98824 Prehistoric Prism] \\ (Only if you turned in Lost Relic Carry)
 [G 49.8,18.26 Wetlands][G 49.91,18.23 Wetlands]Talk to *Longbraid the Grim* and *Rhag Garmason* \\ Turn in [QT472 Fall of Dun Modr] \\ Accept [QA631 The Thandol Span]
-[G 51.29,7.95 Wetlands]Go down the spiral stairs beneath the Thandol Span and click *Ebenezer Rustlocke's Corpse*. Ensure you are on full HP and avoid or crowd-control the two elite *Dark Iron Saboteurs* (skip this step if you do not want to continue the Thandol Span chain) \\ Turn in [QT631 The Thandol Span] \\ Accept [QA632 The Thandol Span]
 [OC][L 49.67,18.23 Wetlands][L 49.8,18.26 Wetlands][L 50.05,18.17 Wetlands]Talk to *Motley Garmason*, *Longbraid the Grim* and *Ashlan Stonesmirk* \\ Accept [QA303 The Dark Iron War] \\ Accept [QA304 A Grim Task] \\ Accept [QA88756 Bring Back a Bang] \\ (Group quest (3+ players): optional, skip it when solo)
-[OC][L 60.01,24.35 Wetlands]Kill *Dark Iron Dwarves*, *Dark Iron Tunnelers*, *Dark Iron Saboteurs* and *Dark Iron Demolitionists* \\ Loot the *Stolen Explosives* on the ground \\ *Dark Iron Saboteurs* will cast *Sapper Explode* as they die which deals Fire damage in close proximity \\ *Dark Iron Demolitionists* will continously throw *Bombs* from range \\ [QC303,1 The Dark Iron War] \\ [QC303,2 The Dark Iron War] \\ [QC303,3 The Dark Iron War] \\ [QC303,4 The Dark Iron War] \\ [QC88756,1 Bring Back a Bang] \\ (Group quest (3+ players): optional, skip it when solo)
+[OC][L 60.01,24.35 Wetlands]Kill *Dark Iron Dwarves*, *Dark Iron Tunnelers*, *Dark Iron Saboteurs* and *Dark Iron Demolitionists* \\ Loot the *Stolen Explosives* on the ground \\ *Dark Iron Saboteurs* will cast *Sapper Explode* as they die which deals Fire damage in close proximity \\ *Dark Iron Demolitionists* will continuously throw *Bombs* from range \\ [QC303,1 The Dark Iron War] \\ [QC303,2 The Dark Iron War] \\ [QC303,3 The Dark Iron War] \\ [QC303,4 The Dark Iron War] \\ [QC88756,1 Bring Back a Bang] \\ (Group quest (3+ players): optional, skip it when solo)
 [OC][L 62.48,28.41 Wetlands]Kill *Balgaras the Foul*. Loot him for his *Ear* \\ If he is not at the camps to the south he may also spawn inside one of the buildings to the north in Dun Modr \\ [QC304,1 A Grim Task] \\ (Group quest (3+ players): optional, skip it when solo)
-[OC][L 46.77,16.57 Wetlands]Kill *Dark Iron Dwarves*, *Dark Iron Tunnelers*, *Dark Iron Saboteurs* and *Dark Iron Demolitionists* \\ Loot the *Stolen Explosives* on the ground \\ *Dark Iron Saboteurs* will cast *Sapper Explode* as they die which deals Fire damage in close proximity \\ *Dark Iron Demolitionists* will continously throw *Bombs* from range \\ [QC303,1 The Dark Iron War] \\ [QC303,2 The Dark Iron War] \\ [QC303,3 The Dark Iron War] \\ [QC303,4 The Dark Iron War] \\ [QC88756,1 Bring Back a Bang] \\ (Group quest (3+ players): optional, skip it when solo)
-[OC][L 50.05,18.17 Wetlands]Talk to *Ashlan Stonesmirk* \\ Turn in [QT88756 Bring Back a Bang] \\ (Group quest: optional, skip it when solo)
-[OC][L 49.67,18.23 Wetlands]Talk to *Motley Garmason* \\ Turn in [QT303 The Dark Iron War] \\ (Group quest: optional, skip it when solo)
-[OC][L 49.8,18.26 Wetlands]Talk to *Longbraid the Grim* \\ Turn in [QT304 A Grim Task] \\ (Group quest: optional, skip it when solo)
-[G 51.29,7.95 Wetlands]Click on *Ebenezer Rustlocke's Corpse* \\ Ensure you are on full HP before going down the Spiral Staircase. There are two Elite *Dark Iron Saboteurs*. Cast any crowd-control abilities on them when once you go down and then run past them \\ Turn in [QT631 The Thandol Span] \\ Accept [QA632 The Thandol Span] \\ Click here for a video guide: https://youtu.be/awe7f-iI-ic
+[OC][L 46.77,16.57 Wetlands]Kill *Dark Iron Dwarves*, *Dark Iron Tunnelers*, *Dark Iron Saboteurs* and *Dark Iron Demolitionists* \\ Loot the *Stolen Explosives* on the ground \\ *Dark Iron Saboteurs* will cast *Sapper Explode* as they die which deals Fire damage in close proximity \\ *Dark Iron Demolitionists* will continuously throw *Bombs* from range \\ [QC303,1 The Dark Iron War] \\ [QC303,2 The Dark Iron War] \\ [QC303,3 The Dark Iron War] \\ [QC303,4 The Dark Iron War] \\ [QC88756,1 Bring Back a Bang] \\ Kill *Balgaras the Foul* too if you still need his *Ear* \\ [QC304,1 A Grim Task] \\ (Group quest (3+ players): optional, skip it when solo)
+[OC][L 50.05,18.17 Wetlands]Talk to *Ashlan Stonesmirk*, *Motley Garmason* and *Longbraid the Grim* \\ Turn in [QT88756 Bring Back a Bang] \\ Turn in [QT303 The Dark Iron War] \\ Turn in [QT304 A Grim Task] \\ (Group quest: optional, skip it when solo)
+[G 51.29,7.95 Wetlands]Click on *Ebenezer Rustlocke's Corpse* \\ Ensure you are on full HP before going down the Spiral Staircase. There are two Elite *Dark Iron Saboteurs*. Cast any crowd-control abilities on them once you go down and then run past them \\ (Skip if you do not want to continue the Thandol Span chain: tick it off) \\ Turn in [QT631 The Thandol Span] \\ Accept [QA632 The Thandol Span] \\ Click here for a video guide: https://youtu.be/awe7f-iI-ic
 [G 49.91,18.23 Wetlands]Talk to *Rhag Garmason* \\ Turn in [QT632 The Thandol Span] \\ Accept [QA633 The Thandol Span]
 [G 43.24,92.64 Arathi Highlands]Talk to *Foggy MacKreel* \\ Jump down onto the invisible chain first, then onto the broken beam on the bridge. All classes are able to do this jump. If you are unable to do it, skip this step \\ Accept [QA647 MacKreel's Moonshine] \\ Click here for a video guide: https://youtu.be/YZn1Uy47cb8
 [OC]Keep in mind that MacKreel's Moonshine is a timed quest. You only have 15 minutes to deliver it so do not take breaks during this segment!
@@ -184,7 +182,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][G 50.41,58.8 Hillsbrad Foothills]Go to the marked location
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Talk to *Wesley* \\ Stable your pet. You will tame a *Elder Moss Creeper* shortly[TAR9978-]
 [G 49.34,52.27 Hillsbrad Foothills]Talk to *Darla Harris* \\ Get the [P Southshore] Flight Path[TAR2432-]
-[A Hunter][G 56.6,53.8 Hillsbrad Foothills]Cast *Tame Beast* on a *Elder Moss Creeper* to tame it \\ Attack mobs with it to learn *Bite (Rank 4)* \\ Click here for more info about pet training: https://www.wow-petopia.com/classic/training.php[TAR2348-]
+[A Hunter][G 56.6,53.8 Hillsbrad Foothills]Leave your own pet with *Wesley* at the Southshore stable first if it is still with you \\ Cast *Tame Beast* on a *Elder Moss Creeper* to tame it \\ Attack mobs with it to learn *Bite (Rank 4)* \\ Click here for more info about pet training: https://www.wow-petopia.com/classic/training.php[TAR2348-]
 [A Hunter][OC][G 50.41,58.8 Hillsbrad Foothills]Go to the marked location
 [A Hunter][OC][G 55.72,57.03,60 Hillsbrad Foothills][G 59.83,45.23,60 Hillsbrad Foothills]Follow the lime waypoints in order
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Talk to *Wesley* \\ Withdraw your pet from the stable. Remember to use *Beast Training* to teach it Bite* (Rank 4)*[TAR9978-]

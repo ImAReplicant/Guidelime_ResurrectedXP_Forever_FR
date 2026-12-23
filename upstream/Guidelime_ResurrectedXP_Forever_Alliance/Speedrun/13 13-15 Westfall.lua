@@ -75,9 +75,9 @@ Guidelime.registerGuide([==[
 [G 52.48,52.95 Westfall]Talk to *Alba Fairmoon* \\ Turn in [QT92742 Testing the Wells] \\ Turn in [QT92744 Murloc Gills]
 [A Human,Dwarf,Gnome][OC]Hearth to [H Stormwind] \\ (Only if your Hearthstone is set to Stormwind City) \\ (Only if your Hearthstone is ready)
 [A Human,Dwarf,Gnome][OC][L 56.55,52.64 Westfall]If you are still at Sentinel Hill, talk to *Thor* \\ Fly to [F]Stormwind[TAR523-]
+[A Human,Dwarf,Gnome][G 64.84,72.16,150 Stormwind City]Reach the Trade District of Stormwind City
 [A Skyborne][OC][G 56.55,52.64 Westfall]If you are at Sentinel Hill, go to the marked flight master
 [A Skyborne][OC][L 56.55,52.64 Westfall]Talk to *Thor* \\ Fly to [F]Stormwind[TAR523-]
-[A Human,Rogue][OC][L 64.07,68.36 Stormwind City]Talk to *Marda Weller* \\ [V]Buy a *Scimitar* from her or something better from the Auction House and equip it your off-hand \\ (Only if you have at least 38s 15c) \\ (If it is an upgrade)[TAR1287-]
 [A Skyborne][OC][L 60.39,75.27 Stormwind City]Talk to *Innkeeper Allison* \\ Set your Hearthstone to [S Stormwind City] \\ (Skip if your Hearthstone is already set to Stormwind City)[TAR6740-]
 [A Skyborne][OC][G 66.8,33.62,20 Stormwind City]Go via this waypoint
 [A Skyborne][OC][G 69.12,30.76 Stormwind City]Enter the Deeprun Tram
@@ -90,10 +90,11 @@ Guidelime.registerGuide([==[
 [A Skyborne,Warrior][G 62.38,88.67 Ironforge]Talk to *Brenwyn Wintersteel* downstairs \\ Buy the *Keen Throwing Knives* from her \\ Collect [CI3107,1] \\ (Only if this is an upgrade for your current gear: otherwise tick it off)[TAR5120-]
 [A Skyborne,Warrior][A IT3107][OC]Equip the *Keen Throwing Knives* \\ (If it is an upgrade)[UI3107-]
 [A Skyborne][OC]Hearth to [H Stormwind] \\ (Only if your Hearthstone is set to Stormwind City) \\ (Only if your Hearthstone is ready)
-[A Skyborne][OC][L 78,51.4 Ironforge]If your Hearthstone is on cooldown or not bound to Stormwind City, enter the Deeprun Tram in Ironforge and ride it back to Stormwind City
-[A Cooking<50][G 64.84,72.16 Stormwind City]Talk to *Thurman Mullby* \\ Buy a *Simple Wood* and a *Flint and Tinder* from him \\ This is used to make *Basic Campfires* on Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR1285-]
+[A Skyborne][G 64.84,72.16,100 Stormwind City]Return to the Trade District of Stormwind City \\ If your Hearthstone is on cooldown or not bound to Stormwind City, take the Deeprun Tram [L 78,51.4 Ironforge] from Ironforge
+[A Cooking1][A Cooking<50][G 64.84,72.16 Stormwind City]Talk to *Thurman Mullby* \\ Buy a *Simple Wood* and a *Flint and Tinder* from him \\ This is used to make *Basic Campfires* on Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR1285-]
 [A Cooking<50][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy Chunks of Boar Meat and/or Stringy Wolf Meat to level your *Cooking* with later \\ You need 50 *Cooking* for a quest in Darkshire later \\ If you don't want to or can't do this, skip this step \\ Buy the following items for faster turn ins in Darkshore shortly: \\ *Strider Meat* \\ *Darkshore Grouper* \\ Chunks of Boar Meat \\ Stringy Wolf Meat \\ Collect [CI5469,5] \\ Collect [CI12238,6] \\ Collect 50x *Chunk of Boar Meat* \\ Collect 50x *Stringy Wolf Meat*[TAR15659-]
 [A Cooking50][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ If you don't want to or can't do this, skip this step \\ Buy the following items for faster turn ins in Darkshore shortly: \\ *Strider Meat* \\ *Darkshore Grouper* \\ Collect [CI5469,5] \\ Collect [CI12238,6][TAR15659-]
+[A Human,Rogue][OC][L 64.07,68.36 Stormwind City]Talk to *Marda Weller* \\ [V]Buy a *Scimitar* from her or something better from the Auction House and equip it in your off-hand \\ (Only if you have at least 38s 15c) \\ (If it is an upgrade)[TAR1287-]
 [A Rogue][G 77.44,65.31 Stormwind City]Talk to *Osborne* \\ [T]Train your class spells \\ (Skip this if you already know Sinister Strike (Rank 3): tick it off)[TAR918-]
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Talk to *Wu* or *Ilsa* \\ [T]Train your class spells \\ (Skip this if you already know Demoralizing Shout: tick it off)[TAR5479-][TAR5480-]
 [G 55.09,69.77 Stormwind City]Talk to *Catherine Leland* \\ Buy one *Shiny Bauble* and three *Nightcrawlers* from her. This is for a 900xp quest \\ Collect [CI6529,1] \\ Collect [CI6530,3][TAR5494-]
@@ -113,5 +114,4 @@ Guidelime.registerGuide([==[
 [G 26.12,47.03 Stormwind City]Talk to *Gilbert Gray* \\ Accept [QA95065 Fishin' Time] \\ Turn in [QT95065 Fishin' Time]
 [A First Aid1][OC][G 22.61,56.08 Stormwind City]Level your *First Aid* while waiting for the boat to Darkshore if needed \\ Take the boat to Darkshore
 [OC][G 22.61,56.08 Stormwind City]Take the boat to Darkshore
-[A Cooking1][A Cooking<50][O]While waiting for the boat, use a nearby fire or light a *Basic Campfire* if you have *Simple Wood* and *Flint and Tinder*. Cook any *Chunk of Boar Meat* you have into *Roasted Boar Meat* and any *Stringy Wolf Meat* into *Charred Wolf Meat*. Aim for 50 Cooking for Duskwood. Tick this step if you have already left the dock.[CI769,0-][CI2672,0-]
 ]==], "RestedXP Forever Speedrun (A)")

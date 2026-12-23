@@ -9,7 +9,7 @@ Guidelime.registerGuide([==[
 [OC]Abandonner *C'est dangereux d'y aller seul* UNIQUEMENT si elle est encore incomplète et que vous l'ignorez — si elle est terminée, la garder pour le rendu facultatif de *Linken*
 [O][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* si *Le pion prend la reine* est prête ou s'il vous manque sa suite \\ Rendre [QT4507 Le pion prend la reine] \\ Accepter [QA4508 Le calme avant la tempête] \\ Si vous êtes à Silithus ou à Un'Goro et que l'étape de taxi de Tanaris est masquée, utiliser *Nébul Danseciel* ou *Gryfe* pour rejoindre Gadgetzan d'abord.
 [OC]Abandonner *Le pion prend la reine* uniquement si elle est incomplète et que vous l'ignorez.
-[A IT11179<1][OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Nébul Danseciel* ou *Gryfe* \\ Prendre le vol vers [F Gadgetzan][TAR15177-][TAR10583-]
+[A IT11179<1][OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Nébul Danseciel* ou *Gryfe* \\ Choisir le vol vers *Gadgetzan*, Tanaris[TAR15177-][TAR10583-]
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Rendre [QT4504 Ultra collant]
 [A Warrior,Rogue]Retourner à l'auberge [H Everlook] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Everlook] \\ Acheter nourriture/eau si nécessaire
@@ -50,7 +50,7 @@ Guidelime.registerGuide([==[
 [A Mage][OC][G 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT4986 La branche de chêne à glyphes]
 [G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Rendre [QT4902 Les Indomptables d'Elune]
-[A Mage][OC][L 41.83,85.62 Darnassus]Parler à *Gracina Forcesprit* à l'étage \\ Rendre [QT4508 Le calme avant la tempête] \\ Accepter [QA4510 Le calme avant la tempête] \\ (uniquement si vous avez rendu Le pion prend la reine)
-[A Mage][OC][L 39.38,42.43 Darnassus]Parler à *Idriana* \\ Rendre [QT4510 Le calme avant la tempête]
+[A Mage][O][L 41.83,85.62 Darnassus]Parler à *Gracina Forcesprit* à l'étage \\ Rendre [QT4508 Le calme avant la tempête] \\ Accepter [QA4510 Le calme avant la tempête] \\ (uniquement si vous avez rendu Le pion prend la reine)
+[A Mage][O][L 39.38,42.43 Darnassus]Parler à *Idriana* \\ Rendre [QT4510 Le calme avant la tempête]
 Félicitations, vous avez terminé le guide donjon RestedXP 1-60 ! Merci d'utiliser RestedXP.
 ]==], "RestedXP Forever Donjons (A) FR")

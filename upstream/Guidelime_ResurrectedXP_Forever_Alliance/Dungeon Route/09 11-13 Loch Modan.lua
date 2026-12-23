@@ -14,8 +14,9 @@ Guidelime.registerGuide([==[
 [G 34.83,49.28 Loch Modan]Talk to *Vidra Hearthstove* \\ Accept [QA418 Thelsamar Blood Sausages]
 [OC][L 34.83,49.28 Loch Modan]If *Thelsamar Blood Sausages* is ready, turn it in to *Vidra Hearthstove* in the *Stoutlager Inn*. If the quest is unfinished, continue and use the later hand-in after collecting the ingredients.
 [OC]Abandon Stormpike's Order. This is to unlock Mountaineer Stormpike's Task which will give a free 550xp turn in
-[OC][G 34.76,48.62 Loch Modan]Talk to *Yanni Stoutheart* \\ [V]Buy up to 2 *Small Brown Pouches* from her if needed[TAR1682-]
-[A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][L 35.53,48.4 Loch Modan]Talk to *Innkeeper Hearthstove* \\ [V]Buy *Ice Cold Milk*. Aim to have about 20[TAR6734-]
+[A Warrior,Hunter,Rogue][OC][G 34.76,48.62 Loch Modan]Talk to *Yanni Stoutheart* \\ [V]Buy up to 2 *Small Brown Pouches* from her if needed[TAR1682-]
+[A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][G 34.76,48.62 Loch Modan]Talk to *Yanni Stoutheart* \\ Buy up to 2 *Small Brown Pouches* from her if needed[TAR1682-]
+[A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][L 35.53,48.4 Loch Modan]Talk to *Innkeeper Hearthstove* \\ Buy *Ice Cold Milk*. Aim to have about 20[TAR6734-]
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Talk to *Mountaineer Kadrell* \\ *Mountaineer Kadrell* patrols the road through Thelsamar \\ Accept [QA416 Rat Catching]
 [OR][L 36.72,41.97 Loch Modan]Talk to *Mountaineer Kadrell* \\ Accept [QA1339 Mountaineer Stormpike's Task][QT1338-] \\ If Kadrell will not offer *Mountaineer Stormpike's Task* and you took *Stormpike's Order* early, abandon *Stormpike's Order* if it is still in your log, then accept the Task. You can pick up the Order again after turning in the Task.
 [G 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Get the [P Thelsamar] flight path[TAR1572-]
@@ -56,18 +57,15 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][L 27.33,56.7 Loch Modan]Grind *Troggs* until you have 75s 79c worth of vendor trash/money \\ (Only if you have less than 75s 79c)
 [A Warlock][G 27.33,56.7 Loch Modan][XP14 Grind to 14] \\ Fly to Ironforge and skip this step if you're planning on running the Hall of Thanes dungeon in Ironforge
 [A Cooking<50][A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 27.33,56.7 Loch Modan]Continue grinding *Troggs* until your *Hearthstone* is ready \\ (Only if your Hearthstone is on cooldown)
-[A Cooking<50][A Human,Warrior][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to [F Ironforge][TAR1572-]
-[A Cooking<50][A Human,Warrior][OC][L 65.9,88.41 Ironforge]In Ironforge, talk to *Bilban Tosslespanner* \\ [T]Train your class spells[TAR5114-]
-[A Cooking<50][A Human,Warrior][OC][L 62,89.6 Ironforge]Talk to *Bixi Wobblebonk* \\ Learn [LE SP2567 1] (Thrown)[TAR13084-]
+[A Human,Warrior][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to [F Ironforge][TAR1572-]
+[A Human,Warrior][OC][L 65.9,88.41 Ironforge]In Ironforge, talk to *Bilban Tosslespanner* \\ [T]Train your class spells[TAR5114-]
+[A Human,Warrior][OC][L 62,89.6 Ironforge]Talk to *Bixi Wobblebonk* \\ Learn [LE SP2567 1] (Thrown)[TAR13084-]
 [A Cooking<50][OC]From Loch Modan or Ironforge, hearth to [H Stormwind City]
-[A Hunter][A Cooking<1][OC][G 61.16,70.68,180 Stormwind City]Travel to the Trade District for your Stormwind errands. If you are already in Westfall or Darkshore, tick this step.
-[A Hunter][A Cooking1][A Cooking<50][G 64.84,72.16 Stormwind City]Talk to *Thurman Mullby* \\ Buy a *Simple Wood* and a *Flint and Tinder* from him \\ This is used to make *Basic Campfires* on Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR1285-]
-[A Hunter][A Cooking<50][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy Chunks of Boar Meat and/or Stringy Wolf Meat to level your *Cooking* with later \\ You need 50 *Cooking* for a quest in Darkshire later \\ If you don't want to or can't do this, skip this step \\ Buy the following items for faster turn ins at Westfall and Darkshore shortly: \\ *Strider Meat* \\ *Darkshore Grouper* \\ Chunks of Boar Meat \\ Stringy Wolf Meat \\ Collect [CI5469,5] \\ Collect [CI12238,6] \\ Collect 50x *Chunk of Boar Meat* \\ Collect 50x *Stringy Wolf Meat*[TAR15659-]
 [A Cooking50][A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 27.33,56.7 Loch Modan]Continue grinding *Troggs* until your *Hearthstone* is ready \\ (Only if your Hearthstone is on cooldown)
-[A Cooking50][A Human,Warrior][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to [F Ironforge][TAR1572-]
-[A Cooking50][A Human,Warrior][OC][L 65.9,88.41 Ironforge]In Ironforge, talk to *Bilban Tosslespanner* \\ [T]Train your class spells[TAR5114-]
-[A Cooking50][A Human,Warrior][OC][L 62,89.6 Ironforge]Talk to *Bixi Wobblebonk* \\ Learn [LE SP2567 1] (Thrown)[TAR13084-]
 [A Cooking50][OC]From Loch Modan or Ironforge, hearth to [H Stormwind City]
+[A Hunter][G 61.16,70.68,180 Stormwind City]Travel to the Trade District for your Stormwind errands. If you are already in Westfall or Darkshore, tick this step.
+[A Hunter][A Cooking1][A Cooking<50][G 64.84,72.16 Stormwind City]Talk to *Thurman Mullby* \\ Buy a *Simple Wood* and a *Flint and Tinder* from him \\ This is used to make *Basic Campfires* on Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR1285-]
+[A Hunter][A Cooking<50][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy Chunks of Boar Meat and/or Stringy Wolf Meat to level your *Cooking* with later \\ You need 50 *Cooking* for a quest in Darkshire later \\ Buy the following items for faster turn ins at Westfall and Darkshore shortly: \\ *Strider Meat* \\ *Darkshore Grouper* \\ Chunks of Boar Meat \\ Stringy Wolf Meat \\ Collect [CI5469,5] \\ Collect [CI12238,6] \\ Collect 50x *Chunk of Boar Meat* \\ Collect 50x *Stringy Wolf Meat* \\ Tick this step when you are done, even if you did not buy everything.[TAR15659-]
 [A Hunter][A Cooking50][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ If you don't want to or can't do this, skip this step \\ Buy the following items for faster turn ins at Westfall and Darkshore shortly: \\ *Strider Meat* \\ *Darkshore Grouper* \\ Collect [CI5469,5] \\ Collect [CI12238,6][TAR15659-]
 [A Warrior,Paladin][OC][L 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ Train 2h Swords[TAR11867-]
 [A Rogue][OC][L 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ Train 1h Swords[TAR11867-]

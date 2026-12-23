@@ -17,8 +17,8 @@ Guidelime.registerGuide([==[
 [A Mage][G 63.87,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train 1h Swords \\ Train Daggers[TAR11867-]
 [A Cooking<50][A Mage][G 63.11,74.9 Stormwind City]Talk to *Kyra Boucher* \\ Buy a few *Rune of Teleportation* from her \\ If you cannot or do not want to buy them, tick this step. \\ Collect [CI17031,3][TAR1275-]
 [A Cooking50][A Mage][G 63.11,74.9 Stormwind City]Talk to *Kyra Boucher* \\ Buy a few *Rune of Teleportation* from her \\ If you cannot or do not want to buy them, tick this step. \\ Collect [CI17031,3][TAR1275-]
-[A Cooking<50][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Duskwood/Redridge shortly \\ This will save you time as you won't need to run around looking for mobs to kill. Skip this step if you wish to not buy any \\ Note: You should also level your *Cooking* to 50 for an easy 2,000XP quest in Duskwood. Buy as many *Chunk of Boar Meat* or Stringy Wolf Meat as you need to level it to 50. You can cook them once you get to the Inn at Duskwood \\ *Lean Wolf Flank* \\ *Gooey Spider Leg* \\ *Murloc Fin* \\ Collect [CI1015,10] \\ Collect [CI2251,6] \\ Collect [CI1468,8][TAR15659-] \\ If you have no *Bronze Tube* and still need to give one to *Viktori Prism'Antras* for *Look To The Stars*, check the auction house for one while you are here.
-[A Cooking50][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Duskwood/Redridge shortly \\ This will save you time as you won't need to run around looking for mobs to kill. Skip this step if you wish to not buy any \\ *Lean Wolf Flank* \\ *Gooey Spider Leg* \\ *Murloc Fin* \\ Collect [CI1015,10] \\ Collect [CI2251,6] \\ Collect [CI1468,8][TAR15659-] \\ If you have no *Bronze Tube* and still need to give one to *Viktori Prism'Antras* for *Look To The Stars*, check the auction house for one while you are here.
+[A Cooking<50][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Duskwood/Redridge shortly \\ This will save you time as you won't need to run around looking for mobs to kill. \\ Note: You should also level your *Cooking* to 50 for an easy 2,000XP quest in Duskwood. Buy as many *Chunk of Boar Meat* or Stringy Wolf Meat as you need to level it to 50. You can cook them once you get to the Inn at Duskwood \\ *Lean Wolf Flank* \\ *Gooey Spider Leg* \\ *Murloc Fin* \\ Collect [CI1015,10] \\ Collect [CI2251,6] \\ Collect [CI1468,8][TAR15659-] \\ If you have no *Bronze Tube* and still need to give one to *Viktori Prism'Antras* for *Look To The Stars*, check the auction house for one while you are here. \\ Tick this step when you are done, even if you did not buy everything.
+[A Cooking50][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Duskwood/Redridge shortly \\ This will save you time as you won't need to run around looking for mobs to kill. \\ *Lean Wolf Flank* \\ *Gooey Spider Leg* \\ *Murloc Fin* \\ Collect [CI1015,10] \\ Collect [CI2251,6] \\ Collect [CI1468,8][TAR15659-] \\ If you have no *Bronze Tube* and still need to give one to *Viktori Prism'Antras* for *Look To The Stars*, check the auction house for one while you are here. \\ Tick this step when you are done, even if you did not buy everything.
 [OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to Redridge Mountains [F]Lakeshire \\ (From level 25)[TAR352-]
 [OC][L 25.76,46.44 Redridge Mountains]Talk to *Dorin Songblade* \\ Accept [QA95772 Songblade Search] \\ (From level 25)
 [OC][L 21.17,46.58 Redridge Mountains]Talk to *Guard Berton* \\ Accept [QA386 What Comes Around...] \\ (From level 25)
@@ -111,7 +111,7 @@ Guidelime.registerGuide([==[
 [G 75.81,45.29 Duskwood]Talk to *Madame Eva* \\ Turn in [QT148 Supplies from Darkshire] \\ Accept [QA149 Ghost Hair Thread]
 [OC][L 79.8,48.02 Duskwood]Talk to *Viktori Prism'Antras* \\ Turn in [QT177 Look To The Stars]
 [OC][G 77.49,44.29 Duskwood]Go to the marked location
-[OC][L 77.49,44.29 Duskwood]Talk to *Felicia Maline* \\ Fly to Redridge Mountains [F]Lakeshire[TAR2409-]
+[L 77.49,44.29 Duskwood][G 16,66,330 Redridge Mountains]Talk to *Felicia Maline* \\ Fly to Redridge Mountains [F Lakeshire] \\ Tick this step if you have nothing left to do in Redridge.[TAR2409-]
 [G 16.76,46.32 Redridge Mountains]Talk to *Martie Jainrose* \\ Accept [QA34 An Unwelcome Guest] \\ (Skip if you are above level 25: tick it off)
 [O]Destroy the *Memories of Valor*. You no longer need it [CI281149,0-]
 [G 10.59,49.3 Redridge Mountains]Kill *Bellygrub*. Loot him for his *Tusk* \\ [QC34,1 An Unwelcome Guest] \\ (Only if you are on An Unwelcome Guest: otherwise tick it off)
@@ -151,13 +151,15 @@ Guidelime.registerGuide([==[
 [A Mage][OC][G 53.01,86.64 Stormwind City]Teleport to Stormwind
 [A Mage][G 48.21,87.22 Stormwind City]Talk to *Jennea* \\ [T]Train your class spells[TAR5498-][TAR5497-]
 [G 73.26,55.1,40 Stormwind City][G 74.83,56.45,40 Stormwind City][G 76.41,59.76,40 Stormwind City][G 75.73,61.34,40 Stormwind City]Talk to *Nikova Raskol* \\ *Nikova Raskol* patrols in Old Town \\ Accept [QA388 The Color of Blood]
-[G 52.51,70.27,10 Stormwind City][G 51.48,69.39 Stormwind City]Talk to *Warden Thelwater* \\ Accept [QA387 Quell The Uprising] \\ Turn in [QT389 Bazil Thredd] \\ Accept [QA391 The Stockade Riots]
+[G 52.51,70.27,10 Stormwind City][G 51.48,69.39 Stormwind City]Talk to *Warden Thelwater* \\ Accept [QA387 Quell The Uprising]
+[G 51.48,69.39 Stormwind City]Talk to *Warden Thelwater* \\ Turn in [QT389 Bazil Thredd] \\ Accept [QA391 The Stockade Riots]
 [OC][L 50.5,66.5 Stormwind City]Find a group for The Stockades. Zone in once your group is ready
 [O]Loot *Red Wool Bandanas* from the *Defias* \\ [QC388,1 The Color of Blood]
-Kill the *Defias*. Loot them for their *Bandanas* \\ [QC387,1 Quell The Uprising] \\ [QC387,2 Quell The Uprising] \\ [QC387,3 Quell The Uprising]
+Kill *Defias Prisoners*, *Defias Convicts* and *Defias Insurgents* \\ [QC387,1 Quell The Uprising] \\ [QC387,2 Quell The Uprising] \\ [QC387,3 Quell The Uprising]
 Kill *Bazil Thredd* on the east prison wing. Loot him for his *Head* \\ Note: you will need 3 *Silk Cloth* later in Stormwind for the follow-up chain (you can buy them from the Auction House later) \\ [QC391,1 The Stockade Riots]
 [O]Kill *Targorr the Dread*. Loot him for his *Head*. *Targorr* has a random spawn location \\ Kill *Dextren Ward* on the west prison wing. Loot him for his *Hand* \\ [QC386,1 What Comes Around...] \\ [QC377,1 Crime and Punishment]
-[G 51.48,69.39 Stormwind City]Talk to *Warden Thelwater* \\ Turn in [QT387 Quell The Uprising] \\ Turn in [QT391 The Stockade Riots] \\ Accept [QA392 The Curious Visitor]
+[O][L 51.48,69.39 Stormwind City]Talk to *Warden Thelwater* \\ Turn in [QT391 The Stockade Riots] \\ Accept [QA392 The Curious Visitor] \\ If you did not kill *Bazil Thredd*, tick this step.
+[G 51.48,69.39 Stormwind City]Talk to *Warden Thelwater* \\ Turn in [QT387 Quell The Uprising]
 [G 42.53,72.35 Stormwind City]Talk to *Caretaker Folsom* \\ Turn in [QT70 The Legend of Stalvan] \\ Accept [QA72 The Legend of Stalvan]
 [G 42.46,72.04 Stormwind City]Click the *Sealed Crate* on the ground \\ Turn in [QT72 The Legend of Stalvan] \\ Accept [QA74 The Legend of Stalvan]
 [A Druid][G 35.85,67.38 Stormwind City]Talk to *Sheldras Moontree* \\ [T]Train your class spells[TAR5504-]
@@ -179,7 +181,7 @@ Kill *Bazil Thredd* on the east prison wing. Loot him for his *Head* \\ Note: yo
 [G 33.95,57.16 Elwynn Forest]Loot *Clara's Fresh Apples* on the table \\ If you still need *Silk Cloth* buy some from the Auction House \\ [QC2746,2 Items of Some Consequence] \\ [QC2746,1 Items of Some Consequence]
 [OC][L 75.39,41.1 Stormwind City]Travel to the Stormwind Keep
 [G 73.22,35.58 Stormwind City]Talk to *Tyrion* \\ Ensure your party has all turned in Items of Some Consequence before you accept The Attack! \\ Note you may not be able to accept the quest if someone else is in the process of doing it \\ Turn in [QT2746 Items of Some Consequence] \\ Accept [QA434 The Attack!] \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
-[G 72.31,35.32 Stormwind City]Wait in the center of the courtyard for *Lord Gregor Lescovar* and *Marzon the Silent Blade* to arrive. This takes roughly 2 minutes \\ Kill *Lord Gregor Lescovar* and *Marzon the Silent Blade* \\ [QC434,1 The Attack!] \\ [QC434,2 The Attack!]
+[G 72.31,35.32 Stormwind City]Wait in the center of the courtyard for *Lord Gregor Lescovar* and *Marzon the Silent Blade* to arrive. This takes roughly 2 minutes \\ Kill *Lord Gregor Lescovar* and *Marzon the Silent Blade* \\ [QC434,1 The Attack!] \\ [QC434,2 The Attack!] \\ [QC434,3 The Attack!]
 [A IT2794][G 77.07,30.21 Stormwind City]Talk to *Milton Sheaf* \\ If you found *An Old History Book* you may turn it in \\ Accept [QA337 An Old History Book] \\ Turn in [QA337-][QT337 An Old History Book] \\ Accept [QA538 Southshore][UI2794-]
 [G 67,74,8 Stormwind City][G 66.03,74.09 Stormwind City]Talk to *Elling Trias* up stairs \\ Turn in [QT434 The Attack!] \\ Accept [QA394 The Head of the Beast]
 [OC][L 80.55,70.96 Stormwind City]Enter the SI:7 Headquarters. Travel up stairs toward *Master Mathias Shaw*

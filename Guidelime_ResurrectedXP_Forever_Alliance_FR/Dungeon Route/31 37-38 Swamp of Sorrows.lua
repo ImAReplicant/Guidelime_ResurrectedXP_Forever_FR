@@ -13,17 +13,16 @@ Guidelime.registerGuide([==[
 [G 51.79,93.6 Stormwind City]Parler à *Angus Stern* \\ Accepter [QA1260 Morgan Stern]
 [G 51.18,73.03,25 Stormwind City][G 51.8,74.23 Stormwind City]Parler à *Mazen Mac'Nadir* dans une maison à l'extérieur du Quartier des mages. \\ Accepter [QA1363 Les ordres de Mazen]
 [G 51.4,73.81 Stormwind City]Parler à *Acolyte Dellis* à l'étage \\ Rendre [QT1363 Les ordres de Mazen] \\ Accepter [QA1364 Les ordres de Mazen] \\ (au-dessus du niveau 40, rendre la première partie, puis cocher cette étape si vous passez la suite.)
+[O][L 69.45,40.39 Stormwind City]Parler à *Brohann Ventrabière* \\ Accepter [QA1448 À la recherche du temple] \\ (à partir du niveau 38) \\ Si vous passez À la recherche du temple, cocher ses étapes facultatives restantes.
+[O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre plus vite les quêtes à Riverglades bientôt \\ Ignorer cette étape si vous ne voulez rien acheter \\ *Etoffe de tisse-mage* \\ *Pierre à aiguiser solide* \\ Récupérer [CI4338,20] \\ Récupérer [CI7964,8][TAR15659-]
 [A Paladin,Priest][OC][L 52.57,50.36 Stormwind City]Se rendre à la cathédrale de Hurlevent \\ (à partir du niveau 38)
 [A Paladin][OC][L 49.6,49.83 Stormwind City]Parler à *Arthur le Fidèle* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 38)[TAR5491-]
 [A Priest][OC][L 49.5,45.22 Stormwind City]Parler à *Frère Joshua* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 38)[TAR5489-]
-[O][L 69.45,40.39 Stormwind City]Parler à *Brohann Ventrabière* \\ Accepter [QA1448 À la recherche du temple] \\ (à partir du niveau 38) \\ Si vous passez À la recherche du temple, cocher ses étapes facultatives restantes.
 [A Warrior][OC][L 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 38)[TAR5479-][TAR5480-]
 [A Rogue][OC][L 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 38)[TAR918-]
-[A Hunter][OC][L 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 38)[TAR5515-]
-[A Hunter][OC][L 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier \\ (à partir du niveau 38)[TAR2879-]
+[A Hunter][O][L 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* et *Karrina Mekenda* \\ Train your class spells and your pet spells \\ (à partir du niveau 38) \\ Tick this step when you are done or if you skip it.[TAR5515-][TAR2879-]
 [A Mage][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
 [A Mage][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard[TAR2456-]
-[O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre plus vite les quêtes à Riverglades bientôt \\ Ignorer cette étape si vous ne voulez rien acheter \\ *Etoffe de tisse-mage* \\ *Pierre à aiguiser solide* \\ Récupérer [CI4338,20] \\ Récupérer [CI7964,8][TAR15659-]
 [OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
 [L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Darkshire]
 [G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT228 Mor'Ladim] \\ Accepter [QA229 La fille qui survécut]

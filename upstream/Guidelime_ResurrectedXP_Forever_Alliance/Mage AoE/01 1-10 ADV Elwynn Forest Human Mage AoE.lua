@@ -123,7 +123,9 @@ Guidelime.registerGuide([==[
 [OC]Open the *Sacks of Oats* on the ground. Loot them for *Handfuls of Oats* \\ This has a 5 second cast time \\ [QC151,1 Poor Old Blanchy]
 [G 56.04,31.23 Westfall][G 56.42,30.52 Westfall]Talk to *Farmer Saldean* and then *Salma* inside \\ Accept [QA9 The Killing Fields] \\ Turn in [QT36 Westfall Stew] \\ Accept [QA38 Westfall Stew] \\ Accept [QA22 Goretusk Liver Pie]
 [OC][G 56.33,47.52,20 Westfall]Be VERY careful of *Harvest Watchers* and *Harvest Golems* en route \\ Travel toward *Gryan*
-[G 56.33,47.52 Westfall][G 56.42,47.62 Westfall][G 57,47.17 Westfall]Talk to *Gryan*, *Danuvin*, and then *Lewis* inside \\ Turn in [QT109 Report to Gryan Stoutmantle] \\ Accept [QA12 The People's Militia] \\ Accept [QA102 Patrolling Westfall] \\ Accept [QA6181 A Swift Message]
+[G 56.33,47.52 Westfall][G 56.42,47.62 Westfall]Talk to *Gryan* and then *Danuvin* \\ Turn in [QT109 Report to Gryan Stoutmantle] \\ Accept [QA12 The People's Militia] \\ Accept [QA102 Patrolling Westfall]
+[XP10 Grind near Sentinel Hill to level 10]
+[G 57,47.17 Westfall]Talk to *Lewis* inside \\ Accept [QA6181 A Swift Message]
 [G 56.56,52.64 Westfall]Talk to *Thor* \\ Turn in [QT6181 A Swift Message] \\ Accept [QA6281 Continue to Stormwind]
 [G 56.56,52.64 Westfall][G 70.95,72.5,100 Stormwind City]Talk to *Thor* \\ Fly to [F Stormwind][TAR523-] \\ Tick this step if you already reached Stormwind.
 [OC][G 68.5,74.87,20 Stormwind City][G 64.65,70.4,20 Stormwind City][G 63.83,72.28,20 Stormwind City][G 63.43,74.57,12 Stormwind City]Follow the lime waypoints in order
@@ -155,7 +157,7 @@ Talk to *Monty* \\ Turn in [QT6661 Deeprun Rat Roundup]
 [G 18.14,51.45 Ironforge]Talk to *Firebrew* \\ Set your Hearthstone to [S Ironforge][TAR5111-]
 [OC][G 33.05,63.11,20 Ironforge]Go via this waypoint
 [OC][G 35.93,60.13,30 Ironforge]Enter the Ironforge Bank
-[O][L 35.93,60.13 Ironforge]Talk to *Bailey* \\ Before leaving Ironforge, deposit any of these items you have: \\ *Bronze Tube* \\ *Osric's Crate*[TAR2461-]
+[OC][L 35.93,60.13 Ironforge]Talk to *Bailey* \\ Before leaving Ironforge, deposit any of these items you have: \\ *Bronze Tube* \\ *Osric's Crate*[TAR2461-]
 [OC][G 15.16,85.7,20 Ironforge]Go via this waypoint
 [OC][G 59.84,49.56 Dun Morogh]Exit Ironforge
 ]==], "RestedXP Forever ADV Mage AoE (A)")

@@ -24,7 +24,8 @@ Guidelime.registerGuide([==[
 [G 25.08,75.71 Dun Morogh][L 24.98,75.96 Dun Morogh]Talk to *Grelin Whitebeard* and *Nori Pridedrift* \\ Turn in [QT218 The Stolen Journal] \\ Accept [QA282 Senir's Observations] \\ Accept [QA3364 Scalding Mornbrew Delivery] \\ Note: *Scalding Mornbrew Delivery* has a 5-minute timer—deliver it straight to *Durnan Furcutter* in Anvilmar before optional vendoring
 [OC][L 28.63,68.43 Dun Morogh]Enter Anvilmar
 [OC][L 28.66,67.74 Dun Morogh]Talk to *Rybrad Coldbank* \\ [V]Vendor Trash (only after turning in *Scalding Mornbrew Delivery* or if you have plenty of time left on the 5-minute timer)[TAR945-]
-[G 28.77,66.37 Dun Morogh][G 28.71,66.37 Dun Morogh]Talk to *Durnan Furcutter* and *Marryk Nurribit* \\ Turn in [QT3364 Scalding Mornbrew Delivery] \\ Accept [QA3365 Bring Back the Mug] \\ Turn in [QT3114 Glyphic Memorandum] \\ Train your class spells (Arcane Intellect, Frostbolt)
+[G 28.77,66.37 Dun Morogh][G 28.71,66.37 Dun Morogh]Talk to *Durnan Furcutter* and *Marryk Nurribit* \\ Turn in [QT3364 Scalding Mornbrew Delivery] \\ Accept [QA3365 Bring Back the Mug] \\ Turn in [QT3114 Glyphic Memorandum]
+[O][L 28.71,66.37 Dun Morogh]Talk to *Marryk Nurribit* \\ Train your class spells (Arcane Intellect, Frostbolt) \\ Tick this step once you have trained or if you skip it.[TAR944-]
 [O][L 27.86,76.48 Dun Morogh]Kill ALL *Rockjaw Troggs* you see and *Burly Rockjaw Troggs* \\ [QC170,1 A New Threat] \\ [QC170,2 A New Threat]
 [OC][L 29.71,71.25 Dun Morogh]Talk to *Balir Frosthammer* \\ Turn in [QT170 A New Threat] (choose reward 3)
 [G 24.98,75.96 Dun Morogh]Talk to *Nori Pridedrift* \\ Turn in [QT3365 Bring Back the Mug]
@@ -131,7 +132,7 @@ Guidelime.registerGuide([==[
 [G 70.74,56.23,30 Dun Morogh]Kill *Rockjaw Skullthumpers* \\ [QC432,1 Those Blasted Troggs!]
 [OC][L 68.87,55.96 Dun Morogh]Talk to *Frast* \\ [V]Vendor Trash[TAR1698-]
 [G 69.08,56.33 Dun Morogh][G 68.67,55.97 Dun Morogh]Talk to *Stonebrow* and *Mehr* \\ Turn in [QT432 Those Blasted Troggs!] \\ Turn in [QT433 The Public Servant]
-[G 69.33,55.46 Dun Morogh]Talk to *Dank* \\ [T]Train *Mining*[TAR1701-]
+[G 69.33,55.46 Dun Morogh]Talk to *Dank* \\ Train *Mining* [SK Mining 1 -] (Tick this off if you do not learn Mining)[TAR1701-]
 [OC][G 70.35,55.28,5 Dun Morogh]Go via this waypoint
 [OC][G 70.52,54.75,12 Dun Morogh]Take the shortcut up behind *Dank* \\ Shortcut video: https://youtu.be/G2IscpFZVeQ?t=4034
 [OC][G 70.97,50.7,50 Dun Morogh][G 72.9,49.79,50 Dun Morogh]Follow the lime waypoints in order
@@ -145,8 +146,10 @@ Guidelime.registerGuide([==[
 [OC][G 83.01,40.31,30 Dun Morogh]Go via this waypoint
 [OC][G 81.23,42.66,30 Dun Morogh]Run back through the tunnel
 [G 78.73,49.77 Dun Morogh]Be careful as *Scarred Crag Boars* and *Elder Crag Boars* cast *Charge* (Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range), and *Ice Claw Bears* cast *Ice Claw* (Melee Instant: Deals an additional 4 melee damage) \\ [XP9+5450 Grind to 5450+/6500xp]
-[OC][G 79.61,49.94,20 Dun Morogh][G 81.1,49.76,20 Dun Morogh][G 81.6,50.01,20 Dun Morogh][G 83.59,49.18,20 Dun Morogh]Follow the lime waypoints in order
-[OC][G 84.26,48.93,20 Dun Morogh]Kite a *Scarred Crag Boar* en route \\ Be careful as they cast *Charge* (Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range) \\ Do the Mountain Skip. Remember to drop down carefully
+[A Softcore][OC][G 79.61,49.94,20 Dun Morogh][G 81.1,49.76,20 Dun Morogh][G 81.6,50.01,20 Dun Morogh][G 83.59,49.18,20 Dun Morogh]Follow the lime waypoints in order
+[A Softcore][OC][G 84.26,48.93,20 Dun Morogh]Kite a *Scarred Crag Boar* en route \\ Be careful as they cast *Charge* (Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range) \\ Do the Mountain Skip. Remember to drop down carefully
+[A Hardcore][OC][G 80.56,52.75,70 Dun Morogh][G 82.52,53.17,20 Dun Morogh]Follow the lime waypoints in order
+[A Hardcore][OC][G 84.32,51.22,20 Dun Morogh]Kite a *Scarred Crag Boar* along the road to the South Gate Pass \\ Be careful as they cast *Charge* (Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range)
 [OC]Be careful as *Scarred Crag Boars* cast *Charge* (Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range) \\ [XP9+5990 Grind to 5990+/6500xp]
 [G 86.28,48.81 Dun Morogh]Talk to *Barleybrew* \\ Turn in [QT413 Shimmer Stout] \\ Accept [QA414 Stout to Kadrell]
 [G 86.36,47.36 Dun Morogh][XP9+6320 Grind to 6320+/6500xp] \\ Be careful as *Scarred Crag Boars* cast *Charge* (Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range)

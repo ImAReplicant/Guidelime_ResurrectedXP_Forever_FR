@@ -12,7 +12,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Shaman,Mage][OC][G 55.51,47.75 Ironforge]Go to the marked location
 [A Paladin,Shaman,Mage][OC][L 55.51,47.75 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Wetlands[TAR1573-]
 [G 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Accept [QA484 Young Crocolisk Skins]
-[A IT3397>3][OC][L 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Turn in [QT484 Young Crocolisk Skins]
+[A IT3397>5][OC][L 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Turn in [QT484 Young Crocolisk Skins]
 [G 7.95,56.38 Wetlands]Talk to *Dewin Shimmerdawn* \\ [V]Buy as many *Healing Potions* that are available \\ This is a limited supply item. Skip this step if *Dewin Shimmerdawn* doesn't have any[TAR1453-]
 [G 8.36,58.53 Wetlands]Talk to *Karl Boran* \\ Accept [QA279 Claws from the Deep]
 [G 10.89,59.66 Wetlands]Talk to *First Mate Fitzsimmons* \\ Accept [QA288 The Third Fleet] \\ Accept [QA463 The Greenwarden]
@@ -66,9 +66,9 @@ Guidelime.registerGuide([==[
 [OC][L 11.8,57.99 Wetlands]Talk to *Sida* \\ Turn in [QT470 Digging Through the Ooze]
 [G 8.36,58.53 Wetlands]Talk to *Karl Boran* \\ Turn in [QT279 Claws from the Deep]
 [A IT5352][O]Use the *Book: The Powers Below* to start the quest \\ Accept [QA968 The Powers Below][UI5352-]
-[A IT3397>3][G 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Turn in [QT484 Young Crocolisk Skins]
+[A IT3397>5][G 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Turn in [QT484 Young Crocolisk Skins]
 [A Mage][A IT17031][OC]Teleport to Ironforge
-[OC][L 9.49,59.69 Wetlands][L 33.94,50.95 Loch Modan]Talk to *Shellei Brondir* in Menethil Harbor or *Thorgrum Borrelson* in Thelsamar \\ Fly to [F]Ironforge[TAR1571-][TAR1572-]
+[L 9.49,59.69 Wetlands][L 33.94,50.95 Loch Modan][G 50,50,480 Ironforge]Talk to *Shellei Brondir* in Menethil Harbor or *Thorgrum Borrelson* in Thelsamar \\ Fly to [F Ironforge][TAR1571-][TAR1572-]
 [OC][L 24.94,73.66 Ironforge]Gather 4 *Minor Mana Potions* and 2 *Elixir of Minor Fortitudes* \\ You can buy these from the Auction House or trade players for them \\ If you are unable to acquire them, skip this step \\ Collect [CI2455,4] \\ Collect [CI2458,2]
 [A Human,Dwarf,Gnome,Skyborne,Warrior][G 61.18,89.51 Ironforge]Talk to *Buliwyf Stonehand* inside \\ [T]Train 2h Axes[TAR11865-]
 [A NightElf,Warrior][G 61.18,89.51 Ironforge]Talk to *Buliwyf Stonehand* inside \\ [T]Train 2h Axes \\ Train 2h Maces[TAR11865-]

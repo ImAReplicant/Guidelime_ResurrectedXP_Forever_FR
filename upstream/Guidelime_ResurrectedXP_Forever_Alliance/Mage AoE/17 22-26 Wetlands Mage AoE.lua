@@ -32,10 +32,10 @@ Hearth to [H Menethil] \\ Buy food/water if needed
 [G 9.86,57.49 Wetlands]Go into the Barracks \\ Talk to *Captain Stoutfist* \\ Accept [QA98221 From the Ashes] \\ Accept [QA464 War Banners]
 [G 11.5,52.1 Wetlands]Talk to *Tarrel Rockweaver* \\ Turn in [QT306 In Search of The Excavation Team]
 [G 15.84,40.19,70 Wetlands][G 19.65,40.08,70 Wetlands]AoE the murlocs in the area. Be careful as they have frost resistance, so save your cold snap for a big blizzard pull \\ If Cold Snap is down, kill the rest of the murlocs with relative safety using Arcane Explosion spam if frost nova gets resisted on pull (refer to video) \\ [QC279,1 Claws from the Deep] \\ [QC279,2 Claws from the Deep]
-[G 45.98,34.17 Wetlands]AoE some of the gnolls en route back to the gnolls you grinded from 22-24. Loot them for some of the flint needed \\ Trappers Net, Fenrunners run fast and at higher hp (25%), and brutes hit very hard \\ Collect [CI2611,5]
+[OR][QC277,1-][G 45.98,34.17 Wetlands]AoE some of the gnolls en route back to the gnolls you grinded from 22-24. Loot them for some of the flint needed \\ Trappers Net, Fenrunners run fast and at higher hp (25%), and brutes hit very hard \\ Collect [CI2611,5]
 [OC][L 64.69,55.48 Wetlands]Also start AoEing the small Fenrunner pull at the trees just north of the northern-most AoE-able gnoll camp until you have all of your Flint \\ [QC277,1 Fire Taboo]
 [G 63.97,63.3,120 Wetlands][G 62.69,69.21,120 Wetlands][G 55.86,74.99,120 Wetlands][G 61.64,72.37,120 Wetlands]Run back and forth between the four main gnoll camps, AoEing them all down \\ [XP25 AoE the gnolls all the way until level 25]
-[G 45.98,34.17 Wetlands]Finish off getting the flint from the Gnolls \\ Trappers Net, Fenrunners run fast and at higher hp (25%), and brutes hit very hard \\ Collect [CI2611,9]
+[G 45.98,34.17 Wetlands]Finish off getting the flint from the Gnolls \\ Trappers Net, Fenrunners run fast and at higher hp (25%), and brutes hit very hard \\ [QC277,1 Fire Taboo]
 [G 56.36,40.48 Wetlands]Keep AoEing the gnolls until you have less than 2 minutes on your Hearthstone cd \\ Talk to *Rethiel the Greenwarden* \\ Turn in [QT277 Fire Taboo] \\ Accept [QA275 Blisters on The Land]
 Hearth to [H Menethil Harbor] \\ Buy food/water if needed
 [G 10.69,60.95 Wetlands][V]Buy some level 25 drink from the Innkeeper \\ Remember to Conjure level 15 food instead of buying it (and DONT buy level 25 food)
@@ -78,8 +78,9 @@ Hearth to [H Menethil Harbor] \\ Buy food/water if needed
 [G 8.32,58.58 Wetlands]Talk to *Karl Boran* \\ Turn in [QT286 Return the Statuette]
 Grind to [XP26]
 [OC]Teleport to Stormwind
-[A Human,NightElf,Dwarf,Gnome,Skyborne][G 49.56,85.8 Stormwind City]Talk to Jennea \\ Accept [QA1939 High Sorcerer Andromath] \\ Train your level 26 spells
-[A Human,NightElf,Dwarf,Gnome,Skyborne][G 48.72,87.62 Stormwind City]Go through the green portal, then turnin immediately on your left \\ Talk to *High Sorcerer Andromath* \\ Turn in [QT1939 High Sorcerer Andromath] \\ Accept [QA1938 Ur's Treatise on Shadow Magic]
+[A Human,Gnome,Skyborne][G 49.56,85.8 Stormwind City]Talk to Jennea \\ Accept [QA1939 High Sorcerer Andromath] \\ Train your level 26 spells
+[A NightElf,Dwarf][G 49.56,85.8 Stormwind City]Talk to *Jennea Cannon* \\ [T]Train your level 26 spells[TAR5497-]
+[A Human,Gnome,Skyborne][G 48.72,87.62 Stormwind City]Go through the green portal, then turnin immediately on your left \\ Talk to *High Sorcerer Andromath* \\ Turn in [QT1939 High Sorcerer Andromath] \\ Accept [QA1938 Ur's Treatise on Shadow Magic]
 [O]Before the existing Redridge flight, withdraw any *Glyph of Azora*, *Crate of Horseshoes*, *Supplies for Sven*, *Tharil'zun's Head* or *Mary's Looking Glass* that you already collected for quests you still carry. \\ The next guide has optional return visits for these carried items. No new hunt is needed for these returns. \\ Tick this reminder off when finished.
 [OC]Bank cloth and/or buy more runes of teleportation if needed \\ You'll eventually need 12 stacks of Wool, Silk, Mageweave and Runecloth
 [L 70.96,72.52 Stormwind City][TAR352-]Fly to [F Lakeshire]
