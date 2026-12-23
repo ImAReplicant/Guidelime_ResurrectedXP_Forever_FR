@@ -42,7 +42,7 @@ Guidelime.registerGuide([==[
 [G 66.45,74.79 Stormwind City]Utiliser *Cargaison de la Conciergerie* devant *porte du corps de garde* à l'étage \\ [QC97222,1 Livraison au corps de garde][UI277198-]
 [G 66.55,73.35 Stormwind City]Parler à *Elaine Trias* \\ Rendre [QT97222 Livraison au corps de garde]
 [A Human,Dwarf,Gnome][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A Human,Dwarf,Gnome][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers les Carmines [F]Comté-du-Lac[TAR352-]
+[A Human,Dwarf,Gnome][L 71.29,72.23 Stormwind City][G 16,66,330 Redridge Mountains]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Comté-du-Lac][TAR352-]
 [A NightElf,Skyborne][OC][G 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le [P Stormwind] Point de vol \\ Si vous connaissez déjà ce point de vol, continuer à pied jusqu'aux Carmines.[TAR352-]
 [A NightElf,Skyborne][OC][G 33.01,50.99 Elwynn Forest]Sortir de Hurlevent
 [A NightElf,Skyborne][G 16,66,330 Redridge Mountains]Suivre la route à l'est de la forêt d'Elwynn jusqu'aux Carmines. Si vous contournez cette partie des Carmines, cocher cette étape.
@@ -154,7 +154,7 @@ Guidelime.registerGuide([==[
 [A Rogue][G 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Accepter [QA2360 Mathias et les Défias]
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe[TAR5479-][TAR5480-]
 [A NightElf,Skyborne,Rogue][OC][L 56.55,52.64 Westfall]Se rendre à la marche de l'Ouest \\ Prendre le vol jusque-là si vous avez déjà le point de vol de la marche de l'Ouest
-[A NightElf,Skyborne,Rogue][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le [P Westfall] point de vol[TAR523-]
+[A NightElf,Skyborne,Rogue][O][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le [P Westfall] point de vol \\ Tick this step if you already have it.[TAR523-]
 [A Human,Dwarf,Gnome,Rogue][L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles]
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][O][L 10.43,53.97 Duskwood]Tuer *Araignées Tisses-venin pygmées* et *Araignées Tisses-venin*. Les fouiller pour *Petite glande à venin* et leurs *Pattes d'araignée fondantes* \\ Il vous faut *Petite glande à venin* pour fabriquer ensuite *Anti-venin* et retirer le malus *Toucher de Zanzil* \\ Garder *Pattes d'araignée fondantes* pour plus tard \\ Si vous avez un ami paladin, druide ou chaman, vous pouvez ignorer cette étape et lui demander de le retirer \\ Récupérer [CI1475,1] \\ Récupérer 6x *Patte d'araignée fondante* \\ Une fois Toucher de Zanzil retiré, cocher cette étape.
 [A Rogue][OC]==ATTENTION À LA SECTION SUIVANTE== \\ Appuyer sur Échap, puis aller dans -> Options -> Commandes \\ Cocher « Activer la touche d'interaction » et assigner l'option « Interagir avec la cible » à une touche \\ Il est aussi recommandé d'activer les barres de nom ennemies (touche par défaut : V) pour voir les ennemis derrière certains angles dans la tour

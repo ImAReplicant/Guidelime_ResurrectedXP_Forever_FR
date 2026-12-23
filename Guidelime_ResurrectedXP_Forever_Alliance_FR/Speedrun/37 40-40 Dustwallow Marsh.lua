@@ -6,17 +6,25 @@ Guidelime.registerGuide([==[
 [G 10.69,60.95 Wetlands]Parler à *Helbrek l'aubergiste* \\ Lier votre pierre de foyer à [S Wetlands][TAR1464-]
 [A First Aid225][OC][G 7.27,62.53,25 Wetlands]Se rendre au quai du port de Menethil
 [A First Aid225][OC][G 5.08,63.41 Wetlands]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers Theramore
-[A First Aid225][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Supprimer tous les *Flèches rasoir* que vous avez et remplir votre carquois de *Flèches dentelées* \\ (à partir du niveau 40)[TAR4892-]
-[A First Aid225][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Racheter *Flèches rasoir* si besoin. Acheter deux piles de *Flèches dentelées* si vous approchez du niveau 40 \\ (ignorer si vous êtes déjà niveau 40 ou plus)[TAR4892-]
+[A First Aid225][A NightElf][OC]If this is an alt character and you have over 90 gold total on your account, send yourself gold and head to Darnassus to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous connaissez déjà Apprentice Riding)
+[A First Aid225][A NightElf][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus \\ (uniquement si vous êtes à Teldrassil) \\ (ignorer si vous connaissez déjà Apprentice Riding)
+[A First Aid225][A NightElf][OC][L 38.69,15.86 Darnassus]Parler à *Jartsam* \\ [T]Apprendre *Apprentice Riding* \\ (Only if you are in Darnassus)[TAR4753-]
+[A First Aid225][A NightElf][OC][L 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran \\ (Only if you are in Darnassus)
+[A First Aid225][A NightElf][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Fly to Dustwallow Marsh \\ (uniquement si vous êtes à Teldrassil)[TAR3838-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Parler à *Docteur Gustaf VanHowzen* \\ Accepter [QA6624 Triage]
+[A First Aid225][O][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]If you are level 40 or higher, buy *Jagged Arrows* to replace your *Razor Arrows*. Below level 40, restock on *Razor Arrows* if needed and buy a couple of stacks of *Jagged Arrows* if you are close to 40. Tick this step if you skip the purchase.[TAR4892-]
+[A First Aid<225][A NightElf][OC]If this is an alt character and you have over 90 gold total on your account, send yourself gold and head to Darnassus to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous connaissez déjà Apprentice Riding)
+[A First Aid<225][A NightElf][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus \\ (uniquement si vous êtes à Teldrassil) \\ (ignorer si vous connaissez déjà Apprentice Riding)
+[A First Aid<225][A NightElf][OC][L 38.69,15.86 Darnassus]Parler à *Jartsam* \\ [T]Apprendre *Apprentice Riding* \\ (Only if you are in Darnassus)[TAR4753-]
+[A First Aid<225][A NightElf][OC][L 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran \\ (Only if you are in Darnassus)
+[A First Aid<225][A NightElf][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Fly to Dustwallow Marsh \\ (uniquement si vous êtes à Teldrassil)[TAR3838-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Canaliser *Bandage de Triage* sur *Soldats de l'Alliance*. Priorité à *Bandage de Triage* d'abord \\ [QC6624,1 Triage][UI16991-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Parler à *Docteur Gustaf VanHowzen* \\ Rendre [QT6624 Triage]
 [A First Aid225][A IT16991][O]Après avoir pris votre récompense de Triage, jeter les *Bandages de Triage* restants.
 [A First Aid<225][OC][G 7.27,62.53,25 Wetlands]Se rendre au quai du port de Menethil
 [A First Aid<225][OC][G 5.08,63.41 Wetlands]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers Theramore
-[A First Aid<225][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Supprimer tous les *Flèches rasoir* que vous avez et remplir votre carquois de *Flèches dentelées* \\ (à partir du niveau 40)[TAR4892-]
-[A First Aid<225][OC][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Racheter *Flèches rasoir* si besoin. Acheter deux piles de *Flèches dentelées* si vous approchez du niveau 40 \\ (ignorer si vous êtes déjà niveau 40 ou plus)[TAR4892-]
 [G 68.21,48.62 Dustwallow Marsh]Parler à *Capitaine Garran Vimaire* \\ Accepter [QA1286 Les déserteurs]
+[A First Aid<225][O][L 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]If you are level 40 or higher, buy *Jagged Arrows* to replace your *Razor Arrows*. Below level 40, restock on *Razor Arrows* if needed and buy a couple of stacks of *Jagged Arrows* if you are close to 40. Tick this step if you skip the purchase.[TAR4892-]
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1260 Morgan Stern]
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Accepter [QA1204 Soupe de Rochefange aux insectes]
 [G 65.54,45.45 Dustwallow Marsh]Parler à *Garde Jameson* \\ Accepter [QA98233 L'épée dans la vase]
@@ -61,6 +69,11 @@ Guidelime.registerGuide([==[
 [G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Attendre environ 10 secondes sa conversation avant d'accepter Retour à Baie-du-Butin \\ Rendre [QT1117 Des rumeurs pour Kravel] \\ Accepter [QA1118 Retour à Baie-du-Butin]
 [OC][G 80.33,76.1 Thousand Needles]Parler à *Razzeric* \\ Rendre [QT1187 Les trucs de Razzeric]
 [OC][L 80.33,76.1 Thousand Needles]Parler à *Razzeric* \\ Accepter [QA1188 La sécurité d'abord]
-[OC]Retourner à l'auberge [H Menethil] \\ Acheter nourriture/eau si nécessaire
-[L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer]
+Retourner à l'auberge [H Menethil] \\ Acheter nourriture/eau si nécessaire
+[A Skyborne][OC][G 12.63,51.94 Alterac Mountains]If this is an alt character and you have over 90 gold total on your account, send yourself gold and travel to Dalaran. Take the zeppelin to Zephras Isle to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (ignorer si vous connaissez déjà Apprentice Riding)
+[A Skyborne][OC][L 53.83,81.32 Zephras Isle]Parler à *Genn Beautemps*. \\ [T]Apprendre *Apprentice Riding* \\ (Only if you are in Zephras Isle)[TAR265756-]
+[A Skyborne][OC]Take the zeppelin back to Dalaran \\ (Only if you are in Zephras Isle)
+[A Human,NightElf,Dwarf,Gnome][OC][G 9.49,59.69 Wetlands]Aller à l'endroit indiqué \\ (Skip if you are already in Badlands) (Skip if you are already in Loch Modan) (Skip if you are already in Ironforge)
+[A Human,NightElf,Dwarf,Gnome][OC][L 9.49,59.69 Wetlands][L 49.34,52.27 Hillsbrad Foothills]Parler à *Shellei Brondir* ou *Darla Harris* \\ Prendre le vol vers [F]Forgefer \\ (ignorer si vous êtes déjà aux Terres ingrates) \\ (ignorer si vous êtes déjà à Loch Modan)[TAR1571-][TAR2432-]
+[A Skyborne][OC][L 9.49,59.69 Wetlands][L 49.34,52.27 Hillsbrad Foothills]Parler à *Shellei Brondir* ou *Darla Harris* \\ Prendre le vol vers [F]Forgefer \\ (ignorer si vous êtes déjà aux Terres ingrates) \\ (ignorer si vous êtes déjà à Loch Modan)[TAR1571-][TAR2432-]
 ]==], "RestedXP Forever Speedrun (A) FR")

@@ -53,7 +53,7 @@ Guidelime.registerGuide([==[
 [G 10.37,71.26 Redridge Mountains]Parler à *Garde Parker* \\ Accepter [QA244 Des gnolls encombrants]
 [G 25.65,60 Redridge Mountains]Parler à *Adjoint Feldon* \\ Attention aux monstres de haut niveau en chemin \\ Rendre [QT244 Des gnolls encombrants]
 [L 25.5,59.42 Redridge Mountains][TAR931-]Parler à *Ariena Plumorage* \\ Prendre le point de vol des Carmines \\ Prendre le vol vers [F Hurlevent]
-[G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre plus vite vos quêtes à la marche de l'Ouest : \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ *Viande filandreuse de vautour* \\ *Oeil de murloc* \\ *Groin de broche-tripes* \\ *Okra* \\ *Foie de broche-tripes* \\ Récupérer [CI729,3] \\ Récupérer [CI730,3] \\ Récupérer [CI731,3] \\ Récupérer [CI732,3] \\ Récupérer [CI723,8][TAR15659-]
+[O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre plus vite vos quêtes à la marche de l'Ouest : \\ *Viande filandreuse de vautour* \\ *Oeil de murloc* \\ *Groin de broche-tripes* \\ *Okra* \\ *Foie de broche-tripes* \\ Récupérer [CI729,3] \\ Récupérer [CI730,3] \\ Récupérer [CI731,3] \\ Récupérer [CI732,3] \\ Récupérer [CI723,8] \\ Tick this step when you are done, even if you did not buy everything.[TAR15659-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]

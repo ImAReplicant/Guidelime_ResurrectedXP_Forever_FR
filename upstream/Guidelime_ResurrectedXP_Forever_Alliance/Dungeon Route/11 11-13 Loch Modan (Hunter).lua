@@ -11,8 +11,8 @@ Guidelime.registerGuide([==[
 [G 34.83,49.28 Loch Modan]Talk to *Vidra Hearthstove* \\ Accept [QA418 Thelsamar Blood Sausages]
 [G 36.77,46.2 Loch Modan]If you passed him earlier, talk to *Mountaineer Kadrell* \\ *Mountaineer Kadrell* patrols the road through Thelsamar \\ Accept [QA416 Rat Catching] \\ Accept [QA1339 Mountaineer Stormpike's Task]
 [G 36.77,46.2 Loch Modan]Talk to *Mountaineer Kadrell* \\ Turn in [QT414 Stout to Kadrell]
-[OC][L 35.53,48.4 Loch Modan]On your first visit, talk to *Innkeeper Hearthstove* and set your Hearthstone to [S Thelsamar].[TAR6734-]
 [G 37.02,47.81 Loch Modan]Talk to *Brock Stoneseeker* \\ Accept [QA6387 Honor Students]
+[OC][L 35.53,48.4 Loch Modan]On your first visit, talk to *Innkeeper Hearthstove* and set your Hearthstone to [S Thelsamar].[TAR6734-]
 [G 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Turn in [QT6387 Honor Students] \\ Accept [QA6391 Ride to Ironforge]
 [OC][G 33.94,50.95 Loch Modan][G 55.5,47.74,100 Ironforge]Talk to *Thorgrum Borrelson* \\ Fly to [F Ironforge][TAR1572-]
 [G 51.52,26.31 Ironforge]Talk to *Golnir Bouldertoe* \\ Turn in [QT6391 Ride to Ironforge] \\ Accept [QA6388 Gryth Thurden]
@@ -54,7 +54,7 @@ Guidelime.registerGuide([==[
 [G 83.49,65.4 Loch Modan]Talk to *Daryl the Youngling* \\ Accept [QA257 A Hunter's Boast]
 [G 80.09,64.16,60 Loch Modan]Kill *Mountain Buzzards* \\ You must complete this quest and return to *Daryl the Youngling* within 15 minutes. If you fail the quest, abandon it and pick it up again \\ [QC257,1 A Hunter's Boast]
 [G 83.49,65.4 Loch Modan]Talk to *Daryl the Youngling* \\ Turn in [QT257 A Hunter's Boast]
-[A Cooking<50][G 82.5,63.37 Loch Modan]Talk to *Xandar Goodbeard* \\ Buy a *Simple Wood* and a *Flint and Tinder* from him \\ This is used to make *Basic Campfires* on Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR1685-]
+[A Cooking<50][OC][G 82.5,63.37 Loch Modan]Talk to *Xandar Goodbeard* \\ Buy a *Simple Wood* and a *Flint and Tinder* from him \\ This is used to make *Basic Campfires* on Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1] \\ (Only if you want to level *Cooking*. *Daryl Riknussun* teaches it in Ironforge)[TAR1685-]
 [A Hardcore][OC]Hearth to [H Thelsamar] \\ (Only if your Hearthstone is ready and bound to Thelsamar; otherwise walk back to Thelsamar to *Jern Hornhelm* and tick this step)
 [A Softcore][OC]Die and respawn at the *Spirit Healer*[TAR6491-]
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Talk to *Jern Hornhelm* \\ Turn in [QT298 Excavation Progress Report] \\ Accept [QA301 Report to Ironforge]

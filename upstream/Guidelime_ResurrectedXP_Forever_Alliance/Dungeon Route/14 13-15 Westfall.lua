@@ -78,8 +78,8 @@ Guidelime.registerGuide([==[
 [O][L 52.48,52.95 Westfall]Talk to *Alba Fairmoon* \\ Turn in [QT92744 Murloc Gills]
 [G 52.48,52.95 Westfall]Talk to *Alba Fairmoon* \\ Turn in [QT92742 Testing the Wells]
 [OC]Hearth to [H Stormwind] \\ (Only if your Hearthstone is ready)
-[OC][L 56.55,52.64 Westfall]Talk to *Thor* \\ Fly to [F]Stormwind[TAR523-]
-[A Human,Rogue][OC][L 64.07,68.36 Stormwind City]Talk to *Marda Weller* \\ [V]Buy a *Scimitar* from her or something better from the Auction House and equip it your off-hand \\ (Only if you have at least 38s 15c) \\ (If it is an upgrade)[TAR1287-]
+[L 56.55,52.64 Westfall][G 64.84,72.16,150 Stormwind City]Talk to *Thor* \\ Fly to [F Stormwind][TAR523-]
+[A Human,Rogue][OC][L 64.07,68.36 Stormwind City]Talk to *Marda Weller* \\ [V]Buy a *Scimitar* from her or something better from the Auction House and equip it in your off-hand \\ (Only if you have at least 38s 15c) \\ (If it is an upgrade)[TAR1287-]
 [A Rogue][G 77.44,65.31 Stormwind City]Talk to *Osborne* \\ [T]Train your class spells \\ (Skip this if you already know Sinister Strike (Rank 3): tick it off)[TAR918-]
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Talk to *Wu* or *Ilsa* \\ [T]Train your class spells \\ (Skip this if you already know Demoralizing Shout: tick it off)[TAR5479-][TAR5480-]
 [G 55.09,69.77 Stormwind City]Talk to *Catherine Leland* \\ Buy one *Shiny Bauble* and three *Nightcrawlers* from her. This is for a 900xp quest \\ Collect [CI6529,1] \\ Collect [CI6530,3][TAR5494-]
@@ -94,11 +94,11 @@ Guidelime.registerGuide([==[
 [A Priest][O][L 49.5,45.22 Stormwind City]In the Cathedral, talk to *Brother Joshua* and train your available class spells \\ From level 14, learn [LE SP 8122 1 Psychic Scream]. Tick this step if you are below level 14 or are postponing training.[TAR5489-]
 [A Human,Paladin][G 50.48,47.48 Stormwind City]Talk to *Duthorian Rall* \\ Turn in [QT1780 The Tome of Divinity]
 [A Paladin][G 49.71,48.63,10 Stormwind City][G 49.6,49.83 Stormwind City]Talk to *Arthur the Faithful* \\ [T]Train your class spells \\ (Skip this if you already know Blessing of Wisdom: tick it off)[TAR5491-]
+[A Cooking1][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy Chunks of Boar Meat and/or Stringy Wolf Meat to level your *Cooking* with later \\ Your *Cooking* skill must be 10 for the turn in at Darkshore for *Strider Meat* \\ If you don't want to or can't do this, skip this step \\ Buy the following items for faster turn ins at Darkshore shortly: \\ *Strider Meat* \\ Chunks of Boar Meat \\ Stringy Wolf Meat \\ Collect [CI5469,5] \\ Collect 50x *Chunk of Boar Meat* \\ Collect 50x *Stringy Wolf Meat*[TAR15659-]
+[O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ If you don't want to or can't do this, skip this step \\ Buy the following items for faster turn ins at Darkshore shortly: \\ *Darkshore Grouper* \\ Collect [CI12238,6][TAR15659-]
 [A Cooking1][OC]Abandon Red Leather Bandanas if you did not finish it \\ (If Guidelime brings back the earlier line that accepts *Red Leather Bandanas* once you abandon it: tick that line off)
 [A Cooking1][OC]Abandon Murloc Gills if you did not finish it \\ (If Guidelime brings back the earlier line that accepts *Murloc Gills* once you abandon it: tick that line off)
 [A Cooking1][OC][L 60.39,75.27 Stormwind City]Talk to *Innkeeper Allison* \\ Set your Hearthstone to [S Stormwind City] \\ (Skip if your Hearthstone is already set to Stormwind City)[TAR6740-]
-[A Cooking1][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy Chunks of Boar Meat and/or Stringy Wolf Meat to level your *Cooking* with later \\ Your *Cooking* skill must be 10 for the turn in at Darkshore for *Strider Meat* \\ If you don't want to or can't do this, skip this step \\ Buy the following items for faster turn ins at Darkshore shortly: \\ *Strider Meat* \\ Chunks of Boar Meat \\ Stringy Wolf Meat \\ Collect [CI5469,5] \\ Collect 50x *Chunk of Boar Meat* \\ Collect 50x *Stringy Wolf Meat*[TAR15659-]
-[O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ If you don't want to or can't do this, skip this step \\ Buy the following items for faster turn ins at Darkshore shortly: \\ *Darkshore Grouper* \\ Collect [CI12238,6][TAR15659-]
 [A Cooking<1][OC]Abandon Red Leather Bandanas if you did not finish it \\ (If Guidelime brings back the earlier line that accepts *Red Leather Bandanas* once you abandon it: tick that line off)
 [A Cooking<1][OC]Abandon Murloc Gills if you did not finish it \\ (If Guidelime brings back the earlier line that accepts *Murloc Gills* once you abandon it: tick that line off)
 [A Cooking<1][OC][L 60.39,75.27 Stormwind City]Talk to *Innkeeper Allison* \\ Set your Hearthstone to [S Stormwind City] \\ (Skip if your Hearthstone is already set to Stormwind City)[TAR6740-]
@@ -106,5 +106,4 @@ Guidelime.registerGuide([==[
 [G 26.12,47.03 Stormwind City]Talk to *Gilbert Gray* \\ Accept [QA95065 Fishin' Time] \\ Turn in [QT95065 Fishin' Time]
 [A First Aid1][OC]Level your *First Aid* while waiting for the boat to Darkshore if needed
 [OC][G 22.61,56.08 Stormwind City]Take the boat to Darkshore
-[A Cooking1][A Cooking<50][O]While waiting for the boat, use a nearby fire or light a *Basic Campfire* if you have *Simple Wood* and *Flint and Tinder*. Cook any *Chunk of Boar Meat* you have into *Roasted Boar Meat* and any *Stringy Wolf Meat* into *Charred Wolf Meat*. Aim for 50 Cooking for Duskwood. Tick this step if you have already left the dock.[CI769,0-][CI2672,0-]
 ]==], "RestedXP Forever Dungeon Route (A)")

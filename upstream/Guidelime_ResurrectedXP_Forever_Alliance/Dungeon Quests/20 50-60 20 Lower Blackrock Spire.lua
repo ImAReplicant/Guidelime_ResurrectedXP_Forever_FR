@@ -13,12 +13,12 @@ Guidelime.registerGuide([==[
 [OC]Talk to *Warosh* and *Bijou* inside Lower Blackrock Spire
 Talk to *Warosh* \\ Accept [QA4867 Urok Doomhowl]
 Talk to *Bijou* \\ Accept [QA5001 Bijou's Belongings]
+[O][OR][QC4867,1 -]Loot a *Roughshod Pike* on the left hand side after crossing 2 bridges. This is used for summoning and killing *Urok Doomhowl* later \\ Tick this step if another party member carries it. \\ Collect [CI12533,1]
+[O][OR][QC4867,1 -]Kill *Highlord Omokk* and have one party member loot *Omokk's Head* (required together with the *Roughshod Pike* to summon *Urok Doomhowl*). \\ Only one *Omokk's Head* drops per kill — tick or skip this step if another party member holds it. \\ Collect [CI12534,1]
 [O]Loot the *Fifth Mosh'aru Tablet* behind *Shadow Hunter Vosh'gajin* \\ Loot the *Sixth Mosh'aru Tablet* behind *War Master Voone* \\ [QC4788,1 The Final Tablets] \\ [QC4788,2 The Final Tablets]
 [O]Loot *Bijou's Belongings* on the ground \\ This is a box found in a random location in LBRS. It is generally found amongst the *Trolls* or *Orcs* on the way to *Mother Smolderweb* \\ [QC5001,1 Bijou's Belongings]
 Kill *Mother Smolderweb* then loot the *Spire Spider Eggs* in the area \\ Note these can spawn small *Spiderlings* \\ [QC4862,1 En-Ay-Es-Tee-Why]
-[OR][QC4867,1 -]Loot a *Roughshod Pike* on the left hand side after crossing 2 bridges. This is used for summoning and killing *Urok Doomhowl* later \\ Collect [CI12533,1]
-[OC]Kill *Highlord Omokk* and have one party member loot *Omokk's Head* (required together with the *Roughshod Pike* to summon *Urok Doomhowl*). \\ Only one *Omokk's Head* drops per kill — tick or skip this step if another party member holds it.
-Have the party member holding both *Omokk's Head* and the *Roughshod Pike* use the *Roughshod Pike* at *Urok's Tribute Pile* (skull pile) to begin the encounter \\ During the ogre waves, you can click the separate *Challenge to Urok* pile to instantly kill one nearby ogre \\ Kill the *Ogre* waves, then finally *Urok Doomhowl*. Loot him for *Warosh's Mojo* \\ [QC4867,1 Urok Doomhowl][UI12533-]
+Have the party member holding both *Omokk's Head* and the *Roughshod Pike* use *Omokk's Head* at *Urok's Tribute Pile* (skull pile) to begin the encounter \\ During the ogre waves, you can click the separate *Challenge to Urok* pile to instantly kill one nearby ogre \\ Kill the *Ogre* waves, then finally *Urok Doomhowl*. Loot him for *Warosh's Mojo* \\ [QC4867,1 Urok Doomhowl][UI12534-]
 Use the *Empty Worg Pup Cage* on one of the pups near *Halycon* before your group kills the pups \\ [QC4729,1 Kibler's Exotic Pets][UI12262-]
 Kill *Halycon* \\ [QC4701,1 Put Her Down]
 [O]Kill *Overlord Wyrmthalak*. Loot him for *General Drakkisath's Command* \\ Use *General Drakkisath's Command* to start the quest \\ Accept [QA5089 General Drakkisath's Command][UI12780-]

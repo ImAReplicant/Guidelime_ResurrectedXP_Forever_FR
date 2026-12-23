@@ -10,6 +10,8 @@ Guidelime.registerGuide([==[
 [G 25.4,60,60 Azshara]Tuer *Guerriers Fouettes-bile* et *Hurleuses Fouettes-bile* \\ [QC88807,1 Tuer les Nagas fouette-bile] \\ [QC88807,2 Tuer les Nagas fouette-bile]
 [G 21.9,47.6,60 Azshara][L 19.9,58.1 Azshara]Tuer *Coureurs Sabots-de-mousse*. Les fouiller pour leurs *Peaux de sabot-de-mousse* \\ [QC89001,1 Foyer en chantier]
 [G 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89001 Foyer en chantier] \\ Accepter [QA89013 En faire son miel]
+[A IT13755>9][A Fishing1][O][L 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Accepter [QA89228 Pêche hivernale à la frontière] \\ Rendre [QT89228 Pêche hivernale à la frontière] \\ Accepter [QA89015 Prise mortelle]
+[A Fishing1][OC][L 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Accepter [QA89015 Prise mortelle] \\ (uniquement si vous avez rendu Pêche hivernale à la frontière)
 [G 11.8,78.31 Azshara]Parler à *Commandante Chantevrai* \\ Rendre [QT88807 Tuer les Nagas fouette-bile] \\ Accepter [QA88809 Pour la sauvegarde d'Eldarath] \\ Accepter [QA88812 Récupérer Crête-du-corbeau] \\ Accepter [QA88821 Prise de contact]
 [G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Cliquer sur *Nids de guêpes* dans les arbres pour les tirer. Cela invoquera *Guêpe à miel* à côté de vous \\ Tuer *Guêpes à miel*. Les fouiller pour leur *Miel sauvage* \\ Passer le curseur parmi les arbres pour voir parfois l'icône *Réticule* apparaître \\ [QC89013,1 En faire son miel]
 [A Hunter][G 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Rendre [QT8151 Le charme du chasseur]
@@ -61,14 +63,15 @@ Guidelime.registerGuide([==[
 [OC][G 77.8,91.33,60 Azshara]Se rendre au bord de la falaise
 [A Human,NightElf,Dwarf,Gnome][A IT8529][OC]Une fois au sommet, utiliser les *Elixirs Noggenfoggers* que vous avez pour tenter d'obtenir le buff *Chute lente*. Ce n'est pas obligatoire, vous pouvez descendre en sécurité sans. Si vous obtenez le buff, monter sur votre monture et sauter vers la petite île[UI8529-]
 [A Skyborne][OC]Une fois au sommet de la montagne, lancer *Marche sur l'air* et sauter vers la petite île
-[OC]Utiliser *Lance-fusée standard* au sommet de la plateforme d'atterrissage pour invoquer *Pilote Xiggs Fuselighter*.[UI10444-]
-[G 77.8,91.33 Azshara]Parler à *Pilote Xiggs Fuselighter* \\ Attendre patiemment son arrivée ! Cela peut prendre quelques minutes \\ Rendre [QT3449 Les runes des arcanes] \\ Accepter [QA3461 Le retour vers Tymor]
+[G 77.8,91.33 Azshara]Parler à *Pilote Xiggs Fuselighter* \\ Utiliser *Lance-fusée standard* au sommet de la plateforme d'atterrissage et attendre l'arrivée de *Pilote Xiggs Fuselighter* \\ Attendre patiemment son arrivée ! Cela peut prendre quelques minutes \\ Rendre [QT3449 Les runes des arcanes] \\ Accepter [QA3461 Le retour vers Tymor][UI10444-]
 [O]Détruire *Lance-fusée standard* [CI10444,0-]
+[OC][L 82.01,86.99 Azshara]Tuer *Requin mammouth*. Le fouiller pour *Steak de requin mammouth* \\ The *Shark* is a level 56 elite with 15,000 HP. Skip this step if you are unable to kill it \\ [QC89015,1 Prise mortelle]
 [A Mage][OC]Se téléporter à Forgefer \\ (à partir du niveau 54)
 [A Mage][OC][L 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 54)[TAR7312-]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ (à partir du niveau 54)
 [A Druid][OC][L 52.53,40.57 Moonglade]Se rendre à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 54)[TAR12042-]
 Retourner à l'auberge [H Azshara]
+[OC][L 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89015 Prise mortelle]
 [G 11.81,78.35 Azshara]Parler à *Commandante Chantevrai* \\ Rendre [QT88812 Récupérer Crête-du-corbeau] \\ Accepter [QA88813 Couper la tête du serpent]
 [G 41.03,53.06 Azshara]Tuer *Seigneur de guerre Krellian*. Le fouiller pour *Tête de Krellian* \\ [QC88813,1 Couper la tête du serpent]
 [G 50.57,42.7 Azshara]Parler à *Saria Lunepâle* \\ Rendre [QT89038 Une tâche monumentale] \\ Accepter [QA89053 Votre récompense finale]

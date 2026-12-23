@@ -11,8 +11,8 @@ Guidelime.registerGuide([==[
 [G 34.83,49.28 Loch Modan]Parler à *Vidra Poêlâtre* \\ Accepter [QA418 Les boudins de Thelsamar]
 [G 36.77,46.2 Loch Modan]Si vous êtes passé devant lui plus tôt, parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat] \\ Accepter [QA1339 La mission du Montagnard Foudrepique]
 [G 36.77,46.2 Loch Modan]Parler à *Montagnard Kadrell* \\ Rendre [QT414 Bière à Kadrell]
-[OC][L 35.53,48.4 Loch Modan]Lors de votre première visite, parler à *Poêlâtre l'aubergiste* et lier votre pierre de foyer à [S Thelsamar].[TAR6734-]
 [G 37.02,47.81 Loch Modan]Parler à *Brock Cherchepierre* \\ Accepter [QA6387 L'honneur des étudiants]
+[OC][L 35.53,48.4 Loch Modan]Lors de votre première visite, parler à *Poêlâtre l'aubergiste* et lier votre pierre de foyer à [S Thelsamar].[TAR6734-]
 [G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Rendre [QT6387 L'honneur des étudiants] \\ Accepter [QA6391 Voyage vers Forgefer]
 [OC][G 33.94,50.95 Loch Modan][G 55.5,47.74,100 Ironforge]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
 [G 51.52,26.31 Ironforge]Parler à *Golnir Rochorteil* \\ Rendre [QT6391 Voyage vers Forgefer] \\ Accepter [QA6388 Gryth Thurden]
@@ -54,7 +54,7 @@ Guidelime.registerGuide([==[
 [G 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Accepter [QA257 La fanfaronnade d'un chasseur]
 [G 80.09,64.16,60 Loch Modan]Tuer *Busards des montagnes* \\ Vous devez terminer cette quête et revenir vers *Daryl le Jeune* dans les 15 minutes. Si vous échouez, l'abandonner et la reprendre \\ [QC257,1 La fanfaronnade d'un chasseur]
 [G 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Rendre [QT257 La fanfaronnade d'un chasseur]
-[A Cooking<50][G 82.5,63.37 Loch Modan]Parler à *Xandar Bonnebarbe* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez lui \\ Sert à fabriquer *Feux de camp basiques* sur les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1685-]
+[A Cooking<50][OC][G 82.5,63.37 Loch Modan]Parler à *Xandar Bonnebarbe* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez lui \\ Sert à fabriquer *Feux de camp basiques* sur les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1] \\ (Only if you want to level *Cooking*. *Daryl Riknussun* teaches it in Ironforge)[TAR1685-]
 [A Hardcore][OC]Retourner à l'auberge [H Thelsamar] \\ (uniquement si votre pierre de foyer est prête et liée à Thelsamar ; sinon revenir à pied à Thelsamar pour *Jern Casque-à-cornes* et cocher cette étape)
 [A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes*[TAR6491-]
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Parler à *Jern Casque-à-cornes* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]

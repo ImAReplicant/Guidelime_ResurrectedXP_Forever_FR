@@ -22,9 +22,6 @@ Guidelime.registerGuide([==[
 [G 38.23,52.78,50 Darkshore]Utiliser *Espoir de Tharnariun* sur *Ours des chardons enragé* \\ Vous pouvez gâcher le piège et rendre la quête impossible à terminer ! Si ça vous arrive, retourner voir le donneur de quête pour demander un autre piège \\ [QC2118,1 Terres malades][UI7586-]
 [G 36.63,46.25 Darkshore]Cliquer sur *Bigobox 827* au sol \\ Rendre [QT983 Bigobox 827] \\ Accepter [QA1001 Bigobox 411]
 [G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Parler à *Gwennyth Bly'Leggonde* \\ Rendre [QT3524 Echouage] \\ Accepter [QA4681 Echouage]
-[OC][G 36.81,44.14,8 Darkshore]Passer par ce point de passage
-[OC][G 35.74,43.71,12 Darkshore]Se diriger vers *Cerellean Blanchegriffe* sur le quai
-[G 35.74,43.71 Darkshore]Parler à *Cerellean Blanchegriffe* \\ Accepter [QA963 Un amour éternel]
 [OC][L 33.59,40.36 Darkshore][L 30.94,45.79 Darkshore][L 33.03,48.13 Darkshore]Tuer *Batteurs de Sombrivage*. Les fouiller pour leurs *Yeux de batteur* \\ [QC1001,1 Bigobox 411]
 [OC][G 31.84,46.3,40 Darkshore]Nager jusqu'à *Squelette de tortue de mer*
 [G 31.84,46.3 Darkshore]Ouvrir *Squelette de tortue de mer*. Le fouiller pour *Restes de tortue de mer* \\ [QC4681,1 Echouage]
@@ -33,11 +30,11 @@ Guidelime.registerGuide([==[
 [G 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT984 Quelle est l'ampleur de la menace ?] \\ Accepter [QA985 Quelle est l'ampleur de la menace ?] \\ Accepter [QA4761 Thundris Windweaver]
 [G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Accepter [QA982 Océan profond, mer immense]
 [A IT5469>4][A Cooking10][G 37.7,40.7 Darkshore]Parler à *Alanndarian Chantenuit* \\ Accepter [QA2178 Brouet de trotteur] \\ Rendre [QT2178 Brouet de trotteur]
+[O][OR][L 37.39,40.13 Darkshore]En visitant *Thundris Tissevent*, accepter [QA958 Les outils des Bien-nés]. [XP16 Ignorer cette récupération au niveau 16 ou plus.]
+[O][OR][L 37.39,40.13 Darkshore]En visitant *Thundris Tissevent*, accepter [QA954 Bashal'Aran]. [XP18 Ignorer cette récupération au niveau 18 ou plus.]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ [V]Acheter autant de *Petites sacoches marron* ou *Sacoches marrons en cuirs* que nécessaire chez lui[TAR4182-]
 [A Hunter][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ [V]Acheter autant de *Petites sacoches marron* ou *Sacoches marrons en cuirs* que nécessaire chez lui \\ Acheter *Flèches aiguisées* ou *Balles lourdes* chez lui jusqu'à ce que votre carquois/sacoche à munitions soit plein[TAR4182-]
 [G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4761 Thundris Windweaver] \\ Accepter [QA4762 La Bondissante]
-[OC][L 37.39,40.13 Darkshore]Accepter [QA954 Bashal'Aran] si vous êtes sous le niveau 18.
-[OC][L 37.39,40.13 Darkshore]Accepter [QA958 Les outils des Bien-nés] si vous êtes sous le niveau 16.
 [OC][G 35.44,35.83,55 Darkshore][L 36.7,30 Darkshore][L 38.73,28.25 Darkshore][L 40.17,28.76 Darkshore]Tuer *Batteurs de Sombrivage*. Les fouiller pour leurs *Yeux de batteur* \\ [QC1001,1 Bigobox 411]
 [OC]Appuyer sur Échap, puis aller dans -> Options -> Commandes \\ Cocher « Activer la touche d'interaction » et assigner l'option « Interagir avec la cible » à une touche
 [G 38.21,28.75 Darkshore]==ATTENTION À VOTRE JAUGE DE SOUFFLE== \\ Nager sous l'eau vers l'arrière extérieur du navire \\ À l'emplacement de la flèche, appuyer sur votre touche « Interagir avec la cible » pour fouiller *Coffret de l'Aube argentée* depuis l'extérieur du navire \\ Si vous ne voulez pas faire ça, nager sous l'eau jusqu'au niveau inférieur du navire puis fouiller *Coffret de l'Aube argentée* à l'intérieur \\ [QC982,1 Océan profond, mer immense]

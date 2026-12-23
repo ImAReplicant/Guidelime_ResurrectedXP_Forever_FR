@@ -55,7 +55,8 @@ Guidelime.registerGuide([==[
 [A NightElf,Druid][OC][L 44.15,45.23 Moonglade]Talk to *Silva Fil'naveth* \\ Fly to Darnassus [F]Teldrassil \\ (Skip if you are already in Darnassus) \\ (Skip if you are already in Teldrassil)[TAR11800-]
 [A NightElf,Druid][G 56.25,92.44 Teldrassil]Talk to *Nessa Shadowsong* \\ Turn in [QT6343 Return to Nessa]
 [A NightElf,Druid][OC][G 55.95,89.88 Teldrassil]Take the purple portal into Darnassus
-[A NightElf,Druid][G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ Turn in [QT6001 Body and Heart] \\ Train your class spells
+[A NightElf,Druid][G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ Turn in [QT6001 Body and Heart]
+[A NightElf,Druid][O][L 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ [T]Train your class spells \\ Tick this step if you skip the training.[TAR4217-]
 [A NightElf,Druid][OC][G 28.52,39.89 Darnassus]Travel through the purple portal to Rut'theran Village \\ (Skip if you are already in Darkshore)
 [A NightElf,Druid][OC][G 58.4,94.02 Teldrassil]Go to the marked location \\ (Skip if you are already in Darkshore)
 [A NightElf,Druid][OC][L 58.4,94.02 Teldrassil]Talk to *Vesprystus* \\ Fly to [F Darkshore][TAR3838-]
@@ -73,8 +74,10 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Gnome,Skyborne][OC][L 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Accept [QA982 Deep Ocean, Vast Sea] \\ (From level 13)
 [A NightElf,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Accept [QA982 Deep Ocean, Vast Sea] \\ (From level 13)
 [A IT5469>4][A Cooking10][G 37.7,40.7 Darkshore]Talk to *Alanndarian Nightsong* \\ Accept [QA2178 Easy Strider Living] \\ Turn in [QT2178 Easy Strider Living]
-[A NightElf,Rogue][OC][L 37.58,40.35 Darkshore]Talk to *Naram Longclaw* \\ [V]Buy a *Jambiya* from him if you can afford it \\ Collect 1x *Jambiya* \\ (If it is an upgrade)[TAR4183-]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 37.45,40.5 Darkshore]Talk to *Dalmond* inside \\ [V]Buy as many *Small Brown Pouches* or *Brown Leather Satchels* as you need from him[TAR4182-]
+[A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][G 37.45,40.5 Darkshore]Talk to *Dalmond* inside \\ [V]Buy as many *Small Brown Pouches* or *Brown Leather Satchels* as you need from him[TAR4182-]
+[A Human,Dwarf,Gnome,Skyborne,Rogue][OC][G 37.45,40.5 Darkshore]Talk to *Dalmond* inside \\ [V]Buy as many *Small Brown Pouches* or *Brown Leather Satchels* as you need from him[TAR4182-]
+[A NightElf,Rogue][OC][G 37.45,40.5 Darkshore]Talk to *Dalmond* inside \\ Buy as many *Small Brown Pouches* or *Brown Leather Satchels* as you need from him[TAR4182-]
+[A NightElf,Rogue][OC][L 37.58,40.35 Darkshore]Talk to *Naram Longclaw* \\ Buy a *Jambiya* from him if you can afford it \\ Collect 1x *Jambiya* \\ (If it is an upgrade)[TAR4183-]
 [A Hunter][OC][G 37.45,40.5 Darkshore]Talk to *Dalmond* inside \\ [V]Buy as many *Small Brown Pouches* or *Brown Leather Satchels* as you need from him \\ Buy *Sharp Arrows* or *Heavy Shots* from him until your Quiver/Ammo Pouch is full[TAR4182-]
 [OC][L 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT4761 Thundris Windweaver] \\ Accept [QA4762 The Cliffspring River] \\ Accept [QA954 Bashal'Aran] \\ Accept [QA958 Tools of the Highborne] \\ (Skip if you are already level 16 or higher)
 [OC][L 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT4761 Thundris Windweaver] \\ Accept [QA4762 The Cliffspring River] \\ Accept [QA954 Bashal'Aran] \\ (Skip if you are already level 18 or higher)
@@ -112,7 +115,7 @@ Guidelime.registerGuide([==[
 [A Druid][OC]Hearth to [H Auberdine] \\ (Only if your Hearthstone is ready) \\ (Only if you turned in Body and Heart)
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Hunter][OC][L 37.7,43.39 Darkshore]Return to Auberdine \\ (Only if your Hearthstone is on cooldown)
 [A NightElf,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 37.7,43.39 Darkshore]Return to Auberdine \\ (Only if your Hearthstone is on cooldown)
-[A Druid][OC][G 37.7,43.39 Darkshore]Return to Auberdine
+[A Druid][G 37.7,43.39,90 Darkshore]Return to Auberdine
 [A Human,Dwarf,Gnome,Skyborne,Warrior][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4811 The Red Crystal] \\ Accept [QA4812 As Water Cascades]
 [A NightElf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4811 The Red Crystal] \\ Accept [QA4812 As Water Cascades]
 [A Human,Dwarf,Gnome,Skyborne,Hunter,Druid][OC][L 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4811 The Red Crystal] \\ Accept [QA4812 As Water Cascades] \\ (Skip if you are already level 14 or higher)
@@ -186,12 +189,12 @@ Guidelime.registerGuide([==[
 [OC][G 39.28,43.12,6 Darkshore]Go via this waypoint
 [OC][G 39.16,43.19,6 Darkshore]Go upstairs
 [G 39.04,43.56 Darkshore]Talk to *Sentinel Elissa Starbreeze* upstairs \\ Accept [QA965 The Tower of Althalaxx]
-[A Cooking<50][A IT6889][O][G 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ [V]Buy *Mild Spices* from him until you have *Mild Spices* equal or more than the amount of *Small Eggs* that you currently have \\ Collect 50x *Mild Spices* \\ Collect 50x *Small Egg*[TAR6301-]
+[A Cooking1][A Cooking<50][A IT6889][O][G 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ [V]Buy *Mild Spices* from him until you have *Mild Spices* equal or more than the amount of *Small Eggs* that you currently have \\ Collect 50x *Mild Spices* \\ Collect 50x *Small Egg*[TAR6301-]
 [A NightElf][G 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Buy a *Shiny Bauble* and three *Nightcrawlers* from him. You will need them for a quest in Stormwind soon \\ Collect [CI6529,1] \\ Collect [CI6530,3][TAR6301-]
 [G 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Accept [QA982 Deep Ocean, Vast Sea]
 [OC][L 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Turn in [QT982 Deep Ocean, Vast Sea]
-[A Cooking<50][A IT6889][OC][G 37.51,41.67 Darkshore]Go to the marked location
-[A Cooking<50][A IT6889][L 37.51,41.67 Darkshore]Travel toward the *Campfire* on the ground \\ Start *Cooking* *Herb Baked Eggs*. Do this until your *Cooking* has reached at least level 10 \\ Continue leveling your *Cooking* until you run out of *Small Eggs* \\ There is a quest in Duskwood later requiring your *Cooking* to be 50 or higher. You can also cook this when you get on the boat soon \\ Skip this step once you've made all *Herb Baked Eggs*
+[A Cooking1][A Cooking<50][A IT6889][OC][G 37.51,41.67 Darkshore]Go to the marked location
+[A Cooking1][A Cooking<50][A IT6889][L 37.51,41.67 Darkshore]Travel toward the *Campfire* on the ground \\ Start *Cooking* *Herb Baked Eggs*. Do this until your *Cooking* has reached at least level 10 \\ Continue leveling your *Cooking* until you run out of *Small Eggs* \\ There is a quest in Duskwood later requiring your *Cooking* to be 50 or higher. You can also cook this when you get on the boat soon \\ Skip this step once you've made all *Herb Baked Eggs*
 [A IT5469>4][A Cooking10][G 37.7,40.7 Darkshore]Talk to *Alanndarian Nightsong* \\ Accept [QA2178 Easy Strider Living] \\ Turn in [QT2178 Easy Strider Living]
 [A Human,Dwarf,Gnome,Skyborne][OC][L 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT958 Tools of the Highborne]
 [A NightElf][OC][L 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT958 Tools of the Highborne]

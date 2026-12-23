@@ -21,7 +21,7 @@ Guidelime.registerGuide([==[
 Kill *Raptors*. Loot them for their *Raptor Hides* \\ If your group still needs more once your group has finished the dungeon, run into the tall grassy areas to spawn more *Raptors* \\ [QC98815,1 Highland Hides]
 Kill *Highland Horror*. Loot it for the *Horrible Rootcore* \\ [QC95646,1 Horrors in the Highland]
 Talk to *Daewyn Songblade* \\ Turn in [QT95772 Songblade Search] \\ Accept [QA95795 Fallen in the Fen]
-Talk to *Ardin Grassman* \\ Turn in [QT95647 Lost in the Thicket Things] \\ Accept [QA95809 Heartwoven]
+Talk to *Ardin Grassman* \\ [QC95647,1 Lost in the Thicket Things] \\ Turn in [QT95647 Lost in the Thicket Things] \\ Accept [QA95809 Heartwoven]
 [O]Kill the *Relic Guardian*. Loot it for the *Titan Relic* \\ Use the *Titan Relic* to start the quest \\ Collect [CI270865,1] \\ Accept [QA95810 Lost Relic Carry][UI270865-]
 [OC]Thank your party for the run, then leave the group to be teleported to the graveyard in Wetlands after 1 minute. This is faster than running out of the dungeon
 [G 56.37,40.4 Wetlands]Talk to *Rethiel the Greenwarden* \\ Turn in [QT95646 Horrors in the Highland]
@@ -30,7 +30,7 @@ Talk to *Ardin Grassman* \\ Turn in [QT95647 Lost in the Thicket Things] \\ Acce
 [G 11.86,58.84 Wetlands]Talk to *Caitlin Grassman* \\ Turn in [QT95809 Heartwoven]
 [G 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Turn in [QT98815 Highland Hides]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Go to the marked location
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to [F Ironforge][TAR1571-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][G 50,50,480 Ironforge]Talk to *Shellei Brondir* \\ Fly to [F Ironforge] \\ Tick this step if you travel to Redridge another way.[TAR1571-]
 [A Mage][OC]Teleport to Ironforge
 [O][L 69.93,18.55 Ironforge]Talk to *High Explorer Magellas* \\ Turn in [QT98824 Prehistoric Prism]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 55.49,47.72 Ironforge]Go to the marked location

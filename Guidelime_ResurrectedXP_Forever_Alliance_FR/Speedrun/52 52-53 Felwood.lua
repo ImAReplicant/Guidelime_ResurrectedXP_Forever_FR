@@ -35,10 +35,9 @@ Guidelime.registerGuide([==[
 [G 35.17,59.78 Felwood]Utiliser *Gourde vide* au puits de lune au centre de Jaedenar \\ [QC5157,1 Recueillir de l'eau souillée][UI12922-]
 [G 36.99,61.23,30 Felwood][G 38.55,59.66,40 Felwood][G 41.2,52.91,40 Felwood][G 42.08,47.29 Felwood]Cliquer sur *Statue de Malorn* dans le bassin. \\ Accepter [QA86611 Le colifichet du seigneur cerf]
 [G 41.54,43.01,50 Felwood]Tuer *Bêtes d'entropie* et *Horreurs d'entropie* \\ Attention à *Infernal Sentinelle*. \\ [QC5156,1 Enquête sur la corruption] \\ [QC5156,2 Enquête sur la corruption] \\ [QC5156,3 Enquête sur la corruption]
-[OC]Tuer *Implorateurs de l'enfer Jadefeus*, *Traîtres Jadefeus* et *Entourloupeur Jadefeu*. Les fouiller pour *Lien maudit jadefeu*. \\ [QC4906,1 Plus de corruption] \\ [QC4906,2 Plus de corruption] \\ [QC4906,3 Plus de corruption] \\ [QC939,1 Flûte de Xavaric]
+[OC]Tuer *Implorateurs de l'enfer Jadefeus*, *Traîtres Jadefeus* et *Entourloupeur Jadefeu*. \\ [QC4906,1 Plus de corruption] \\ [QC4906,2 Plus de corruption] \\ [QC4906,3 Plus de corruption]
 [G 38.98,22.31 Felwood]Tuer *Xavaric*. Le fouiller pour *Flûte de Xavaric* \\ Utiliser *Flûte de Xavaric* pour lancer la quête \\ [QC4906,4 Plus de corruption] \\ Accepter [QA939 Flûte de Xavaric][UI11668-]
 [G 38.98,22.31,70 Felwood]Tuer *Implorateurs de l'enfer Jadefeus*, *Traîtres Jadefeus* et *Entourloupeur Jadefeu*. Les fouiller pour *Lien maudit jadefeu*. \\ [QC4906,1 Plus de corruption] \\ [QC4906,2 Plus de corruption] \\ [QC4906,3 Plus de corruption] \\ [QC939,1 Flûte de Xavaric]
-[G 38.98,22.31,70 Felwood]Tuer *Implorateurs de l'enfer Jadefeus*, *Traîtres Jadefeus* et *Entourloupeurs Jadefeus*. [QC4906,1 Plus de corruption] \\ [QC4906,2 Plus de corruption] \\ [QC4906,3 Plus de corruption]
 [A Warlock][OC][L 46.4,24.6 Felwood]Tuer *Arbrefers marteleurs*, *Arbrefers errants* et *Protecteurs flétris*. Les fouiller pour *Bois pourri*. \\ [QC8421,1 L'anti-étoffe des héros]
 [A Warlock][O][L 41.52,44.99 Felwood]Quand vous avez le bois pourrissant et l'essence de venin de sang, retourner voir *Démonet* pour rendre [QT8421 L'anti-étoffe des héros]. Cocher cette étape si vous reportez le retour.
 [G 50.44,15.15,40 Felwood]Tuer *Ecorcheurs Crochebois* et *Déchireurs Crochebois*. Les fouiller pour *Ambre de sang*. \\ [QC4101,1 Purifie Gangrebois]

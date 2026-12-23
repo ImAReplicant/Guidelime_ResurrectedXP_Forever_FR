@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D RestedXP Forever speedrun route (no dungeons), 1-60. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance,Hunter]
 [NX 21-23 Ashenvale/Stonetalon]
-[O][G 35.72,83.7 Darkshore]Talk to *Prospector Remtravel* \\ You may have to wait for him to respawn or for others to finish the escort \\ Turn in [QT729 The Absent Minded Prospector]
+[G 35.72,83.7 Darkshore]Talk to *Prospector Remtravel* \\ You may have to wait for him to respawn or for others to finish the escort \\ Turn in [QT729 The Absent Minded Prospector]
 [G 35.72,83.69 Darkshore]Talk to *Prospector Remtravel* \\ This will start an escort \\ Accept [QA731 The Absent Minded Prospector] \\ This quest is VERY difficult. Skip this step if you're unable to find a group or solo it \\ Click here for a video guide: https://www.youtube.com/watch?v=crQAvyRIceU \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
 Escort *Prospector Remtravel* through the Excavation \\ This quest is VERY difficult. Skip this step if you're unable to find a group or solo it \\ Click here for a video guide: https://www.youtube.com/watch?v=crQAvyRIceU \\ [QC731,1 The Absent Minded Prospector]
 [O]Kill *Twilight Disciples* and *Twilight Thugs*. Loot them for the *Book: The Powers Below* \\ Be careful as *Twilight Disciples* cast *Renew* and a 3 second *Heal* \\ Collect [CI5352,1]
@@ -78,7 +78,7 @@ Escort *Prospector Remtravel* through the Excavation \\ This quest is VERY diffi
 [OC][L 55.89,89.46 Teldrassil]Take the purple portal into Darnassus
 [O][L 40.38,8.55 Darnassus]Talk to *Jocaste* \\ [T]Train your class spells \\ (From level 22)[TAR4146-]
 [OC][G 40,42.2 Darnassus]Go to the marked location
-[O][L 40,42.2 Darnassus]Talk to *Garryeth* \\ Deposit the following items into your bank \\ *Draught of Water Breathing* \\ *Murloc Fins* \\ *Gooey Spider Legs* \\ *Lean Wolf Flanks*[TAR4209-]
+[O][L 40,42.2 Darnassus]Talk to *Garryeth* \\ Deposit the following items into your bank \\ *Draught of Water Breathing* \\ *Murloc Fins* \\ *Gooey Spider Legs* \\ *Lean Wolf Flanks* \\ Tick this step off once they are in your bank, or if you have none of them[TAR4209-]
 [A Human,Dwarf,Skyborne][O][L 57.56,46.72 Darnassus]Talk to *Ilyenia Moonfire* \\ Learn *Bows* [LE BOWS -] or *Staves* [LE STAVES -] if you still need either.[TAR11866-]
 [G 31.24,84.51 Darnassus]Talk to *Chief Archaeologist Greywhisker* \\ Turn in [QT741 The Absent Minded Prospector] \\ Accept [QA942 The Absent Minded Prospector]
 [A NightElf]Hearth to [H Astranaar]

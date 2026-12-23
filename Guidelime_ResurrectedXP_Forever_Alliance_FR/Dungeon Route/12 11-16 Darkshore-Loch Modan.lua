@@ -44,7 +44,8 @@ Guidelime.registerGuide([==[
 [A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus [F]Teldrassil[TAR11800-]
 [A Druid][G 56.25,92.44 Teldrassil]Parler à *Nessa Chantelombre* \\ Rendre [QT6343 Retourner à Nessa]
 [A Druid][OC][G 55.95,89.88 Teldrassil]Prendre le portail violet vers Darnassus
-[A Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT6001 Corps et cœur] \\ Apprendre vos sorts de classe
+[A Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT6001 Corps et cœur]
+[A Druid][O][L 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Apprendre vos sorts de classe \\ Tick this step once you have trained or if you skip it.[TAR4217-]
 [A Druid][OC][G 28.52,39.89 Darnassus]Traverser le portail violet vers le village de Rut'theran
 [A Druid][OC][G 58.4,94.02 Teldrassil]Aller à l'endroit indiqué
 [A Druid][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Auberdine][TAR3838-]
@@ -60,11 +61,12 @@ Guidelime.registerGuide([==[
 [A Warrior,Rogue][A Mining1][OC]Lancer *Détection des minéraux*
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Accepter [QA982 Océan profond, mer immense] \\ (à partir du niveau 13)
 [A IT5469>4][A Cooking10][G 37.7,40.7 Darkshore]Parler à *Alanndarian Chantenuit* \\ Accepter [QA2178 Brouet de trotteur] \\ Rendre [QT2178 Brouet de trotteur]
-[A Rogue][OC][L 37.58,40.35 Darkshore]Parler à *Naram Longuegriffe* \\ [V]Acheter *Jambiya* chez lui si vous en avez les moyens \\ Récupérer 1x *Jambiya* \\ (si c'est une amélioration)[TAR4183-]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ [V]Acheter autant de *Petites sacoches marron* ou *Sacoches marrons en cuirs* que nécessaire chez lui[TAR4182-]
+[O][OR][L 37.39,40.13 Darkshore]En visitant *Thundris Tissevent*, accepter [QA958 Les outils des Bien-nés]. [XP16 Ignorer cette récupération au niveau 16 ou plus.]
+[O][OR][L 37.39,40.13 Darkshore]En visitant *Thundris Tissevent*, accepter [QA954 Bashal'Aran]. [XP18 Ignorer cette récupération au niveau 18 ou plus.]
+[A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ [V]Acheter autant de *Petites sacoches marron* ou *Sacoches marrons en cuirs* que nécessaire chez lui[TAR4182-]
+[A Rogue][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ Acheter autant de *Petites sacoches marron* ou *Sacoches marrons en cuirs* que nécessaire chez lui[TAR4182-]
+[A Rogue][OC][L 37.58,40.35 Darkshore]Parler à *Naram Longuegriffe* \\ Acheter *Jambiya* chez lui si vous en avez les moyens \\ Récupérer 1x *Jambiya* \\ (si c'est une amélioration)[TAR4183-]
 [A Hunter][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ [V]Acheter autant de *Petites sacoches marron* ou *Sacoches marrons en cuirs* que nécessaire chez lui \\ Acheter *Flèches aiguisées* ou *Balles lourdes* chez lui jusqu'à ce que votre carquois/sacoche à munitions soit plein[TAR4182-]
-[OC][OR][L 37.39,40.13 Darkshore]En visitant *Thundris Tissevent*, accepter [QA958 Les outils des Bien-nés]. [XP16 Ignorer cette récupération au niveau 16 ou plus.]
-[OC][OR][L 37.39,40.13 Darkshore]En visitant *Thundris Tissevent*, accepter [QA954 Bashal'Aran]. [XP18 Ignorer cette récupération au niveau 18 ou plus.]
 [G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4761 Thundris Windweaver] \\ Accepter [QA4762 La Bondissante]
 [OC]Appuyer sur Échap, puis aller dans -> Options -> Commandes \\ Cocher « Activer la touche d'interaction » et assigner l'option « Interagir avec la cible » à une touche \\ (si vous avez pris Océan profond, mer immense)
 [OC][L 38.21,28.75 Darkshore]==ATTENTION À VOTRE JAUGE DE SOUFFLE== \\ Nager sous l'eau vers l'arrière extérieur du navire \\ À l'emplacement de la flèche, appuyer sur votre touche « Interagir avec la cible » pour fouiller *Coffret de l'Aube argentée* depuis l'extérieur du navire \\ Si vous ne voulez pas faire ça, nager sous l'eau jusqu'au niveau inférieur du navire puis fouiller *Coffret de l'Aube argentée* à l'intérieur \\ [QC982,1 Océan profond, mer immense]
@@ -88,7 +90,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est prête)
 [A Druid][OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est prête)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 37.7,43.39 Darkshore]Retourner à Auberdine \\ (uniquement si votre pierre de foyer est en recharge)
-[A Druid][OC][G 37.7,43.39 Darkshore]Retourner à Auberdine
+[A Druid][G 37.7,43.39,90 Darkshore]Retourner à Auberdine
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Hunter][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade]
 [A Druid][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Accepter [QA4812 Comme l'eau tombe en cascade]
 [G 37.77,44 Darkshore]Utiliser *Tube d'eau vide* au puits de lune d'Auberdine \\ [QC4812,1 Comme l'eau tombe en cascade][UI14338-]
@@ -167,7 +169,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs, côté For
 Utiliser *Pipeau du dératiseur* sur *Rats des profondeurs* dans le tram des profondeurs \\ [QC6661,1 Chasse au rat dans les profondeurs][UI17117-]
 Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [QT6661 Chasse au rat dans les profondeurs]
 [OC]Sortir du tram et entrer à Forgefer
-[G 69.18,50.56 Ironforge]Parler à *Gnoarn* \\ Accepter [QA2039 Trouvez Bingles]
+[G 69.18,50.56 Ironforge]Parler à *Gnoarn* \\ Accepter [QA2039 Trouvez Bingles] \\ (ignorer si vous êtes au-dessus du niveau 14 : cocher l'étape)
 [G 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le [P Ironforge] point de vol[TAR1573-]
 [A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
 [A Warrior][G 62.24,89.63 Ironforge]Parler à *Bixi Oscillognon*. \\ Apprendre *Armes de jet*. [LE Thrown 1 -]
@@ -189,6 +191,8 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96391 La carte souterraine] \\ Accepter [QA96393 Incursion dans le Vieux Forgefer]
 [OC][G 16.49,58.42,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 20.75,64.33,20 Loch Modan][G 21.39,66.36,20 Loch Modan]Suivre les points de passage lime dans l'ordre
 [OC][G 21.5,67.84 Loch Modan]Passer par le col de la porte sud vers Loch Modan
+[OC](If you are above level 14, skip ahead to: Talk to Thorgrum Borrelson, Get the Thelsamar flight path if you haven't already)
+[OC](If you are above level 15, skip ahead to: Talk to Thorgrum Borrelson, Get the Thelsamar flight path if you haven't already)
 [G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Accepter [QA224 À la défense des terres du roi]
 [OC][G 23.27,75.65,12 Loch Modan]Passer par ce point de passage
 [OC][G 23.12,73.93,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
@@ -199,11 +203,11 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat]
 [G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le [P Thelsamar] point de vol[TAR1572-]
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan
+[OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan \\ (ignorer si vous êtes déjà au poste d'Algaz)
 [OC][G 24.78,70.17,10 Loch Modan]Passer par ce point de passage
 [OC][G 23.73,75.52,15 Loch Modan]Monter le chemin de terre puis sauter dans le bunker
-[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Rendre [QT267 La menace trogg]
-[G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Rendre [QT224 À la défense des terres du roi]
-[OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan \\ (ignorer si vous êtes déjà au poste d'Algaz)
+[OC][G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Rendre [QT267 La menace trogg]
+[OC][G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Rendre [QT224 À la défense des terres du roi]
 [OC][G 23.49,18.01,15 Loch Modan]Se rendre au poste d'Algaz
 [OC][G 24.28,17.96,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
 [O][L 24.76,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Si vous avez pris la quête facultative, rendre [QT1339 La mission du Montagnard Foudrepique]. Si vous ne l'avez pas prise, cocher cette étape.
@@ -224,8 +228,9 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC][G 35.27,47.75,10 Loch Modan]Passer par ce point de passage
 [OC][G 35.43,48.24,12 Loch Modan]Entrer à l'auberge Stoutlager
 [G 34.83,49.28 Loch Modan]Parler à *Vidra Poêlâtre* \\ Accepter [QA418 Les boudins de Thelsamar] \\ Rendre [QT418 Les boudins de Thelsamar]
-[G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Parler à *Jern Casque-à-cornes* \\ Accepter [QA436 Les fouilles d'Ironband]
+[G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Parler à *Jern Casque-à-cornes* \\ Accepter [QA436 Les fouilles d'Ironband] \\ (ignorer si vous êtes au-dessus du niveau 15 : cocher l'étape)
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT416 Chasse au rat]
+[OC](If you are above level 15, skip ahead to: Talk to Thorgrum Borrelson, Get the Thelsamar flight path if you haven't already)
 [G 48.07,39.69,20 Loch Modan]Cliquer sur *Boîte de pêche abandonnée* au fond du lac \\ NOTE : cela peut apparaître à plusieurs endroits différents. Nager dans les environs jusqu'à voir le point d'exclamation sur votre minicarte \\ Attention aux *Jeune Battrodon* de haut niveau \\ Accepter [QA86614 L'argent des vagues]
 [G 64.89,66.66 Loch Modan]Parler à *Magmar Tombebranche* \\ Rendre [QT436 Les fouilles d'Ironband]
 [G 65.93,65.62 Loch Modan]Parler à *Prospecteur Baguefer* \\ Accepter [QA298 Compte rendu d'avancement des fouilles]
@@ -250,6 +255,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [A Softcore][OC]Sauter hors du pavillon et mourir sur les monstres en dessous \\ Mourir et réapparaître au cimetière de Thelsamar
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Parler à *Jern Casque-à-cornes* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
 [G 40.28,39.28,5 Loch Modan][G 39.62,39.64 Loch Modan]Parler à *Khara Eau-profonde* \\ Rendre [QT86614 L'argent des vagues]
+[OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le [P Thelsamar] flight path if you haven't already[TAR1572-]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][L 44.15,45.23 Moonglade][TAR11800-]Parler à *Silva Fil'naveth* \\ Prendre le vol vers le village de Rut'theran [F Rut'theran]
 [A Druid][OC][G 55.95,89.88 Teldrassil]Prendre le portail violet vers Darnassus

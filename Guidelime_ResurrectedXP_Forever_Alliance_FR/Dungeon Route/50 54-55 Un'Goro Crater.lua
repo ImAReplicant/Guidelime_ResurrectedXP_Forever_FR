@@ -9,12 +9,12 @@ Guidelime.registerGuide([==[
 [G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3444 Le Cercle de pierres]
 [L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers Un'Goro [F Refuge des Marshal]
 [G 43.95,7.14 Un'Goro Crater][G 43.89,7.24 Un'Goro Crater]Parler à *Williden Marshal* et *Hol'anyee Marshal* \\ Accepter [QA3881 Le sauvetage de l'expédition] \\ Accepter [QA3883 Ecologie étrangère]
-[A IT11186>6][O][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ (uniquement si vous avez 7 cristaux de puissance verts : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance bleus : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance jaunes : sinon cocher l'étape)
+[G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4285 Le Pylône nord] \\ Accepter [QA4287 Le Pylône est] \\ Accepter [QA4288 Le Pylône ouest]
+[A IT11186>6][OC][L 41.92,2.7 Un'Goro Crater]If you already have 7 of each *Power Crystal*, talk to *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance]
 [G 43.53,8.44 Un'Goro Crater]Cliquer sur *Avis de recherche* \\ Accepter [QA4501 Attention aux pterreurdactyles]
 [G 43.61,8.5 Un'Goro Crater]Parler à *Spraggle Frock* \\ Accepter [QA4492 Perdu !]
 [OC][L 45.5,24.5 Un'Goro Crater]Fouiller *Power Crystals* au sol \\ Terminer ceci maintenant si ce n'est pas déjà fait. Ils sont dispersés au sol dans tout Un'Goro \\ Récupérer [CI11186,7] \\ Récupérer [CI11185,7] \\ Récupérer [CI11184,7] \\ Récupérer [CI11188,7] \\ (ignorer si vous avez déjà rendu Cristaux de puissance)
-[G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ (uniquement si vous avez 7 cristaux de puissance verts : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance bleus : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance jaunes : sinon cocher l'étape)
-[G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4285 Le Pylône nord] \\ Accepter [QA4287 Le Pylône est] \\ Accepter [QA4288 Le Pylône ouest]
+[G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ Tick this step if you don't have 7 of each *Power Crystal*.
 [OC]Tuer *Pterreurdactyles* \\ [QC4501,1 Attention aux pterreurdactyles]
 [G 56.5,12.49 Un'Goro Crater]Cliquer sur *Pylône de cristal nord* \\ [QC4285,1 Le Pylône nord]
 [G 65.47,16.48 Un'Goro Crater]Tuer *Gorilles d'Un'Goro*, *Marteleurs d'Un'Goro* et *Foudroyeur d'Un'Goro*. Les fouiller pour leurs *Peaux* \\ [QC4289,1 Les gorilles d'Un'Goro] \\ [QC4289,2 Les gorilles d'Un'Goro] \\ [QC4289,3 Les gorilles d'Un'Goro]
@@ -24,7 +24,6 @@ Guidelime.registerGuide([==[
 [A IT11510<1][OR][G 79.93,49.9 Un'Goro Crater]Ouvrir *Sacoche de Torwa* et prendre *Echantillon de phéromone préservé* pour la dalle de pierre. [QC4292,1 -][CI11570,1][UI11568-]
 [OR][G 79.93,49.9 Un'Goro Crater]Utiliser *Viande de battrodon préservée* sur la dalle de pierre, puis *Echantillon de phéromone préservé* dessus pour invoquer *Lar'korwi* \\ Tuer *Lar'korwi*. Le fouiller pour sa *Tête* \\ [QC4292,1 Un appât pour Lar'korwi][CI11510,1-][UI11568-][UI11569-][UI11570-]
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT4289 Les gorilles d'Un'Goro] \\ Accepter [QA4301 Le puissant U'cha] \\ Rendre [QT4292 Un appât pour Lar'korwi]
-[A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristal* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Accepter [QA87492 Cristal insolite]
 [G 66.17,75.16 Un'Goro Crater]Fouiller *Cristal bleu abîmé* au sol \\ [QC87492,1 Cristal insolite]
 [G 44.3,90.4,40 Un'Goro Crater]Tuer *Pterreurdactyles* \\ [QC4501,1 Attention aux pterreurdactyles]

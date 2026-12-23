@@ -4,7 +4,6 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 59-59 Berceau-de-l'Hiver/Silithus partie 1]
 [G 61.63,38.61 Winterspring]Parler à *Felnok Ressordacier* \\ Rendre [QT4808 Felnok Steelspring] \\ Accepter [QA4809 Cornes de Noroît]
-[G 61.63,38.61 Winterspring]Parler à *Felnok Ressordacier* \\ Accepter [QA4809 Cornes de Noroît]
 [O][L 61.35,38.84 Winterspring]Parler à *Aubergiste Vizzie* \\ Lier votre pierre de foyer à *Long-guet* \\ (ignorer si vous êtes déjà au Mont Hyjal ou si votre pierre de foyer est déjà liée à Everlook : cocher l'étape)[TAR11118-]
 [G 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Accepter [QA969 Que la chance soit avec vous]
 [O][L 60.76,37.79 Winterspring]Parler à *Evie Tourbouillon* \\ Accepter [QA92859 Le voile des étendues sauvages hivernales] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
@@ -21,7 +20,6 @@ Guidelime.registerGuide([==[
 [O][A IT281234<1][L 60.78,37.8 Winterspring]Parler à *Evie Tourbouillon* si vous avez déjà terminé *Le voile des étendues sauvages hivernales* et qu'il ne vous reste plus *Potion de dissimulation du Berceau-de-l'Hiver* \\ Récolter 5 *Fourrure de chimère noroît* et 5 *Plumes de chouette du Berceau-de-l'Hiver* et rendre la quête répétable avant d'entrer dans Darkwhisper Gorge \\ Accepter [QA98462 Le voile des étendues sauvages hivernales] \\ Rendre [QT98462 Le voile des étendues sauvages hivernales] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [OC]Aller au sud jusqu'à Dun Mandarr
 [G 58.99,59.78 Winterspring]Cliquer sur *Caisse endommagée* au sol \\ Rendre [QT4861 Les Indomptables enragés] \\ Accepter [QA4863 Les Indomptables enragés] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
-[O][L 58.99,59.78 Winterspring]Cliquer sur *Caisse endommagée* au sol \\ Accepter [QA4863 Les Indomptables enragés] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [G 61.44,60.69 Winterspring]Cliquer sur *Chariot de Jaron* \\ Rendre [QT4863 Les Indomptables enragés] \\ Accepter [QA4864 Les Indomptables enragés] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [G 61.4,60.73 Winterspring]Fouiller *Fournitures de Jaron* au sol \\ [QC4864,1 Les Indomptables enragés] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [OC]Tuer *Chouettards affolés*, *Chouettards lunaires* et *Chouettards berserks*. Les fouiller pour *Amulette de la plume bleue* \\ [QC4864,2 Les Indomptables enragés] \\ (ignorer si vous êtes déjà au Mont Hyjal)

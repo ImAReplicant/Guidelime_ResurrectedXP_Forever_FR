@@ -66,12 +66,15 @@ Guidelime.registerGuide([==[
 [A Paladin,Hunter,Shaman,Warlock][OC][G 28.94,68.39,12 Dun Morogh]Vous avez 5 minutes pour revenir à Anvilmar avant que *Thé brûlant de Durnan* n'expire \\ Entrer à Anvilmar
 [A Paladin,Hunter,Shaman,Warlock][G 28.77,66.38 Dun Morogh]Parler à *Durnan Coupefourrure* à l'intérieur \\ Si le minuteur de 5 minutes a expiré, abandonner la quête échouée et retourner voir Nori Pridedrift pour la réaccepter, ou cocher cette étape et Rapporter la Tasse pour passer \\ Rendre [QT3364 Une livraison de thé brûlant] \\ Accepter [QA3365 Rapporter la Tasse]
 [A Human,NightElf,Gnome,Skyborne,Hunter][G 29.18,67.46 Dun Morogh]Parler à *Thorgas Grimson* \\ [T]Apprendre *Morsure de serpent*[TAR895-]
-[A Dwarf,Hunter][G 29.18,67.46 Dun Morogh]Parler à *Thorgas Grimson* \\ Rendre [QT3108 Rune gravée] \\ Apprendre *Morsure de serpent*
+[A Dwarf,Hunter][G 29.18,67.46 Dun Morogh]Parler à *Thorgas Grimson* \\ Rendre [QT3108 Rune gravée]
+[A Dwarf,Hunter][A SERPENTSTING<1][O][L 29.18,67.46 Dun Morogh]Parler à *Thorgas Grimson* \\ Apprendre *Morsure de serpent* \\ Tick this step if you skip the training.[TAR895-]
 [A Warlock][G 28.65,66.14 Dun Morogh]Parler à *Alamar Grimm* à l'étage \\ [T]Apprendre *Corruption*
-[A Shaman][G 28.79,66.19 Dun Morogh]Parler à *Teo Martel-tempête* \\ Rendre [QT98581 La rune archaïque] \\ Accepter [QA94373 L'appel de la terre] \\ Apprendre *Horion de terre*
+[A Shaman][G 28.79,66.19 Dun Morogh]Parler à *Teo Martel-tempête* \\ Rendre [QT98581 La rune archaïque] \\ Accepter [QA94373 L'appel de la terre]
+[A Shaman][A EARTHSHOCK<1][O][L 28.79,66.19 Dun Morogh]Parler à *Teo Martel-tempête* \\ Apprendre *Horion de terre* \\ Tick this step if you skip the training.
 [A Paladin,Hunter,Shaman,Warlock][G 28.67,67.51 Dun Morogh]Parler à *Grund Drokda* \\ Accepter [QA97277 Grund et Gozwin]
 [A Human,NightElf,Gnome,Skyborne,Paladin][G 28.83,68.33 Dun Morogh]Parler à *Bromos Grummneur* à l'intérieur \\ [T]Apprendre *Bénédiction de puissance* \\ Apprendre *Jugement*[TAR926-]
-[A Dwarf,Paladin][G 28.83,68.33 Dun Morogh]Parler à *Bromos Grummneur* à l'intérieur \\ Rendre [QT3107 Rune consacrée] \\ Apprendre *Bénédiction de puissance* \\ Apprendre *Jugement*
+[A Dwarf,Paladin][G 28.83,68.33 Dun Morogh]Parler à *Bromos Grummneur* à l'intérieur \\ Rendre [QT3107 Rune consacrée]
+[A Dwarf,Paladin][O][L 28.83,68.33 Dun Morogh]Parler à *Bromos Grummneur* à l'intérieur \\ [T]Apprendre *Bénédiction de puissance* \\ Apprendre *Jugement* \\ Tick this step if you skip the training.[TAR926-]
 [A Warlock][OC][L 30.09,71.56 Dun Morogh]Parler à *Adlin Fièroblique* \\ Vendre les objets inutiles \\ Acheter 15 *Eau de source* chez lui \\ Récupérer [CI159,15][TAR829-]
 [A Paladin,Hunter,Warlock][OC][G 26.49,68.27,20 Dun Morogh]Passer par ce point de passage
 [A Paladin,Hunter,Warlock][OC][G 27.09,65.05,20 Dun Morogh]Monter vers les collines au nord de la vallée de Coldridge
@@ -101,16 +104,20 @@ Guidelime.registerGuide([==[
 [A Warrior,Rogue,Priest,Mage,Druid][A Softcore][O][G 28.77,66.38 Dun Morogh]Si la livraison à durée limitée est prête, parler à *Durnan Coupefourrure* \\ Rendre [QT3364 Une livraison de thé brûlant] \\ Accepter [QA3365 Rapporter la Tasse] \\ Si vous ignorez la livraison ou le retour de la chope, cocher cette étape et continuer.
 [A Warrior,Rogue,Priest,Mage,Druid][A Hardcore][O][L 28.77,66.38 Dun Morogh]Si la livraison à durée limitée est prête, parler à *Durnan Coupefourrure* \\ Rendre [QT3364 Une livraison de thé brûlant] \\ Accepter [QA3365 Rapporter la Tasse] \\ Si vous ignorez la livraison ou le retour de la chope, cocher cette étape et continuer.
 [A Human,NightElf,Dwarf,Skyborne,Mage][G 28.71,66.37 Dun Morogh]Parler à *Marryk Nurribit* à l'intérieur \\ [T]Apprendre *Intelligence des arcanes* \\ Apprendre *Éclair de givre*[TAR944-]
-[A Gnome,Mage][G 28.71,66.37 Dun Morogh]Parler à *Marryk Nurribit* à l'intérieur \\ Rendre [QT3114 Note de service glyphée] \\ Apprendre *Intelligence des arcanes* \\ Apprendre *Éclair de givre*
+[A Gnome,Mage][G 28.71,66.37 Dun Morogh]Parler à *Marryk Nurribit* à l'intérieur \\ Rendre [QT3114 Note de service glyphée]
+[A Gnome,Mage][O][L 28.71,66.37 Dun Morogh]Parler à *Marryk Nurribit* à l'intérieur \\ [T]Apprendre *Intelligence des arcanes* \\ Apprendre *Éclair de givre* \\ Tick this step if you skip the training.[TAR944-]
 [A Human,NightElf,Skyborne,Rogue][G 28.37,67.51 Dun Morogh]Parler à *Solm Hargrin* \\ [T]Apprendre *Camouflage*[TAR916-]
-[A Dwarf,Rogue][G 28.37,67.51 Dun Morogh]Parler à *Solm Hargrin* \\ Rendre [QT3109 Rune codée] \\ Apprendre *Camouflage*
-[A Gnome,Rogue][G 28.37,67.51 Dun Morogh]Parler à *Solm Hargrin* \\ Rendre [QT3113 Note de service codée] \\ Apprendre *Camouflage*
+[A Dwarf,Rogue][G 28.37,67.51 Dun Morogh]Parler à *Solm Hargrin* \\ Rendre [QT3109 Rune codée]
+[A Gnome,Rogue][G 28.37,67.51 Dun Morogh]Parler à *Solm Hargrin* \\ Rendre [QT3113 Note de service codée]
+[A Dwarf,Gnome,Rogue][A STEALTH<1][O][L 28.37,67.51 Dun Morogh]Parler à *Solm Hargrin* \\ Apprendre *Camouflage* \\ Tick this step if you skip the training.[TAR916-]
 [A Human,NightElf,Skyborne,Priest][G 28.6,66.38 Dun Morogh]Parler à *Branstock Khalder* \\ [T]Apprendre vos sorts de classe[TAR837-]
-[A Dwarf,Priest][G 28.6,66.38 Dun Morogh]Parler à *Branstock Khalder* \\ Rendre [QT3110 Rune bénie] \\ Apprendre vos sorts de classe
-[A Gnome,Priest][G 28.6,66.38 Dun Morogh]Parler à *Branstock Khalder* \\ Rendre [QT98574 Note sanctifiée] \\ Apprendre vos sorts de classe
+[A Dwarf,Priest][G 28.6,66.38 Dun Morogh]Parler à *Branstock Khalder* \\ Rendre [QT3110 Rune bénie]
+[A Gnome,Priest][G 28.6,66.38 Dun Morogh]Parler à *Branstock Khalder* \\ Rendre [QT98574 Note sanctifiée]
+[A Dwarf,Gnome,Priest][O][L 28.6,66.38 Dun Morogh]Parler à *Branstock Khalder* \\ [T]Apprendre vos sorts de classe \\ Tick this step if you skip the training.[TAR837-]
 [A Human,NightElf,Skyborne,Warrior][G 28.83,67.24 Dun Morogh]Parler à *Thran Khorman* \\ [T]Apprendre *Charge* \\ Apprendre *Déchirure*[TAR912-]
-[A Dwarf,Warrior][G 28.83,67.24 Dun Morogh]Parler à *Thran Khorman* \\ Rendre [QT3106 Rune simple] \\ Apprendre *Charge* \\ Apprendre *Déchirure*
-[A Gnome,Warrior][G 28.83,67.24 Dun Morogh]Parler à *Thran Khorman* \\ Rendre [QT3112 Note de service simple] \\ Apprendre *Charge* \\ Apprendre *Déchirure*
+[A Dwarf,Warrior][G 28.83,67.24 Dun Morogh]Parler à *Thran Khorman* \\ Rendre [QT3106 Rune simple]
+[A Gnome,Warrior][G 28.83,67.24 Dun Morogh]Parler à *Thran Khorman* \\ Rendre [QT3112 Note de service simple]
+[A Dwarf,Gnome,Warrior][O][L 28.83,67.24 Dun Morogh]Parler à *Thran Khorman* \\ [T]Apprendre *Charge* \\ Apprendre *Déchirure* \\ Tick this step if you skip the training.[TAR912-]
 [A Shaman][G 28.79,66.19 Dun Morogh]Entrer à Anvilmar [L 28.8,68.73 Dun Morogh] et parler à *Teo Martel-tempête* \\ Rendre [QT94373 L'appel de la terre] \\ Accepter [QA94374 L'appel de la terre]
 [A Warrior,Rogue,Priest,Mage,Druid][G 28.67,67.51 Dun Morogh]Parler à *Grund Drokda* \\ Accepter [QA97277 Grund et Gozwin]
 [A Warrior,Rogue,Priest,Shaman,Mage,Druid][OC][L 28.83,68.7 Dun Morogh]Sortir d'Anvilmar

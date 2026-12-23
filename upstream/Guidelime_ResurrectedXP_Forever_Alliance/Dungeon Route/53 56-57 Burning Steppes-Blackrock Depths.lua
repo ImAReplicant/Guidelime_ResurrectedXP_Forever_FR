@@ -23,7 +23,6 @@ Guidelime.registerGuide([==[
 [OC][L 55.49,47.73 Ironforge]Talk to *Gryth Thurden* \\ Try to find group members while flying to complete Release Them and Prayer to Elune. You will accept them both shortly \\ Fly to Searing Gorge \\ (If you took Dwarven Justice)[TAR1573-]
 [OC][L 35.23,42.58 Searing Gorge]Drop down the hole into The Slag Pit \\ Try to find group members while flying to complete Release Them and Prayer to Elune. You will accept them both shortly \\ (If you took Dwarven Justice)
 [OC][L 41.16,25.54 Searing Gorge]Talk to the *Dying Archaeologist* \\ Turn in [QT3371 Dwarven Justice] \\ Accept [QA3372 Release Them] \\ (Group quest: optional, skip it when solo)
-[OC][L 41.16,25.54 Searing Gorge]Talk to the *Dying Archaeologist* \\ Accept [QA3372 Release Them] \\ (Group quest: optional, skip it when solo)
 [OC][L 49.9,45.91 Searing Gorge]Exit the Slag Pit \\ (Only if you are in The Slag Pit)
 [OC][L 29.14,25.85 Searing Gorge]Open the *Twilight Artifact*. Loot it for the *Mysterious Artifact* \\ Jump onto the *Twilight Artifact* to loot it \\ Skip this step if you are unable to complete it \\ [QC3372,1 Release Them] \\ (Group quest (4+ players): optional, skip it when solo)
 [OC][L 29.51,26.32 Searing Gorge]Talk to *Zamael Lunthistle* \\ Accept [QA3377 Prayer to Elune] \\ Turn in [QA3377-][QT3377 Prayer to Elune] \\ Accept [QA3378 Prayer to Elune] \\ (Group quest (4+ players): optional, skip it when solo)

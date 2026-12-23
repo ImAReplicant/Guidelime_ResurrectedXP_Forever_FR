@@ -36,10 +36,9 @@ Guidelime.registerGuide([==[
 [OC][G 17.85,85.1,70 Alterac Mountains][G 11.31,82.74,70 Alterac Mountains]Suivre les points de passage lime dans l'ordre
 [OC][G 67.99,47.36,50 Silverpine Forest]Se rendre au donjon de Dalaran \\ Ne pas entrer dans Dalaran. L'accès se fait par un égout à l'extérieur, du côté ouest
 [G 68.62,45.13 Silverpine Forest]Parler à *Image de l'archimage Modera* \\ Rendre [QT92432 Une requête alarmante] \\ Accepter [QA92458 Cœur de la perturbation] \\ Accepter [QA92457 Arcanes affamées]
-[G 9.19,60.09,5 Alterac Mountains]Entrer dans le donjon de Dalaran
 [O]Tuer *Vestiges en chasses*, *Vestiges saturés* et *Echos de mana* \\ NOTE : vous ne pourrez peut-être pas terminer cette quête en une seule passe. Envisager de refaire le donjon, ou abandonner la quête « Arcanes affamées » \\ [QC92457,1 Arcanes affamées] \\ [QC92457,2 Arcanes affamées] \\ [QC92457,3 Arcanes affamées]
 [OC]Pour *Un échantillon vert*, tuer les *Ancien gangrené* puis cliquer sur *Plante gangrenée*. Pour *Puissance accablante*, tuer les *Enigme arcanique*.  \\ [QC92456,1 Un échantillon vert] \\ [QC92489,1 Puissance accablante]
-Tuer *Ombre de l'archimage*. Le fouiller pour *Granule arcanique* \\ [QC92458,1 Cœur de la perturbation]
+[G 9.19,60.09,20 Alterac Mountains]Entrer dans le donjon de Dalaran \\ Tuer *Ombre de l'archimage*. Le fouiller pour *Granule arcanique* \\ [QC92458,1 Cœur de la perturbation]
 [OC]Tuer *Ancien gangrené*. Cliquer ensuite sur *Plante gangrenée* au sol \\ [QC92456,1 Un échantillon vert]
 Tuer *Enigme arcanique* \\ [QC92489,1 Puissance accablante]
 Tuer *Ancien gangrené*. Cliquer ensuite sur *Plante gangrenée* au sol \\ [QC92456,1 Un échantillon vert]
@@ -78,7 +77,7 @@ Tuer *Ancien gangrené*. Cliquer ensuite sur *Plante gangrenée* au sol \\ [QC92
 [A Hunter][G 46.4,45.6 Arathi Highlands]Parler à *Primono Tintinnabourse* \\ [V]Acheter jusqu'à une pile de *Jarret de cochon sauvage* comme nourriture de familier[TAR15124-]
 [G 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials* \\ Rendre [QT681 Le manoir de Nordclos]
 [OC][L 45.83,47.54 Arathi Highlands]Parler à *Capitaine Nials*. \\ Accepter [QA95315 Le rapport des rives Claires] \\ (à partir du niveau 36)
-[A Hunter][G 41.6,47.8,40 Arathi Highlands][G 41.8,58.6,40 Arathi Highlands][G 49,50.2,40 Arathi Highlands][G 48,58.6 Arathi Highlands]Lancer *Œil d'aigle* pour chercher *Rampant des plaines*. Certains emplacements sont marqués sur votre carte \\ Lancer *Apprivoiser une bête* sur un *Rampant des plaines* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 5)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php[TAR2563-]
+[A Hunter][G 41.6,47.8,40 Arathi Highlands][G 41.8,58.6,40 Arathi Highlands][G 49,50.2,40 Arathi Highlands][G 48,58.6 Arathi Highlands]Lancer *Œil d'aigle* pour chercher *Rampant des plaines*. Certains emplacements sont marqués sur votre carte \\ Lancer *Apprivoiser une bête* sur un *Rampant des plaines* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 5)* \\ Once you have learned it, abandon this temporary *Plains Creeper*. You get your regular pet back from the stable master in Theramore \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php[TAR2563-]
 [OC][L 60.19,53.85 Arathi Highlands]Parler à *Quae* \\ Ne pas faire de détour pour trouver *Messagère des Réprouvés*. Vous pouvez ignorer cette étape et finir plus tard \\ Rendre [QT658 Les indices d'une Peste nouvelle ?]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]

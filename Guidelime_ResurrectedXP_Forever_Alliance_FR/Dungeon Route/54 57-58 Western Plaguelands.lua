@@ -12,7 +12,7 @@ Guidelime.registerGuide([==[
 [O][L 15.3,73.93 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Rendre [QT96772 Le journal du dragon]
 [O][G 18.51,65.66 Alterac Mountains]Parler à *Arille Mirazur* \\ Rendre [QT96609 Le goût de la maison]
 [A Hardcore][OC][G 49.34,52.27 Hillsbrad Foothills]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)
-[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F]Maleterres de l'Ouest \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)[TAR2432-]
+[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F Western Plaguelands] \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)[TAR2432-]
 [OC][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers les Maleterres de l'Ouest \\ (uniquement si vous êtes à Austrivage)[TAR2432-]
 [A Softcore][OC][G 42.7,84.03 Western Plaguelands]Se rendre aux Maleterres de l'Ouest
 [G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage] \\ (nécessite d'avoir d'abord rendu l'une des trois quêtes d'annonce de capitale *Un appel aux armes : les Maleterres*, Hurlevent, Forgefer ou Darnassus)

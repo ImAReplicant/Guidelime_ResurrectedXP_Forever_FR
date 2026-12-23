@@ -4,14 +4,20 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 19-20 Les Mortemines]
 [OC]Vous allez maintenant faire les ruines de Lordaeron \\ Toutes les quêtes se prennent à l'intérieur du donjon
-[OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Si vous n'avez pas le point de vol des Paluns, ignorer cette étape \\ Prendre le vol vers [F Port de Menethil][TAR1573-] \\ Si vous prenez ce vol, passer la route par la montagne et à la nage, et reprendre avec Shellei Brondir au port de Menethil.
-[OC][G 53.37,35.03,30 Dun Morogh][G 51.25,36.6,30 Dun Morogh][G 45.25,39.71,70 Dun Morogh][G 41.27,38.91,80 Dun Morogh]Suivre les points de passage lime dans l'ordre
-[OC][G 37.91,37.7,100 Dun Morogh]Sortir de Forgefer. Se rendre au point de deathskip de Dun Morogh vers les Paluns \\ (ignorer si vous êtes déjà aux Paluns)
-[OC][G 30.74,34.27,15 Dun Morogh][G 30.81,33.55,15 Dun Morogh][G 31.06,32.54,15 Dun Morogh][G 31.44,32.36,15 Dun Morogh][G 31.67,29.64,15 Dun Morogh][G 32.21,28.78,15 Dun Morogh][G 32.64,27.74,15 Dun Morogh][G 32.7,26.32,15 Dun Morogh]Suivre les points de passage lime dans l'ordre
-[OC][G 32.7,26.38 Dun Morogh]Monter la montagne, puis descendre en passant le motif déchiqueté jusqu'à ce que la zone devienne les Paluns
+[OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Si vous n'avez pas le point de vol des Paluns, ignorer cette étape \\ Prendre le vol vers [F Port de Menethil][TAR1573-] \\ If you take this flight, skip the lines for the other way there and resume with *Shellei Brondir* in Menethil Harbor.
+[A Softcore][OC][G 53.37,35.03,30 Dun Morogh][G 51.25,36.6,30 Dun Morogh][G 45.25,39.71,70 Dun Morogh][G 41.27,38.91,80 Dun Morogh]Suivre les points de passage lime dans l'ordre
+[A Softcore][OC][G 37.91,37.7,100 Dun Morogh]Sortir de Forgefer. Se rendre au point de deathskip de Dun Morogh vers les Paluns \\ (ignorer si vous êtes déjà aux Paluns)
+[A Softcore][OC][G 30.74,34.27,15 Dun Morogh][G 30.81,33.55,15 Dun Morogh][G 31.06,32.54,15 Dun Morogh][G 31.44,32.36,15 Dun Morogh][G 31.67,29.64,15 Dun Morogh][G 32.21,28.78,15 Dun Morogh][G 32.64,27.74,15 Dun Morogh][G 32.7,26.32,15 Dun Morogh]Suivre les points de passage lime dans l'ordre
+[A Softcore][OC][G 32.7,26.38 Dun Morogh]Monter la montagne, puis descendre en passant le motif déchiqueté jusqu'à ce que la zone devienne les Paluns
 [A Softcore][OC][G 31.43,25.32 Dun Morogh]Aller à l'endroit indiqué
 [A Softcore][OC][L 31.43,25.32 Dun Morogh][L 11.73,43.3 Wetlands]Sauter de la montagne vers le nord ou le nord-ouest \\ Mourir et réapparaître auprès de *Gardien des âmes* de la baie de Baradin[TAR6491-]
-[OC][G 10.89,54.78 Wetlands]Nager jusqu'au port de Menethil
+[A Softcore][OC][G 10.89,54.78 Wetlands]Nager jusqu'au port de Menethil
+[A Hardcore][OC][G 78,51.4 Ironforge]Travel to Menethil Harbor by sea instead of the deadly jump off the mountain. Enter the Deeprun Tram \\ The road through Dun Algaz and the Wetlands is riskier: it leads past elites of level 28-32, among them *Nightveiled Rotheap*
+[A Hardcore][OC][G 55,50,600 Stormwind City]Ride the tram to Stormwind City
+[A Hardcore][OC][G 22.61,56.08,15 Stormwind City]Go to the dock of the Auberdine boat
+[A Hardcore][OC][G 33.5,43.5,400 Darkshore]Take the boat to Auberdine
+[A Hardcore][OC][G 32.44,43.71,15 Darkshore]Go to the dock of the Menethil Harbor boat
+[A Hardcore][OC][G 7.5,58,250 Wetlands]Prendre le bateau vers le port de Menethil
 [G 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le point de vol des Paluns [P Menethil Harbor][TAR1571-]
 [OC][G 4.65,57.12 Wetlands]Prendre le bateau vers Austrivage
 [G 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le [P Southshore] point de vol[TAR2432-]
@@ -35,9 +41,9 @@ Parler à *Capitaine Truman* \\ *Capitaine Truman* est de retour au début du do
 [A NightElf][G 70.31,40.81 Stormwind City]Parler à *Wilder Crispechardon* \\ Accepter [QA167 Oh, mon frère…] \\ Accepter [QA168 À la recherche de Cartes du Syndicat des Mineurs]
 [A NightElf][O][L 68.6,28.19 Stormwind City]Aller vers *La Bibliothèque de Hurlevent* et parler à *Dame Dena Kennedy* \\ Elle se déplace un peu dans la galerie royale \\ Rendre [QT95189 Écu de Lordaeron]
 [A NightElf][O][L 56.32,53.98 Stormwind City]Parler à *Directrice de l'orphelinat Rossignol* \\ Rendre [QT92415 N'oublie pas que je t'aime] \\ Accepter [QA95161 N'oublie pas que je t'aime]
-[A NightElf,Rogue][A Lockpicking<1][G 77.43,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ Apprendre *Crochetage* [SK Lockpicking 1 -][TAR918-]
+[A NightElf,Rogue][A Lockpicking<1][G 77.43,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ Apprendre *Crochetage* [SK Lockpicking 1 -] \\ You need *Lockpicking* for your Rogue class quest soon[TAR918-]
 [A NightElf,Rogue][OC][G 77.63,66.22,20 Stormwind City]Passer par ce point de passage
-[A NightElf,Rogue][OC][L 77.43,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ Apprendre *Crochetage*, vous en aurez bientôt besoin pour votre quête de classe de voleur \\ [T]Apprendre *Crochetage* \\ Au niveau 20 ou plus, apprendre vos autres sorts de classe lors de la même visite.[TAR918-]
+[A NightElf,Rogue][OC][L 77.43,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 20)[TAR918-]
 [A NightElf,Rogue][OC][G 80.36,70.98,20 Stormwind City]Passer par ce point de passage
 [A NightElf,Rogue][OC][G 80.55,70.96,5 Stormwind City]Entrer au QG du SI:7. Monter vers *Renzik "le kriss"*
 [A NightElf,Rogue][G 78.29,71.13 Stormwind City]Parler à *Renzik "le kriss"* \\ Accepter [QA2281 Le Rendez-vous des Carmines]
@@ -49,9 +55,9 @@ Parler à *Capitaine Truman* \\ *Capitaine Truman* est de retour au début du do
 [A Human,Dwarf,Gnome,Skyborne][G 70.31,40.81 Stormwind City]Parler à *Wilder Crispechardon* \\ Accepter [QA167 Oh, mon frère…] \\ Accepter [QA168 À la recherche de Cartes du Syndicat des Mineurs]
 [A Human,Dwarf,Gnome,Skyborne][O][L 68.6,28.19 Stormwind City]Aller vers *La Bibliothèque de Hurlevent* et parler à *Dame Dena Kennedy* \\ Elle se déplace un peu dans la galerie royale \\ Rendre [QT95189 Écu de Lordaeron]
 [A Human,Dwarf,Gnome,Skyborne][G 69.18,82.73 Stormwind City]Parler à *Général Marcus Jonathan* \\ Rendre [QT95195 Insigne ensanglanté]
-[A Human,Dwarf,Gnome,Skyborne,Rogue][A Lockpicking<1][G 77.43,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ Apprendre *Crochetage* [SK Lockpicking 1 -][TAR918-]
+[A Human,Dwarf,Gnome,Skyborne,Rogue][A Lockpicking<1][G 77.43,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ Apprendre *Crochetage* [SK Lockpicking 1 -] \\ You need *Lockpicking* for your Rogue class quest soon[TAR918-]
 [A Human,Dwarf,Gnome,Skyborne,Rogue][OC][G 77.63,66.22,20 Stormwind City]Passer par ce point de passage
-[A Human,Dwarf,Gnome,Skyborne,Rogue][OC][L 77.43,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ Apprendre *Crochetage*, vous en aurez bientôt besoin pour votre quête de classe de voleur \\ [T]Apprendre *Crochetage* \\ Au niveau 20 ou plus, apprendre vos autres sorts de classe lors de la même visite.[TAR918-]
+[A Human,Dwarf,Gnome,Skyborne,Rogue][OC][L 77.43,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 20)[TAR918-]
 [A Human,Dwarf,Gnome,Skyborne,Rogue][OC][G 80.36,70.98,20 Stormwind City]Passer par ce point de passage
 [A Human,Dwarf,Gnome,Skyborne,Rogue][OC][G 80.55,70.96,5 Stormwind City]Entrer au QG du SI:7. Monter vers *Renzik "le kriss"*
 [A Human,Dwarf,Gnome,Skyborne,Rogue][G 78.29,71.13 Stormwind City]Parler à *Renzik "le kriss"* \\ Accepter [QA2281 Le Rendez-vous des Carmines]

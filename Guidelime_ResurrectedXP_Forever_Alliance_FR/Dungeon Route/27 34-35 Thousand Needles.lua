@@ -7,15 +7,15 @@ Guidelime.registerGuide([==[
 [OC][G 5.08,63.41 Wetlands]Aller au quai du port de Menethil \\ (ignorer si vous êtes déjà à Tanaris) \\ (ignorer si vous êtes déjà aux Mille Pointes) \\ (ignorer si vous êtes déjà aux Tarides)
 [OC][L 5.08,63.41 Wetlands]Prendre le bateau vers Theramore \\ Monter votre *Secourisme* en attendant \\ (ignorer si vous êtes déjà à Tanaris) \\ (ignorer si vous êtes déjà aux Mille Pointes) \\ (ignorer si vous êtes déjà aux Tarides)
 [G 67.48,51.3 Dustwallow Marsh]Parler à *Baldruc* \\ Prendre le [P Theramore] Point de vol[TAR4321-]
+[G 66.44,51.46 Dustwallow Marsh]Parler à *Helenia Olden* \\ Acheter 3 *Epices apaisantes* chez elle \\ Récupérer [CI3713,3][TAR4897-]
 [A Hunter][G 67.8,49.8 Dustwallow Marsh]Parler à *Jensen Farran* \\ [V]Racheter *Flèches rasoir* si nécessaire[TAR4892-]
 [G 67.88,48.24 Dustwallow Marsh]Parler à *Greffier Lendry* à l'étage du donjon \\ Rendre [QT1302 James Hyal]
 [G 67.92,48.54 Dustwallow Marsh]Parler à *Commandant Samaul* \\ Rendre [QT1264 Un diplomate a disparu] \\ Accepter [QA1265 Un diplomate a disparu]
 [A Hunter][OC][G 66,45.5 Dustwallow Marsh]Aller à l'endroit indiqué
-[A Hunter][OC][L 66,45.5 Dustwallow Marsh]Parler à *Michael* \\ Reprendre votre familier à l'écurie. Penser à utiliser *Dressage des bêtes* pour lui apprendre *Morsure (rang 5)*[TAR10047-]
+[A Hunter][OC][L 66,45.5 Dustwallow Marsh]Parler à *Michael* \\ If you still have the temporary *Plains Creeper*, abandon only that pet once you have learned *Bite (Rank 5)* \\ Withdraw your regular pet from the Stable. Remember to use *Beast Training* to teach it *Bite (Rank 5)*[TAR10047-]
 [G 66.59,45.22 Dustwallow Marsh]Parler à *Janene l'aubergiste* \\ Lier votre pierre de foyer à [S Theramore][TAR6272-]
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][G 66.46,45.15 Dustwallow Marsh]Parler à *Fiora Grandes-oreilles* \\ Accepter [QA1135 Le venin de Haut-perchoir] \\ (ignorer si vous êtes au-dessus du niveau 33 : cocher l'étape)
 [A Hunter,Rogue][G 66.46,45.15 Dustwallow Marsh]Parler à *Fiora Grandes-oreilles* \\ Accepter [QA1135 Le venin de Haut-perchoir] \\ (ignorer si vous êtes au-dessus du niveau 34 : cocher l'étape)
-[G 66.44,51.46 Dustwallow Marsh]Parler à *Helenia Olden* \\ Acheter 3 *Epices apaisantes* chez elle \\ Récupérer [CI3713,3][TAR4897-]
 [G 59.72,41.17 Dustwallow Marsh][G 59.65,41.24 Dustwallow Marsh]Se rendre à la tour de Sentry Point \\ Parler à *Archimage Tervosh* \\ Rester en ligne de vue de *de l'archimage Tervosh* : il vous buffer avec *Défense de Proudmoore*, qui donne 10 d'endurance et 40 d'armure \\ [QC1265,1 Un diplomate a disparu] \\ Rendre [QT1265 Un diplomate a disparu] \\ Accepter [QA1266 Un diplomate a disparu]
 [G 55.44,26.27 Dustwallow Marsh]Parler à *Jarl "Oeil-des-marais"* \\ Accepter [QA1218 Epices apaisantes] \\ Rendre [QT1218 Epices apaisantes]
 [G 55.44,25.92 Dustwallow Marsh]Cliquer sur *Poussière libre* \\ Accepter [QA1219 Le rapport orc]
@@ -47,8 +47,8 @@ Utiliser *Journal d'Henrig Lonebrow* pour lancer la quête \\ Accepter [QA1100 J
 [G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Rendre [QT1110 Pièces de chariot explosif] \\ Accepter [QA1111 Maître des quais Dizzywig] \\ Accepter [QA5762 Hemet Nesingwary]
 [OC][G 51.01,29.35,150 Tanaris]Se rendre à Tanaris
 [G 51.01,29.34 Tanaris]Parler à *Bera Martel-de-pierre* \\ Prendre le [P Tanaris] Point de vol[TAR7823-]
-[A Warrior,Rogue][OC]Retourner à l'auberge [H Theramore] \\ Acheter de la nourriture si nécessaire
-[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Theramore] \\ Acheter nourriture/eau si nécessaire
+[A Warrior,Rogue]Retourner à l'auberge [H Theramore] \\ Acheter de la nourriture si nécessaire \\ If you are already in Theramore or cannot use your Hearthstone, tick this step.
+[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Theramore] \\ Acheter nourriture/eau si nécessaire \\ If you are already in Theramore or cannot use your Hearthstone, tick this step.
 [G 66.46,45.15 Dustwallow Marsh]Parler à *Fiora Grandes-oreilles* \\ Rendre [QT1135 Le venin de Haut-perchoir]
 [OC][G 68.23,48.82,25 Dustwallow Marsh]Monter à l'étage du donjon
 [G 68.12,48.2 Dustwallow Marsh]Parler à *Lieutenant de Theramore* \\ Rendre [QT1219 Le rapport orc] \\ Accepter [QA1220 Le capitaine Vimaire]

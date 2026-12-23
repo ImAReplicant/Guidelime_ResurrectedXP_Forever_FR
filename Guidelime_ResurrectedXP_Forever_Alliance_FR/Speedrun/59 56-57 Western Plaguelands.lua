@@ -7,12 +7,13 @@ Guidelime.registerGuide([==[
 [OC][L 55.49,47.73 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Austrivage \\ (ignorer si vous êtes déjà dans les contreforts de Hillsbrad) \\ (ignorer si vous êtes déjà aux Maleterres de l'Ouest)[TAR1573-]
 [G 51.17,58.93 Hillsbrad Foothills]Parler à *Anderson l'aubergiste* \\ Lier votre pierre de foyer à [S Southshore][TAR2352-]
 [A Hardcore][OC][G 49.34,52.27 Hillsbrad Foothills]Aller à l'endroit indiqué
-[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F]Maleterres de l'Ouest[TAR2432-]
+[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F Western Plaguelands][TAR2432-]
 [A Softcore][OC][G 39.46,81.23,100 Alterac Mountains]Se diriger vers *Lieutenant Haggerdin* dans les monts Alterac
 [A Softcore][G 39.46,81.23 Alterac Mountains]Parler à *Lieutenant Haggerdin* \\ Rendre [QT7261 L'impératif souverain]
 [OC][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers les Maleterres de l'Ouest \\ (uniquement si vous êtes à Austrivage)[TAR2432-]
 [A Softcore][OC][G 42.7,84.03 Western Plaguelands]Se rendre aux Maleterres de l'Ouest
 [G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage] \\ (nécessite d'avoir d'abord rendu l'une des trois quêtes d'annonce de capitale *Un appel aux armes : les Maleterres*, Hurlevent, Forgefer ou Darnassus)
+[G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Rendre [QT6028 Le rapport de Long-guet]
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA5401 Brevet de l'Aube d'argent] \\ Rendre [QT5401 Brevet de l'Aube d'argent]
 [O][L 42.97,83.55 Western Plaguelands]Au niveau 55 ou plus, parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA92842 Un cousin à l'étranger]
 [OC]Équiper *Brevet de l'Aube d'argent* pour commencer à récolter *Brevet de l'Aube d'argent*[UI12846-]

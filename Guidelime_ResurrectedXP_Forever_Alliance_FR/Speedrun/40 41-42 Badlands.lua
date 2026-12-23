@@ -21,8 +21,30 @@ Guidelime.registerGuide([==[
 [OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Déposer les objets suivants à la banque : \\ *Lance-hydroglycérine* \\ *Plan de Kravel* \\ *Echantillon de gemme elfique* \\ *Tiare de Perenolde* \\ *Tomes d'Alterac*[TAR2461-]
 [OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer les objets suivants de votre banque : \\ 9 *Perles bleues* (si vous les avez) \\ *Ailes de busard* (si vous en avez) \\ *Lettre de Féplouf Zéboulon*[TAR2461-]
 [OC][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter ce qui suit à l'hôtel des ventes. Cette étape est facultative et vous permettra de faire quelques quêtes en plus si vous avez les objets \\ *Perle bleue* \\ *Huile glaciale* \\ *Gyrochronatome* (ne l'acheter pas sans *Huile glaciale*) \\ *Brassards guillochés en bronze* (ne l'acheter pas sans *Gyrochronatome* et *Huile glaciale*) \\ *Potion de soins* et *Potion d'invisibilité inférieure* (ne les acheter pas sans *Gyrochronatome* et *Huile glaciale*) \\ Récupérer [CI4611,9] \\ Récupérer [CI3829,1] \\ Récupérer [CI4389,1] \\ Récupérer [CI2868,1] \\ Récupérer [CI929,1] \\ Récupérer [CI3823,1][TAR9859-][TAR8720-][TAR8671-]
-[A Human,NightElf,Dwarf,Gnome][OC][G 55.5,47.74 Ironforge]Aller à l'endroit indiqué
-[A Human,NightElf,Dwarf,Gnome][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
+[A Dwarf,Warrior,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 15.08,86 Ironforge]If this is an alt character and you have over 90 gold total on your account, send yourself gold and travel to Dun Morogh to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (ignorer si vous connaissez déjà Apprentice Riding)
+[A Gnome,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][G 15.08,86 Ironforge]If this is an alt character and you have over 90 gold total on your account, send yourself gold and travel to Dun Morogh to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (ignorer si vous connaissez déjà Apprentice Riding)
+[A Gnome,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 49.15,48.13 Dun Morogh]Parler à *Binjy Siffleplume* \\ [T]Apprendre *Apprentice Riding* \\ (Only if you are in Dun Morogh)[TAR7954-]
+[A Dwarf,Warrior,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 63.94,50.09 Dun Morogh]Parler à *Ultham Corne-de-fer* \\ [T]Apprendre *Apprentice Riding* \\ (Only if you are in Dun Morogh)[TAR4772-]
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC]Don't fly yet! \\ If this is an alt character and you have over 90 gold total on your account, send yourself gold and fly to Redridge to acquire your mount \\ If you do not have enough gold and cannot afford this, skip these three steps \\ (ignorer si vous connaissez déjà Apprentice Riding)
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers les Carmines \\ (ignorer si vous connaissez déjà Apprentice Riding)[TAR1573-]
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC][L 84.32,64.87 Elwynn Forest]Parler à *Randal Hunter* \\ [T]Apprendre *Apprentice Riding* \\ (Only if you are in Elwynn Forest)[TAR4732-]
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC][L 25.5,59.42 Redridge Mountains]Se rendre aux Carmines \\ (Only if you are in Elwynn Forest)
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le vol vers Loch Modan \\ (uniquement si vous êtes aux Carmines)[TAR931-]
+[A Human,Mage][OC]Se téléporter à Hurlevent \\ If this is an alt character and you have over 90 gold total on your account, send yourself gold to acquire your mount \\ If you do not have enough gold and cannot afford this, skip these three steps \\ (ignorer si vous connaissez déjà Apprentice Riding)
+[A Human,Mage][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers les Carmines (Comté-du-Lac) \\ (ignorer si vous connaissez déjà Apprentice Riding)[TAR352-]
+[A Human,Mage][OC][L 84.32,64.87 Elwynn Forest]Parler à *Randal Hunter* \\ [T]Apprendre *Apprentice Riding* \\ (Only if you are in Elwynn Forest)[TAR4732-]
+[A Human,Mage][OC]Se téléporter à Forgefer
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
+[A Dwarf,Warrior,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
+[A Gnome,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
+[A Human,Paladin,Warlock][OC][G 55.5,47.74 Ironforge]Aller à l'endroit indiqué
+[A Human,Paladin,Warlock][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
+[A NightElf][OC][G 55.5,47.74 Ironforge]Aller à l'endroit indiqué
+[A NightElf][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
+[A Dwarf,Paladin][OC][G 55.5,47.74 Ironforge]Aller à l'endroit indiqué
+[A Dwarf,Paladin][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
+[A Gnome,Warlock][OC][G 55.5,47.74 Ironforge]Aller à l'endroit indiqué
+[A Gnome,Warlock][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
 [A Skyborne][OC][G 53.5,34.9 Dun Morogh]Sortir de Forgefer
 [A Skyborne][OC][G 16.49,58.42,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 20.75,64.33,20 Loch Modan][G 21.39,66.36,20 Loch Modan]Suivre les points de passage lime dans l'ordre
 [A Skyborne][OC][G 21.5,67.84 Loch Modan]Passer par le col de la porte sud vers Loch Modan
@@ -55,14 +77,11 @@ Guidelime.registerGuide([==[
 [OC][L 49.26,68.22 Badlands]Fouiller *Piolet en parfait état* au sol \\ [QC97617,3 Contrôles de sécurité]
 [G 49.58,66.66 Badlands]Tuer *Murdaloc* et *Troggs Cavepierres*. Les fouiller pour leurs *Artéfacts non étudiés* \\ Ils peuvent aussi lâcher un *Dessin primitif*. L'utiliser pour lancer la quête. Ne pas s'inquiéter si vous ne le trouvez pas maintenant \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc] \\ [QC97617,1 Contrôles de sécurité] \\ Récupérer 1x *Dessin primitif* \\ Accepter *Terreur des cieux désertiques* (facultatif)[UI211269-]
 [G 49.26,68.22 Badlands]Fouiller *Piolet en parfait état* au sol \\ [QC97617,3 Contrôles de sécurité]
-[OC][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT687 Theldurin l'Egaré] \\ Accepter [QA692 Les fragments perdus] \\ Accepter [QA709 La solution à la malédiction]
+[OC][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT687 Theldurin l'Egaré] \\ Accepter [QA692 Les fragments perdus]
 [OC][L 54.66,83.91 Badlands]Tuer *Elémentaires de roche enragés*. Les fouiller pour leurs *Fragments de parchemin* \\ Si vous êtes aussi sur *Indurium*, tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres* pour leur *Indurium*. \\ Faire cette étape en allant de *Elémentaires de roche* à *Troggs* \\ [QC692,1 Les fragments perdus] \\ [QC692,2 Les fragments perdus] \\ [QC692,3 Les fragments perdus]
 [O][G 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Rendre [QT692 Les fragments perdus]
 [G 53,72.2,50 Badlands]Tuer *Briseurs d'os Cavepierres* et *Chamans Cavepierres*. Les fouiller pour leur *Indurium* \\ [QC1108,1 Indurium]
 [G 42.22,52.69 Badlands]Parler à *Martek l'Exilé* \\ Rendre [QT1108 Indurium] \\ Accepter [QA1137 Des nouvelles pour Fizzle] \\ Vous devrez peut-être attendre la fin du roleplay avant d'accepter *Des nouvelles pour Fizzle*.
-[O][L 39.32,18.82 Badlands]Si vous avez pris *La solution à la malédiction*, ouvrir *Coffre ancien* devant l'instance d'Uldaman et fouiller *Tablette de Ryun'eh*. \\ [QC709,1 La solution à la malédiction]
-[O][L 51.39,76.87 Badlands]Apporter *Tablette de Ryun'eh* à *Theldurin l'Egaré*. \\ Rendre [QT709 La solution à la malédiction]
-[O][L 51.39,76.87 Badlands]Parler à *Theldurin l'Egaré* \\ Accepter [QA727 Aller à Forgefer chercher le « Sommaire de Yagyin »]
 [OC][G 54.62,12.85 Badlands]Parler à *Dorgaron* \\ Rendre [QT97617 Contrôles de sécurité]
 [A IT3829][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA713 La tête froide l'emporte toujours] \\ Rendre [QT713 La tête froide l'emporte toujours]
 [A IT4389][O][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA714 Un Gyro... quoi ?] \\ Rendre [QT714 Un Gyro... quoi ?]
@@ -82,7 +101,7 @@ Guidelime.registerGuide([==[
 [O][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA734 Grandes difficultés]
 [OC][L 25.82,44.24 Badlands]Parler à *Lucien Torsaclef* \\ Rendre [QT734 Grandes difficultés] \\ Accepter [QA777 Grandes difficultés]
 [A IT2868][OC]Parler à *Lucien Torsaclef* \\ Accepter [QA716 Mieux est la pierre que le tissu] \\ Rendre [QT716 Mieux est la pierre que le tissu]
-[O][L 25.82,44.24 Badlands]Si vous avez rendu *Un Gyro... quoi ?* et possédez à la fois *Potion de soins* et *Potion d'invisibilité inférieure*, accepter *Pierre liquide* auprès de *Lucien Torsaclef*. Cocher ce rappel si vous avez déjà la quête ou voulez la passer.
+[A IT3823][O][L 25.82,44.24 Badlands]Si vous avez rendu *Un Gyro... quoi ?* et possédez à la fois *Potion de soins* et *Potion d'invisibilité inférieure*, accepter *Pierre liquide* auprès de *Lucien Torsaclef*. Cocher ce rappel si vous avez déjà la quête ou voulez la passer.
 [O][L 25.82,44.24 Badlands]Donner les deux potions à *Lucien Torsaclef*. \\ Rendre [QT715 Pierre liquide]
 [O][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT777 Grandes difficultés] \\ Accepter [QA778 Grandes difficultés]
 [O][L 26.07,46.69 Badlands]Tuer *Gardien Fam'retor*. Le fouiller pour ses *Menottes* \\ [QC778,1 Grandes difficultés]
@@ -107,5 +126,4 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 33.94,50.95 Loch Modan][TAR1572-]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer]
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
-[O][L 50.83,5.62 Ironforge]Une fois à Forgefer, passer par Forlorn Cavern et parler à *Gerrig Poigne-d'os* \\ Rendre [QT727 Aller à Forgefer chercher le « Sommaire de Yagyin »]
 ]==], "RestedXP Forever Speedrun (A) FR")

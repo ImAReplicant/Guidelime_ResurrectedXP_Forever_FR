@@ -12,7 +12,6 @@ Guidelime.registerGuide([==[
 [G 10.69,60.95 Wetlands]Talk to *Innkeeper Helbrek* \\ Set your Hearthstone to [S Menethil Harbor][TAR1464-]
 [G 10.69,60.95 Wetlands]Talk to *Innkeeper Helbrek* \\ Buy a *Flagon of Dwarven Honeymead* from him \\ Restock on Food and Water if necessary \\ Buy some extra *Mutton Chops* to serve as pet food if needed \\ [QC288,1 The Third Fleet]
 [G 10.84,60.44 Wetlands]Talk to *Archaeologist Flagongut* up stairs \\ Turn in [QT942 The Absent Minded Prospector] \\ Accept [QA943 The Absent Minded Prospector]
-[G 10.84,60.44 Wetlands]Talk to *Archaeologist Flagongut* up stairs \\ Accept [QA943 The Absent Minded Prospector]
 [G 10.5,60.2 Wetlands]Talk to *Samor Festivus* upstairs \\ [V]Buy as many *Healing Potions* that are available \\ This is a limited supply item. Skip this step if *Samor Festivus* doesn't have any[TAR1457-]
 [G 10.89,59.66 Wetlands]Talk to *First Mate Fitzsimmons* \\ Turn in [QT288 The Third Fleet]
 [G 11,58.6 Wetlands]Talk to *Edwina Monzor*. [V]Restock your quiver with *Sharp Arrows* below level 25. If you are nearly 25, you can buy *Razor Arrows* for later. From level 25, fill your quiver with *Razor Arrows* and right-click them to equip them. Skip this visit if you are already stocked.[TAR1462-]

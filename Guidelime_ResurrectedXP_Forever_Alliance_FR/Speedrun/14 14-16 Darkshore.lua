@@ -55,7 +55,8 @@ Guidelime.registerGuide([==[
 [A NightElf,Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus [F]Teldrassil \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous êtes déjà à Teldrassil)[TAR11800-]
 [A NightElf,Druid][G 56.25,92.44 Teldrassil]Parler à *Nessa Chantelombre* \\ Rendre [QT6343 Retourner à Nessa]
 [A NightElf,Druid][OC][G 55.95,89.88 Teldrassil]Prendre le portail violet vers Darnassus
-[A NightElf,Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT6001 Corps et cœur] \\ Apprendre vos sorts de classe
+[A NightElf,Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT6001 Corps et cœur]
+[A NightElf,Druid][O][L 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ [T]Apprendre vos sorts de classe \\ Tick this step if you skip the training.[TAR4217-]
 [A NightElf,Druid][OC][G 28.52,39.89 Darnassus]Traverser le portail violet vers le village de Rut'theran \\ (ignorer si vous êtes déjà à Sombrivage)
 [A NightElf,Druid][OC][G 58.4,94.02 Teldrassil]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Sombrivage)
 [A NightElf,Druid][OC][L 58.4,94.02 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F Auberdine][TAR3838-]
@@ -73,8 +74,10 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Gnome,Skyborne][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Accepter [QA982 Océan profond, mer immense] \\ (à partir du niveau 13)
 [A NightElf,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Accepter [QA982 Océan profond, mer immense] \\ (à partir du niveau 13)
 [A IT5469>4][A Cooking10][G 37.7,40.7 Darkshore]Parler à *Alanndarian Chantenuit* \\ Accepter [QA2178 Brouet de trotteur] \\ Rendre [QT2178 Brouet de trotteur]
-[A NightElf,Rogue][OC][L 37.58,40.35 Darkshore]Parler à *Naram Longuegriffe* \\ [V]Acheter *Jambiya* chez lui si vous en avez les moyens \\ Récupérer 1x *Jambiya* \\ (si c'est une amélioration)[TAR4183-]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ [V]Acheter autant de *Petites sacoches marron* ou *Sacoches marrons en cuirs* que nécessaire chez lui[TAR4182-]
+[A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ [V]Acheter autant de *Petites sacoches marron* ou *Sacoches marrons en cuirs* que nécessaire chez lui[TAR4182-]
+[A Human,Dwarf,Gnome,Skyborne,Rogue][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ [V]Acheter autant de *Petites sacoches marron* ou *Sacoches marrons en cuirs* que nécessaire chez lui[TAR4182-]
+[A NightElf,Rogue][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ Acheter autant de *Petites sacoches marron* ou *Sacoches marrons en cuirs* que nécessaire chez lui[TAR4182-]
+[A NightElf,Rogue][OC][L 37.58,40.35 Darkshore]Parler à *Naram Longuegriffe* \\ Acheter *Jambiya* chez lui si vous en avez les moyens \\ Récupérer 1x *Jambiya* \\ (si c'est une amélioration)[TAR4183-]
 [A Hunter][OC][G 37.45,40.5 Darkshore]Parler à *Dalmond* à l'intérieur \\ [V]Acheter autant de *Petites sacoches marron* ou *Sacoches marrons en cuirs* que nécessaire chez lui \\ Acheter *Flèches aiguisées* ou *Balles lourdes* chez lui jusqu'à ce que votre carquois/sacoche à munitions soit plein[TAR4182-]
 [OC][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4761 Thundris Windweaver] \\ Accepter [QA4762 La Bondissante] \\ Accepter [QA954 Bashal'Aran] \\ Accepter [QA958 Les outils des Bien-nés] \\ (ignorer si vous êtes déjà niveau 16 ou plus)
 [OC][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT4761 Thundris Windweaver] \\ Accepter [QA4762 La Bondissante] \\ Accepter [QA954 Bashal'Aran] \\ (ignorer si vous êtes déjà niveau 18 ou plus)
@@ -112,7 +115,7 @@ Guidelime.registerGuide([==[
 [A Druid][OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est prête) \\ (uniquement si vous avez rendu Corps et cœur)
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Hunter][OC][L 37.7,43.39 Darkshore]Retourner à Auberdine \\ (uniquement si votre pierre de foyer est en recharge)
 [A NightElf,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 37.7,43.39 Darkshore]Retourner à Auberdine \\ (uniquement si votre pierre de foyer est en recharge)
-[A Druid][OC][G 37.7,43.39 Darkshore]Retourner à Auberdine
+[A Druid][G 37.7,43.39,90 Darkshore]Retourner à Auberdine
 [A Human,Dwarf,Gnome,Skyborne,Warrior][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade]
 [A NightElf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][G 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade]
 [A Human,Dwarf,Gnome,Skyborne,Hunter,Druid][OC][L 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* \\ Rendre [QT4811 Le cristal rouge] \\ Accepter [QA4812 Comme l'eau tombe en cascade] \\ (ignorer si vous êtes déjà niveau 14 ou plus)
@@ -186,12 +189,12 @@ Guidelime.registerGuide([==[
 [OC][G 39.28,43.12,6 Darkshore]Passer par ce point de passage
 [OC][G 39.16,43.19,6 Darkshore]Monter à l'étage
 [G 39.04,43.56 Darkshore]Parler à *Sentinelle Elissa Brise-stellaire* à l'étage \\ Accepter [QA965 La Tour d'Althalaxx]
-[A Cooking<50][A IT6889][O][G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ [V]Acheter *Épices douces* chez lui jusqu'à avoir au moins autant de *Épices douces* que de *Petits œufs* actuellement \\ Récupérer 50x *Épices douces* \\ Récupérer 50x *Petit œuf*[TAR6301-]
+[A Cooking1][A Cooking<50][A IT6889][O][G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ [V]Acheter *Épices douces* chez lui jusqu'à avoir au moins autant de *Épices douces* que de *Petits œufs* actuellement \\ Récupérer 50x *Épices douces* \\ Récupérer 50x *Petit œuf*[TAR6301-]
 [A NightElf][G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Acheter *Verroterie brillante* et trois *Asticots* chez lui. Vous en aurez bientôt besoin pour une quête à Hurlevent \\ Récupérer [CI6529,1] \\ Récupérer [CI6530,3][TAR6301-]
 [G 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Accepter [QA982 Océan profond, mer immense]
 [OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Main-d'acier* \\ Rendre [QT982 Océan profond, mer immense]
-[A Cooking<50][A IT6889][OC][G 37.51,41.67 Darkshore]Aller à l'endroit indiqué
-[A Cooking<50][A IT6889][L 37.51,41.67 Darkshore]Se diriger vers *Feu de camp* au sol \\ Commencer *Cuisine* *Œufs cuits aux herbes*. Le faire jusqu'à ce que votre *Cuisine* atteigne au moins le niveau 10 \\ Continuer à monter votre *Cuisine* jusqu'à épuisement des *Petits œufs* \\ Une quête du bois de la Pénombre exigera 50 ou plus en *Cuisine*. Vous pourrez aussi cuisiner sur le bateau bientôt \\ Cocher cette étape une fois tous les *Œufs cuits aux herbes* fabriqués
+[A Cooking1][A Cooking<50][A IT6889][OC][G 37.51,41.67 Darkshore]Aller à l'endroit indiqué
+[A Cooking1][A Cooking<50][A IT6889][L 37.51,41.67 Darkshore]Se diriger vers *Feu de camp* au sol \\ Commencer *Cuisine* *Œufs cuits aux herbes*. Le faire jusqu'à ce que votre *Cuisine* atteigne au moins le niveau 10 \\ Continuer à monter votre *Cuisine* jusqu'à épuisement des *Petits œufs* \\ Une quête du bois de la Pénombre exigera 50 ou plus en *Cuisine*. Vous pourrez aussi cuisiner sur le bateau bientôt \\ Cocher cette étape une fois tous les *Œufs cuits aux herbes* fabriqués
 [A IT5469>4][A Cooking10][G 37.7,40.7 Darkshore]Parler à *Alanndarian Chantenuit* \\ Accepter [QA2178 Brouet de trotteur] \\ Rendre [QT2178 Brouet de trotteur]
 [A Human,Dwarf,Gnome,Skyborne][OC][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT958 Les outils des Bien-nés]
 [A NightElf][OC][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT958 Les outils des Bien-nés]

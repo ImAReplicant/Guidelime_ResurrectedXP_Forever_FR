@@ -41,13 +41,16 @@ Guidelime.registerGuide([==[
 [A Warrior]Grind to [XP4-40]
 [A Warrior,Druid][G 59.31,41.09 Teldrassil]Talk to *Keina* \\ [V]Vendor your trash[TAR3589-]
 [A Hunter][G 59.31,41.09 Teldrassil]Talk to *Keina* \\ Make sure that you have 1 silver leftover after leaving the vendor to be able to afford *Serpent Sting* \\ [V]Buy 2 stacks of *Rough Arrows* \\ [V]Vendor your trash[TAR3589-]
-[A Warrior][G 59.64,38.44 Teldrassil]Talk to *Alyissia* \\ Turn in [QT3116 Simple Sigil] \\ Train your class spells
+[A Warrior][G 59.64,38.44 Teldrassil]Talk to *Alyissia* \\ Turn in [QT3116 Simple Sigil]
+[A Warrior][O][L 59.64,38.44 Teldrassil]Talk to *Alyissia* \\ [T]Train your class spells \\ Tick this step if you skip the training.[TAR3593-]
 [A Priest][O][L 59.6,40.7 Teldrassil]Talk to *Dellylah* \\ Vendor trash \\ Stock up to 25 *Refreshing Spring Water* total (buy what you can afford and tick this off after a partial purchase) \\ Collect [CI159,25][TAR6091-]
 Grind to [XP3]
 [G 57.81,41.65 Teldrassil]Talk to *Gilshalan Windwalker* \\ Accept [QA916 Webwood Venom]
 [A Hunter,Druid]Grind to [XP4-40]
-[A Druid][G 57.8,40.97,25 Teldrassil][G 58.63,40.29 Teldrassil]Ascend the Aldrassil Tree \\ Talk to *Mardant Strongoak* \\ Turn in [QT3120 Verdant Sigil] \\ Train *Moonfire*
-[A Hunter][G 57.8,40.97,25 Teldrassil][G 58.66,40.45 Teldrassil]Ascend the Aldrassil Tree \\ Talk to *Ayanna Everstride* \\ Turn in [QT3117 Etched Sigil] \\ Train Serpent Sting
+[A Druid][G 57.8,40.97,25 Teldrassil][G 58.63,40.29 Teldrassil]Ascend the Aldrassil Tree \\ Talk to *Mardant Strongoak* \\ Turn in [QT3120 Verdant Sigil]
+[A Druid][A MOONFIRE<1][O][L 58.63,40.29 Teldrassil]Talk to *Mardant Strongoak* \\ Train *Moonfire* \\ Tick this step if you skip the training.
+[A Hunter][G 57.8,40.97,25 Teldrassil][G 58.66,40.45 Teldrassil]Ascend the Aldrassil Tree \\ Talk to *Ayanna Everstride* \\ Turn in [QT3117 Etched Sigil]
+[A Hunter][A SERPENTSTING<1][O][L 58.66,40.45 Teldrassil]Talk to *Ayanna Everstride* \\ Train *Serpent Sting* \\ Tick this step if you skip the training.
 [A Druid][OC]Stop casting *Wrath* altogether! Only use *Melee* and *Moonfire* from now on! \\ Try to only Moonfire right after Meleeing to not reset your swing timer!
 [G 57.95,38.2,10 Teldrassil]Loot the *Moonpetal Lilies* on the ground \\ [QC3521,2 Iverron's Antidote]
 [G 56.8,31.7 Teldrassil]Kill *Webwood Spiders*. Loot them for their *Ichor* and *Venom Sacs* \\ [QC3521,3 Iverron's Antidote] \\ [QC916,1 Webwood Venom]
@@ -82,7 +85,8 @@ Grind to [XP3]
 [G 57.8,40.97,25 Teldrassil][G 59.06,39.45 Teldrassil]Ascend the Aldrassil Tree \\ Talk to *Tenaron Stormgrip* \\ Turn in [QT921 Crown of the Earth] \\ Accept [QA928 Crown of the Earth]
 [O][L 59.1,39.47 Teldrassil]Click on the *Book* to the left of *Tenaron*. \\ Accept [QA96630 The Adventurer] if offered. \\ Tick this reminder if the quest is unavailable or you are skipping it.
 [A Priest][OC][G 59.46,41.05 Teldrassil]Talk to *Janna Brightmoon* up stairs \\ [V]Vendor trash[TAR3590-]
-[A Priest][G 59.17,40.44 Teldrassil]Talk to *Shanda* up stairs \\ Turn in [QT3119 Hallowed Sigil] \\ Accept [QA97979 The Goddess Provides] \\ Accept [QA5622 In Favor of Elune] \\ Train your class spells
+[A Priest][G 59.17,40.44 Teldrassil]Talk to *Shanda* up stairs \\ Turn in [QT3119 Hallowed Sigil] \\ Accept [QA97979 The Goddess Provides] \\ Accept [QA5622 In Favor of Elune]
+[A Priest][O][L 59.17,40.44 Teldrassil]Talk to *Shanda* up stairs \\ [T]Train your class spells \\ Tick this step if you skip the training.
 [A Priest]Cast *Shadowmeld* and *Elune's Light* \\ [QC97979,1 The Goddess Provides] \\ [QC97979,2 The Goddess Provides]
 [A Priest][G 59.2,40.56 Teldrassil]Talk to *Shanda* \\ Turn in [QT97979 The Goddess Provides]
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Priest][OC][G 58.69,44.27 Teldrassil]Talk to *Conservator Ilthalaine* \\ Turn in [QT457 The Balance of Nature] (choose reward 2)

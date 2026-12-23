@@ -4,10 +4,10 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 32-33 Hautebrande/Arathi]
 [OC]Ce segment contient une longue session de farm : vous pouvez la remplacer par un run Gnomeregan
-[A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Forgefer)
-[A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Forgefer[TAR1571-]
 [OC]Abandonner *Cuir des hautes-terres* \\ Abandonner *Horreurs dans les hautes-terres* \\ Abandonner *Perdu dans les fourrés* \\ Abandonner *À la recherche de Lame-chantante*
-[A Shaman][OC][L 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* pour [T]apprendre vos sorts de classe. Au niveau 30 ou plus, accepter aussi *L'appel de l'air* si vous voulez passer par Refuge Pointe.[TAR258098-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Forgefer)
+[A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][G 50,50,480 Ironforge]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer][TAR1571-]
+[A Shaman][O][L 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* pour [T]train your class spells. At level 30 or higher, also accept *Call of Air* if you want to visit Refuge Pointe. Tick this step if you skip the training.[TAR258098-]
 [A Mage][A Teleport: Ironforge][A IT17031][OC]Se téléporter à Forgefer
 [A Mage][OC][L 9.49,59.69 Wetlands][L 69.2,30.7 Stormwind City]Si vous ne pouvez pas vous téléporter à Forgefer (sort ou rune de téléportation manquant), prendre le vol depuis *Shellei Brondir* au port de Menethil vers [F Forgefer] ou prendre le tram des profondeurs depuis Hurlevent.[TAR1571-]
 [A Mage][G 50,50,480 Ironforge]Arriver à Forgefer.
@@ -35,7 +35,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 49.64,44.47 Stormwind City]Parler à *Thomas* \\ *Thomas* se promène dans la cathédrale \\ Accepter [QA1274 Un diplomate a disparu]
 [A Druid][G 35.85,67.38 Stormwind City]Parler à *Sheldras Arbrelune* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous connaissez déjà Forme de voyage : cocher l'étape)[TAR5504-]
 [A Hunter][OC][L 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 30)[TAR5515-]
-[A Hunter][OC][L 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier \\ S'assurer que les résistances *Nature* et *Givre* de votre familier sont au maximum. Parler à *Karrina Mekenda* pour le réinitialiser si vous manquez de points d'apprentissage \\ (à partir du niveau 30)[TAR2879-]
+[A Hunter][OC][L 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ Apprendre les sorts de votre familier \\ S'assurer que les résistances *Nature* et *Givre* de votre familier sont au maximum. Parler à *Karrina Mekenda* pour le réinitialiser si vous manquez de points d'apprentissage \\ (à partir du niveau 30)[TAR2879-]
 [G 80.26,44.13,25 Stormwind City]Parler à *Evêque DeLavey* \\ Rendre [QT1274 Un diplomate a disparu] \\ Accepter [QA1241 Un diplomate a disparu]
 [A IT2794][G 77.07,30.21 Stormwind City]Parler à *Milton Sheaf* \\ Si vous avez trouvé *Un vieux livre d'histoire*, vous pouvez le rendre \\ Rendre [QA337-][QT337 Un vieux livre d'histoire] \\ Accepter [QA538 Austrivage][UI2794-]
 [A Hunter][OC][L 67.35,36.25 Stormwind City][T]Si vous passez niveau 30 en rendant les prochaines quêtes à Hurlevent, penser à apprendre vos sorts de classe et de familier[TAR5515-]
@@ -72,9 +72,9 @@ Guidelime.registerGuide([==[
 [G 84.6,69.37 Elwynn Forest]Parler à *Maréchal Haggard* \\ Rendre [QT74 La légende de Stalvan] \\ Accepter [QA75 La légende de Stalvan]
 [G 85.7,69.53 Elwynn Forest]Monter à l'étage de la maison \\ Ouvrir *Coffre du maréchal Haggard*. Le fouiller pour *Une page de journal décolorée* \\ [QC75,1 La légende de Stalvan]
 [G 84.6,69.37 Elwynn Forest]Parler à *Maréchal Haggard* \\ Rendre [QT75 La légende de Stalvan] \\ Accepter [QA78 La légende de Stalvan]
-[A Human,Paladin][G 72.59,51.42 Elwynn Forest]Utiliser *Symbole de vie* sur *Henze Faulk* \\ [QC1786,1 Le Tome de divinité][UI6866-]
-[A Human,Paladin][OC][G 72.59,51.42 Elwynn Forest]Parler à *Henze Faulk* \\ Rendre [QT1786 Le Tome de divinité] \\ Accepter [QA1787 Le Tome de divinité]
-[A Human,Paladin][OC][G 74.2,46.8,60 Elwynn Forest]Tuer *Sorciers-voleur défias*. Les fouiller pour *Script défias* \\ [QC1787,1 Le Tome de divinité]
+[A Human,Paladin][OC][L 72.59,51.42 Elwynn Forest]Utiliser *Symbole de vie* sur *Henze Faulk*[TAR6172-][UI6866-]
+[A Human,Paladin][G 72.59,51.42 Elwynn Forest]Parler à *Henze Faulk* \\ Rendre [QT1786 Le Tome de divinité] \\ Accepter [QA1787 Le Tome de divinité]
+[A Human,Paladin][G 74.2,46.8,60 Elwynn Forest]Tuer *Sorciers-voleur défias*. Les fouiller pour *Script défias* \\ [QC1787,1 Le Tome de divinité]
 [OC][G 28.1,31.4,100 Duskwood]Se diriger vers *Abercrombie* dans le bois de la Pénombre
 [OC]Tuer *Jeunes veuves noires* en allant vers *Abercrombie*. Les fouiller pour *Fioles de venin d'araignée* \\ Ne pas faire de détour pour valider cet objectif maintenant, vous le ferez plus tard \\ [QC101,2 Le Totem d'affliction]
 [G 28.11,31.47 Duskwood]Parler à *Abercrombie* \\ Rendre [QT159 Livrer le Suc] \\ Accepter [QA133 L'épouvantail à goules]
@@ -190,8 +190,8 @@ Guidelime.registerGuide([==[
 [A Warlock][G 39.24,84.96 Stormwind City]Parler à *Demisette Cloyce* \\ Ignorer cette étape si vous avez déjà pris la même quête à Forgefer \\ Accepter [QA4738 À la recherche de Menara Voidrender]
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent
 [A Paladin][G 49.71,48.63,10 Stormwind City][G 49.6,49.83 Stormwind City]Parler à *Arthur le Fidèle* \\ [T]Apprendre vos sorts de classe[TAR5491-]
-[A Human,Paladin][OC][G 49.53,44.98 Stormwind City]Parler à *Gazin Tenorm* \\ Rendre [QT1787 Le Tome de divinité] \\ Accepter [QA1788 Le Tome de divinité]
-[A Human,Paladin][OC][L 50.48,47.49 Stormwind City]Parler à *Duthorian Rall* \\ Rendre [QT1788 Le Tome de divinité]
+[A Human,Paladin][G 49.53,44.98 Stormwind City]Parler à *Gazin Tenorm* \\ Rendre [QT1787 Le Tome de divinité] \\ Accepter [QA1788 Le Tome de divinité]
+[A Human,Paladin][G 50.48,47.49 Stormwind City]Parler à *Duthorian Rall* \\ Rendre [QT1788 Le Tome de divinité]
 [A Priest][G 49.5,45.22 Stormwind City]Parler à *Frère Joshua* \\ [T]Apprendre vos sorts de classe[TAR5489-]
 [A IT2794][OC]Abandonner Des retrouvailles pour Mauren \\ Abandonner Fleur des cieux
 [A IT2794][O][L 77.88,48.94 Stormwind City]Parler à *Seigneur Baurles K. Wishock* \\ Rendre [QT336 Un noble brassage]
@@ -207,8 +207,8 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer \\ Monter votre *Secourisme* si besoin en attendant le tram
 [A Mage][OC]Se téléporter à Forgefer
 [G 67.91,17.5,25 Ironforge][G 69.93,21.25 Ironforge]Parler à *Roetten Martel-de-pierre* \\ *Roetten Martel-de-pierre* patrouille dans la salle des Explorateurs \\ Accepter [QA1453 Les affaires de Récupérateurs SA en Désolace]
-[A Leatherworking150][G 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Cape d'homme des collines* et *Rouleau d'étoffe de laine* pour une quête facultative à venir dans les contreforts de Hillsbrad \\ Acheter 4 *Minerai de pierre de sang inférieur* pour une quête facultative à venir dans la vallée de Strangleronce \\ Vous pouvez aussi fabriquer *Cape d'homme des collines* avec Travail du cuir \\ Ignorer cette étape si vous ne pouvez pas les obtenir \\ Récupérer [CI3719,1] \\ Récupérer [CI2997,1] \\ Récupérer [CI4278,4][TAR9859-][TAR8720-][TAR8671-]
-[A Leatherworking<150][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Cape d'homme des collines* et *Rouleau d'étoffe de laine* pour une quête facultative à venir dans les contreforts de Hillsbrad \\ Acheter 4 *Minerai de pierre de sang inférieur* pour une quête facultative à venir dans la vallée de Strangleronce \\ Ignorer cette étape si vous ne pouvez pas les obtenir \\ Récupérer [CI3719,1] \\ Récupérer [CI2997,1] \\ Récupérer [CI4278,4][TAR9859-][TAR8720-][TAR8671-]
+[A Leatherworking150][O][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Cape d'homme des collines* et *Rouleau d'étoffe de laine* pour une quête facultative à venir dans les contreforts de Hillsbrad \\ Acheter 4 *Minerai de pierre de sang inférieur* pour une quête facultative à venir dans la vallée de Strangleronce \\ Vous pouvez aussi fabriquer *Cape d'homme des collines* avec Travail du cuir \\ Récupérer [CI3719,1] \\ Récupérer [CI2997,1] \\ Récupérer [CI4278,4] \\ Tick this step when you are done, even if you did not buy everything.[TAR9859-][TAR8720-][TAR8671-]
+[A Leatherworking<150][O][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Cape d'homme des collines* et *Rouleau d'étoffe de laine* pour une quête facultative à venir dans les contreforts de Hillsbrad \\ Acheter 4 *Minerai de pierre de sang inférieur* pour une quête facultative à venir dans la vallée de Strangleronce \\ Récupérer [CI3719,1] \\ Récupérer [CI2997,1] \\ Récupérer [CI4278,4] \\ Tick this step when you are done, even if you did not buy everything.[TAR9859-][TAR8720-][TAR8671-]
 [A Shaman][OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan \\ (uniquement si vous êtes sur L'appel de l'eau)[TAR1573-]
 [A Shaman][OC][L 41.77,19.03 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT94505 L'appel de l'eau]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock,Druid][OC][L 55.5,47.7 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Les Paluns[TAR1573-]

@@ -21,8 +21,30 @@ Guidelime.registerGuide([==[
 [OC][L 35.9,60.17 Ironforge]Talk to *Bailey Stonemantle* \\ Deposit the following items into your bank: \\ *Seaforium Booster* \\ *Kravel's Scheme* \\ *Sample Elven Gem* \\ *Perenolde Tiara* \\ *Tomes of Alterac*[TAR2461-]
 [OC][L 35.9,60.17 Ironforge]Talk to *Bailey Stonemantle* \\ Withdraw the following items from your bank: \\ 9 *Blue Pearls* (If you have them) \\ *Buzzard Wings* (If you have any) \\ *Fizzle Brassbolts' Letter*[TAR2461-]
 [OC][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy the following from the Auction House. This step is optional and will allow you to complete a few extra quests if you have the items \\ *Blue Pearl* \\ *Frost Oil* \\ *Gyrochronatom* (Don't buy this unless you have a *Frost Oil*) \\ *Patterned Bronze Bracers* (Don't buy this unless you have a *Gyrochronatom* and *Frost Oil*) \\ *Healing Potion* and *Lesser Invisibility Potion* (Don't buy this unless you have a *Gyrochronatom* and *Frost Oil*) \\ Collect [CI4611,9] \\ Collect [CI3829,1] \\ Collect [CI4389,1] \\ Collect [CI2868,1] \\ Collect [CI929,1] \\ Collect [CI3823,1][TAR9859-][TAR8720-][TAR8671-]
-[A Human,NightElf,Dwarf,Gnome][OC][G 55.5,47.74 Ironforge]Go to the marked location
-[A Human,NightElf,Dwarf,Gnome][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan[TAR1573-]
+[A Dwarf,Warrior,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 15.08,86 Ironforge]If this is an alt character and you have over 90 gold total on your account, send yourself gold and travel to Dun Morogh to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (Skip this if you already know Apprentice Riding)
+[A Gnome,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][G 15.08,86 Ironforge]If this is an alt character and you have over 90 gold total on your account, send yourself gold and travel to Dun Morogh to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (Skip this if you already know Apprentice Riding)
+[A Gnome,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 49.15,48.13 Dun Morogh]Talk to *Binjy Featherwhistle* \\ [T]Train *Apprentice Riding* \\ (Only if you are in Dun Morogh)[TAR7954-]
+[A Dwarf,Warrior,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 63.94,50.09 Dun Morogh]Talk to *Ultham Ironhorn* \\ [T]Train *Apprentice Riding* \\ (Only if you are in Dun Morogh)[TAR4772-]
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC]Don't fly yet! \\ If this is an alt character and you have over 90 gold total on your account, send yourself gold and fly to Redridge to acquire your mount \\ If you do not have enough gold and cannot afford this, skip these three steps \\ (Skip this if you already know Apprentice Riding)
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to Redridge Mountains \\ (Skip this if you already know Apprentice Riding)[TAR1573-]
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC][L 84.32,64.87 Elwynn Forest]Talk to *Randal Hunter* \\ [T]Train *Apprentice Riding* \\ (Only if you are in Elwynn Forest)[TAR4732-]
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC][L 25.5,59.42 Redridge Mountains]Travel to Redridge Mountains \\ (Only if you are in Elwynn Forest)
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC][L 25.5,59.42 Redridge Mountains]Talk to *Ariena Stormfeather* \\ Fly to Loch Modan \\ (Only if you are in Redridge Mountains)[TAR931-]
+[A Human,Mage][OC]Teleport to Stormwind \\ If this is an alt character and you have over 90 gold total on your account, send yourself gold to acquire your mount \\ If you do not have enough gold and cannot afford this, skip these three steps \\ (Skip this if you already know Apprentice Riding)
+[A Human,Mage][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to Redridge Mountains (Lakeshire) \\ (Skip this if you already know Apprentice Riding)[TAR352-]
+[A Human,Mage][OC][L 84.32,64.87 Elwynn Forest]Talk to *Randal Hunter* \\ [T]Train *Apprentice Riding* \\ (Only if you are in Elwynn Forest)[TAR4732-]
+[A Human,Mage][OC]Teleport to Ironforge
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan[TAR1573-]
+[A Dwarf,Warrior,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan[TAR1573-]
+[A Gnome,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan[TAR1573-]
+[A Human,Paladin,Warlock][OC][G 55.5,47.74 Ironforge]Go to the marked location
+[A Human,Paladin,Warlock][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan[TAR1573-]
+[A NightElf][OC][G 55.5,47.74 Ironforge]Go to the marked location
+[A NightElf][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan[TAR1573-]
+[A Dwarf,Paladin][OC][G 55.5,47.74 Ironforge]Go to the marked location
+[A Dwarf,Paladin][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan[TAR1573-]
+[A Gnome,Warlock][OC][G 55.5,47.74 Ironforge]Go to the marked location
+[A Gnome,Warlock][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan[TAR1573-]
 [A Skyborne][OC][G 53.5,34.9 Dun Morogh]Exit Ironforge
 [A Skyborne][OC][G 16.49,58.42,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 20.75,64.33,20 Loch Modan][G 21.39,66.36,20 Loch Modan]Follow the lime waypoints in order
 [A Skyborne][OC][G 21.5,67.84 Loch Modan]Travel through the South Gate Pass into Loch Modan
@@ -55,14 +77,11 @@ Guidelime.registerGuide([==[
 [OC][L 49.26,68.22 Badlands]Loot the *Pristine Mattock* on the ground \\ [QC97617,3 Safety Checks]
 [G 49.58,66.66 Badlands]Kill *Murdaloc* and *Stonevault Troggs*. Loot them for their *Unstudied Artifacts* \\ They can also drop a *Primitive Drawing*. Use it to start the quest. Don't worry if you dont find it now \\ [QC739,1 Murdaloc] \\ [QC739,2 Murdaloc] \\ [QC97617,1 Safety Checks] \\ Collect 1x *Primitive Drawing* \\ Accept *Terror of the Desert Skies* (optional)[UI211269-]
 [G 49.26,68.22 Badlands]Loot the *Pristine Mattock* on the ground \\ [QC97617,3 Safety Checks]
-[OC][L 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Turn in [QT687 Theldurin the Lost] \\ Accept [QA692 The Lost Fragments] \\ Accept [QA709 Solution to Doom]
+[OC][L 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Turn in [QT687 Theldurin the Lost] \\ Accept [QA692 The Lost Fragments]
 [OC][L 54.66,83.91 Badlands]Kill *Enraged Rock Elementals*. Loot them for their *Scroll Fragments* \\ If you are also on *Indurium*, kill *Stonevault Bonesnappers* and *Stonevault Shamans* for their *Indurium*. \\ Complete this step while going between the *Rock Elementals* and *Troggs* \\ [QC692,1 The Lost Fragments] \\ [QC692,2 The Lost Fragments] \\ [QC692,3 The Lost Fragments]
 [O][G 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Turn in [QT692 The Lost Fragments]
 [G 53,72.2,50 Badlands]Kill *Stonevault Bonesnappers* and *Stonevault Shamans*. Loot them for their *Indurium* \\ [QC1108,1 Indurium]
 [G 42.22,52.69 Badlands]Talk to *Martek the Exiled* \\ Turn in [QT1108 Indurium] \\ Accept [QA1137 News for Fizzle] \\ You may have to wait for the roleplay to finish before accepting *News for Fizzle*.
-[O][L 39.32,18.82 Badlands]If you took *Solution to Doom*, open the *Ancient Chest* outside the Uldaman instance and loot the *Tablet of Ryun'eh*. \\ [QC709,1 Solution to Doom]
-[O][L 51.39,76.87 Badlands]Bring the *Tablet of Ryun'eh* to *Theldurin the Lost*. \\ Turn in [QT709 Solution to Doom]
-[O][L 51.39,76.87 Badlands]Talk to *Theldurin the Lost* \\ Accept [QA727 To Ironforge for Yagyin's Digest]
 [OC][G 54.62,12.85 Badlands]Talk to *Dorgaron* \\ Turn in [QT97617 Safety Checks]
 [A IT3829][G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA713 Coolant Heads Prevail] \\ Turn in [QT713 Coolant Heads Prevail]
 [A IT4389][O][G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA714 Gyro... What?] \\ Turn in [QT714 Gyro... What?]
@@ -82,7 +101,7 @@ Guidelime.registerGuide([==[
 [O][G 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Accept [QA734 This Is Going to Be Hard]
 [OC][L 25.82,44.24 Badlands]Talk to *Lucien Tosselwrench* \\ Turn in [QT734 This Is Going to Be Hard] \\ Accept [QA777 This Is Going to Be Hard]
 [A IT2868][OC]Talk to *Lucien Tosselwrench* \\ Accept [QA716 Stone Is Better than Cloth] \\ Turn in [QT716 Stone Is Better than Cloth]
-[O][L 25.82,44.24 Badlands]If you turned in *Gyro... What?* and have both a *Healing Potion* and a *Lesser Invisibility Potion*, accept *Liquid Stone* from *Lucien Tosselwrench*. Tick this reminder if you already have the quest or want to skip it.
+[A IT3823][O][L 25.82,44.24 Badlands]If you turned in *Gyro... What?* and have both a *Healing Potion* and a *Lesser Invisibility Potion*, accept *Liquid Stone* from *Lucien Tosselwrench*. Tick this reminder if you already have the quest or want to skip it.
 [O][L 25.82,44.24 Badlands]Give both potions to *Lucien Tosselwrench*. \\ Turn in [QT715 Liquid Stone]
 [O][L 25.95,44.87 Badlands]Talk to *Lotwil Veriatus* \\ Turn in [QT777 This Is Going to Be Hard] \\ Accept [QA778 This Is Going to Be Hard]
 [O][L 26.07,46.69 Badlands]Kill the *Fam'Retor Guardian*. Loot it for its *Shackles* \\ [QC778,1 This Is Going to Be Hard]
@@ -107,5 +126,4 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 33.94,50.95 Loch Modan][TAR1572-]Talk to *Thorgrum Borrelson* \\ Fly to [F Ironforge]
 [A Mage][OC]Teleport to Ironforge
 [A Mage][G 27.17,8.58 Ironforge]Talk to *Dink* \\ [T]Train your class spells[TAR7312-]
-[O][L 50.83,5.62 Ironforge]Once in Ironforge, visit the Forlorn Cavern and talk to *Gerrig Bonegrip* \\ Turn in [QT727 To Ironforge for Yagyin's Digest]
 ]==], "RestedXP Forever Speedrun (A)")

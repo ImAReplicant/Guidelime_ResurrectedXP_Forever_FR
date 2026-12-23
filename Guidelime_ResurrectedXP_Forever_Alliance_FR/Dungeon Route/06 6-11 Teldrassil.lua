@@ -11,7 +11,8 @@ Guidelime.registerGuide([==[
 [O][L 57.64,56.68 Teldrassil]Parler à *Lyreena Lamebrune* \\ Rendre [QT96606 Les grands espaces sauvages] \\ Accepter [QA96634 Introduction au camping : la cuisine] \\ (ignorer et cocher cette étape si vous avez déjà terminé *Introduction au camping : la cuisine* dans une autre zone de départ)
 [G 56.08,57.72 Teldrassil]Parler à *Syral Feuillelame* \\ S'assurer d'avoir un emplacement de sac libre avant d'accepter cette quête \\ Accepter [QA997 La terre de Denalan]
 [G 55.95,57.27 Teldrassil]Parler à *Athridas Mantelours* \\ Accepter [QA475 Une brise étrange]
-[A Priest][G 55.56,56.75 Teldrassil]Parler à *Laurna Clairematin* \\ Rendre [QT5622 Au service d'Elune] \\ Accepter [QA5621 Vêtements de la lune] \\ Apprendre vos sorts de classe
+[A Priest][G 55.56,56.75 Teldrassil]Parler à *Laurna Clairematin* \\ Rendre [QT5622 Au service d'Elune] \\ Accepter [QA5621 Vêtements de la lune]
+[A NightElf,Priest][O][L 55.56,56.75 Teldrassil]Parler à *Laurna Clairematin* \\ Apprendre vos sorts de classe \\ Tick this step once you have trained or if you skip it.[TAR3600-]
 [A Rogue][G 55.51,57.15 Teldrassil]Parler à *Aldia* à l'étage \\ Accepter [QA87288 Fourrures soyeuses de sabre-de-nuit] \\ Acheter et équiper *Dague de lancer équilibrée*
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 55.51,57.15 Teldrassil]Parler à *Aldia* à l'étage \\ Accepter [QA87288 Fourrures soyeuses de sabre-de-nuit]
 [G 55.57,56.95 Teldrassil]Parler à *Tallonkai Viveracine* au sommet de l'arbre \\ Accepter [QA932 Haine folle] \\ Accepter [QA2438 Le Capturêve d'émeraude]
@@ -54,7 +55,8 @@ Guidelime.registerGuide([==[
 [O]Tuer *Sabres-de-nuit*. Les fouiller pour leurs *Crocs* et *Peaux* \\ [QC87288,1 Fourrures soyeuses de sabre-de-nuit]
 [OC][L 56.08,57.72 Teldrassil]Parler à *Syral Feuillelame* \\ Accepter [QA489 En quête de rédemption !]
 [G 55.95,57.27 Teldrassil]Parler à *Athridas Mantelours* \\ Rendre [QT476 La corruption des Pins-tordus]
-[A Priest][G 55.56,56.75 Teldrassil]Parler à *Laurna Clairematin* \\ Rendre [QT5621 Vêtements de la lune] \\ Apprendre vos sorts de classe
+[A Priest][G 55.56,56.75 Teldrassil]Parler à *Laurna Clairematin* \\ Rendre [QT5621 Vêtements de la lune]
+[A NightElf,Priest][O][L 55.56,56.75 Teldrassil]Parler à *Laurna Clairematin* \\ Train any class spells you still need \\ Tick this step once you have trained or if you skip it.[TAR3600-]
 [OC][L 55.51,57.15 Teldrassil]Parler à *Aldia* à l'étage \\ Rendre [QT87288 Fourrures soyeuses de sabre-de-nuit]
 [G 55.57,56.95 Teldrassil]Parler à *Tallonkai Viveracine* au sommet de l'arbre \\ Rendre [QT2438 Le Capturêve d'émeraude] \\ Accepter [QA2459 Ferocitas le Mangeur de rêves]
 [A Hunter][OC][L 55.89,59.21 Teldrassil]Parler à *Jeena Archeplume* \\ Acheter et équiper *Arc recourbé en bois de corne* si vous en avez les moyens (2 pièces d'argent et 85 de cuivre), sinon ignorer cette étape \\ Récupérer [CI2506,1] \\ (si c'est une amélioration)[TAR3610-]
@@ -97,8 +99,8 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 43.5,68.42 Teldrassil]Aller à l'endroit indiqué
 [A Softcore][OC][L 43.5,68.42 Teldrassil]Mourir et réapparaître au cimetière de Dolanaar
 [G 56.14,61.71 Teldrassil]Parler à *Corithras Ragelune* \\ Rendre [QT933 La couronne de la Terre] \\ Accepter [QA7383 La couronne de la Terre]
-[A Druid][OC][L 55.95,61.57 Teldrassil]Parler à *Kal* \\ Ignorer cette étape si vous avez déjà appris les sorts de niveau 8 \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 8)[TAR3602-]
 [O][L 57.12,61.3 Teldrassil]Parler à *Zarrin* \\ Rendre [QT96634 Introduction au camping : la cuisine] \\ (ignorer et cocher cette étape si vous n'avez pas pris *Introduction au camping : la cuisine* de Teldrassil parce que vous avez terminé l'introduction de cuisine d'une autre zone)
+[A Druid][OC][L 55.95,61.57 Teldrassil]Parler à *Kal* \\ Ignorer cette étape si vous avez déjà appris les sorts de niveau 8 \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 8)[TAR3602-]
 [G 57.12,61.3 Teldrassil]Parler à *Zarrin* \\ Apprendre Cuisine \\ Accepter [QA4161 Une recette kaldorei] \\ Rendre [QT4161 Une recette kaldorei]
 [A IT6889][A Cooking1][L 57.2,61.2 Teldrassil]Parler à *Nyoma* \\ Acheter 5 *Épices douces* chez elle, utiliser *Cuisine* pour cuisiner *Œufs cuits aux herbes* jusqu'à épuisement des *Petits œufs* \\ Récupérer 5x *Épices douces*[TAR4265-]
 [A IT6888][OC]Manger *Œufs cuits aux herbes* pendant 10 secondes pour obtenir un buff de +5% d'expérience sur les kills pendant 15 minutes. \\ Penser à réappliquer ce buff de nourriture quand il expire
@@ -167,9 +169,9 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 38.18,21.64 Darnassus]Parler à *Rellian Vertecime* \\ Rendre [QT922 Rellian Greenspyre] \\ Accepter [QA923 Tumeurs]
 [A NightElf,Priest,Druid][OC][L 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* \\ Rendre [QT940 Teldrassil] \\ Accepter [QA952 Bosquet des Anciens] \\ (ignorer si vous êtes déjà niveau 10 ou plus)
 [A NightElf,Druid][OC][L 34.59,7.44 Darnassus]Parler à *Denatharion* \\ Accepter [QA5923 Écouter l'appel]
-[A NightElf,Druid][OC][L 35.38,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* au niveau intermédiaire \\ Rendre [QT5923 Écouter l'appel] \\ Accepter [QA5921 Reflet-de-Lune] \\ Apprendre vos sorts de classe
-[A NightElf,Druid][OC][L 35.38,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* au niveau intermédiaire \\ Accepter [QA5921 Reflet-de-Lune] \\ Apprendre vos sorts de classe
+[A NightElf,Druid][OC][L 35.38,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* au niveau intermédiaire \\ Rendre [QT5923 Écouter l'appel] \\ Accepter [QA5921 Reflet-de-Lune]
 [A NightElf,Druid][G 35.38,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* au niveau intermédiaire \\ Accepter [QA5921 Reflet-de-Lune]
+[A NightElf,Druid][O][L 35.38,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* au niveau intermédiaire \\ Apprendre vos sorts de classe \\ Tick this step once you have trained or if you skip it.[TAR4217-]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 40.6,89.6 Darnassus]Parler à *Sentinelle Dalia Lamesoleil* \\ Accepter [QA98067 Regard des Sentinelles]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Parler à *Prêtresse A'moora* à l'étage \\ Accepter [QA2518 Les larmes de la Lune]
 [A Priest][L 39.52,81.2 Darnassus]Parler à *Prêtresse Alathea* à l'étage \\ Accepter et rendre *Etoiles d'Elune* pour apprendre *Eclats stellaires* (cocher une fois fait)[TAR11401-]
@@ -194,7 +196,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 56.31,59.49 Teldrassil]Parler à *Shalomon* \\ Acheter et équiper *Bâton de marche* si vous en avez les moyens (5 pièces d'argent et 4 de cuivre), sinon ignorer cette étape \\ Récupérer [CI2495,1] \\ (si c'est une amélioration)[TAR3609-]
 [A Hunter][G 55.89,59.21 Teldrassil]Parler à *Jeena Archeplume* \\ [V]Acheter 4 piles de *Flèches aiguisées*. Les équiper dès le niveau 10[TAR3610-]
 [A Warrior,Hunter,Rogue][OC][L 51.9,56.4 Teldrassil]Trouver la prêtresse de la Lune Amara, elle patrouille sur la route à l'ouest de Dolanaar \\ Parler à *Prêtresse de la lune Amara* \\ Rendre [QT487 La route de Darnassus] \\ (ignorer si vous êtes niveau 10 ou à au moins 56% du chemin du niveau 9 vers 10)
-[A Hunter][OC][L 56.68,59.49 Teldrassil]Parler à *Dazalar* \\ Accepter [QA6063 Dompter la bête] \\ Apprendre vos sorts de niveau 10 \\ (à partir du niveau 10)
+[A Hunter][OC][L 56.68,59.49 Teldrassil]Parler à *Dazalar* \\ Accepter [QA6063 Dompter la bête] \\ (à partir du niveau 10)
 [A Hunter][OC][L 59.9,58.8 Teldrassil]Utiliser *Bâtonnet de domptage* sur un *Rôdeuse Tissebois* \\ [QC6063,1 Dompter la bête] \\ (à partir du niveau 10)[UI15921-]
 [A Hunter][OC][L 56.68,59.49 Teldrassil]Parler à *Dazalar* \\ Rendre [QT6063 Dompter la bête] \\ Accepter [QA6101 Dompter la bête] \\ (à partir du niveau 10)
 [G 56.14,61.71 Teldrassil]Parler à *Corithras Ragelune* \\ Rendre [QT7383 La couronne de la Terre] \\ Accepter [QA935 La couronne de la Terre]
@@ -213,9 +215,11 @@ Guidelime.registerGuide([==[
 [OC][L 55.33,56.8 Teldrassil]Parler à *Byancie* \\ Rendre [QT99050 La bonté du Grand arbre] \\ Accepter [QA99073 Soulager le mal] \\ (ignorer si vous êtes déjà niveau 10 ou plus)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 55.51,57.15 Teldrassil]Parler à *Aldia* à l'étage \\ Rendre [QT87288 Fourrures soyeuses de sabre-de-nuit]
 [A Druid][O][L 55.51,57.15 Teldrassil]Parler à *Aldia* à l'étage \\ Rendre [QT87288 Fourrures soyeuses de sabre-de-nuit]
-[A Warrior][G 56.22,59.2 Teldrassil]Parler à *Kyra Lamevent* \\ Accepter [QA1684 Elanaria] \\ Apprendre vos sorts de classe
+[A Warrior][G 56.22,59.2 Teldrassil]Parler à *Kyra Lamevent* \\ Accepter [QA1684 Elanaria]
+[A Warrior][O][L 56.22,59.2 Teldrassil]Parler à *Kyra Lamevent* \\ Apprendre vos sorts de niveau 10 \\ Tick this step once you have trained or if you skip it.[TAR3598-]
 [A Rogue][G 56.38,60.14 Teldrassil]Parler à *Jannok Chantebrise* \\ [T]Apprendre vos sorts de classe \\ Apprendre *Débiter* \\ Apprendre aussi *Vol à la tire*, nécessaire pour votre quête de voleur niveau 10[TAR3599-]
-[A Hunter][G 56.68,59.49 Teldrassil]Parler à *Dazalar* \\ Accepter [QA6063 Dompter la bête] \\ Apprendre vos sorts de classe
+[A Hunter][G 56.68,59.49 Teldrassil]Parler à *Dazalar* \\ Accepter [QA6063 Dompter la bête]
+[A NightElf,Hunter][O][L 56.68,59.49 Teldrassil]Parler à *Dazalar* \\ Apprendre vos sorts de niveau 10 \\ Tick this step once you have trained or if you skip it.[TAR3601-]
 [A Hunter][G 59.9,58.8 Teldrassil]Utiliser *Bâtonnet de domptage* sur un *Rôdeuse Tissebois* \\ [QC6063,1 Dompter la bête][UI15921-]
 [A Hunter][G 56.68,59.49 Teldrassil]Parler à *Dazalar* \\ Rendre [QT6063 Dompter la bête] \\ Accepter [QA6101 Dompter la bête]
 [A Hunter][OC]Tuer tous les *Pousses de flagellant* en allant vers le chat. Les fouiller pour *Frondes de flagellant humides* \\ [QC99050,1 La bonté du Grand arbre]
@@ -227,7 +231,7 @@ Guidelime.registerGuide([==[
 [A Rogue][G 56.38,60.14 Teldrassil]Parler à *Jannok Chantebrise* \\ Accepter [QA2241 Pomme d'amour]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 55.62,59.79 Teldrassil]Parler à *Keldamyr l'aubergiste* \\ Acheter *Eau de source* chez lui \\ Récupérer [CI159,1] \\ (si vous avez encore La bonté du Grand arbre)[TAR6736-]
 [A Priest][G 55.56,56.75 Teldrassil]Parler à *Laurna Clairematin* \\ [T]Apprendre vos sorts de classe[TAR3600-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 55.33,56.8 Teldrassil]Parler à *Byancie* \\ Rendre [QT99050 La bonté du Grand arbre] \\ Accepter [QA99073 Soulager le mal]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 55.33,56.8 Teldrassil]Parler à *Byancie* \\ Rendre [QT99050 La bonté du Grand arbre] \\ Accepter [QA99073 Soulager le mal] \\ (If you skipped *The Great Tree Provides*, tick this off.)
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 55.83,58.31,40 Teldrassil][G 50.22,53.83 Teldrassil]Parler à *Prêtresse de la lune Amara* \\ *Prêtresse de la lune Amara* patrouille sur la route à l'ouest de Dolanaar \\ Rendre [QT487 La route de Darnassus]
 [A Rogue][A Hardcore][OC][G 82.01,36.7,100 Darnassus]Se rendre à Darnassus
 [OC]Abandonner Fourrures soyeuses de sabre-de-nuit, vous ne retournerez pas à Dolanaar \\ (si Guidelime réaffiche la ligne précédente qui accepte *Fourrures soyeuses de sabre-de-nuit* après que vous l'ayez abandonnée : cocher cette ligne)
@@ -259,7 +263,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Hardcore][OC][G 82.01,36.7 Darnassus]Se rendre à Darnassus
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 87.8,35.67 Darnassus]Aller aux portes de Darnassus et utiliser *Pendentif lunaire* \\ [QC98067,4 Regard des Sentinelles][UI279378-]
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 70.68,45.38 Darnassus]Parler à *Mydrannul* \\ Accepter [QA6344 Nessa Shadowsong]
-[A Softcore][OC][G 82.01,36.7 Darnassus]Se rendre à Darnassus
+[A Warrior][A Softcore][OC][G 82.01,36.7 Darnassus]Se rendre à Darnassus
 [A Warrior][G 57.3,34.61 Darnassus]Parler à *Elanaria* \\ Rendre [QT1684 Elanaria] \\ Accepter [QA1683 Vorlus Vilehoof]
 [A Warrior][G 70.68,45.38 Darnassus]Parler à *Mydrannul* \\ Accepter [QA6344 Nessa Shadowsong]
 [A Warrior][G 87.8,35.67 Darnassus]Aller aux portes de Darnassus et utiliser *Pendentif lunaire* \\ [QC98067,4 Regard des Sentinelles][UI279378-]

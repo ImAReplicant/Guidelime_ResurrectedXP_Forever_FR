@@ -15,8 +15,8 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][G 29.8,49.19 Feralas]Aller dans la zone de *Coureur Longues-dents*
 [A Hunter][O][L 29.8,49.19 Feralas]Lancer *Apprivoiser une bête* sur un *Coureur Longues-dents* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 6)* \\ Cocher cette étape une fois appris, ou si vous passez l'apprivoisement \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [OC][G 31.04,43.12 Feralas]Parler à *Mardrack Puisevert* \\ Racheter nourriture/eau. Une longue session de farm arrive \\ [V]Acheter 5 piles de nourriture/eau[TAR7941-]
-[A Hunter][OC][G 30.64,43.43 Feralas]Parler à *Faralorn* \\ [V]Acheter 25 piles de munitions[TAR7942-]
-[G 30.97,43.49 Feralas]Parler à *Aubergiste Shyria* \\ Lier votre pierre de foyer à [S Feralas][TAR7736-]
+[A Hunter][G 30.64,43.43 Feralas][G 30.97,43.49 Feralas]Parler à *Faralorn* \\ Acheter 25 piles de munitions \\ Parler à *Aubergiste Shyria* \\ Lier votre pierre de foyer à [S Feralas][TAR7942-][TAR7736-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 30.97,43.49 Feralas]Parler à *Aubergiste Shyria* \\ Lier votre pierre de foyer à [S Feralas][TAR7736-]
 [A Hunter][OC][L 31.47,43.15 Feralas]Parler à *Antarius* \\ Après avoir appris *Morsure (rang 6)*, reprendre le familier que vous avez mis à l'écurie[TAR10059-]
 [G 30.38,46.17 Feralas][G 30.28,46.17 Feralas]Parler à *Latronicus Lancelune* et *Shandris Pennelune* \\ Accepter [QA4124 Le messager disparu] \\ Accepter [QA2866 Les ruines de Solarsal]
 [G 31.78,45.5 Feralas][G 31.83,45.61 Feralas]Parler à *Troyas Lunebise* et *Angelas Lunebise* \\ Accepter [QA2939 En savoir plus] \\ Accepter [QA2982 Les Plateaux sauvages]
@@ -28,7 +28,7 @@ Guidelime.registerGuide([==[
 [OC][G 25.49,64.92,40 Feralas]Passer par ce point de passage
 [OC][G 26.13,67.41,30 Feralas]Se rendre à l'île de l'Effroi. Entrer dans l'antre de Shalzaru
 [G 28.51,70.59 Feralas]Tuer *Seigneur Shalzaru*. Le fouiller pour *Relique mystérieuse* \\ [QC2870,1 Contre le Seigneur Shalzaru]
-[A Softcore][OR]Faire des boucles autour de la grotte en farmant *Nagas* jusqu'à obtenir *Balise de détresse OOX-22/FE* \\ Ne pas lancer encore la quête associée \\ Récupérer [CI8705,1][QA2766-]
+[A Softcore][OR]Faire des boucles autour de la grotte en farmant *Nagas* jusqu'à obtenir *Balise de détresse OOX-22/FE* \\ Ne pas lancer encore la quête associée \\ Tick this step if it does not drop. \\ Récupérer [CI8705,1][QA2766-]
 [G 27.58,69.02 Feralas][XP45+87500 Faire des boucles autour de la grotte en farmant les nagas jusqu'au niveau 45+87500 xp]
 [OC][G 38.72,75.07,40 Feralas][G 41.24,74.54,40 Feralas]Sortir de la grotte des nagas et aller vers le sud-est en direction de l'océan \\ Nager jusqu'au continent
 [G 45.44,64.96 Feralas]Cliquer sur *Épave de barque* dans l'eau \\ Rendre [QT4125 Le messager disparu] \\ Accepter [QA4127 Débris de bateau]
@@ -91,9 +91,9 @@ Guidelime.registerGuide([==[
 [G 25.4,60,60 Azshara][L 30.7,55.9 Azshara]Tuer *Hurleuse Fouette-bile* et *Guerrier Fouette-bile* \\ [QC88807,1 Tuer les Nagas fouette-bile] \\ [QC88807,2 Tuer les Nagas fouette-bile]
 [G 21.9,47.6,60 Azshara][L 19.9,58.1 Azshara]Tuer et fouiller *Coureurs Sabots-de-mousse* \\ [QC89001,1 Foyer en chantier]
 [G 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89001 Foyer en chantier] \\ Accepter [QA89013 En faire son miel]
-[O][L 11.8,78.31 Azshara]Une fois l'escorte terminée, parler à *Commandante Chantevrai* \\ Rendre [QT88857 Sauvetage d'une sentinelle] \\ Si elle est inachevée, retenter l'escorte à *Sentinelle Keldara Lamesoleil* ou continuer avec *Tuer les Nagas fouette-bile*.
 [G 11.8,78.31 Azshara]Parler à *Commandante Chantevrai* \\ Rendre [QT88807 Tuer les Nagas fouette-bile]
-[G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Chercher un nid de guêpes violet/brun accroché aux troncs, clic droit dessus pour invoquer un *Guêpe à miel*. Le tuer et le fouiller pour son *Miel sauvage* \\ [QC89013,1 En faire son miel]
+[O][L 11.8,78.31 Azshara]Une fois l'escorte terminée, parler à *Commandante Chantevrai* \\ Rendre [QT88857 Sauvetage d'une sentinelle] \\ Si elle est inachevée, retenter l'escorte à *Sentinelle Keldara Lamesoleil* ou continuer avec *Tuer les Nagas fouette-bile*.
+[G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Look for a purple/brown colored wasp nest hanging by the tree trunks. Use the *Pellet Gun* from *Berdun Cliffbrew* to shoot it down and summon a *Honey Wasp*. Kill it and loot it for its *Wild Honey* \\ [QC89013,1 En faire son miel][UI238501-]
 [G 12.63,77.3 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89013 En faire son miel]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][L 11.9,77.57 Azshara][TAR12577-]Parler à *Jarrodenus* \\ Prendre le vol vers [F Rut'theran]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune

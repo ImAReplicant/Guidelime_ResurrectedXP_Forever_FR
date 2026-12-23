@@ -42,7 +42,7 @@ Guidelime.registerGuide([==[
 [G 66.45,74.79 Stormwind City]Use the *Gatehouse Shipment* in front of the *Gatehouse Door* upstairs \\ [QC97222,1 Gatehouse Goods][UI277198-]
 [G 66.55,73.35 Stormwind City]Talk to *Elaine Trias* \\ Turn in [QT97222 Gatehouse Goods]
 [A Human,Dwarf,Gnome][OC][G 71.29,72.23 Stormwind City]Go to the marked location
-[A Human,Dwarf,Gnome][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to Redridge Mountains [F]Lakeshire[TAR352-]
+[A Human,Dwarf,Gnome][L 71.29,72.23 Stormwind City][G 16,66,330 Redridge Mountains]Talk to *Dungar Longdrink* \\ Fly to [F Lakeshire][TAR352-]
 [A NightElf,Skyborne][OC][G 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Get the [P Stormwind] Flight Path \\ If you already know this flight path, continue on foot to Redridge.[TAR352-]
 [A NightElf,Skyborne][OC][G 33.01,50.99 Elwynn Forest]Exit Stormwind
 [A NightElf,Skyborne][G 16,66,330 Redridge Mountains]Follow the road east from Elwynn Forest into Redridge Mountains. If you are bypassing this part of Redridge, tick this step.
@@ -154,7 +154,7 @@ Guidelime.registerGuide([==[
 [A Rogue][G 78.31,70.74 Stormwind City]Talk to *Master Mathias Shaw* \\ Accept [QA2360 Mathias and the Defias]
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Talk to *Wu* or *Ilsa* \\ [T]Train your class spells[TAR5479-][TAR5480-]
 [A NightElf,Skyborne,Rogue][OC][L 56.55,52.64 Westfall]Travel to Westfall \\ Fly there if you already have the Westfall Flight Path
-[A NightElf,Skyborne,Rogue][OC][L 56.55,52.64 Westfall]Talk to *Thor* \\ Get the [P Westfall] flight path[TAR523-]
+[A NightElf,Skyborne,Rogue][O][L 56.55,52.64 Westfall]Talk to *Thor* \\ Get the [P Westfall] flight path \\ Tick this step if you already have it.[TAR523-]
 [A Human,Dwarf,Gnome,Rogue][L 71.29,72.23 Stormwind City][TAR352-]Talk to *Dungar Longdrink* \\ Fly to [F Westfall]
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][O][L 10.43,53.97 Duskwood]Kill *Pygmy Venom Web Spiders* and *Venom Web Spiders*. Loot them for a *Small Venom Sac* and their *Gooey Spider Legs* \\ You need a *Small Venom Sac* to make an *Anti-Venom* later to remove the *Touch of Zanzil* debuff later \\ Save the *Gooey Spider Legs* for later \\ If you have a Paladin, Druid or Shaman friend you can skip this step and ask them to remove it for you \\ Collect [CI1475,1] \\ Collect 6x *Gooey Spider Leg* \\ After you have removed Touch of Zanzil, tick this step off.
 [A Rogue][OC]==PAY ATTENTION TO THE UPCOMING SECTION== \\ Press Escape, then go into -> Options -> Controls \\ Check "Enable Interact Key" and bind the "Interact with Target" option to a key \\ Additionally, it's recommended you enable Enemy Nameplates (Default Key: V) as it allows you to see enemies behind some of the corners inside the tower

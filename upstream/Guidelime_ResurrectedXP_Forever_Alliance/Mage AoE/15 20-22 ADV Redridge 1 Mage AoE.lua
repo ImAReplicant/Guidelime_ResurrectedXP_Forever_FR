@@ -11,8 +11,9 @@ Guidelime.registerGuide([==[
 [OC][G 60.04,71.98,12 Stormwind City][G 57.91,73.5,12 Stormwind City]Follow the lime waypoints in order
 [OC][G 59.26,77.31,12 Stormwind City]Travel toward *Roberto*
 [G 59.95,77.02 Stormwind City]Go inside the building \\ Talk to *Roberto* \\ Buy a *Cask of Merlot* from him \\ Collect [CI1941,1][TAR277-]
-[OC][G 59.66,70.75,8 Stormwind City][G 49.99,83.69,12 Stormwind City]Follow the lime waypoints in order
-[OC][G 49.55,85.87,10 Stormwind City]Jump up onto the torch, then drop down to get under Stormwind \\ With Shadows on "Fair" or "Low", get in the middle of Derek the Dinosaur's feet (the lighter part of the dirt) just before the blue void, then walk straight forward \\ NOTE: There is a small chance of dying using this method. You can also walk to the Mage Tower normally if you wish \\ Shortcut video: https://youtu.be/gV8-wgQEomc \\ Travel toward *Larimaine*
+[A Softcore][OC][G 59.66,70.75,8 Stormwind City][G 49.99,83.69,12 Stormwind City]Follow the lime waypoints in order
+[A Softcore][OC][G 49.55,85.87,10 Stormwind City]Jump up onto the torch, then drop down to get under Stormwind \\ With Shadows on "Fair" or "Low", get in the middle of Derek the Dinosaur's feet (the lighter part of the dirt) just before the blue void, then walk straight forward \\ NOTE: There is a small chance of dying using this method. You can also walk to the Mage Tower normally if you wish \\ Shortcut video: https://youtu.be/gV8-wgQEomc \\ Travel toward *Larimaine*
+[A Hardcore][OC][G 50.39,86,10 Stormwind City]Walk to the Mage Tower in the Mage Quarter \\ Travel toward *Larimaine*
 [G 50.39,86 Stormwind City]Talk to *Larimaine* \\ [T]Train *Teleport: Stormwind* \\ Total Cost: 20s[TAR2485-]
 [G 49.55,85.87 Stormwind City]Talk to *Jennea* \\ [T]Train your class spells (Blink, Evocation, Frost Armor r3, Mana Shield, Conjure Water r3) \\ Do NOT train Blizzard yet \\ Total Cost: 1g[TAR5497-]
 [A IT4371][OC][G 48.1,88.23,10 Stormwind City][G 49.01,87.82,10 Stormwind City][G 49.44,86.81,8 Stormwind City][G 45.72,87.56,15 Stormwind City][G 43.76,85.89,15 Stormwind City][G 44.49,87.5,10 Stormwind City][G 44.93,86.82,8 Stormwind City]Follow the lime waypoints in order

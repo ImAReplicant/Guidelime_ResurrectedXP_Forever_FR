@@ -33,12 +33,13 @@ Guidelime.registerGuide([==[
 [A Softcore][A IT11242][O]If *The Videre Elixir* is still unfinished in your log, talk to *Gregan Brewspewer* \\ Accept [QA4041 The Videre Elixir] \\ Turn in [QT4041 The Videre Elixir] \\ [QC3909,1 The Videre Elixir] \\ Tick this optional step if you are skipping the elixir.
 [A Hardcore][O][G 31.78,45.5 Feralas][L 38.2,24.2 Feralas]Travel to Feathermoon Stronghold. Swimming across is faster than waiting for the boat \\ Alternatively you may Website Unstuck to Feathermoon Stronghold from the west side of the mountain. The location is marked on your map \\ CLICK HERE: https://us.battle.net/support/en/help/product/wow/197/834/solution \\ Tick this travel step if you already reached Feathermoon or are skipping its remaining errands.
 [A Hardcore][A IT17758][O][L 50.48,86.66 Desolace]If you deferred the ready hand-in, you can still return to the *Centaur Pariah* in southern Desolace to turn in [QT7067 The Pariah's Instructions]. Tick this reminder if you are skipping the reward.
-[A Warrior,Rogue][OC][G 31.04,43.12 Feralas]Talk to *Mardrack Greenwell* \\ There is a grinding session ahead \\ [V]Buy food if needed
-[A Paladin,Priest,Shaman,Warlock,Druid][OC][G 31.04,43.12 Feralas]Talk to *Mardrack Greenwell* \\ There is a grinding session ahead \\ [V]Buy food/water if needed
-[A Hunter][OC][G 31.04,43.12 Feralas][L 30.64,43.43 Feralas]Talk to *Mardrack Greenwell* and *Faralorn* \\ There is a grinding session ahead \\ [V]Buy food/water if needed \\ [V]Buy Ammo if needed
 [G 31.78,45.5 Feralas]Talk to *Troyas Moonbreeze* \\ Turn in [QT2942 The Morrow Stone]
+[A Hunter][O][L 30.64,43.43 Feralas]Before you fly on, talk to *Faralorn* \\ Buy Ammo if needed \\ Tick this step when you are done or if you do not need any.[TAR7942-]
 [G 30.63,42.71 Feralas]Talk to *Pratt McGrubben* and turn in [QT7733 Improved Quality].
 [A IT18969][O][G 30.63,42.71 Feralas]Use the *Pristine Yeti Hide* to accept [QA7735 Pristine Yeti Hide], then talk to *Pratt McGrubben* to turn in [QT7735 Pristine Yeti Hide].[UI18969-]
+[A Warrior,Rogue][OC][G 31.04,43.12 Feralas]Talk to *Mardrack Greenwell* \\ There is a grinding session ahead \\ [V]Buy food if needed
+[A Paladin,Priest,Shaman,Warlock,Druid][OC][G 31.04,43.12 Feralas]Talk to *Mardrack Greenwell* \\ There is a grinding session ahead \\ [V]Buy food/water if needed
+[A Hunter][OC][G 31.04,43.12 Feralas]Talk to *Mardrack Greenwell* \\ There is a grinding session ahead \\ [V]Buy food/water if needed
 [L 30.24,43.25 Feralas][TAR8019-]Talk to *Fyldren Moonfeather* \\ Fly to [F Azshara] \\ If you don't have the Azshara flight path, fly to Ashenvale and run east to Talrendis Point
 [OC]If you are leaving these Maraudon quests unfinished, abandon only those still in your log \\ Abandon Corruption of Earth and Seed \\ Abandon Vyletongue Corruption \\ Abandon Twisted Evils \\ Abandon The Pariah's Instructions \\ Abandon Legends of Maraudon
 ]==], "RestedXP Forever Dungeon Route (A)")

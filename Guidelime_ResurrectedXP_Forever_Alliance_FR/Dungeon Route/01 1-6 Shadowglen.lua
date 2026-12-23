@@ -41,13 +41,16 @@ Guidelime.registerGuide([==[
 [A Warrior]Farmer jusqu'au [XP4-40]
 [A Warrior,Druid][G 59.31,41.09 Teldrassil]Parler à *Keina* \\ [V]Vendre les objets inutiles[TAR3589-]
 [A Hunter][G 59.31,41.09 Teldrassil]Parler à *Keina* \\ S'assurer de garder 1 pièce d'argent après le vendeur pour pouvoir vous offrir *Morsure de serpent* \\ [V]Acheter 2 piles de *Flèches grossières* \\ [V]Vendre les objets inutiles[TAR3589-]
-[A Warrior][G 59.64,38.44 Teldrassil]Parler à *Alyissia* \\ Rendre [QT3116 Sceau simple] \\ Apprendre vos sorts de classe
+[A Warrior][G 59.64,38.44 Teldrassil]Parler à *Alyissia* \\ Rendre [QT3116 Sceau simple]
+[A Warrior][O][L 59.64,38.44 Teldrassil]Parler à *Alyissia* \\ [T]Apprendre vos sorts de classe \\ Tick this step if you skip the training.[TAR3593-]
 [A Priest][O][L 59.6,40.7 Teldrassil]Parler à *Dellylah* \\ Vendre les objets inutiles \\ S'approvisionner jusqu'à 25 *Eau de source* en tout (acheter ce que vous pouvez et cocher cette étape après un achat partiel) \\ Récupérer [CI159,25][TAR6091-]
 Farmer jusqu'au [XP3]
 [G 57.81,41.65 Teldrassil]Parler à *Gilshalan Marche-vent* \\ Accepter [QA916 Le venin des Tissebois]
 [A Hunter,Druid]Farmer jusqu'au [XP4-40]
-[A Druid][G 57.8,40.97,25 Teldrassil][G 58.63,40.29 Teldrassil]Monter dans l'arbre d'Aldrassil \\ Parler à *Mardant Chênefort* \\ Rendre [QT3120 Sceau verdoyant] \\ Apprendre *Éclat lunaire*
-[A Hunter][G 57.8,40.97,25 Teldrassil][G 58.66,40.45 Teldrassil]Monter dans l'arbre d'Aldrassil \\ Parler à *Ayanna Vassanfin* \\ Rendre [QT3117 Sceau gravé] \\ Apprendre Piqûre de serpent
+[A Druid][G 57.8,40.97,25 Teldrassil][G 58.63,40.29 Teldrassil]Monter dans l'arbre d'Aldrassil \\ Parler à *Mardant Chênefort* \\ Rendre [QT3120 Sceau verdoyant]
+[A Druid][A MOONFIRE<1][O][L 58.63,40.29 Teldrassil]Parler à *Mardant Chênefort* \\ Apprendre *Éclat lunaire* \\ Tick this step if you skip the training.
+[A Hunter][G 57.8,40.97,25 Teldrassil][G 58.66,40.45 Teldrassil]Monter dans l'arbre d'Aldrassil \\ Parler à *Ayanna Vassanfin* \\ Rendre [QT3117 Sceau gravé]
+[A Hunter][A SERPENTSTING<1][O][L 58.66,40.45 Teldrassil]Parler à *Ayanna Vassanfin* \\ Apprendre *Morsure de serpent* \\ Tick this step if you skip the training.
 [A Druid][OC]Arrêter complètement de lancer *Colère* ! N'utiliser plus que *Corps à corps* et *Éclat lunaire* désormais ! \\ Essayer de ne lancer Éclat lunaire qu'après une attaque de mêlée pour ne pas réinitialiser votre cycle de frappe !
 [G 57.95,38.2,10 Teldrassil]Fouiller *Lys pétale de lune* au sol \\ [QC3521,2 Antidote d'Iverron]
 [G 56.8,31.7 Teldrassil]Tuer *Araignées Tissebois*. Les fouiller pour leur *Ichor* et *Glandes à venin* \\ [QC3521,3 Antidote d'Iverron] \\ [QC916,1 Le venin des Tissebois]
@@ -82,7 +85,8 @@ Farmer jusqu'au [XP3]
 [G 57.8,40.97,25 Teldrassil][G 59.06,39.45 Teldrassil]Monter dans l'arbre d'Aldrassil \\ Parler à *Tenaron Poignorage* \\ Rendre [QT921 La couronne de la Terre] \\ Accepter [QA928 La couronne de la Terre]
 [O][L 59.1,39.47 Teldrassil]Cliquer sur *Livre* à gauche de *Tenaron*. \\ Accepter [QA96630 L'aventurière] si c'est proposé. \\ Cocher ce rappel si la quête est indisponible ou si vous l'ignorez.
 [A Priest][OC][G 59.46,41.05 Teldrassil]Parler à *Janna Brillelune* à l'étage \\ [V]Vendre les objets inutiles[TAR3590-]
-[A Priest][G 59.17,40.44 Teldrassil]Parler à *Shanda* à l'étage \\ Rendre [QT3119 Sceau béni] \\ Accepter [QA97979 La déesse pourvoyeuse] \\ Accepter [QA5622 Au service d'Elune] \\ Apprendre vos sorts de classe
+[A Priest][G 59.17,40.44 Teldrassil]Parler à *Shanda* à l'étage \\ Rendre [QT3119 Sceau béni] \\ Accepter [QA97979 La déesse pourvoyeuse] \\ Accepter [QA5622 Au service d'Elune]
+[A Priest][O][L 59.17,40.44 Teldrassil]Parler à *Shanda* à l'étage \\ [T]Apprendre vos sorts de classe \\ Tick this step if you skip the training.
 [A Priest]Lancer *Camouflage dans l'ombre* et *Lumière d'Élune* \\ [QC97979,1 La déesse pourvoyeuse] \\ [QC97979,2 La déesse pourvoyeuse]
 [A Priest][G 59.2,40.56 Teldrassil]Parler à *Shanda* \\ Rendre [QT97979 La déesse pourvoyeuse]
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Priest][OC][G 58.69,44.27 Teldrassil]Parler à *Conservateur Ilthalaine* \\ Rendre [QT457 L'Equilibre de la nature] (choisir la récompense 2)

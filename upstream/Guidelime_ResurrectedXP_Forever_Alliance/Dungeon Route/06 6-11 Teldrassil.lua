@@ -11,7 +11,8 @@ Guidelime.registerGuide([==[
 [O][L 57.64,56.68 Teldrassil]Talk to *Lyreena Duskblade* \\ Turn in [QT96606 The Great Outdoors] \\ Accept [QA96634 Camping 101: Cooking] \\ (Skip/tick this step if you already completed *Camping 101: Cooking* in another starting zone)
 [G 56.08,57.72 Teldrassil]Talk to *Syral Bladeleaf* \\ Make sure you have 1 empty bagspace slot before accepting this quest \\ Accept [QA997 Denalan's Earth]
 [G 55.95,57.27 Teldrassil]Talk to *Athridas Bearmantle* \\ Accept [QA475 A Troubling Breeze]
-[A Priest][G 55.56,56.75 Teldrassil]Talk to *Laurna Morninglight* \\ Turn in [QT5622 In Favor of Elune] \\ Accept [QA5621 Garments of the Moon] \\ Train your class spells
+[A Priest][G 55.56,56.75 Teldrassil]Talk to *Laurna Morninglight* \\ Turn in [QT5622 In Favor of Elune] \\ Accept [QA5621 Garments of the Moon]
+[A NightElf,Priest][O][L 55.56,56.75 Teldrassil]Talk to *Laurna Morninglight* \\ Train your class spells \\ Tick this step once you have trained or if you skip it.[TAR3600-]
 [A Rogue][G 55.51,57.15 Teldrassil]Talk to *Aldia* up stairs \\ Accept [QA87288 Soft Saber Pelts] \\ Buy and equip a *Balanced Throwing Dagger*
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 55.51,57.15 Teldrassil]Talk to *Aldia* up stairs \\ Accept [QA87288 Soft Saber Pelts]
 [G 55.57,56.95 Teldrassil]Talk to *Tallonkai Swiftroot* atop the Tree \\ Accept [QA932 Twisted Hatred] \\ Accept [QA2438 The Emerald Dreamcatcher]
@@ -54,7 +55,8 @@ Guidelime.registerGuide([==[
 [O]Kill *Nightsabers*. Loot them for their *Fangs* and *Pelts* \\ [QC87288,1 Soft Saber Pelts]
 [OC][L 56.08,57.72 Teldrassil]Talk to *Syral Bladeleaf* \\ Accept [QA489 Seek Redemption!]
 [G 55.95,57.27 Teldrassil]Talk to *Athridas Bearmantle* \\ Turn in [QT476 Gnarlpine Corruption]
-[A Priest][G 55.56,56.75 Teldrassil]Talk to *Laurna Morninglight* \\ Turn in [QT5621 Garments of the Moon] \\ Train your class spells
+[A Priest][G 55.56,56.75 Teldrassil]Talk to *Laurna Morninglight* \\ Turn in [QT5621 Garments of the Moon]
+[A NightElf,Priest][O][L 55.56,56.75 Teldrassil]Talk to *Laurna Morninglight* \\ Train any class spells you still need \\ Tick this step once you have trained or if you skip it.[TAR3600-]
 [OC][L 55.51,57.15 Teldrassil]Talk to *Aldia* up stairs \\ Turn in [QT87288 Soft Saber Pelts]
 [G 55.57,56.95 Teldrassil]Talk to *Tallonkai Swiftroot* atop the Tree \\ Turn in [QT2438 The Emerald Dreamcatcher] \\ Accept [QA2459 Ferocitas the Dream Eater]
 [A Hunter][OC][L 55.89,59.21 Teldrassil]Talk to *Jeena Featherbow* \\ Buy and equip a *Hornwood Recurve Bow* if you can afford it (2s 85c), if not skip this step \\ Collect [CI2506,1] \\ (If it is an upgrade)[TAR3610-]
@@ -97,8 +99,8 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 43.5,68.42 Teldrassil]Go to the marked location
 [A Softcore][OC][L 43.5,68.42 Teldrassil]Die and respawn at the Dolanaar graveyard
 [G 56.14,61.71 Teldrassil]Talk to *Corithras Moonrage* \\ Turn in [QT933 Crown of the Earth] \\ Accept [QA7383 Crown of the Earth]
-[A Druid][OC][L 55.95,61.57 Teldrassil]Talk to *Kal* \\ Skip this step if you already trained level 8 spells \\ [T]Train your class spells \\ (From level 8)[TAR3602-]
 [O][L 57.12,61.3 Teldrassil]Talk to *Zarrin* \\ Turn in [QT96634 Camping 101: Cooking] \\ (Skip/tick this step if you did not take Teldrassil's *Camping 101: Cooking* due to completing another zone's Cooking intro)
+[A Druid][OC][L 55.95,61.57 Teldrassil]Talk to *Kal* \\ Skip this step if you already trained level 8 spells \\ [T]Train your class spells \\ (From level 8)[TAR3602-]
 [G 57.12,61.3 Teldrassil]Talk to *Zarrin* \\ Train Cooking \\ Accept [QA4161 Recipe of the Kaldorei] \\ Turn in [QT4161 Recipe of the Kaldorei]
 [A IT6889][A Cooking1][L 57.2,61.2 Teldrassil]Talk to *Nyoma* \\ Buy 5 *Mild Spices* from her, use *Cooking* to cook *Herb Baked Eggs* until you run out of *Small Eggs* \\ Collect 5x *Mild Spices*[TAR4265-]
 [A IT6888][OC]Eat the *Herb Baked Eggs* for 10 seconds to receive a 5% mob kill experience buff for 15 minutes. \\ Remember to reapply this food buff when it expires
@@ -167,9 +169,9 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 38.18,21.64 Darnassus]Talk to *Rellian Greenspyre* \\ Turn in [QT922 Rellian Greenspyre] \\ Accept [QA923 Tumors]
 [A NightElf,Priest,Druid][OC][L 34.81,9.26 Darnassus]Talk to *Arch Druid Fandral Staghelm* \\ Turn in [QT940 Teldrassil] \\ Accept [QA952 Grove of the Ancients] \\ (Skip if you are already level 10 or higher)
 [A NightElf,Druid][OC][L 34.59,7.44 Darnassus]Talk to *Denatharion* \\ Accept [QA5923 Heeding the Call]
-[A NightElf,Druid][OC][L 35.38,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* on the middle level \\ Turn in [QT5923 Heeding the Call] \\ Accept [QA5921 Moonglade] \\ Train your class spells
-[A NightElf,Druid][OC][L 35.38,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* on the middle level \\ Accept [QA5921 Moonglade] \\ Train your class spells
+[A NightElf,Druid][OC][L 35.38,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* on the middle level \\ Turn in [QT5923 Heeding the Call] \\ Accept [QA5921 Moonglade]
 [A NightElf,Druid][G 35.38,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* on the middle level \\ Accept [QA5921 Moonglade]
+[A NightElf,Druid][O][L 35.38,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* on the middle level \\ Train your class spells \\ Tick this step once you have trained or if you skip it.[TAR4217-]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 40.6,89.6 Darnassus]Talk to *Sentinel Dalia Sunblade* \\ Accept [QA98067 Eyes of the Sentinels]
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 39.72,92.68,10 Darnassus][G 36.65,85.93 Darnassus]Talk to *Priestess A'moora* upstairs \\ Accept [QA2518 Tears of the Moon]
 [A Priest][L 39.52,81.2 Darnassus]Talk to *Priestess Alathea* upstairs \\ Accept and turn in *Stars of Elune* to learn *Starshards* (tick when done)[TAR11401-]
@@ -194,7 +196,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 56.31,59.49 Teldrassil]Talk to *Shalomon* \\ Buy and equip a *Walking Stick* if you can afford it (5s 4c), if not skip this step \\ Collect [CI2495,1] \\ (If it is an upgrade)[TAR3609-]
 [A Hunter][G 55.89,59.21 Teldrassil]Talk to *Jeena Featherbow* \\ [V]Buy 4 stacks of *Sharp Arrows*. Equip them as soon as you reach level 10[TAR3610-]
 [A Warrior,Hunter,Rogue][OC][L 51.9,56.4 Teldrassil]Find Moon Priestess Amara, she patrols the road west of Dolanaar \\ Talk to *Moon Priestess Amara* \\ Turn in [QT487 The Road to Darnassus] \\ (Skip if you are level 10 or at least 56% of the way from level 9 to 10)
-[A Hunter][OC][L 56.68,59.49 Teldrassil]Talk to *Dazalar* \\ Accept [QA6063 Taming the Beast] \\ Train your level 10 spells \\ (From level 10)
+[A Hunter][OC][L 56.68,59.49 Teldrassil]Talk to *Dazalar* \\ Accept [QA6063 Taming the Beast] \\ (From level 10)
 [A Hunter][OC][L 59.9,58.8 Teldrassil]Use the *Taming Rod* on a *Webwood Lurker* \\ [QC6063,1 Taming the Beast] \\ (From level 10)[UI15921-]
 [A Hunter][OC][L 56.68,59.49 Teldrassil]Talk to *Dazalar* \\ Turn in [QT6063 Taming the Beast] \\ Accept [QA6101 Taming the Beast] \\ (From level 10)
 [G 56.14,61.71 Teldrassil]Talk to *Corithras Moonrage* \\ Turn in [QT7383 Crown of the Earth] \\ Accept [QA935 Crown of the Earth]
@@ -213,9 +215,11 @@ Guidelime.registerGuide([==[
 [OC][L 55.33,56.8 Teldrassil]Talk to *Byancie* \\ Turn in [QT99050 The Great Tree Provides] \\ Accept [QA99073 Easing Suffering] \\ (Skip if you are already level 10 or higher)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 55.51,57.15 Teldrassil]Talk to *Aldia* up stairs \\ Turn in [QT87288 Soft Saber Pelts]
 [A Druid][O][L 55.51,57.15 Teldrassil]Talk to *Aldia* up stairs \\ Turn in [QT87288 Soft Saber Pelts]
-[A Warrior][G 56.22,59.2 Teldrassil]Talk to *Kyra Windblade* \\ Accept [QA1684 Elanaria] \\ Train your class spells
+[A Warrior][G 56.22,59.2 Teldrassil]Talk to *Kyra Windblade* \\ Accept [QA1684 Elanaria]
+[A Warrior][O][L 56.22,59.2 Teldrassil]Talk to *Kyra Windblade* \\ Train your level 10 spells \\ Tick this step once you have trained or if you skip it.[TAR3598-]
 [A Rogue][G 56.38,60.14 Teldrassil]Talk to *Jannok Breezesong* \\ [T]Train your class spells \\ Train *Slice and Dice* \\ Train *Pick Pocket* as well which is needed for your level 10 Rogue quest[TAR3599-]
-[A Hunter][G 56.68,59.49 Teldrassil]Talk to *Dazalar* \\ Accept [QA6063 Taming the Beast] \\ Train your class spells
+[A Hunter][G 56.68,59.49 Teldrassil]Talk to *Dazalar* \\ Accept [QA6063 Taming the Beast]
+[A NightElf,Hunter][O][L 56.68,59.49 Teldrassil]Talk to *Dazalar* \\ Train your level 10 spells \\ Tick this step once you have trained or if you skip it.[TAR3601-]
 [A Hunter][G 59.9,58.8 Teldrassil]Use the *Taming Rod* on a *Webwood Lurker* \\ [QC6063,1 Taming the Beast][UI15921-]
 [A Hunter][G 56.68,59.49 Teldrassil]Talk to *Dazalar* \\ Turn in [QT6063 Taming the Beast] \\ Accept [QA6101 Taming the Beast]
 [A Hunter][OC]Kill all *Lasher Sproutlings* you see on the way to the cat. Loot them for *Dewy Lasher Fronds* \\ [QC99050,1 The Great Tree Provides]
@@ -227,7 +231,7 @@ Guidelime.registerGuide([==[
 [A Rogue][G 56.38,60.14 Teldrassil]Talk to *Jannok Breezesong* \\ Accept [QA2241 The Apple Falls]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 55.62,59.79 Teldrassil]Talk to *Innkeeper Keldamyr* \\ Buy *Refreshing Spring Water* from him \\ Collect [CI159,1] \\ (If you still have The Great Tree Provides)[TAR6736-]
 [A Priest][G 55.56,56.75 Teldrassil]Talk to *Laurna Morninglight* \\ [T]Train your class spells[TAR3600-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 55.33,56.8 Teldrassil]Talk to *Byancie* \\ Turn in [QT99050 The Great Tree Provides] \\ Accept [QA99073 Easing Suffering]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 55.33,56.8 Teldrassil]Talk to *Byancie* \\ Turn in [QT99050 The Great Tree Provides] \\ Accept [QA99073 Easing Suffering] \\ (If you skipped *The Great Tree Provides*, tick this off.)
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock][G 55.83,58.31,40 Teldrassil][G 50.22,53.83 Teldrassil]Talk to *Moon Priestess Amara* \\ *Moon Priestess Amara* patrols the road west of Dolanaar \\ Turn in [QT487 The Road to Darnassus]
 [A Rogue][A Hardcore][OC][G 82.01,36.7,100 Darnassus]Travel to Darnassus
 [OC]Abandon Soft Saber Pelts you won't be returning to Dolanaar \\ (If Guidelime brings back the earlier line that accepts *Soft Saber Pelts* once you abandon it: tick that line off)
@@ -259,7 +263,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Hardcore][OC][G 82.01,36.7 Darnassus]Travel to Darnassus
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 87.8,35.67 Darnassus]Go to the Gates of Darnassus and use the *Lunar Pendant* \\ [QC98067,4 Eyes of the Sentinels][UI279378-]
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 70.68,45.38 Darnassus]Talk to *Mydrannul* \\ Accept [QA6344 Nessa Shadowsong]
-[A Softcore][OC][G 82.01,36.7 Darnassus]Travel to Darnassus
+[A Warrior][A Softcore][OC][G 82.01,36.7 Darnassus]Travel to Darnassus
 [A Warrior][G 57.3,34.61 Darnassus]Talk to *Elanaria* \\ Turn in [QT1684 Elanaria] \\ Accept [QA1683 Vorlus Vilehoof]
 [A Warrior][G 70.68,45.38 Darnassus]Talk to *Mydrannul* \\ Accept [QA6344 Nessa Shadowsong]
 [A Warrior][G 87.8,35.67 Darnassus]Go to the Gates of Darnassus and use the *Lunar Pendant* \\ [QC98067,4 Eyes of the Sentinels][UI279378-]

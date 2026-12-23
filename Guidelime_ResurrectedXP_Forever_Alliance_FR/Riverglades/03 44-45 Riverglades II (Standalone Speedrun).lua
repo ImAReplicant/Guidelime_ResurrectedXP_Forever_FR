@@ -58,42 +58,46 @@ Tuer *Pillards de la mer de l'Est* et *Bombardiers de la mer de l'Est* autour de
 [O]Détruire *Clé de Lamora* après avoir ouvert le coffre de Lamora. [CI268520,0-]
 [G 76.44,26.6,20 Riverglades][G 75.79,26.58,25 Riverglades]Cliquer sur *Champignon cadavérique* dans la grotte près de Windstead. \\ [QC95261,2 Il faut des tripes]
 [OC][L 75.55,30.36 Riverglades]Quitter Twilight Hollow
-[OC][L 74.3,32.3 Riverglades]Tuer *Komuk* près du repère de la carte (74.3,32.3) ou du prochain point de contrôle (67.13,31.11). Le fouiller pour *Massue de guerre de Komuk*. \\ Komuk est un élite. Se grouper ou ignorer cette étape si vous ne pouvez pas le vaincre. \\ Cliquer sur *Massue de guerre de Komuk* dans vos sacs pour accepter la quête. \\ Accepter [QA94926 Marteau funeste]
+[OC][L 74.3,32.3 Riverglades]Tuer *Komuk* près du repère de la carte (74.3,32.3) ou du prochain point de contrôle (67.13,31.11). Le fouiller pour *Massue de guerre de Komuk*. \\ Komuk is an elite. If you can't solo him or find a group, skip him for now. You'll check for him again later. \\ Cliquer sur *Massue de guerre de Komuk* dans vos sacs pour accepter la quête. \\ Accepter [QA94926 Marteau funeste]
 [G 67.13,31.11,40 Riverglades]Vérifier cet endroit pour *Komuk*. Continuer s'il n'est pas là.[UI266889-]
 [A IT266889][OC]Cliquer sur *Massue de guerre de Komuk* dans la fenêtre des objets actifs pour accepter la quête. \\ Accepter [QA94926 Marteau funeste][UI266889-]
 [G 66.25,24.32,30 Riverglades][G 66.81,17.61,30 Riverglades][G 68.73,12.55 Riverglades]Parler à *Dunston Willis* dans la grotte. \\ Si *Dunston Willis* escorte un autre joueur, tuer les *Ogres* proches en attendant son retour. \\ Rendre [QT96125 Besoin de repos] \\ Accepter [QA96126 Le captif d'un Ogre]
 [G 67.66,19.14 Riverglades]Tuer *Gronok le Boucher* dans le bâtiment. Le fouiller pour *Clé de Gronok*. \\ [QC96126,1 Le captif d'un Ogre]
-[G 68.73,12.55 Riverglades]Parler à *Dunston Willis* dans la grotte. \\ La quête suivante lance une escorte. Penser à nettoyer les ennemis proches avant de l'accepter, surtout les patrouilles. \\ Rendre [QT96126 Le captif d'un Ogre] \\ Accepter [QA94927 L'évasion de Dunston]
-[L 66.13,25.1 Riverglades][L 67.16,28.88 Riverglades]Escorter *Dunston Willis* hors de Bolder'ok. Le protéger des attaquants. \\ Tuer *les patrouilles* avant que *Dunston Willis* n'atteigne un autre groupe d'ennemis. \\ [QC94927,1 L'évasion de Dunston]
+[G 68.73,12.55 Riverglades]Parler à *Dunston Willis* dans la grotte. \\ Rendre [QT96126 Le captif d'un Ogre]
+[G 68.73,12.55 Riverglades]Parler à *Dunston Willis* dans la grotte. \\ Accepting this quest starts the escort. Accept it manually when you are ready. Clear nearby enemies first if you can, especially the patrols. \\ Accepter [QA94927 L'évasion de Dunston] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
+[L 66.13,25.1 Riverglades][L 67.16,28.88 Riverglades]Follow and stay with *Dunston Willis*. Protect him from attackers. \\ Tuer *les patrouilles* avant que *Dunston Willis* n'atteigne un autre groupe d'ennemis. \\ [QC94927,1 L'évasion de Dunston]
 [OC]Tuer *Komuk* près du prochain point de contrôle (65.79,41.86) le long de sa patrouille est/sud à Riverglades. Le fouiller pour *Massue de guerre de Komuk*. \\ Komuk est un élite. Se grouper ou ignorer cette étape si vous ne pouvez pas le vaincre. \\ Cliquer sur *Massue de guerre de Komuk* dans vos sacs pour accepter la quête. \\ Accepter [QA94926 Marteau funeste]
-[G 65.79,41.86,70 Riverglades]Vérifier cet endroit pour *Komuk*. Continuer s'il n'est pas là.[UI266889-]
-[O]Tuer *Gueule-Fantôme*. Le fouiller pour *Croc de Ghostmaw*. \\ Ghostmaw est un crocodile élite qui peut être n'importe où le long de la rive. Se grouper ou ignorer cette quête s'il est trop difficile. \\ C'est la dernière occasion du guide de le tuer (vous pourrez toujours le chasser seul plus tard, ou passer la quête). \\ [QC95991,1 AVIS DE RECHERCHE : Gueule-Fantôme]
-[O]Tuer *Recrues Rog'mar* et *Maître-lame Kaijo*. Le fouiller pour *Bannière du maître d'armes*. \\ *Maître-lame Kaijo* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. \\ Cliquer sur *Caisses de ravitaillement Rog'mar* autour des campements. \\ [QC95064,1 Mesures préventives] \\ [QC95426,1 Fournitures de Rog'mar] \\ [QC95912,1 AVIS DE RECHERCHE : maître-lame Kaijo]
+[OC][G 65.79,41.86,70 Riverglades]Vérifier cet endroit pour *Komuk*. Continuer s'il n'est pas là.[UI266889-]
+[O]Kill *Ghostmaw* ideally on land. Loot it for *Ghostmaw's Fang*. \\ Ghostmaw est un crocodile élite qui peut être n'importe où le long de la rive. Se grouper ou ignorer cette quête s'il est trop difficile. \\ C'est la dernière occasion du guide de le tuer (vous pourrez toujours le chasser seul plus tard, ou passer la quête). \\ [QC95991,1 AVIS DE RECHERCHE : Gueule-Fantôme]
+[O]Tuer *Recrues Rog'mar* et *Maître-lame Kaijo*. Le fouiller pour *Bannière du maître d'armes*. \\ Cliquer sur *Caisses de ravitaillement Rog'mar* autour des campements. \\ [QC95064,1 Mesures préventives] \\ [QC95426,1 Fournitures de Rog'mar] \\ [QC95912,1 AVIS DE RECHERCHE : maître-lame Kaijo]
 [O][L 59.41,28.15 Riverglades]Tuer *Krek le Nuisible* à la cascade. \\ *Krek le Nuisible* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. \\ [QC96085,1 Contamination en amont]
 [A IT266889][OC]Cliquer sur *Massue de guerre de Komuk* dans la fenêtre des objets actifs pour accepter la quête. \\ Accepter [QA94926 Marteau funeste][UI266889-]
-[OC][L 62.07,35.45 Riverglades]Tuer *Recrues Rog'mar* et *Maître-lame Kaijo*. Le fouiller pour *Bannière du maître d'armes*. \\ *Maître-lame Kaijo* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. \\ Cliquer sur *Caisses de ravitaillement Rog'mar* autour des campements. \\ [QC95064,1 Mesures préventives] \\ [QC95426,1 Fournitures de Rog'mar] \\ [QC95912,1 AVIS DE RECHERCHE : maître-lame Kaijo] \\ (uniquement si vous n'êtes pas sur Contamination en amont)
+[OC][L 62.07,35.45 Riverglades]Tuer *Recrues Rog'mar* et *Maître-lame Kaijo*. Le fouiller pour *Bannière du maître d'armes*. \\ Cliquer sur *Caisses de ravitaillement Rog'mar* autour des campements. \\ [QC95064,1 Mesures préventives] \\ [QC95426,1 Fournitures de Rog'mar] \\ [QC95912,1 AVIS DE RECHERCHE : maître-lame Kaijo] \\ (uniquement si vous n'êtes pas sur Contamination en amont)
 [G 57.31,36.71,40 Riverglades]Tuer *Recrues Rog'mar*. [QC95064,1 Mesures préventives]
 [G 57.31,36.71,40 Riverglades]Ouvrir *Caisses de ravitaillement Rog'mar* autour des campements. [QC95426,1 Fournitures de Rog'mar]
 [O]Cliquer sur *Fleur sauvage*. \\ [QC95975,1 Son monde]
 [G 63.49,42.79,30 Riverglades][G 68.15,48.58 Riverglades]Parler à *Slibo Bekdanlo*. \\ Accepter [QA96063 Du gaz en or]
 [G 64.2,56.63,20 Riverglades]Cliquer sur *Fiole d'émanations du marécage* \\ [QC96063,1 Du gaz en or]
-[G 59.52,63.98 Riverglades]Parler à *Guetteur Cornelius*. \\ Rendre [QT95329 Un guetteur sachant guetter…]
-[G 59.52,63.98 Riverglades]Parler à *Guetteur Cornelius*. \\ Rendre [QT95064 Mesures préventives]
-[G 59.52,63.98 Riverglades]Parler à *Guetteur Cornelius*. \\ Rendre [QT95426 Fournitures de Rog'mar]
-[G 59.52,63.98 Riverglades]Parler à *Guetteur Cornelius*. \\ Rendre [QT94927 L'évasion de Dunston]
-[G 59.52,63.98 Riverglades]Parler à *Guetteur Cornelius*. \\ Accepter [QA95066 Le cas de Rog'mar]
+[G 59.53,63.97 Riverglades]Parler à *Guetteur Cornelius*. \\ Accepter [QA95986 Le roi des plaines Sauvages]
+[OC][L 59.45,53.91 Riverglades]*Ombassa* is an elite. Summoning has a 5-minute cooldown. Only summon him if you can defeat him. This is your final chance to kill him on this route. If you can't solo him or find a group, skip him. \\ Utiliser *Appel des hauts-trotteurs* au point de passage pour l'invoquer. \\ Se préparer avant d'utiliser l'appel : *Ombassa* apparaît et vous attaque immédiatement. \\ Tuer *Ombassa*. Le fouiller pour *Appel des hauts-trotteurs*. \\ If your *Tallstrider Call* is on cooldown, a party member can use theirs. \\ [QC95986,1 Le roi des plaines Sauvages] \\ (Only if King of the Wild Plains is not complete yet)[UI271779-]
+[OC][L 59.53,63.97 Riverglades]Parler à *Guetteur Cornelius*. \\ Rendre [QT95986 Le roi des plaines Sauvages]
+[G 59.53,63.97 Riverglades]Parler à *Guetteur Cornelius*. \\ Rendre [QT95064 Mesures préventives]
+[G 59.53,63.97 Riverglades]Parler à *Guetteur Cornelius*. \\ Rendre [QT95426 Fournitures de Rog'mar]
+[G 59.53,63.97 Riverglades]Parler à *Guetteur Cornelius*. \\ Rendre [QT94927 L'évasion de Dunston]
+[G 59.53,63.97 Riverglades]Parler à *Guetteur Cornelius*. \\ Accepter [QA95066 Le cas de Rog'mar]
 [G 68.15,48.59 Riverglades]Parler à *Slibo Bekdanlo*. \\ Rendre [QT96063 Du gaz en or] \\ Accepter [QA96067 On se défoule !]
 [G 68.32,48.78 Riverglades]Vaincre *S4C-D3-G45*. \\ Arrêter d'attaquer une fois qu'il est vaincu. L'attaquer trop tôt peut le réactiver. \\ [QC96067,1 On se défoule !]
 [G 68.16,48.58 Riverglades]Parler à *Slibo Bekdanlo*. \\ Rendre [QT96067 On se défoule !]
 [OC][L 75.67,51.72 Riverglades]Faire le tour de cette zone
 Cliquer sur *Fleur sauvage*. \\ [QC95975,1 Son monde]
-[O][L 77.1,52.91 Riverglades]Parler à *Friz Faiblétincelle* dans Powderfuse City. \\ Rendre [QT95294 Une aubaine de contrebande] \\ Accepter [QA95296 Transport et manutention] \\ Accepter [QA95295 Je connais un type…]
+[O][L 77.1,52.91 Riverglades]Parler à *Friz Faiblétincelle* dans Powderfuse City. \\ Rendre [QT95294 Une aubaine de contrebande] \\ Accepter [QA95296 Transport et manutention]
 [G 79.45,52.7 Riverglades]Parler à *Maître de quai Whizzbuzz*. \\ Rendre [QT95124 Amiral Lamora] \\ Rendre [QT95165 À plus, olibrius !]
 [G 79.95,52.49 Riverglades]Parler à *Argo Sifflécume*. \\ Rendre [QT95261 Il faut des tripes] \\ Accepter [QA95267 Le monstre émerge]
 [G 80.85,53.03,40 Riverglades]Tuer *Traquepince*. Le fouiller pour *Pince de Trapclaw*. \\ Valider cet objectif maintenant si vous l'avez ignoré plus tôt. \\ [QC95254,1 AVIS DE RECHERCHE : Traquepince]
 [G 78.65,53.62 Riverglades]Parler à *Fizzix Boumcalibre*. \\ [V]Vendre les objets inutiles et réparer votre équipement.[TAR260566-]
 [G 78.76,53.99 Riverglades]Parler à *Aubergiste Zizplink*. \\ [V]Acheter à manger et à boire au besoin.[TAR255894-]
 [O]Tuer *Guerriers murlocs* et *Oracles murlocs*. Les fouiller pour *Œil de Murloc d'eau de mer*. \\ [QC95121,1 Saveurs maritimes] \\ [QC95118,1 Sauvagerie en haute mer] \\ [QC95118,2 Sauvagerie en haute mer]
+[OC]*Vieil Appât-Pourri* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. \\ Abandonner AVIS DE RECHERCHE : Vieil Appât-Pourri if you are skipping it. \\ (si Guidelime réaffiche la ligne précédente qui accepte *AVIS DE RECHERCHE : Vieil Appât-Pourri* après que vous l'ayez abandonnée : cocher cette ligne)
 [O][L 77.24,72.77 Riverglades]Tuer *Vieil Appât-Pourri*. Le fouiller pour *Harpon couvert de pourriture*. \\ *Vieil Appât-Pourri* est une élite. Se grouper, ou ignorer et cocher cette étape si vous ne pouvez pas le vaincre. \\ [QC95120,1 AVIS DE RECHERCHE : Vieil Appât-Pourri]
 [G 74.35,72.72 Riverglades]Utiliser *Large amas d'appâts* près de *Débris récents* pour attirer *Battrodon monstrueux*. \\ Tuer *Battrodon monstrueux*. Le fouiller pour *Large amas d'appâts*. \\ [QC95267,1 Le monstre émerge][UI268647-]
 [G 74.25,67.69,40 Riverglades]Tuer *Guerriers murlocs* et *Oracles murlocs*. Les fouiller pour *Œil de Murloc d'eau de mer*. \\ [QC95121,1 Saveurs maritimes] \\ [QC95118,1 Sauvagerie en haute mer] \\ [QC95118,2 Sauvagerie en haute mer]
@@ -126,24 +130,33 @@ Cliquer sur *Cages* pour libérer *Eclaireurs de Fort-Lointain*. \\ [QC94888,1 O
 [A Druid]Tuer *Fanatiques du Crépuscule*, *Corrupteurs du Crépuscule* et *Champions du Crépuscule* dans le Voile du Crépuscule. \\ Attention avec *Corrupteurs du Crépuscule*. Ils lancent un sort qui applique un malus réduisant vos attributs principaux de 30 pendant 30 minutes. \\ Utiliser *Délivrance de la malédiction* sur vous-même si vous êtes affecté par *Malédiction du Crépuscule*. \\ [QC94889,1 Tracer un chemin] \\ [QC94889,2 Tracer un chemin] \\ [QC94889,3 Tracer un chemin]
 [G 30.72,49.07 Riverglades]Parler à *Sergent Riftan*. \\ Rendre [QT94888 On n'abandonne personne] \\ Rendre [QT94889 Tracer un chemin] \\ Accepter [QA94890 Ramenez-moi sa tête] \\ Rendre [QT96015 Un problème mineur]
 [OC]Attention aux *Massacreurs du Crépuscule* élites qui patrouillent dans la zone.
-[O][L 26.74,44.76 Riverglades]Tuer *Suzerain Kilgar*. Le fouiller pour *Tête de Kilgar*. \\ *Suzerain Kilgar* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. L'ignorer annule aussi *Des nouvelles pour Fort-Lointain*, *Souvenirs du Crépuscule* et *La menace du Crépuscule*. \\ [QC94890,1 Ramenez-moi sa tête]
-[O][L 30.71,49.06 Riverglades]Si vous avez vaincu Kilgar, retourner vers *Sergent Riftan*. \\ Rendre [QT94890 Ramenez-moi sa tête] \\ Accepter [QA94891 Des nouvelles pour Fort-Lointain] \\ Accepter [QA94983 Souvenirs du Crépuscule]
+[OC]*Suzerain Kilgar* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. \\ Abandonner Ramenez-moi sa tête if you are skipping it. \\ (si Guidelime réaffiche la ligne précédente qui accepte *Ramenez-moi sa tête* après que vous l'ayez abandonnée : cocher cette ligne)
+[O][L 26.74,44.76 Riverglades]Tuer *Suzerain Kilgar*. Le fouiller pour *Tête de Kilgar*. \\ *Overlord Kilgar* is an elite. Group up or skip this quest if you cannot defeat him. Skipping it also skips *News to Farholde* and *The Twilight Threat*. \\ [QC94890,1 Ramenez-moi sa tête]
+[O][L 30.71,49.06 Riverglades]Si vous avez vaincu Kilgar, retourner vers *Sergent Riftan*. \\ Rendre [QT94890 Ramenez-moi sa tête] \\ Accepter [QA94891 Des nouvelles pour Fort-Lointain]
 [A Softcore][OC][L 36.74,50.97 Riverglades]Monter la montagne et sauter de la cascade pour mourir et réapparaître au cimetière le plus proche. Éviter d'atterrir dans l'eau.
 [A Softcore][OC][L 62.05,83.56 Riverglades]Parler à *Gardien des âmes* à Fort-Lointain pour y ressusciter[TAR6491-]
 [G 63.84,82.23 Riverglades]Parler à *Tessa Aube-Radieuse*. \\ Rendre [QT95975 Son monde]
 [O][L 61.73,83.21 Riverglades]Si vous avez vaincu Krek, parler à *Sœur Rowland* dans la chapelle. \\ Rendre [QT96085 Contamination en amont]
 [O][L 63.54,85.08 Riverglades]Si vous avez fouillé *Croc de Ghostmaw*, parler à *Wheatley* pour rendre [QT95991 AVIS DE RECHERCHE : Gueule-Fantôme] (ignorer si vous avez évité Ghostmaw).
 [OC][L 66.89,81.76 Riverglades]Monter sur les remparts du château et entrer dans le donjon par l'entrée supérieure.
-[G 66.76,81.12 Riverglades]Parler à *Ashe Ambrehall*. \\ Rendre [QT94907 Un petit service] \\ Accepter [QA94984 Tome du Crépuscule]
+[G 66.76,81.12 Riverglades]Parler à *Ashe Ambrehall*. \\ Rendre [QT94907 Un petit service]
 [O][L 66.76,81.12 Riverglades]Si vous avez apporté *Des nouvelles pour Fort-Lointain*, parler à *Ashe Ambrehall*. \\ Rendre [QT94891 Des nouvelles pour Fort-Lointain]
 [O][L 66.67,81.02 Riverglades]Si vous avez vaincu Komuk, parler à *Demar Brant*. \\ Rendre [QT94926 Marteau funeste]
-[OC][L 66.67,81.02 Riverglades]Parler à *Demar Brant*. \\ Rendre [QT95148 Rapport sur les Gnolls de la garde du Sud]
-[G 66.67,81.02 Riverglades]Parler à *Demar Brant*. \\ Rendre [QT95059 La caisse de Faiblétincelle] \\ Rendre [QT95066 Le cas de Rog'mar] \\ Rendre [QT94892 Les dernières volontés d'un maréchal] \\ Accepter [QA94893 Derniers mots] \\ Accepter [QA94982 L'œil de Mugg]
+[O][L 66.67,81.02 Riverglades]Parler à *Demar Brant*. \\ Rendre [QT95148 Rapport sur les Gnolls de la garde du Sud]
+[G 66.67,81.02 Riverglades]Parler à *Demar Brant*. \\ Rendre [QT95059 La caisse de Faiblétincelle] \\ Rendre [QT95066 Le cas de Rog'mar] \\ Rendre [QT94892 Les dernières volontés d'un maréchal] \\ Accepter [QA94893 Derniers mots]
 [O][L 66.67,81.02 Riverglades]Après avoir rendu *Des nouvelles pour Fort-Lointain*, parler à *Demar Brant*. \\ Accepter [QA94894 La menace du Crépuscule]
-[O][G 66.85,79.93,10 Riverglades]Sortir du donjon par l'autre sortie. \\ (uniquement si vous êtes au donjon de Fort-Lointain)
 [O]Détruire *Rapport de Rog'mar*. [CI274981,0-]
+[O][G 66.85,79.93,10 Riverglades]Sortir du donjon par l'autre sortie. \\ (uniquement si vous êtes au donjon de Fort-Lointain)
 [O][L 66.15,79.6 Riverglades]Si vous avez vaincu Maître-lame Kaijo, parler à *Amber Murmelame*. \\ Rendre [QT95912 AVIS DE RECHERCHE : maître-lame Kaijo]
-[A IT7964>7][G 66.15,79.6 Riverglades]Parler à *Amber Murmelame*. \\ Rendre [QT95184 Des lames des plus affûtées]
-[O]Livraisons facultatives après les Glades-de-la-Rivière : ouvrir manuellement le guide anglais *RestedXP Forever Speedrun (A)*. \\ *Transport et manutention* : *45-46 Tanaris*, maître de quai Steamfizzle au port de Steamwheedle. \\ *Port de porto* : *46-47 Feralas/Azshara*, Mardrack Greenwell à Fort Plume-de-lune. \\ *Je connais un type…*, *Derniers mots* et *La menace du Crépuscule* : *50-50 Vallée de Strangleronce*, Ruzzgot à la baie du Butin, puis Abigail Lawson et Bolvar à Hurlevent. \\ Utiliser les étapes de retour correspondantes pour les quêtes que vous avez encore ; cocher ce rappel une fois terminé.
-[O]Si vous avez encore *Souvenirs du Crépuscule*, *Tome du Crépuscule* ou *L'œil de Mugg* et voulez faire le bastion de Krol'dok, ouvrir manuellement le guide anglais *RestedXP Forever Riverglades (A)* et sélectionner *44-45 Riverglades II (donjon autonome)*. \\ Continuer avec l'instruction *cultistes du Marteau du crépuscule* après la visite à Ember Bladewhisper, en n'utilisant que les étapes d'objectif et de rendu des quêtes que vous avez déjà. Ses autres prises et suites sont facultatives. \\ Ce donjon est facultatif ; cocher ce rappel pour continuer la route speedrun.
+[A IT7964>7][O][L 66.15,79.6 Riverglades]Parler à *Amber Murmelame*. \\ Tick this step if you want to keep your *Solid Sharpening Stones*. \\ Rendre [QT95184 Des lames des plus affûtées]
+[O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Accepter [QA96081 Panser les plaies]
+[A IT4338<20][OC]Obtenir 20 *Etoffe de tisse-mage* par l'échange ou à l'hôtel des ventes. \\ [QC96081,1 Panser les plaies]
+[A IT4338<20][O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Si vous ne voulez pas utiliser de tissu de tisse-mage, passer cette étape \\ Rendre [QT96081 Panser les plaies]
+[A IT4338>19][O][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Si vous ne voulez pas utiliser de tissu de tisse-mage, passer cette étape. \\ Rendre [QT96081 Panser les plaies]
+[OC][L 65.54,78.98 Riverglades]Parler à *Frère Lowley*. \\ Accepter [QA96082 Ordres du docteur] \\ (If you already turned in Wound Dressings)
+[OC][L 65.54,78.98 Riverglades]Cibler *Bandage de fortune* et utiliser l'objet dans la fenêtre des objets actifs. Pas besoin de bouger. \\ Les bandages ont un temps de recharge de 5 secondes. Attendre la fin avant de les réutiliser. \\ [QC96082,1 Ordres du docteur][UI272126-]
+[OC][L 65.55,78.97 Riverglades]Parler à *Frère Lowley*. \\ Rendre [QT96082 Ordres du docteur]
+[OC][L 65.55,78.97 Riverglades]Parler à *Frère Lowley*. \\ Accepter [QA96083 Quarantaine ecclésiastique] \\ (Only if you turned in Doctor's Orderly)
+[OC][L 61.84,83.23 Riverglades]Parler à *Sœur Rowland*. \\ Rendre [QT96083 Quarantaine ecclésiastique]
+[O]Livraisons facultatives après les Glades-de-la-Rivière : ouvrir manuellement le guide anglais *RestedXP Forever Speedrun (A)*. \\ *Transport et manutention* : *45-46 Tanaris*, maître de quai Steamfizzle au port de Steamwheedle. \\ *Port de porto* : *46-47 Feralas/Azshara*, Mardrack Greenwell à Fort Plume-de-lune. \\ *Delivering Closure* and *The Twilight Threat*: *50-50 Stranglethorn Vale*, Abigail Lawson and Bolvar in Stormwind. \\ Utiliser les étapes de retour correspondantes pour les quêtes que vous avez encore ; cocher ce rappel une fois terminé.
 ]==], "RestedXP Forever Riverglades (A) FR")

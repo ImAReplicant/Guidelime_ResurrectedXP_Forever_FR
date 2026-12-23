@@ -7,7 +7,7 @@ Guidelime.registerGuide([==[
 [OC][G 59.84,49.56 Dun Morogh]Exit Ironforge
 [OC][G 53.48,37.5,30 Dun Morogh][G 54.04,38.6,30 Dun Morogh]Follow the lime waypoints in order
 [OC][G 59.43,42.85,150 Dun Morogh]Travel to the skip spot. Hug the left side of the mountain en route
-[OC][L 60.65,11.38 Dun Morogh]Do the Deathless Dun Morogh -> Wetlands skip \\ Eat to full after each fall if you don't feel confident \\ Reference video at https://youtu.be/QcEUvwu49KI?t=73 \\ Carefully drop down the mountain side
+[OC][L 60.65,11.38 Dun Morogh]Do the Deathless Dun Morogh -> Wetlands skip \\ Eat to full after each fall \\ Reference video at https://youtu.be/QcEUvwu49KI?t=73 \\ Carefully drop down the mountain side
 [OC][L 12.69,60.97 Wetlands]Do the Deathless Dun Morogh -> Wetlands skip \\ Be careful of *Sludginn* (rare) before you drop down toward the coast (if he's up) \\ Be careful of the *Bluegill Raiders* to the west when you reach the sea \\ Avoid the *Young Wetlands Crocolisks* when crossing the sea. Wait for them to patrol away \\ Reference video at https://youtu.be/QcEUvwu49KI?t=336 \\ Travel to Menethil Harbor[TAR14433-]
 [OC][L 10.5,60.2 Wetlands]If you have at least 3s, enter the inn and jump onto the chandelier downstairs \\ Talk to *Samor* through the wall \\ NOTE: To do this, bind "Interact with Target" under Gameplay -> Controls in the Options menu \\ If the Boat has just arrived, skip this step \\ [V]Buy *Healing Potions* from him (if they're up)[TAR1457-]
 [G 9.49,59.69 Wetlands]Talk to *Shellei* \\ Get the [P Menethil Harbor] flight path[TAR1571-]

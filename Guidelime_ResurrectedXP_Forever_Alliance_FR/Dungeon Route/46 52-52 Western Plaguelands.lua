@@ -16,7 +16,7 @@ Guidelime.registerGuide([==[
 [A Paladin][G 23.13,6.15 Ironforge]Parler à *Brandur Martel-de-fer* \\ Apprendre vos sorts de classe \\ Accepter [QA8415 La pointe du Noroît]
 [A Priest][G 24.73,8.14 Ironforge]Parler à *Grand prêtre Rohan* \\ Apprendre vos sorts de classe \\ Accepter [QA8254 Aider le Cercle]
 [OC][G 35.9,60.17 Ironforge]Aller à l'endroit indiqué
-[O][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer les objets suivants de votre banque : \\ *Plume d'Indomptable* \\ *Le Preneur d'images FX* \\ *Photo de Gammerita* \\ *Totem vilebranche*[TAR2461-]
+[O][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer les objets suivants de votre banque : \\ *Plume d'Indomptable* \\ *Le Preneur d'images FX* \\ *Photo de Gammerita* \\ *Totem vilebranche* \\ Tick this step off once you have them, or if they are not in your bank[TAR2461-]
 [O][L 74.08,48.21 Ironforge]Parler à *Bubulo Acerbus* \\ Faire les quêtes de tissu de Gnomeregan. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7807-][QT7807 Un don de laine] \\ Rendre [QA7808-][QT7808 Un don de soie] \\ Rendre [QA7809-][QT7809 Un don de tisse-mage] \\ Rendre [QA7811-][QT7811 Un don d'étoffe runique]
 [O][L 43.22,31.57 Ironforge]Parler à *Mistina Targe-acier* \\ Faire les quêtes de tissu de Forgefer. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7802-][QT7802 Un don de laine] \\ Rendre [QA7803-][QT7803 Un don de soie] \\ Rendre [QA7804-][QT7804 Un don de tisse-mage] \\ Rendre [QA7805-][QT7805 Un don d'étoffe runique]
 [O][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Armature en mithril* à l'hôtel des ventes. Vous en aurez besoin plus tard pour une quête dans le cratère d'Un'Goro \\ Ignorer cette étape si vous ne pouvez pas en obtenir un \\ Récupérer [CI10561,1][TAR9859-][TAR8720-][TAR8671-]
@@ -45,7 +45,6 @@ Guidelime.registerGuide([==[
 [A Paladin][O]Tuer n'importe quel membre du *Fléau*. Les fouiller pour leurs *Pierres du Fléau des serviteurs* \\ [QC8414,1 La dissipation du mal]
 [G 50.01,76.9 Western Plaguelands]Tuer *Ecorcheurs Squelettes* et *Goules écumantes* \\ [QC5092,1 Nettoyer le passage] \\ [QC5092,2 Nettoyer le passage]
 [A Paladin][OC][L 51.99,82.85 Western Plaguelands]Parler à *Grand prêtre Thel'danis* \\ Rendre [QT8414 La dissipation du mal] \\ Accepter [QA8416 Pierres du Fléau inertes]
-[A Paladin][OC][L 51.99,82.85 Western Plaguelands]Parler à *Grand prêtre Thel'danis* \\ Accepter [QA8416 Pierres du Fléau inertes]
 [G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5092 Nettoyer le passage] \\ Accepter [QA5215 Les chaudrons du Fléau]
 [A Paladin][OC][L 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT8416 Pierres du Fléau inertes]
 [G 42.97,84.5 Western Plaguelands]Parler à *Grande prêtresse MacDonnell* \\ Rendre [QT5215 Les chaudrons du Fléau] \\ Accepter [QA5216 Cible : le Champ de Felstone]

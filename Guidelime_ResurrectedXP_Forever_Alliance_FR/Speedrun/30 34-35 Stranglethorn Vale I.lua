@@ -85,13 +85,12 @@ Guidelime.registerGuide([==[
 [OC][L 75.2,48.8 Duskwood]Parler à *Jonathan Carevin* \\ Rendre [QT1043 La Faux d'Elune]
 [A Mage][OC][G 53.01,86.64 Stormwind City]Se téléporter à Hurlevent
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe[TAR5498-][TAR5497-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 27.53,77.79 Stranglethorn Vale]Parler à *Gyll* \\ Prendre le vol vers Hurlevent \\ (uniquement si vous êtes dans la vallée de Strangleronce)[TAR2859-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 77.49,44.29 Duskwood]Parler à *Felicia Maline* \\ Prendre le vol vers Hurlevent \\ (uniquement si vous êtes dans le bois de la Pénombre)[TAR2409-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 27.53,77.79 Stranglethorn Vale][L 77.49,44.29 Duskwood][G 64.84,72.16,150 Stormwind City]Fly to Stormwind: talk to *Gyll* if you are in Booty Bay, or to *Felicia Maline* if you are in Darkshire[TAR2859-][TAR2409-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Rapport de Farren* \\ *Lettre astucieusement codée* \\ *Granit d'Alterac* \\ *Breuvage de respiration aquatique* (si vous en avez un)[TAR2456-]
-[A Shaman,Warlock][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
 [A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Rapport de Farren* \\ *Lettre astucieusement codée* \\ *Granit d'Alterac*[TAR2456-]
-[OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Déposer tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés[TAR2456-]
+[O][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Déposer tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ Tick this step when you are done at the bank or skip it.[TAR2456-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
+[A Shaman,Warlock][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter *Breuvage de respiration aquatique* à l'hôtel des ventes \\ Récupérer [CI5996,1][TAR15659-]
 [A Shaman][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter des *Ecailles de poisson brillantes* à l'hôtel des ventes. Prendre une pile de 20 s'ils sont bon marché \\ Récupérer [CI17057,10][TAR15659-]
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent
@@ -106,8 +105,8 @@ Guidelime.registerGuide([==[
 [A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier[TAR2879-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer \\ Monter votre *Secourisme* si besoin en attendant le tram
-[A Mage][OC][G 68.99,30.96,30 Stormwind City]Se téléporter à Forgefer
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer \\ Monter votre *Secourisme* si besoin en attendant le tram \\ If you are already in Ironforge, tick this step.
+[A Mage][G 50,50,480 Ironforge]Se téléporter à Forgefer
 [G 67.91,17.5,25 Ironforge][G 69.93,21.25 Ironforge]Parler à *Roetten Martel-de-pierre* \\ *Roetten Martel-de-pierre* patrouille dans la salle des Explorateurs \\ Accepter [QA1453 Les affaires de Récupérateurs SA en Désolace]
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Rendre [QT514 Le maître des lettres]
 [A Warlock][G 74.18,9.37 Ironforge]Parler à *Krom Rudebras* \\ Rendre [QT1758 Tome de la Cabale]

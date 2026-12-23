@@ -21,7 +21,8 @@ Guidelime.registerGuide([==[
 [G 28.7,77.5 Dun Morogh]Go up here and kill Troggs if you're not done with them by now \\ [QC170,1 A New Threat]
 [OC][G 25,76 Dun Morogh]If you were too slow and failed the timed quest, abandon the failed copy in your quest log if still present, return to *Nori Pridedrift*, and accept [QA3364 Scalding Mornbrew Delivery] again, then continue to *Durnan Furcutter* on the next step.
 [G 28.8,66.4 Dun Morogh]Talk to *Durnan Furcutter* \\ Turn in [QT3364 Scalding Mornbrew Delivery] \\ Accept [QA3365 Bring Back the Mug] \\ vendor trash
-[G 28.71,66.37 Dun Morogh]Talk to *Marryk Nurribit* \\ Turn in [QT3114 Glyphic Memorandum] \\ Train your class spells
+[G 28.71,66.37 Dun Morogh]Talk to *Marryk Nurribit* \\ Turn in [QT3114 Glyphic Memorandum]
+[O][L 28.71,66.37 Dun Morogh]Talk to *Marryk Nurribit* \\ Train your class spells \\ Tick this step once you have trained or if you skip it.[TAR944-]
 [G 29.7,71.2 Dun Morogh]Run back out the bunker \\ Talk to *Balir Frosthammer* \\ Turn in [QT170 A New Threat]
 [G 30,71.5 Dun Morogh]Vendor, buy 10 water \\ Collect [CI159,10]
 [G 26.3,79.2,30 Dun Morogh][G 22.7,79.3,30 Dun Morogh][G 20.9,75.7,30 Dun Morogh]Kill Frostmane Troll Whelps \\ [QC182,1 The Troll Cave]
@@ -113,7 +114,7 @@ Hearth to [H Kharanos]
 [OC][G 68.9,55.9 Dun Morogh][V]vendor trash, repair
 [G 68.7,56 Dun Morogh]Talk to *Senator Mehr Stonehallow* \\ Turn in [QT433 The Public Servant]
 [G 67.1,59.7,40 Dun Morogh][G 70.7,58.2,40 Dun Morogh][G 71,53.9,40 Dun Morogh][XP10 Grind to 10 at the troggs]
-[G 68.6,54.7 Dun Morogh]vendor trash, buy up to 30 level 5 drink from Kazan \\ [T]Train Cooking from Ghilm. You'll need this to pick up 2 extra quests later
+[G 68.6,54.7 Dun Morogh]vendor trash, buy up to 30 level 5 drink from Kazan \\ Train Cooking from Ghilm [SK Cooking 1 -] (tick this off if you do not learn Cooking). You'll need this to pick up 2 extra quests later
 [G 83.8,39.2 Dun Morogh]Talk to *Pilot Hammerfoot* \\ Accept [QA419 The Lost Pilot]
 [G 79.7,36.2 Dun Morogh]Grind en route. Click *A Dwarven Corpse* on the ground. \\ Turn in [QT419 The Lost Pilot] \\ Accept [QA417 A Pilot's Revenge]
 [G 80,36.4 Dun Morogh]Kill Mangeclaw. Loot him for his Claw \\ [QC417,1 A Pilot's Revenge]

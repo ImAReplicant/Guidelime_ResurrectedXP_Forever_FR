@@ -31,7 +31,7 @@ Kill *Nagas* and *Satyrs*. Loot them for their *Corrupted Brain Stems* \\ If you
 [G 40,48,1200 Darnassus]Reach Darnassus. If you flew to Rut'theran Village, take the purple portal into the city.
 [G 55.24,24 Darnassus][G 56.17,24.4 Darnassus]Talk to *Argent Guard Manados* and *Dawnwatcher Selgorm* upstairs \\ Turn in [QT1199 Twilight Falls] \\ Turn in [QT1200 Blackfathom Villainy]
 [OC][G 29.47,41.4 Darnassus]Take the purple portal back to Rut'theran
-[OC][L 58.4,94.02 Teldrassil][L 34.41,47.98 Ashenvale]Talk to *Vesprystus* or *Daelyshia* \\ Fly to [F Darkshore][TAR4267-][TAR3838-]
+[OC][L 58.4,94.02 Teldrassil][L 34.41,47.98 Ashenvale]Talk to *Vesprystus* or *Daelyshia* \\ Fly to [F Auberdine][TAR4267-][TAR3838-]
 [G 38.33,43.04 Darkshore]Talk to *Gershala Nightwhisper* \\ Turn in [QT1275 Researching the Corruption]
 [OC]Travel to Ironforge
 [OC][G 32.29,44.05 Darkshore]Take the boat to Menethil Harbor, then fly to Ironforge

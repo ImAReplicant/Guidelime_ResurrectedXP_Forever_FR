@@ -66,12 +66,15 @@ Guidelime.registerGuide([==[
 [A Paladin,Hunter,Shaman,Warlock][OC][G 28.94,68.39,12 Dun Morogh]You have 5 minutes to return to Anvilmar before *Durnan's Scalding Mornbrew* expires \\ Enter Anvilmar
 [A Paladin,Hunter,Shaman,Warlock][G 28.77,66.38 Dun Morogh]Talk to *Durnan Furcutter* inside \\ If the 5-minute timer expired, abandon the failed quest and return to Nori Pridedrift to re-accept it, or tick off both this step and Bring Back the Mug to skip \\ Turn in [QT3364 Scalding Mornbrew Delivery] \\ Accept [QA3365 Bring Back the Mug]
 [A Human,NightElf,Gnome,Skyborne,Hunter][G 29.18,67.46 Dun Morogh]Talk to *Thorgas Grimson* \\ [T]Train *Serpent Sting*[TAR895-]
-[A Dwarf,Hunter][G 29.18,67.46 Dun Morogh]Talk to *Thorgas Grimson* \\ Turn in [QT3108 Etched Rune] \\ Train *Serpent Sting*
+[A Dwarf,Hunter][G 29.18,67.46 Dun Morogh]Talk to *Thorgas Grimson* \\ Turn in [QT3108 Etched Rune]
+[A Dwarf,Hunter][A SERPENTSTING<1][O][L 29.18,67.46 Dun Morogh]Talk to *Thorgas Grimson* \\ Train *Serpent Sting* \\ Tick this step if you skip the training.[TAR895-]
 [A Warlock][G 28.65,66.14 Dun Morogh]Talk to *Alamar Grimm* upstairs \\ [T]Train *Corruption*
-[A Shaman][G 28.79,66.19 Dun Morogh]Talk to *Teo Hammerstorm* \\ Turn in [QT98581 Archaic Rune] \\ Accept [QA94373 Call of Earth] \\ Train *Earth Shock*
+[A Shaman][G 28.79,66.19 Dun Morogh]Talk to *Teo Hammerstorm* \\ Turn in [QT98581 Archaic Rune] \\ Accept [QA94373 Call of Earth]
+[A Shaman][A EARTHSHOCK<1][O][L 28.79,66.19 Dun Morogh]Talk to *Teo Hammerstorm* \\ Train *Earth Shock* \\ Tick this step if you skip the training.
 [A Paladin,Hunter,Shaman,Warlock][G 28.67,67.51 Dun Morogh]Talk to *Grund Drokda* \\ Accept [QA97277 Grund and Gozwin]
 [A Human,NightElf,Gnome,Skyborne,Paladin][G 28.83,68.33 Dun Morogh]Talk to *Bromos Grummner* inside \\ [T]Train *Blessing of Might* \\ Train *Judgement*[TAR926-]
-[A Dwarf,Paladin][G 28.83,68.33 Dun Morogh]Talk to *Bromos Grummner* inside \\ Turn in [QT3107 Consecrated Rune] \\ Train *Blessing of Might* \\ Train *Judgement*
+[A Dwarf,Paladin][G 28.83,68.33 Dun Morogh]Talk to *Bromos Grummner* inside \\ Turn in [QT3107 Consecrated Rune]
+[A Dwarf,Paladin][O][L 28.83,68.33 Dun Morogh]Talk to *Bromos Grummner* inside \\ [T]Train *Blessing of Might* \\ Train *Judgement* \\ Tick this step if you skip the training.[TAR926-]
 [A Warlock][OC][L 30.09,71.56 Dun Morogh]Talk to *Adlin Pridedrift* \\ Vendor Trash \\ Buy 15 *Refreshing Spring Water* from him \\ Collect [CI159,15][TAR829-]
 [A Paladin,Hunter,Warlock][OC][G 26.49,68.27,20 Dun Morogh]Go via this waypoint
 [A Paladin,Hunter,Warlock][OC][G 27.09,65.05,20 Dun Morogh]Travel up to the hills in northern Coldridge Valley
@@ -101,16 +104,20 @@ Guidelime.registerGuide([==[
 [A Warrior,Rogue,Priest,Mage,Druid][A Softcore][O][G 28.77,66.38 Dun Morogh]If the timed delivery is ready, talk to *Durnan Furcutter* \\ Turn in [QT3364 Scalding Mornbrew Delivery] \\ Accept [QA3365 Bring Back the Mug] \\ If you are skipping the delivery or mug return, tick this step and continue.
 [A Warrior,Rogue,Priest,Mage,Druid][A Hardcore][O][L 28.77,66.38 Dun Morogh]If the timed delivery is ready, talk to *Durnan Furcutter* \\ Turn in [QT3364 Scalding Mornbrew Delivery] \\ Accept [QA3365 Bring Back the Mug] \\ If you are skipping the delivery or mug return, tick this step and continue.
 [A Human,NightElf,Dwarf,Skyborne,Mage][G 28.71,66.37 Dun Morogh]Talk to *Marryk Nurribit* inside \\ [T]Train *Arcane Intellect* \\ Train *Frostbolt*[TAR944-]
-[A Gnome,Mage][G 28.71,66.37 Dun Morogh]Talk to *Marryk Nurribit* inside \\ Turn in [QT3114 Glyphic Memorandum] \\ Train *Arcane Intellect* \\ Train *Frostbolt*
+[A Gnome,Mage][G 28.71,66.37 Dun Morogh]Talk to *Marryk Nurribit* inside \\ Turn in [QT3114 Glyphic Memorandum]
+[A Gnome,Mage][O][L 28.71,66.37 Dun Morogh]Talk to *Marryk Nurribit* inside \\ [T]Train *Arcane Intellect* \\ Train *Frostbolt* \\ Tick this step if you skip the training.[TAR944-]
 [A Human,NightElf,Skyborne,Rogue][G 28.37,67.51 Dun Morogh]Talk to *Solm Hargrin* \\ [T]Train *Stealth*[TAR916-]
-[A Dwarf,Rogue][G 28.37,67.51 Dun Morogh]Talk to *Solm Hargrin* \\ Turn in [QT3109 Encrypted Rune] \\ Train *Stealth*
-[A Gnome,Rogue][G 28.37,67.51 Dun Morogh]Talk to *Solm Hargrin* \\ Turn in [QT3113 Encrypted Memorandum] \\ Train *Stealth*
+[A Dwarf,Rogue][G 28.37,67.51 Dun Morogh]Talk to *Solm Hargrin* \\ Turn in [QT3109 Encrypted Rune]
+[A Gnome,Rogue][G 28.37,67.51 Dun Morogh]Talk to *Solm Hargrin* \\ Turn in [QT3113 Encrypted Memorandum]
+[A Dwarf,Gnome,Rogue][A STEALTH<1][O][L 28.37,67.51 Dun Morogh]Talk to *Solm Hargrin* \\ Train *Stealth* \\ Tick this step if you skip the training.[TAR916-]
 [A Human,NightElf,Skyborne,Priest][G 28.6,66.38 Dun Morogh]Talk to *Branstock Khalder* \\ [T]Train your class spells[TAR837-]
-[A Dwarf,Priest][G 28.6,66.38 Dun Morogh]Talk to *Branstock Khalder* \\ Turn in [QT3110 Hallowed Rune] \\ Train your class spells
-[A Gnome,Priest][G 28.6,66.38 Dun Morogh]Talk to *Branstock Khalder* \\ Turn in [QT98574 Hallowed Memorandum] \\ Train your class spells
+[A Dwarf,Priest][G 28.6,66.38 Dun Morogh]Talk to *Branstock Khalder* \\ Turn in [QT3110 Hallowed Rune]
+[A Gnome,Priest][G 28.6,66.38 Dun Morogh]Talk to *Branstock Khalder* \\ Turn in [QT98574 Hallowed Memorandum]
+[A Dwarf,Gnome,Priest][O][L 28.6,66.38 Dun Morogh]Talk to *Branstock Khalder* \\ [T]Train your class spells \\ Tick this step if you skip the training.[TAR837-]
 [A Human,NightElf,Skyborne,Warrior][G 28.83,67.24 Dun Morogh]Talk to *Thran Khorman* \\ [T]Train *Charge* \\ Train *Rend*[TAR912-]
-[A Dwarf,Warrior][G 28.83,67.24 Dun Morogh]Talk to *Thran Khorman* \\ Turn in [QT3106 Simple Rune] \\ Train *Charge* \\ Train *Rend*
-[A Gnome,Warrior][G 28.83,67.24 Dun Morogh]Talk to *Thran Khorman* \\ Turn in [QT3112 Simple Memorandum] \\ Train *Charge* \\ Train *Rend*
+[A Dwarf,Warrior][G 28.83,67.24 Dun Morogh]Talk to *Thran Khorman* \\ Turn in [QT3106 Simple Rune]
+[A Gnome,Warrior][G 28.83,67.24 Dun Morogh]Talk to *Thran Khorman* \\ Turn in [QT3112 Simple Memorandum]
+[A Dwarf,Gnome,Warrior][O][L 28.83,67.24 Dun Morogh]Talk to *Thran Khorman* \\ [T]Train *Charge* \\ Train *Rend* \\ Tick this step if you skip the training.[TAR912-]
 [A Shaman][G 28.79,66.19 Dun Morogh]Enter Anvilmar [L 28.8,68.73 Dun Morogh] and talk to *Teo Hammerstorm* \\ Turn in [QT94373 Call of Earth] \\ Accept [QA94374 Call of Earth]
 [A Warrior,Rogue,Priest,Mage,Druid][G 28.67,67.51 Dun Morogh]Talk to *Grund Drokda* \\ Accept [QA97277 Grund and Gozwin]
 [A Warrior,Rogue,Priest,Shaman,Mage,Druid][OC][L 28.83,68.7 Dun Morogh]Exit Anvilmar

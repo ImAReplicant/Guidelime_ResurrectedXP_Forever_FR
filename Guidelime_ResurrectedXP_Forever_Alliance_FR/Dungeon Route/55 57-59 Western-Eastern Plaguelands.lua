@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 57-59 Maleterres de l'Ouest/de l'Est][GL OFF]
-[D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime. This chapter is not offered by the default route, which goes through 57-58 Western Plaguelands and 58-60 Mount Hyjal. It is the alternate without Mount Hyjal.]
 [GA Alliance]
 [NX 59-59 Berceau-de-l'Hiver/Silithus partie 1]
 [L 55.49,47.73 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Austrivage]
@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [O][L 15.3,73.93 Alterac Mountains]Parler à *Archimage Lan'dalock* \\ Rendre [QT96772 Le journal du dragon]
 [O][L 18.51,65.66 Alterac Mountains]Parler à *Arille Mirazur* \\ Rendre [QT96609 Le goût de la maison]
 [A Hardcore][OC][G 49.34,52.27 Hillsbrad Foothills]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)
-[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F]Maleterres de l'Ouest \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)[TAR2432-]
+[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F Western Plaguelands] \\ (ignorer si vous êtes déjà au manoir de Ravenholdt)[TAR2432-]
 [A Softcore][OC][G 42.7,84.03 Western Plaguelands]Se rendre aux Maleterres de l'Ouest
 [G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage] \\ (nécessite d'avoir d'abord rendu l'une des trois quêtes d'annonce de capitale *Un appel aux armes : les Maleterres*, Hurlevent, Forgefer ou Darnassus)
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Rendre [QT6028 Le rapport de Long-guet]

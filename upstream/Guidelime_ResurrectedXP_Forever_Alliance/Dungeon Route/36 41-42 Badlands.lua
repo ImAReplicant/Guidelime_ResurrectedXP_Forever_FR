@@ -6,8 +6,13 @@ Guidelime.registerGuide([==[
 [A Mage][OC]Teleport to Ironforge
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh]Go to the Theramore dock \\ (Skip if you are already in Ironforge)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 71.4,56.1 Dustwallow Marsh]Take the boat to Menethil Harbor \\ (Skip if you are already in Ironforge)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Go to the marked location (Skip if you are already in Ironforge)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to [F]Ironforge \\ (Skip if you are already in Ironforge: tick it off)[TAR1571-]
+[A Skyborne][OC][G 12.63,51.94 Alterac Mountains]If this is an alt character and you have over 90 gold total on your account, send yourself gold and travel to Dalaran. Take the zeppelin to Zephras Isle to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (Skip this if you already know Apprentice Riding)
+[A Skyborne][OC][L 53.83,81.32 Zephras Isle]Talk to *Genn Fairweather*. \\ [T]Train *Apprentice Riding* \\ (Only if you are in Zephras Isle)[TAR265756-]
+[A Skyborne,Mage][OC]Teleport to Ironforge \\ (Skip if you are already in Badlands) \\ (Skip if you are already in Loch Modan)
+[A Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC]Take the zeppelin back to Dalaran \\ (Only if you are in Zephras Isle)
+[A Human,NightElf,Dwarf,Gnome,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Go to the marked location (Skip if you are already in Ironforge)
+[A Human,NightElf,Dwarf,Gnome,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to [F]Ironforge \\ (Skip if you are already in Ironforge: tick it off)[TAR1571-]
+[A Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][L 49.34,52.27 Hillsbrad Foothills]Talk to *Shellei Brondir* or *Darla Harris* \\ Fly to [F]Ironforge \\ (Skip if you are already in Ironforge: tick it off)[TAR1571-][TAR2432-]
 [G 74.64,11.74 Ironforge]Talk to *Prospector Stormpike* \\ Accept [QA707 Ironband Wants You!] \\ Turn in [QT554 Stormpike's Deciphering]
 [O][L 69.93,21.25 Ironforge]Talk to *Roetten Stonehammer*, who patrols the Hall of Explorers. Bring *Leftwitch's Package*; withdraw it first if banked \\ Turn in [QT1467 Reagents for Reclaimers Inc.] \\ Tick this delivery off if you leave it for later.
 [O][L 69.93,21.25 Ironforge]Talk to *Roetten Stonehammer*, who patrols the Hall of Explorers. Bring *Karnitol's Satchel*; withdraw it first if banked \\ Turn in [QT1457 The Karnitol Shipwreck] \\ Tick this delivery off if you leave it for later.
@@ -26,8 +31,30 @@ Guidelime.registerGuide([==[
 [OC][L 35.9,60.17 Ironforge]Talk to *Bailey Stonemantle* \\ Deposit the following items into your bank: \\ *Seaforium Booster* \\ *Kravel's Scheme* \\ *Sample Elven Gem* \\ *Perenolde Tiara* \\ *Tomes of Alterac*[TAR2461-]
 [OC][L 35.9,60.17 Ironforge]Talk to *Bailey Stonemantle* \\ Withdraw 9 *Blue Pearls* from your bank if you have them.[TAR2461-]
 [OC][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy the following from the Auction House. This step is optional and will allow you to complete a few extra quests if you have the items \\ *Blue Pearl* \\ *Frost Oil* \\ *Gyrochronatom* (Don't buy this unless you have a *Frost Oil*) \\ *Patterned Bronze Bracers* \\ *Healing Potion* and *Lesser Invisibility Potion* (Don't buy this unless you have a *Gyrochronatom* and *Frost Oil*) \\ Collect [CI4611,9] \\ Collect [CI3829,1] \\ Collect [CI4389,1] \\ Collect [CI2868,1] \\ Collect [CI929,1] \\ Collect [CI3823,1][TAR9859-][TAR8720-][TAR8671-]
-[A Human,NightElf,Dwarf,Gnome][OC][G 55.5,47.74 Ironforge]Go to the marked location \\ (Skip if you are already in Loch Modan) (Skip if you are already in Badlands)
-[A Human,NightElf,Dwarf,Gnome][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan \\ (Skip if you are already in Badlands)[TAR1573-]
+[A Dwarf,Warrior,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 15.08,86 Ironforge]If this is an alt character and you have over 90 gold total on your account, send yourself gold and travel to Dun Morogh to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (Skip this if you already know Apprentice Riding)
+[A Gnome,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][G 15.08,86 Ironforge]If this is an alt character and you have over 90 gold total on your account, send yourself gold and travel to Dun Morogh to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (Skip this if you already know Apprentice Riding)
+[A Gnome,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 49.15,48.13 Dun Morogh]Talk to *Binjy Featherwhistle* \\ [T]Train *Apprentice Riding* \\ (Only if you are in Dun Morogh)[TAR7954-]
+[A Dwarf,Warrior,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 63.94,50.09 Dun Morogh]Talk to *Ultham Ironhorn* \\ [T]Train *Apprentice Riding* \\ (Only if you are in Dun Morogh)[TAR4772-]
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC]Don't fly yet! \\ If this is an alt character and you have over 90 gold total on your account, send yourself gold and fly to Redridge to acquire your mount \\ If you do not have enough gold and cannot afford this, skip these three steps \\ (Skip this if you already know Apprentice Riding)
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to Redridge Mountains \\ (Skip this if you already know Apprentice Riding)[TAR1573-]
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC][L 84.32,64.87 Elwynn Forest]Talk to *Randal Hunter* \\ [T]Train *Apprentice Riding* \\ (Only if you are in Elwynn Forest)[TAR4732-]
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC][L 25.5,59.42 Redridge Mountains]Travel to Redridge Mountains \\ (Only if you are in Elwynn Forest)
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Druid][OC][L 25.5,59.42 Redridge Mountains]Talk to *Ariena Stormfeather* \\ Fly to Loch Modan \\ (Only if you are in Redridge Mountains)[TAR931-]
+[A Human,Mage][OC]Teleport to Stormwind \\ If this is an alt character and you have over 90 gold total on your account, send yourself gold to acquire your mount \\ If you do not have enough gold and cannot afford this, skip these three steps \\ (Skip this if you already know Apprentice Riding)
+[A Human,Mage][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to Redridge Mountains Lakeshire \\ (Skip this if you already know Apprentice Riding)[TAR352-]
+[A Human,Mage][OC][L 84.32,64.87 Elwynn Forest]Talk to *Randal Hunter* \\ [T]Train *Apprentice Riding* \\ (Only if you are in Elwynn Forest)[TAR4732-]
+[A Human,Mage][OC]Teleport to Ironforge \\ (Only if you are in Elwynn Forest)
+[A Human,Warrior,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan \\ (Skip if you are already in Badlands)[TAR1573-]
+[A Dwarf,Warrior,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan \\ (Skip if you are already in Badlands)[TAR1573-]
+[A Gnome,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan \\ (Skip if you are already in Badlands)[TAR1573-]
+[A Human,Paladin,Warlock][OC][G 55.5,47.74 Ironforge]Go to the marked location \\ (Skip if you are already in Loch Modan) (Skip if you are already in Badlands)
+[A Human,Paladin,Warlock][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan \\ (Skip if you are already in Badlands)[TAR1573-]
+[A NightElf][OC][G 55.5,47.74 Ironforge]Go to the marked location \\ (Skip if you are already in Loch Modan) (Skip if you are already in Badlands)
+[A NightElf][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan \\ (Skip if you are already in Badlands)[TAR1573-]
+[A Dwarf,Paladin][OC][G 55.5,47.74 Ironforge]Go to the marked location \\ (Skip if you are already in Loch Modan) (Skip if you are already in Badlands)
+[A Dwarf,Paladin][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan \\ (Skip if you are already in Badlands)[TAR1573-]
+[A Gnome,Warlock][OC][G 55.5,47.74 Ironforge]Go to the marked location \\ (Skip if you are already in Loch Modan) (Skip if you are already in Badlands)
+[A Gnome,Warlock][OC][L 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Loch Modan \\ (Skip if you are already in Badlands)[TAR1573-]
 [A Skyborne][OC][G 53.5,34.9 Dun Morogh]Exit Ironforge \\ (Skip if you are already in Loch Modan) \\ (Skip if you are already in Badlands)
 [A Skyborne][OC][G 16.49,58.42,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 20.75,64.33,20 Loch Modan][G 21.39,66.36,20 Loch Modan]Follow the lime waypoints in order
 [A Skyborne][OC][G 21.5,67.84 Loch Modan]Travel through the South Gate Pass into Loch Modan \\ (Skip if you are already in Badlands)

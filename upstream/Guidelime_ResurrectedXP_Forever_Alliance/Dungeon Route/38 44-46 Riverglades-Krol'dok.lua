@@ -6,6 +6,20 @@ Guidelime.registerGuide([==[
 [G 66.76,81.11 Riverglades]Talk to *Ashe Amberhall*. \\ Accept [QA94907 A Small Favor]
 [G 66.67,81.01 Riverglades]Talk to *Demar Brant*. \\ Accept [QA94887 Saving Marshal Ryan] \\ Accept [QA94886 The Western Front]
 [G 65.93,81.16 Riverglades]Click on the *Wanted Poster*. \\ Accept [QA95912 WANTED: Blademaster Kaijo]
+[G 65.63,80.76 Riverglades]Click on the *Wanted Poster*. \\ Accept [QA95991 WANTED: Ghostmaw]
+[G 66.11,79.64 Riverglades]Talk to *Ember Bladewhisper*. \\ Accept [QA95184 The Sharpest of Blades]
+[OC]Obtain 8 *Solid Sharpening Stone* through Blacksmithing, trading, or the Auction House. \\ [QC95184,1 The Sharpest of Blades]
+[O][L 66.15,79.6 Riverglades]Talk to *Ember Bladewhisper*. \\ Tick this step if you do not have the 8 *Solid Sharpening Stones* or want to keep them. \\ Turn in [QT95184 The Sharpest of Blades]
+[O][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ Accept [QA96081 Wound Dressings]
+[A IT4338<20][OC]Obtain 20 *Mageweave Cloth* by trading, or using the Auction House. \\ [QC96081,1 Wound Dressings]
+[A IT4338<20][O][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ If you don't want to use Mageweave cloth skip this step. \\ Turn in [QT96081 Wound Dressings]
+[A IT4338>19][O][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ If you don't want to use Mageweave cloth skip this step. \\ Turn in [QT96081 Wound Dressings]
+[O][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ Accept [QA96082 Doctor's Orderly] \\ (If you already turned in Wound Dressings)
+[O][L 65.54,78.98 Riverglades]Target *Wounded Soldier* and use the item in the Active Items window. You do not need to move. \\ The bandages have a 5-second cooldown. Wait for it to expire before using them again. \\ [QC96082,1 Doctor's Orderly][UI272126-]
+[O][L 65.55,78.97 Riverglades]Talk to *Brother Lowley*. \\ Turn in [QT96082 Doctor's Orderly]
+[O][L 65.55,78.97 Riverglades]Talk to *Brother Lowley*. \\ Accept [QA96083 Clerical Quarantine] \\ (Only if you turned in Doctor's Orderly)
+[O][L 61.84,83.23 Riverglades]Talk to *Sister Rowland*. \\ Turn in [QT96083 Clerical Quarantine]
+[G 61.56,83.6,20 Riverglades][G 61.82,83.08 Riverglades]Talk to *Sister Rowland*. \\ Accept [QA96085 Upstream Contamination]
 [G 72.32,61.92 Riverglades]Click on the *Painted Hide* on the tanning rack behind the boat. \\ Accept [QA95260 Terrors From the Deep]
 [G 78.49,53.99 Riverglades]Click on the *Wanted Poster*. \\ Accept [QA95254 WANTED: Trapclaw] \\ Accept [QA95120 WANTED: Old Rot-Chum]
 [G 78.85,54.22 Riverglades]Talk to *Gray Dawnbright*. \\ Turn in [QT95961 Stepped Out]
@@ -31,7 +45,7 @@ Guidelime.registerGuide([==[
 [G 81.02,49.77,40 Riverglades]Kill *Shore Crawlers*. Loot them for *Crawler Spittle*, *Sand Crawler Meat*, and *Beast Entrails*. \\ [QC95988,1 Goes Down Smooth] \\ [QC95121,2 A Taste of the Sea] \\ [QC95261,1 It Takes Guts]
 [G 81.02,49.77,40 Riverglades]Loot *Sand Crawler Meat* from Shore Crawlers. [QC95121,2 A Taste of the Sea]
 [G 81.02,49.77,40 Riverglades]Loot *Crawler Spittle* from Shore Crawlers. [QC95988,1 Goes Down Smooth]
-[G 87.3,37.83,40 Riverglades]Kill *Musketeers* and *Buccaneers*. Loot them for *Smuggled Goods*. \\ [QC95119,1 Unfriendly Competition] \\ [QC95119,2 Unfriendly Competition] \\ [QC95288,1 Smuggler's Paradise]
+[O][L 87.3,37.83 Riverglades]If you accepted *Smuggler's Paradise*, loot *Smuggled Goods* from the *Eastsea Musketeers* and *Eastsea Buccaneers* \\ [QC95288,1 Smuggler's Paradise]
 [G 87.3,37.83,40 Riverglades]Kill *Eastsea Musketeers* and *Eastsea Buccaneers*. [QC95119,1 Unfriendly Competition] \\ [QC95119,2 Unfriendly Competition]
 [G 79.45,52.7 Riverglades]Talk to *Wharfmaster Whizzbuzz*. \\ Turn in [QT95119 Unfriendly Competition] \\ Accept [QA95122 Unchecked Expansion] \\ Accept [QA95123 A Blast Ye Scurvy Dogs!]
 [OC][G 80.85,53.03,40 Riverglades]Kill *Trapclaw*. Loot it for *Trapclaw's Pincer*. \\ Skip this step if *Trapclaw* is not there. \\ [QC95254,1 WANTED: Trapclaw]
@@ -42,7 +56,7 @@ Click on the *Eastsea Powder Kegs* around Windstead. \\ [QC95123,1 A Blast Ye Sc
 Kill *Eastsea Raiders* and *Eastsea Bombardiers* around Windstead. \\ [QC95122,1 Unchecked Expansion] \\ [QC95122,2 Unchecked Expansion]
 [OC][L 80.32,41.03 Riverglades]Climb over the mountain
 [G 79.45,52.69 Riverglades]Talk to *Wharfmaster Whizzbuzz*. \\ Turn in [QT95122 Unchecked Expansion] \\ Turn in [QT95123 A Blast Ye Scurvy Dogs!] \\ Accept [QA95124 Admiral Lamora] \\ Accept [QA95165 See Ya, Scallywags!]
-[G 77.1,52.91 Riverglades]Talk to *Friz Frazzlespark*. \\ Turn in [QT95288 Smuggler's Paradise] \\ Accept [QA95293 Smuggler's Special]
+[O][L 77.1,52.91 Riverglades]Talk to *Friz Frazzlespark*. \\ Turn in [QT95288 Smuggler's Paradise] \\ Accept [QA95293 Smuggler's Special]
 [G 78.76,53.99 Riverglades]Talk to *Innkeeper Zizplink*. \\ Turn in [QT95988 Goes Down Smooth] \\ Accept [QA95957 Drink Up!]
 [G 78.76,53.99 Riverglades]Talk to *Innkeeper Zizplink*. \\ [V]Buy food and drinks as needed.[TAR255894-]
 [O]Destroy *Zizplink's Grocery List*. [CI276101,0-]
@@ -50,8 +64,8 @@ Kill *Eastsea Raiders* and *Eastsea Bombardiers* around Windstead. \\ [QC95122,1
 [O][L 79.02,54.21 Riverglades]Talk to *Fimbo Greasemitz* inside the inn. \\ Turn in [QT95254 WANTED: Trapclaw]
 [G 78.65,53.62 Riverglades]Talk to *Fizzix Boomshot*. \\ [V]Sell junk and repair your gear.[TAR260566-]
 [G 80.85,53.03,40 Riverglades]Kill *Trapclaw*. Loot it for *Trapclaw's Pincer*. \\ Complete this objective now if you skipped it earlier. \\ [QC95254,1 WANTED: Trapclaw]
-[G 91.26,39.72 Riverglades]Talk to *Captain Bentcoin*. \\ Turn in [QT95293 Smuggler's Special]
-[G 91.22,39.82 Riverglades]Talk to *Captain Haynes*. \\ Accept [QA95294 Smuggler's Bargain]
+[O][L 91.26,39.72 Riverglades]Talk to *Captain Bentcoin*. \\ Turn in [QT95293 Smuggler's Special]
+[O][L 91.22,39.82 Riverglades]Talk to *Captain Haynes*. \\ Accept [QA95294 Smuggler's Bargain]
 [G 90.88,39.36 Riverglades]Click on the *Cannon Ammunition* on the ship's second level. \\ Try using your Interact key from the ship's first level to interact with the Cannon Ammunition on the second level. \\ You may need to angle your camera so you can see through the window inside the ship. \\ [QC95165,3 See Ya, Scallywags!]
 [G 90.63,28.84,25 Riverglades]Kill *Admiral Lamora*. Loot him for *Lamora's Key*. \\ Be careful: he patrols the entire first floor of the ship. \\ [QC95124,1 Admiral Lamora] \\ Collect 1x *Lamora's Key*
 [G 90.64,29.44 Riverglades]Click on the *Cannon Ammunition* on the ship's second level. \\ [QC95165,2 See Ya, Scallywags!]
@@ -60,42 +74,46 @@ Kill *Eastsea Raiders* and *Eastsea Bombardiers* around Windstead. \\ [QC95122,1
 [O]Destroy *Lamora's Key* after opening Lamora's chest. [CI268520,0-]
 [G 76.44,26.6,20 Riverglades][G 75.79,26.58,25 Riverglades]Click on the *Rotflesh Mushrooms* inside the cave near Windstead. \\ [QC95261,2 It Takes Guts]
 [OC][L 75.55,30.36 Riverglades]Leave Twilight Hollow
-[OC][L 74.3,32.3 Riverglades]Kill *Komuk* near the map pin (74.3,32.3) or the upcoming check spot (67.13,31.11). Loot him for *Komuk's Warmaul*. \\ Komuk is an elite. Group up or skip this step if you cannot defeat him. \\ Click on *Komuk's Warmaul* in your bags to accept the quest. \\ Accept [QA94926 Drop the Hammer]
+[OC][L 74.3,32.3 Riverglades]Kill *Komuk* near the map pin (74.3,32.3) or the upcoming check spot (67.13,31.11). Loot him for *Komuk's Warmaul*. \\ Komuk is an elite. If you can't solo him or find a group, skip him for now. You'll check for him again later. \\ Click on *Komuk's Warmaul* in your bags to accept the quest. \\ Accept [QA94926 Drop the Hammer]
 [G 67.13,31.11,40 Riverglades]Check this spot for *Komuk*. Continue if he is not there.[UI266889-]
 [A IT266889][OC]Click on *Komuk's Warmaul* in the Active Items window to accept the quest. \\ Accept [QA94926 Drop the Hammer][UI266889-]
 [G 66.25,24.32,30 Riverglades][G 66.81,17.61,30 Riverglades][G 68.73,12.55 Riverglades]Talk to *Dunston Willis* in the cave. \\ If *Dunston Willis* is away escorting another player, kill nearby *ogres* while waiting for him to return. \\ Turn in [QT96125 In Need of Relief] \\ Accept [QA96126 An Ogre's Captive]
 [G 67.66,19.14 Riverglades]Kill *Gronok the Butcher* inside the building. Loot him for *Gronok's Key*. \\ [QC96126,1 An Ogre's Captive]
-[G 68.73,12.55 Riverglades]Talk to *Dunston Willis* inside the cave. \\ The next quest starts an escort. Consider clearing nearby enemies before accepting it especially the patrols. \\ Turn in [QT96126 An Ogre's Captive] \\ Accept [QA94927 Dunston Checks Out]
-[L 66.13,25.1 Riverglades][L 67.16,28.88 Riverglades]Escort *Dunston Willis* out of Bolder'ok. Protect him from attackers. \\ Kill the *patrols* before *Dunston Willis* reaches another group of enemies. \\ [QC94927,1 Dunston Checks Out]
+[G 68.73,12.55 Riverglades]Talk to *Dunston Willis* inside the cave. \\ Turn in [QT96126 An Ogre's Captive]
+[G 68.73,12.55 Riverglades]Talk to *Dunston Willis* inside the cave. \\ Accepting this quest starts the escort. Accept it manually when you are ready. Clear nearby enemies first if you can, especially the patrols. \\ Accept [QA94927 Dunston Checks Out] \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
+[L 66.13,25.1 Riverglades][L 67.16,28.88 Riverglades]Follow and stay with *Dunston Willis*. Protect him from attackers. \\ Kill the *patrols* before *Dunston Willis* reaches another group of enemies. \\ [QC94927,1 Dunston Checks Out]
 [OC]Kill *Komuk* near the upcoming check spot (65.79,41.86) along his eastern/southern Riverglades patrol. Loot him for *Komuk's Warmaul*. \\ Komuk is an elite. Group up or skip this step if you cannot defeat him. \\ Click on *Komuk's Warmaul* in your bags to accept the quest. \\ Accept [QA94926 Drop the Hammer] \\ Collect 1x *Komuk's Warmaul*
-[G 65.79,41.86,70 Riverglades]Check this spot for *Komuk*. Continue if he is not there.[UI266889-]
-[O]Kill *Ghostmaw*. Loot it for *Ghostmaw's Fang*. \\ Ghostmaw is an elite crocodile that can be anywhere along the riverbank. Group up or skip this quest if he is too difficult. \\ This is the final guided chance to kill him (you can still hunt him independently later, or skip the quest). \\ [QC95991,1 WANTED: Ghostmaw]
-[O]Kill *Rog'mar Trainees* and *Blademaster Kaijo*. Loot him for *Blademaster's Banner*. \\ *Blademaster Kaijo* is an elite. Group up or skip this quest if you cannot defeat him. \\ Click on the *Rog'mar Supply Crates* around the camps. \\ [QC95064,1 Preventative Measures] \\ [QC95426,1 Rog'mar Supplies] \\ [QC95912,1 WANTED: Blademaster Kaijo]
+[O]Kill *Ghostmaw* ideally on land. Loot it for *Ghostmaw's Fang*. \\ Ghostmaw is an elite crocodile that can be anywhere along the riverbank. Group up or skip this quest if he is too difficult. \\ This is the final guided chance to kill him (you can still hunt him independently later, or skip the quest). \\ [QC95991,1 WANTED: Ghostmaw]
+[O]Kill *Rog'mar Trainees* and *Blademaster Kaijo*. Loot him for *Blademaster's Banner*. \\ Click on the *Rog'mar Supply Crates* around the camps. \\ [QC95064,1 Preventative Measures] \\ [QC95426,1 Rog'mar Supplies] \\ [QC95912,1 WANTED: Blademaster Kaijo]
+[OC][G 65.79,41.86,70 Riverglades]Check this spot for *Komuk*. Continue if he is not there.[UI266889-]
 [O][L 59.41,28.15 Riverglades]Kill *Krek the Noxious* at the waterfall. \\ *Krek the Noxious* is an elite. Group up or skip this quest if you cannot defeat him. \\ [QC96085,1 Upstream Contamination]
+[O]Click on the *Wildflowers*. \\ [QC95975,1 Her World]
 [A IT266889][OC]Click on *Komuk's Warmaul* in the Active Items window to accept the quest. \\ Accept [QA94926 Drop the Hammer][UI266889-]
-[OC][L 62.07,35.45 Riverglades]Kill *Rog'mar Trainees* and *Blademaster Kaijo*. Loot him for *Blademaster's Banner*. \\ *Blademaster Kaijo* is an elite. Group up or skip this quest if you cannot defeat him. \\ Click on the *Rog'mar Supply Crates* around the camps. \\ [QC95064,1 Preventative Measures] \\ [QC95426,1 Rog'mar Supplies] \\ [QC95912,1 WANTED: Blademaster Kaijo] \\ (Only if you are not on Upstream Contamination)
+[OC][L 62.07,35.45 Riverglades]Kill *Rog'mar Trainees* and *Blademaster Kaijo*. Loot him for *Blademaster's Banner*. \\ Click on the *Rog'mar Supply Crates* around the camps. \\ [QC95064,1 Preventative Measures] \\ [QC95426,1 Rog'mar Supplies] \\ [QC95912,1 WANTED: Blademaster Kaijo] \\ (Only if you are not on Upstream Contamination)
 [G 57.31,36.71,40 Riverglades]Kill *Rog'mar Trainees*. [QC95064,1 Preventative Measures]
 [G 57.31,36.71,40 Riverglades]Open the *Rog'mar Supply Crates* around the camps. [QC95426,1 Rog'mar Supplies]
-[O]Click on the *Wildflowers*. \\ [QC95975,1 Her World]
 [G 63.49,42.79,30 Riverglades][G 68.15,48.58 Riverglades]Talk to *Sleebo Fizzlespout*. \\ Accept [QA96063 Gaseous Gold]
 [G 64.2,56.63,20 Riverglades]Click on the *Volcanic Vents* \\ [QC96063,1 Gaseous Gold]
-[G 59.52,63.98 Riverglades]Talk to *Watcher Cornelius*. \\ Turn in [QT95329 Out in the Field]
-[G 59.52,63.98 Riverglades]Talk to *Watcher Cornelius*. \\ Turn in [QT95064 Preventative Measures]
-[G 59.52,63.98 Riverglades]Talk to *Watcher Cornelius*. \\ Turn in [QT95426 Rog'mar Supplies]
-[G 59.52,63.98 Riverglades]Talk to *Watcher Cornelius*. \\ Turn in [QT94927 Dunston Checks Out]
-[G 59.52,63.98 Riverglades]Talk to *Watcher Cornelius*. \\ Accept [QA95066 The Rog'mar Situation]
+[G 59.53,63.97 Riverglades]Talk to *Watcher Cornelius*. \\ Accept [QA95986 King of the Wild Plains]
+[G 59.53,63.97 Riverglades]Talk to *Watcher Cornelius*. \\ Turn in [QT95064 Preventative Measures]
+[G 59.53,63.97 Riverglades]Talk to *Watcher Cornelius*. \\ Turn in [QT95426 Rog'mar Supplies]
+[OC][L 59.45,53.91 Riverglades]*Ombassa* is an elite. Summoning has a 5-minute cooldown. Only summon him if you can defeat him. This is your final chance to kill him on this route. If you can't solo him or find a group, skip him. \\ Use *Tallstrider Call* at the waypoint to summon him. \\ Be ready before using the call: *Ombassa* spawns and attacks you immediately. \\ Kill *Ombassa*. Loot it for *Ombassa's Hide*. \\ If your *Tallstrider Call* is on cooldown, a party member can use theirs. \\ [QC95986,1 King of the Wild Plains] \\ (Only if King of the Wild Plains is not complete yet)[UI271779-]
+[OC][L 59.53,63.97 Riverglades]Talk to *Watcher Cornelius*. \\ Turn in [QT95986 King of the Wild Plains]
+[G 59.53,63.97 Riverglades]Talk to *Watcher Cornelius*. \\ Turn in [QT94927 Dunston Checks Out]
+[G 59.53,63.97 Riverglades]Talk to *Watcher Cornelius*. \\ Accept [QA95066 The Rog'mar Situation]
 [G 68.15,48.59 Riverglades]Talk to *Sleebo Fizzlespout*. \\ Turn in [QT96063 Gaseous Gold] \\ Accept [QA96067 Rock 'em and Sock 'em]
 [G 68.32,48.78 Riverglades]Defeat *G45-B4G*. \\ Stop attacking once he is defeated. Attacking again too soon can reactivate him. \\ [QC96067,1 Rock 'em and Sock 'em]
 [G 68.16,48.58 Riverglades]Talk to *Sleebo Fizzlespout*. \\ Turn in [QT96067 Rock 'em and Sock 'em]
 [OC][L 75.67,51.72 Riverglades]Loop through this area
 Click on the *Wildflowers*. \\ [QC95975,1 Her World]
-[G 77.1,52.91 Riverglades]Talk to *Friz Frazzlespark* inside the Powderfuse City. \\ Turn in [QT95294 Smuggler's Bargain] \\ Accept [QA95296 Shipping and Handling] \\ Accept [QA95295 I Know a Guy]
+[O][L 77.1,52.91 Riverglades]Talk to *Friz Frazzlespark* inside the Powderfuse City. \\ Turn in [QT95294 Smuggler's Bargain] \\ Accept [QA95296 Shipping and Handling]
 [G 79.45,52.7 Riverglades]Talk to *Wharfmaster Whizzbuzz*. \\ Turn in [QT95124 Admiral Lamora] \\ Turn in [QT95165 See Ya, Scallywags!]
 [G 79.95,52.49 Riverglades]Talk to *Argo Brinewhistle*. \\ Turn in [QT95261 It Takes Guts] \\ Accept [QA95267 The Monster Surfaces]
 [G 80.85,53.03,40 Riverglades]Kill *Trapclaw*. Loot it for *Trapclaw's Pincer*. \\ Complete this objective now if you skipped it earlier. \\ [QC95254,1 WANTED: Trapclaw]
 [G 78.65,53.62 Riverglades]Talk to *Fizzix Boomshot*. \\ [V]Sell junk and repair your gear.[TAR260566-]
 [G 78.76,53.99 Riverglades]Talk to *Innkeeper Zizplink*. \\ [V]Buy food and drinks as needed.[TAR255894-]
 [O]Kill *Murloc Warriors* and *Murloc Oracles*. Loot them for *Saltwater Murloc Eye*. \\ [QC95121,1 A Taste of the Sea] \\ [QC95118,1 Saltwater Savages] \\ [QC95118,2 Saltwater Savages]
+[OC]*Old Rot-Chum* is an elite. Group up or skip this quest if you cannot defeat him. \\ Abandon WANTED: Old Rot-Chum if you are skipping it. \\ (If Guidelime brings back the earlier line that accepts *WANTED: Old Rot-Chum* once you abandon it: tick that line off)
 [O][L 77.24,72.77 Riverglades]Kill *Old Rot-Chum*. Loot him for *Rot-Covered Harpoon*. \\ *Old Rot-Chum* is an elite. Group up, or skip/tick this step if you cannot defeat him. \\ [QC95120,1 WANTED: Old Rot-Chum]
 [G 74.35,72.72 Riverglades]Use the *Big Ball o' Bait* at the *Fresh Wreckage* to lure out the *Monstrous Threshadon*. \\ Kill *Monstrous Threshadon*. Loot it for *Sea Monster's Head*. \\ [QC95267,1 The Monster Surfaces][UI268647-]
 [G 74.25,67.69,40 Riverglades]Kill *Murloc Warriors* and *Murloc Oracles*. Loot them for *Saltwater Murloc Eye*. \\ [QC95121,1 A Taste of the Sea] \\ [QC95118,1 Saltwater Savages] \\ [QC95118,2 Saltwater Savages]
@@ -128,7 +146,8 @@ Click on the *Cages* to free the *Farholde Scouts*. \\ [QC94888,1 No Soldier Lef
 [A Druid]Kill *Twilight Fanatics*, *Twilight Corrupters*, and *Twilight Champions* in Twilight's Shroud. \\ Be careful around *Twilight Corrupters*. They cast a spell that applies a debuff, reducing your primary attributes by 30 for 30 minutes. \\ Use *Remove Curse* on yourself if affected by *Curse of Twilight*. \\ [QC94889,1 Carving a Path] \\ [QC94889,2 Carving a Path] \\ [QC94889,3 Carving a Path]
 [G 30.72,49.07 Riverglades]Talk to *Sergeant Riftan*. \\ Turn in [QT94888 No Soldier Left Behind] \\ Turn in [QT94889 Carving a Path] \\ Accept [QA94890 Bring Me His Head] \\ Turn in [QT96015 A Miner Problem]
 [OC]Watch out for elite *Twilight Enforcers* patrolling the area.
-[O][L 26.74,44.76 Riverglades]Kill *Overlord Kilgar*. Loot him for *Kilgar's Head*. \\ *Overlord Kilgar* is an elite. Group up or skip this quest if you cannot defeat him. Skipping it also skips *News to Farholde*, *Twilight Mementos*, and *The Twilight Threat*. \\ [QC94890,1 Bring Me His Head]
+[OC]*Overlord Kilgar* is an elite. Group up or skip this quest if you cannot defeat him. \\ Abandon Bring Me His Head if you are skipping it. \\ (If Guidelime brings back the earlier line that accepts *Bring Me His Head* once you abandon it: tick that line off)
+[O][L 26.74,44.76 Riverglades]Kill *Overlord Kilgar*. Loot him for *Kilgar's Head*. \\ *Overlord Kilgar* is an elite. Group up or skip this quest if you cannot defeat him. Skipping it also skips *News to Farholde*, *Eye of Mugg*, *Twilight Mementos*, and *The Twilight Threat*. \\ [QC94890,1 Bring Me His Head]
 [O][L 30.71,49.06 Riverglades]If you defeated Kilgar, return to *Sergeant Riftan*. \\ Turn in [QT94890 Bring Me His Head] \\ Accept [QA94891 News to Farholde] \\ Accept [QA94983 Twilight Mementos]
 [A Softcore][OC][L 36.74,50.97 Riverglades]Climb the mountain and jump off the waterfall to die and respawn at the nearest graveyard. Avoid landing in the water.
 [A Softcore][OC][L 62.05,83.56 Riverglades]Talk to the *Spirit Healer* in Farholde Keep to resurrect there[TAR6491-]
@@ -140,12 +159,21 @@ Click on the *Cages* to free the *Farholde Scouts*. \\ [QC94888,1 No Soldier Lef
 [O][L 66.76,81.12 Riverglades]If you brought *News to Farholde*, talk to *Ashe Amberhall*. \\ Turn in [QT94891 News to Farholde]
 [O][L 66.67,81.02 Riverglades]Talk to *Demar Brant*. \\ Turn in [QT95148 Southern Watch Gnoll Report]
 [O][L 66.67,81.02 Riverglades]If you defeated Komuk, talk to *Demar Brant*. \\ Turn in [QT94926 Drop the Hammer]
-[G 66.67,81.02 Riverglades]Talk to *Demar Brant*. \\ Turn in [QT95059 Frazzlespark's Crate] \\ Turn in [QT95066 The Rog'mar Situation] \\ Turn in [QT94892 Dying Wish] \\ Accept [QA94893 Delivering Closure] \\ Accept [QA94982 Eye of Mugg]
+[G 66.67,81.02 Riverglades]Talk to *Demar Brant*. \\ Turn in [QT95059 Frazzlespark's Crate] \\ Turn in [QT95066 The Rog'mar Situation] \\ Turn in [QT94892 Dying Wish] \\ Accept [QA94893 Delivering Closure]
+[O][L 66.67,81.02 Riverglades]If you killed *Overlord Kilgar*, talk to *Demar Brant*. \\ Accept [QA94982 Eye of Mugg] \\ (He offers it only once *Overlord Kilgar* has been killed. Tick this off if you skipped him.)
 [O][L 66.67,81.02 Riverglades]After turning in *News to Farholde*, talk to *Demar Brant*. \\ Accept [QA94894 The Twilight Threat]
 [O]Destroy *Rog'mar Report*. [CI274981,0-]
 [OC][G 66.85,79.93,10 Riverglades]Leave the keep through the other exit. \\ (Only if you are in Farholde Keep)
 [O][L 66.15,79.6 Riverglades]If you defeated Blademaster Kaijo, talk to *Ember Bladewhisper*. \\ Turn in [QT95912 WANTED: Blademaster Kaijo]
-[A IT7964>7][G 66.15,79.6 Riverglades]Talk to *Ember Bladewhisper*. \\ Turn in [QT95184 The Sharpest of Blades]
+[A IT7964>7][O][L 66.15,79.6 Riverglades]Talk to *Ember Bladewhisper*. \\ Tick this step if you want to keep your *Solid Sharpening Stones*. \\ Turn in [QT95184 The Sharpest of Blades]
+[A IT4338<20][OC]Obtain 20 *Mageweave Cloth* by trading, or using the Auction House. \\ [QC96081,1 Wound Dressings]
+[A IT4338<20][O][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ If you don't want to use Mageweave cloth skip this step \\ Turn in [QT96081 Wound Dressings]
+[A IT4338>19][O][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ If you don't want to use Mageweave cloth skip this step. \\ Turn in [QT96081 Wound Dressings]
+[O][L 65.54,78.98 Riverglades]Talk to *Brother Lowley*. \\ Accept [QA96082 Doctor's Orderly] \\ (If you already turned in Wound Dressings)
+[O][L 65.54,78.98 Riverglades]Target *Wounded Soldier* and use the item in the Active Items window. You do not need to move. \\ The bandages have a 5-second cooldown. Wait for it to expire before using them again. \\ [QC96082,1 Doctor's Orderly][UI272126-]
+[O][L 65.55,78.97 Riverglades]Talk to *Brother Lowley*. \\ Turn in [QT96082 Doctor's Orderly]
+[O][L 65.55,78.97 Riverglades]Talk to *Brother Lowley*. \\ Accept [QA96083 Clerical Quarantine] \\ (Only if you turned in Doctor's Orderly)
+[O][L 61.84,83.23 Riverglades]Talk to *Sister Rowland*. \\ Turn in [QT96083 Clerical Quarantine]
 [O]Kill *Twilight's Hammer cultists* inside Krol'dok Stronghold. Loot them for *Twilight Bangle*. \\ [QC94983,1 Twilight Mementos]
 [O]Kill *Zalfan Moonshadow*. Look to the right as you climb the ramp toward *Nar'gurk*; he patrols nearby. \\ [QC96771,1 Vengeance of the Highborne]
 [OC][G 37.45,37.24 Riverglades]Enter Krol'dok Stronghold
@@ -153,7 +181,7 @@ Click on the *Cages* to free the *Farholde Scouts*. \\ [QC94888,1 No Soldier Lef
 [A IT267138<1][O]Kill *Tunk* near the blacksmith beside *War Handler Ashka*. Loot him for *Krol'dok Moulding*. \\ Collect [CI267138,1] \\ Skip this if you already have or have turned in the *Krol'dok Moulding* quest.
 [A IT267138][O]Click on *Krol'dok Moulding* in the Active Items window to accept the quest. \\ Accept [QA94980 Krol'dok Moulding][UI267138-]
 Kill *Nar'gurk*. Loot him for *Tome of Twilight*. \\ [QC94984,1 Tome of Twilight]
-Kill *Overlord Mugg*. Loot him for *Eye of Mugg*. \\ [QC94982,1 Eye of Mugg]
+[O]If you accepted *Eye of Mugg*, kill *Overlord Mugg* before you leave the dungeon. Loot him for *Eye of Mugg*. \\ [QC94982,1 Eye of Mugg]
 [O][L 30.71,49.06 Riverglades]If you collected the bangles, leave the dungeon and talk to *Sergeant Riftan*. \\ Turn in [QT94983 Twilight Mementos] \\ Accept [QA94997 Lingering Essence]
 [OC]Leave the dungeon through the exit to turn in Krol'dok Moulding
 [O][L 64.46,82.03 Riverglades]Talk to *Alphonse Dumas*. \\ Turn in [QT94980 Krol'dok Moulding] \\ Accept [QA94981 Key Ingredients]
@@ -163,7 +191,7 @@ Kill *Overlord Mugg*. Loot him for *Eye of Mugg*. \\ [QC94982,1 Eye of Mugg]
 [OC][G 66.89,81.76,10 Riverglades]Climb onto the castle walls and enter the keep through the first side entrance.
 [G 66.75,81.11 Riverglades]Talk to *Ashe Amberhall*. \\ Turn in [QT94984 Tome of Twilight]
 [O][L 66.75,81.11 Riverglades]If you brought *Lingering Essence*, talk to *Ashe Amberhall*. \\ Turn in [QT94997 Lingering Essence] \\ Accept [QA94998 Curios of Curiosity]
-[G 66.66,81.01 Riverglades]Talk to *Demar Brant*. \\ Turn in [QT94982 Eye of Mugg]
+[O][L 66.66,81.01 Riverglades]If you looted the *Eye of Mugg*, talk to *Demar Brant*. \\ Turn in [QT94982 Eye of Mugg]
 [OC][G 66.9,82,5 Riverglades]Leave through the same exit
 [O][L 66.27,83.27 Riverglades]Talk to *Melanie Sable* inside the house. \\ Turn in [QT94998 Curios of Curiosity]
 [A Mage][OC]Teleport to Stormwind

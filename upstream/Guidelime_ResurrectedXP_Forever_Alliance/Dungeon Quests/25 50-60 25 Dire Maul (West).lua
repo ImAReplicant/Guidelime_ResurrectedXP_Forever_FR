@@ -11,6 +11,7 @@ Defeat the guardians at all five pylons to dispel the force field. Enter the pri
 [O]If you took *Unfinished Gordok Business* from Captain Kromcrush in Dire Maul North, loot the *Gauntlet of Gordok Might* from *The Prince's Chest* in the library before leaving \\ [QC7703,1 Unfinished Gordok Business]
 [A Alliance]Talk to the *Shen'dralar Ancient* \\ She is inside DM:West on the bridge in the upper section \\ Turn in [QT7461 The Madness Within] \\ Accept [QA7877 The Treasure of the Shen'dralar]
 [A Alliance]Click the *Treasure of the Shen'dralar* \\ This is found back where you killed *Prince Tortheldrin* in the Library, under the ramp leading to him \\ Turn in [QT7877 The Treasure of the Shen'dralar]
+[A Mage][A Softcore][O]Talk to *Lorekeeper Lydros* in the Dire Maul Library \\ Turn in [QT7463 Arcane Refreshment]
 Click the *Skeletal Remains of Telmius Dreamseeker* inside the Dire Maul Library \\ This is located beside *Lorekeeper Lydros* \\ [QC7482,1 Elven Legends]
 [OC]Travel to Feralas
 [G 31.8,44.4 Feralas]Talk to *Scholar Runethorn* \\ *Scholar Runethorn* patrols slightly through Feathermoon Stronghold \\ Turn in [QT7482 Elven Legends]

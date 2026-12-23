@@ -67,8 +67,7 @@ Guidelime.registerGuide([==[
 [G 63.11,69.06 Un'Goro Crater]Click the *Small Pack* underwater \\ Turn in [QT3844 It's a Secret to Everybody] \\ Accept [QA3845 It's a Secret to Everybody]
 [G 68.73,56.7 Un'Goro Crater]Loot the *Piece of Threshadon Carcass* \\ [QC4290,1 The Fare of Lar'korwi]
 [G 71.64,75.96 Un'Goro Crater]Talk to *Torwa Pathfinder* \\ Turn in [QT4290 The Fare of Lar'korwi] \\ Accept [QA4291 The Scent of Lar'korwi]
-[OC][L 71.64,75.96 Un'Goro Crater]Talk to *Torwa Pathfinder* \\ Turn in [QT87492 Uncanny Crystal]
-[A IT280459][G 71.64,75.96 Un'Goro Crater]Talk to *Torwa Pathfinder* \\ Use the *Crystal Infused Scale* to start the quest \\ Accept [QA87494 Microcrystal Contamination] \\ Turn in [QT87494 Microcrystal Contamination][UI280459-]
+[O][L 71.64,75.96 Un'Goro Crater]Talk to *Torwa Pathfinder* \\ Turn in [QT87492 Uncanny Crystal]
 [G 66.6,66.73,8 Un'Goro Crater]Kill *Lar'korwi Mates*. Loot them for their *Ravasaur Pheromone Glands* \\ Walking over *Raptor Nests* on the ground will trigger a *Lar'korwi Mate* to spawn \\ [QC4291,1 The Scent of Lar'korwi]
 [G 71.64,75.96 Un'Goro Crater]Talk to *Torwa Pathfinder* \\ Turn in [QT4291 The Scent of Lar'korwi] \\ Accept [QA4292 The Bait for Lar'korwi]
 [A IT280459][G 71.64,75.96 Un'Goro Crater]Talk to *Torwa Pathfinder* \\ Use the *Crystal Infused Scale* to start the quest \\ Accept [QA87494 Microcrystal Contamination] \\ Turn in [QT87494 Microcrystal Contamination][UI280459-]
@@ -79,7 +78,7 @@ Guidelime.registerGuide([==[
 [A IT11316>14][O][L 42.94,9.64 Un'Goro Crater][QT4141-]If you want to deliver your 15 *Bloodpetals* now, talk to *Muigin*. Accept [QA4141 Muigin and Larion] if needed, then turn it in during this visit. Tick this step if you are postponing the delivery.
 [A Hunter,Priest,Shaman,Mage,Warlock][O][L 42.94,9.64 Un'Goro Crater]After you hand in *Muigin and Larion*, talk to *Muigin* and accept [QA4142 A Visit to Gregan]. Tick this step if you are skipping the follow-up.
 [A IT11116][G 43.95,7.14 Un'Goro Crater]Talk to *Williden Marshal* \\ Collect 1x *A Mangled Journal* \\ Accept [QA3884 Williden's Journal] \\ Turn in [QA3884-][QT3884 Williden's Journal][UI11116-]
-[A IT11186>6][G 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Skip this step if you don't have all 7 Power Crystals, you will finish it later \\ Accept [QA4284 Crystals of Power] \\ Turn in [QT4284 Crystals of Power] \\ (Only if you have 7 Green Power Crystal: otherwise tick it off) \\ (Only if you have 7 Blue Power Crystal: otherwise tick it off) \\ (Only if you have 7 Yellow Power Crystal: otherwise tick it off)
+[A IT11186>6][O][L 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Tick this step if you don't have 7 of each *Power Crystal*, you will finish it later \\ Accept [QA4284 Crystals of Power] \\ Turn in [QT4284 Crystals of Power]
 [G 45.23,5.83 Un'Goro Crater]Talk to *Gryfe* \\ Get the [P Marshal's Refuge] Flight Path \\ Fly to Tanaris[TAR10583-]
 [OC][G 52.3,28.92 Tanaris]Go to the marked location
 [OC][L 52.3,28.92 Tanaris]Talk to *Gimblethorn* \\ Withdraw the following items from your bank: \\ *Pupellyverbos Port* \\ *Atal'ai Tablet Fragment*[TAR7799-]

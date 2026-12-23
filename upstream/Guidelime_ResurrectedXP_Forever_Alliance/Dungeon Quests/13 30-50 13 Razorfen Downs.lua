@@ -6,7 +6,7 @@ Guidelime.registerGuide([==[
 [OC]You will now run Razorfen Downs. Start looking for a group for it while you travel to the dungeon
 [OC]Travel to The Barrens
 [G 49.01,94.94 The Barrens]Talk to *Myriam Moonsinger* \\ Accept [QA6626 A Host of Evil]
-[G 48.23,92.31,70 The Barrens]Kill *Razorfen Battleguards*, *Razorfen Thornweavers* and *Death's Head Cultists* \\ This quest is completed outside of the Instance \\ [QC6626,1 A Host of Evil] \\ [QC6626,2 A Host of Evil] \\ [QC6626,3 A Host of Evil]
+[G 48.23,92.31,70 The Barrens]Kill *Razorfen Battleguards*, *Razorfen Thornweavers* and *Death's Head Cultists* \\ This quest is completed outside of the Instance. They are level 33-34 elites, so bring a group \\ [QC6626,1 A Host of Evil] \\ [QC6626,2 A Host of Evil] \\ [QC6626,3 A Host of Evil]
 [G 49.01,94.94 The Barrens]Talk to *Myriam Moonsinger* \\ Turn in [QT6626 A Host of Evil]
 [OC][G 49.26,93.08,30 The Barrens]Go via this waypoint
 [OC][G 50.88,92.88 The Barrens]Enter Razorfen Downs

@@ -3,11 +3,11 @@ Guidelime.registerGuide([==[
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 33-34 Hautebrande/Arathi/Dalaran]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Forgefer)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Forgefer[TAR1571-]
 [OC]Abandonner celles des quêtes élites suivantes que vous n'avez pas pu terminer \\ Abandonner Vaincre Nek'rosh \\ Abandonner Retour explosif \\ Abandonner La guerre contre les Sombrefer \\ Abandonner Une tâche sinistre \\ Abandonner Désarmement forcé \\ Abandonner Mort aux Gueules-de-Dragon \\ Abandonner Rompre le cycle \\ Abandonner Comprendre notre présent \\ Abandonner Feu interdit
 [OC]Si vous ne prévoyez pas de refaire le donjon du site de fouilles des Paluns, abandonner les quêtes suivantes : \\ Abandonner Cuir des hautes-terres \\ Abandonner Horreurs dans les hautes-terres \\ Abandonner Perdu dans les fourrés \\ Abandonner À la recherche de Lame-chantante
-[A Shaman][OC][L 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* pour [T]apprendre vos sorts de classe. Au niveau 30 ou plus, accepter aussi *L'appel de l'air* si vous voulez passer par Refuge Pointe.[TAR258098-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Forgefer)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][G 50,50,480 Ironforge]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer][TAR1571-]
+[A Shaman][O][L 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* pour [T]train your class spells. At level 30 or higher, also accept *Call of Air* if you want to visit Refuge Pointe. Tick this step if you skip the training.[TAR258098-]
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.18,8.6 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 [A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter 3 *Rune de téléportation* chez elle \\ Récupérer [CI17031,3][TAR5151-]
@@ -219,19 +219,19 @@ Guidelime.registerGuide([==[
 [G 46,48.64,10 Dun Morogh][G 45.89,49.38 Dun Morogh]Parler à *Ozzie Virevolt* \\ Rendre [QT2926 Gnogaine]
 [G 45.89,49.38 Dun Morogh]Parler à *Ozzie Virevolt* \\ Accepter [QA2962 Encore plus de Lueur verte !]
 [OC][L 22.05,39.1 Dun Morogh]Se rendre à Gnomeregan
-[G 19.76,31.95 Dun Morogh]Tuer *Troggs* et *Gnomes*. Les fouiller pour *Carte perforée blanche* \\ Récupérer 1x *Carte perforée blanche* \\ Tuer *Techbot*. Le fouiller pour son *Mémoire de Techbot* \\ Cette quête se valide À L'EXTÉRIEUR du donjon \\ [QC2922,1 Sauver le cerveau de Techbot !]
-[G 21.91,36.24,50 Dun Morogh]Tuer *Troggs* et *Gnomes*. Les fouiller pour *Carte perforée blanche* \\ Récupérer [CI9279,1] \\ Cette quête se valide À L'EXTÉRIEUR du donjon
-[G 21.98,32.58 Dun Morogh][L 21.65,32.54 Dun Morogh][L 21.92,30.96 Dun Morogh][L 22.12,30.99 Dun Morogh]Utiliser *Carte perforée blanche* sur *Matrice d'encodage 3005-A* \\ Cette quête se valide À L'EXTÉRIEUR du donjon \\ Récupérer [CI9280,1]
+[G 19.76,31.95 Dun Morogh]Tuer *Techbot*. Le fouiller pour son *Mémoire de Techbot* \\ Cette quête se valide À L'EXTÉRIEUR du donjon \\ [QC2922,1 Sauver le cerveau de Techbot !]
+[OR][QC2930,1 -][G 21.91,36.24,50 Dun Morogh]Tuer *Troggs* et *Gnomes*. Les fouiller pour *Carte perforée blanche* \\ Récupérer [CI9279,1][CI9280,1-][CI9282,1-][CI9281,1-] \\ Cette quête se valide À L'EXTÉRIEUR du donjon
+[A IT9279][OR][QC2930,1 -][G 21.98,32.58 Dun Morogh][L 21.65,32.54 Dun Morogh][L 21.92,30.96 Dun Morogh][L 22.12,30.99 Dun Morogh]Utiliser *Carte perforée blanche* sur *Matrice d'encodage 3005-A* \\ Cette quête se valide À L'EXTÉRIEUR du donjon \\ Récupérer [CI9280,1][CI9282,1-][CI9281,1-]
 [O]Tuer tous les *Monstres de Gnomeregan*. Les fouiller pour leurs *Entrailles mécaniques de robot* \\ [QC2928,1 Excavateurs gyrodrilmatiques]
 [OC][G 20.26,35.88,40 Dun Morogh]Passer par ce point de passage
-[OC][G 17.47,39.1 Dun Morogh]Entrer par le portail de l'instance Gnomeregan
-Utiliser *Carte perforée jaune* sur *Matrice d'encodage 3005-B* \\ La machine ressemblant à une console se trouve dans la zone sûre gnome au niveau inférieur, à côté de la grande salle circulaire des gelées \\ Récupérer [CI9282,1]
+[OC][G 17.47,39.1,20 Dun Morogh]Entrer par le portail de l'instance Gnomeregan \\ If you were summoned or are already inside, tick this off.
+[A IT9280]Utiliser *Carte perforée jaune* sur *Matrice d'encodage 3005-B* \\ La machine ressemblant à une console se trouve dans la zone sûre gnome au niveau inférieur, à côté de la grande salle circulaire des gelées \\ Récupérer [CI9282,1]
 Parler à *Kernobee* \\ Cela lance une quête d'escorte. *Kernobee* apparaît aléatoirement dans le dortoir, juste devant la zone sûre gnome \\ Accepter [QA2904 Une jolie pagaille]
 Escorter *Kernobee* jusqu'au début du donjon \\ [QC2904,1 Une jolie pagaille]
 Utiliser *Flasque plombée lourde* sur *Gelée irradiée* ou *Horreur irradiée* \\ *Gelée irradiée* ou *Horreur irradiée* doit être EN VIE quand vous l'utilisez \\ Note : vous devez rendre cette quête dans les 2 heures suivant l'obtention de *Matière radioactive à haut potentiel* \\ [QC2962,1 Encore plus de Lueur verte !][UI9364-]
 [O]Ouvrir *Extrapolateurs artificiels*. Les fouiller pour *Les cerveaux mécaniques* \\ Les extrapolateurs réapparaissent après quelques minutes. Y revenir s'il vous en faut plus \\ [QC2924,1 Les cerveaux mécaniques]
-Utiliser *Carte perforée bleue* sur *Matrice d'encodage 3005-C* \\ Le Punchograph se trouve sur la plateforme suspendue juste à côté de *Electrocuteur 6000* \\ Récupérer [CI9281,1][TAR6235-]
-Utiliser *Carte perforée rouge* sur *Matrice d'encodage 3005-D* \\ [QC2930,1 Sauvetage de données]
+[A IT9282]Utiliser *Carte perforée bleue* sur *Matrice d'encodage 3005-C* \\ Le Punchograph se trouve sur la plateforme suspendue juste à côté de *Electrocuteur 6000* \\ Récupérer [CI9281,1][TAR6235-]
+[A IT9281]Utiliser *Carte perforée rouge* sur *Matrice d'encodage 3005-D* \\ [QC2930,1 Sauvetage de données]
 Tuer *Mekgénieur Thermojoncteur* \\ [QC2929,1 La grande trahison]
 [A IT9326][O]Utiliser *Anneau sali* pour accepter [QA2945 Anneau sali][QT2945-][UI9326-] \\ Porter l'anneau à *Le Brille-o-Matic 5200* dans la zone propre près de l'entrée de l'instance. Ramener votre groupe pour le retour, puis la rendre à la machine. Cocher cette étape si vous reportez le retour.
 [O]Seulement après avoir rendu *Anneau sali*, cliquer à nouveau sur *Le Brille-o-Matic 5200*. Accepter [QA2947 Le retour de l'anneau]. Cocher cette étape si vous ignorez la suite.

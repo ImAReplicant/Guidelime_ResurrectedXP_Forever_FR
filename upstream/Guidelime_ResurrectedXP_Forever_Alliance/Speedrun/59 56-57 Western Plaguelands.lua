@@ -7,12 +7,13 @@ Guidelime.registerGuide([==[
 [OC][L 55.49,47.73 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Southshore \\ (Skip if you are already in Hillsbrad Foothills) \\ (Skip if you are already in Western Plaguelands)[TAR1573-]
 [G 51.17,58.93 Hillsbrad Foothills]Talk to *Innkeeper Anderson* \\ Set your Hearthstone to [S Southshore][TAR2352-]
 [A Hardcore][OC][G 49.34,52.27 Hillsbrad Foothills]Go to the marked location
-[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Talk to *Darla Harris* \\ Fly to [F]Western Plaguelands[TAR2432-]
+[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Talk to *Darla Harris* \\ Fly to [F Western Plaguelands][TAR2432-]
 [A Softcore][OC][G 39.46,81.23,100 Alterac Mountains]Travel towards *Lieutenant Haggerdin* in Alterac Mountains
 [A Softcore][G 39.46,81.23 Alterac Mountains]Talk to *Lieutenant Haggerdin* \\ Turn in [QT7261 The Sovereign Imperative]
 [OC][L 49.34,52.27 Hillsbrad Foothills]Talk to *Darla Harris* \\ Fly to Western Plaguelands \\ (Only if you are in Southshore)[TAR2432-]
 [A Softcore][OC][G 42.7,84.03 Western Plaguelands]Travel to Western Plaguelands
 [G 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Accept [QA5092 Clear the Way] \\ (Requires turning in one of the three capital *A Call to Arms: The Plaguelands!* breadcrumbs, Stormwind, Ironforge or Darnassus, first)
+[G 42.97,83.55 Western Plaguelands]Talk to *Argent Officer Pureheart* \\ Turn in [QT6028 The Everlook Report]
 [G 42.97,83.55 Western Plaguelands]Talk to *Argent Officer Pureheart* \\ Accept [QA5401 Argent Dawn Commission] \\ Turn in [QT5401 Argent Dawn Commission]
 [O][L 42.97,83.55 Western Plaguelands]At level 55 or higher, talk to *Argent Officer Pureheart* \\ Accept [QA92842 A Cousin Abroad]
 [OC]Equip the *Argent Dawn Commission* to start collecting *Scourgestones*[UI12846-]

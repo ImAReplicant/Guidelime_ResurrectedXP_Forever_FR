@@ -11,10 +11,8 @@ Guidelime.registerGuide([==[
 [A NightElf][OC]Sortir de Hurlevent. Se rendre à la marche de l'Ouest
 [A Dwarf,Hunter][OC]Sortir de Hurlevent. Se rendre à la marche de l'Ouest
 [G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Accepter [QA65 La Confrérie défias]
-[A Human,Gnome][OC][G 56.55,52.64 Westfall]Aller à l'endroit indiqué
-[A Human,Gnome][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F Comté-du-Lac]. Si Comté-du-Lac est indisponible, cocher ce vol et suivre la route à l'est à travers la forêt d'Elwynn jusqu'aux Carmines.[TAR523-]
-[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 56.55,52.64 Westfall]Aller à l'endroit indiqué
-[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F Comté-du-Lac]. Si Comté-du-Lac est indisponible, cocher ce vol et suivre la route à l'est à travers la forêt d'Elwynn jusqu'aux Carmines.[TAR523-]
+[A Human,Gnome][L 71.29,72.23 Stormwind City][L 56.55,52.64 Westfall][G 16,66,330 Redridge Mountains]Talk to *Dungar Longdrink* in Stormwind, or to *Thor* if you are at Sentinel Hill \\ Prendre le vol vers [F Comté-du-Lac]. If Lakeshire is unavailable, follow the road east through Elwynn Forest into Redridge Mountains.[TAR352-][TAR523-]
+[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 71.29,72.23 Stormwind City][L 56.55,52.64 Westfall][G 16,66,330 Redridge Mountains]Talk to *Dungar Longdrink* in Stormwind, or to *Thor* if you are at Sentinel Hill \\ Prendre le vol vers [F Comté-du-Lac]. If Lakeshire is unavailable, follow the road east through Elwynn Forest into Redridge Mountains.[TAR352-][TAR523-]
 [A NightElf][OC][G 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le [P Westfall] point de vol[TAR523-]
 [A Dwarf,Hunter][OC][G 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le [P Westfall] point de vol[TAR523-]
 [OC][L 10.37,71.26 Redridge Mountains]Se rendre aux Carmines
@@ -128,12 +126,13 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* \\ [QC166,1 La Confrérie dé
 [A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier[TAR2879-]
 [G 62.63,34.11 Stormwind City]Parler à *Shoni la Silencieuse* \\ Rendre [QT2040 Assaut souterrain]
+[O][L 57.74,47.87 Stormwind City]Parler à *Baros Alexston* \\ Rendre [QT373 La lettre non envoyée] \\ Accepter [QA389 Bazil Thredd]
 [A Shaman][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
 [A Shaman][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ Accepter [QA94494 L'appel de l'eau]
-[A Shaman][OC][L 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
-[A Shaman][OC][G 78,52,5 Ironforge]Prendre le tram des profondeurs. Prendre le tram vers Hurlevent
-[O][L 57.74,47.87 Stormwind City]Parler à *Baros Alexston* \\ Rendre [QT373 La lettre non envoyée] \\ Accepter [QA389 Bazil Thredd]
+[A Shaman][O][L 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe \\ Tick this step if you skip the training.[TAR258098-]
+[A Shaman][OC][G 78,52,5 Ironforge]Prendre le tram des profondeurs
+[A Shaman][G 66.3,34,520 Stormwind City]Prendre le tram vers Hurlevent
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]

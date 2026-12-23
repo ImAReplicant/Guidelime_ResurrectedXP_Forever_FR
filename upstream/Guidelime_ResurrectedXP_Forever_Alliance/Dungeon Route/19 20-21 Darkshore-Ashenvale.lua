@@ -109,7 +109,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Shaman][G 39.16,85.3,40 Darkshore]Kill *Twilight Disciples* and *Twilight Thugs*. Loot them for the *Peerless Eye* \\ Be careful as *Twilight Thugs* can *Disarm* you for 6 seconds \\ Be careful as *Twilight Disciples* cast *Renew* and a 3 second *Heal* \\ [QC98042,1 It's All Fun and Games Until...] \\ (Skip if you are above level 21: tick it off)
 [A Hunter,Priest,Mage,Warlock,Druid][G 39.16,85.3,40 Darkshore]Kill *Twilight Disciples* and *Twilight Thugs*. Loot them for the *Peerless Eye* \\ Be careful as *Twilight Disciples* cast *Renew* and a 3 second *Heal* \\ [QC98042,1 It's All Fun and Games Until...] \\ (Skip if you are above level 21: tick it off)
 [O]Delete the *Phial of Scrying* from your bags, as it's no longer needed [CI5251,0-] \\ (Only if you turned in The Twilight Camp)
-[O][G 35.72,83.7 Darkshore]Talk to *Prospector Remtravel* \\ You may have to wait for him to respawn or for others to finish the escort \\ Turn in [QT729 The Absent Minded Prospector]
+[G 35.72,83.7 Darkshore]Talk to *Prospector Remtravel* \\ You may have to wait for him to respawn or for others to finish the escort \\ Turn in [QT729 The Absent Minded Prospector]
 [G 35.72,83.69 Darkshore]Talk to *Prospector Remtravel*. This will start an escort \\ Accept [QA731 The Absent Minded Prospector] \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
 Escort *Prospector Remtravel* through the Excavation \\ [QC731,1 The Absent Minded Prospector]
 [G 32.64,80.71 Darkshore]Click the *Beached Sea Creature* \\ Accept [QA4730 Beached Sea Creature] \\ (Skip if you are above level 21: tick it off)

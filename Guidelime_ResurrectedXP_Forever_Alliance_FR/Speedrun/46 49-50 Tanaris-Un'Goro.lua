@@ -71,8 +71,7 @@ Guidelime.registerGuide([==[
 [G 63.11,69.06 Un'Goro Crater]Cliquer sur *Un petit paquet* sous l'eau \\ Rendre [QT3844 C'est un Secret pour tout le monde] \\ Accepter [QA3845 C'est un Secret pour tout le monde]
 [G 68.73,56.7 Un'Goro Crater]Fouiller *Morceau de carcasse d'un battrodon* \\ [QC4290,1 La nourriture de Lar'korwi]
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT4290 La nourriture de Lar'korwi] \\ Accepter [QA4291 Un parfum pour Lar'korwi]
-[OC][L 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT87492 Cristal insolite]
-[A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristal* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
+[O][L 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT87492 Cristal insolite]
 [G 66.6,66.73,8 Un'Goro Crater]Tuer *Compagnes de Lar'korwi*. Les fouiller pour leurs *Glandes de phéromone de ravasaure* \\ Marcher sur *Nids de raptor* au sol fera apparaître *Compagne de Lar'korwi* \\ [QC4291,1 Un parfum pour Lar'korwi]
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT4291 Un parfum pour Lar'korwi] \\ Accepter [QA4292 Un appât pour Lar'korwi]
 [A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristal* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
@@ -85,7 +84,7 @@ Guidelime.registerGuide([==[
 [A IT11316>14][O][L 42.94,9.64 Un'Goro Crater][QT4141-]Si vous voulez livrer vos 15 *Pétales-de-sang* maintenant, parler à *Muigin*. Accepter [QA4141 Muigin et Larion] si besoin, puis la rendre pendant cette visite. Cocher cette étape si vous reportez la livraison.
 [O][L 42.94,9.64 Un'Goro Crater]Après avoir rendu *Muigin et Larion*, parler à *Muigin* et accepter [QA4142 Visite à Gregan]. Cocher cette étape si vous ignorez la suite.
 [A IT11116][G 43.95,7.14 Un'Goro Crater]Parler à *Williden Marshal* \\ Récupérer 1x *Un journal abîmé* \\ Accepter [QA3884 Le journal de Williden] \\ Rendre [QT3884 Le journal de Williden][UI11116-]
-[A IT11186>6][G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Ignorer cette étape si vous n'avez pas les 7 cristaux de puissance, vous finirez plus tard \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance]
+[A IT11186>6][O][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Tick this step if you don't have 7 of each *Power Crystal*, you will finish it later \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance]
 [G 45.23,5.83 Un'Goro Crater]Parler à *Gryfe* \\ Prendre le point de vol du cratère d'Un'Goro [P Marshal's Refuge] \\ Prendre le vol ou la pierre de foyer vers Gadgetzan. S'assurer d'avoir le point de vol avant de vous téléporter[TAR10583-]
 [OC][G 52.3,28.92 Tanaris]Aller à l'endroit indiqué
 [OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Retirer les objets suivants de votre banque : \\ *Une note soigneusement pliée* (si vous l'avez) \\ *Crocs de gorille* (si vous en avez) \\ *Rapport sur la bière brune du Sot* \\ *Porto Pupellyverbos* \\ *Fragment de tablette atal'ai*[TAR7799-]

@@ -31,21 +31,21 @@ Guidelime.registerGuide([==[
 [A IT11018>19][O][G 34.81,9.26 Darnassus]Talk to *Arch Druid Fandral Staghelm* at the top floor of the tree \\ Turn in [QT3763 Assisting Arch Druid Staghelm]
 [A IT11018>19][G 34.81,9.26 Darnassus]Talk to *Arch Druid Fandral Staghelm* at the top floor of the tree \\ Accept [QA3764 Un'Goro Soil]
 [A IT11018>19][O][G 31.48,8.24 Darnassus]Talk to *Jenal* \\ Turn in [QT3764 Un'Goro Soil]
-[A Priest][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Buy an *Ichor of Undeath* from a *Darnassus Auctioneer* if you still need one for *The Ichor of Undeath* later. \\ If you already turned in the Ichor or want to skip the purchase, tick this step and continue. \\ Collect [CI7972,1][TAR8669-][TAR8723-]
-[A Warlock][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Buy one *Felcloth* from a *Darnassus Auctioneer* if you still need it for *An Imp's Request* or *Hot and Itchy* in Felwood. \\ If you have already turned in the Felcloth or want to skip the purchase, tick this step and continue. \\ Collect [CI14256,1][TAR8669-][TAR8723-]
+[A Priest][OC][L 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Buy an *Ichor of Undeath* from a *Darnassus Auctioneer* if you still need one for *The Ichor of Undeath* later. \\ If you already turned in the Ichor or want to skip the purchase, tick this step and continue. \\ Collect [CI7972,1][TAR8669-][TAR8723-]
+[A Warlock][OC][L 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Buy one *Felcloth* from a *Darnassus Auctioneer* if you still need it for *An Imp's Request* or *Hot and Itchy* in Felwood. \\ If you have already turned in the Felcloth or want to skip the purchase, tick this step and continue. \\ Collect [CI14256,1][TAR8669-][TAR8723-]
+[O][L 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Talk to a *Darnassus Auctioneer* \\ Buy ten *Raw Winter Squid* from the Auction House. This is for a free quest turn in at Azshara shortly \\ If you don't want to or can't do this, skip this step \\ Collect [CI13755,10][TAR8669-][TAR8723-]
+[A IT13755>9][OC][G 47.89,56.65 Darnassus]Talk to *Astaia* \\ Don't worry, you are not going to be doing any *Fishing* \\ It is a requirement to have in order to turn in the quest you just bought ten *Raw Winter Squid* for \\ [T]Train *Fishing* \\ (Skip this if you already know Fishing)[TAR4156-]
 [OC][G 29.47,41.4 Darnassus]Take the purple portal to Rut'theran Village
 [A Mage][G 55.5,92.05 Teldrassil]Talk to *Erelas Ambersky* \\ Turn in [QT3661 Favored of Elune?]
 [A Mage][OC][L 55.5,92.05 Teldrassil]Talk to *Erelas Ambersky* \\ Skip this step if you are below level 52. You'll do it later \\ Accept [QA978 Moontouched Wildkin] \\ (From level 52)
 [A Mage][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Talk to *Daryn Lightwind* upstairs \\ Turn in [QT2944 The Super Snapper FX]
-[A Warrior,Paladin,Hunter,Rogue,Shaman,Druid][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Fly to [F]Azshara \\ If you don't have the Azshara flight path, fly to Ashenvale and run east[TAR3838-]
-[A Priest,Mage,Warlock][OC][G 58.39,94.01 Teldrassil]Go to the marked location \\ (Skip if you are already in Azshara) (Skip if you are already in Ashenvale)
-[A Priest,Mage,Warlock][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Fly to [F]Azshara \\ If you don't have the Azshara flight path, fly to Ashenvale and run east[TAR3838-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Fly to [F]Azshara \\ If you don't have the Azshara flight path, fly to Ashenvale and run east[TAR3838-]
+[A Mage][OC][G 58.39,94.01 Teldrassil]Go to the marked location \\ (Skip if you are already in Azshara) (Skip if you are already in Ashenvale)
+[A Mage][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Fly to [F]Azshara \\ If you don't have the Azshara flight path, fly to Ashenvale and run east[TAR3838-]
 [G 11.37,78.17 Azshara]Talk to *Loh'atu* \\ Accept [QA5535 Spiritual Unrest] \\ Accept [QA5536 A Land Filled with Hatred] \\ From Auberdine, take *Caylais Moonfeather* to *Talrendis Point* if you know its flight path. Otherwise follow the road south through Darkshore, then east through Ashenvale into Azshara
 [G 11.78,78.3 Azshara]Talk to *Commander Truesong* \\ Accept [QA88807 Slay the Spitelash]
 [G 12.58,77.34 Azshara]Talk to *Berdun Cliffbrew* \\ Set your Hearthstone to [S Talrendis Point] \\ (Skip this if your Hearthstone is already set to Talrendis Point: tick it off)[TAR240482-]
 [G 12.58,77.33 Azshara]Talk to *Berdun Cliffbrew* \\ Accept [QA89001 Home on the Range]
-[A IT13755>9][O][L 12.58,77.34 Azshara]Talk to *Berdun Cliffbrew*. \\ Accept [QA89228 Winter Frontier Fishery] \\ Turn in [QT89228 Winter Frontier Fishery] \\ (Available after turning in Home on the Range)
-[OC][L 12.58,77.34 Azshara]Talk to *Berdun Cliffbrew*. \\ Accept [QA89015 Deadliest Catch] \\ (Only if you turned in Winter Frontier Fishery)
 [O][L 17.12,69 Azshara][L 14.22,72.74 Azshara]Kill *Highborne Apparitions* and *Highborne Lichlings* \\ [QC5535,1 Spiritual Unrest] \\ [QC5535,2 Spiritual Unrest] \\ (Skip if you are already in Haldarr Encampment)
 [O]Kill *Haldarr Satyrs*, *Haldarr Tricksters* and *Haldarr Felsworns* \\ [QC5536,1 A Land Filled with Hatred] \\ [QC5536,2 A Land Filled with Hatred] \\ [QC5536,3 A Land Filled with Hatred]
 [G 20.6,61.8 Azshara]Talk to *Keldara Sunblade* \\ This is an escort quest, make sure to clear the area before starting \\ Accept [QA88857 Saving a Sentinel]
@@ -58,8 +58,10 @@ Guidelime.registerGuide([==[
 [G 25.4,60,60 Azshara][L 30.7,55.9 Azshara]Kill *Spitelash Screamer* and *Spitelash Warrior* \\ [QC88807,1 Slay the Spitelash] \\ [QC88807,2 Slay the Spitelash]
 [G 21.9,47.6,60 Azshara][L 19.9,58.1 Azshara]Kill and loot *Mosshoof Runners* \\ [QC89001,1 Home on the Range]
 [G 12.58,77.34 Azshara]Talk to *Berdun Cliffbrew* \\ Turn in [QT89001 Home on the Range] \\ Accept [QA89013 Gettin' Buzzed]
+[A IT13755>9][A Fishing1][O][L 12.58,77.34 Azshara]Talk to *Berdun Cliffbrew*. \\ Accept [QA89228 Winter Frontier Fishery] \\ Turn in [QT89228 Winter Frontier Fishery] \\ Accept [QA89015 Deadliest Catch]
+[A Fishing1][OC][L 12.58,77.34 Azshara]Talk to *Berdun Cliffbrew*. \\ Accept [QA89015 Deadliest Catch] \\ (Only if you turned in Winter Frontier Fishery)
 [G 11.8,78.31 Azshara]Talk to *Commander Truesong* \\ Turn in [QT88807 Slay the Spitelash] \\ Turn in [QT88857 Saving a Sentinel] \\ Accept [QA88809 Preserving Eldarath] \\ Accept [QA88812 Reclaiming Ravencrest] \\ Accept [QA88821 Making Contact]
-[G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Look for a purple/brown colored wasp nest hanging by the tree trunks, right click it to summon a *Honey Wasp*. Kill it and loot it for its *Wild Honey* \\ [QC89013,1 Gettin' Buzzed]
+[G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Look for a purple/brown colored wasp nest hanging by the tree trunks. Use the *Pellet Gun* from *Berdun Cliffbrew* to shoot it down and summon a *Honey Wasp*. Kill it and loot it for its *Wild Honey* \\ [QC89013,1 Gettin' Buzzed][UI238501-]
 [G 12.63,77.3 Azshara]Talk to *Berdun Cliffbrew* \\ Turn in [QT89013 Gettin' Buzzed]
 [G 42.02,38.9 Azshara]Talk to *Ekkal*. \\ Accept [QA86746 The Legashi Threat]
 [G 53.45,21.82 Azshara]Talk to *Kim'jael* \\ Accept [QA3601 Kim'jael Indeed!]
@@ -93,7 +95,7 @@ Guidelime.registerGuide([==[
 [G 88.5,32.94,40 Azshara]Kill *Razorgill*. Loot it for *Memory Crystal*. \\ [QC89037,1 Murloc Thieves]
 [G 50.56,42.71 Azshara]Talk to *Saria Fairmoon*. \\ Turn in [QT89037 Murloc Thieves] \\ Accept [QA89038 A Monumental Task]
 [OC]Hearth to [H Talrendis Point]
-[G 11.81,78.36 Azshara]Talk to *Commander Truesong*. \\ Turn in [QT88809 Preserving Eldarath] \\ Accept [QA88812 Reclaiming Ravencrest]
+[G 11.81,78.36 Azshara]Talk to *Commander Truesong*. \\ Turn in [QT88809 Preserving Eldarath]
 [OC][G 87.79,43.63,40 Ashenvale][G 83.5,48.46,40 Ashenvale][G 72.72,48.05,40 Ashenvale][G 69.17,50.33,40 Ashenvale][G 54.61,91.95,40 Felwood]Follow the lime waypoints in order
 [OC][G 54.14,86.83 Felwood]Travel to Felwood \\ Follow the road west from Talrendis Point through Ashenvale, then take the Felwood road north
 ]==], "RestedXP Forever Speedrun (A)")
