@@ -4,12 +4,12 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 53-54 Cratère d'Un'Goro]
 [G 11.81,78.34 Azshara]Parler à *Commandante Chantevrai*. \\ Accepter [QA88812 Récupérer Crête-du-corbeau]
-[OC]Tuer *Maîtres de guerre Fouettes-bile* et *Enchanteresses Fouettes-bile*. \\ [QC88812,1 Récupérer Crête-du-corbeau] \\ [QC88812,2 Récupérer Crête-du-corbeau]
+[OC]Tuer *Maîtres de guerre Fouette-bile* et *Ensorceleuses Fouettes-bile*. \\ [QC88812,1 Récupérer Crête-du-corbeau] \\ [QC88812,2 Récupérer Crête-du-corbeau]
 [G 66.04,76.94 Azshara]Utiliser *Protection neutralisante* près de la première pierre de puissance. \\ [QC88812,3 Récupérer Crête-du-corbeau][UI238449-]
 [G 70.56,81.34 Azshara]Utiliser *Protection neutralisante* près de la deuxième pierre de puissance. \\ [QC88812,4 Récupérer Crête-du-corbeau][UI238449-]
 [G 65.97,91.5 Azshara]Utiliser *Protection neutralisante* près de la troisième pierre de puissance. \\ [QC88812,5 Récupérer Crête-du-corbeau][UI238449-]
 [G 71.24,89.53 Azshara]Cliquer sur *Perle bleue* \\ [QC89038,1 Une tâche monumentale]
-[G 66.59,88.08,40 Azshara]Tuer *Maîtres de guerre Fouettes-bile* et *Enchanteresses Fouettes-bile*. \\ [QC88812,1 Récupérer Crête-du-corbeau] \\ [QC88812,2 Récupérer Crête-du-corbeau]
+[G 66.59,88.08,40 Azshara]Tuer *Maîtres de guerre Fouette-bile* et *Ensorceleuses Fouettes-bile*. \\ [QC88812,1 Récupérer Crête-du-corbeau] \\ [QC88812,2 Récupérer Crête-du-corbeau]
 [OC][G 74.02,87.47,40 Azshara]Passer par ce point de passage
 [OC][G 77.8,91.33,60 Azshara]Se rendre à la pointe sud d'Azshara. Suivre la flèche
 [A Human,NightElf,Dwarf,Gnome][A IT8529][OC]Une fois au sommet, utiliser les *Elixirs Noggenfoggers* que vous avez pour tenter d'obtenir le buff *Chute lente*. Ce n'est pas obligatoire, vous pouvez descendre en sécurité sans. Si vous obtenez le buff, monter sur votre monture et sauter vers la petite île[UI8529-]
@@ -33,7 +33,7 @@ Guidelime.registerGuide([==[
 [G 11.81,78.35 Azshara]Parler à *Commandante Chantevrai*. \\ Rendre [QT88813 Couper la tête du serpent] \\ Rendre [QT89470 Sinistres nouvelles]
 [OC][G 87.79,43.63,40 Ashenvale][G 83.5,48.46,40 Ashenvale][G 72.72,48.05,40 Ashenvale][G 69.17,50.33,40 Ashenvale][G 54.61,91.95,40 Felwood]Suivre les points de passage lime dans l'ordre
 [OC][G 54.14,86.83 Felwood]Se rendre à Gangrebois
-[G 54.21,86.81 Felwood]Parler à *Arathandris Argeciel*. \\ Rendre [QT4101 Purifie Gangrebois]
+[G 54.21,86.81 Felwood]Parler à *Arathandris Silversky*. \\ Rendre [QT4101 Purifie Gangrebois]
 [G 51.2,82.2 Felwood]Parler à *Greta Sabot-de-mousse*. \\ Rendre [QT5157 Recueillir de l'eau souillée] \\ Accepter [QA5158 À la recherche de soutien spirituel]
 [G 51.35,81.51 Felwood]Parler à *Eridan Ventebleu*. \\ Rendre [QT4906 Plus de corruption] \\ Rendre [QA939-][QT939 Flûte de Xavaric] \\ Accepter [QA4441 Anciens corrompus]
 [OC][L 51.13,81.75 Felwood]Parler à *Kelek Gardeciel*. \\ Rendre [QT86577 Un échantillon de putrescence]
@@ -47,7 +47,7 @@ Guidelime.registerGuide([==[
 [G 62.45,38.73 The Barrens]Parler à *Liv Rafistolier* \\ Accepter [QA4502 Activité volcanique]
 [G 62.5,38.55 The Barrens]Ouvrir *Coffre de Marvon*. Le fouiller pour *Cercle de pierres* \\ [QC3444,1 Le Cercle de pierres]
 [OC][G 62.64,37.42 The Barrens]Aller à l'endroit indiqué
-[OC][L 62.64,37.42 The Barrens][L 62.68,37.39 The Barrens]Parler à *Plipluche* ou *Zikkel* \\ Retirer les objets suivants de votre banque : \\ *Sacoche de Torwa* \\ *Humus d'Un'Goro*[TAR3496-][TAR8119-]
-[OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Plipluche* ou *Zikkel* \\ Déposer les objets suivants à la banque : \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Pot de Limon maudit rempli* \\ *Pot de Limon corrompu rempli* \\ *Eau de puits de lune purifiée* \\ *Trousse de dessin*[TAR3496-][TAR8119-]
+[OC][L 62.64,37.42 The Barrens][L 62.68,37.39 The Barrens]Parler à *Fuzruckle* ou *Zikkel* \\ Retirer les objets suivants de votre banque : \\ *Sacoche de Torwa* \\ *Humus d'Un'Goro*[TAR3496-][TAR8119-]
+[OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Fuzruckle* ou *Zikkel* \\ Déposer les objets suivants à la banque : \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Pot de Limon maudit rempli* \\ *Pot de Limon corrompu rempli* \\ *Eau de puits de lune purifiée* \\ *Trousse de dessin*[TAR3496-][TAR8119-]
 [L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Gadgetzan]
 ]==], "RestedXP Forever Speedrun (A) FR")

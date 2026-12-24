@@ -222,7 +222,7 @@ Tuer *Fouette-vents hargneux*. Les fouiller pour *Filets de trotteur des trombes
 [OC][G 58.81,43.57,40 Zephras Isle]Traverser le pont.
 [G 53.95,38.9 Zephras Isle]Parler à *Ermite étrange*. \\ Accepter [QA93159 L'étrange ermite] \\ [QC93159,1 L'étrange ermite] \\ Rendre [QT93159 L'étrange ermite] \\ Accepter [QA93160 Les richesses de la forêt] \\ Accepter [QA93172 Libérez les creux]
 [A Alliance][A Engineering1][G 53.95,38.9 Zephras Isle]Parler à *Ermite étrange*. \\ Accepter [QA98285 Introduction au camping : l'ingénierie] \\ (ignorer si vous connaissez déjà Reagent Bot : cocher l'étape)
-[OC]Cliquer sur *Graine de zéphyr* \\ [QC93160,1 Les richesses de la forêt]
+[OC]Cliquer sur *Graines* \\ [QC93160,1 Les richesses de la forêt]
 [OC]Tuer *Criailleuses trombenoire*. \\ Les fouiller pour *Serres de hurleur*. \\ [QC92741,1 Visiteuses indésirables]
 [OC]Tuer *Creux du vent libéré*. \\ [QC93172,1 Libérez les creux]
 [OC]Prendre une caisse de *Effets abandonnés* en allant vers Resaan, puis cocher cette étape. Récupérer le reste plus tard. [QC94896,1 Un coup de main pour les réfugiés]
@@ -233,7 +233,7 @@ Tuer *Fouette-vents hargneux*. Les fouiller pour *Filets de trotteur des trombes
 Cliquer sur *Caisses* \\ [QC94896,1 Un coup de main pour les réfugiés]
 Tuer *Creux du vent libéré*. \\ [QC93172,1 Libérez les creux]
 [OC]Tuer *Criailleuses trombenoire*. \\ Les fouiller pour *Serres de hurleur*. \\ [QC92741,1 Visiteuses indésirables]
-[OC]Cliquer sur *Graine de zéphyr*, surtout autour des arbres. \\ [QC93160,1 Les richesses de la forêt]
+[OC]Cliquer sur *Graines*, surtout autour des arbres. \\ [QC93160,1 Les richesses de la forêt]
 [G 61.76,39.14 Zephras Isle]Parler à *Elegael Piquepatte*. \\ Rendre [QT94484 Un silence angoissant] \\ Accepter [QA94485 Les larmes de la Dame] \\ Accepter [QA94486 Des plumes pour le bandage] \\ Accepter [QA94487 Indignes même dans la mort]
 [OC]En approchant de *Vayn Mirelune*, avancer vos quêtes. Cliquer sur *Mousse de larme* sur les arbres. \\ [QC94485,1 Les larmes de la Dame] \\ Tuer *Criailleuses trombenoire*. Les fouiller pour *Plumes de criailleuse en parfait état*. \\ [QC94486,1 Des plumes pour le bandage] \\ Tuer *Fantassins al'aketh* et *Chasse-tempêtes al'aketh*. \\ Les fouiller pour *Héritages ensanglantés* et *Charmes de pierre de vent al'akeths*. \\ [QC94487,1 Indignes même dans la mort] \\ [QC92834,1 Rendre au centuple]
 [G 63.8,36.03 Zephras Isle]Parler à *Vayn Mirelune*. \\ Accepter [QA93165 La miséricorde tombe dans l'oreille d'un sourd]
@@ -241,7 +241,7 @@ Tuer *Creux du vent libéré*. \\ [QC93172,1 Libérez les creux]
 [G 63.04,37.12,40 Zephras Isle]Tuer *Fantassins al'aketh* et *Chasse-tempêtes al'aketh*. \\ Les fouiller pour *Héritages ensanglantés*, *Oreilles de sectateur al'akeths* et *Charmes de pierre de vent al'akeths*. \\ [QC94487,1 Indignes même dans la mort] \\ [QC92834,1 Rendre au centuple] \\ [QC93165,1 La miséricorde tombe dans l'oreille d'un sourd]
 [G 63.04,37.12,40 Zephras Isle]Fouiller *Héritages ensanglantés* sur les *Fantassins al'aketh* et *Chasse-tempêtes*. \\ [QC94487,1 Indignes même dans la mort]
 [G 63.04,37.12,40 Zephras Isle]Fouiller *Charmes de pierre de vent al'akeths* sur les *Fantassins al'aketh* et *Chasse-tempêtes*. \\ [QC92834,1 Rendre au centuple]
-[G 62.83,38.25 Zephras Isle]Cliquer sur *Graine de zéphyr*, surtout autour des arbres ici. \\ [QC93160,1 Les richesses de la forêt]
+[G 62.83,38.25 Zephras Isle]Cliquer sur *Graines*, surtout autour des arbres ici. \\ [QC93160,1 Les richesses de la forêt]
 [OC]Tuer *Criailleuses trombenoire*. \\ Les fouiller pour *Serres de hurleur* et *Plumes de criailleuse en parfait état*. \\ [QC92741,1 Visiteuses indésirables] \\ [QC94486,1 Des plumes pour le bandage]
 [OC]Cliquer sur *Mousse de larme* sur les arbres. \\ [QC94485,1 Les larmes de la Dame]
 [A Warrior,Paladin][G 53.97,38.9 Zephras Isle]Parler à *Ermite étrange*. \\ Rendre [QT93160 Les richesses de la forêt] \\ Rendre [QT93172 Libérez les creux] (choisir la récompense 3)
@@ -259,10 +259,10 @@ Tuer *Criailleuses trombenoire*. Les fouiller pour *Serres de hurleur* et *Plume
 [A Hunter,Rogue,Shaman,Druid][G 63.75,36.44,30 Zephras Isle][G 63.8,36 Zephras Isle]Parler à *Vayn Mirelune* à l'entrée de la grotte. \\ Rendre [QT93165 La miséricorde tombe dans l'oreille d'un sourd] (choisir la récompense 1)
 [A Priest,Mage,Warlock][G 63.75,36.44,30 Zephras Isle][G 63.8,36 Zephras Isle]Parler à *Vayn Mirelune* à l'entrée de la grotte. \\ Rendre [QT93165 La miséricorde tombe dans l'oreille d'un sourd] (choisir la récompense 2)
 [A IT265476][G 63.8,36 Zephras Isle]Utiliser *Missive déchirée* dans vos sacs pour commencer la quête. \\ Accepter [QA94490 Missive déchirée][UI265476-]
-[OC][L 64.25,31.93 Zephras Isle]Cliquer sur *Druides blessés soignés* \\ [QC94489,1 La douleur de la trahison] (2 suffisent pour le moment) \\ (le reste se fera plus tard)
+[OC][L 64.25,31.93 Zephras Isle]Cliquer sur *Druides* \\ [QC94489,1 La douleur de la trahison] (2 suffisent pour le moment) \\ (le reste se fera plus tard)
 [OC][L 64.7,30.07 Zephras Isle]Se rendre dans cette zone
-[OC][L 65.93,33.55 Zephras Isle]Cliquer sur *Druides blessés soignés*. \\ [QC94489,1 La douleur de la trahison] (4 suffisent pour le moment) \\ (le reste se fera plus tard)
-[G 64.98,34.96,10 Zephras Isle]Cliquer sur *Druides blessés soignés* \\ [QC94489,1 La douleur de la trahison]
+[OC][L 65.93,33.55 Zephras Isle]Cliquer sur *Druides*. \\ [QC94489,1 La douleur de la trahison] (4 suffisent pour le moment) \\ (le reste se fera plus tard)
+[G 64.98,34.96,10 Zephras Isle]Cliquer sur *Druides* \\ [QC94489,1 La douleur de la trahison]
 [G 64.49,34.74 Zephras Isle]Cliquer sur *Jorel Chantelevent* dans la grotte. \\ [QC94489,2 La douleur de la trahison]
 [OC][G 63.93,34.5,15 Zephras Isle]Parler à *Elegael Piquepatte*. \\ Rendre [QT94489 La douleur de la trahison]
 [OC][G 61.77,39.14,150 Zephras Isle]Sortir de la grotte
@@ -340,7 +340,7 @@ Tuer *Criailleuses trombenoire*. Les fouiller pour *Serres de hurleur* et *Plume
 [G 12.3,56.31 Alterac Mountains]Ne pas sauter du zeppelin trop tôt, vous pourriez être poussé hors de la plateforme. \\ Parler à *Denaaris Trombétoile*. \\ Rendre [QT94946 La cité magique de Dalaran] \\ Accepter [QA94947 Bienvenue sur Azeroth]
 [A Druid][G 11.71,56.53 Alterac Mountains]Parler à *Alfina Noctemire*. \\ Accepter [QA94912 Enfant de la nature]
 [G 12.05,56.25 Alterac Mountains]Cliquer sur *Portail* \\ [QC94947,1 Bienvenue sur Azeroth]
-[A Druid][G 35.84,67.39 Stormwind City]Parler à *Sheldras Arbrelune* \\ Rendre [QT94912 Enfant de la nature] \\ Accepter [QA94914 Reflet-de-Lune]
+[A Druid][G 35.84,67.39 Stormwind City]Parler à *Sheldras Moontree* \\ Rendre [QT94912 Enfant de la nature] \\ Accepter [QA94914 Reflet-de-Lune]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 48.05,89.03,9 Stormwind City][G 49.24,87.17,8 Stormwind City][G 48.67,87.46,8 Stormwind City][G 49.43,86.8,8 Stormwind City][G 52.43,86.1,20 Stormwind City][G 54.24,84.6,20 Stormwind City][G 54.82,82.13,20 Stormwind City][G 53.7,78.7,20 Stormwind City][G 55.68,76.2,20 Stormwind City][G 57.98,73.16,20 Stormwind City][G 60.28,67.92,20 Stormwind City][G 62.92,65.95,20 Stormwind City][G 64.43,66.45,20 Stormwind City][G 66.15,64.05,20 Stormwind City][G 67.36,64.42,20 Stormwind City][G 68.79,61.09,20 Stormwind City][G 67.36,57.07,20 Stormwind City][G 80.05,38.61 Stormwind City]Parler à *Généralissime Bolvar Fordragon* dans le donjon. \\ Rendre [QT94947 Bienvenue sur Azeroth] \\ Accepter [QA98021 En route pour la colline des Sentinelles]
 [A Druid][G 80.05,38.61 Stormwind City]Parler à *Généralissime Bolvar Fordragon* dans le donjon. \\ Rendre [QT94947 Bienvenue sur Azeroth] \\ Accepter [QA98021 En route pour la colline des Sentinelles]
 ]==], "RestedXP Forever Donjons (A) FR")

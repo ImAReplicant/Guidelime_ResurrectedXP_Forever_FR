@@ -6,9 +6,9 @@ Guidelime.registerGuide([==[
 [G 11.78,78.3 Azshara]Parler à *Commandante Chantevrai* \\ Accepter [QA88807 Tuer les Nagas fouette-bile]
 [G 12.61,77.37 Azshara]Parler à *Berdun Brasse-Falaise* \\ Lier votre pierre de foyer à [S Talrendis Point] \\ (ignorer si votre pierre de foyer est déjà liée à Halte de Talrendis : cocher l'étape)[TAR240482-]
 [G 12.58,77.33 Azshara]Parler à *Berdun Brasse-Falaise* \\ Accepter [QA89001 Foyer en chantier]
-[OC]Tuer *Coureurs Sabots-de-mousse*. Les fouiller pour leurs *Peaux de sabot-de-mousse* \\ [QC89001,1 Foyer en chantier]
+[OC]Tuer *Peaux de sabot-de-mousse*. Les fouiller pour leurs *Peaux de sabot-de-mousse* \\ [QC89001,1 Foyer en chantier]
 [G 25.4,60,60 Azshara]Tuer *Guerriers Fouettes-bile* et *Hurleuses Fouettes-bile* \\ [QC88807,1 Tuer les Nagas fouette-bile] \\ [QC88807,2 Tuer les Nagas fouette-bile]
-[G 21.9,47.6,60 Azshara][L 19.9,58.1 Azshara]Tuer *Coureurs Sabots-de-mousse*. Les fouiller pour leurs *Peaux de sabot-de-mousse* \\ [QC89001,1 Foyer en chantier]
+[G 21.9,47.6,60 Azshara][L 19.9,58.1 Azshara]Tuer *Peaux de sabot-de-mousse*. Les fouiller pour leurs *Peaux de sabot-de-mousse* \\ [QC89001,1 Foyer en chantier]
 [G 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89001 Foyer en chantier] \\ Accepter [QA89013 En faire son miel]
 [G 11.8,78.31 Azshara]Parler à *Commandante Chantevrai* \\ Rendre [QT88807 Tuer les Nagas fouette-bile] \\ Accepter [QA88809 Pour la sauvegarde d'Eldarath] \\ Accepter [QA88812 Récupérer Crête-du-corbeau] \\ Accepter [QA88821 Prise de contact]
 [G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Cliquer sur *Nids de guêpes* dans les arbres pour les tirer. Cela invoquera *Guêpe à miel* à côté de vous \\ Tuer *Guêpes à miel*. Les fouiller pour leur *Miel sauvage* \\ Passer le curseur parmi les arbres pour voir parfois l'icône *Réticule* apparaître \\ [QC89013,1 En faire son miel]
@@ -47,16 +47,16 @@ Guidelime.registerGuide([==[
 [A Priest][G 57.2,21.2,80 Azshara]Tuer *Coursiers Sabots-de-mousse*. Les fouiller pour leurs *Glandes de coursier en bonne santé* \\ [QC8255,1 Courser les coursiers]
 [A Hunter][G 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Rendre [QT8153 La ramure de coursier]
 [A Priest][G 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Rendre [QT8255 Courser les coursiers] \\ Accepter [QA8256 L'ichor de non-mort]
-[A Priest][G 17.12,69,60 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née*. Les fouiller pour *Ichor de non-mort* \\ [QC8256,1 L'ichor de non-mort]
+[A Priest][G 17.12,69,60 Azshara]Tuer *Apparitions bien-nées* et *Jeunes liches bien-nées*. Les fouiller pour *Ichor de non-mort* \\ [QC8256,1 L'ichor de non-mort]
 [A Priest][G 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Rendre [QT8256 L'ichor de non-mort]
 [G 50.56,42.7 Azshara]Parler à *Saria Lunepâle* \\ Rendre [QT89037 Voleurs murlocs] \\ Accepter [QA89038 Une tâche monumentale]
-[O]Tuer *Maîtres de guerre Fouettes-bile* et *Enchanteresses Fouettes-bile* \\ [QC88812,1 Récupérer Crête-du-corbeau] \\ [QC88812,2 Récupérer Crête-du-corbeau]
+[O]Tuer *Maîtres de guerre Fouette-bile* et *Ensorceleuses Fouettes-bile* \\ [QC88812,1 Récupérer Crête-du-corbeau] \\ [QC88812,2 Récupérer Crête-du-corbeau]
 [OC][G 51.37,71.15,30 Azshara][G 51.62,76.99,55 Azshara][G 62.18,82.05,20 Azshara]Suivre les points de passage lime dans l'ordre
 [OC][G 64.5,81.27,20 Azshara]Se rendre à la pointe sud d'Azshara. Suivre la flèche, longer la plage et monter sur les hauteurs
-[G 66.04,76.96 Azshara][G 70.57,81.35 Azshara]Utiliser *Protection neutralisante* à côté de *Pierres de puissance* \\ [QC88812,3 Récupérer Crête-du-corbeau] \\ [QC88812,4 Récupérer Crête-du-corbeau][UI238449-]
+[G 66.04,76.96 Azshara][G 70.57,81.35 Azshara]Utiliser *Protection neutralisante* à côté de *Les pierres de puissance* \\ [QC88812,3 Récupérer Crête-du-corbeau] \\ [QC88812,4 Récupérer Crête-du-corbeau][UI238449-]
 [G 71.25,89.6 Azshara]Fouiller *Marque de la reine* sur la table \\ [QC89038,1 Une tâche monumentale]
 [G 65.97,91.5 Azshara]Utiliser *Protection neutralisante* à côté de la dernière *Pierre de puissance* \\ [QC88812,5 Récupérer Crête-du-corbeau][UI238449-]
-[G 67,82.6,70 Azshara]Tuer *Maîtres de guerre Fouettes-bile* et *Enchanteresses Fouettes-bile* \\ [QC88812,1 Récupérer Crête-du-corbeau] \\ [QC88812,2 Récupérer Crête-du-corbeau]
+[G 67,82.6,70 Azshara]Tuer *Maîtres de guerre Fouette-bile* et *Ensorceleuses Fouettes-bile* \\ [QC88812,1 Récupérer Crête-du-corbeau] \\ [QC88812,2 Récupérer Crête-du-corbeau]
 [OC][G 74.02,87.47,40 Azshara]Passer par ce point de passage
 [OC][G 77.8,91.33,60 Azshara]Se rendre au bord de la falaise
 [A Human,NightElf,Dwarf,Gnome][A IT8529][OC]Une fois au sommet, utiliser les *Elixirs Noggenfoggers* que vous avez pour tenter d'obtenir le buff *Chute lente*. Ce n'est pas obligatoire, vous pouvez descendre en sécurité sans. Si vous obtenez le buff, monter sur votre monture et sauter vers la petite île[UI8529-]
@@ -82,8 +82,8 @@ Retourner à l'auberge [H Azshara]
 [G 62.05,39.41 The Barrens]Parler à *Wiley l'aubergiste* \\ Lier votre pierre de foyer à [S Ratchet][TAR6791-]
 [G 65.83,43.78 The Barrens]Parler à *Islen Oeil-des-rivières* \\ Rendre [QT5158 À la recherche de soutien spirituel] \\ Si vous venez de la rendre, attendre environ 48 secondes pour le roleplay \\ Accepter [QA5159 L'eau purifiée retourne à Gangrebois] \\ Si vous avez fait la route de groupe ici, vérifier s'il y a une suite disponible avant de continuer.
 [OC][G 62.68,37.39 The Barrens]Aller à l'endroit indiqué
-[OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Plipluche* ou *Zikkel* \\ Retirer les objets suivants de votre banque : \\ *Sacoche de Torwa* \\ *Humus d'Un'Goro*[TAR3496-][TAR8119-]
-[OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Plipluche* ou *Zikkel* \\ Déposer les objets suivants à la banque : \\ *Eau de puits de lune purifiée* \\ *Trousse de dessin* \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Pot de Limon maudit rempli* \\ *Pot de Limon corrompu rempli*[TAR3496-][TAR8119-]
+[OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Fuzruckle* ou *Zikkel* \\ Retirer les objets suivants de votre banque : \\ *Sacoche de Torwa* \\ *Humus d'Un'Goro*[TAR3496-][TAR8119-]
+[OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Fuzruckle* ou *Zikkel* \\ Déposer les objets suivants à la banque : \\ *Eau de puits de lune purifiée* \\ *Trousse de dessin* \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Pot de Limon maudit rempli* \\ *Pot de Limon corrompu rempli*[TAR3496-][TAR8119-]
 [L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers le Marécage d'Âprefange [F Theramore]
 [OC]Commencer à chercher un groupe pour le donjon de la Prison d'Alcaz. Vous ferez une quête préalable à l'île de Theramore, qui ne prend que deux minutes
 [G 66.22,45.06 Dustwallow Marsh]Parler à *Sully McLeary* \\ [QC95194,1 Notre homme se trouve à Theramore] \\ Rendre [QT95194 Notre homme se trouve à Theramore] \\ Accepter [QA95196 Surveillez vos arrières]

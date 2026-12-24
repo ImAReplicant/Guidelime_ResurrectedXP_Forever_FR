@@ -17,7 +17,7 @@ Guidelime.registerGuide([==[
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Rendre [QT6028 Le rapport de Long-guet]
 [G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA5401 Brevet de l'Aube d'argent] \\ Rendre [QA5401-][QT5401 Brevet de l'Aube d'argent]
 [O][L 42.97,83.55 Western Plaguelands]Au niveau 55 ou plus, parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA92842 Un cousin à l'étranger]
-[OC]Équiper *Brevet de l'Aube d'argent* pour commencer à récolter *Brevet de l'Aube d'argent*[UI12846-]
+[OC]Équiper *Brevet de l'Aube d'argent* pour commencer à récolter *Pierres du Fléau*[UI12846-]
 [G 50.01,76.9 Western Plaguelands]Tuer *Ecorcheurs Squelettes* et *Goules écumantes* \\ [QC5092,1 Nettoyer le passage] \\ [QC5092,2 Nettoyer le passage]
 [G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5092 Nettoyer le passage]
 [G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5215 Les chaudrons du Fléau] \\ Accepter [QA5097 Tout au long des tours de guet]
@@ -26,13 +26,13 @@ Guidelime.registerGuide([==[
 [G 37.19,56.86 Western Plaguelands]Cliquer sur *Chaudron du Fléau* \\ Rendre [QT5216 Cible : le Champ de Felstone] \\ Accepter [QA5217 Retour au camp du Noroît]
 [G 42.97,84.5 Western Plaguelands]Parler à *Grande prêtresse MacDonnell* \\ Rendre [QT5217 Retour au camp du Noroît] \\ Accepter [QA5219 Cible : les Larmes de Dalson]
 [G 43.42,84.83 Western Plaguelands]Parler à *Nathaniel Dumah* \\ Accepter [QA5903 Une Plaie sur la Croisade]
-[OC][L 43.61,84.51 Western Plaguelands]Parler à *Flint Ombrelongue* \\ Rendre [QT6184 Flint Shadowmore] \\ Accepter [QA6185 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
+[OC][L 43.61,84.51 Western Plaguelands]Parler à *Flint Shadowmore* \\ Rendre [QT6184 Flint Shadowmore] \\ Accepter [QA6185 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
 [OC]Abandonner Pamela, ma sœur si vous l'avez. Vous ne pouvez pas accepter La petite Pamela en ayant la quête Pamela, ma sœur. La petite Pamela donne plus d'expérience
 [G 49.2,78.6 Western Plaguelands]Parler à *Marlene Senterouge* \\ *Marlene Senterouge* peut aussi être à l'étage \\ Accepter [QA5142 La petite Pamela]
-[G 46.68,71.14 Western Plaguelands][L 46.56,71.16 Western Plaguelands]Utiliser *Torche de signal* à côté de l'entrée de la tour. Vous pouvez le faire sans aggro l'élite *Chef de guerre Squelette* à l'intérieur \\ [QC5097,4 Tout au long des tours de guet][UI12815-]
+[G 46.68,71.14 Western Plaguelands][L 46.56,71.16 Western Plaguelands]Utiliser *Torche-balise* à côté de l'entrée de la tour. Vous pouvez le faire sans aggro l'élite *Chef de guerre Squelette* à l'intérieur \\ [QC5097,4 Tout au long des tours de guet][UI12815-]
 [G 53.73,64.66 Western Plaguelands]Parler à *Mulgris Rivière-profonde* \\ *Goules glaciales* lancent *Gel instantané*. Ce sort étourdit 5 secondes. Éviter d'en aggro plusieurs à la fois \\ Accepter [QA4984 La faune et la flore souffrent aussi]
 [O][L 49.2,58.4 Western Plaguelands][L 51.6,47.6 Western Plaguelands][L 43,48.2 Western Plaguelands][L 43.4,57.8 Western Plaguelands][L 46.6,40.4 Western Plaguelands]Tuer *Loups malades* \\ *Loups malades* partagent leurs apparitions avec *Rôdeuses putrides*. Vous devrez peut-être les tuer pour forcer l'apparition de *Loups malades* \\ [QC4984,1 La faune et la flore souffrent aussi]
-[G 44.25,63.13 Western Plaguelands][L 44.22,63.32 Western Plaguelands]Utiliser *Torche de signal* à côté de l'entrée de la tour. Vous pouvez le faire sans aggro l'élite *Chef de guerre Squelette* à l'intérieur \\ [QC5097,3 Tout au long des tours de guet][UI12815-]
+[G 44.25,63.13 Western Plaguelands][L 44.22,63.32 Western Plaguelands]Utiliser *Torche-balise* à côté de l'entrée de la tour. Vous pouvez le faire sans aggro l'élite *Chef de guerre Squelette* à l'intérieur \\ [QC5097,3 Tout au long des tours de guet][UI12815-]
 [G 47.8,50.67 Western Plaguelands]Entrer dans la grange des Larmes de Dalson \\ Cliquer sur *Journal de Mme Dalson* au sol \\ Accepter [QA5058 Journal de Mme Dalson] \\ Rendre [QA5058-][QT5058 Journal de Mme Dalson]
 [OC][OR][L 47.86,49.88 Western Plaguelands]Si *Fermier Dalson* n'est pas déjà aux latrines, tuer *Squelette errant*. Le fouiller pour *Clé des toilettes de Dalson* \\ *Squelette errant* patrouille autour de la grange et de la maison des Larmes de Dalson \\ Récupérer [CI12738,1][CI12739,1-][TAR10816-]
 [C][G 48.12,49.81 Western Plaguelands]Utiliser *Clé des toilettes de Dalson* sur les latrines pour invoquer *Fermier Dalson*. S'il est déjà dehors, le tuer directement. Fouiller *Clé du cabinet de Dalson*. Récupérer [CI12739,1]
@@ -46,20 +46,20 @@ Guidelime.registerGuide([==[
 [OC][L 38.05,54.59 Western Plaguelands]Entrer dans la maison \\ (si vous avez pris Deux moitiés deviennent Une)
 [O][L 38.4,54.05 Western Plaguelands]Parler à *Janice* à travers le sol depuis le rez-de-chaussée \\ Rendre [QT5051 Deux moitiés deviennent Une]
 [G 46.6,40.4,70 Western Plaguelands]Tuer *Loups malades* \\ *Loups malades* partagent leurs apparitions avec *Rôdeuses putrides*. Vous devrez peut-être les tuer pour forcer l'apparition de *Loups malades* \\ [QC4984,1 La faune et la flore souffrent aussi]
-[G 42.33,66.1 Western Plaguelands][L 42.42,66.22 Western Plaguelands]Utiliser *Torche de signal* à côté de l'entrée de la tour. Vous pouvez le faire sans aggro l'élite *Chef de guerre Squelette* à l'intérieur \\ [QC5097,2 Tout au long des tours de guet][UI12815-]
-[G 40.12,71.56 Western Plaguelands][L 40.04,71.71 Western Plaguelands]Utiliser *Torche de signal* à côté de l'entrée de la tour. Vous pouvez le faire sans aggro l'élite *Chef de guerre Squelette* à l'intérieur \\ [QC5097,1 Tout au long des tours de guet][UI12815-]
+[G 42.33,66.1 Western Plaguelands][L 42.42,66.22 Western Plaguelands]Utiliser *Torche-balise* à côté de l'entrée de la tour. Vous pouvez le faire sans aggro l'élite *Chef de guerre Squelette* à l'intérieur \\ [QC5097,2 Tout au long des tours de guet][UI12815-]
+[G 40.12,71.56 Western Plaguelands][L 40.04,71.71 Western Plaguelands]Utiliser *Torche-balise* à côté de l'entrée de la tour. Vous pouvez le faire sans aggro l'élite *Chef de guerre Squelette* à l'intérieur \\ [QC5097,1 Tout au long des tours de guet][UI12815-]
 [OC]Se rendre au camp du Souffle-glacé
 [G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5097 Tout au long des tours de guet] \\ Accepter [QA5533 Scholomance]
 [G 42.67,83.77 Western Plaguelands]Parler à *Alchimiste Arbington* \\ Ne pas accepter encore la suite \\ Rendre [QT5533 Scholomance]
 [G 42.97,84.5 Western Plaguelands]Parler à *Grande prêtresse MacDonnell* \\ Rendre [QT5220 Retour au camp du Noroît] \\ Accepter [QA5222 Cible : le Repaire putride]
-[O]Supprimer *Torche de signal* [CI12815,0-]
+[O]Supprimer *Torche-balise* [CI12815,0-]
 [G 53.02,66.05 Western Plaguelands]Tuer *Seigneur du Chaudron Razarch*. Le fouiller pour *Clé du chaudron du Repaire putride* \\ *Seigneur du Chaudron Razarch* peut apparaître quand vous approchez de *Chaudron* \\ *Goules glaciales* lancent *Gel instantané*. Ce sort étourdit 5 secondes. Éviter d'en aggro plusieurs à la fois \\ [QC5222,1 Cible : le Repaire putride]
 [G 53.02,65.72 Western Plaguelands]Cliquer sur *Chaudron du Fléau* \\ Rendre [QT5222 Cible : le Repaire putride] \\ Accepter [QA5223 Retour au camp du Noroît]
 [G 53.73,64.66 Western Plaguelands]Parler à *Mulgris Rivière-profonde* \\ *Goules glaciales* lancent *Gel instantané*. Ce sort étourdit 5 secondes. Éviter d'en aggro plusieurs à la fois \\ Rendre [QT4984 La faune et la flore souffrent aussi] \\ Accepter [QA4985 La faune et la flore souffrent aussi]
 [OC]Tuer tous les *Grizzlis malades* croisés en allant aux Maleterres de l'Est \\ Il est important de tuer tous ceux que vous croisez en chemin, mais pas besoin de terminer maintenant \\ [QC4985,1 La faune et la flore souffrent aussi]
 [OC][G 6.96,55.83 Eastern Plaguelands]Se rendre aux Maleterres de l'Est
 [G 5.18,35.45 Eastern Plaguelands]Parler à *Tirion Fordring* \\ Accepter [QA5542 Chiens-démons] \\ Accepter [QA5543 Ciel couleur de sang] \\ Accepter [QA5544 Larve putride]
-[O]Tuer *Chauve-souris pestiférées* \\ Tuer *Chiens pestiférés chétifs* \\ Tuer *Larves putrides*. Les fouiller pour leur *Chair de ver putride* \\ [QC5543,1 Ciel couleur de sang] \\ [QC5542,1 Chiens-démons] \\ [QC5544,1 Larve putride]
+[O]Tuer *Chauve-souris pestiférée* \\ Tuer *Chiens pestiférés chétifs* \\ Tuer *Larves putrides*. Les fouiller pour leur *Chair de ver putride* \\ [QC5543,1 Ciel couleur de sang] \\ [QC5542,1 Chiens-démons] \\ [QC5544,1 Larve putride]
 [OC][L 22.89,63.71 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Fredo)* \\ [QC6185,2 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
 [OC][L 24.27,63.65 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Turyen)* \\ [QC6185,3 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
 [OC][L 24.27,68.12 Eastern Plaguelands]Cliquer sur *Restes humains mutilés* au sol. Le fouiller pour *Insigne du SI:7 (Rutger)* \\ [QC6185,1 Les Maleterres de l'Est] \\ (uniquement si vous avez rendu Honorer la mort)
@@ -69,12 +69,12 @@ Guidelime.registerGuide([==[
 [A IT12885<1]Utiliser *Tête de la poupée de Pamela*, *Flanc gauche de la poupée de Pamela* ou *Flanc droit de la poupée de Pamela* pour les combiner en *Poupée de Pamela* \\ [QC5149,1 Poupée de Pamela][UI12886-][UI12887-][UI12888-]
 [G 31.18,77.91 Eastern Plaguelands]Parler à *Pamela Senterouge* \\ Rendre [QT5149 Poupée de Pamela] \\ Accepter [QA5152 Tante Marlene] \\ Accepter [QA5241 Oncle Carlin]
 [O]Tuer *Larves putrides* et *Dévoreurs putrides*. Les fouiller pour leur *Chair de ver putride* \\ [QC5544,1 Larve putride]
-[G 26.79,60.69 Eastern Plaguelands][G 47.48,49.35 Eastern Plaguelands]Tuer *Chauve-souris pestiférées* \\ Tuer *Chiens pestiférés chétifs* et *Chiens pestiférés* \\ [QC5543,1 Ciel couleur de sang] \\ [QC5542,1 Chiens-démons] \\ [QC5542,2 Chiens-démons]
-[G 26.79,60.69 Eastern Plaguelands]Tuer *Chauve-souris pestiférées*. [QC5543,1 Ciel couleur de sang]
-[O][L 71.63,50.08 Eastern Plaguelands]Parler à *Duc Nicholas Zverenhoff* \\ Rendre [QT6030 Le duc Nicholas Zverenhoff]
+[G 26.79,60.69 Eastern Plaguelands][G 47.48,49.35 Eastern Plaguelands]Tuer *Chauve-souris pestiférée* \\ Tuer *Chiens pestiférés chétifs* et *Chiens pestiférés* \\ [QC5543,1 Ciel couleur de sang] \\ [QC5542,1 Chiens-démons] \\ [QC5542,2 Chiens-démons]
+[G 26.79,60.69 Eastern Plaguelands]Tuer *Chauve-souris pestiférée*. [QC5543,1 Ciel couleur de sang]
+[O][L 71.63,50.08 Eastern Plaguelands]Parler à *Le duc Nicholas Zverenhoff* \\ Rendre [QT6030 Le duc Nicholas Zverenhoff]
 [G 71.7,50.04 Eastern Plaguelands]Parler à *Carlin Senterouge* \\ Rendre [QT5241 Oncle Carlin] \\ Accepter [QA5211 Défenseurs de Darrowshire]
 [A IT12359>1][G 70.88,48.43 Eastern Plaguelands]Parler à *Smokey LaRue* \\ Accepter [QA6026 Cela demande beaucoup] \\ Rendre [QT6026 Cela demande beaucoup] \\ (hôtel des ventes) \\ (uniquement si vous avez une baguette dorée : sinon cocher l'étape) \\ (uniquement si vous avez 8 bombes très explosives : sinon cocher l'étape) \\ (uniquement si vous avez 8 détentes instables : sinon cocher l'étape)
-[G 71.81,49.6 Eastern Plaguelands]Parler à *Khaelyn Aile-d'acier* \\ Prendre le [P Light's Hope Chapel] point de vol[TAR12617-]
+[G 71.81,49.6 Eastern Plaguelands]Parler à *Khaelyn Steelwing* \\ Prendre le [P Light's Hope Chapel] point de vol[TAR12617-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 69.8,53.83 Eastern Plaguelands]Parler à *Conservateur Alen* \\ Accepter [QA5281 Âmes tourmentées] \\ Accepter [QA6021 Zaeldarr le Banni]
 [A Hunter][G 69.8,53.83 Eastern Plaguelands]Parler à *Conservateur Alen* \\ Accepter [QA5281 Âmes tourmentées] \\ Accepter [QA6021 Zaeldarr le Banni] \\ Racheter *Flèches dentelées* si nécessaire
 [O][L 52.88,57.81 Eastern Plaguelands][L 59.27,33.59 Eastern Plaguelands][L 66.29,42.32 Eastern Plaguelands][L 35.96,23.59 Eastern Plaguelands][L 23.86,21.87 Eastern Plaguelands]Tuer *Ecorcheurs maladifs*, *Goules bredouillantes* et *Goules cannibales*. Parler aux *Esprits de Darrowshire* qui apparaissent sur leurs cadavres \\ [QC5211,1 Défenseurs de Darrowshire]
@@ -104,7 +104,7 @@ Guidelime.registerGuide([==[
 [G 42.67,83.77 Western Plaguelands]Parler à *Alchimiste Arbington* \\ Accepter [QA5537 Fragments de squelette]
 [G 43.42,84.83 Western Plaguelands]Parler à *Nathaniel Dumah* \\ Rendre [QT5903 Une Plaie sur la Croisade] \\ Accepter [QA5904 Une Plaie sur la Croisade]
 [O]Supprimer les *Termites des Maleterres* restants [CI15043,0-]
-[OC][L 43.61,84.51 Western Plaguelands]Parler à *Flint Ombrelongue* \\ Rendre [QT6185 Les Maleterres de l'Est] \\ Accepter [QA6186 La venue du Flétrisseur] \\ (uniquement si vous avez rendu Honorer la mort)
+[OC][L 43.61,84.51 Western Plaguelands]Parler à *Flint Shadowmore* \\ Rendre [QT6185 Les Maleterres de l'Est] \\ Accepter [QA6186 La venue du Flétrisseur] \\ (uniquement si vous avez rendu Honorer la mort)
 [G 49.2,78.6 Western Plaguelands]Parler à *Marlene Senterouge* \\ *Marlene Senterouge* peut aussi être à l'étage \\ Rendre [QT5152 Tante Marlene] \\ Accepter [QA5153 Un étrange historien]
 [G 49.7,76.75 Western Plaguelands]Cliquer sur *Monument de Joseph Senterouge*. Le fouiller pour *Alliance de Joseph* \\ [QC5153,1 Un étrange historien]
 [O]Tuer *Bourreaux Squelettes* et *Acolytes Squelettes*. Les fouiller pour leurs *Fragments de squelette* \\ [QC5537,1 Fragments de squelette]
@@ -119,7 +119,7 @@ Guidelime.registerGuide([==[
 [OC][L 39.46,66.76 Western Plaguelands]Parler à *Chromie* \\ Rendre [QT4972 Arrêt du temps]
 [G 39.8,67.4 Western Plaguelands]Tuer *Bourreaux Squelettes* et *Acolytes Squelettes*. Les fouiller pour leurs *Fragments de squelette* \\ [QC5537,1 Fragments de squelette]
 [G 42.67,83.77 Western Plaguelands]Parler à *Alchimiste Arbington* \\ Rendre [QT5537 Fragments de squelette]
-[L 42.92,85.06 Western Plaguelands][TAR12596-]Parler à *Bibilfaz Siffleplume* \\ Prendre le vol vers [F Chapelle de l'Espoir de Lumière]
+[L 42.92,85.06 Western Plaguelands][TAR12596-]Parler à *Bibilfaz Featherwhistle* \\ Prendre le vol vers [F Chapelle de l'Espoir de Lumière]
 [G 71.7,50.04 Eastern Plaguelands]Parler à *Carlin Senterouge* \\ Rendre [QT5210 Frère Carlin] \\ Accepter [QA5181 Vilains de Darrowshire]
 [O][L 71.7,50.04 Eastern Plaguelands]Si vous prévoyez d'aller à Âtreval, accepter [QA5168 Héros du Darrowshire] auprès de *Carlin Senterouge*. Cocher cette récupération si vous passez la quête.
 [G 69.8,53.83 Eastern Plaguelands]Parler à *Conservateur Alen* \\ Rendre [QT6021 Zaeldarr le Banni]
@@ -159,14 +159,14 @@ Guidelime.registerGuide([==[
 [A Alliance][G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5237 Mission accomplie !] \\ Rendre [QA5237-][QT5237 Mission accomplie !]
 [G 43.42,84.83 Western Plaguelands]Parler à *Nathaniel Dumah* \\ Rendre [QT6389 Une Plaie sur la Croisade]
 [OC][L 65.7,75.4 Western Plaguelands]Parler à *Artiste Renfray* \\ Rendre [QT5846 L'amour et la famille]
-[L 42.92,85.06 Western Plaguelands][TAR12596-]Parler à *Bibilfaz Siffleplume* \\ Prendre le vol vers [F Chapelle de l'Espoir de Lumière]
+[L 42.92,85.06 Western Plaguelands][TAR12596-]Parler à *Bibilfaz Featherwhistle* \\ Prendre le vol vers [F Chapelle de l'Espoir de Lumière]
 [G 71.7,50.04 Eastern Plaguelands]Parler à *Carlin Senterouge* \\ Rendre [QT5211 Défenseurs de Darrowshire]
 [O][L 71.7,50.04 Eastern Plaguelands]Parler à *Carlin Senterouge* \\ Rendre [QT5168 Héros du Darrowshire] si c'est prêt. Vous pouvez la garder pour un groupe plus tard. Si vous devez l'abandonner, cocher la récupération *Héros du Darrowshire* séparée avant d'abandonner la quête, puis cocher ce rappel.
 [G 71.7,50.04 Eastern Plaguelands]Parler à *Carlin Senterouge* \\ Rendre [QT5181 Vilains de Darrowshire]
 [A Mage][A IT11954>9][G 75.77,23.39 Ironforge]Si vous avez déjà dix *Pots d'échantillon purs pleins*, se téléporter à Forgefer et parler à *Laris Bringuefourbi* pour rendre [QT4513 Un grand périple pour une petite gelée]. Cocher cette étape pour reporter la livraison.
 [A Mage][OC]Se téléporter à Hurlevent
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe[TAR5498-][TAR5497-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 71.81,49.6 Eastern Plaguelands][L 42.92,85.06 Western Plaguelands][G 55.5,47.74,100 Ironforge]Prendre le vol vers [F Forgefer]. Depuis la chapelle de l'Espoir de la Lumière, parler à *Khaelyn Aile-d'acier*. Depuis le camp du Souffle-glacé, parler à *Bibilfaz Siffleplume*. Cocher cette étape si vous arrivez autrement ou êtes déjà à Hurlevent.
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 71.81,49.6 Eastern Plaguelands][L 42.92,85.06 Western Plaguelands][G 55.5,47.74,100 Ironforge]Prendre le vol vers [F Forgefer]. Depuis la chapelle de l'Espoir de la Lumière, parler à *Khaelyn Steelwing*. Depuis le camp du Souffle-glacé, parler à *Bibilfaz Featherwhistle*. Cocher cette étape si vous arrivez autrement ou êtes déjà à Hurlevent.
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A IT11954>9][G 75.77,23.39 Ironforge]Si vous avez déjà dix *Pots d'échantillon purs pleins*, parler à *Laris Bringuefourbi* et rendre [QT4513 Un grand périple pour une petite gelée]. Cocher cette étape pour reporter la livraison.
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 78,52,8 Ironforge][G 66.3,34,420 Stormwind City]Prendre le tram des profondeurs à Forgefer et aller jusqu'au quartier des nains à Hurlevent. Cocher cette étape si vous arrivez autrement.

@@ -4,9 +4,9 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 49-50 Tanaris/Un'Goro]
 [OC][G 52.3,28.92 Tanaris]Aller à l'endroit indiqué
-[OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Retirer les objets suivants de votre banque : \\ *Gésier de roc* (si vous en avez)[TAR7799-]
+[OC][L 52.3,28.92 Tanaris]Parler à *Gimblethorn* \\ Retirer les objets suivants de votre banque : \\ *Gésier de roc* (si vous en avez)[TAR7799-]
 [G 51.8,28.66 Tanaris]Parler à *Marin Brouillecaboche* \\ Accepter [QA2605 Le gobelin assoiffé]
-[G 52.51,27.91 Tanaris]Parler à *Aubergiste Rouspétille* \\ Lier votre pierre de foyer à [S Gadgetzan][TAR7733-]
+[G 52.51,27.91 Tanaris]Parler à *Aubergiste Fizzgrimble* \\ Lier votre pierre de foyer à [S Gadgetzan][TAR7733-]
 [A IT8564][G 52.39,26.97 Tanaris]Cliquer sur *Oeuf-O-Matic* au sol \\ Rendre [QA2741-][QT2741 Le Super-Oeuf-O-Matic]
 [A IT8647]Ouvrir *Caisse d'oeufs*[UI8647-]
 [G 52.36,26.9 Tanaris]Parler à *Gruzouille Sautelevier* \\ Rendre [QT2941 Le prêt] \\ Accepter [QA2944 Le Preneur d'images FX]
@@ -30,15 +30,15 @@ Guidelime.registerGuide([==[
 [G 51.8,28.66 Tanaris]Parler à *Marin Brouillecaboche* \\ Rendre [QT2605 Le gobelin assoiffé] \\ Accepter [QA2606 De bon goût]
 [G 51.05,26.87 Tanaris]Parler à *Saupoudr* \\ Rendre [QT2606 De bon goût] \\ Accepter [QA2641 L'ingrédient secret de Sprinkle]
 [G 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Rendre [QT82 Enquête au Repaire nuisible]
-[L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers [F Theramore]
+[L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Stonehammer* \\ Prendre le vol vers [F Theramore]
 [OC][G 71.4,56.1 Dustwallow Marsh]Aller au quai de Theramore
 [OC][L 71.4,56.1 Dustwallow Marsh]Prendre le bateau vers le port de Menethil
 [OC][G 9.49,59.69 Wetlands]Aller à l'endroit indiqué
 [OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers les Hinterlands [F]Pic des Aigles[TAR1571-]
-[G 9.75,44.47 The Hinterlands]Parler à *Maître des griffons Hachegriffe* \\ Accepter [QA2988 Les cages Witherbark] \\ Accepter [QA86620 À la rescousse des petits]
+[G 9.75,44.47 The Hinterlands]Parler à *Le Maître des gryphons Talonaxe* \\ Accepter [QA2988 Les cages Witherbark] \\ Accepter [QA86620 À la rescousse des petits]
 [O]Fouiller *Plumes d'Indomptable* au sol \\ Ils sont dispersés au sol dans toutes les Hinterlands \\ [QC3661,1 Dans les faveurs d'Elune ?]
 [O]Fouiller *Œufs de griffon perdus* au sol \\ [QC86620,1 À la rescousse des petits]
-[G 26.94,48.59 The Hinterlands]Parler à *Rhapsody Croquejarret* \\ Après le rendu, laisser environ 35 secondes de roleplay avant d'accepter L'histoire de Rhapsody \\ Rendre [QT1452 Le Kocktail Kalimdor de Rhapsody] \\ Accepter [QA1469 L'histoire de Rhapsody]
+[G 26.94,48.59 The Hinterlands]Parler à *Rhapsody Shindigger* \\ Après le rendu, laisser environ 35 secondes de roleplay avant d'accepter L'histoire de Rhapsody \\ Rendre [QT1452 Le Kocktail Kalimdor de Rhapsody] \\ Accepter [QA1469 L'histoire de Rhapsody]
 [O]Tuer *Trolls Fânécorces*. Les fouiller pour leurs *Colliers tribaux trolls* \\ Récupérer [CI9259,5]
 [G 31.98,57.31 The Hinterlands]Cliquer sur *Troisième cage Fânécorce* \\ [QC2988,3 Les cages Witherbark]
 [G 23.28,58.81 The Hinterlands][G 23.12,58.82 The Hinterlands]Cliquer sur *Première cage Fânécorce* et *Deuxième cage Fânécorce* \\ [QC2988,1 Les cages Witherbark] \\ [QC2988,2 Les cages Witherbark]
@@ -46,7 +46,7 @@ Guidelime.registerGuide([==[
 [G 21.5,53.7,70 The Hinterlands]Fouiller *Œufs de griffon perdus* au sol \\ [QC86620,1 À la rescousse des petits]
 [G 14.17,45.33,25 The Hinterlands][G 14.83,44.57 The Hinterlands]Parler à *Fraggar Tonnemante* \\ Accepter [QA2880 Chasse au collier troll] \\ Rendre [QT2880 Chasse au collier troll] \\ Accepter [QA2877 Nettoyer le rocher de l'Affût]
 [G 14.32,42.59 The Hinterlands]Parler à *Long-voyante Maret Gardefeu* \\ Accepter [QA86616 Reconversion de totems]
-[G 9.75,44.47 The Hinterlands]Parler à *Maître des griffons Hachegriffe* \\ Rendre [QT2988 Les cages Witherbark] \\ Accepter [QA2989 L'autel de Zul] \\ Rendre [QT86620 À la rescousse des petits]
+[G 9.75,44.47 The Hinterlands]Parler à *Le Maître des gryphons Talonaxe* \\ Rendre [QT2988 Les cages Witherbark] \\ Accepter [QA2989 L'autel de Zul] \\ Rendre [QT86620 À la rescousse des petits]
 [G 40.63,59.65 The Hinterlands]Fouiller *Tragan pourpre* sous l'eau \\ [QC2641,1 L'ingrédient secret de Sprinkle]
 [OC]Tuer *Devins Vilebranches*. Les fouiller pour leurs *Totems vilebranche* \\ Il est aussi possible de ramasser *Totems vilebranche* au sol \\ [QC86616,1 Reconversion de totems]
 [G 48.81,68.39 The Hinterlands]S'ouvrir un chemin jusqu'au sommet de l'autel de Zul. S'assurer d'être à fond de vie avant d'y arriver ! \\ Courir jusqu'au point d'exploration, puis sauter sur le côté pour éviter les élites en haut. Attendre sur le rebord d'être sorti du combat. Regarder la vidéo ci-dessous \\ [QC2989,1 L'autel de Zul] \\ Vidéo de référence : https://youtu.be/Z4gDpWTXaFY

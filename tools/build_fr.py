@@ -24,7 +24,9 @@ GL = os.path.join(ROOT, "glossaire")
 MANUEL = "manuel"          # traductions ecrites a la main
 MACHINE = "machine"        # bases Guidelime, Wowhead, dump client : la reference d'affichage
 CORRECTION = "correction"  # corrections assumees d'une source machine (chemin documente)
-PALIERS = (MANUEL, MACHINE, CORRECTION)
+# la main de l'homme passe avant la machine, qui passe avant les bases Guidelime (hors paliers) :
+# une valeur machine n'efface une decision manuelle que par correction/, qui le dit
+PALIERS = (MACHINE, MANUEL, CORRECTION)
 # ordre des sources machine : la derniere fait foi. Le client voit le jeu, il bat Wowhead ; les
 # titres de quetes memorises par d'autres addons battent le dump du client. Pas de numero dans ces
 # noms : la priorite est ici, pas dans un tri alphabetique.
@@ -36,7 +38,7 @@ NAME = re.compile(r"\*([^*]+)\*")
 QUEST_TAG = re.compile(r"^(Q[AATCS])([0-9/?]+)((?:,[0-9]*)?)(\s*)(.*)$")
 XP_TAG = re.compile(r"^(XP)\s*(\d+)([+\-.]?)(\d*)\s*(.*)$")
 GUIDE_TAG = re.compile(r"^(NX|LI|N)(\s*)(.*)$")
-FR_SUFFIX = "-fr.2"  # suffixe de la version FR, a bumper avec le guide
+FR_SUFFIX = "-fr.3"  # suffixe de la version FR, a bumper avec le guide
 # projets : CurseForge https://www.curseforge.com/wow/addons/guidelime-resurrectedxp-forever-alliance-fr
 #            Wago      https://addons.wago.io/addons/guidelime-resurrectedxp-forever-alliance-fr
 WEBSITE = "https://github.com/ImAReplicant/Guidelime_ResurrectedXP_Forever_FR"
@@ -54,6 +56,11 @@ FR_PREP = {"de", "du", "des", "d'", "en", "à", "au", "aux", "par", "sur", "sans
 # mots en -al qui font leur pluriel en -s, pas en -aux
 FR_AL = {"bal", "carnaval", "festival", "récital", "recital", "régal", "regal", "chacal",
          "naval", "bancal", "fatal", "final", "glacial", "natal", "tonal", "vocal"}
+# determinants : le mot qui les suit est un nom, il ne s'accorde pas comme un adjectif
+FR_DET = {"le", "la", "les", "l'", "l’", "un", "une", "des", "du", "de", "d'", "d’", "au", "aux"}
+# tetes de compose invariables : le pluriel porte sur la fin (« bien-née » -> « bien-nées »)
+FR_PREFIXE = {"bien", "mal", "non", "demi", "mi", "semi", "quasi", "tout", "contre", "entre",
+              "avant", "sous", "sur", "plus", "moins", "mieux", "vice", "ex"}
 # pluriels anglais irreguliers, du plus long au plus court : la premiere correspondance gagne
 # (le code s'arrete dessus, donc « women » doit passer avant « men »)
 IRREGULIERS = (("children", "child"), ("women", "woman"), ("geese", "goose"), ("teeth", "tooth"),
@@ -71,6 +78,8 @@ GROUPS = {
     "RestedXP Forever Dungeon Quests (A)": "RestedXP Forever Quêtes de donjons (A)",
     "RestedXP Forever Speedrun (A)": "RestedXP Forever Speedrun (A)",
     "RestedXP Forever Riverglades (A)": "RestedXP Forever Riverglades (A)",
+    "RestedXP Forever Mage AoE (A)": "RestedXP Forever Mage AoE (A)",
+    "RestedXP Forever ADV Mage AoE (A)": "RestedXP Forever Mage AoE avancé (A)",
 }
 
 PATTERNS = [
@@ -122,6 +131,19 @@ PATTERNS = [
      r"Farmer jusqu'à être à \1 xp du niveau \2"),
     (re.compile(r"^Grind to (\d+)\+/(\d+)xp$"), r"Farmer jusqu'à \1+/\2 xp"),
     (re.compile(r"^Grind en route to (\d+)\+/(\d+)xp$"), r"Farmer en chemin jusqu'à \1+/\2 xp"),
+    # liens des videos de la route Mage AoE : seul le libelle change, l'URL reste intacte
+    (re.compile(r"^CLICK HERE: (https?://\S+)$"), r"CLIQUER ICI : \1"),
+    (re.compile(r"^CLICK HERE If you're struggling: (https?://\S+)$"),
+     r"CLIQUER ICI si vous galérez : \1"),
+    (re.compile(r"^CLICK HERE for reference: (https?://\S+)$"),
+     r"CLIQUER ICI pour la référence : \1"),
+    (re.compile(r"^Shortcut video: (https?://\S+)$"), r"Vidéo du raccourci : \1"),
+    (re.compile(r"^Reference video at (https?://\S+)$"), r"Vidéo de référence : \1"),
+    (re.compile(r"^Video reference: (https?://\S+)$"), r"Vidéo de référence : \1"),
+    (re.compile(r"^Kiting video: (https?://\S+)$"), r"Vidéo du kite : \1"),
+    # prix et budget : un nombre ou une somme, rien a traduire autour
+    (re.compile(r"^Total Cost: (.+)$"), r"Coût total : \1"),
+    (re.compile(r"^(?:DON'T|Do NOT) go below (.+)$"), r"NE PAS descendre sous \1"),
 ]
 
 
@@ -129,16 +151,21 @@ def load(name):
     return json.load(open(os.path.join(GL, name), encoding="utf-8"))
 
 
-def merge_trad(directory=None, auto=None):
-    """Fusionne les trois paliers de glossaire/trad/ : manuel, puis machine, puis correction.
-    Deux fichiers du meme palier manuel qui donnent des valeurs differentes pour la meme cle font
-    echouer le build ; une source machine qui ecrase une entree manuelle le signale (la base
-    Guidelime fait foi sur les noms) ; le palier correction ecrase tout sans rien dire, machine
-    comme manuel — c'est le chemin documente pour un nom faux (correction/noms-verifies.json).
+def merge_trad(directory=None, auto=None, en_ids=None):
+    """Fusionne les trois paliers de glossaire/trad/ : machine, puis manuel, puis correction.
+    Une decision manuelle passe donc devant la machine, qui passe devant les bases Guidelime ;
+    deux fichiers du meme palier manuel qui donnent des valeurs differentes pour la meme cle font
+    echouer le build ; le palier correction ecrase tout sans rien dire, machine comme manuel —
+    c'est le chemin documente pour un nom faux (correction/noms-verifies.json).
     `auto` : noms deja couverts par les bases Guidelime (par defaut auto_noms.json ; le test en
-    fournit un)."""
+    fournit un). `en_ids` : identifiant -> nom anglais des bases (par defaut en_ids.json)."""
     merged = {"clauses": {}, "noms": {}, "quetes": {}, "guides": {}, "details": {}, "vols": {}}
     auto = load("auto_noms.json") if auto is None else auto
+    if en_ids is None:
+        chemin = os.path.join(GL, "en_ids.json")
+        en_ids = json.load(open(chemin, encoding="utf-8")) if os.path.exists(chemin) else {}
+    # noms anglais adosses a un identifiant : seuls ceux-la peuvent ecraser une base Guidelime
+    auto_en = {v.lower() for v in en_ids.values()}
     d = directory or os.path.join(GL, "trad")
     origin = {}
     messages = []  # (texte, fatal) : un seul point d'impression, un seul format a retoucher
@@ -166,8 +193,15 @@ def merge_trad(directory=None, auto=None):
             for key in merged:
                 items = data.get(key, {})
                 if key == "noms" and palier == MACHINE:
-                    # sources appariees par identifiant : les bases Guidelime font foi
-                    items = {k: v for k, v in items.items() if k.lower() not in auto}
+                    # le client (et Wowhead /forever/) dit ce que le joueur lit : sa valeur passe
+                    # devant les bases Guidelime. Le dump est apparié par identifiant : son nom
+                    # anglais doit etre adosse a un identifiant des bases, sinon l'appariement
+                    # est douteux et la base reste. Wowhead est verifie par nom, il passe.
+                    # Une valeur vide masquerait la base : elle est ecartee.
+                    items = {k: v for k, v in items.items()
+                             if str(v).strip()
+                             and (f != "client.json" or k.lower() not in auto
+                                  or k.lower() in auto_en)}
                 for k, v in items.items():
                     if k in merged[key] and merged[key][k] != v:
                         src, src_palier = origin[(key, k)]
@@ -177,12 +211,12 @@ def merge_trad(directory=None, auto=None):
                                              % (key, nom, src, k), True))
                         elif palier == MACHINE and src_palier == MACHINE:
                             # deux sources machine divergent : la derniere gagne, le dire
-                            messages.append(("glossaire : %s de %s ecrase la source machine %s : %r"
+                            messages.append(("glossaire : %s de %s ecrase %s : %r"
                                              % (key, nom, src, k), False))
-                        elif palier == MACHINE:
-                            # une source machine ecrase une entree manuelle : avertir, pas echouer
-                            messages.append(("glossaire : %s de %s ecrase une entree manuelle"
-                                             " de %s : %r" % (key, nom, src, k), False))
+                        elif palier == MANUEL and src_palier == MACHINE:
+                            # une entree manuelle ecrase une source machine : le dire, sans echouer
+                            messages.append(("glossaire : %s de %s ecrase %s : %r"
+                                             % (key, nom, src, k), False))
                         # une correction ecrase sans rien dire : c'est son role
                     merged[key][k] = v
                     origin[(key, k)] = (nom, palier)
@@ -262,7 +296,9 @@ def _adjectif(w):
 
 
 def _pluriel_mot(w, prev=None):
-    """Pluriel d'un mot seul : « -al » -> « -aux », « -eau » -> « -eaux », invariables preserves."""
+    """Pluriel d'un mot seul : « -al » -> « -aux », « -eau » -> « -eaux », invariables preserves.
+    Un compose introduit par un mot invariable (« bien-née », « non-joueur ») voit sa fin
+    s'accorder ; un nom propre du complement est gele par pluralize_fr()."""
     low = w.lower()
     if low in ("œil", "oeil", "œils", "oeils"):
         return "Yeux" if w[:1].isupper() else "yeux"
@@ -271,6 +307,8 @@ def _pluriel_mot(w, prev=None):
         return w
     if "-" in w:
         head, rest = w.split("-", 1)
+        if head.lower() in FR_PREFIXE:
+            return head + "-" + _pluriel_mot(rest)
         return head + ("-" if head.lower().endswith(("s", "x")) else "s-") + rest
     if low.endswith(("eau", "au")):
         return w + "x"
@@ -282,14 +320,20 @@ def _pluriel_mot(w, prev=None):
 def pluralize_fr(name):
     """Pluriel d'un nom frFR : la tete s'accorde, le complement apres une preposition reste au
     singulier (« Os blanchi par le soleil »). Un adjectif en fin de nom reprend la tete et
-    s'accorde donc aussi (« Sangliers des rochers balafres »)."""
+    s'accorde donc aussi (« Sangliers des rochers balafres », « Potions de mana mineures ») —
+    sauf s'il suit un nom propre du complement (« Adeptes de la Lame ardente ») ou un
+    determinant (« Traqueurs de la jungle »)."""
     mots = name.split(" ")
     coupe = next((i for i, w in enumerate(mots) if w.lower() in FR_PREP), len(mots))
+    # un nom propre dans le complement : l'adjectif final s'accorde avec lui, pas avec la tete
+    propre = any(w[:1].isupper() for w in mots[coupe:])
     out = []
     for i, w in enumerate(mots):
         dernier = i == len(mots) - 1
+        adjectif = dernier and coupe < len(mots) and _adjectif(w) and not propre \
+            and mots[i - 1].lower() not in FR_DET
         # apres la preposition tout est gele, sauf l'adjectif final qui reprend la tete
-        if i < coupe or (dernier and coupe < len(mots) and _adjectif(w)):
+        if i < coupe or adjectif:
             out.append(_pluriel_mot(w, mots[i - 1] if i else None))
         else:
             out.append(w)
@@ -384,8 +428,14 @@ class Translator:
 
     def _resolve_name(self, n):
         if n in self.noms:
-            return self.noms[n]
+            return accorde(n, self.noms[n], self._base(n), self._singulier_connu(n))
         low = n.lower()
+        # le dump client et Wowhead /forever/ disent ce que le joueur lit : leur valeur passe
+        # devant les bases Guidelime (« Black Broodlings » -> « Rejetons noirs »). Le singulier
+        # d'un nom machine n'est essaye qu'apres les bases : « Dagger » du dump est un objet
+        # sans rapport avec le pluriel « Daggers » du guide
+        if low in self.noms_lower:
+            return accorde(n, self.noms_lower[low], self._base(n), self._singulier_connu(n))
         if low in self.auto_noms:
             return self.auto_noms[low]
         # pluriel : les bases Guidelime sont plus fiables que l'appariement heuristique
@@ -393,8 +443,6 @@ class Translator:
             fr = self.auto_noms.get(cand.lower())
             if fr is not None:
                 return pluralize_fr(fr)
-        if low in self.noms_lower:
-            return self.noms_lower[low]
         if low in self.auto_ids:
             return self.auto_ids[low]
         for cand in singular_candidates(n):
@@ -411,6 +459,24 @@ class Translator:
         if fr is not None:
             return fr
         return None
+
+    def _base(self, n):
+        """Valeur des bases Guidelime pour ce nom (singulier ou pluriel) : sert a savoir si le
+        nom est un pluriel avant d'accorder une valeur machine."""
+        fr = self.auto_noms.get(n.lower())
+        if fr is None:
+            for cand in singular_candidates(n):
+                fr = self.auto_noms.get(cand.lower())
+                if fr is not None:
+                    break
+        return fr
+
+    def _singulier_connu(self, n):
+        """Les bases connaissent-elles le singulier de ce nom ? (« Black Broodlings » ->
+        « Black Broodling ») : c'est ce qui distingue un vrai pluriel d'un nom propre qui finit
+        par « s » (« Capitaine Aransas »)."""
+        return any(c.lower() in self.auto_noms or c.lower() in self.noms_lower
+                   for c in singular_candidates(n))
 
     def _resolve_suffixe(self, n):
         """Traduction d'un nom que le guide abrège : la seule entree des bases qui se termine par
@@ -604,6 +670,21 @@ def _plural(name, head, en):
     if en == name or head in INVARIABLES:
         return en_plural(en)
     return head.endswith(("s", "x"))
+
+
+def accorde(en, fr, base=None, singulier_connu=False):
+    """Valeur d'un nom anglais pluriel qui ne l'est pas encore en francais : le dump client et
+    Wowhead nomment les entites au singulier (« Black Broodlings » -> « Rejeton noir »). Le
+    pluriel n'est applique que si le nom est vraiment un pluriel : la base le voit au pluriel ou
+    connait son singulier. « Capitaine Aransas », « Book of the Ancients » ou « Le Minage pour
+    les nuls » restent donc au singulier. S'applique a toute valeur (machine, manuelle ou
+    correction) : une valeur ecrite au singulier pour un nom anglais pluriel est accordee."""
+    if not fr or not en_plural(en) or _plural(fr, fr.split()[0], en):
+        return fr
+    pluriel = singulier_connu or (base is not None and _plural(base, base.split()[0], en))
+    if not pluriel:
+        return fr
+    return pluralize_fr(fr)
 
 
 def _possessive(poss, name, en):
@@ -856,6 +937,32 @@ def selftest_heuristiques():
     assert suffixe_unique("ash", index) is None, "suffixe ambigu accepte"
     # un pluriel du guide ne doit pas masquer les bases au singulier
     assert suffixe_unique("wings", index) is None, "singulier/pluriel non rapproches"
+    # valeur machine au singulier pour un nom anglais pluriel : accordee seulement si le nom est
+    # vraiment un pluriel (le singulier est connu des bases) ; un nom propre en « -s » reste tel quel
+    assert accorde("Black Broodlings", "Rejeton noir", "Rejetons noirs", True) == "Rejetons noirs"
+    assert accorde("Black Broodlings", "Rejeton noir", "Rejeton noir", True) == "Rejetons noirs"
+    assert accorde("Captain Aransas", "Capitaine Aransas", "Capitaine Aransas", False) \
+        == "Capitaine Aransas"
+    assert accorde("Book of the Ancients", "Le Livre des Anciens", None, False) \
+        == "Le Livre des Anciens"
+    # un nom propre en milieu de nom ne s'accorde pas, et un nom precede d'un determinant non plus
+    assert pluralize_fr("Chasseur de têtes Frostmane") == "Chasseurs de têtes Frostmane"
+    assert pluralize_fr("Traqueur de la jungle") == "Traqueurs de la jungle"
+    # un compose introduit par un mot invariable accorde sa fin, pas sa tete
+    assert pluralize_fr("Apparition bien-née") == "Apparitions bien-nées"
+    assert pluralize_fr("Jeune liche bien-née") == "Jeunes liches bien-nées"
+    # l'adjectif final apres une preposition s'accorde avec la tete, sauf nom propre dans le
+    # complement (« la Lame ardente », « Varech cristallin ») : il s'accorde alors avec lui
+    assert pluralize_fr("Adepte de la Lame ardente") == "Adeptes de la Lame ardente"
+    assert pluralize_fr("Feuille de Varech cristallin") == "Feuilles de Varech cristallin"
+    assert pluralize_fr("Plume de Chouettard lunaire") == "Plumes de Chouettard lunaire"
+    # un nom-tete capitalise apres « Jeune » s'accorde : seule la majuscule du complement gele
+    assert pluralize_fr("Jeune Ravageur noir") == "Jeunes Ravageurs noirs"
+    # liens et prix de la route Mage AoE : libelle traduit, URL et montant intacts
+    assert t.clause("Total Cost: 15s") == "Coût total : 15s"
+    assert t.clause("DON'T go below 11s 38c") == "NE PAS descendre sous 11s 38c"
+    assert t.clause("CLICK HERE: https://youtu.be/x") == "CLIQUER ICI : https://youtu.be/x"
+    assert t.clause("Shortcut video: https://youtu.be/x") == "Vidéo du raccourci : https://youtu.be/x"
     # balises de vol : seul [F …] est traduit, par la section vols ; [P …] reste tel quel
     vols, t.vols = t.vols, {"Westfall": "Colline des sentinelles"}
     assert t.tag("F Westfall") == "F Colline des sentinelles", "vol non traduit"
@@ -895,27 +1002,52 @@ def selftest_merge_trad():
         assert "de manuel/clauses-02.json contredit manuel/clauses-01.json" in sortie, sortie
         os.unlink(os.path.join(tmp, MANUEL, "clauses-02.json"))
         os.unlink(os.path.join(tmp, MANUEL, "clauses-01.json"))
-        # une source machine ne remplace pas la base Guidelime (la cle est ecartee avant la fusion)
+        # le client et Wowhead /forever/ disent ce que le joueur lit : leur valeur passe devant la
+        # base Guidelime (Wowhead est verifie par nom)
         ecrire(MACHINE, "wowhead.json", {"noms": {"Zzz Test Name": "Faux"}})
-        assert "Zzz Test Name" not in fusionne()[0]["noms"], "la source machine ecrase la base"
+        assert fusionne()[0]["noms"]["Zzz Test Name"] == "Faux", "Wowhead n'ecrase pas la base"
+        # le dump est apparie par identifiant : un nom anglais que les bases n'adossent a aucun
+        # identifiant reste sur la valeur des bases (appariement douteux, cf. « Amulet »)
+        ecrire(MACHINE, "wowhead.json", {"noms": {}})
+        ecrire(MACHINE, "client.json", {"noms": {"Zzz Test Name": "Dump douteux"}})
+        fusion, sortie = fusionne()
+        assert fusion["noms"].get("Zzz Test Name", "Nom de base") == "Nom de base", \
+            "dump sans identifiant accepte"
+        # adosse a un identifiant des bases, le dump fait foi
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            fusion = merge_trad(tmp, auto, {"item:1": "Zzz Test Name"})
+        assert fusion["noms"]["Zzz Test Name"] == "Dump douteux", "dump corrobore refuse"
         # une correction ecrase la source machine sans rien dire : c'est son role
         ecrire(MACHINE, "client.json", {"noms": {"Bogus Name": "Nom faux"}})
         ecrire(CORRECTION, "noms-verifies.json", {"noms": {"Bogus Name": "Nom corrigé"}})
         fusion, sortie = fusionne()
         assert fusion["noms"]["Bogus Name"] == "Nom corrigé", "correction refusee"
         assert "Bogus Name" not in sortie, sortie
-        # une source machine qui ecrase une entree manuelle doit le dire, sans echouer
+        # une decision manuelle passe devant la machine, et le dit sans echouer
         ecrire(MANUEL, "noms-05.json", {"noms": {"Manual Name": "Manuel"}})
         ecrire(MACHINE, "wowhead.json", {"noms": {"Manual Name": "Wowhead"}})
         fusion, sortie = fusionne()
-        assert fusion["noms"]["Manual Name"] == "Wowhead"
-        assert "ecrase une entree manuelle" in sortie, sortie
+        assert fusion["noms"]["Manual Name"] == "Manuel", "la machine ecrase le manuel"
+        assert "ecrase machine/wowhead.json" in sortie, sortie
+        # une valeur machine vide (objectif de quete sans nom) n'efface pas la base
+        ecrire(MACHINE, "wowhead.json", {"noms": {"Zzz Test Name": "  "}})
+        fusion, sortie = fusionne()
+        assert fusion["noms"].get("Zzz Test Name", "Nom de base") == "Nom de base", \
+            "valeur machine vide acceptee"
+        ecrire(MACHINE, "wowhead.json", {"noms": {}})
+        # correction/ reste le chemin documente pour un nom que la machine voit autrement
+        ecrire(CORRECTION, "noms-verifies.json",
+               {"noms": {"Bogus Name": "Nom corrigé", "Manual Name": "Corrigé"}})
+        fusion, sortie = fusionne()
+        assert fusion["noms"]["Manual Name"] == "Corrigé", "correction refusee"
+        ecrire(CORRECTION, "noms-verifies.json", {"noms": {"Bogus Name": "Nom corrigé"}})
         # deux sources machine qui divergent : la derniere gagne, mais pas en silence
         ecrire(MACHINE, "wowhead.json", {"noms": {"Zzz Src Name": "Wowhead"}})
         ecrire(MACHINE, "client.json", {"noms": {"Zzz Src Name": "Dump client"}})
         fusion, sortie = fusionne()
         assert fusion["noms"]["Zzz Src Name"] == "Dump client"
-        assert "ecrase la source machine machine/wowhead.json" in sortie, sortie
+        assert "ecrase machine/wowhead.json" in sortie, sortie
         # une balise de vol traduite se range dans la section vols, fusionnee comme les autres
         ecrire(MANUEL, "vols.json", {"vols": {"Westfall": "Marche de l'Ouest"}})
         fusion, sortie = fusionne()

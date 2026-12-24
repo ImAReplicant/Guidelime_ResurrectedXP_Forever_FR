@@ -8,7 +8,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Accepter [QA969 Que la chance soit avec vous]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Accepter [QA969 Que la chance soit avec vous] \\ (quête de groupe : facultative, à ignorer en solo)
 [OC][G 61.45,36.97 Winterspring]Aller à l'endroit indiqué
-[OC][L 61.45,36.97 Winterspring]Parler à *Izzy Fauchsou* \\ Déposer les objets suivants à la banque : \\ *Rapport de Long-guet* \\ *Etudes sur la langue des Esprits* \\ *Balise cénarienne* \\ *Griffes argentées* \\ *Coeur d'arbrefer* \\ *Lettre de Rabine* \\ *Cadavre de Trey Sancteforge* (si vous l'avez) \\ *Tête du seigneur des ténèbres Gangr'dan* (si vous l'avez) \\ *Pique de Jaron* \\ Les 4 *Fragments de relique*[TAR13917-]
+[OC][L 61.45,36.97 Winterspring]Parler à *Izzy Coppergrab* \\ Déposer les objets suivants à la banque : \\ *Rapport de Long-guet* \\ *Etudes sur la langue des Esprits* \\ *Balise cénarienne* \\ *Griffes argentées* \\ *Coeur d'Arbrefer* \\ *Lettre de Rabine* \\ *Cadavre de Trey Sancteforge* (si vous l'avez) \\ *Tête du seigneur des ténèbres Gangr'dan* (si vous l'avez) \\ *Pique de Jaron* \\ Les 4 *Fragments de relique*[TAR13917-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Les messagers des Tombe-hiver*. Les fouiller pour leur *Caisse des Tombe-hiver* \\ Leur point d'apparition est à l'ouest du Berceau-de-l'Hiver, près du tunnel des Timbermaw \\ Si vous ne les trouvez pas maintenant, vous le ferez plus tard \\ [QC5087,1 Les messagers des Tombe-hiver]
 [A Hunter][OC]Tuer *Les messagers des Tombe-hiver*. Les fouiller pour leur *Caisse des Tombe-hiver* \\ Leur point d'apparition est à l'ouest du Berceau-de-l'Hiver, près du tunnel des Timbermaw \\ Utiliser *Œil d'aigle* pour essayer de les trouver \\ Si vous ne les trouvez pas maintenant, vous le ferez plus tard \\ [QC5087,1 Les messagers des Tombe-hiver]
 [OC]Aller au sud jusqu'à Dun Mandarr
@@ -49,7 +49,7 @@ Guidelime.registerGuide([==[
 [A Hunter,Druid][OC][G 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus
 [A Hunter,Mage,Druid][OC][G 39.7,42.1 Darnassus]Aller à l'endroit indiqué
 [A Hunter,Mage,Druid][OC][L 39.7,42.1 Darnassus]Parler à *Idriana*, *Garryeth* ou *Lairn* \\ Retirer ce qui suit de votre banque : \\ *Trousse de dessin* \\ *Pot de Limon maudit rempli* \\ *Pot de Limon corrompu rempli* \\ *Colis de Janice* \\ *Cuir de dragon noir*[TAR4155-][TAR4209-][TAR4208-]
-[A Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ [T]Apprendre vos sorts de classe[TAR4217-]
+[A Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Bearwalker* \\ [T]Apprendre vos sorts de classe[TAR4217-]
 [A Hunter][G 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe[TAR4146-]
 [A Hunter][OC][L 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Rendre [QT4902 Les Indomptables d'Elune]
 [A Hunter,Mage,Druid][OC][L 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran

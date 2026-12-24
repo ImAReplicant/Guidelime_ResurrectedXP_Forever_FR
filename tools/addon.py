@@ -12,4 +12,4 @@ ADDON = os.environ.get("ADDON_NAME", "Guidelime_ResurrectedXP_Forever_Alliance_F
 OUT = os.path.join(ROOT, ADDON)
 TOC = ADDON + ".toc"
 # dossiers de guides construits ; les autres dossiers de l'amont restent en anglais
-DIRS = ["Speedrun", "Dungeon Route", "Riverglades"]
+DIRS = ["Speedrun", "Dungeon Route", "Riverglades", "Dungeon Quests", "Mage AoE"]

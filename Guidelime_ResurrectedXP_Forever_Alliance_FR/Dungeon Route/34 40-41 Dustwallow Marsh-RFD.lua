@@ -37,7 +37,7 @@ Parler à *Belnistrasz* \\ Prendre le chemin de gauche et rester à gauche jusqu
 Suivre et protéger *Belnistrasz* pendant son rituel \\ [QC3525,1 L'extinction de l'idole]
 Cliquer sur *Brasero de Belnistrasz* \\ Rendre [QT3525 L'extinction de l'idole]
 Tuer *Amnennar le Porte-froid* \\ [QC3636,1 Apportez la Lumière]
-Fouiller *L'Œil du Porte-froid* à côté du feu de camp \\ [QC96773,1 L'œil du Porte-froid]
+Fouiller *L'œil du Porte-froid* à côté du feu de camp \\ [QC96773,1 L'œil du Porte-froid]
 [A Warrior,Rogue][OC]Une fois RFD terminé, retourner à l'auberge vers [H Theramore] \\ Acheter de la nourriture si nécessaire \\ (uniquement si votre pierre de foyer est prête) \\ (ignorer si vous êtes déjà aux Tarides) \\ (ignorer si vous êtes déjà au marais de Dustwallow)
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Une fois RFD terminé, retourner à l'auberge vers [H Theramore] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête) \\ (ignorer si vous êtes déjà aux Tarides) \\ (ignorer si vous êtes déjà au marais de Dustwallow)
 [OC]Sortir des Souilles de Tranchebauge \\ (ignorer si vous êtes déjà aux Mille Pointes) \\ (ignorer si vous êtes déjà au marais de Dustwallow)

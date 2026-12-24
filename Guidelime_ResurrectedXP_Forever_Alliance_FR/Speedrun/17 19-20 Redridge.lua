@@ -3,9 +3,9 @@ Guidelime.registerGuide([==[
 [D Route speedrun RestedXP Forever (sans donjons), 1-60. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]
 [NX 20-21 Sombrivage/Orneval]
-[A Shaman][OC][L 62.4,29.88 Stormwind City]Parler à *Billibub Tournepignon* \\ [V]Acheter *Tube en bronze* \\ Objet à stock limité. Ignorer cette étape si *Billibub Tournepignon* n'en a pas \\ (uniquement si vous êtes à Hurlevent)[TAR5519-]
+[A Shaman][OC][L 62.4,29.88 Stormwind City]Parler à *Billibub Cogspinner* \\ [V]Acheter *Tube en bronze* \\ Objet à stock limité. Ignorer cette étape si *Billibub Cogspinner* n'en a pas \\ (uniquement si vous êtes à Hurlevent)[TAR5519-]
 [A Shaman][G 62.63,34.11 Stormwind City]Parler à *Shoni la Silencieuse* \\ Accepter [QA2040 Assaut souterrain]
-[A NightElf,Skyborne,Shaman][G 64.62,37.22 Stormwind City]Parler à *Furen Barbe-longue* \\ Rendre [QT1338 La mission de Foudrepique]
+[A NightElf,Skyborne,Shaman][G 64.62,37.22 Stormwind City]Parler à *Furen Longbeard* \\ Rendre [QT1338 La mission de Foudrepique]
 [A Shaman][G 70.31,40.81 Stormwind City]Parler à *Wilder Crispechardon* \\ Accepter [QA167 Oh, mon frère…] \\ Accepter [QA168 À la recherche de Cartes du Syndicat des Mineurs]
 [A Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][G 30.49,28.75 Stormwind City]Parler à *Responsable des manifestes Philmor* \\ Accepter [QA97220 La faveur de Philmor]
 [A Mage][OC][G 48.84,87.96,10 Stormwind City]Se rendre à la tour des mages
@@ -20,9 +20,9 @@ Guidelime.registerGuide([==[
 [A Human,Paladin][G 49.53,44.98 Stormwind City]Parler à *Gazin Tenorm* \\ Rendre [QT1781 Le Tome de divinité] \\ Accepter [QA1786 Le Tome de divinité]
 [A Priest][G 49.5,45.22 Stormwind City]Parler à *Frère Joshua* \\ [T]Apprendre vos sorts de classe[TAR5489-]
 [OC][L 57.74,47.87 Stormwind City]Parler à *Baros Alexston* \\ Rendre [QT399 Débuts modestes]
-[A NightElf,Skyborne,Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][G 64.62,37.22 Stormwind City]Parler à *Furen Barbe-longue* \\ Rendre [QT1338 La mission de Foudrepique]
+[A NightElf,Skyborne,Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][G 64.62,37.22 Stormwind City]Parler à *Furen Longbeard* \\ Rendre [QT1338 La mission de Foudrepique]
 [A Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][G 62.63,34.11 Stormwind City]Parler à *Shoni la Silencieuse* \\ Accepter [QA2040 Assaut souterrain]
-[A Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][OC][L 62.4,29.88 Stormwind City]Parler à *Billibub Tournepignon* \\ [V]Acheter *Tube en bronze* \\ Objet à stock limité. Ignorer cette étape si *Billibub Tournepignon* n'en a pas[TAR5519-]
+[A Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][OC][L 62.4,29.88 Stormwind City]Parler à *Billibub Cogspinner* \\ [V]Acheter *Tube en bronze* \\ Objet à stock limité. Ignorer cette étape si *Billibub Cogspinner* n'en a pas[TAR5519-]
 [A Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][G 70.31,40.81 Stormwind City]Parler à *Wilder Crispechardon* \\ Accepter [QA167 Oh, mon frère…] \\ Accepter [QA168 À la recherche de Cartes du Syndicat des Mineurs]
 [A Rogue][G 77.43,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ Apprendre aussi *Crochetage*, vous en aurez bientôt besoin pour votre quête de classe de voleur \\ [T]Apprendre vos sorts de classe \\ Apprendre *Crochetage*[TAR918-]
 [A Rogue][OC][G 77.63,66.22,20 Stormwind City][G 80.36,70.98,20 Stormwind City]Suivre les points de passage lime dans l'ordre
@@ -42,16 +42,16 @@ Guidelime.registerGuide([==[
 [G 66.45,74.79 Stormwind City]Utiliser *Cargaison de la Conciergerie* devant *porte du corps de garde* à l'étage \\ [QC97222,1 Livraison au corps de garde][UI277198-]
 [G 66.55,73.35 Stormwind City]Parler à *Elaine Trias* \\ Rendre [QT97222 Livraison au corps de garde]
 [A Human,Dwarf,Gnome][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A Human,Dwarf,Gnome][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers les Carmines [F]Comté-du-Lac[TAR352-]
-[A NightElf,Skyborne][OC][G 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le [P Stormwind] Point de vol \\ Si vous connaissez déjà ce point de vol, continuer à pied jusqu'aux Carmines.[TAR352-]
+[A Human,Dwarf,Gnome][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le vol vers les Carmines [F]Comté-du-Lac[TAR352-]
+[A NightElf,Skyborne][OC][G 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le [P Stormwind] Point de vol \\ Si vous connaissez déjà ce point de vol, continuer à pied jusqu'aux Carmines.[TAR352-]
 [A NightElf,Skyborne][OC][G 33.01,50.99 Elwynn Forest]Sortir de Hurlevent
 [A NightElf,Skyborne][G 16,66,330 Redridge Mountains]Suivre la route à l'est de la forêt d'Elwynn jusqu'aux Carmines. Si vous contournez cette partie des Carmines, cocher cette étape.
 [G 10.37,71.26 Redridge Mountains]Parler à *Garde Parker* \\ Accepter [QA244 Des gnolls encombrants]
 [G 25.64,59.99 Redridge Mountains]Parler à *Adjoint Feldon* \\ Rendre [QT244 Des gnolls encombrants] \\ Accepter [QA246 L'appréciation du danger] \\ Accepter [QA98407 Démonstration de force]
-[A NightElf,Skyborne][G 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le [P Redridge Mountains] point de vol[TAR931-]
+[A NightElf,Skyborne][G 25.5,59.42 Redridge Mountains]Parler à *Ariena Stormfeather* \\ Prendre le [P Redridge Mountains] point de vol[TAR931-]
 [G 28.41,48.97 Redridge Mountains]Parler à *Maréchal Marris* \\ Accepter [QA20 La menace des Rochenoires] \\ Accepter [QA98387 Barricade rochenoire]
 [G 27.04,48.63 Redridge Mountains]Parler à *Contremaître Oslow* \\ Accepter [QA125 Les outils perdus]
-[G 25.88,47.27 Redridge Mountains]Parler à *Verner Bongoulot* \\ Accepter [QA118 Le prix des fers]
+[G 25.88,47.27 Redridge Mountains]Parler à *Verner Osgood* \\ Accepter [QA118 Le prix des fers]
 [OC][L 24.29,46.17 Redridge Mountains]Cliquer sur *Avis de recherche* \\ Accepter [QA95999 AVIS DE RECHERCHE : incinérateur Gar'im] \\ (quête de groupe : facultative, à ignorer en solo)
 [G 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Accepter [QA120 Un message pour Hurlevent]
 [G 22.61,47.4 Redridge Mountains]Parler à *Chef des docks Baren* \\ Accepter [QA127 Criée aux poissons]
@@ -63,7 +63,7 @@ Guidelime.registerGuide([==[
 [A Warlock][O][L 16.76,46.32 Redridge Mountains]Si vous avez *Défense de Fouailleventre*, parler à *Martie Jainrose* \\ Rendre [QT34 Un indésirable]
 [A Rogue][G 22.98,52.02 Redridge Mountains]Parler à *Lucius* \\ Rendre [QT2281 Le Rendez-vous des Carmines] \\ Accepter [QA2282 La scierie d'Alther]
 [G 24.22,53.63 Redridge Mountains]Parler à *Shawn* \\ Accepter [QA3741 Le collier d'Hilary]
-[G 14.07,51.75,70 Redridge Mountains][G 33,54.49,70 Redridge Mountains][L 22.71,56.05 Redridge Mountains][L 21.47,50.63 Redridge Mountains][L 18.87,55.17 Redridge Mountains][L 26.03,54.21 Redridge Mountains][L 28.94,55.34 Redridge Mountains]Sauter dans le lac \\ Ouvrir *Boue luisante*. Le fouiller pour *Collier d'Hilary* \\ Il a plusieurs points d'apparition dans le lac \\ [QC3741,1 Le collier d'Hilary]
+[G 14.07,51.75,70 Redridge Mountains][G 33,54.49,70 Redridge Mountains][L 22.71,56.05 Redridge Mountains][L 21.47,50.63 Redridge Mountains][L 18.87,55.17 Redridge Mountains][L 26.03,54.21 Redridge Mountains][L 28.94,55.34 Redridge Mountains]Sauter dans le lac \\ Ouvrir *Boue luisante*. Le fouiller pour *Le collier d'Hilary* \\ Il a plusieurs points d'apparition dans le lac \\ [QC3741,1 Le collier d'Hilary]
 [A Druid][G 24.15,53.63 Redridge Mountains]Parler à *Hilary* \\ Rendre [QT3741 Le collier d'Hilary]
 [A Softcore][G 36.43,54.68 Redridge Mountains]Ouvrir *Coffre englouti*. Le fouiller pour *Boîte d'outils d'Oslow* \\ [QC125,1 Les outils perdus]
 [O]Tuer *Grands Broche-tripes*. Les fouiller pour leurs *Groins de grand Broche-tripes* \\ Tuer *Tarentules*. Les fouiller pour leur *Chair croustillante d'araignée* \\ Tuer *Condors redoutables*. Les fouiller pour leur *Viande de condor coriace* \\ Ne vendre AUCUN de ces objets avant d'avoir rendu la quête du goulash des Carmines \\ Garder les Morceaux de viande de sanglier fouillés : ils servent à monter *Cuisine* à 50, requis pour le bois de la Pénombre plus tard \\ Récupérer [CI2296,5] \\ Récupérer [CI1080,5] \\ Récupérer [CI1081,5]
@@ -103,7 +103,7 @@ Guidelime.registerGuide([==[
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][OC][G 44.15,45.23 Moonglade]Aller à l'endroit indiqué
 [A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus [F]Teldrassil[TAR11800-]
-[A Druid][G 35.32,8.29 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Accepter [QA98393 L'esprit du Grand félin]
+[A Druid][G 35.32,8.29 Darnassus]Parler à *Mathrengyl Bearwalker* \\ Accepter [QA98393 L'esprit du Grand félin]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Human,NightElf,Dwarf,Gnome,Druid][G 56.22,30.64 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT98393 L'esprit du Grand félin] \\ Accepter [QA98394 L'esprit du Grand félin]
 [A Skyborne,Druid][G 56.22,30.64 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT98393 L'esprit du Grand félin] \\ Accepter [QA98341 L'esprit du Grand félin du vent]
@@ -123,10 +123,10 @@ Guidelime.registerGuide([==[
 [A Skyborne,Druid][G 56.19,30.54 Moonglade]Se téléporter à Reflet-de-Lune et parler à *Dendrite Brasétoile* \\ Rendre [QT98738 Bénédiction de l'esprit du Grand félin du vent] \\ Accepter [QA98397 En route vers Darnassus]
 [A Druid][OC][G 44.15,45.23 Moonglade]Aller à l'endroit indiqué
 [A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus [F]Teldrassil[TAR11800-]
-[A Druid][G 35.34,8.28 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT98397 En route vers Darnassus]
+[A Druid][G 35.34,8.28 Darnassus]Parler à *Mathrengyl Bearwalker* \\ Rendre [QT98397 En route vers Darnassus]
 [A Druid][G 50,50,500 Stormwind City]Retourner à l'auberge [H Lakeshire] si vous y êtes encore lié, puis voler de Comté-du-Lac à Hurlevent. Si votre pierre de foyer est indisponible, aller de Darnassus par le village de Rut'theran, Auberdine et le port de Menethil, puis prendre le tram de Forgefer à Hurlevent.
 [OC][G 25.5,59.42 Redridge Mountains]Aller à l'endroit indiqué
-[OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le vol vers [F Hurlevent] \\ (si vous ne connaissez pas encore le point de vol de Hurlevent, marcher vers l'ouest par voie de terre à travers la forêt d'Elwynn jusqu'à Hurlevent)[TAR931-]
+[OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Stormfeather* \\ Prendre le vol vers [F Hurlevent] \\ (si vous ne connaissez pas encore le point de vol de Hurlevent, marcher vers l'ouest par voie de terre à travers la forêt d'Elwynn jusqu'à Hurlevent)[TAR931-]
 [G 50,50,500 Stormwind City]Rejoindre Hurlevent (en vol ou à pied vers l'ouest par voie de terre à travers la forêt d'Elwynn). Si vous contournez volontairement cette visite, cocher cette étape.
 [A Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ Acheter *Epée longue* et l'équiper au niveau 21 \\ Acheter quelque chose à l'hôtel des ventes s'il y a moins cher ou mieux \\ Récupérer [CI923,1] \\ (uniquement si vous avez au moins 87 pièces d'argent et 43 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
 [A Rogue][A IT923][OC]Équiper *Epée longue* \\ (si c'est une amélioration) \\ (à partir du niveau 21)[UI923-]
@@ -142,7 +142,7 @@ Guidelime.registerGuide([==[
 [A Mage][OC][G 48.84,87.96,10 Stormwind City]Se rendre à la tour des mages
 [A Mage][G 48.21,87.22 Stormwind City]Parler à *Elsharin* \\ [T]Apprendre vos sorts de classe[TAR5498-]
 [A Mage][OC][L 50.38,85.99 Stormwind City]Parler à *Larimaine Purdue* \\ [T]Apprendre *Téléportation : Hurlevent*[TAR2485-]
-[G 36.24,67.61 Stormwind City]Parler à *Argos Murmenuit* \\ Accepter [QA3765 La dépravation au loin]
+[G 36.24,67.61 Stormwind City]Parler à *Argos Nightwhisper* \\ Accepter [QA3765 La dépravation au loin]
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent
 [A Paladin][G 50.47,47.47 Stormwind City]Parler à *Duthorian Rall*. Il vous donnera *Tome de valeur* \\ Utiliser *Tome de valeur* pour lancer la quête \\ Accepter [QA1649 Le Tome de la bravoure][UI6776-]
 [A Paladin][G 50.47,47.47 Stormwind City]Parler à *Duthorian Rall* \\ Rendre [QT1649 Le Tome de la bravoure] \\ Accepter [QA1650 Le Tome de la bravoure]
@@ -155,7 +155,7 @@ Guidelime.registerGuide([==[
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe[TAR5479-][TAR5480-]
 [A NightElf,Skyborne,Rogue][OC][L 56.55,52.64 Westfall]Se rendre à la marche de l'Ouest \\ Prendre le vol jusque-là si vous avez déjà le point de vol de la marche de l'Ouest
 [A NightElf,Skyborne,Rogue][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le [P Westfall] point de vol[TAR523-]
-[A Human,Dwarf,Gnome,Rogue][L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles]
+[A Human,Dwarf,Gnome,Rogue][L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Longdrink* \\ Prendre le vol vers [F Colline des sentinelles]
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][O][L 10.43,53.97 Duskwood]Tuer *Araignées Tisses-venin pygmées* et *Araignées Tisses-venin*. Les fouiller pour *Petite glande à venin* et leurs *Pattes d'araignée fondantes* \\ Il vous faut *Petite glande à venin* pour fabriquer ensuite *Anti-venin* et retirer le malus *Toucher de Zanzil* \\ Garder *Pattes d'araignée fondantes* pour plus tard \\ Si vous avez un ami paladin, druide ou chaman, vous pouvez ignorer cette étape et lui demander de le retirer \\ Récupérer [CI1475,1] \\ Récupérer 6x *Patte d'araignée fondante* \\ Une fois Toucher de Zanzil retiré, cocher cette étape.
 [A Rogue][OC]==ATTENTION À LA SECTION SUIVANTE== \\ Appuyer sur Échap, puis aller dans -> Options -> Commandes \\ Cocher « Activer la touche d'interaction » et assigner l'option « Interagir avec la cible » à une touche \\ Il est aussi recommandé d'activer les barres de nom ennemies (touche par défaut : V) pour voir les ennemis derrière certains angles dans la tour
 [A Rogue][G 68.5,70.08 Westfall]Parler à *Agent Kearnen* \\ Vous DEVEZ terminer cette quête pour débloquer *Poisons*. \\ Rendre [QT2360 Mathias et les Défias] \\ Accepter [QA2359 La Tour de Klaven]
@@ -182,19 +182,19 @@ Guidelime.registerGuide([==[
 [G 65.22,69.71 Elwynn Forest]Parler à *Theocritus* au sommet \\ Accepter [QA94 L'œil attentif]
 [OC][G 3.49,71.41 Redridge Mountains]Aller à l'endroit indiqué
 [OC][L 3.49,71.41 Redridge Mountains][L 70.98,72.64 Stormwind City]Se rendre aux Carmines \\ Prendre le vol vers les Carmines [F]Comté-du-Lac \\ Si vous êtes à Comté-de-l'Or, il sera plus rapide de prendre le vol depuis Hurlevent \\ Si vous êtes à la tour d'Azora, courir simplement jusqu'aux Carmines
-[G 25.88,47.27 Redridge Mountains]Parler à *Verner Bongoulot* \\ Rendre [QT119 Le retour chez Verner] \\ Accepter [QA124 Le hurlement des gnolls]
-[G 25.88,47.27 Redridge Mountains]Parler à *Verner Bongoulot* \\ Accepter [QA122 Les écailles de dragonnet]
+[G 25.88,47.27 Redridge Mountains]Parler à *Verner Osgood* \\ Rendre [QT119 Le retour chez Verner] \\ Accepter [QA124 Le hurlement des gnolls]
+[G 25.88,47.27 Redridge Mountains]Parler à *Verner Osgood* \\ Accepter [QA122 Les écailles de dragonnet]
 [G 24.22,45.33,15 Redridge Mountains][G 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT121 Un message pour Hurlevent]
 [G 22.63,47.38 Redridge Mountains]Parler à *Chef des docks Baren* \\ Rendre [QT127 Criée aux poissons] \\ Accepter [QA150 Les braconniers murlocs] \\ Rendre [QT150 Les braconniers murlocs]
 [A IT2296>4][G 17.58,43.83 Redridge Mountains]Parler à *Chef Breanna* \\ Rendre [QT92 Goulash des Carmines] \\ (uniquement si vous avez 5 viandes de condor coriaces : sinon cocher l'étape) \\ (uniquement si vous avez 5 viandes d'araignée croustillantes : sinon cocher l'étape)
 [OC]Tuer *Dragonnets noirs*. Les fouiller pour leurs *Écailles* \\ [QC122,1 Les écailles de dragonnet]
 [OC][L 10.64,52.83 Redridge Mountains]Tuer *Grands Broche-tripes*. Les fouiller pour leurs *Groins de grand Broche-tripes* \\ Garder les Morceaux de viande de sanglier fouillés : ils servent à monter *Cuisine* à 50, requis pour le bois de la Pénombre plus tard \\ Récupérer [CI2296,5] \\ (si vous avez encore du goulash des Carmines)
-[G 16.14,36.17,60 Redridge Mountains][G 29.11,39.7,60 Redridge Mountains][G 34.52,31.46,60 Redridge Mountains][L 17.41,35.7 Redridge Mountains]Tuer *Brutes des Carmines* et *Mystiques des Carmines*. Les fouiller pour leurs *Clous en fer* et *Rivets en fer* \\ [QC124,1 Le hurlement des gnolls] \\ [QC124,2 Le hurlement des gnolls] \\ [QC89,1 Le pont sur le lac] \\ [QC89,2 Le pont sur le lac]
+[G 16.14,36.17,60 Redridge Mountains][G 29.11,39.7,60 Redridge Mountains][G 34.52,31.46,60 Redridge Mountains][L 17.41,35.7 Redridge Mountains]Tuer *Brutes des Carmines* et *Mystiques des Carmines*. Les fouiller pour leurs *Clous en fer* et *Vis en fer* \\ [QC124,1 Le hurlement des gnolls] \\ [QC124,2 Le hurlement des gnolls] \\ [QC89,1 Le pont sur le lac] \\ [QC89,2 Le pont sur le lac]
 [G 34.52,31.46,60 Redridge Mountains]Tuer *Brutes des Carmines* et *Mystiques des Carmines* ici. \\ [QC124,1 Le hurlement des gnolls] \\ [QC124,2 Le hurlement des gnolls]
 [G 31.49,73.93 Redridge Mountains]Tuer *Dragonnets noirs*. Les fouiller pour leurs *Écailles* \\ [QC122,1 Les écailles de dragonnet]
 [A IT2296>4][G 17.58,43.83 Redridge Mountains]Parler à *Chef Breanna* \\ Rendre [QT92 Goulash des Carmines] \\ (uniquement si vous avez 5 viandes de condor coriaces : sinon cocher l'étape) \\ (uniquement si vous avez 5 viandes d'araignée croustillantes : sinon cocher l'étape)
 [A Cooking<50][OC][G 21.43,44.95 Redridge Mountains]Aller à l'endroit indiqué
 [A Cooking<50][OC][L 21.43,44.95 Redridge Mountains][L 10.46,50.06 Redridge Mountains][L 14.15,41.53 Redridge Mountains][L 11.81,55.02 Redridge Mountains]Monter votre *Cuisine* avec les Morceaux de viande de sanglier farmés plus tôt. Il vous faut 50 en *Cuisine* \\ S'il vous faut plus de Morceaux de viande de sanglier, aller à l'ouest près de *Fouailleventre* et tuer d'autres *Grands Broche-tripes*
-[G 25.91,47.3 Redridge Mountains]Parler à *Verner Bongoulot* \\ Rendre [QT124 Le hurlement des gnolls] \\ Rendre [QT122 Les écailles de dragonnet]
+[G 25.91,47.3 Redridge Mountains]Parler à *Verner Osgood* \\ Rendre [QT124 Le hurlement des gnolls] \\ Rendre [QT122 Les écailles de dragonnet]
 [G 27.01,48.7 Redridge Mountains]Parler à *Contremaître Oslow* \\ Rendre [QT89 Le pont sur le lac]
 ]==], "RestedXP Forever Speedrun (A) FR")

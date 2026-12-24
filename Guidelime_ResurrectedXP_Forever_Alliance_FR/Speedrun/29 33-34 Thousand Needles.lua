@@ -46,7 +46,7 @@ Utiliser *Journal d'Henrig Lonebrow* pour lancer la quête \\ Accepter [QA1100 J
 [G 78.06,77.13 Thousand Needles][G 78.14,77.12 Thousand Needles]Parler à *Féplouf Zéboulon* et *Lachnouf Zéboulon* \\ Rendre [QT1104 Le venin acide des salines] \\ Rendre [QT1105 Les carapaces durcies]
 [G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Rendre [QT1110 Pièces de chariot explosif] \\ Accepter [QA1111 Maître des quais Dizzywig] \\ Accepter [QA5762 Hemet Nesingwary]
 [OC][G 51.01,29.35,150 Tanaris]Se rendre à Tanaris
-[G 51.01,29.34 Tanaris]Parler à *Bera Martel-de-pierre* \\ Prendre le [P Tanaris] Point de vol[TAR7823-]
+[G 51.01,29.34 Tanaris]Parler à *Bera Stonehammer* \\ Prendre le [P Tanaris] Point de vol[TAR7823-]
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Theramore] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Theramore] \\ Acheter nourriture/eau si nécessaire
 [G 66.46,45.15 Dustwallow Marsh]Parler à *Fiora Grandes-oreilles* \\ Rendre [QT1135 Le venin de Haut-perchoir]
@@ -68,11 +68,11 @@ Utiliser *Journal d'Henrig Lonebrow* pour lancer la quête \\ Accepter [QA1100 J
 [A Warrior][G 68.61,48.72 The Barrens]Lancer la rixe en marchant sur la grille \\ Tuer *Combattants de la Disputes* jusqu'à ce que *Grand Will* apparaisse \\ Tuer *Grand Will* \\ [QC1719,2 La Dispute] \\ [QC1719,1 La Dispute]
 [A Warrior][G 68.62,49.16 The Barrens]Parler à *Klannoc Macleod* \\ Rendre [QT1719 La Dispute] \\ Accepter [QA1791 La Vigie des vents]
 [OC][G 62.68,37.39 The Barrens]Aller à l'endroit indiqué
-[OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Plipluche* ou *Zikkel* \\ Déposer les objets suivants à la banque : \\ *Rapport de Farren* \\ *Lettre astucieusement codée* (si vous l'avez trouvé) \\ *Granit d'Alterac* \\ *Tête d'Aileron boueux*[TAR3496-][TAR8119-]
+[OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Fuzruckle* ou *Zikkel* \\ Déposer les objets suivants à la banque : \\ *Rapport de Farren* \\ *Lettre astucieusement codée* (si vous l'avez trouvé) \\ *Granit d'Alterac* \\ *Tête d'Aileron boueux*[TAR3496-][TAR8119-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 63.08,37.16 The Barrens]Parler à *Bragok* \\ Prendre le [P Ratchet] Point de vol[TAR16227-]
 [G 62.68,36.23 The Barrens]Parler à *Gazleu* \\ Rendre [QT1178 Mécénat gobelin] \\ Accepter [QA1180 Mécénat gobelin]
 [A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Taillevide* \\ Rendre [QT4738 À la recherche de Menara Voidrender]
 [A Warlock][G 62.63,35.5 The Barrens]Parler à *Strahad Farsan* \\ Rendre [QT1798 À la recherche de Strahad] \\ Accepter [QA1758 Tome de la Cabale]
-[G 63.35,38.46 The Barrens]Parler à *Maître des quais Tournoupette* \\ Rendre [QT1111 Maître des quais Dizzywig] \\ Accepter [QA1112 Les pièces détachées de Kravel] \\ Rendre [QT1039 Le port des Tarides] \\ Accepter [QA1040 Passage à Baie-du-Butin]
+[G 63.35,38.46 The Barrens]Parler à *Maître des quais Dizzywig* \\ Rendre [QT1111 Maître des quais Dizzywig] \\ Accepter [QA1112 Les pièces détachées de Kravel] \\ Rendre [QT1039 Le port des Tarides] \\ Accepter [QA1040 Passage à Baie-du-Butin]
 [OC][G 63.68,38.62 The Barrens]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers la baie du Butin
 ]==], "RestedXP Forever Speedrun (A) FR")

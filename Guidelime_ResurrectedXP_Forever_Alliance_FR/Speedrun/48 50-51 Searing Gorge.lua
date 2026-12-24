@@ -19,8 +19,8 @@ Guidelime.registerGuide([==[
 [OC][G 47.54,46.89 Searing Gorge]Sauter sur la plateforme en dessous et entrer dans la grotte. Suivre la flèche
 [G 46.66,42.48,40 Searing Gorge][G 51.67,37.02,40 Searing Gorge][G 45.41,21.65 Searing Gorge]Tuer *Incendosaures* \\ [QC7727,1 Incendosaures ? N'importosaures, plutôt]
 [G 48.41,41.08,40 Searing Gorge][G 47.94,47.58,40 Searing Gorge][G 49.75,45.82,35 Searing Gorge]Ressortir de la grotte, puis suivre la plateforme vers l'entrée supérieure
-[G 43.18,35.09,60 Searing Gorge]Tuer *Sous-chef Sombrefers* et *Esclavagistes Sombrefers*. Les fouiller pour leurs *Dagues plaquées en thorium* et *Clé des toilettes de Crasseboue* \\ N'importe quel *Nain Sombrefer* peut lâcher *Dagues plaquées en thorium* et *Clé des toilettes de Crasseboue* \\ Utiliser *Clé des toilettes de Crasseboue* pour lancer la quête \\ [QC7729,1 OFFRE D'EMPLOI : Réduire la concurrence] \\ [QC7729,2 OFFRE D'EMPLOI : Réduire la concurrence] \\ [QC3443,1 Forger le manche][UI11818-]
-[G 43.18,35.09,60 Searing Gorge]Tuer *Sous-chef Sombrefers* et *Esclavagistes Sombrefers*. [QC7729,1 OFFRE D'EMPLOI : Réduire la concurrence] \\ [QC7729,2 OFFRE D'EMPLOI : Réduire la concurrence]
+[G 43.18,35.09,60 Searing Gorge]Tuer *Sous-chefs Sombrefers* et *Esclavagistes Sombrefers*. Les fouiller pour leurs *Dagues plaquées en thorium* et *Clé des toilettes de Crasseboue* \\ N'importe quel *Nain Sombrefer* peut lâcher *Dagues plaquées en thorium* et *Clé des toilettes de Crasseboue* \\ Utiliser *Clé des toilettes de Crasseboue* pour lancer la quête \\ [QC7729,1 OFFRE D'EMPLOI : Réduire la concurrence] \\ [QC7729,2 OFFRE D'EMPLOI : Réduire la concurrence] \\ [QC3443,1 Forger le manche][UI11818-]
+[G 43.18,35.09,60 Searing Gorge]Tuer *Sous-chefs Sombrefers* et *Esclavagistes Sombrefers*. [QC7729,1 OFFRE D'EMPLOI : Réduire la concurrence] \\ [QC7729,2 OFFRE D'EMPLOI : Réduire la concurrence]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 40.81,35.77 Searing Gorge]Tuer *Surveillant Maltorius*. Le fouiller pour sa *Tête* \\ N'aggro que *Surveillant Maltorius* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ Cette quête peut être assez difficile. Chercher d'autres membres de groupe si nécessaire \\ [QC7701,1 ON RECHERCHE : Surveillant Maltorius]
 [A Warlock][G 40.81,35.77 Searing Gorge]Tuer *Surveillant Maltorius*. Le fouiller pour sa *Tête* \\ N'aggro que *Surveillant Maltorius* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ Lancer *Pluie de feu* pour le split pull, puis *Peur* sur lui à répétition. Nettoyer d'abord la zone autour de vous \\ Penser à garder *Gardien de l'ombre* sur vous aussi \\ Cette quête peut être assez difficile. Chercher d'autres membres de groupe si nécessaire \\ [QC7701,1 ON RECHERCHE : Surveillant Maltorius] \\ Ouvrir « Modifier le guide » et copier l'URL complète de la vidéo : https://youtu.be/k1eJ_LYUeIA
 [A Warrior][G 40.45,35.74 Searing Gorge]Fouiller *Plans secrets : Flux embrasé* sur le banc \\ Accumuler 25+ de rage, lancer *Cri d'intimidation* sur les 3 monstres puis fouiller immédiatement \\ Après avoir fouillé, sauter en bas vers le niveau principal OU sur le rebord à droite des plans pour semer les monstres qui vous ont aggro \\ Cette quête peut être assez difficile. Chercher d'autres membres de groupe si nécessaire \\ [QC7722,1 Le Flux embrasé]
@@ -36,7 +36,7 @@ Guidelime.registerGuide([==[
 [OC][L 39.15,50.18 Searing Gorge][L 43.33,51.12 Searing Gorge][L 35.73,60.4 Searing Gorge][L 33.71,53.75 Searing Gorge]Tuer *Forges-vapeur Sombrefers*. Les fouiller pour *Tuyère de forge* \\ Tuer *Guetteurs Sombrefers*. Les fouiller pour *Longue-vue de guetteur* \\ [QC7728,1 OBJETS VOLES : Tuyère et longue-vue] \\ [QC7728,2 OBJETS VOLES : Tuyère et longue-vue]
 [G 39.06,38.99 Searing Gorge]Parler à *Histoire de Velarok* \\ Rendre [QT3452 L'enveloppe de la flamme] \\ Accepter [QA3453 La Torche de vindicte] \\ Attendre que *Histoire de Velarok* termine la torche (environ 28 secondes) \\ Rendre [QA3453-][QT3453 La Torche de vindicte] \\ Accepter [QA3454 La Torche de vindicte]
 [G 39.05,39.07 Searing Gorge]Cliquer sur *Torche de vindicte* \\ Rendre [QT3454 La Torche de vindicte]
-[G 39.06,38.99 Searing Gorge][L 39.17,39 Searing Gorge]Parler à *Histoire de Velarok* et *Ecuyer Maltrake* \\ Accepter [QA3462 L'écuyer Maltrake] \\ Rendre [QT3462 L'écuyer Maltrake] \\ Accepter [QA3463 Allumer le feu !]
+[G 39.06,38.99 Searing Gorge][L 39.17,39 Searing Gorge]Parler à *Histoire de Velarok* et *L'écuyer Maltrake* \\ Accepter [QA3462 L'écuyer Maltrake] \\ Rendre [QT3462 L'écuyer Maltrake] \\ Accepter [QA3463 Allumer le feu !]
 [OC][L 33.2,43.58 Searing Gorge]Tuer *Golems de guerre lourds* \\ [QC7723,1 Maudits gros doigts]
 [G 27.56,45.45 Searing Gorge]Tuer *Araignées de lave incendiaires* \\ [QC7724,1 Une menace incandescente]
 [G 33.2,43.58 Searing Gorge]Tuer *Golems de guerre lourds* \\ [QC7723,1 Maudits gros doigts]
@@ -62,14 +62,14 @@ Guidelime.registerGuide([==[
 [A Warrior,Hunter,Priest,Shaman,Mage,Warlock][OC][G 38.8,28.51 Searing Gorge]Parler à *Maître forgeron Brûlotin* \\ Rendre [QT7722 Le Flux embrasé]
 [A Paladin,Rogue,Druid][OC][L 38.8,28.51 Searing Gorge]Parler à *Maître forgeron Brûlotin* \\ Rendre [QT7722 Le Flux embrasé]
 [OC][G 38.97,27.51 Searing Gorge]Parler à *Sous-chef Scrange* \\ Rendre [QT7729 OFFRE D'EMPLOI : Réduire la concurrence] \\ Rendre [QT7728 OBJETS VOLES : Tuyère et longue-vue]
-[G 39.17,39 Searing Gorge]Parler à *Ecuyer Maltrake* \\ Rendre [QT3463 Allumer le feu !]
+[G 39.17,39 Searing Gorge]Parler à *L'écuyer Maltrake* \\ Rendre [QT3463 Allumer le feu !]
 [G 38.85,38.98 Searing Gorge]Cliquer sur *Trésor du Vol noir* au sol \\ Accepter [QA3481 Bibelots...] \\ Rendre [QA3481-][QT3481 Bibelots...]
 [OC]Ouvrir *Trésor du Vol noir* \\ Garder *Cuir de dragon noir*. Ne le détruire pas. Vous en aurez besoin plus tard[UI10569-]
 [L 39.15,50.18 Searing Gorge][L 43.33,51.12 Searing Gorge][L 35.73,60.4 Searing Gorge][L 33.71,53.75 Searing Gorge][L 44.03,60.9 Searing Gorge][L 50.06,54.73 Searing Gorge]Tuer *Forges-vapeur Sombrefers*. Les fouiller pour *Tuyère de forge* \\ Tuer *Guetteurs Sombrefers*. Les fouiller pour *Longue-vue de guetteur* \\ [QC7728,1 OBJETS VOLES : Tuyère et longue-vue] \\ [QC7728,2 OBJETS VOLES : Tuyère et longue-vue]
 [OC][G 38.97,27.51 Searing Gorge]Parler à *Sous-chef Scrange* \\ Rendre [QT7728 OBJETS VOLES : Tuyère et longue-vue]
 [OC]Utiliser *Corne de Margol* pour lancer la quête \\ Récupérer 1x *Corne de Margol* \\ Accepter [QA3181 La corne de la bête][UI10000-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 37.93,30.86 Searing Gorge]Parler à *Lanie Roseau* \\ Prendre le vol vers Loch Modan \\ (uniquement si vous êtes sur La corne de la bête)[TAR2941-]
-[A Warlock][OC][L 37.93,30.86 Searing Gorge]Parler à *Lanie Roseau* \\ Prendre le vol vers [F]Loch Modan \\ (uniquement si vous êtes sur La corne de la bête)[TAR2941-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][OC][L 37.93,30.86 Searing Gorge]Parler à *Lanie Reed* \\ Prendre le vol vers Loch Modan \\ (uniquement si vous êtes sur La corne de la bête)[TAR2941-]
+[A Warlock][OC][L 37.93,30.86 Searing Gorge]Parler à *Lanie Reed* \\ Prendre le vol vers [F]Loch Modan \\ (uniquement si vous êtes sur La corne de la bête)[TAR2941-]
 [A Warrior,Hunter,Priest,Shaman,Mage][OC]Abandonner ON RECHERCHE : Surveillant Maltorius \\ Abandonner Le Flux embrasé \\ Abandonner L'enveloppe de la flamme \\ (si Guidelime réaffiche une ligne antérieure qui accepte *Le Flux embrasé* ou *L'enveloppe de la flamme* après abandon : cocher cette ligne)
 [A Paladin,Rogue,Druid][OC]Abandonner ON RECHERCHE : Surveillant Maltorius \\ Abandonner Le Flux embrasé \\ Abandonner L'enveloppe de la flamme \\ (si Guidelime réaffiche la ligne précédente qui accepte *L'enveloppe de la flamme* après que vous l'ayez abandonnée : cocher cette ligne)
 [A Warlock][OC]Si *ON RECHERCHE : Surveillant Maltorius* est terminée, la rendre à *Capitaine de guet Lolo Heurteloin* au point de Thorium avant de quitter les Gorges des Sillons de feu \\ Vous pouvez abandonner celles de ces quêtes que vous avez laissées inachevées : *ON RECHERCHE : Surveillant Maltorius*, *Le Flux embrasé* et *L'enveloppe de la flamme* \\ (si Guidelime réaffiche une acceptation antérieure après un abandon, la cocher)
@@ -77,7 +77,7 @@ Guidelime.registerGuide([==[
 [OC][L 18.19,84.03 Loch Modan]Parler à *Montagnarde Minigravillon* \\ Accepter [QA3182 Titre de propriété]
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
-[A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter 10 *Runes de téléportation* chez elle \\ Récupérer [CI17031,10][TAR5151-]
+[A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longberry* \\ Acheter 10 *Runes de téléportation* chez elle \\ Récupérer [CI17031,10][TAR5151-]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][OC][L 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 52)[TAR12042-]
 [A Warrior,Rogue]Retourner à l'auberge [H Stormwind] \\ Acheter de la nourriture si nécessaire

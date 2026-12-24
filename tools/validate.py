@@ -27,8 +27,9 @@ from build_fr import merge_trad  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "upstream", "Guidelime_ResurrectedXP_Forever_Alliance")
 GL = os.path.join(ROOT, "glossaire")
-# dossiers de l'amont : ceux qu'on construit + ceux qui restent en anglais
-EN_DIRS = DIRS + ["Dungeon Quests", "Mage AoE"]
+# dossiers de l'amont : les cinq sont construits, DIRS en est la seule source ; un dossier ajoute
+# a l'amont sans etre dans DIRS fait echouer le controle du .toc
+EN_DIRS = DIRS
 SEP = "\\" * 2
 TAG = re.compile(r"\[([^\]]*)\]")
 SEGMENT = re.compile(r"(\. |; |! |\? |: | et | puis )")

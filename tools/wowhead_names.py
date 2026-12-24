@@ -130,6 +130,20 @@ def resolve_quest(titre):
     return None
 
 
+def filtre_liste(cibles, noms):
+    """Noms d'une liste de verification : ceux que les guides utilisent, dans l'ordre du fichier,
+    et ceux qu'aucun guide n'utilise — a signaler, sinon la liste les tait."""
+    connus = set(noms)
+    ordonnes, ignores = [], []
+    for n in cibles:
+        if n in connus:
+            if n not in ordonnes:
+                ordonnes.append(n)
+        elif n not in ignores:
+            ignores.append(n)
+    return ordonnes, ignores
+
+
 def suspect(name, fr, keys):
     """Entree client douteuse : un objectif de quete n'est pas un nom propre."""
     if not keys.get(name.lower(), "").startswith("questobj:"):
@@ -170,6 +184,10 @@ def parser():
         description="Complete les noms restants via la base Wowhead Forever (locale frFR).")
     p.add_argument("--delay", type=float, default=DELAY, help="pause entre deux requetes (s)")
     p.add_argument("--limit", type=int, default=0, help="nombre de noms a interroger")
+    p.add_argument("--tous", action="store_true",
+                   help="interroger aussi les noms deja resolus par les bases Guidelime")
+    p.add_argument("--liste",
+                   help="fichier de noms (un par ligne) : ne verifier que ceux-la, dans cet ordre")
     p.add_argument("--check", action="store_true", help="comparer Wowhead au dump client")
     p.add_argument("--quetes", action="store_true",
                    help="resoudre les titres de quetes au lieu des noms")
@@ -183,6 +201,12 @@ def selftest():
     assert p.parse_args(["--limit", "5", "--delay", "0.1"]).limit == 5
     assert p.parse_args(["--check"]).check
     assert p.parse_args(["--quetes"]).quetes
+    assert p.parse_args(["--tous", "--liste", "x.txt"]).tous
+    assert p.parse_args(["--liste", "x.txt"]).liste == "x.txt"
+    # une liste de verification garde l'ordre du fichier, sans doublon, et nomme les noms que
+    # les guides n'utilisent pas au lieu de les taire
+    assert filtre_liste(["B", "X", "A", "B"], {"A", "B"}) == (["B", "A"], ["X"])
+    assert filtre_liste(["Z"], {"A"}) == ([], ["Z"])
     # le titre retenu est celui dont le nom anglais est bien celui cherche : un homonyme, un
     # titre voisin ou une autre sorte d'entite sont refuses
     faux = [("quest", "1", "Blight No More"), ("quest", "2", "Something Else"),
@@ -273,7 +297,17 @@ def main():
     # les noms les plus cites d'abord : un PNJ vu 40 fois compte plus qu'un fragment vu une fois,
     # et un --limit sert alors les noms qui pesent vraiment dans les guides
     todo = [n for n in sorted(t.cles["noms"], key=lambda n: -t.cles["noms"][n])
-            if t.resolve_name(n) is None and n not in done]
+            if (args.tous or args.liste or t.resolve_name(n) is None) and n not in done]
+    if args.liste:
+        # verification ciblee : ces noms-la seulement, dans l'ordre du fichier (un nom par ligne)
+        cibles = [l.strip() for l in open(args.liste, encoding="utf-8") if l.strip()]
+        ordonnes, ignores = filtre_liste(cibles, t.cles["noms"])
+        if ignores:
+            print("noms du fichier absents des guides, non verifies :", len(ignores))
+            for n in ignores:
+                print("   ", n)
+        ordre = {n: i for i, n in enumerate(ordonnes)}
+        todo = sorted([n for n in todo if n in ordre], key=lambda n: ordre[n])
     if limit:
         todo = todo[:limit]
     print("noms a interroger :", len(todo), "| deja resolus par Wowhead :", len(done))

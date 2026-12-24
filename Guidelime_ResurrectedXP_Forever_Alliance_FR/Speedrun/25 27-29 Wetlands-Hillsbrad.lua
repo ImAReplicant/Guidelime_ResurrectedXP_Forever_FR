@@ -22,20 +22,20 @@ Guidelime.registerGuide([==[
 [A Priest][OC][L 49.5,45.22 Stormwind City]Parler à *Frère Joshua* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR5489-]
 [A Warrior][OC][L 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR5479-][TAR5480-]
 [A Rogue][OC][L 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR918-]
-[A Druid][OC][L 35.85,67.38 Stormwind City]Parler à *Sheldras Arbrelune* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR5504-]
+[A Druid][OC][L 35.85,67.38 Stormwind City]Parler à *Sheldras Moontree* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR5504-]
 [A Warrior,Hunter,Rogue,Shaman,Mage,Warlock,Druid][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent
 [G 49.94,45.99 Stormwind City]Parler à *Evêque Farthing* \\ Rendre [QT269 À la recherche de la sagesse] \\ Accepter [QA270 La Flotte perdue]
 [G 51.05,48.39 Stormwind City]Parler à *Frère Sarno* \\ Accepter [QA2923 Maître-artisan Overspark]
 [A IT2794][OC][G 74.11,45.49,15 Stormwind City]Passer par ce point de passage
 [A IT2794][OC][G 75.39,41.1,20 Stormwind City]Se rendre au donjon de Hurlevent
 [A IT2794][G 77.07,30.21 Stormwind City]Parler à *Milton Sheaf* \\ Si vous avez trouvé *Un vieux livre d'histoire*, vous pouvez le rendre \\ Rendre [QA337-][QT337 Un vieux livre d'histoire] \\ Accepter [QA538 Austrivage][UI2794-]
-[A Hunter][OC][L 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR5515-]
+[A Hunter][OC][L 67.35,36.25 Stormwind City]Parler à *Einris Brightspear* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR5515-]
 [A Mage][A Teleport: Ironforge][A IT17031][OC]Se téléporter à Forgefer
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer
 [A Mage][OC][L 69.2,30.7 Stormwind City]Si vous prenez le tram, entrer dans le tram des profondeurs à Hurlevent. Le prendre jusqu'à Forgefer.
 [A Mage][G 50,50,480 Ironforge]Arriver à Forgefer.
-[G 69.54,50.33 Ironforge]Parler à *Maître-bricoleur Suprétincelle* \\ Rendre [QT2923 Maître-artisan Overspark]
+[G 69.54,50.33 Ironforge]Parler à *Maître-artisan Overspark* \\ Rendre [QT2923 Maître-artisan Overspark]
 [L 55.51,47.75 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Port de Menethil]
 [G 10.59,60.59 Wetlands]Parler à *Glorin Front-d'acier* \\ Rendre [QT270 La Flotte perdue]
 [G 10.69,60.95 Wetlands]Parler à *Helbrek l'aubergiste* \\ Lier votre pierre de foyer à [S Wetlands][TAR1464-]
@@ -137,11 +137,11 @@ Guidelime.registerGuide([==[
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Accepter [QA95646 Horreurs dans les hautes-terres] \\ (uniquement si vous avez rendu Fièvre sur le pays)
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Accepter [QA98283 Carnage] \\ (quête de groupe : facultative, à ignorer en solo)
 [O]Tuer *Dragonnets*. Les fouiller pour leurs *Écailles cramoisies immaculées* \\ [QC98072,1 Crocos des cieux]
-[OC][L 61.93,37.41 Wetlands]Tuer *Griffe pourrie affolée*. Le fouiller pour *Chair de griffe pourrie malveillante* \\ Chercher au moins un membre de groupe de plus pour tuer *Chair de griffe pourrie malveillante* bientôt, pendant que vous trouvez *Chair de griffe pourrie malveillante* \\ [QC98283,1 Carnage] \\ (quête de groupe : facultative, à ignorer en solo)
+[OC][L 61.93,37.41 Wetlands]Tuer *Griffe pourrie affolée*. Le fouiller pour *Chair de griffe pourrie malveillante* \\ Chercher au moins un membre de groupe de plus pour tuer *Carnage* bientôt, pendant que vous trouvez *Chair de griffe pourrie malveillante* \\ [QC98283,1 Carnage] \\ (quête de groupe : facultative, à ignorer en solo)
 [OC][G 69.43,34.67,20 Wetlands]Entrer dans la grotte de la crête des raptors
 [G 69.8,28.92,60 Wetlands]Tuer *Tranchegueules des hautes-terres* et *Anciens tranchegueules*. Les fouiller pour leurs *Incisives de tranchegueule* \\ Fouiller *Œufs de tranchegueule* au sol \\ [QC98245,1 Travail d'aiguille tranchegueule] \\ [QC98246,1 Période de disette]
-[OC][L 69.8,28.92 Wetlands]Utiliser *Chair de griffe pourrie malveillante* sur *Pierre à offrandes* pour invoquer *Chair de griffe pourrie malveillante* dans la grotte de la crête des raptors \\ (si vous avez pris Carnage) \\ (route groupe (2+ joueurs) : uniquement si vous êtes en groupe)[UI280331-]
-[OC][L 69.8,28.92 Wetlands]Tuer *Chair de griffe pourrie malveillante*. Le fouiller pour *Tête de Carnage* \\ *Chair de griffe pourrie malveillante* est un élite niveau 30 avec 4300 pv. Il appelle à l'aide à 50% et dispose d'un étourdissement qui vous met à terre \\ [QC98283,2 Carnage] \\ (quête de groupe (2+ joueurs) : facultative, à ignorer en solo)
+[OC][L 69.8,28.92 Wetlands]Utiliser *Chair de griffe pourrie malveillante* sur *Pierre à offrandes* pour invoquer *Carnage* dans la grotte de la crête des raptors \\ (si vous avez pris Carnage) \\ (route groupe (2+ joueurs) : uniquement si vous êtes en groupe)[UI280331-]
+[OC][L 69.8,28.92 Wetlands]Tuer *Carnage*. Le fouiller pour *Tête de Carnage* \\ *Carnage* est un élite niveau 30 avec 4300 pv. Il appelle à l'aide à 50% et dispose d'un étourdissement qui vous met à terre \\ [QC98283,2 Carnage] \\ (quête de groupe (2+ joueurs) : facultative, à ignorer en solo)
 [O][G 61.93,37.41,70 Wetlands]Tuer *Dragonnets*. Les fouiller pour leurs *Écailles cramoisies immaculées* \\ [QC98072,1 Crocos des cieux]
 [OC][L 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT98283 Carnage] \\ (quête de groupe : facultative, à ignorer en solo)
 [G 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Rendre [QT98246 Période de disette]
@@ -168,7 +168,7 @@ Guidelime.registerGuide([==[
 [G 49.91,18.23 Wetlands]Parler à *Rhag Garmaçon* \\ Rendre [QT632 Le viaduc de Thandol] \\ Accepter [QA633 Le viaduc de Thandol]
 [G 43.24,92.64 Arathi Highlands]Parler à *Foggy MacKreel* \\ Sauter d'abord sur la chaîne invisible, puis sur la poutre cassée du pont. Toutes les classes peuvent faire ce saut. Si vous n'y arrivez pas, ignorer cette étape \\ Accepter [QA647 Le tord-boyaux de MacKreel] \\ Vidéo explicative : https://youtu.be/YZn1Uy47cb8
 [OC]Attention : Le tord-boyaux de MacKreel est une quête à durée limitée. Vous avez 15 minutes pour la livrer, ne faire pas de pause pendant ce segment !
-[A Softcore][OC]Mourir fait échouer *Tord-boyaux de MacKreel*.
+[A Softcore][OC]Mourir fait échouer *Le tord-boyaux de MacKreel*.
 [G 44.28,92.88 Arathi Highlands]Plonger sous l'eau \\ Ouvrir *Lettre détrempée*. Le fouiller pour *Enveloppe détrempée* \\ Utiliser *Enveloppe détrempée* pour lancer la quête \\ Accepter [QA637 Lettre de Sully Balloo][UI4433-]
 [OC][G 52.5,90.4,30 Arathi Highlands]Nager vers l'est en direction de la rampe
 [G 48.79,88.06 Arathi Highlands]Cliquer sur *Cache d'explosifs* \\ [QC633,1 Le viaduc de Thandol]
@@ -180,7 +180,7 @@ Guidelime.registerGuide([==[
 [G 50.71,58.76,350 Hillsbrad Foothills]Rejoindre Austrivage. Si vous ne pouvez pas y voler, suivre la route à l'ouest depuis Refuge Pointe vers Hillsbrad, puis la route au sud jusqu'à Austrivage.
 [OC]Attention à ne pas croiser *Messagère des Réprouvés* qui patrouille parfois la route de la ferme de Go'Shek à Moulin-de-Tarren[TAR2714-][TAR2721-]
 [OC]Attention en entrant à Austrivage ! Des *Camouflé* niveau 37-38 *Assassins ténébreux* tendent régulièrement une embuscade en ville ! \\ Si vous arrivez à en tuer un, vous pourrez fouiller un objet qui lance une quête : *Contrat de l'assassin*. L'événement est rare et les monstres sont difficiles à ce niveau, ne faire pas de détour pour l'obtenir \\ Récupérer [CI3668,1][TAR2434-]
-[OC][G 50.71,58.76,15 Hillsbrad Foothills][G 52.09,58.7 Hillsbrad Foothills]Parler à *Brasseur Sentine* au sous-sol \\ Si vous échouez la quête à durée limitée, l'abandonner et ignorer cette étape \\ Si Guidelime réaffiche la ligne antérieure qui accepte *Tord-boyaux de MacKreel* après abandon : cocher cette ligne \\ Rendre [QT647 Le tord-boyaux de MacKreel]
+[OC][G 50.71,58.76,15 Hillsbrad Foothills][G 52.09,58.7 Hillsbrad Foothills]Parler à *Brasseur Sentine* au sous-sol \\ Si vous échouez la quête à durée limitée, l'abandonner et ignorer cette étape \\ Si Guidelime réaffiche la ligne antérieure qui accepte *Le tord-boyaux de MacKreel* après abandon : cocher cette ligne \\ Rendre [QT647 Le tord-boyaux de MacKreel]
 [A Hunter][OC][G 50.41,58.8 Hillsbrad Foothills]Aller à l'endroit indiqué
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Parler à *Wesley* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Ancienne Rampemousse* bientôt[TAR9978-]
 [G 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le [P Southshore] Point de vol[TAR2432-]
@@ -190,7 +190,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Parler à *Wesley* \\ Reprendre votre familier à l'écurie. Penser à utiliser *Dressage des bêtes* pour lui apprendre Morsure *(rang 4)*[TAR9978-]
 [A Hunter][L 65.43,39.35 Hillsbrad Foothills]Farmer *Gueules d'acier* le long de la rivière au nord jusqu'à ce que votre pierre de foyer soit rechargée \\ Retourner à l'auberge [H Menethil Harbor] \\ Les fouiller pour *Viande de tortue*. Il vous en faudra 10 pour une quête plus tard. Ne pas faire de détour pour farmer maintenant (10x *Viande de tortue*)
 [A Shaman][OC][L 50.57,69.7 Hillsbrad Foothills]Se rendre au quai d'Austrivage. Prendre le bateau pour Sombrivage \\ Monter votre *Secourisme* en attendant \\ (uniquement si vous êtes niveau 29.8 ou plus)
-[A Shaman][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* à Auberdine \\ Prendre le vol vers [F Astranaar] (nécessite le point de vol d'Astranaar ; si vous ne le connaissez pas encore, descendre au sud par la route depuis Auberdine jusqu'en Orneval ou reporter cette étape d'outre à eau au chapitre Orneval) \\ (uniquement si vous êtes niveau 29.8 ou plus)[TAR3841-]
+[A Shaman][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Moonfeather* à Auberdine \\ Prendre le vol vers [F Astranaar] (nécessite le point de vol d'Astranaar ; si vous ne le connaissez pas encore, descendre au sud par la route depuis Auberdine jusqu'en Orneval ou reporter cette étape d'outre à eau au chapitre Orneval) \\ (uniquement si vous êtes niveau 29.8 ou plus)[TAR3841-]
 [A Shaman][OC][L 34.17,47.79 Ashenvale][QC94500,1 L'appel de l'eau] \\ Utiliser *Outre bleue encore vide* dans le lac autour d'Astranaar \\ (uniquement si vous êtes niveau 29.8 ou plus)[UI265772-]
 [A Warrior,Rogue]Retourner à l'auberge [H Menethil Harbor] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Menethil Harbor] \\ Acheter nourriture/eau si nécessaire

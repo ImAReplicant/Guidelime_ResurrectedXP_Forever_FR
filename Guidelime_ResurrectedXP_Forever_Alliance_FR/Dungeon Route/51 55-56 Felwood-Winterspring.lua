@@ -7,7 +7,7 @@ Guidelime.registerGuide([==[
 [G 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Rendre [QT4441 Anciens corrompus]
 [G 51.21,82.1 Felwood]Parler à *Greta Sabot-de-mousse* \\ Rendre [QT5159 L'eau purifiée retourne à Gangrebois] \\ Accepter [QA5165 En calmant les flammes de protection]
 [G 51.35,81.51 Felwood]Parler à *Eridan Ventebleu* \\ Vous devrez peut-être attendre le roleplay \\ Accepter [QA4442 Purifié !] \\ Rendre [QA4442-][QT4442 Purifié !]
-[OC][G 54.14,86.83 Felwood][L 48.22,93.81 Felwood]Parler à *Arathandris Argeciel* \\ Pour le buff Fleur-de-chanson, rendre 6 *Fragments d'âme corrompues* contre 2 *Baumes végétaux cénariens* ici avant de continuer vers le fort des Ombres \\ S'il vous en manque 6, les prendre sur les *Furbolgs* à l'ouest \\ Récupérer 6x *Fragment d'âme corrompue* \\ Accepter [QA5882 Du baume en chassant] \\ Rendre [QT5882 Du baume en chassant]
+[OC][G 54.14,86.83 Felwood][L 48.22,93.81 Felwood]Parler à *Arathandris Silversky* \\ Pour le buff Fleur-de-chanson, rendre 6 *Fragments d'âme corrompues* contre 2 *Baumes végétaux cénariens* ici avant de continuer vers le fort des Ombres \\ S'il vous en manque 6, les prendre sur les *Furbolgs* à l'ouest \\ Récupérer 6x *Fragment d'âme corrompue* \\ Accepter [QA5882 Du baume en chassant] \\ Rendre [QT5882 Du baume en chassant]
 [A IT11516>1][OC][G 52.89,87.82,25 Felwood][G 45.94,85.22,25 Felwood][G 48.26,75.65,25 Felwood][G 40.14,56.52,25 Felwood][G 40.14,44.35,25 Felwood][G 50.58,13.92,25 Felwood][G 55.81,10.44,25 Felwood]Suivre les points de passage lime dans l'ordre
 [A IT11516>1][OC][G 63.34,22.61,25 Felwood]Suivre la dernière approche vers *Fleur-de-chant corrompue*, puis le chercher au point de passage suivant
 [A IT11516>1][OC][G 62.9,21.8,10 Felwood]Approcher *Fleur-de-chant corrompue*
@@ -47,7 +47,7 @@ Tuer *Massacreurs de Jaedenar*, *Tisseurs d'ombre de Jaedenar*, *Démonistes de 
 [G 27.74,34.5 Winterspring]Parler à *Salfa* \\ Rendre [QT8465 Parler à Salfa] \\ Accepter [QA8464 Les Tombe-hiver s'agitent]
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT980 Les nouvelles sources] \\ Rendre [QT3908 C'est un Secret pour tout le monde]
 [O][L 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Accepter [QA4842 Sources étranges]
-[G 60.6,33.7 Winterspring]Fouiller *Plumes de chouettard lunaires* au sol \\ [QC978,1 Les Indomptables lunaires]
+[G 60.6,33.7 Winterspring]Fouiller *Plumes de Chouettard lunaire* au sol \\ [QC978,1 Les Indomptables lunaires]
 [OC]Se rendre à Everlook
 [G 61.35,38.97 Winterspring]Parler à *Gregor Grispierre* \\ Ne pas accepter Pamela, ma sœur auprès de *Jessica Senterouge* \\ Accepter [QA6028 Le rapport de Long-guet]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 62.33,36.61 Winterspring][TAR11138-]Parler à *Maethrya* \\ Prendre le point de vol de Berceau-de-l'Hiver \\ Prendre le vol vers [F Rut'theran]

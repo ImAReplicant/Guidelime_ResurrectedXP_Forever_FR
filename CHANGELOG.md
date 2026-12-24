@@ -7,6 +7,29 @@ où la version amont est celle de l'addon anglais (`## Version` de son `.toc`).
 La section d'une version est lue par les joueurs : les détails d'outillage (`glossaire/`, `tools/`, `CI`,
 `RAPPORT-`) vont dans le corps du commit, pas ici.
 
+## [1.10.2-fr.3] — 2026-12-24
+
+### Nouveau
+- Les guides **Quêtes de donjons** (27 donjons, des Mortemines à Hache-tripes, niveaux 15 à 60) et
+  **Mage AoE** (20 guides de farm AoE pour mage, 1-60, dont la route avancée pour mages humains et
+  gnomes) sont traduits : l'addon français couvre désormais les **172 guides** de l'addon d'origine.
+- Les liens vers les vidéos de la route Mage AoE s'affichent en français, l'adresse reste
+  cliquable (« Vidéo du raccourci : … », « Vidéo de référence : … »).
+
+### Modifié
+- Les noms suivent ce que le client français affiche : les noms de famille qu'il garde en anglais
+  restent en anglais (*Dungar Longdrink*, *Tinkee*, *Wizbang Cranktoggle*, *Thundris Windweaver*…),
+  ses titres traduits le restent aussi (« Aubergiste Zizplink »), et les noms de PNJ, d'objets et
+  d'objectifs de quête viennent du client quand il les connaît.
+
+### Corrigé
+- Accords au pluriel : « *Apparitions bien-nées* », « *Jeunes liches bien-nées* », « *Adeptes de la
+  Lame ardente* », « *Feuilles de Varech cristallin* », « *Jeunes Ravageurs noirs* »,
+  « *Traqueurs de la jungle* ».
+- Noms génériques remis d'aplomb : « Cliquer sur *Palourde* », « Cliquer sur *Coffre* », « Cliquer
+  sur les *Graines* », et l'étape de Riverglades se lit « Les fouiller pour *Souvenirs des
+  fermiers* » puis « *Sauver Clairsoleil* (facultatif) ».
+
 ## [1.10.2-fr.2] — 2026-12-22
 
 ### Corrigé

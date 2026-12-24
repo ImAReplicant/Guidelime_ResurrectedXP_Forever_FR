@@ -1,0 +1,21 @@
+Guidelime.registerGuide([==[
+[N 54-60 26 Hache-tripes (nord)][GL OFF]
+[D Guides de quêtes de donjon RestedXP Forever : prendre et terminer toutes les quêtes d'un donjon. Converti depuis le guide RestedXP pour Guidelime. Commencer la passe normale et la route complète des quêtes au niveau 54 ou plus. Pour une passe tribut, porter la combinaison d'ogre gordok demande le niveau 55 et la fabriquer auprès de Knot Thimblejack demande le niveau 56 (ou un membre éligible du groupe). La quête facultative d'après-tribut est disponible à partir du niveau 56 si le capitaine Kromcrush la propose.]
+[GA Alliance]
+[A IT18258<1][O]S'il vous faut encore un *Tenue d'ogre gordok* pour la passe tribut, en acheter un (le porter demande le niveau 55+) ou apporter ce matériel à *Noué Dédodevie* (la fabrication demande le niveau 56+) et fouiller *Tanin ogre* dans le donjon. Aux niveaux 54-55, faire gérer la combinaison par un membre éligible du groupe ou passer à une passe normale \\ Récupérer [CI14048,4] \\ Récupérer [CI8170,8] \\ Récupérer [CI14341,2]
+[O]Pour une passe tribut, apporter le matériel de piège ci-dessous (réparer *Piège cassé* demande le niveau 56+ ; aux niveaux 54-55, laisser un membre éligible du groupe le faire). Pour ouvrir la porte verrouillée, emmener un voleur avec 300 en Crochetage, un *Puissante charge d'hydroglycérine* ou un *Passe-partout en vrai-argent* \\ Cocher cette étape si vous faites une passe normale \\ Récupérer [CI15994,1] \\ Récupérer [CI3829,1]
+[OC]Se rendre à Feralas
+[G 31.8,44.4 Feralas]Parler à *Erudite Roncerune* \\ *Erudite Roncerune* patrouille un peu dans le fort Plume-de-lune \\ Accepter [QA7482 Légendes elfiques]
+[G 62.8,24.88,15 Feralas]Entrer dans Hache-tripes (nord) \\ Il faut à quelqu'un de votre groupe *Clé en croissant* (sur *Pusillin* dans Hache-tripes (est)), ou 300 en Crochetage, un *Puissante charge d'hydroglycérine* ou un *Passe-partout en arcanite*, pour ouvrir la porte extérieure
+[O]Cliquer sur *Squelette de Telmius Cherche-Rêve* dans la bibliothèque de Hache-tripes \\ Se trouve à côté de *Gardien du savoir Lydros* \\ [QC7482,1 Légendes elfiques]
+Si vous faites une passe tribut : \\ Éviter complètement *Garde Mol'dar*, *Garde Fengus* et *Kreeg le Marteleur* \\ S'assurer que quelqu'un dans votre groupe fouille *Coffre de Fengus* pour *Clé de la cour des Gordok* \\ Utiliser le matériel obtenu plus tôt pour piéger *Garde Slip'kik* \\ Monter la rampe et fouiller *Tanin ogre*, puis redescendre voir *Noué Dédodevie* (niveau 56+ pour fabriquer) pour créer *Tenue d'ogre gordok* si vous ne l'avez pas acheté \\ Faire parler à *Capitaine Kromcrush* un membre du groupe de niveau 55+ portant *Tenue d'ogre gordok* \\ Tuer *Roi Gordok*. Garder *Cho'Rush l'Observateur* en vie \\ Ignorer cette étape si vous faites une passe normale
+[O]Après avoir tué *Roi Gordok* lors d'une passe tribut, parler à *Mizzle l'Ingénieux* pour devenir roi des Gordok, puis fouiller le coffre *Tribut des Gordok* \\ Ignorer ou cocher cette étape si vous faites une passe normale[TAR14353-]
+[O]Après une passe tribut, si vous êtes niveau 56 ou plus et que *Capitaine Kromcrush* propose sa quête, lui parler avant de partir \\ Accepter [QA7703 Affaires inachevées chez les Gordok]
+[O]Si vous avez pris *Affaires inachevées chez les Gordok*, fouiller *Gantelet de puissance gordok* sur *Le coffre du prince* dans la bibliothèque de Hache-tripes (ouest) \\ [QC7703,1 Affaires inachevées chez les Gordok]
+[A IT18336][O]Une fois le gantelet en main, retourner voir *Capitaine Kromcrush* dans Hache-tripes (nord). Le garder en vie pendant la passe \\ Rendre [QT7703 Affaires inachevées chez les Gordok]
+Avant de quitter Hache-tripes (nord), terminer *Légendes elfiques* dans la bibliothèque s'il vous reste cette quête. Cliquer sur *Squelette de Telmius Cherche-Rêve* à côté de *Gardien du savoir Lydros*. \\ [QC7482,1 Légendes elfiques]
+Terminer Hache-tripes (nord). Sortir de l'instance une fois terminé.
+[OC]Se rendre au fort Plume-de-lune
+[G 31.8,44.4 Feralas]Parler à *Erudite Roncerune* \\ *Erudite Roncerune* patrouille un peu dans le fort Plume-de-lune \\ Rendre [QT7482 Légendes elfiques]
+Vous avez terminé le guide de quêtes de Hache-tripes (nord). Sélectionner un nouveau guide
+]==], "RestedXP Forever Quêtes de donjons (A) FR")

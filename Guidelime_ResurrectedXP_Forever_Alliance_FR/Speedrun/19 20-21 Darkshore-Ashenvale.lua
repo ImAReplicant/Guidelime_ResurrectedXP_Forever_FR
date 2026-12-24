@@ -10,9 +10,9 @@ Guidelime.registerGuide([==[
 [G 35.3,44,270 Darkshore]Rejoindre Auberdine. Si vous passez volontairement cette ville, cocher cette étape.
 [O]Abandonner Assaut souterrain \\ Abandonner Oh, mon frère… \\ Abandonner À la recherche de Cartes du Syndicat des Mineurs \\ Abandonner Incursion dans le Vieux Forgefer
 [G 37.21,44.22 Darkshore]Cliquer sur *Avis de recherche* \\ Accepter [QA4740 On recherche : Fondeboue !]
-[G 37.32,43.64 Darkshore]Parler à *Barithras Lunombrage* \\ Accepter [QA948 Onu]
+[G 37.32,43.64 Darkshore]Parler à *Barithras Moonshade* \\ Accepter [QA948 Onu]
 [G 37.44,41.83 Darkshore]Parler à *Archéologue Hollee* \\ Accepter [QA729 Les absences du Prospecteur]
-[G 38.33,43.04 Darkshore]Parler à *Gershala Murmenuit* \\ Rendre [QT3765 La dépravation au loin]
+[G 38.33,43.04 Darkshore]Parler à *Gershala Nightwhisper* \\ Rendre [QT3765 La dépravation au loin]
 [G 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Accepter [QA993 Un maître perdu]
 [A IT5387][OC]Si vous équipez *Cape enchantée de traquelune*, garder votre cape actuelle : *Cape enchantée de traquelune* sera perdue lors d'un rendu ultérieur \\ Équiper *Cape enchantée de traquelune* si c'est mieux que votre cape actuelle[UI5387-]
 [OC][L 40.23,81.28 Darkshore]Tuer *Vieils ours des chardons*. Les fouiller pour leurs *Scalps* \\ Attention : ils lancent *Ravage*, une attaque instantanée infligeant 20-40 dégâts et vous mettant à terre 2 secondes \\ [QC1003,1 Bigobox 525] \\ (ignorer si vous êtes déjà à Le Glaive du Maître)
@@ -33,14 +33,14 @@ Guidelime.registerGuide([==[
 [G 40.51,87.09 Darkshore]Escorter *Therylune* hors de The Masters Glaive \\ [QC945,1 L'évasion de Therylune]
 [A Warrior,Paladin,Rogue,Shaman][G 39.16,85.3,40 Darkshore]Tuer *Disciples du Crépuscule* et *Nervis du crépuscule*. Les fouiller pour *Œil sans égal* \\ Attention : *Nervis du crépuscule* peuvent lancer *Désarmement* sur vous pendant 6 secondes \\ Attention : *Disciples du Crépuscule* lancent *Rénovation* et *Soins* de 3 secondes \\ [QC98042,1 Rira bien qui rira le dernier]
 [A Priest,Mage,Warlock,Druid][G 39.16,85.3,40 Darkshore]Tuer *Disciples du Crépuscule* et *Nervis du crépuscule*. Les fouiller pour *Œil sans égal* \\ Attention : *Disciples du Crépuscule* lancent *Rénovation* et *Soins* de 3 secondes \\ [QC98042,1 Rira bien qui rira le dernier]
-[O][G 35.72,83.7 Darkshore]Parler à *Prospecteur Songerrance* \\ Vous devrez peut-être attendre son respawn ou que d'autres terminent l'escorte \\ Rendre [QT729 Les absences du Prospecteur]
-[G 35.72,83.69 Darkshore]Parler à *Prospecteur Songerrance*. Cela lancera une escorte \\ Accepter [QA731 Les absences du Prospecteur] \\ Cette quête est TRÈS difficile. Ignorer cette étape si vous ne trouvez pas de groupe ou ne pouvez pas la faire en solo \\ Vidéo explicative : https://www.youtube.com/watch?v=crQAvyRIceU \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
-Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quête est TRÈS difficile. Ignorer cette étape si vous ne trouvez pas de groupe ou ne pouvez pas la faire en solo \\ Vidéo explicative : https://www.youtube.com/watch?v=crQAvyRIceU \\ [QC731,1 Les absences du Prospecteur]
+[O][G 35.72,83.7 Darkshore]Parler à *Prospecteur Remtravel* \\ Vous devrez peut-être attendre son respawn ou que d'autres terminent l'escorte \\ Rendre [QT729 Les absences du Prospecteur]
+[G 35.72,83.69 Darkshore]Parler à *Prospecteur Remtravel*. Cela lancera une escorte \\ Accepter [QA731 Les absences du Prospecteur] \\ Cette quête est TRÈS difficile. Ignorer cette étape si vous ne trouvez pas de groupe ou ne pouvez pas la faire en solo \\ Vidéo explicative : https://www.youtube.com/watch?v=crQAvyRIceU \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
+Escorter *Prospecteur Remtravel* à travers le site de fouilles \\ Cette quête est TRÈS difficile. Ignorer cette étape si vous ne trouvez pas de groupe ou ne pouvez pas la faire en solo \\ Vidéo explicative : https://www.youtube.com/watch?v=crQAvyRIceU \\ [QC731,1 Les absences du Prospecteur]
 [OC]Tuer *Clampants des marées incrustés* et *Clampants des récifs*. Les fouiller pour leur *Chair de crabe raffinée* \\ [QC1138,1 Fruit de la mer]
-[G 31.25,87.42 Darkshore]Cliquer sur *Créature marine échouée* \\ Accepter [QA4733 La créature marine échouée] \\ Cette quête peut être TRÈS difficile. Engager les *Murlocs* un par un, sinon vous risquez d'en aggro plusieurs à la fois \\ Vidéo explicative : https://youtu.be/lfQM3Q-Ag5A
-[G 31.23,85.56 Darkshore]Cliquer sur *Tortue de mer échouée* \\ Accepter [QA4732 La tortue de mer échouée]
-[G 31.69,83.7 Darkshore]Cliquer sur *Tortue de mer échouée* \\ Accepter [QA4731 La tortue de mer échouée]
-[G 32.64,80.71 Darkshore]Cliquer sur *Créature marine échouée* \\ Accepter [QA4730 La créature marine échouée]
+[G 31.25,87.42 Darkshore]Cliquer sur *La créature marine échouée* \\ Accepter [QA4733 La créature marine échouée] \\ Cette quête peut être TRÈS difficile. Engager les *Murlocs* un par un, sinon vous risquez d'en aggro plusieurs à la fois \\ Vidéo explicative : https://youtu.be/lfQM3Q-Ag5A
+[G 31.23,85.56 Darkshore]Cliquer sur *La tortue de mer échouée* \\ Accepter [QA4732 La tortue de mer échouée]
+[G 31.69,83.7 Darkshore]Cliquer sur *La tortue de mer échouée* \\ Accepter [QA4731 La tortue de mer échouée]
+[G 32.64,80.71 Darkshore]Cliquer sur *La créature marine échouée* \\ Accepter [QA4730 La créature marine échouée]
 [G 36.64,76.53 Darkshore]Vérifier si *Fondeboue* n'est pas déjà présent dans l'eau (si quelqu'un a raté l'événement ou a laissé *Chasseur Grisebrume* vivant dans sa vague) \\ Tuer *Guerriers Grisebrumes* et *Chasseurs Grisebrumes* dans le camp \\ Aller au feu de camp au centre du campement pour déclencher l'événement *Fondeboue* : \\ 3 vagues apparaîtront depuis l'eau, chacune après avoir tué la précédente : la vague 1 a 3 *Cours-la-côte Grisebrumes* niveau 12-13, la vague 2 a 2 *Guerriers Grisebrumes* niveau 15-16, et la vague 3 a un *Fondeboue* niveau 19 et un *Chasseur Grisebrume* niveau 16-17. Vous pouvez vous éloigner du feu de camp pour éviter d'aggro la vague suivante \\ [QC4740,1 On recherche : Fondeboue !]
 [G 32.67,81.75,60 Darkshore]Tuer *Clampants des marées incrustés* et *Clampants des récifs*. Les fouiller pour leur *Chair de crabe raffinée* \\ [QC1138,1 Fruit de la mer]
 [G 38,83.55 Darkshore]Tuer *Vieils ours des chardons*. Les fouiller pour leurs *Scalps* \\ Attention : ils lancent *Ravage*, une attaque instantanée infligeant 20-40 dégâts et vous mettant à terre 2 secondes \\ [QC1003,1 Bigobox 525]
@@ -57,7 +57,7 @@ Escorter *Prospecteur Songerrance* à travers le site de fouilles \\ Cette quêt
 [G 27.26,35.58 Ashenvale]Parler à *Liladris Ondelune* \\ Rendre [QT5321 Le dormeur s'est éveillé]
 [G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT967 La Tour d'Althalaxx] \\ Accepter [QA970 La Tour d'Althalaxx]
 [G 26.43,38.59 Ashenvale]Parler à *Orendil Largefeuille* \\ Accepter [QA1010 Les Cheveux de Bathran] \\ Si vous avez rejoint cette route sous le niveau 20, atteindre le niveau 20 avant de prendre cette quête.
-[G 31.25,30.7 Ashenvale]Tuer *Sectateurs de la Rive noires* et *Adeptes de la Rive noires*. Les fouiller pour *Gemme d'âme luminescente* \\ [QC970,1 La Tour d'Althalaxx]
+[G 31.25,30.7 Ashenvale]Tuer *Sectateurs de la Rive noire* et *Adeptes de la Rive noire*. Les fouiller pour *Gemme d'âme luminescente* \\ [QC970,1 La Tour d'Althalaxx]
 [A Herbalism1][G 31.89,22.53 Ashenvale]Ouvrir *Bottes de plantes* au sol. Les fouiller pour *Cheveus de Bathran* \\ Ils ressemblent à de petits sacs bruns, parfois à moitié enterrés. Ils sont difficiles à voir \\ S'assurer d'avoir *Découverte d'herbes* activé pour les voir sur la minicarte \\ [QC1010,1 Les Cheveux de Bathran]
 [A Herbalism<1][G 31.89,22.53 Ashenvale]Ouvrir *Bottes de plantes* au sol. Les fouiller pour *Cheveus de Bathran* \\ Ils ressemblent à de petits sacs bruns, parfois à moitié enterrés. Ils sont difficiles à voir \\ [QC1010,1 Les Cheveux de Bathran]
 [G 26.43,38.59 Ashenvale]Parler à *Orendil Largefeuille* \\ Rendre [QT1010 Les Cheveux de Bathran] \\ Accepter [QA1020 Jouvence d'Orendil]

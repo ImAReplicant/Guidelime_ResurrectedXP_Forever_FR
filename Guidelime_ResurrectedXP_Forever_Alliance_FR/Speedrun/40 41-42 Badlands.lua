@@ -7,30 +7,30 @@ Guidelime.registerGuide([==[
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Accepter [QA707 Ironband a besoin de vous !] \\ Rendre [QT554 Foudrepique décode]
 [G 50.83,5.62 Ironforge]Parler à *Gerrig Poigne-d'os* \\ Rendre [QT653 Les alliés de Myzrael] \\ Accepter [QA687 Theldurin l'Egaré]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
-[A Paladin][G 23.14,6.15 Ironforge]Parler à *Brandur Martel-de-fer* \\ [T]Apprendre vos sorts de classe[TAR5149-]
-[A Rogue][G 51.49,15.33 Ironforge]Parler à *Phenwick* \\ [T]Apprendre vos sorts de classe[TAR5167-]
-[A Priest][G 25.21,10.76 Ironforge]Parler à *Toldren Fer-du-fond* \\ [T]Apprendre vos sorts de classe[TAR5143-]
+[A Paladin][G 23.14,6.15 Ironforge]Parler à *Brandur Ironhammer* \\ [T]Apprendre vos sorts de classe[TAR5149-]
+[A Rogue][G 51.49,15.33 Ironforge]Parler à *Fenthwick* \\ [T]Apprendre vos sorts de classe[TAR5167-]
+[A Priest][G 25.21,10.76 Ironforge]Parler à *Toldren Deepiron* \\ [T]Apprendre vos sorts de classe[TAR5143-]
 [A Mage][G 27.18,8.6 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
-[A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantin* \\ [T]Apprendre vos sorts de classe[TAR5172-]
-[A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoires* pour vos familiers[TAR6382-]
-[A Hunter][A IT11307<1][G 71.6,66.6 Ironforge]Parler à *Skolmin Furidor* à l'intérieur, au niveau supérieur \\ Vérifier si *Skolmin* a *Arc long massif* en stock (objet à stock limité, il n'en a pas toujours). Si oui, l'acheter. C'est une arme TRÈS PUISSANTE niveau 42+ \\ Racheter *Flèches dentelées* si nécessaire \\ Ignorer cette étape s'il n'en a pas \\ Récupérer [CI11307,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR5122-]
-[A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
-[A Hunter][G 69.87,82.89 Ironforge]Parler à *Regnus Tonnegranit* \\ [T]Apprendre vos sorts de classe[TAR5117-]
-[A Hunter][G 70.86,85.84 Ironforge]Parler à *Belia Tonnegranit* \\ [T]Apprendre *Grondement (rang 5)*[TAR10090-]
+[A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantine* \\ [T]Apprendre vos sorts de classe[TAR5172-]
+[A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherche-corps* \\ [V]Acheter *Grimoires* pour vos familiers[TAR6382-]
+[A Hunter][A IT11307<1][G 71.6,66.6 Ironforge]Parler à *Skolmin Goldfury* à l'intérieur, au niveau supérieur \\ Vérifier si *Skolmin* a *Arc long massif* en stock (objet à stock limité, il n'en a pas toujours). Si oui, l'acheter. C'est une arme TRÈS PUISSANTE niveau 42+ \\ Racheter *Flèches dentelées* si nécessaire \\ Ignorer cette étape s'il n'en a pas \\ Récupérer [CI11307,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR5122-]
+[A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Tosslespanner* \\ [T]Apprendre vos sorts de classe[TAR5114-]
+[A Hunter][G 69.87,82.89 Ironforge]Parler à *Regnus Thundergranite* \\ [T]Apprendre vos sorts de classe[TAR5117-]
+[A Hunter][G 70.86,85.84 Ironforge]Parler à *Belia Thundergranite* \\ [T]Apprendre *Grondement (rang 5)*[TAR10090-]
 [OC][G 35.9,60.17 Ironforge]Aller à l'endroit indiqué
-[OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Déposer les objets suivants à la banque : \\ *Lance-hydroglycérine* \\ *Plan de Kravel* \\ *Echantillon de gemme elfique* \\ *Tiare de Perenolde* \\ *Tomes d'Alterac*[TAR2461-]
-[OC][L 35.9,60.17 Ironforge]Parler à *Bailey Mantepierre* \\ Retirer les objets suivants de votre banque : \\ 9 *Perles bleues* (si vous les avez) \\ *Ailes de busard* (si vous en avez) \\ *Lettre de Féplouf Zéboulon*[TAR2461-]
-[OC][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter ce qui suit à l'hôtel des ventes. Cette étape est facultative et vous permettra de faire quelques quêtes en plus si vous avez les objets \\ *Perle bleue* \\ *Huile glaciale* \\ *Gyrochronatome* (ne l'acheter pas sans *Huile glaciale*) \\ *Brassards guillochés en bronze* (ne l'acheter pas sans *Gyrochronatome* et *Huile glaciale*) \\ *Potion de soins* et *Potion d'invisibilité inférieure* (ne les acheter pas sans *Gyrochronatome* et *Huile glaciale*) \\ Récupérer [CI4611,9] \\ Récupérer [CI3829,1] \\ Récupérer [CI4389,1] \\ Récupérer [CI2868,1] \\ Récupérer [CI929,1] \\ Récupérer [CI3823,1][TAR9859-][TAR8720-][TAR8671-]
+[OC][L 35.9,60.17 Ironforge]Parler à *Bailey Stonemantle* \\ Déposer les objets suivants à la banque : \\ *Lance-hydroglycérine* \\ *Plan de Kravel* \\ *Echantillon de gemme elfique* \\ *Tiare de Perenolde* \\ *Tomes d'Alterac*[TAR2461-]
+[OC][L 35.9,60.17 Ironforge]Parler à *Bailey Stonemantle* \\ Retirer les objets suivants de votre banque : \\ 9 *Perles bleues* (si vous les avez) \\ *Ailes de busard* (si vous en avez) \\ *Lettre de Féplouf Zéboulon*[TAR2461-]
+[OC][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter ce qui suit à l'hôtel des ventes. Cette étape est facultative et vous permettra de faire quelques quêtes en plus si vous avez les objets \\ *Perle bleue* \\ *Huile glaciale* \\ *Gyrochronatome* (ne l'acheter pas sans *Huile glaciale*) \\ *Brassards guillochés en bronze* (ne l'acheter pas sans *Gyrochronatome* et *Huile glaciale*) \\ *Potion de soins* et *Potion d'Invisibilité inférieure* (ne les acheter pas sans *Gyrochronatome* et *Huile glaciale*) \\ Récupérer [CI4611,9] \\ Récupérer [CI3829,1] \\ Récupérer [CI4389,1] \\ Récupérer [CI2868,1] \\ Récupérer [CI929,1] \\ Récupérer [CI3823,1][TAR9859-][TAR8720-][TAR8671-]
 [A Human,NightElf,Dwarf,Gnome][OC][G 55.5,47.74 Ironforge]Aller à l'endroit indiqué
 [A Human,NightElf,Dwarf,Gnome][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan[TAR1573-]
 [A Skyborne][OC][G 53.5,34.9 Dun Morogh]Sortir de Forgefer
 [A Skyborne][OC][G 16.49,58.42,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 20.75,64.33,20 Loch Modan][G 21.39,66.36,20 Loch Modan]Suivre les points de passage lime dans l'ordre
 [A Skyborne][OC][G 21.5,67.84 Loch Modan]Passer par le col de la porte sud vers Loch Modan
 [A Skyborne][G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le [P Thelsamar] point de vol[TAR1572-]
-[G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ Lier votre pierre de foyer à [S Thelsamar][TAR6734-]
+[G 35.53,48.4 Loch Modan]Parler à *Hearthstove l'aubergiste* \\ Lier votre pierre de foyer à [S Thelsamar][TAR6734-]
 [G 36.5,48.35,15 Loch Modan][G 37.07,49.38 Loch Modan]Parler à *Ghak Touchesoins* \\ Accepter [QA2500 Les réactifs des Terres ingrates]
 [OC][G 65.93,65.62,80 Loch Modan]Se rendre au site de fouilles d'Ironband
-[G 65.93,65.62 Loch Modan]Parler à *Prospecteur Baguefer* \\ Rendre [QT707 Ironband a besoin de vous !] \\ Accepter [QA738 Trouver Agmond]
+[G 65.93,65.62 Loch Modan]Parler à *Prospecteur Ironband* \\ Rendre [QT707 Ironband a besoin de vous !] \\ Accepter [QA738 Trouver Agmond]
 [OC][G 46.71,76.9,65 Loch Modan]Passer par ce point de passage
 [OC][G 49.23,7.8 Badlands][L 47.04,79.27 Loch Modan]Se rendre aux Terres ingrates
 [G 54.62,12.85 Badlands]Parler à *Dorgaron* \\ Accepter [QA97617 Contrôles de sécurité]
@@ -82,7 +82,7 @@ Guidelime.registerGuide([==[
 [O][G 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Accepter [QA734 Grandes difficultés]
 [OC][L 25.82,44.24 Badlands]Parler à *Lucien Torsaclef* \\ Rendre [QT734 Grandes difficultés] \\ Accepter [QA777 Grandes difficultés]
 [A IT2868][OC]Parler à *Lucien Torsaclef* \\ Accepter [QA716 Mieux est la pierre que le tissu] \\ Rendre [QT716 Mieux est la pierre que le tissu]
-[O][L 25.82,44.24 Badlands]Si vous avez rendu *Un Gyro... quoi ?* et possédez à la fois *Potion de soins* et *Potion d'invisibilité inférieure*, accepter *Pierre liquide* auprès de *Lucien Torsaclef*. Cocher ce rappel si vous avez déjà la quête ou voulez la passer.
+[O][L 25.82,44.24 Badlands]Si vous avez rendu *Un Gyro... quoi ?* et possédez à la fois *Potion de soins* et *Potion d'Invisibilité inférieure*, accepter *Pierre liquide* auprès de *Lucien Torsaclef*. Cocher ce rappel si vous avez déjà la quête ou voulez la passer.
 [O][L 25.82,44.24 Badlands]Donner les deux potions à *Lucien Torsaclef*. \\ Rendre [QT715 Pierre liquide]
 [O][L 25.95,44.87 Badlands]Parler à *Lotwil Veriatus* \\ Rendre [QT777 Grandes difficultés] \\ Accepter [QA778 Grandes difficultés]
 [O][L 26.07,46.69 Badlands]Tuer *Gardien Fam'retor*. Le fouiller pour ses *Menottes* \\ [QC778,1 Grandes difficultés]
@@ -95,13 +95,13 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 72.34,55.47 Searing Gorge]Aller aux Gorges des Sillons de feu
 [A Softcore][OC][G 63.4,60.83 Searing Gorge]Aller à l'endroit indiqué
 [A Softcore][OC][L 63.4,60.83 Searing Gorge]Une fois aux Gorges des Sillons de feu, mourir et réapparaître au point de Thorium[TAR6491-]
-[A Softcore][G 37.93,30.86 Searing Gorge]Parler à *Lanie Roseau* \\ Prendre le [P Thorium Point] point de vol[TAR2941-]
+[A Softcore][G 37.93,30.86 Searing Gorge]Parler à *Lanie Reed* \\ Prendre le [P Thorium Point] point de vol[TAR2941-]
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Warrior,Rogue]Retourner à l'auberge [H Loch Modan] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Loch Modan] \\ Acheter nourriture/eau si nécessaire
 [G 36.5,48.35,15 Loch Modan][G 37.07,49.38 Loch Modan]Parler à *Ghak Touchesoins* \\ Rendre [QT2500 Les réactifs des Terres ingrates]
 [O]Supprimer les *Crocs de coyote des rochers* en trop qu'il vous reste [CI7846,0-]
-[G 65.93,65.62 Loch Modan]Parler à *Prospecteur Baguefer* \\ Rendre [QT739 Murdaloc]
+[G 65.93,65.62 Loch Modan]Parler à *Prospecteur Ironband* \\ Rendre [QT739 Murdaloc]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC][G 68.47,62.82 Loch Modan]Aller à l'endroit indiqué
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][A Softcore][OC][L 68.47,62.82 Loch Modan]Mourir volontairement et réapparaître auprès du Gardien des esprits de Thelsamar[TAR6491-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 33.94,50.95 Loch Modan][TAR1572-]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer]

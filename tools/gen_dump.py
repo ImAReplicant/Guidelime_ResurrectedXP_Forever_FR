@@ -43,7 +43,6 @@ local done = false
 
 local getItemInfo = GetItemInfo or (C_Item and C_Item.GetItemInfo)
 local requestItem = C_Item and C_Item.RequestLoadItemDataByID
-local getCreatureInfo = C_CreatureInfo and C_CreatureInfo.GetCreatureInfo
 local getTooltip = C_TooltipInfo and C_TooltipInfo.GetHyperlink
 local getQuestTitle = C_QuestLog and (C_QuestLog.GetQuestInfo or C_QuestLog.GetTitleForQuestID)
 local getObjectives = C_QuestLog and C_QuestLog.GetQuestObjectives
@@ -58,10 +57,22 @@ local function initPending()
     for _, id in ipairs(GuidelimeFRDumpQuests or {}) do pendingQuests[#pendingQuests + 1] = id end
 end
 
+-- nom du premier texte d'une bulle d'info (ligne de titre)
+local function premierTexte(data)
+    if type(data) ~= "table" or not data.lines or not data.lines[1] then return nil end
+    local line = data.lines[1]
+    local text = line.leftText or line.left
+    if type(text) == "string" and text ~= "" and text ~= RETRIEVING_DATA then return text end
+    return nil
+end
+
+-- Ce client n'expose aucun nom de PNJ : C_CreatureInfo.GetCreatureInfo, C_TooltipInfo.GetCreatureByID
+-- et GetHyperlink("npc:..") sont absents ou muets (0 PNJ sur 367 au premier passage). QuestieDB,
+-- dont le guide depend, porte la base des PNJ : NpcDB.name(id) est la seule source en jeu.
 local function creatureName(id)
-    if getCreatureInfo then
-        local ok, info = pcall(getCreatureInfo, id)
-        if ok and info and info.name then return info.name end
+    if NpcDB and NpcDB.name then
+        local ok, nom = pcall(NpcDB.name, id)
+        if ok and type(nom) == "string" and nom ~= "" then return nom end
     end
     return nil
 end
@@ -69,10 +80,9 @@ end
 local function questName(id)
     if getTooltip then
         local ok, data = pcall(getTooltip, "quest:" .. id)
-        if ok and data and data.lines and data.lines[1] then
-            local line = data.lines[1]
-            local text = line.leftText or line.left
-            if type(text) == "string" and text ~= "" and text ~= RETRIEVING_DATA then return text end
+        if ok then
+            local text = premierTexte(data)
+            if text then return text end
         end
     end
     if getQuestTitle then
@@ -169,6 +179,10 @@ local function finish()
     done = true
     f:SetScript("OnUpdate", nil)
     print(PREFIX .. "terminé, vous pouvez vous déconnecter.")
+    print(string.format(PREFIX .. "collecté : %d objet(s), %d PNJ, %d quete(s).",
+        #(GuidelimeFRDumpItems or {}) - #pendingItems,
+        #(GuidelimeFRDumpCreatures or {}) - #pendingCreatures,
+        #(GuidelimeFRDumpQuests or {}) - #pendingQuests))
     if #pendingItems + #pendingCreatures + #pendingQuests > 0 then
         print(string.format(PREFIX .. "INCOMPLET : %d objet(s), %d PNJ, %d quete(s) non resolus (delai de 5 min atteint).",
             #pendingItems, #pendingCreatures, #pendingQuests))

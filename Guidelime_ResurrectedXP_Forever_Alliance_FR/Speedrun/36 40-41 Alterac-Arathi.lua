@@ -21,23 +21,23 @@ Guidelime.registerGuide([==[
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe[TAR5479-][TAR5480-]
 [G 76.94,47.83 Stormwind City]Parler à *Comte Remington Bellornière* \\ Accepter [QA543 La tiare de Perenolde]
 [G 69.45,40.39 Stormwind City]Parler à *Brohann Ventrabière* \\ Rendre [QT1448 À la recherche du temple] \\ Accepter [QA1449 Vers les Hinterlands]
-[A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]
+[A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brightspear* \\ [T]Apprendre vos sorts de classe[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier[TAR2879-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer \\ Monter votre *Secourisme* si besoin en attendant le tram
 [A Mage][OC][G 68.99,30.96,30 Stormwind City]Se téléporter à Forgefer
 [G 67.91,17.5,25 Ironforge][G 69.93,21.25 Ironforge]Parler à *Roetten Martel-de-pierre* \\ Rendre [QT1457 L'épave de Karnitol]
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Accepter [QA525 D'autres mystères]
-[A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoires* pour vos familiers[TAR6382-]
+[A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherche-corps* \\ [V]Acheter *Grimoires* pour vos familiers[TAR6382-]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
-[OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Epée large en acier lunaire* à l'hôtel des ventes \\ Cela permet un rendu gratuit à 3450 xp au marais de Dustwallow plus tard. Ignorer cette étape si vous ne pouvez pas en obtenir \\ Récupérer [CI3853,1][TAR9859-][TAR8720-][TAR8671-]
+[OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Epée d'acier lunaire* à l'hôtel des ventes \\ Cela permet un rendu gratuit à 3450 xp au marais de Dustwallow plus tard. Ignorer cette étape si vous ne pouvez pas en obtenir \\ Récupérer [CI3853,1][TAR9859-][TAR8720-][TAR8671-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Breuvage de respiration aquatique* à l'hôtel des ventes \\ Il est très important d'en acheter un ici : cela facilitera beaucoup les quêtes à venir dans les Hautes-terres Arathies. Ignorer cette étape si vous ne pouvez pas en obtenir \\ Récupérer [CI5996,1][TAR9859-][TAR8720-][TAR8671-]
 [A Shaman][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter des *Ecailles de poisson brillantes* à l'hôtel des ventes. Prendre une pile de 20 s'ils sont bon marché \\ Récupérer [CI17057,10][TAR9859-][TAR8720-][TAR8671-]
 [A First Aid<225][OC][G 23.8,71.8 Ironforge]Aller à l'endroit indiqué \\ (hôtel des ventes)
 [A First Aid<225][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Monter votre *Secourisme* à 225 si possible : vous partez pour Theramore et pourrez y terminer la quête *Secourisme*. Si vous ne pouvez pas atteindre 225 maintenant, ignorer cette étape, vous la terminerez plus tard \\ Acheter *Etoffe de tisse-mage* à l'hôtel des ventes si nécessaire[TAR9859-][TAR8720-][TAR8671-]
 [A Warrior][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter ce qui suit à l'hôtel des ventes. Ce n'est pas obligatoire mais vous fera gagner du temps pour *Hache tourbillon* \\ Si vous prévoyez de faire le monastère écarlate pour *Bonebiter*, vous pouvez ignorer cette étape \\ *Charme ardent* \\ *Charme de tonnerre* \\ *Charme armorié* \\ Récupérer [CI4479,8] \\ Récupérer [CI4480,8] \\ Récupérer [CI4481,8][TAR9859-][TAR8720-][TAR8671-]
 [OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers Loch Modan[TAR1573-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* à l'intérieur \\ Lier votre pierre de foyer à [S Thelsamar][TAR6734-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 35.53,48.4 Loch Modan]Parler à *Hearthstove l'aubergiste* à l'intérieur \\ Lier votre pierre de foyer à [S Thelsamar][TAR6734-]
 [OC][L 49.4,12.9 Loch Modan]Monter sur le mur du barrage de Loch Modan et descendre prudemment sur le rebord au centre du barrage. Suivre la flèche
 [G 49.42,12.92 Loch Modan]Cliquer sur *Figurine sculptée* sur le rebord \\ Rendre [QT79974 Travail humide] \\ Accepter [QA79975 Le poing de l'aigle] \\ Cocher cette étape si vous ne faites pas Le poing de l'aigle.
 [A Mage][OC]Se téléporter à Forgefer \\ (uniquement si vous êtes sur Le poing de l'aigle)
@@ -55,7 +55,7 @@ Guidelime.registerGuide([==[
 [A Warrior][OC]Tuer *Exilés grimpeurs*. Les fouiller pour leurs *Charmes armoriés* \\ Récupérer [CI4481,8]
 [G 66.71,29.72 Arathi Highlands]Ouvrir *Pierre de Lien orientale*. Le fouiller pour *Clé armoriée* \\ [QC651,2 Les pierres de lien]
 [A Warrior][OC][L 66.82,29.77 Arathi Highlands]Tuer *Exilés grimpeurs*. Les fouiller pour leurs *Charmes armoriés* \\ Récupérer [CI4481,8]
-[G 66.56,63.98 Arathi Highlands][G 68.2,79.47 Arathi Highlands]Tuer *Fânécorces*. Les fouiller pour leurs *Défenses de Fânécorce* \\ Tuer *Sorciers-docteur Fânécorces*. Les fouiller pour leur *Bourses-médecine Fânécorces* \\ Tuer *Chasseurs des ombres Fânécorces*. Les fouiller pour leur *Couteau de chasseur des ombres* \\ Les *Chasseurs des ombres Fânécorces* ne se trouvent que dans la grotte marquée sur votre carte \\ Attention : les *Chasseurs de têtes Witherbarks* peuvent lancer *Filet* sur vous pendant 10 secondes et disposent d'un *Exécution* qu'ils lancent sous 20% de vie \\ [QC691,1 Valoir son poids en or] \\ [QC691,2 Valoir son poids en or] \\ [QC691,3 Valoir son poids en or]
+[G 66.56,63.98 Arathi Highlands][G 68.2,79.47 Arathi Highlands]Tuer *Fânécorces*. Les fouiller pour leurs *Défenses de Fânécorce* \\ Tuer *Sorciers-docteur Fânécorces*. Les fouiller pour leur *Bourses-médecine Fânécorces* \\ Tuer *Chasseurs des ombres Fânécorce*. Les fouiller pour leur *Couteau de chasseur des ombres* \\ Les *Chasseurs des ombres Fânécorce* ne se trouvent que dans la grotte marquée sur votre carte \\ Attention : les *Chasseurs de têtes Witherbarks* peuvent lancer *Filet* sur vous pendant 10 secondes et disposent d'un *Exécution* qu'ils lancent sous 20% de vie \\ [QC691,1 Valoir son poids en or] \\ [QC691,2 Valoir son poids en or] \\ [QC691,3 Valoir son poids en or]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O]Tuer *Messagère des Réprouvés* si vous la croisez en quêtant. La fouiller pour ses *Documents scellés* \\ *Messagère des Réprouvés* patrouille sur la route entre Moulin-de-Tarren et la ferme de Go'Shek \\ [QC658,1 Les indices d'une Peste nouvelle ?]
 [A Hunter][O]Tuer *Messagère des Réprouvés* si vous la croisez en quêtant. La fouiller pour ses *Documents scellés* \\ *Messagère des Réprouvés* patrouille sur la route entre Moulin-de-Tarren et la ferme de Go'Shek \\ Vous pouvez lancer *Œil d'aigle* pour tenter de trouver *Messagère des Réprouvés* \\ [QC658,1 Les indices d'une Peste nouvelle ?]
 [A IT4482][OC][L 60.19,53.85 Arathi Highlands]Si vous avez *Documents scellés* et que la quête est prête, parler à *Quae* \\ Rendre [QT658 Les indices d'une Peste nouvelle ?]
@@ -89,23 +89,23 @@ Guidelime.registerGuide([==[
 [G 40.36,47.05,50 Alterac Mountains]Tuer *Grel'borg l'Avare*. Le fouiller pour *Tiare de Perenolde* \\ *Grel'borg l'Avare* patrouille dans les ruines d'Alterac. C'est un élite niveau 39, facile à tuer tant que vous n'aggro pas d'autres monstres. Son parcours est marqué sur votre carte \\ [QC543,1 La tiare de Perenolde]
 [G 38.42,46.37 Alterac Mountains]Entrer dans l'hôtel de ville \\ Ouvrir *Bibliothèque dégradée par les intempéries*. Le fouiller pour *Livre de cuir usé* \\ Vous pouvez tuer *Fouilleboue* ou simplement le contrôler, fouiller puis fuir \\ Si vous décidez de le combattre, attention : Muckrake a un *Désarmement* \\ [QC540,2 L'entretien des connaissances]
 [OC][L 39.66,18.24 Alterac Mountains]Se rendre à Dandred's Fold. Attention aux dégâts de chute en descendant des ruines d'Alterac
-[O][L 62.39,43.64 Alterac Mountains]Tuer *Syndicat*. Les fouiller pour leurs *Chevalières* \\ *Syndicat d'assassins* et *Espions du Syndicat* seront à *Camouflage* \\ [QC512,1 Nobles morts]
+[O][L 62.39,43.64 Alterac Mountains]Tuer *Syndicat*. Les fouiller pour leurs *Chevalières* \\ *Syndicats d'assassins* et *Espions du Syndicat* seront à *Camouflage* \\ [QC512,1 Nobles morts]
 [OC][L 39.22,14.31 Alterac Mountains]Tuer *Nagaz*. Le fouiller pour sa *Tête* \\ [QC537,2 Le conseil noir]
 [G 39.18,14.66 Alterac Mountains]Ouvrir *Coffre en bois usé*. Le fouiller pour *Parchemin ensorcelé* \\ Utiliser *Parchemin ensorcelé* pour lancer la quête \\ Accepter [QA551 Le Parchemin ensorcelé][UI3706-]
 [OC]Tuer *Mages de l'ombre d'Argus* : on en trouve dans chacun des petits camps du Syndicat en allant vers le sud-est, ainsi qu'à Strahnbrad \\ Ils n'aggro pas les monstres du Syndicat : vous pouvez les sortir des camps sans devoir tout combattre \\ [QC537,1 Le conseil noir]
 [OC][L 59.7,43.9 Alterac Mountains]Tuer *Baron Vardus*. Le fouiller pour sa *Tête* \\ *Baron Vardus* peut être dans les camps extérieurs, ainsi qu'à l'auberge au sous-sol de Strahnbrad \\ Attention : il lance *Éclair de givre*, *Nova de givre* et *Revers* (un étourdissement instantané de deux secondes) \\ [QC523,1 La mort du baron Vardus]
 [OC][L 62.3,40.6 Alterac Mountains][L 47.8,17.4 Alterac Mountains][L 53.3,20.7 Alterac Mountains][L 56.1,27.3 Alterac Mountains][L 58.7,30.5 Alterac Mountains]Tuer *Mages de l'ombre d'Argus* : on en trouve dans chacun des petits camps du Syndicat en allant vers le sud-est, ainsi qu'à Strahnbrad \\ Ils n'aggro pas les monstres du Syndicat : vous pouvez les sortir des camps sans devoir tout combattre \\ [QC537,1 Le conseil noir]
-[OC][G 62.3,40.6,50 Alterac Mountains][L 47.8,17.4 Alterac Mountains][L 53.3,20.7 Alterac Mountains][L 56.1,27.3 Alterac Mountains][L 58.7,30.5 Alterac Mountains]Tuer *Syndicat*. Les fouiller pour leurs *Chevalières* \\ *Syndicat d'assassins* et *Espions du Syndicat* seront à *Camouflage* \\ [QC512,1 Nobles morts]
+[OC][G 62.3,40.6,50 Alterac Mountains][L 47.8,17.4 Alterac Mountains][L 53.3,20.7 Alterac Mountains][L 56.1,27.3 Alterac Mountains][L 58.7,30.5 Alterac Mountains]Tuer *Syndicat*. Les fouiller pour leurs *Chevalières* \\ *Syndicats d'assassins* et *Espions du Syndicat* seront à *Camouflage* \\ [QC512,1 Nobles morts]
 [G 48.54,40.72 Alterac Mountains][L 47.48,58.94 Alterac Mountains]Tuer *Ogres Cassecrêtes* et *Brutes Cassecrêtes*. Les fouiller pour leurs *Grimoires* et *Articulation sale* \\ [QC540,1 L'entretien des connaissances] \\ [QC500,1 La prime Cassecrête]
 [G 48.54,40.72 Alterac Mountains]Fouiller *Tomes retrouvés* sur les ogres Crushridge. [QC540,1 L'entretien des connaissances]
 Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe sous 6 min \\ (cocher une fois la recharge de votre pierre de foyer sous 6 min)
 [OC][G 59.52,62.68,65 Alterac Mountains][G 71.43,21.04,35 Hillsbrad Foothills][G 84.23,31.99,45 Hillsbrad Foothills]Suivre les points de passage lime dans l'ordre
 [OC][G 6.23,61.87 The Hinterlands]Attention à ne pas croiser *Nécrogardes de Moulin-de-Tarren* en chemin \\ Se rendre aux Hinterlands[TAR2405-]
 [G 11.81,46.76 The Hinterlands]Parler à *Falstad Marteau-hardi* \\ Rendre [QT1449 Vers les Hinterlands] \\ Accepter [QA1450 Le Maître des gryphons Talonaxe]
-[G 11.07,46.15 The Hinterlands]Parler à *Guthrum Tonnepoing* \\ Prendre le point de vol des Hinterlands [P Aerie Peak][TAR8018-]
-[G 9.75,44.47 The Hinterlands]Parler à *Maître des griffons Hachegriffe* \\ Rendre [QT1450 Le Maître des gryphons Talonaxe] \\ Accepter [QA1451 Rhapsody Shindigger]
-[OC][G 26.94,48.59 The Hinterlands]Parler à *Rhapsody Croquejarret* \\ Rendre [QT1451 Rhapsody Shindigger]
-[OC][L 26.94,48.59 The Hinterlands]Parler à *Rhapsody Croquejarret* \\ Accepter [QA1452 Le Kocktail Kalimdor de Rhapsody]
+[G 11.07,46.15 The Hinterlands]Parler à *Guthrum Thunderfist* \\ Prendre le point de vol des Hinterlands [P Aerie Peak][TAR8018-]
+[G 9.75,44.47 The Hinterlands]Parler à *Le Maître des gryphons Talonaxe* \\ Rendre [QT1450 Le Maître des gryphons Talonaxe] \\ Accepter [QA1451 Rhapsody Shindigger]
+[OC][G 26.94,48.59 The Hinterlands]Parler à *Rhapsody Shindigger* \\ Rendre [QT1451 Rhapsody Shindigger]
+[OC][L 26.94,48.59 The Hinterlands]Parler à *Rhapsody Shindigger* \\ Accepter [QA1452 Le Kocktail Kalimdor de Rhapsody]
 [A Warrior,Rogue]Retourner à l'auberge [H Southshore] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Southshore] \\ Acheter nourriture/eau si nécessaire
 [G 49.47,58.73 Hillsbrad Foothills]Parler à *Maréchal Senterouge* \\ Rendre [QT500 La prime Cassecrête]
@@ -148,7 +148,7 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [A Warrior][OC][L 80.65,62.1 Alterac Mountains]Suivre *Bath'rah la Vigie des vents* jusqu'à l'endroit où il invoquera *Cyclonien* \\ Tuer *Cyclonien*. Le fouiller pour son *Coeur de tourbillon* \\ *Cyclonien* frappe assez fort mais est faisable en solo. Regarder la vidéo pour des conseils \\ [QC1713,1 L'invocation] \\ Vidéo de référence : https://www.youtube.com/watch?v=BiuWeMSHEhA
 [A Warrior][OC][L 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ Rendre [QT1713 L'invocation]
 [A Warrior][OC][L 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ *Hache tourbillon* est la meilleure récompense. Cela dit, si vous préférez une autre arme, la perte est minime \\ Rendre [QA1792-][QT1792 Arme Tourbillon]
-[A Warrior][OC][L 42.92,85.06 Western Plaguelands]Parler à *Bibilfaz Siffleplume* \\ Prendre le vol vers les Hautes-terres Arathies [F]Refuge Pointe[TAR12596-]
+[A Warrior][OC][L 42.92,85.06 Western Plaguelands]Parler à *Bibilfaz Featherwhistle* \\ Prendre le vol vers les Hautes-terres Arathies [F]Refuge Pointe[TAR12596-]
 [G 36.23,57.37 Arathi Highlands]Cliquer sur *Pierre de Lien Intérieure* \\ Rendre [QT651 Les pierres de lien] \\ Accepter [QA652 La Pierre cruciale]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 61.43,48.1 Arathi Highlands]Tuer *Fozruk*. Le fouiller pour *Bâtonnet de l'ordre* \\ N'aggro que *Fozruk* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ Essayer de le splitpull. Cela vous évitera de combattre les kobolds qui patrouillent avec lui \\ Si vous ne savez pas splitpull, se concentrer sur les *Sleeby*, *Znort* et *Feeboz* : les tuer et interrompre leurs sorts avant de tuer *Fozruk* \\ *Fozruk* peut être contrôlé. Attention : il lance périodiquement *Tremblement de terre* qui étourdit 2 secondes toutes les cibles dans un rayon de 20 mètres \\ [QC652,1 La Pierre cruciale] \\ Vidéo de référence sur le splitpull : https://www.youtube.com/watch?v=H-IwZ6P-ldY
 [A Hunter][G 61.43,48.1 Arathi Highlands]Tuer *Fozruk*. Le fouiller pour *Bâtonnet de l'ordre* \\ N'aggro que *Fozruk* et s'éloigner jusqu'à ce que les renforts se réinitialisent, pour le combattre seul \\ Essayer de le splitpull. Cela vous évitera de combattre les kobolds qui patrouillent avec lui \\ Si vous ne savez pas splitpull, se concentrer sur les *Sleeby*, *Znort* et *Feeboz* : les tuer et interrompre leurs sorts avant de tuer *Fozruk* \\ *Fozruk* peut être contrôlé. Attention : il lance périodiquement *Tremblement de terre* qui étourdit 2 secondes toutes les cibles dans un rayon de 20 mètres \\ Lancer *Œil d'aigle* pour essayer de trouver *Fozruk* \\ [QC652,1 La Pierre cruciale] \\ Vidéo de référence : https://youtu.be/yM9OfJoj5Z8 \\ Vidéo de référence sur le splitpull : https://www.youtube.com/watch?v=H-IwZ6P-ldY
@@ -232,19 +232,19 @@ Farmer des monstres jusqu'à ce que la recharge de votre pierre de foyer passe s
 [A Hardcore][OC]Abandonner Les défenses de Trelane
 [A Paladin,Warlock][G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Rendre [QT554 Foudrepique décode]
 [A Warlock][G 50.83,5.62 Ironforge]Parler à *Gerrig Poigne-d'os* \\ Rendre [QT653 Les alliés de Myzrael]
-[A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoires* pour vos familiers[TAR6382-]
-[A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantin* \\ Accepter [QA4487 Invoquer un Palefroi corrompu] \\ Accepter [QA4965 Connaissance de l'Orbe d'Orahil] \\ Apprendre vos sorts de classe
+[A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherche-corps* \\ [V]Acheter *Grimoires* pour vos familiers[TAR6382-]
+[A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantine* \\ Accepter [QA4487 Invoquer un Palefroi corrompu] \\ Accepter [QA4965 Connaissance de l'Orbe d'Orahil] \\ Apprendre vos sorts de classe
 [A Paladin][OC][G 76.61,51.28,10 Ironforge]Prendre le tram vers Hurlevent
 [A Paladin][G 50.48,47.49 Stormwind City]Parler à *Duthorian Rall* \\ Accepter [QA1661 Le Tome de noblesse] \\ Rendre [QA1661-][QT1661 Le Tome de noblesse]
 [A Paladin][G 49.6,49.83 Stormwind City]Parler à *Arthur le Fidèle* \\ [T]Apprendre vos sorts de classe[TAR5491-]
 [A Warrior,Hunter,Rogue,Priest,Shaman,Mage,Druid][A Softcore][OC][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F]Les Paluns[TAR2432-]
 [A Paladin][A Softcore][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A Paladin][A Softcore][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F]Les Paluns[TAR352-]
+[A Paladin][A Softcore][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le vol vers [F]Les Paluns[TAR352-]
 [A Warlock][A Softcore][OC][G 55.5,47.74 Ironforge]Aller à l'endroit indiqué
 [A Warlock][A Softcore][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Les Paluns[TAR1573-]
 [A Warrior,Hunter,Rogue,Priest,Shaman,Mage,Druid][A Hardcore][OC][L 45.6,46 Arathi Highlands]Parler à *Cedrik Prose* \\ Prendre le vol vers [F]Les Paluns[TAR2835-]
 [A Paladin][A Hardcore][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A Paladin][A Hardcore][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F]Les Paluns[TAR352-]
+[A Paladin][A Hardcore][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le vol vers [F]Les Paluns[TAR352-]
 [A Warlock][A Hardcore][OC][G 55.5,47.74 Ironforge]Aller à l'endroit indiqué
 [A Warlock][A Hardcore][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Les Paluns[TAR1573-]
 [A Hunter]Continuer avec [LI 40-40 Marécage d'Âprefange]

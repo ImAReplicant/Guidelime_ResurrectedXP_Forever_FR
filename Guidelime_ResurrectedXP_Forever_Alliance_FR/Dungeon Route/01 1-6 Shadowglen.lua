@@ -69,7 +69,7 @@ Farmer jusqu'au [XP3]
 [G 54.59,32.99 Teldrassil]Parler à *Iverron* \\ Rendre [QT3522 Antidote d'Iverron]
 [OC][G 56.73,31.17,25 Teldrassil]Entrer dans la grotte de Tissombre
 [OR][QA97236 -][G 57,26.4 Teldrassil]Tuer *Githyiss la Vile* et fouiller *Crochet de Githyiss*. \\ Récupérer [CI277190,1]
-[G 57,26.4 Teldrassil]Fouiller *Oeuf d'araignée Tissebois* au sol au fond de la grotte. \\ [QC917,1 L'œuf d'araignée Tissebois]
+[G 57,26.4 Teldrassil]Fouiller *L'œuf d'araignée Tissebois* au sol au fond de la grotte. \\ [QC917,1 L'œuf d'araignée Tissebois]
 [A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [G 57.81,41.65 Teldrassil]Utiliser *Crochet de Githyiss* pour accepter la quête. S'il vous manque le croc, fouiller *Githyiss la Vile* dans la grotte de Tissombre \\ Parler à *Gilshalan Marche-vent* \\ Accepter [QA97236 Crochet de Githyiss] \\ Rendre [QT97236 Crochet de Githyiss] \\ Rendre [QT917 L'œuf d'araignée Tissebois] \\ Accepter [QA920 Les appels de Tenaron][UI277190-]
 [G 57.8,40.97,25 Teldrassil][G 59.06,39.45 Teldrassil]Monter dans l'arbre d'Aldrassil \\ Parler à *Tenaron Poignorage* \\ Rendre [QT920 Les appels de Tenaron] \\ Accepter [QA921 La couronne de la Terre]
@@ -81,7 +81,7 @@ Farmer jusqu'au [XP3]
 [A Hunter,Druid][G 58.69,44.27 Teldrassil]Parler à *Conservateur Ilthalaine* \\ Rendre [QT457 L'Equilibre de la nature] (choisir la récompense 2)
 [G 57.8,40.97,25 Teldrassil][G 59.06,39.45 Teldrassil]Monter dans l'arbre d'Aldrassil \\ Parler à *Tenaron Poignorage* \\ Rendre [QT921 La couronne de la Terre] \\ Accepter [QA928 La couronne de la Terre]
 [O][L 59.1,39.47 Teldrassil]Cliquer sur *Livre* à gauche de *Tenaron*. \\ Accepter [QA96630 L'aventurière] si c'est proposé. \\ Cocher ce rappel si la quête est indisponible ou si vous l'ignorez.
-[A Priest][OC][G 59.46,41.05 Teldrassil]Parler à *Janna Brillelune* à l'étage \\ [V]Vendre les objets inutiles[TAR3590-]
+[A Priest][OC][G 59.46,41.05 Teldrassil]Parler à *Janna Brightmoon* à l'étage \\ [V]Vendre les objets inutiles[TAR3590-]
 [A Priest][G 59.17,40.44 Teldrassil]Parler à *Shanda* à l'étage \\ Rendre [QT3119 Sceau béni] \\ Accepter [QA97979 La déesse pourvoyeuse] \\ Accepter [QA5622 Au service d'Elune] \\ Apprendre vos sorts de classe
 [A Priest]Lancer *Camouflage dans l'ombre* et *Lumière d'Élune* \\ [QC97979,1 La déesse pourvoyeuse] \\ [QC97979,2 La déesse pourvoyeuse]
 [A Priest][G 59.2,40.56 Teldrassil]Parler à *Shanda* \\ Rendre [QT97979 La déesse pourvoyeuse]

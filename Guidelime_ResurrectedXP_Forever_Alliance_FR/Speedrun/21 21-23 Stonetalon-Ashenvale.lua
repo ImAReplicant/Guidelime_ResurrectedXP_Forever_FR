@@ -38,25 +38,25 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][L 37.44,41.83 Darkshore]Parler à *Archéologue Hollee* \\ Rendre [QT731 Les absences du Prospecteur] \\ Accepter [QA741 Les absences du Prospecteur]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][G 37.44,41.83 Darkshore]Parler à *Archéologue Hollee* \\ Accepter [QA741 Les absences du Prospecteur]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][L 37.7,43.39 Darkshore]Parler à *Sentinelle Glynda Nal'Shea* si vous avez vaincu Murkdeep. \\ Rendre [QT4740 On recherche : Fondeboue !]
-[A !Warlock][O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT98042 Rira bien qui rira le dernier]
+[A !Warlock][O][L 37.39,40.13 Darkshore]Parler à *Thundris Windweaver* \\ Rendre [QT98042 Rira bien qui rira le dernier]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][O][L 31.24,84.51 Darnassus]À Darnassus, parler à *Chef archéologue Grisemoustache* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
-[A NightElf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers Teldrassil[TAR3841-]
+[A NightElf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Moonfeather* \\ Prendre le vol vers Teldrassil[TAR3841-]
 [A NightElf,Warlock][OC][G 36.34,45.57 Darkshore]Aller à l'endroit indiqué
-[A NightElf,Warlock][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers [F]Teldrassil[TAR3841-]
+[A NightElf,Warlock][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Moonfeather* \\ Prendre le vol vers [F]Teldrassil[TAR3841-]
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][G 32.75,42.21,60 Darkshore]Se rendre aux quais d'Auberdine. Attendre le bateau pour le village de Rut'theran
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][G 33.17,40.21 Darkshore]Prendre le bateau vers le village de Rut'theran
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][G 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le point de vol du village de Rut'theran [P Teldrassil][TAR3838-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][OC][G 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus
-[A NightElf,Warrior][G 57.56,46.72 Darnassus]Parler à *Ilyenia Lunéclat* \\ [T]Apprendre Armes de jet[TAR11866-]
-[A Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ [T]Apprendre vos sorts de classe[TAR4217-]
-[A Warrior][G 58.72,34.92 Darnassus]Parler à *Arias'ta Chantelame* \\ [T]Apprendre vos sorts de classe[TAR4087-]
+[A NightElf,Warrior][G 57.56,46.72 Darnassus]Parler à *Ilyenia Moonfire* \\ [T]Apprendre Armes de jet[TAR11866-]
+[A Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Bearwalker* \\ [T]Apprendre vos sorts de classe[TAR4217-]
+[A Warrior][G 58.72,34.92 Darnassus]Parler à *Arias'ta Bladesinger* \\ [T]Apprendre vos sorts de classe[TAR4087-]
 [A Rogue][G 31.84,16.69,30 Darnassus][G 37,21.92 Darnassus]Entrer dans l'enclos du Cercle cenarien \\ Parler à *Syurna* \\ [T]Apprendre vos sorts de classe[TAR4163-]
 [A Priest][G 37.9,82.74 Darnassus]Parler à *Jandria* \\ [T]Apprendre vos sorts de classe[TAR4091-]
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Astranaar] \\ Acheter de la nourriture si nécessaire \\ (uniquement si votre pierre de foyer est prête)
 [A Paladin,Priest,Shaman,Mage,Druid][OC]Retourner à l'auberge [H Astranaar] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête)
 [A Warlock][OC][G 34.67,48.83 Ashenvale]Se rendre à Astranaar
 [A Warlock][G 34.67,48.83 Ashenvale]Parler à *Shindrell Prestefeu* \\ Rendre [QT1008 La grève de Zoram] \\ Accepter [QA1134 Les Ailes-fières des Serres-Rocheuses]
-[A Warlock][G 34.85,50.87 Ashenvale]Parler à *Haljan Chênecoeur* \\ Acheter *Pierre à feu et amadou* avec 2 *Bois simple* \\ Ne pas passer cette étape, vous en aurez besoin pour une quête plus tard \\ Récupérer [CI4471,1] \\ Récupérer [CI4470,2][TAR3962-]
+[A Warlock][G 34.85,50.87 Ashenvale]Parler à *Haljan Oakheart* \\ Acheter *Silex et amadou* avec 2 *Bois simple* \\ Ne pas passer cette étape, vous en aurez besoin pour une quête plus tard \\ Récupérer [CI4471,1] \\ Récupérer [CI4470,2][TAR3962-]
 [A Warlock][G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1023 Le nettoyage selon Raene] \\ Accepter [QA1025 Une défense agressive]
 [A Warlock][O]Détruire *Journal de Teronis*. Vous n'en avez plus besoin [CI5505,0-]
 [A Warlock][G 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Rendre [QT1034 Les ruines de Chimétoile]
@@ -103,7 +103,7 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][L 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT995 Évasion par la ruse]
 [A Warlock][OC][L 37.44,41.83 Darkshore]Parler à *Archéologue Hollee* \\ Rendre [QT731 Les absences du Prospecteur] \\ Accepter [QA741 Les absences du Prospecteur]
 [A Warlock][O][G 37.44,41.83 Darkshore]Parler à *Archéologue Hollee* \\ Accepter [QA741 Les absences du Prospecteur]
-[A Warlock][O][L 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT98042 Rira bien qui rira le dernier]
+[A Warlock][O][L 37.39,40.13 Darkshore]Parler à *Thundris Windweaver* \\ Rendre [QT98042 Rira bien qui rira le dernier]
 [A Warlock][OC][G 32.75,42.21,60 Darkshore]Se rendre aux quais d'Auberdine. Attendre le bateau pour le village de Rut'theran
 [A Warlock][OC][G 33.17,40.21 Darkshore]Prendre le bateau vers le village de Rut'theran
 [A Warlock][OC][L 31.24,84.51 Darnassus]Parler à *Chef archéologue Grisemoustache* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
@@ -113,7 +113,7 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le point de vol du village de Rut'theran \\ Prendre le vol vers [F]Orneval[TAR3838-]
 [G 34.67,48.83 Ashenvale]Parler à *Shindrell Prestefeu* \\ Rendre [QT1134 Les Ailes-fières des Serres-Rocheuses]
 [G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Accepter [QA1054 Diminution de la menace]
-[A Warlock][A IT279981<1][OC][L 34.85,50.87 Ashenvale]Parler à *Haljan Chênecoeur* \\ Acheter *Pierre à feu et amadou* et *Bois simple* \\ Vous en aurez bientôt besoin pour votre quête de démoniste \\ Récupérer [CI4471,1] \\ Récupérer [CI4470,1][TAR3962-]
+[A Warlock][A IT279981<1][OC][L 34.85,50.87 Ashenvale]Parler à *Haljan Oakheart* \\ Acheter *Silex et amadou* et *Bois simple* \\ Vous en aurez bientôt besoin pour votre quête de démoniste \\ Récupérer [CI4471,1] \\ Récupérer [CI4470,1][TAR3962-]
 [OC][L 50.08,59.94 Ashenvale]Tuer quelques *Guerriers Viles-sylve* et *Totémiques Viles-sylve* avant de descendre vers *Les élémentaires d'eau* \\ Attention : les *Ursas Viles-sylve* peuvent *Rosser* en vous touchant 3 fois d'un coup \\ Vous tuerez le reste après avoir terminé la quête des brassards élémentaires \\ [QC1025,4 Une défense agressive] (5 suffisent pour le moment) \\ [QC1025,3 Une défense agressive] (4 suffisent pour le moment) \\ (cocher cette ligne à ce compte : le reste se fera plus tard)
 [G 49.79,67.21 Ashenvale]Parler à *Sentinelle Velene Heurtétoile* \\ Accepter [QA1016 Les bracelets d'élémentaire]
 [A IT5996][OC]Utiliser *Breuvage de respiration aquatique*[UI5996-]
@@ -123,14 +123,14 @@ Guidelime.registerGuide([==[
 [G 50.08,59.94,70 Ashenvale]Tuer *Guerriers Viles-sylve*, *Totémiques Viles-sylve*, *Ursas Viles-sylve* et un *Protecteur Vile-sylve* \\ Attention : les *Ursas Viles-sylve* peuvent *Rosser* en vous touchant 3 fois d'un coup \\ Les *Totémiques Viles-sylve* partagent leurs apparitions avec *Guerriers Viles-sylve*. Vous devrez peut-être revenir en arrière et tuer les respawns si vous n'avez pas eu de chance \\ [QC1025,4 Une défense agressive] \\ [QC1025,3 Une défense agressive] \\ [QC1025,2 Une défense agressive] \\ [QC1025,1 Une défense agressive]
 [OC][L 62.98,71.58 Ashenvale]Cliquer sur *Collier en croissant luisant* dans l'eau \\ Accepter [QA98027 Le collier de lune resplendissante] \\ (à partir du niveau 22)
 [OC]Se rendre à Azshara
-[L 11.9,77.57 Azshara][L 69.92,71.43 Ashenvale][L 71.02,68.69 Ashenvale][TAR12577-]Attention à *Gardes de la Hordes* en allant vers Azshara. Il y a deux camps de gardes (marqués sur votre carte) près de la route à côté du poste de Bois-brisé que vous pouvez bodypull si vous ne faites pas attention \\ Vous pouvez croiser *Voltigeur chanteguerre* qui patrouille sur la route au nord-est du poste de Bois-brisé. Pas besoin de le contourner : il est passif et ne vous attaquera pas si vous ne l'attaquez pas \\ Parler à *Jarrodenus* \\ Prendre le point de vol d'Azshara \\ Prendre le vol vers [F Astranaar]
+[L 11.9,77.57 Azshara][L 69.92,71.43 Ashenvale][L 71.02,68.69 Ashenvale][TAR12577-]Attention à *Gardes de la Horde* en allant vers Azshara. Il y a deux camps de gardes (marqués sur votre carte) près de la route à côté du poste de Bois-brisé que vous pouvez bodypull si vous ne faites pas attention \\ Vous pouvez croiser *Voltigeur chanteguerre* qui patrouille sur la route au nord-est du poste de Bois-brisé. Pas besoin de le contourner : il est passif et ne vous attaquera pas si vous ne l'attaquez pas \\ Parler à *Jarrodenus* \\ Prendre le point de vol d'Azshara \\ Prendre le vol vers [F Astranaar]
 [OC][G 34.69,44.3,30 Ashenvale][G 35.43,41.46,30 Ashenvale][G 36.28,38.48,30 Ashenvale]Suivre les points de passage lime dans l'ordre
 [OC][G 36.83,37.56,30 Ashenvale]Se rendre au village de Thistlefur. Suivre la flèche pour un raccourci
 [G 39.59,36.31 Ashenvale]Tuer *Dal Griffe-de-sang*. Le fouiller pour son *Crâne* \\ *Dal Griffe-de-sang* patrouille au village de Thistlefur \\ [QC1054,1 Diminution de la menace]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Druid][A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [A Warlock][OC][G 26.73,44.95,100 Ashenvale]Passer par ce point de passage
 [A Warlock][OC][G 31.5,31.5,40 Ashenvale]Se rendre aux ruines d'Ordil'Aran
-[A Warlock][G 31.5,31.5 Ashenvale]Fouiller l'arbre géant *Cœur du bois* \\ [QC1738,1 Le cœur du bois]
+[A Warlock][G 31.5,31.5 Ashenvale]Fouiller l'arbre géant *Le cœur du bois* \\ [QC1738,1 Le cœur du bois]
 [OR][QC65602,1-][A Warlock][G 26.78,22.42 Ashenvale]Fouiller *Torche éteinte* sur la table \\ Récupérer [CI190307,1][CI190308,1-][CI190309,1-]
 [OR][QC65602,1-][A Warlock][G 26.78,22.42 Ashenvale]Créer un feu de camp, puis utiliser la torche éteinte dessus \\ Récupérer [CI190308,1][UI190307-][CI190309,1-]
 [OR][A Warlock][G 26.61,22.01 Ashenvale]Utiliser la torche ardente sur la charrette dehors, à côté de l'endroit où vous avez trouvé la torche, puis monter et fouiller la statue \\ [QC65602,1 Qu'est-ce que l'amour ?][CI190309,1-]
@@ -146,12 +146,12 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Entrer à L'Agneau assassiné. Descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
-[A Warlock][G 39.54,84.52 Stormwind City]Parler à *Crépi Roncebaie* \\ [V]Acheter *Grimoires* pour votre *Succube* que vous aurez dans un instant. Si vous avez de l'or en plus, en acheter aussi pour votre *Marcheur du Vide*[TAR5520-]
+[A Warlock][G 39.54,84.52 Stormwind City]Parler à *Spackle Thornberry* \\ [V]Acheter *Grimoires* pour votre *Succube* que vous aurez dans un instant. Si vous avez de l'or en plus, en acheter aussi pour votre *Marcheur du Vide*[TAR5520-]
 [A Warlock][O][L 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Si c'est prêt, rendre [QT65602 Qu'est-ce que l'amour ?] \\ Puis accepter [QA65603 Le lien] si c'est proposé
 [A Warlock][G 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1738 Le cœur du bois] \\ Pour *Succube*, accepter [QA1739 Le lien]
 [A Warlock][OC][G 39.18,86.88,18 Stormwind City][G 37.63,85.95,18 Stormwind City][G 40.03,85.95,18 Stormwind City]Suivre les points de passage lime dans l'ordre
 [A Warlock][OC][G 39.14,84.33 Stormwind City]Aller à l'endroit indiqué
-[A Warlock][OC][L 39.14,84.33 Stormwind City]Se rendre au niveau inférieur de L'Agneau assassiné \\ Utiliser *Noyau du cœur du bois* pour faire apparaître *Succube invoquée*[UI6913-]
+[A Warlock][OC][L 39.14,84.33 Stormwind City]Se rendre au niveau inférieur de L'Agneau assassiné \\ Utiliser *Noyau du coeur du bois* pour faire apparaître *Succube invoquée*[UI6913-]
 [A Warlock][G 39.14,84.33 Stormwind City]Tuer *Succube invoquée* \\ [QC1739,1 Le lien][UI6913-]
 [A Warlock][A IT190186][O][L 39.14,84.33 Stormwind City]Au fond de L'Agneau assassiné, utiliser *Figurine en bois* pour invoquer et vaincre *Figurine en bois* \\ [QC65603,1 Le lien][UI190186-]
 [A Warlock][O][L 39.22,85.22 Stormwind City]Après avoir vaincu *Figurine en bois*, parler à *Gakin le Tisse-noir* \\ Rendre la reliure de *Incube* [QT65603 Le lien]

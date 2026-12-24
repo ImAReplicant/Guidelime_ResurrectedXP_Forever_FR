@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 4.61,57.26 Wetlands]Prendre le bateau pour Sombrivage
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 36.34,45.57 Darkshore]Aller à l'endroit indiqué
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Plumelune* \\ Prendre le vol vers [F]Teldrassil[TAR3841-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Moonfeather* \\ Prendre le vol vers [F]Teldrassil[TAR3841-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT3661 Dans les faveurs d'Elune ?]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Ignorer cette étape si vous êtes sous le niveau 52. Vous le ferez plus tard \\ Accepter [QA978 Les Indomptables lunaires] \\ (à partir du niveau 52)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Calmevent* à l'étage \\ Rendre [QT2944 Le Preneur d'images FX]
@@ -23,7 +23,7 @@ Guidelime.registerGuide([==[
 [A Human,NightElf,Dwarf,Gnome][OC][L 39.7,42.1 Darnassus]Retirer les *Elixirs Noggenfoggers* de votre banque si vous en avez. Idéalement 15 à 20. Ils serviront pour une quête plus tard. Ce n'est pas grave si vous n'en avez pas \\ Récupérer [CI8529,20][TAR4155-][TAR4209-][TAR4208-]
 [A Hunter][G 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe[TAR4146-]
 [A Hunter][G 42.2,7.27 Darnassus]Parler à *Dorion* à l'étage \\ Accepter [QA8151 Le charme du chasseur]
-[A Warrior][G 58.72,34.91 Darnassus]Parler à *Arias'ta Chantelame* \\ [T]Apprendre vos sorts de classe[TAR4087-]
+[A Warrior][G 58.72,34.91 Darnassus]Parler à *Arias'ta Bladesinger* \\ [T]Apprendre vos sorts de classe[TAR4087-]
 [A Priest][G 37.9,82.74 Darnassus]Parler à *Jandria* \\ [T]Apprendre vos sorts de classe[TAR4091-] \\ Si vous commencez la chaîne du temple englouti d'Ogtinc, vous pouvez acheter un *Ichor de non-mort* à l'hôtel des ventes de Darnassus [L 56.37,51.82 Darnassus] ou en garder un des Highborne d'Azshara.
 [A Rogue][G 31.21,17.72,8 Darnassus][G 36.99,21.9 Darnassus]Parler à *Syurna* \\ [T]Apprendre vos sorts de classe[TAR4163-]
 [G 39.26,92.84,10 Darnassus][G 41.83,85.62 Darnassus]Parler à *Gracina Forcesprit* \\ Rendre [QT162 L'ascension des silithides] \\ Accepter [QA4493 La marche des silithides]
@@ -40,23 +40,23 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Druid][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ Si vous n'avez pas le point de vol d'Azshara, prendre le vol vers Orneval et courir vers l'est[TAR3838-]
 [A Priest,Mage,Warlock][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Azshara) (ignorer si vous êtes déjà à Orneval)
 [A Priest,Mage,Warlock][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ Si vous n'avez pas le point de vol d'Azshara, prendre le vol vers Orneval et courir vers l'est[TAR3838-]
-[G 11.37,78.17 Azshara]Parler à *Loh'atu* \\ Accepter [QA5535 Agitation spirituelle] \\ Accepter [QA5536 Un pays plein de haine] \\ Depuis Auberdine, prendre *Caylais Plumelune* pour *Halte de Talrendis* si vous connaissez son point de vol. Sinon suivre la route au sud par Sombrivage, puis à l'est par Orneval jusqu'à Azshara
+[G 11.37,78.17 Azshara]Parler à *Loh'atu* \\ Accepter [QA5535 Agitation spirituelle] \\ Accepter [QA5536 Un pays plein de haine] \\ Depuis Auberdine, prendre *Caylais Moonfeather* pour *Halte de Talrendis* si vous connaissez son point de vol. Sinon suivre la route au sud par Sombrivage, puis à l'est par Orneval jusqu'à Azshara
 [G 11.78,78.3 Azshara]Parler à *Commandante Chantevrai* \\ Accepter [QA88807 Tuer les Nagas fouette-bile]
 [G 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Lier votre pierre de foyer à [S Talrendis Point] \\ (ignorer si votre pierre de foyer est déjà liée à Halte de Talrendis : cocher l'étape)[TAR240482-]
 [G 12.58,77.33 Azshara]Parler à *Berdun Brasse-Falaise* \\ Accepter [QA89001 Foyer en chantier]
 [A IT13755>9][O][L 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise*. \\ Accepter [QA89228 Pêche hivernale à la frontière] \\ Rendre [QT89228 Pêche hivernale à la frontière] \\ (disponible après avoir rendu Foyer en chantier)
 [OC][L 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise*. \\ Accepter [QA89015 Prise mortelle] \\ (uniquement si vous avez rendu Pêche hivernale à la frontière)
-[O][L 17.12,69 Azshara][L 14.22,72.74 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle] \\ (ignorer si vous êtes déjà au campement de Haldarr)
+[O][L 17.12,69 Azshara][L 14.22,72.74 Azshara]Tuer *Apparitions bien-nées* et *Jeunes liches bien-nées* \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle] \\ (ignorer si vous êtes déjà au campement de Haldarr)
 [O]Tuer *Satyres Haldarrs*, *Entourloupeurs Haldarrs* et *Gangreliges Haldarrs* \\ [QC5536,1 Un pays plein de haine] \\ [QC5536,2 Un pays plein de haine] \\ [QC5536,3 Un pays plein de haine]
 [G 20.6,61.8 Azshara]Parler à *Sentinelle Keldara Lamesoleil* \\ C'est une quête d'escorte : nettoyer la zone avant de commencer \\ Accepter [QA88857 Sauvetage d'une sentinelle]
 [L 20.6,61.8 Azshara]Attention, pendant l'escorte du PNJ, 3 vagues de monstres apparaîtront. \\ [QC88857,1 Sauvetage d'une sentinelle]
 [G 19.66,61.52,35 Azshara]Tuer *Satyres Haldarrs*, *Entourloupeurs Haldarrs* et *Gangreliges Haldarrs* \\ [QC5536,1 Un pays plein de haine] \\ [QC5536,2 Un pays plein de haine] \\ [QC5536,3 Un pays plein de haine]
-[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock,Druid][G 17.12,69,60 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle]
-[A Priest][G 17.12,69,60 Azshara]Tuer *Apparitions biens-née* et *Jeunes liches biens-née* \\ S'il manque encore *Ichor de non-mort* à Ogtinc, en garder un s'il tombe. \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle]
+[A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock,Druid][G 17.12,69,60 Azshara]Tuer *Apparitions bien-nées* et *Jeunes liches bien-nées* \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle]
+[A Priest][G 17.12,69,60 Azshara]Tuer *Apparitions bien-nées* et *Jeunes liches bien-nées* \\ S'il manque encore *Ichor de non-mort* à Ogtinc, en garder un s'il tombe. \\ [QC5535,1 Agitation spirituelle] \\ [QC5535,2 Agitation spirituelle]
 [G 11.37,78.17 Azshara]Parler à *Loh'atu* \\ Rendre [QT5535 Agitation spirituelle] \\ Rendre [QT5536 Un pays plein de haine]
-[OC]Tuer et fouiller *Coureurs Sabots-de-mousse* \\ [QC89001,1 Foyer en chantier]
+[OC]Tuer et fouiller *Peaux de sabot-de-mousse* \\ [QC89001,1 Foyer en chantier]
 [G 25.4,60,60 Azshara][L 30.7,55.9 Azshara]Tuer *Hurleuse Fouette-bile* et *Guerrier Fouette-bile* \\ [QC88807,1 Tuer les Nagas fouette-bile] \\ [QC88807,2 Tuer les Nagas fouette-bile]
-[G 21.9,47.6,60 Azshara][L 19.9,58.1 Azshara]Tuer et fouiller *Coureurs Sabots-de-mousse* \\ [QC89001,1 Foyer en chantier]
+[G 21.9,47.6,60 Azshara][L 19.9,58.1 Azshara]Tuer et fouiller *Peaux de sabot-de-mousse* \\ [QC89001,1 Foyer en chantier]
 [G 12.58,77.34 Azshara]Parler à *Berdun Brasse-Falaise* \\ Rendre [QT89001 Foyer en chantier] \\ Accepter [QA89013 En faire son miel]
 [G 11.8,78.31 Azshara]Parler à *Commandante Chantevrai* \\ Rendre [QT88807 Tuer les Nagas fouette-bile] \\ Rendre [QT88857 Sauvetage d'une sentinelle] \\ Accepter [QA88809 Pour la sauvegarde d'Eldarath] \\ Accepter [QA88812 Récupérer Crête-du-corbeau] \\ Accepter [QA88821 Prise de contact]
 [G 17.8,58.4,50 Azshara][L 18.2,53.4 Azshara]Chercher un nid de guêpes violet/marron suspendu aux troncs d'arbres, faire un clic droit dessus pour invoquer *Guêpe à miel*. Le tuer et le fouiller pour son *Miel sauvage* \\ [QC89013,1 En faire son miel]
@@ -77,7 +77,7 @@ Guidelime.registerGuide([==[
 [G 36.95,53.22 Azshara]Cliquer sur *Rune de Beth'Amara*. \\ [QC3449,2 Les runes des arcanes]
 [G 34.78,54.33,30 Azshara]Tuer *Dame Sesspira*. La fouiller pour *Clé de dame Sesspira*. \\ Récupérer [CI238345,1]
 [G 39.58,50.2 Azshara]Cliquer sur *Rune de Jin'yael*. \\ [QC3449,1 Les runes des arcanes]
-[G 41,50.55 Azshara]Cliquer sur *Butin de Lamora* dans le petit bâtiment au nord du grand bâtiment rond des ruines d'Eldarath. \\ [QC88917,1 Pillards rampants]
+[G 41,50.55 Azshara]Cliquer sur *Coffre* dans le petit bâtiment au nord du grand bâtiment rond des ruines d'Eldarath. \\ [QC88917,1 Pillards rampants]
 [G 39.41,55.45 Azshara]Cliquer sur *Rune de Markri*. \\ [QC3449,3 Les runes des arcanes]
 [G 38.1,55.84,40 Azshara]Tuer *Seigneur Sarthiss*. Le fouiller pour *Tête du seigneur Sarthiss*. \\ [QC88809,2 Pour la sauvegarde d'Eldarath]
 [G 42.34,64.14 Azshara]Cliquer sur *Rune de Sael'hai*. \\ [QC3449,4 Les runes des arcanes]

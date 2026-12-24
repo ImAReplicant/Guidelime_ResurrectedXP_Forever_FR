@@ -20,7 +20,7 @@ Guidelime.registerGuide([==[
 [A Druid][G 52.53,40.56 Moonglade]Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
-[A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter *Runes de téléportation* si nécessaire \\ Récupérer [CI17031,10][TAR5151-]
+[A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longberry* \\ Acheter *Runes de téléportation* si nécessaire \\ Récupérer [CI17031,10][TAR5151-]
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Theramore] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Theramore] \\ Acheter nourriture/eau si nécessaire
 [L 67.48,51.3 Dustwallow Marsh][TAR4321-]Parler à *Baldruc* \\ Prendre le vol vers [F Gadgetzan]
@@ -30,7 +30,7 @@ Guidelime.registerGuide([==[
 [G 52.36,26.9 Tanaris]Parler à *Gruzouille Sautelevier* \\ Accepter [QA3022 À manipuler avec soin]
 [G 52.3,26.9 Tanaris]Parler à *Jhordy Lanforge* \\ Accepter [QA97536 Déchets gnomes]
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Rendre [QT2864 Tran'rek]
-[A IT5862<1][OC][L 52.3,28.92 Tanaris][G 52.3,28.92 Tanaris]Parler à *Vribleronce* et retirer *Lance-hydroglycérine* pour *La sécurité d'abord* si vous l'avez déposé à la banque. \\ Si le booster n'est pas dans votre banque, cocher cette étape pour continuer sans le rendu. \\ Retirer [CI5862,1][TAR7799-]
+[A IT5862<1][OC][L 52.3,28.92 Tanaris][G 52.3,28.92 Tanaris]Parler à *Gimblethorn* et retirer *Lance-hydroglycérine* pour *La sécurité d'abord* si vous l'avez déposé à la banque. \\ Si le booster n'est pas dans votre banque, cocher cette étape pour continuer sans le rendu. \\ Retirer [CI5862,1][TAR7799-]
 [G 50.96,27.24 Tanaris]Parler à *Shreev* \\ Rendre [QT1188 La sécurité d'abord] \\ Si vous reportez le rendu parce que le booster manque, cocher cette étape.
 [L 50.96,27.24 Tanaris]Parler à *Shreev* \\ Accepter [QA1189 La sécurité d'abord]
 [A Hunter][O]Après avoir apprivoisé *Brûlepatte affamée*, combattre avec lui en traversant les plaines Chatoyantes pour apprendre *Célérité (rang 2)*. Cocher ce rappel quand vous apprenez Ruée ou reprendre votre familier habituel.
@@ -67,7 +67,7 @@ Guidelime.registerGuide([==[
 [G 63.93,31.6 Tanaris]Tuer *Bandits Bats-le-désert* et *Larrons Bats-le-désert*. [QC1690,1 Châtier les Bat-le-désert] \\ [QC1690,2 Châtier les Bat-le-désert]
 [G 52.46,28.51 Tanaris]Utiliser *Caisse de déchets radioactifs* toutes les 30 secondes \\ Faire cela en retournant vers Gadgetzan. Vous devez les poser un peu à l'écart de Gadgetzan \\ [QC97536,1 Déchets gnomes][UI278194-]
 [OC][G 52.3,28.92 Tanaris]Aller à l'endroit indiqué
-[OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Déposer les objets suivants à la banque : \\ *Rapport sur la bière brune du Sot* \\ *Gésier de roc* (si vous en avez)[TAR7799-]
+[OC][L 52.3,28.92 Tanaris]Parler à *Gimblethorn* \\ Déposer les objets suivants à la banque : \\ *Rapport sur la bière brune du Sot* \\ *Gésier de roc* (si vous en avez)[TAR7799-]
 [G 52.46,28.51 Tanaris][G 52.49,28.45 Tanaris]Parler à *Ingénieur en chef Vizisanie* et *Opérateur du robinet Trimballot* \\ Rendre [QT1690 Châtier les Bat-le-désert] \\ Rendre [QT1707 Prime de la poche à eau]
 [G 52.3,26.9 Tanaris]Parler à *Jhordy Lanforge* \\ Rendre [QT97536 Déchets gnomes]
 ]==], "RestedXP Forever Speedrun (A) FR")

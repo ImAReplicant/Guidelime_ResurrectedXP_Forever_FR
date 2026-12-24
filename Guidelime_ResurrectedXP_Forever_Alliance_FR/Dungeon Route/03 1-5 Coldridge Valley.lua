@@ -23,10 +23,10 @@ Guidelime.registerGuide([==[
 [A Dwarf,Gnome,Warlock][A Softcore][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
 [A Dwarf,Gnome,Warrior][O]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
 [G 29.53,73.29,60 Dun Morogh][G 28.56,75.78,60 Dun Morogh][G 27.56,74.33,60 Dun Morogh][G 28.56,72.49,60 Dun Morogh][XP2 Farmer jusqu'au niveau 2]
-[A Priest,Mage,Warlock][OC][L 30.09,71.56 Dun Morogh]Parler à *Adlin Fièroblique* \\ Vendre les objets inutiles \\ Acheter 15 *Eau de source* chez lui \\ Farmer des *Jeunes loups dépenaillés* en plus si vous n'avez pas assez d'argent \\ Récupérer [CI159,15][TAR829-]
-[A Shaman][OC][L 30.09,71.56 Dun Morogh]Parler à *Adlin Fièroblique* \\ Vendre les objets inutiles \\ Acheter 10 *Eau de source* chez lui \\ Farmer des *Jeunes loups dépenaillés* en plus si vous n'avez pas assez d'argent \\ Récupérer [CI159,10][TAR829-]
-[A Warrior,Paladin,Rogue,Druid][OC][L 30.09,71.56 Dun Morogh]Parler à *Adlin Fièroblique* \\ [V]Vendre les objets inutiles[TAR829-]
-[A Hunter][OC][L 30.09,71.56 Dun Morogh]Parler à *Adlin Fièroblique* \\ Acheter 600 *Balle légère* chez lui \\ Récupérer [CI2516,600][TAR829-]
+[A Priest,Mage,Warlock][OC][L 30.09,71.56 Dun Morogh]Parler à *Adlin Pridedrift* \\ Vendre les objets inutiles \\ Acheter 15 *Eau de source* chez lui \\ Farmer des *Jeunes loups dépenaillés* en plus si vous n'avez pas assez d'argent \\ Récupérer [CI159,15][TAR829-]
+[A Shaman][OC][L 30.09,71.56 Dun Morogh]Parler à *Adlin Pridedrift* \\ Vendre les objets inutiles \\ Acheter 10 *Eau de source* chez lui \\ Farmer des *Jeunes loups dépenaillés* en plus si vous n'avez pas assez d'argent \\ Récupérer [CI159,10][TAR829-]
+[A Warrior,Paladin,Rogue,Druid][OC][L 30.09,71.56 Dun Morogh]Parler à *Adlin Pridedrift* \\ [V]Vendre les objets inutiles[TAR829-]
+[A Hunter][OC][L 30.09,71.56 Dun Morogh]Parler à *Adlin Pridedrift* \\ Acheter 600 *Balle légère* chez lui \\ Récupérer [CI2516,600][TAR829-]
 [A Human,NightElf,Skyborne][G 29.93,71.2 Dun Morogh]Parler à *Sten Rudebras* \\ Rendre [QT179 Tailleur chez les nains] \\ Accepter [QA233 La distribution du courrier de la Vallée des Frigères]
 [A Dwarf,Mage,Warlock,Druid][G 29.93,71.2 Dun Morogh]Parler à *Sten Rudebras* \\ Rendre [QT179 Tailleur chez les nains] \\ Accepter [QA233 La distribution du courrier de la Vallée des Frigères]
 [A Gnome,Paladin,Hunter,Shaman,Druid][G 29.93,71.2 Dun Morogh]Parler à *Sten Rudebras* \\ Rendre [QT179 Tailleur chez les nains] \\ Accepter [QA233 La distribution du courrier de la Vallée des Frigères]
@@ -59,7 +59,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Shaman,Warlock][G 23.59,72.46,50 Dun Morogh][XP3+1130 Farmer jusqu'à 1130+/1400 xp]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 25.08,75.71 Dun Morogh]Parler à *Grelin Blanchebarbe* \\ Rendre [QT234 La distribution du courrier de la Vallée des Frigères] \\ Accepter [QA182 La caverne des trolls]
 [A Warlock][G 25.08,75.71 Dun Morogh]Parler à *Grelin Blanchebarbe* \\ Rendre [QT234 La distribution du courrier de la Vallée des Frigères]
-[A Hunter][OC][G 25.86,78.2,45 Dun Morogh][G 26.03,79.85,45 Dun Morogh][G 23.72,80.26,45 Dun Morogh][G 22.68,78.89,45 Dun Morogh][G 21.03,76.46,45 Dun Morogh][G 20.67,75.84,45 Dun Morogh]Tuer *Jeunes trolls Crins-de-givre* \\ [QC182,1 La caverne des trolls]
+[A Hunter][OC][G 25.86,78.2,45 Dun Morogh][G 26.03,79.85,45 Dun Morogh][G 23.72,80.26,45 Dun Morogh][G 22.68,78.89,45 Dun Morogh][G 21.03,76.46,45 Dun Morogh][G 20.67,75.84,45 Dun Morogh]Tuer *Jeunes trolls Frostmanes* \\ [QC182,1 La caverne des trolls]
 [A Hunter][L 25.86,78.2 Dun Morogh][L 23.72,80.26 Dun Morogh][L 20.67,75.84 Dun Morogh][XP4 Farmer jusqu'au niveau 4]
 [A Paladin,Hunter,Shaman,Warlock][G 24.98,75.96 Dun Morogh]Parler à *Nori Fièroblique* \\ Cela lance un minuteur de 5 minutes pour la quête. Ne PAS passer en AFK et ne pas se déconnecter pendant les 5 prochaines minutes \\ Accepter [QA3364 Une livraison de thé brûlant] \\ Si le minuteur de 5 minutes expire, abandonner la quête échouée Une livraison de thé brûlant et la réaccepter auprès de Nori Pridedrift, ou cocher Une livraison de thé brûlant et Rapporter la Tasse pour passer cette chaîne chronométrée
 [A Paladin,Hunter,Shaman,Warlock][OC][G 28.79,68.8,12 Dun Morogh]Passer par ce point de passage
@@ -70,16 +70,16 @@ Guidelime.registerGuide([==[
 [A Warlock][G 28.65,66.14 Dun Morogh]Parler à *Alamar Grimm* à l'étage \\ [T]Apprendre *Corruption*
 [A Shaman][G 28.79,66.19 Dun Morogh]Parler à *Teo Martel-tempête* \\ Rendre [QT98581 La rune archaïque] \\ Accepter [QA94373 L'appel de la terre] \\ Apprendre *Horion de terre*
 [A Paladin,Hunter,Shaman,Warlock][G 28.67,67.51 Dun Morogh]Parler à *Grund Drokda* \\ Accepter [QA97277 Grund et Gozwin]
-[A Human,NightElf,Gnome,Skyborne,Paladin][G 28.83,68.33 Dun Morogh]Parler à *Bromos Grummneur* à l'intérieur \\ [T]Apprendre *Bénédiction de puissance* \\ Apprendre *Jugement*[TAR926-]
-[A Dwarf,Paladin][G 28.83,68.33 Dun Morogh]Parler à *Bromos Grummneur* à l'intérieur \\ Rendre [QT3107 Rune consacrée] \\ Apprendre *Bénédiction de puissance* \\ Apprendre *Jugement*
-[A Warlock][OC][L 30.09,71.56 Dun Morogh]Parler à *Adlin Fièroblique* \\ Vendre les objets inutiles \\ Acheter 15 *Eau de source* chez lui \\ Récupérer [CI159,15][TAR829-]
+[A Human,NightElf,Gnome,Skyborne,Paladin][G 28.83,68.33 Dun Morogh]Parler à *Bromos Grummner* à l'intérieur \\ [T]Apprendre *Bénédiction de puissance* \\ Apprendre *Jugement*[TAR926-]
+[A Dwarf,Paladin][G 28.83,68.33 Dun Morogh]Parler à *Bromos Grummner* à l'intérieur \\ Rendre [QT3107 Rune consacrée] \\ Apprendre *Bénédiction de puissance* \\ Apprendre *Jugement*
+[A Warlock][OC][L 30.09,71.56 Dun Morogh]Parler à *Adlin Pridedrift* \\ Vendre les objets inutiles \\ Acheter 15 *Eau de source* chez lui \\ Récupérer [CI159,15][TAR829-]
 [A Paladin,Hunter,Warlock][OC][G 26.49,68.27,20 Dun Morogh]Passer par ce point de passage
 [A Paladin,Hunter,Warlock][OC][G 27.09,65.05,20 Dun Morogh]Monter vers les collines au nord de la vallée de Coldridge
 [A Paladin,Hunter,Warlock][G 27.5,62.89 Dun Morogh][G 27.28,62.85 Dun Morogh]Tuer *Léopard des neiges rôdeur* \\ Fouiller *Journal de mécano de Gozwin* au sol \\ [QC97277,2 Grund et Gozwin] \\ [QC97277,1 Grund et Gozwin]
 [A Paladin,Hunter,Shaman,Warlock][G 24.98,75.96 Dun Morogh]Parler à *Nori Fièroblique* \\ Rendre [QT3365 Rapporter la Tasse]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock,Druid][G 25.86,78.2,45 Dun Morogh]Tuer *Jeunes trolls Crins-de-givre* \\ [QC182,1 La caverne des trolls]
-[A Shaman][G 25.86,78.2,45 Dun Morogh]Tuer *Jeunes trolls Crins-de-givre*. Les fouiller pour leur *Pendentif d'ours griffeglace* \\ [QC182,1 La caverne des trolls] \\ [QC94373,1 L'appel de la terre]
-[A Shaman][G 25.86,78.2,45 Dun Morogh]Tuer *Jeunes trolls Crins-de-givre* ici. \\ [QC182,1 La caverne des trolls]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock,Druid][G 25.86,78.2,45 Dun Morogh]Tuer *Jeunes trolls Frostmanes* \\ [QC182,1 La caverne des trolls]
+[A Shaman][G 25.86,78.2,45 Dun Morogh]Tuer *Jeunes trolls Frostmanes*. Les fouiller pour leur *Pendentif d'ours griffeglace* \\ [QC182,1 La caverne des trolls] \\ [QC94373,1 L'appel de la terre]
+[A Shaman][G 25.86,78.2,45 Dun Morogh]Tuer *Jeunes trolls Frostmanes* ici. \\ [QC182,1 La caverne des trolls]
 [G 25.08,75.71 Dun Morogh]Parler à *Grelin Blanchebarbe* \\ Rendre [QT182 La caverne des trolls] \\ Accepter [QA218 Le journal volé]
 [A Warrior,Rogue,Priest,Mage,Druid][A Softcore][G 24.98,75.96 Dun Morogh]Parler à *Nori Fièroblique* \\ Cela lance un minuteur de 5 minutes pour la quête. Ne PAS passer en AFK et ne pas se déconnecter pendant les 5 prochaines minutes \\ Accepter [QA3364 Une livraison de thé brûlant]
 [OC][G 27.1,80.71,20 Dun Morogh]Entrer dans la grotte Frostmane

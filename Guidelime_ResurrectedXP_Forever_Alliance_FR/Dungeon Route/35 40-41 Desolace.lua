@@ -19,7 +19,7 @@ Guidelime.registerGuide([==[
 [G 47.83,61.82 Desolace]Parler à *Hornizz Razzkankan* \\ Accepter [QA6134 Chasse à l'ectoplasme]
 [G 36.23,79.25 Desolace]Parler à *Uthek la Sage* \\ Rendre [QT1373 Ongeku] \\ Accepter [QA1374 Khan Jehn]
 [A Warlock][O]Canaliser *Rubis de Felhas* sur un *Chasseur tellurique*, *Mange-mana* ou *Chasseur de mages* juste avant qu'il meure \\ [QC4962,1 Un éclat de gangrechien][UI12647-]
-[G 53.6,77.6,70 Desolace][G 48.8,77.6,70 Desolace][G 51.72,83.92 Desolace]Tuer *Chasseurs telluriques*, *Manges-mana* et *Chasseurs de mages*. Les fouiller pour leurs *Cerveaux* \\ Tuer *Soeurs du Néant*, *Vierges du Néant* et *Ensorceleuses du Néant*. Les fouiller pour leurs *Ailes* \\ Tuer *Capitaines de la Garde funestes*. Les fouiller pour leur *Sang* \\ Prioriser *Capitaines de la Garde funestes*, leur respawn peut être long. Les *Gardes funestes* normaux ne lâchent pas *Sang*. Vous pouvez aussi demander à quelqu'un de vous inviter pour changer de layer \\ [QC1466,1 Des réactifs pour les Récupérateurs] \\ [QC1466,2 Des réactifs pour les Récupérateurs] \\ [QC1466,3 Des réactifs pour les Récupérateurs]
+[G 53.6,77.6,70 Desolace][G 48.8,77.6,70 Desolace][G 51.72,83.92 Desolace]Tuer *Chasseurs telluriques*, *Manges-mana* et *Chasseurs de mages*. Les fouiller pour leurs *Cerveaux* \\ Tuer *Soeurs du Néant*, *Vierges du Néant* et *Ensorceleuses du Néant*. Les fouiller pour leurs *Ailes* \\ Tuer *Capitaines de la Garde funeste*. Les fouiller pour leur *Sang* \\ Prioriser *Capitaines de la Garde funeste*, leur respawn peut être long. Les *Gardes funestes* normaux ne lâchent pas *Sang*. Vous pouvez aussi demander à quelqu'un de vous inviter pour changer de layer \\ [QC1466,1 Des réactifs pour les Récupérateurs] \\ [QC1466,2 Des réactifs pour les Récupérateurs] \\ [QC1466,3 Des réactifs pour les Récupérateurs]
 [OC]Tuer *Ravageurs morts-vivant* \\ [QC261,1 Sur le chemin écarlate]
 [G 64,91.7 Desolace]Utiliser *Caisse d'aimants fantômes* au val des Ossements, entre les deux squelettes géants \\ Tuer les *Spectres de centaure* qui en apparaissent. Les fouiller pour leur *Fantôms-o-plasme* \\ [QC6134,1 Chasse à l'ectoplasme]
 [G 64,91.7,70 Desolace]Tuer *Ravageurs morts-vivant* \\ [QC261,1 Sur le chemin écarlate]
@@ -32,10 +32,10 @@ Guidelime.registerGuide([==[
 [OC]Abandonner Chasse à l'ectoplasme si vous ne l'avez pas terminée \\ (si Guidelime réaffiche la ligne précédente qui accepte *Chasse à l'ectoplasme* après que vous l'ayez abandonnée : cocher cette ligne)
 [A Softcore][OC][G 40.6,8.6 Feralas]Aller à l'endroit indiqué
 [A Softcore][OC][L 40.6,8.6 Feralas]Arrivé à Feralas, longer les montagnes à l'ouest pour éviter d'aggro les monstres, puis mourir près des obélisques de pierre \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
-[A Softcore][G 30.24,43.25 Feralas]Parler à *Fyldren Plumelune* \\ Prendre le [P Feathermoon] Point de vol[TAR8019-]
-[A Softcore][OC][L 30.24,43.25 Feralas]Parler à *Fyldren Plumelune* \\ Prendre le vol vers [F]Tanaris[TAR8019-]
+[A Softcore][G 30.24,43.25 Feralas]Parler à *Fyldren Moonfeather* \\ Prendre le [P Feathermoon] Point de vol[TAR8019-]
+[A Softcore][OC][L 30.24,43.25 Feralas]Parler à *Fyldren Moonfeather* \\ Prendre le vol vers [F]Tanaris[TAR8019-]
 [A Hardcore][OC]Se rendre au comptoir de Nijel
-[A Hardcore][OC][L 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Ne pas se soucier encore des rendus, vous retournerez bientôt à la Désolace par la pierre de foyer \\ Prendre le vol vers [F]Tanaris[TAR6706-]
+[A Hardcore][OC][L 64.66,10.53 Desolace]Parler à *Baritanas Skyriver* \\ Ne pas se soucier encore des rendus, vous retournerez bientôt à la Désolace par la pierre de foyer \\ Prendre le vol vers [F]Tanaris[TAR6706-]
 [G 51.01,29.34,150 Tanaris]Arriver à Gadgetzan. Cocher cette étape si vous avez déjà atteint les Salines.
 [A Hunter][O][L 52.25,28 Tanaris]Aller à l'endroit indiqué \\ (ignorer si vous connaissez déjà Griffe (rang 6))
 [A Hunter][O][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Scorpide chasseur* bientôt \\ (ignorer si vous connaissez déjà Griffe (rang 6))[TAR9985-]
@@ -53,12 +53,12 @@ Guidelime.registerGuide([==[
 [G 66.52,7.91 Desolace]Parler à *Frère Anton* \\ Rendre [QT261 Sur le chemin écarlate]
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1466 Des réactifs pour les Récupérateurs] \\ Accepter [QA1467 Des réactifs pour les Récupérateurs]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 64.66,10.53 Desolace]Aller à l'endroit indiqué
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F]Theramore[TAR6706-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 64.66,10.53 Desolace]Parler à *Baritanas Skyriver* \\ Prendre le vol vers [F]Theramore[TAR6706-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 71.46,56.3 Dustwallow Marsh]Aller au quai de Theramore. Cocher cette étape si vous avez déjà atteint le Port de Menethil ou Forgefer.
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 71.46,56.3 Dustwallow Marsh]Prendre le bateau vers le port de Menethil
 [A Mage][OC]Se téléporter à Forgefer
 [A Mage][G 27.17,8.58 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
-[A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longuebaie* \\ Acheter *Runes de téléportation* si nécessaire \\ Récupérer [CI17031,10][TAR5151-]
+[A Mage][G 31.33,27.8 Ironforge]Parler à *Ginny Longberry* \\ Acheter *Runes de téléportation* si nécessaire \\ Récupérer [CI17031,10][TAR5151-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Aller à l'endroit indiqué
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers Forgefer[TAR1571-]
 ]==], "RestedXP Forever Donjons (A) FR")

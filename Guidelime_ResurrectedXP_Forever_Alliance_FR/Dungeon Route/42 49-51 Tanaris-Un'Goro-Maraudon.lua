@@ -4,7 +4,7 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 51-51 Vallée de Strangleronce]
 [OC][G 52.3,28.92 Tanaris]Aller à l'endroit indiqué
-[OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Déposer les objets suivants à la banque : \\ *Porto Pupellyverbos* \\ *Le Preneur d'images FX* \\ *Photo de Gammerita* \\ *Plume d'Indomptable* \\ *Fragment de tablette atal'ai* \\ *Totem vilebranche*[TAR7799-]
+[OC][L 52.3,28.92 Tanaris]Parler à *Gimblethorn* \\ Déposer les objets suivants à la banque : \\ *Porto Pupellyverbos* \\ *Le Preneur d'images FX* \\ *Photo de Gammerita* \\ *Plume d'Indomptable* \\ *Fragment de tablette atal'ai* \\ *Totem vilebranche*[TAR7799-]
 [G 52.46,28.51 Tanaris]Parler à *Ingénieur en chef Vizisanie* \\ Accepter [QA1691 Continuer à châtier les Bat-le-désert]
 [G 52.82,27.4 Tanaris]Parler à *Andi Lynn* \\ Accepter [QA5863 La base des Cognedunes]
 [G 51.83,27.04 Tanaris]Cliquer sur *Avis de recherche* \\ Accepter [QA2781 ON RECHERCHE : Caliph Dard-de-scorpide] \\ Accepter [QA2875 ON RECHERCHE : André Barbe-en-feu]
@@ -13,12 +13,12 @@ Guidelime.registerGuide([==[
 [G 60.85,37.82 Tanaris]Tuer *Caliph Dard-de-scorpide*. Le fouiller pour sa *Tête* \\ *Caliph Dard-de-scorpide* patrouille dans le champ de Waterspring, accompagné de 2 *Voleurs Bats-le-désert* \\ [QC2781,1 ON RECHERCHE : Caliph Dard-de-scorpide]
 [G 65.41,36.62 Tanaris]Tuer *Voleurs Bats-le-désert*, *Assassins Bats-le-désert* et *Mages de l'ombre Bats-le-désert* \\ [QC1691,1 Continuer à châtier les Bat-le-désert] \\ [QC1691,2 Continuer à châtier les Bat-le-désert] \\ [QC1691,3 Continuer à châtier les Bat-le-désert]
 [OC][G 68.98,41.63 Tanaris]Se rendre à la crique des Rigger perdus
-[OC][L 73.37,47.14 Tanaris]En allant vers *Cargaison de Stoley*, tuer les *Pirates des mers du Sud*, *Flibustiers des mers du Sud*, *Portefaix des mers du Sud* et *Bretteurs* qu'il vous manque [QC8366,1-][QC8366,2-][QC8366,3-][QC8366,4-], et fouiller leurs chapeaux [QC8365,1 Ohé, des chapeaux de pirate !]. S'il vous faut *Tête d'André Barbe-en-feu*, le tuer près des navires [QC2875,1 ON RECHERCHE : André Barbe-en-feu].
-[A IT9250<1][OC]Ouvrir *Coffres de pirate* pour *Horaires des bateaux* et le garder sans lancer la quête.[UI9276-]
-[G 72.15,46.76 Tanaris]Monter à l'étage de la maison \\ Ouvrir *Cargaison volée*. Le fouiller pour *Cargaison de Stoley* \\ [QC2873,1 Chargement de Stoley]
-[OC]Tuer *Pirates des mers du Sud*, *Flibustiers des mers du Sud*, *Portefaix des mers du Sud* et *Bretteurs des mers du Sud*. Les fouiller pour leurs *Chapeaux de pirate des mers du Sud* et *Coffre de pirate* \\ Ouvrir *Coffre de pirate* jusqu'à trouver *Horaires des bateaux* \\ Ne pas lancer encore la quête pour *Horaires des bateaux* \\ [QC8366,1 Le racket des Mers du sud] \\ [QC8366,2 Le racket des Mers du sud] \\ [QC8366,3 Le racket des Mers du sud] \\ [QC8366,4 Le racket des Mers du sud] \\ [QC8365,1 Ohé, des chapeaux de pirate !] \\ Récupérer 1x *Horaires des bateaux*[UI9276-]
+[OC][L 73.37,47.14 Tanaris]En allant vers *Chargement de Stoley*, tuer les *Pirates des mers du Sud*, *Flibustiers des mers du Sud*, *Portefaix des mers du Sud* et *Bretteurs* qu'il vous manque [QC8366,1-][QC8366,2-][QC8366,3-][QC8366,4-], et fouiller leurs chapeaux [QC8365,1 Ohé, des chapeaux de pirate !]. S'il vous faut *Tête d'André Barbe-en-feu*, le tuer près des navires [QC2875,1 ON RECHERCHE : André Barbe-en-feu].
+[A IT9250<1][OC]Ouvrir *Coffres de pirate* pour *Horaires du navire* et le garder sans lancer la quête.[UI9276-]
+[G 72.15,46.76 Tanaris]Monter à l'étage de la maison \\ Ouvrir *Cargaison volée*. Le fouiller pour *Chargement de Stoley* \\ [QC2873,1 Chargement de Stoley]
+[OC]Tuer *Pirates des mers du Sud*, *Flibustiers des mers du Sud*, *Portefaix des mers du Sud* et *Bretteurs des mers du Sud*. Les fouiller pour leurs *Chapeaux de pirate des mers du Sud* et *Coffre de pirate* \\ Ouvrir *Coffre de pirate* jusqu'à trouver *Horaires du navire* \\ Ne pas lancer encore la quête pour *Horaires du navire* \\ [QC8366,1 Le racket des Mers du sud] \\ [QC8366,2 Le racket des Mers du sud] \\ [QC8366,3 Le racket des Mers du sud] \\ [QC8366,4 Le racket des Mers du sud] \\ [QC8365,1 Ohé, des chapeaux de pirate !] \\ Récupérer 1x *Horaires du navire*[UI9276-]
 [G 73.37,47.14 Tanaris]Tuer *André Barbe-en-feu*. Le fouiller pour sa *Tête* \\ [QC2875,1 ON RECHERCHE : André Barbe-en-feu]
-[G 71.9,44.92,70 Tanaris][G 74.62,47.73,50 Tanaris][G 75.17,45.84,60 Tanaris][G 72.15,46.76 Tanaris]Tuer *Pirates des mers du Sud*, *Flibustiers des mers du Sud*, *Portefaix des mers du Sud* et *Bretteurs des mers du Sud*. Les fouiller pour leurs *Chapeaux de pirate des mers du Sud* et *Coffre de pirate* \\ Ouvrir *Coffre de pirate* jusqu'à trouver *Horaires des bateaux* \\ Ne pas lancer encore la quête pour *Horaires des bateaux* \\ [QC8366,1 Le racket des Mers du sud] \\ [QC8366,2 Le racket des Mers du sud] \\ [QC8366,3 Le racket des Mers du sud] \\ [QC8366,4 Le racket des Mers du sud] \\ [QC8365,1 Ohé, des chapeaux de pirate !] \\ Récupérer 1x *Horaires des bateaux*[UI9276-]
+[G 71.9,44.92,70 Tanaris][G 74.62,47.73,50 Tanaris][G 75.17,45.84,60 Tanaris][G 72.15,46.76 Tanaris]Tuer *Pirates des mers du Sud*, *Flibustiers des mers du Sud*, *Portefaix des mers du Sud* et *Bretteurs des mers du Sud*. Les fouiller pour leurs *Chapeaux de pirate des mers du Sud* et *Coffre de pirate* \\ Ouvrir *Coffre de pirate* jusqu'à trouver *Horaires du navire* \\ Ne pas lancer encore la quête pour *Horaires du navire* \\ [QC8366,1 Le racket des Mers du sud] \\ [QC8366,2 Le racket des Mers du sud] \\ [QC8366,3 Le racket des Mers du sud] \\ [QC8366,4 Le racket des Mers du sud] \\ [QC8365,1 Ohé, des chapeaux de pirate !] \\ Récupérer 1x *Horaires du navire*[UI9276-]
 [G 71.9,44.92,70 Tanaris]Tuer *Pirates des mers du Sud*, *Flibustiers des mers du Sud*, *Portefaix des mers du Sud* et *Bretteurs*. [QC8366,1 Le racket des Mers du sud] \\ [QC8366,2 Le racket des Mers du sud] \\ [QC8366,3 Le racket des Mers du sud] \\ [QC8366,4 Le racket des Mers du sud]
 [G 72.15,46.76 Tanaris][XP49 Farmer jusqu'au niveau 49] \\ Tuer n'importe quel type de *Pirate des mers du Sud*. Les fouiller pour *Balise de détresse OOX-17/TN* \\ Ne pas encore accepter la quête pour cela \\ Si vous ne le trouvez pas avant le niveau 49, passer \\ Récupérer 1x *Balise de détresse OOX-17/TN*
 [G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3445 Le Temple englouti] \\ Accepter [QA3444 Le Cercle de pierres]
@@ -35,7 +35,7 @@ Guidelime.registerGuide([==[
 [A IT8623][G 60.23,64.71 Tanaris]Utiliser *Balise de détresse OOX-17/TN* pour lancer la quête \\ Ignorer cette étape si vous ne l'avez pas \\ Récupérer 1x *Balise de détresse OOX-17/TN* \\ Accepter [QA351 Trouver OOX-17/TN !][UI8623-]
 [G 67.06,23.89 Tanaris]Parler à *Chef de la sécurité Vizisanie* \\ Rendre [QT8366 Le racket des Mers du sud] \\ Rendre [QT2875 ON RECHERCHE : André Barbe-en-feu] \\ Rendre [QT97530 Collecte chez les Cognedunes]
 [O][G 67.11,23.98 Tanaris]Parler à *Stoley* \\ Rendre [QT2873 Chargement de Stoley] \\ Accepter [QA2874 Livraison à MacKinley]
-[A IT9250][O]Utiliser *Horaires des bateaux* pour lancer la quête \\ Accepter [QA2876 Horaires des bateaux][UI9250-]
+[A IT9250][O]Utiliser *Horaires du navire* pour lancer la quête \\ Accepter [QA2876 Horaires des bateaux][UI9250-]
 [O][L 67.06,23.89 Tanaris]Si vous avez commencé *Horaires des bateaux*, la rendre à *Chef de la sécurité Vizisanie* \\ Rendre [QT2876 Horaires des bateaux]
 [G 66.56,22.26 Tanaris]Parler à *Hautaine Lamodiste* \\ Rendre [QT8365 Ohé, des chapeaux de pirate !]
 [OC][G 66.99,22.35 Tanaris]Parler à *Yeh'kinya* \\ Rendre [QT3527 La prophétie de Mosh'aru]
@@ -68,10 +68,10 @@ Guidelime.registerGuide([==[
 [G 68.73,56.7 Un'Goro Crater]Fouiller *Morceau de carcasse d'un battrodon* \\ [QC4290,1 La nourriture de Lar'korwi]
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT4290 La nourriture de Lar'korwi] \\ Accepter [QA4291 Un parfum pour Lar'korwi]
 [OC][L 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT87492 Cristal insolite]
-[A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristal* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
+[A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristaux* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
 [G 66.6,66.73,8 Un'Goro Crater]Tuer *Compagnes de Lar'korwi*. Les fouiller pour leurs *Glandes de phéromone de ravasaure* \\ Marcher sur *Nids de raptor* au sol fera apparaître *Compagne de Lar'korwi* \\ [QC4291,1 Un parfum pour Lar'korwi]
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT4291 Un parfum pour Lar'korwi] \\ Accepter [QA4292 Un appât pour Lar'korwi]
-[A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristal* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
+[A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristaux* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
 [OC]Se rendre au refuge de Marshal
 [G 44.66,8.1 Un'Goro Crater]Ouvrir *Un petit paquet* \\ [QC3845,1 C'est un Secret pour tout le monde] \\ [QC3845,2 C'est un Secret pour tout le monde] \\ [QC3845,3 C'est un Secret pour tout le monde][UI11107-]
 [G 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3845 C'est un Secret pour tout le monde] \\ Accepter [QA3908 C'est un Secret pour tout le monde]
@@ -82,18 +82,18 @@ Guidelime.registerGuide([==[
 [A IT11186>6][G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Ignorer cette étape si vous n'avez pas les 7 cristaux de puissance, vous finirez plus tard \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ (uniquement si vous avez 7 cristaux de puissance verts : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance bleus : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance jaunes : sinon cocher l'étape)
 [G 45.23,5.83 Un'Goro Crater]Parler à *Gryfe* \\ Prendre le [P Marshal's Refuge] Point de vol \\ Prendre le vol vers Tanaris[TAR10583-]
 [OC][G 52.3,28.92 Tanaris]Aller à l'endroit indiqué
-[OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Retirer les objets suivants de votre banque : \\ *Porto Pupellyverbos* \\ *Fragment de tablette atal'ai*[TAR7799-]
-[OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Déposer les objets suivants à la banque : \\ *Sacoche de Torwa* \\ *Humus d'Un'Goro* \\ *Epée d'entraînement de Linken*[TAR7799-]
+[OC][L 52.3,28.92 Tanaris]Parler à *Gimblethorn* \\ Retirer les objets suivants de votre banque : \\ *Porto Pupellyverbos* \\ *Fragment de tablette atal'ai*[TAR7799-]
+[OC][L 52.3,28.92 Tanaris]Parler à *Gimblethorn* \\ Déposer les objets suivants à la banque : \\ *Sacoche de Torwa* \\ *Humus d'Un'Goro* \\ *Epée d'entraînement de Linken*[TAR7799-]
 [G 51.81,28.66 Tanaris]Parler à *Marin Brouillecaboche* \\ Rendre [QT2605 Le gobelin assoiffé] \\ Accepter [QA2606 De bon goût]
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Rendre [QT3362 La vallée des Chardonniers]
 [G 51.06,26.87 Tanaris]Parler à *Saupoudr* \\ Rendre [QT2606 De bon goût] \\ Accepter [QA2641 L'ingrédient secret de Sprinkle]
 [G 50.21,27.48 Tanaris]Parler à *Grand Géomètre Radiésthéflop* \\ Accepter [QA162 L'ascension des silithides]
-[L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers [F Feathermoon]
+[L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Stonehammer* \\ Prendre le vol vers [F Feathermoon]
 [OC]Se diriger vers le nord en Désolace
 [G 43.59,84.93,50 Desolace][G 47.01,86.96,70 Desolace][G 50.48,86.66,50 Desolace]Parler à *Paria centaure* \\ *Paria centaure* patrouille un peu dans le sud de la Désolace \\ Accepter [QA7067 Les instructions du paria]
 [G 62.19,39.62 Desolace]Parler à *Saule* \\ Accepter [QA7028 Forces maléfiques retorses]
 [OC]Commencer à chercher un groupe pour Maraudon en allant au comptoir de Nijel accepter les quêtes du donjon
-[G 64.66,10.53 Desolace]Parler à *Baritanas Ruisseciel* \\ Prendre le [P Desolace] point de vol[TAR6706-]
+[G 64.66,10.53 Desolace]Parler à *Baritanas Skyriver* \\ Prendre le [P Desolace] point de vol[TAR6706-]
 [G 64.64,9.25,15 Desolace][G 63.83,10.67 Desolace]Parler à *Gardien Marandis* \\ Accepter [QA7065 Corruption de la terre et de la Graine]
 [G 66.27,6.55 Desolace]Parler à *Aubergiste Lyshaerya* \\ Lier votre pierre de foyer à [S Desolace][TAR11103-]
 [G 68.5,8.88 Desolace]Parler à *Talendria* \\ Accepter [QA7041 La corruption de Vylelangue]
@@ -130,11 +130,11 @@ Tuer tous les *Monstre* dans Maraudon. Les fouiller pour leurs *Gravures de cris
 Retourner à l'auberge [H Nijel's Point]
 [OC][G 68.5,8.88 Desolace]Parler à *Talendria* \\ Rendre [QT7041 La corruption de Vylelangue]
 [OC][G 63.83,10.67 Desolace][L 64.64,9.15 Desolace]Parler à *Gardien Marandis* \\ Rendre [QT7065 Corruption de la terre et de la Graine]
-[A Softcore][L 64.66,10.53 Desolace][TAR6706-]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F Ratchet]
+[A Softcore][L 64.66,10.53 Desolace][TAR6706-]Parler à *Baritanas Skyriver* \\ Prendre le vol vers [F Ratchet]
 [A Hardcore][OC][G 62.19,39.62 Desolace]Parler à *Saule* \\ Rendre [QT7028 Forces maléfiques retorses]
 [A Hardcore][A IT17758][OC][G 50.48,86.66 Desolace]Parler à *Paria centaure* \\ *Paria centaure* patrouille un peu dans le sud de la Désolace \\ Rendre [QT7067 Les instructions du paria] \\ Cocher ce point de passage si vous voulez continuer vers Fort Plume-de-lune.
 [A Hardcore][OC][G 31.78,45.5 Feralas][L 38.2,24.2 Feralas]Se rendre à Fort Plume-de-lune. Traverser à la nage est plus rapide que d'attendre le bateau
-[A Hardcore][L 30.24,43.25 Feralas][TAR8019-]Parler à *Fyldren Plumelune* \\ Prendre le vol vers [F Ratchet]
+[A Hardcore][L 30.24,43.25 Feralas][TAR8019-]Parler à *Fyldren Moonfeather* \\ Prendre le vol vers [F Ratchet]
 [G 63.74,38.66 The Barrens][G 25.8,73.1,90 Stranglethorn Vale]Aux quais de Cabestan, prendre le bateau pour la baie du Butin. Cocher cette étape si vous arrivez autrement.
 [OC]Abandonner toutes les quêtes de Maraudon que vous n'avez pas terminées \\ Abandonner Fragments d'Ombréclat \\ Abandonner Corruption de la terre et de la Graine \\ Abandonner La corruption de Vylelangue \\ Abandonner Forces maléfiques retorses \\ Abandonner Les instructions du paria \\ Abandonner Légendes de Maraudon \\ (si Guidelime réaffiche une ligne antérieure qui accepte *Corruption de la terre et de la Graine*, *La corruption de Vylelangue*, *Forces maléfiques retorses*, *Les instructions du paria* ou *Légendes de Maraudon* après abandon : cocher cette ligne)
 ]==], "RestedXP Forever Donjons (A) FR")

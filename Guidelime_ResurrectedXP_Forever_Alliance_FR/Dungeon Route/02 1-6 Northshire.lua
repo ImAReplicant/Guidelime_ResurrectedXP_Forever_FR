@@ -11,12 +11,12 @@ Guidelime.registerGuide([==[
 [A Warrior][G 46.4,40.3,35 Elwynn Forest][G 47.49,41.57 Elwynn Forest][G 50.24,42.29 Elwynn Forest]Tuer *Jeunes loups* jusqu'à avoir au moins 10 pièces de cuivre d'objets à vendre \\ Vous apprendrez *Cri de guerre*, ce qui accélère le leveling initial \\ Parler à *Frère Danil* \\ Vendre les objets inutiles \\ Parler à *Llane Beshere* à l'intérieur, en bas \\ [T]Apprendre *Cri de guerre*
 [G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* \\ Rendre [QT783 Menace intérieure] \\ Accepter [QA7 Nettoyer le camp des kobolds]
 [G 48.17,42.94 Elwynn Forest]Parler à *Adjoint Willem* \\ Accepter [QA5261 Eagan le tanneur]
-[G 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT5261 Eagan le tanneur] \\ Accepter [QA33 Les loups derrière la frontière]
+[G 48.94,40.17 Elwynn Forest]Parler à *Eagan le tanneur* \\ Rendre [QT5261 Eagan le tanneur] \\ Accepter [QA33 Les loups derrière la frontière]
 [A Priest,Mage,Warlock][OC][G 47.49,41.57 Elwynn Forest]Une fois que vous avez 50 pièces de cuivre d'objets à vendre : \\ Parler à *Frère Danil* \\ Vendre les objets inutiles \\ Acheter 10 *Eau de source* chez lui \\ Récupérer [CI159,10][TAR152-]
 [O][G 49.05,38.27,45 Elwynn Forest]Tuer *Jeunes loups* et *Loups des bois*. Les fouiller pour leur *Viande de loup coriace* \\ [QC33,1 Les loups derrière la frontière]
 [G 47.6,36.72,45 Elwynn Forest]Tuer *Vermines kobolds*. Les fouiller pour *Un livre grignoté* \\ Utiliser *Un livre grignoté* pour lancer la quête \\ Il est important de rendre cette quête dès que *Un livre grignoté* tombe \\ Accepter [QA91741 Un livre grignoté] \\ *Nettoyer le camp des kobolds* (facultatif)[UI247834-]
-[A Warrior,Paladin,Hunter,Rogue][OC][L 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 2)
-[A Priest,Shaman,Mage,Warlock,Druid][OC][L 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 1)
+[A Warrior,Paladin,Hunter,Rogue][OC][L 48.94,40.17 Elwynn Forest]Parler à *Eagan le tanneur* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 2)
+[A Priest,Shaman,Mage,Warlock,Druid][OC][L 48.94,40.17 Elwynn Forest]Parler à *Eagan le tanneur* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 1)
 [OC][G 48.18,42.09,10 Elwynn Forest]Passer par ce point de passage
 [OC][G 49.31,40.67,10 Elwynn Forest]Se diriger vers *Frère Paxton* à l'abbaye de Comté-du-Nord. Ne pas chercher à terminer *Vermines* ou *Loups* tout de suite
 [G 49.6,40.41 Elwynn Forest]Parler à *Frère Paxton* \\ Rendre [QT91741 Un livre grignoté] \\ Accepter [QA92124 Inventaire des livres]
@@ -24,14 +24,14 @@ Guidelime.registerGuide([==[
 [G 49.6,40.41 Elwynn Forest]Parler à *Frère Paxton* \\ Accepter [QA91743 Rongeurs retors]
 [G 47.6,36.72,45 Elwynn Forest]Tuer *Vermines kobolds*. Les fouiller pour leurs *Livres dérobés* \\ Ne pas faire de détour pour fouiller tous les *Livres dérobés* maintenant \\ [QC7,1 Nettoyer le camp des kobolds]
 [G 49.05,38.27,45 Elwynn Forest]Finir de tuer *Jeunes loups* et *Loups des bois* pour leur *Viande de loup coriace* \\ [QC33,1 Les loups derrière la frontière]
-[A Warrior,Paladin,Hunter,Rogue][G 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 2)
-[A Priest,Shaman,Mage,Warlock,Druid][G 48.94,40.17 Elwynn Forest]Parler à *Eagan Tannepeau* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 1)
+[A Warrior,Paladin,Hunter,Rogue][G 48.94,40.17 Elwynn Forest]Parler à *Eagan le tanneur* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 2)
+[A Priest,Shaman,Mage,Warlock,Druid][G 48.94,40.17 Elwynn Forest]Parler à *Eagan le tanneur* \\ Rendre [QT33 Les loups derrière la frontière] (choisir la récompense 1)
 [A Priest,Mage][O][L 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ [V]Vendre les objets inutiles[TAR152-]
 [A Priest,Mage][G 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ Compléter *Eau de source* jusqu'à 10 en tout \\ Garder au moins 10 pièces de cuivre pour plus tard \\ Récupérer [CI159,10][TAR152-]
 [A Warlock][O][L 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ [V]Vendre les objets inutiles[TAR152-]
 [A Warlock][G 47.49,41.57 Elwynn Forest]Parler à *Frère Danil* \\ Compléter *Eau de source* jusqu'à 10 en tout \\ Récupérer [CI159,10][TAR152-]
 [A Warrior,Paladin,Hunter,Shaman,Druid][G 47.69,41.42 Elwynn Forest]Parler à *Godric Rothgar* \\ [V]Vendre les objets inutiles[TAR1213-]
-[A Rogue][OC][L 47.24,41.9 Elwynn Forest]Parler à *Janos Maillepogne* \\ [V]Acheter *Miséricorde* ou *Hache courte* chez lui si vous en avez les moyens \\ (uniquement si c'est une amélioration ; garder votre arme équipée si elle est plus forte)[TAR78-]
+[A Rogue][OC][L 47.24,41.9 Elwynn Forest]Parler à *Janos Hammerknuckle* \\ [V]Acheter *Miséricorde* ou *Hache courte* chez lui si vous en avez les moyens \\ (uniquement si c'est une amélioration ; garder votre arme équipée si elle est plus forte)[TAR78-]
 [A Rogue][A IT2139][OC]Équiper *Miséricorde* \\ (uniquement si c'est une amélioration ; garder votre arme équipée si elle est plus forte)[UI2139-]
 [A Rogue][A IT2134][OC]Équiper *Hache courte* \\ (uniquement si c'est une amélioration ; garder votre arme équipée si elle est plus forte)[UI2134-]
 [A Human,Warrior][G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* \\ Rendre [QT7 Nettoyer le camp des kobolds] \\ Accepter [QA15 Enquête sur la crête aux échos] \\ Accepter [QA3100 Lettre simple]
@@ -96,7 +96,7 @@ Guidelime.registerGuide([==[
 [A Priest,Mage][G 50.69,39.35 Elwynn Forest]Parler à *Milly Osworth* \\ Rendre [QT3903 Milly Osworth] \\ Accepter [QA3904 Les vendanges de Milly]
 [A Human,Rogue][G 50.31,39.92 Elwynn Forest]Parler à *Jorik Kerridan* \\ Rendre [QT3102 Lettre codée] \\ Apprendre *Camouflage* \\ Apprendre *Vol à la tire*
 [A !Human,Rogue][G 50.31,39.92 Elwynn Forest]Parler à *Jorik Kerridan* \\ [T]Apprendre *Camouflage* \\ Apprendre *Vol à la tire*
-[A Priest,Mage][G 52.55,48.79,30 Elwynn Forest]Fouiller *Récolte de Milly* au sol \\ [QC3904,1 Les vendanges de Milly]
+[A Priest,Mage][G 52.55,48.79,30 Elwynn Forest]Fouiller *Les vendanges de Milly* au sol \\ [QC3904,1 Les vendanges de Milly]
 [G 57.52,48.25 Elwynn Forest]Tuer *Garrick Ladétrousse*. Le fouiller pour sa *Tête* \\ [QC6,1 La prime pour Garrick Padfoot]
 [G 52.55,48.79,30 Elwynn Forest][XP5 Farmer jusqu'au niveau 5]
 [A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes*[TAR6491-]
@@ -124,7 +124,7 @@ Guidelime.registerGuide([==[
 [A Dwarf,Gnome,NightElf,Skyborne][O][G 51.21,40.82 Elwynn Forest]Parler à *Tordrin Durelame* devant l'abbaye \\ Rendre [QT91758 Suivez ce Kobold !]
 [A Human][OC]Utiliser *Kit de pistage des kobolds* pour voir les *Traces de kobolds* sur votre minicarte[UI247970-]
 [A Human][OC][L 45.56,47.74 Elwynn Forest]Cliquer sur les *Traces de kobolds* verts au sol en allant vers Comté-de-l'Or \\ (si vous avez pris Chut, on chasse le Kobold)[UI247970-]
-[A Human][G 45.56,47.74 Elwynn Forest]Parler à *Falkhaan Isenrôde* \\ Accepter [QA2158 Repos et détente]
+[A Human][G 45.56,47.74 Elwynn Forest]Parler à *Falkhaan Isenstrider* \\ Accepter [QA2158 Repos et détente]
 [A Dwarf,Gnome,NightElf,Skyborne][O][L 44.9,63.3 Elwynn Forest]Si vous avez la quête d'annonce de Comté-du-Nord, la rendre [QT96627 L'aventurière] à *Sam Sarsaparilla* près de Comté-de-l'Or, ou l'abandonner avant de changer de guide.
 [A Dwarf,Gnome]Continuer avec [LI 1-5 Vallée des Frigères] pour vos quêtes de départ à Dun Morogh.
 [A NightElf]Continuer avec [LI 1-6 Sombrevallon] pour vos quêtes de départ à Teldrassil.

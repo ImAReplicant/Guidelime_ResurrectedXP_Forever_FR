@@ -6,18 +6,18 @@ Guidelime.registerGuide([==[
 [G 7.78,34.06 Duskwood]Parler à *Sven Yorgen* \\ Rendre [QT325 En armes et prêt] \\ Accepter [QA55 Morbent Fel]
 [G 7.78,34.06 Duskwood]Parler à *Sven Yorgen* \\ Accepter [QA55 Morbent Fel]
 [G 19.59,37.28 Duskwood]Tuer *Mor'Ladim*. Le fouiller pour son *Crâne* \\ *Mor'Ladim* frappe très fort mais se déplace lentement. Le kiter autour des grands arbres si besoin \\ [QC228,1 Mor'Ladim]
-[OC]S'ouvrir un chemin jusqu'au 2e étage de la maison \\ Équiper *Fléau de Morbent* en main gauche \\ Utiliser *Fléau de Morbent* sur *Morbent Lagangrène* pour l'affaiblir \\ Penser à rééquiper votre arme et votre main gauche après l'avoir affaibli[UI7297-]
-[G 16.9,33.4 Duskwood]Tuer *Morbent Lagangrène* \\ Cette quête peut être difficile. Si vous n'êtes pas sûr de vous, vous pouvez ignorer cette étape \\ [QC55,1 Morbent Fel][UI7297-]
+[OC]S'ouvrir un chemin jusqu'au 2e étage de la maison \\ Équiper *Fléau de Morbent* en main gauche \\ Utiliser *Fléau de Morbent* sur *Morbent Fel* pour l'affaiblir \\ Penser à rééquiper votre arme et votre main gauche après l'avoir affaibli[UI7297-]
+[G 16.9,33.4 Duskwood]Tuer *Morbent Fel* \\ Cette quête peut être difficile. Si vous n'êtes pas sûr de vous, vous pouvez ignorer cette étape \\ [QC55,1 Morbent Fel][UI7297-]
 [OC][G 7.78,34.06 Duskwood]Parler à *Sven Yorgen* \\ Rendre [QT55 Morbent Fel]
 [OC][G 40.64,3.51,40 Stranglethorn Vale]Passer par ce point de passage
 [OC][G 38.63,5.05 Stranglethorn Vale][L 44.6,87.57 Duskwood]Se rendre au camp des rebelles, au nord de la vallée de Strangleronce
-[OC]Si vous avez ignoré *Morbent Lagangrène*, abandonner *Morbent Lagangrène* \\ (si Guidelime réaffiche la ligne précédente qui accepte *Morbent Lagangrène* après que vous l'ayez abandonnée : cocher cette ligne)
+[OC]Si vous avez ignoré *Morbent Fel*, abandonner *Morbent Fel* \\ (si Guidelime réaffiche la ligne précédente qui accepte *Morbent Fel* après que vous l'ayez abandonnée : cocher cette ligne)
 [G 38.02,3.33 Stranglethorn Vale][G 37.83,3.56 Stranglethorn Vale]Parler à *Sergent Yohwa* et *Frère Nimetz* \\ Accepter [QA574 Forces spéciales] \\ Accepter [QA207 Le mystère de Kurzen]
 [G 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Accepter [QA200 Herod la Paperasse]
 [A Hunter][G 38,3 Stranglethorn Vale]Parler à *Caporal Bluth* \\ [V]Racheter *Flèches rasoir* si nécessaire[TAR734-]
 [G 37.74,3.3 Stranglethorn Vale]Parler à *Caporal Kaleb* \\ Rendre [QT622 La cocotte du caporal Kaleb]
-[OC][L 35.66,10.81 Stranglethorn Vale][L 35.62,10.62 Stranglethorn Vale][L 35.56,10.55 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.*, *Ajeck Rouack* et *Sire S. J. Erlgadin* \\ Accepter [QA195 Contrôler la population des raptors] \\ Accepter [QA188 Maîtrise de la chasse au tigre] \\ Accepter [QA192 Maîtrise de la chasse à la panthère]
-[G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Accepter [QA195 Contrôler la population des raptors]
+[OC][L 35.66,10.81 Stranglethorn Vale][L 35.62,10.62 Stranglethorn Vale][L 35.56,10.55 Stranglethorn Vale]Parler à *Hemet Nesingwary*, *Ajeck Rouack* et *Sire S. J. Erlgadin* \\ Accepter [QA195 Contrôler la population des raptors] \\ Accepter [QA188 Maîtrise de la chasse au tigre] \\ Accepter [QA192 Maîtrise de la chasse à la panthère]
+[G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary* \\ Accepter [QA195 Contrôler la population des raptors]
 [G 35.62,10.62 Stranglethorn Vale]Parler à *Ajeck Rouack* \\ Accepter [QA188 Maîtrise de la chasse au tigre]
 [G 35.56,10.55 Stranglethorn Vale]Parler à *Sire S. J. Erlgadin* \\ Accepter [QA192 Maîtrise de la chasse à la panthère]
 [OC][L 43.67,9.37 Stranglethorn Vale]Cliquer sur *Archives d'Hérode la Paperasse* à l'étage de la maison \\ Rendre [QT200 Herod la Paperasse] \\ Accepter [QA328 La clé cachée] \\ (uniquement si vous avez rendu Les secrets de la jungle)
@@ -30,7 +30,7 @@ Guidelime.registerGuide([==[
 [G 48.76,5.42 Stranglethorn Vale]Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen*. Les fouiller pour *Clé de cage de la base* \\ [QC97047,1 Un cuistot en cage]
 [G 46.45,6.89,40 Stranglethorn Vale]Tuer *Commandos de Kurzen* et *Réducteurs de tête de Kurzen*. Les fouiller pour leur *Etoffe de soie* \\ Se méfier de *Commandos de Kurzen* à *Camouflage* \\ Garder 15 *Etoffe de soie* pour une quête plus tard aux Gorges des Sillons de feu. Inutile de réunir les 15 maintenant \\ Récupérer 15x *Etoffe de soie* \\ [QC574,1 Forces spéciales] \\ [QC574,2 Forces spéciales]
 [G 44.26,7.91 Stranglethorn Vale]Parler à *Wendel Mathers* dans la tour \\ Rendre [QT97047 Un cuistot en cage] \\ Accepter [QA97048 Retour à bon port]
-[A Warrior][G 44.5,9.6 Stranglethorn Vale]Tuer *Hommes-médecine Kurzen*. Les fouiller pour leur *Vietérule* \\ C'est pour votre quête *Hache tourbillon*. Vous pouvez aussi les acheter à l'hôtel des ventes. Si c'est ce que vous faites, ignorer cette étape \\ Si vous prévoyez de faire le monastère écarlate pour *Bonebiter*, vous pouvez ignorer cette étape \\ [QC1712,1 Cyclonien]
+[A Warrior][G 44.5,9.6 Stranglethorn Vale]Tuer *Hommes-médecine Kurzens*. Les fouiller pour leur *Vietérule* \\ C'est pour votre quête *Hache tourbillon*. Vous pouvez aussi les acheter à l'hôtel des ventes. Si c'est ce que vous faites, ignorer cette étape \\ Si vous prévoyez de faire le monastère écarlate pour *Bonebiter*, vous pouvez ignorer cette étape \\ [QC1712,1 Cyclonien]
 [O][L 49.56,25.43 Stranglethorn Vale][L 47.68,22.13 Stranglethorn Vale][L 48.03,22.95 Stranglethorn Vale][L 50.27,22.89 Stranglethorn Vale][L 50.45,21.58 Stranglethorn Vale][L 49.81,20.64 Stranglethorn Vale][L 49,24.43 Stranglethorn Vale][L 48.95,21.4 Stranglethorn Vale][L 47.91,20.24 Stranglethorn Vale]Tuer *Panthères Ombregueules* \\ *Panthères Ombregueules* sont à *Camouflage* \\ Vous pouvez en trouver plus au sud-ouest si besoin. L'emplacement est marqué sur votre carte \\ Ils partagent aussi leurs apparitions avec *Tigresses de Strangleronce*. Si vous voyez une zone vide sans *Tigresses de Strangleronce*, il y a probablement une panthère \\ [QC192,1 Maîtrise de la chasse à la panthère]
 [A Warrior,Paladin,Rogue][OC]Tuer *Raptors flagellants* \\ *Raptors flagellants* lancent *Fouet*, une étourdissement de 2 secondes \\ Ils peuvent aussi lancer *Désarmement* sur vous pendant 5 secondes \\ [QC195,1 Contrôler la population des raptors]
 [A Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Raptors flagellants* \\ *Raptors flagellants* lancent *Fouet*, une étourdissement de 2 secondes \\ [QC195,1 Contrôler la population des raptors]
@@ -78,7 +78,7 @@ Escorter *Zimmix Krachétincelle* hors des ruines de Zul'Kunda \\ [QC97331,1 La 
 [A Softcore][G 37.66,3.39 Stranglethorn Vale]Parler à *Caporal Sethman* \\ Rendre [QT330 Composition des patrouilles] \\ Accepter [QA331 Rapport au Lieutenant Doren] \\ (uniquement si vous avez rendu Les secrets de la jungle)
 [A Softcore][G 38.04,3.01 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Rendre [QT331 Rapport au Lieutenant Doren] \\ (uniquement si vous avez rendu Les secrets de la jungle)
 [OC][G 35.66,10.81,80 Stranglethorn Vale]Se rendre à l'expédition de Nesingwary
-[O][L 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary Jr.* \\ Rendre [QT195 Contrôler la population des raptors] \\ Accepter [QA196 Contrôler la population des raptors]
+[O][L 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary* \\ Rendre [QT195 Contrôler la population des raptors] \\ Accepter [QA196 Contrôler la population des raptors]
 [O][L 35.62,10.62 Stranglethorn Vale]Parler à *Ajeck Rouack* \\ Rendre [QT188 Maîtrise de la chasse au tigre]
 [O][L 35.56,10.55 Stranglethorn Vale]Parler à *Sire S. J. Erlgadin* \\ Rendre [QT192 Maîtrise de la chasse à la panthère] \\ Accepter [QA193 Maîtrise de la chasse à la panthère]
 [A Hardcore][OC]Se rendre au camp des rebelles

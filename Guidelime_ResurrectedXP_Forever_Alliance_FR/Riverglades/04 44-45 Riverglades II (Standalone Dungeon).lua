@@ -25,9 +25,9 @@ Guidelime.registerGuide([==[
 [G 79.45,52.7 Riverglades]Parler à *Maître de quai Whizzbuzz*. \\ Accepter [QA95119 Concurrence déloyale] \\ Accepter [QA95118 Sauvagerie en haute mer]
 [G 79.94,52.49 Riverglades]Parler à *Argo Sifflécume*. \\ Rendre [QT95260 Terreurs enfouies] \\ Accepter [QA95261 Il faut des tripes]
 [OC][G 80.85,53.03,40 Riverglades]Tuer *Traquepince*. Le fouiller pour *Pince de Trapclaw*. \\ Ignorer cette étape si *Traquepince* n'est pas là. \\ [QC95254,1 AVIS DE RECHERCHE : Traquepince]
-[G 81.02,49.77,40 Riverglades]Tuer *Clampants du rivage*. Les fouiller pour *Bave de rampant*, *Chair de clampant des sables* et *Entrailles de bête*. \\ [QC95988,1 Un pur délice] \\ [QC95121,2 Saveurs maritimes] \\ [QC95261,1 Il faut des tripes]
+[G 81.02,49.77,40 Riverglades]Tuer *Clampants du rivage*. Les fouiller pour *Bave de clampant*, *Chair de clampant des sables* et *Entrailles de bête*. \\ [QC95988,1 Un pur délice] \\ [QC95121,2 Saveurs maritimes] \\ [QC95261,1 Il faut des tripes]
 [G 81.02,49.77,40 Riverglades]Fouiller *Chair de clampant des sables* sur les rampants des rives. [QC95121,2 Saveurs maritimes]
-[G 81.02,49.77,40 Riverglades]Fouiller *Bave de rampant* sur les rampants des rives. [QC95988,1 Un pur délice]
+[G 81.02,49.77,40 Riverglades]Fouiller *Bave de clampant* sur les rampants des rives. [QC95988,1 Un pur délice]
 [O][L 87.3,37.83 Riverglades]Si vous avez accepté *Le paradis de la contrebande*, fouiller *Marchandises de contrebande* sur *Mousquetaires des mers de l'Est* et *Boucaniers des mers de l'Est* \\ [QC95288,1 Le paradis de la contrebande]
 [G 87.3,37.83,40 Riverglades]Tuer *Mousquetaires des mers de l'Est* et *Boucaniers des mers de l'Est*. [QC95119,1 Concurrence déloyale] \\ [QC95119,2 Concurrence déloyale]
 [G 79.45,52.7 Riverglades]Parler à *Maître de quai Whizzbuzz*. \\ Rendre [QT95119 Concurrence déloyale] \\ Accepter [QA95122 Croissance incontrôlée] \\ Accepter [QA95123 Et boum, chiens galeux !]
@@ -53,7 +53,7 @@ Tuer *Pillards de la mer de l'Est* et *Bombardiers de la mer de l'Est* autour de
 [G 90.88,39.36 Riverglades]Cliquer sur *Munitions de canon* au deuxième niveau du navire. \\ Essayer d'utiliser votre touche d'interaction depuis le premier niveau du navire pour interagir avec les munitions de canon du deuxième niveau. \\ Vous devrez peut-être orienter votre caméra pour voir à travers la fenêtre à l'intérieur du navire. \\ [QC95165,3 À plus, olibrius !]
 [G 90.63,28.84,25 Riverglades]Tuer *Amiral Lamora*. Le fouiller pour *Clé de Lamora*. \\ Attention : il patrouille sur tout le premier niveau du navire. \\ [QC95124,1 Amiral Lamora]
 [G 90.64,29.44 Riverglades]Cliquer sur *Munitions de canon* au deuxième niveau du navire. \\ [QC95165,2 À plus, olibrius !]
-[G 90.53,29.31 Riverglades]Cliquer sur *Butin de Lamora* au niveau le plus bas du navire. \\ [QC95124,2 Amiral Lamora]
+[G 90.53,29.31 Riverglades]Cliquer sur *Coffre* au niveau le plus bas du navire. \\ [QC95124,2 Amiral Lamora]
 [G 88.29,25.77 Riverglades]Cliquer sur *Munitions de canon* au deuxième niveau du navire. \\ Essayer d'utiliser votre touche d'interaction depuis le premier niveau du navire pour interagir avec les munitions de canon du deuxième niveau. \\ Vous devrez peut-être orienter votre caméra pour voir à travers la fenêtre à l'intérieur du navire. \\ [QC95165,1 À plus, olibrius !]
 [O]Détruire *Clé de Lamora* après avoir ouvert le coffre de Lamora. [CI268520,0-]
 [G 76.44,26.6,20 Riverglades][G 75.79,26.58,25 Riverglades]Cliquer sur *Champignon cadavérique* dans la grotte près de Windstead. \\ [QC95261,2 Il faut des tripes]
@@ -68,15 +68,15 @@ Tuer *Pillards de la mer de l'Est* et *Bombardiers de la mer de l'Est* autour de
 [OC]Tuer *Komuk* près du prochain point de contrôle (65.79,41.86) le long de sa patrouille est/sud à Riverglades. Le fouiller pour *Massue de guerre de Komuk*. \\ Komuk est un élite. Se grouper ou ignorer cette étape si vous ne pouvez pas le vaincre. \\ Cliquer sur *Massue de guerre de Komuk* dans vos sacs pour accepter la quête. \\ Accepter [QA94926 Marteau funeste]
 [G 65.79,41.86,70 Riverglades]Vérifier cet endroit pour *Komuk*. Continuer s'il n'est pas là.[UI266889-]
 [O]Tuer *Gueule-Fantôme*. Le fouiller pour *Croc de Ghostmaw*. \\ Ghostmaw est un crocodile élite qui peut être n'importe où le long de la rive. Se grouper ou ignorer cette quête s'il est trop difficile. \\ C'est la dernière occasion du guide de le tuer (vous pourrez toujours le chasser seul plus tard, ou passer la quête). \\ [QC95991,1 AVIS DE RECHERCHE : Gueule-Fantôme]
-[O]Tuer *Recrues Rog'mar* et *Maître-lame Kaijo*. Le fouiller pour *Bannière du maître d'armes*. \\ *Maître-lame Kaijo* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. \\ Cliquer sur *Caisses de ravitaillement Rog'mar* autour des campements. \\ [QC95064,1 Mesures préventives] \\ [QC95426,1 Fournitures de Rog'mar] \\ [QC95912,1 AVIS DE RECHERCHE : maître-lame Kaijo]
+[O]Tuer *Recrues de Rog'mar* et *Maître-lame Kaijo*. Le fouiller pour *Bannière du maître d'armes*. \\ *Maître-lame Kaijo* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. \\ Cliquer sur *Caisses de fournitures de Rog'mar* autour des campements. \\ [QC95064,1 Mesures préventives] \\ [QC95426,1 Fournitures de Rog'mar] \\ [QC95912,1 AVIS DE RECHERCHE : maître-lame Kaijo]
 [O][L 59.41,28.15 Riverglades]Tuer *Krek le Nuisible* à la cascade. \\ *Krek le Nuisible* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. \\ [QC96085,1 Contamination en amont]
 [A IT266889][OC]Cliquer sur *Massue de guerre de Komuk* dans la fenêtre des objets actifs pour accepter la quête. \\ Accepter [QA94926 Marteau funeste][UI266889-]
-[OC][L 62.07,35.45 Riverglades]Tuer *Recrues Rog'mar* et *Maître-lame Kaijo*. Le fouiller pour *Bannière du maître d'armes*. \\ *Maître-lame Kaijo* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. \\ Cliquer sur *Caisses de ravitaillement Rog'mar* autour des campements. \\ [QC95064,1 Mesures préventives] \\ [QC95426,1 Fournitures de Rog'mar] \\ [QC95912,1 AVIS DE RECHERCHE : maître-lame Kaijo] \\ (uniquement si vous n'êtes pas sur Contamination en amont)
-[G 57.31,36.71,40 Riverglades]Tuer *Recrues Rog'mar*. [QC95064,1 Mesures préventives]
-[G 57.31,36.71,40 Riverglades]Ouvrir *Caisses de ravitaillement Rog'mar* autour des campements. [QC95426,1 Fournitures de Rog'mar]
+[OC][L 62.07,35.45 Riverglades]Tuer *Recrues de Rog'mar* et *Maître-lame Kaijo*. Le fouiller pour *Bannière du maître d'armes*. \\ *Maître-lame Kaijo* est un élite. Se grouper ou ignorer cette quête si vous ne pouvez pas le vaincre. \\ Cliquer sur *Caisses de fournitures de Rog'mar* autour des campements. \\ [QC95064,1 Mesures préventives] \\ [QC95426,1 Fournitures de Rog'mar] \\ [QC95912,1 AVIS DE RECHERCHE : maître-lame Kaijo] \\ (uniquement si vous n'êtes pas sur Contamination en amont)
+[G 57.31,36.71,40 Riverglades]Tuer *Recrues de Rog'mar*. [QC95064,1 Mesures préventives]
+[G 57.31,36.71,40 Riverglades]Ouvrir *Caisses de fournitures de Rog'mar* autour des campements. [QC95426,1 Fournitures de Rog'mar]
 [O]Cliquer sur *Fleur sauvage*. \\ [QC95975,1 Son monde]
 [G 63.49,42.79,30 Riverglades][G 68.15,48.58 Riverglades]Parler à *Slibo Bekdanlo*. \\ Accepter [QA96063 Du gaz en or]
-[G 64.2,56.63,20 Riverglades]Cliquer sur *Fiole d'émanations du marécage* \\ [QC96063,1 Du gaz en or]
+[G 64.2,56.63,20 Riverglades]Cliquer sur *Évents volcaniques* \\ [QC96063,1 Du gaz en or]
 [G 59.52,63.98 Riverglades]Parler à *Guetteur Cornelius*. \\ Rendre [QT95329 Un guetteur sachant guetter…]
 [G 59.52,63.98 Riverglades]Parler à *Guetteur Cornelius*. \\ Rendre [QT95064 Mesures préventives]
 [G 59.52,63.98 Riverglades]Parler à *Guetteur Cornelius*. \\ Rendre [QT95426 Fournitures de Rog'mar]
@@ -165,5 +165,5 @@ Tuer *Suzerain Mugg*. Le fouiller pour *L'œil de Mugg*. \\ [QC94982,1 L'œil de
 [G 66.66,81.01 Riverglades]Parler à *Demar Brant*. \\ Rendre [QT94982 L'œil de Mugg]
 [O][G 66.9,82,5 Riverglades]Sortir par la même sortie
 [O][L 66.27,83.27 Riverglades]Parler à *Mélanie Sable* à l'intérieur de la maison. \\ Rendre [QT94998 Curiosités intrigantes]
-[O]Livraisons facultatives après les Glades-de-la-Rivière : ouvrir manuellement le guide anglais *RestedXP Forever Donjons (A)*. \\ *Transport et manutention* et *Port de porto* : *46-48 Feralas/Zul'Farrak*, le maître des quais Pétivape au port de Steamwheedle et Mardrack Puisevert à Fort Plume-de-lune. \\ *Je connais un type…*, *Derniers mots* et *La menace du Crépuscule* : *51-51 Vallée de Strangleronce*, Ruzzgot à la baie du Butin, puis Abigail Lawson et Bolvar à Hurlevent. \\ Utiliser les étapes de retour correspondantes pour les quêtes que vous avez encore ; cocher ce rappel une fois terminé.
+[O]Livraisons facultatives après les Glades-de-la-Rivière : ouvrir manuellement *RestedXP Forever Donjons (A)*. \\ *Transport et manutention* et *Port de porto* : *46-48 Feralas/Zul'Farrak*, le maître des quais Pétivape au port de Steamwheedle et Mardrack Puisevert à Fort Plume-de-lune. \\ *Je connais un type…*, *Derniers mots* et *La menace du Crépuscule* : *51-51 Vallée de Strangleronce*, Ruzzgot à la baie du Butin, puis Abigail Lawson et Bolvar à Hurlevent. \\ Utiliser les étapes de retour correspondantes pour les quêtes que vous avez encore ; cocher ce rappel une fois terminé.
 ]==], "RestedXP Forever Riverglades (A) FR")

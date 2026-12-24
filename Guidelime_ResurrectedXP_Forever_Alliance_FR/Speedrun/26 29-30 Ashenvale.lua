@@ -8,14 +8,14 @@ Guidelime.registerGuide([==[
 [A Shaman][OC](si vous êtes au-dessus du niveau 29, passer directement à : Monter la rampe vers Hervdana Saegrund dans la grotte)
 [A Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][OC](si vous êtes au-dessus du niveau 29, passer ce guide)
 [OC]Abandonner *Cuir des hautes-terres* \\ Abandonner *Horreurs dans les hautes-terres* \\ Abandonner *Perdu dans les fourrés* \\ Abandonner *À la recherche de Lame-chantante*
-[G 37.39,40.13 Darkshore]Parler à *Thundris Tissevent* \\ Rendre [QT98209 Fleur des cieux]
-[L 36.34,45.57 Darkshore][TAR3841-]Parler à *Caylais Plumelune* \\ Prendre le vol vers [F Pic des Serres-Rocheuses]
+[G 37.39,40.13 Darkshore]Parler à *Thundris Windweaver* \\ Rendre [QT98209 Fleur des cieux]
+[L 36.34,45.57 Darkshore][TAR3841-]Parler à *Caylais Moonfeather* \\ Prendre le vol vers [F Pic des Serres-Rocheuses]
 [G 37.1,8.1 Stonetalon Mountains]Parler à *Gardien Albagorm* \\ Accepter [QA1057 À la reconquête du Val calciné]
 [OC]Tuer *Basilics noircis*, *Basilic brûlé* et *Basilics flamboyants*. Les fouiller pour leurs *Écailles* \\ Ne pas faire de détour pour cette quête maintenant. Vous la finirez plus tard aux plaines Chatoyantes \\ [QC1078,1 Des retrouvailles pour Mauren]
 [G 36.01,72.62,70 Stonetalon Mountains]Tuer *Harpies Rougefurie*, *Embusquées Rougefuries*, *Tueuses Rougefuries* et *Volplumes Rougefuries* \\ [QC1057,1 À la reconquête du Val calciné] \\ [QC1057,2 À la reconquête du Val calciné] \\ [QC1057,3 À la reconquête du Val calciné] \\ [QC1057,4 À la reconquête du Val calciné]
 [OC][G 29.45,78.85 Stonetalon Mountains]Se rendre en Désolace
 [OC][G 67.38,15.54,40 Desolace]Passer par ce point de passage
-[L 64.66,10.53 Desolace][TAR6706-]Parler à *Baritanas Ruisseciel* \\ Prendre le point de vol de la Désolace \\ Prendre le vol vers [F Pic des Serres-Rocheuses]
+[L 64.66,10.53 Desolace][TAR6706-]Parler à *Baritanas Skyriver* \\ Prendre le point de vol de la Désolace \\ Prendre le vol vers [F Pic des Serres-Rocheuses]
 [G 37.1,8.1 Stonetalon Mountains]Parler à *Gardien Albagorm* \\ Rendre [QT1057 À la reconquête du Val calciné] \\ Accepter [QA1059 À la reconquête du Val calciné]
 [L 36.44,7.18 Stonetalon Mountains][TAR4407-]Parler à *Teloren* \\ Prendre le vol vers [F Astranaar]
 [A Shaman][G 34.17,47.79 Ashenvale][QC94500,1 L'appel de l'eau] \\ Utiliser *Outre bleue encore vide* dans le lac autour d'Astranaar[UI265772-]
@@ -39,7 +39,7 @@ Guidelime.registerGuide([==[
 [G 50.49,39.12 Ashenvale]Cliquer sur *Tome de Mel'Thandris* sur la table \\ [QC1022,1 Le Val hurlant]
 [G 78.32,44.82 Ashenvale]Parler à *Anilia* \\ Rendre [QT1021 Vil satyre ! dryades en danger !] \\ Accepter [QA1031 La branche de Cénarius]
 [G 77.99,42.41 Ashenvale]Tuer *Geltharis*. Le fouiller pour sa *Branche* \\ [QC1031,1 La branche de Cénarius]
-[G 85.23,44.71 Ashenvale]Parler à *Kayneth Mortebrise* \\ Rendre [QT4581 Kayneth Stillwind] \\ Accepter [QA1011 Les maladies des Réprouvés]
+[G 85.23,44.71 Ashenvale]Parler à *Kayneth Stillwind* \\ Rendre [QT4581 Kayneth Stillwind] \\ Accepter [QA1011 Les maladies des Réprouvés]
 [L 11.9,77.57 Azshara][TAR12577-]Parler à *Jarrodenus* \\ Prendre le point de vol d'Azshara \\ Prendre le vol vers [F Astranaar]
 [G 22.23,52.98 Ashenvale]Parler à *Sentinelle Melyria Ombregivre* \\ Rendre [QT1022 Le Val hurlant] \\ Accepter [QA1037 Velinde Starsong]
 [G 21.73,53.34 Ashenvale]Parler à *Illiyana* \\ Rendre [QT1031 La branche de Cénarius] \\ Accepter [QA1032 Mort aux satyres !]
@@ -57,7 +57,7 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [OC]Tuer *Gelées pourrissantes*. Une fois *Gelées pourrissantes* morts, un *Coffre rouillé* apparaîtra sur leur cadavre \\ Ouvrir *Coffres rouillés*. Le fouiller pour *Pommeau en fer* \\ [QC1027,1 Le nettoyage selon Raene]
 [G 75.29,72 Ashenvale]Fouiller *Bouteille des maladies* sur la table \\ Attention : les *Réprouvés* qui le défendent peuvent être à *Camouflage* \\ [QC1011,1 Les maladies des Réprouvés]
 [G 73.6,76.6 Ashenvale]Tuer *Gelées pourrissantes*. Une fois *Gelées pourrissantes* morts, un *Coffre rouillé* apparaîtra sur leur cadavre \\ Ouvrir *Coffres rouillés*. Le fouiller pour *Pommeau en fer* \\ [QC1027,1 Le nettoyage selon Raene]
-[G 85.23,44.71 Ashenvale]Parler à *Kayneth Mortebrise* \\ Rendre [QT1011 Les maladies des Réprouvés]
+[G 85.23,44.71 Ashenvale]Parler à *Kayneth Stillwind* \\ Rendre [QT1011 Les maladies des Réprouvés]
 [O]Tuer *Satyres*. Les fouiller pour leurs *Cornes* \\ [QC1032,1 Mort aux satyres !]
 [O][L 81.59,48.57 Ashenvale]Cliquer sur *Cercle d'emprisonnement* à Satyrnaar \\ [QC1140,2 La Tour d'Althalaxx]
 [O][L 66.62,56.99 Ashenvale]Cliquer sur *Cercle d'emprisonnement* à Night Run \\ Se méfier de *Traqueurs des ombres Gangremusc* à *Camouflage* \\ [QC1140,1 La Tour d'Althalaxx]
@@ -84,7 +84,7 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [OC][G 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus
 [A Mage][OC][L 40.6,82.13 Darnassus]Parler à *Elissa Dumas* \\ [T]Apprendre Téléportation : Darnassus \\ (à partir du niveau 30)[TAR4165-]
 [A Priest][OC][L 37.9,82.74 Darnassus]Parler à *Jandria* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 30)[TAR4091-]
-[A Warrior][OC][L 58.72,34.9 Darnassus]Parler à *Arias'ta Chantelame* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 30)[TAR4087-]
+[A Warrior][OC][L 58.72,34.9 Darnassus]Parler à *Arias'ta Bladesinger* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 30)[TAR4087-]
 [G 61.78,39.18 Darnassus]Parler à *Thyn'tel Tisselame* \\ Rendre [QT1037 Velinde Starsong] \\ Accepter [QA1038 Les effets personnels de Velinde]
 [G 62.29,83.29 Darnassus]Monter dans le baraquement des Sentinelles et traverser le pont suspendu \\ Ouvrir *Placard de Velinde*. Le fouiller pour *Journal de Velinde* \\ [QC1038,1 Les effets personnels de Velinde]
 [G 61.78,39.18 Darnassus]Parler à *Thyn'tel Tisselame* \\ Rendre [QT1038 Les effets personnels de Velinde] \\ Accepter [QA1039 Le port des Tarides]

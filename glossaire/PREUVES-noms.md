@@ -5,7 +5,7 @@ quand le nom seul n'existe pas dans les bases, on cherche une entité qui le con
 (« Scalding Whelp ») et son nom français donne le mot (« Dragonnet »). Le JSON du glossaire ne porte
 pas de commentaire, d'où ce fichier : c'est la trace de la vérification.
 
-couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`, `noms-58.json`, `noms-59.json`, `noms-60.json`, `noms-61.json`, `noms-62.json`
+couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`, `noms-58.json`, `noms-59.json`, `noms-60.json`, `noms-61.json`, `noms-62.json`, `noms-63.json`, `noms-64.json`, `noms-65.json`, `noms-66.json`, `noms-67.json`, `noms-68.json`
 
 Les lots antérieurs (`noms-05` à `noms-47`) précèdent cette trace et n'y figurent pas : leurs noms
 viennent des bases Guidelime ou d'un appariement par identifiant, sans forme composée à citer.
@@ -347,6 +347,36 @@ PNJ de vol de l'Alliance, cf. `Le Maître des gryphons Talonaxe`), `Guardians` -
 `Sully McCleary` devient **Sully McLeary** : le client écrit `McLeary`, comme `Benny Blaanco` et
 `Daewyn Lame-chantante` corrigent deux fautes du guide amont.
 
+## Noms des quetes de donjon (noms-63, noms-64)
+
+Formes abregées par le guide ; la forme composée dit la valeur retenue. Forever garde le prénom
+(`Bath'rah`, `Tinkee`, `Leonid`, `Tirion`) ou le nom anglais, là où les bases frFR de Guidelime
+traduisent (`Tinkee Steamboil` -> « Brikolette Toutevapeur » sur Wowhead /forever/ : **Tinkee**).
+
+| Nom du guide | Forme composée vérifiée | Preuve | Nom frFR du client |
+|---|---|---|---|
+| `Bath'rah` | Bath'rah the Windwatcher (prénom seul) | `creature` des bases Guidelime | Bath'rah la Vigie des vents |
+| `Tinkee` | Tinkee Steamboil (Wowhead Forever) | `wowhead.json` | Tinkee |
+| `Leonid` | Leonid Barthalomew the Revered (prénom seul) | `creature` des bases Guidelime | Leonid Barthalomew le Révéré |
+| `Tirion` | Tirion Fordring (prénom seul) | `creature` des bases Guidelime | Tirion Fordring |
+| `Risen Sentries` | Risen Sentry (Wowhead Forever) | `npc:258792` | Factionnaire ressuscité |
+| `Saltseer pirates` | Saltseer Coroner (Wowhead Forever) | `npc:260353` | Légiste sel-augure |
+| `Darkmaster Gandling's` | Darkmaster Gandling (nom seul) | `npc:1853` | Sombre Maître Gandling |
+| `Ras Frostwhisper's` | Ras Frostwhisper (nom seul) | `creature` des bases Guidelime | Ras Murmegivre |
+| `Archivist Galford's` | Archivist Galford (nom seul) | `creature` des bases Guidelime | Archiviste Galford |
+| `Krastinov's` | Doctor Theolen Krastinov (nom seul) | `creature` des bases Guidelime | Docteur Theolen Krastinov |
+| `Deeds` | The Deed to Southshore (pluriel du guide) | `item` des bases Guidelime | Titre de propriété d’Austrivage |
+| `(Balnazzar)` | Head of Balnazzar (nom entre parentheses) | `item` des bases Guidelime | Tête de Balnazzar |
+| `Gopher` | Snufflenose Gopher (Wowhead Forever) | `npc:4781` | Ecureuil Sniffetarin |
+| `Mebok` | Mebok Mizzyrix (prénom seul) | `creature` des bases Guidelime | Mebok Mizzyrix |
+| `Timbermaw Hold` | Timbermaw Shaman (faction) | `creature` des bases Guidelime | Chaman Grumegueule |
+| `Auctioneer` | Auctioneer Beardo (titre seul) | `creature` des bases Guidelime | Commissaire-priseur Beardo |
+| `Lorgalis' Manuscript` | Lorgalis Manuscript (apostrophe du guide) | `item` des bases Guidelime | Manuscrit de Lorgalis |
+| `Willix` | Willix the Importer (prénom seul) | `creature` des bases Guidelime | Willix l’Importateur |
+
+Les 56 prenoms du lot `noms-65.json` sont traces dans la section « Formes composees des prenoms »
+plus bas, qui donne la valeur livree.
+
 ## Formes du client tranchées par le mainteneur (noms-05, noms-28)
 
 | Nom du guide | Retenu | Preuve |
@@ -429,6 +459,10 @@ Le client lui-même nomme quatre de ces points autrement sur la carte que dans l
 | `Ratchet` | Ratchet, les Tarides | Cabestan |
 | `Feathermoon` | Feathermoon, Feralas | Bastion de Pennelune |
 | `Everlook` | Long-guet, Berceau-de-l'Hiver | Long-Guet |
+| `Astranaar` | Astranaar, Orneval | Astranaar |
+| `Chillwind Camp` | Camp du Noroît, Maleterres de l'Ouest | Camp du Noroît |
+| `Menethil Harbor` | Port de Menethil, les Paluns | Port de Menethil |
+| `Thelsamar` | Thelsamar, Loch Modan | Thelsamar |
 
 C'est le nom du taxi qui est retenu : c'est celui que le joueur lit et clique dans la fenêtre de vol,
 et lui seul résout vers le maître de vol (`getFlightmasterByPlace`, puis `isFlightmasterMatch`
@@ -439,3 +473,158 @@ de la destination. La prose du guide, elle, garde le nom de la carte (« Sombre-
 
 `Hair` → **Cheveux** et `Feared` → **Effrayé** : aucun composé du client ne porte ces mots seuls, la
 traduction ne prête pas à confusion (état pour `Feared`, comme `Polymorphed`).
+
+## Libellés de quêtes de donjon (contenu Forever, sans entité)
+
+Ces noms de la prose des quêtes de donjon n'ont aucune entité côté client frFR (Wowhead ne renvoie
+que des `[DNT]` pour les lieux de Shaper's Terrace) : la traduction est descriptive, comme pour les
+noms communs ci-dessus. `Hibernated` → **Hiberné** est un état, `Orcs` → **Orcs** et
+`Hunter trainer` → **maître des chasseurs** sont des noms communs (cf. « maître démoniste »).
+
+- `Western Gates` → **Portes de l'Ouest**
+- `Unearthed Stone Watcher` → **Gardien de pierre déterré**
+- `Regrowth Vestibule` → **Vestibule de la repousse**
+- `Pillar of Assimilation` → **Pilier d'assimilation**
+- `Challenge to Urok` → **Défi d'Urok** (tas cliquable des vagues d'ogres de LBRS)
+- `Buckets of Grapes` → **Seaux de raisins** : seau de vendanges de la quête « Les vendanges de Milly », absent des bases
+- `Timbermaw Hold` → **Tribu des Grumegueules** : la faction de l'onglet de réputation, le client
+  nomme ses membres « Chaman Grumegueule » et la zone « Repaire des Grumegueules »
+
+Lot `noms-66.json` (route Mage AoE) : les prenoms abreges par le guide gardent la forme du client
+(`Salma`, `Lewis`, `Beldin`, `Elissa`, `Lamar`, `Loslor`), `Gramma` -> **Mamie** (Gramma Stonefield,
+« Mamie Champierreux ») et `Grunts` -> **Grunt** (Blackrock Grunt, « Grunt Rochenoire ») ; les rangs
+de sort abreges suivent le nom du sort (« Invocation d'eau » + `r2`/`r3`). Sans entite : `Cloth Belt`
+-> **Ceinture en étoffe** (cf. Thin Cloth Belt, « Ceinture en étoffe légère »), `Increased Movespeed`
+-> **Vitesse de déplacement accrue** et `Tremor` -> **Secousse** (capacites de monstres), et
+`Furlbrow’s Deed` -> **Titre de propriété de Froncebouille** (le guide ecrit l apostrophe
+typographique, la base porte l apostrophe ASCII).
+
+Clés du lot `noms-66.json` : `Conjure Water r2`, `Conjure Water r3`, `Mist Veil Lockbox`, `Mountaineers`, `Silver Dawning Lockbox`.
+
+Lot `noms-63.json`, `noms-65.json`, `noms-66.json`, `noms-67.json`, `noms-68.json` : Wowhead /forever/ et le dump client
+montrent que Forever garde en anglais les noms de famille que les bases frFR de Guidelime
+traduisaient (retail). Les formes courtes suivent donc le client, pas la base :
+
+- `Tinkee` -> **Tinkee** (Wowhead : Tinkee Steamboil -> Tinkee Steamboil)
+- `Barleybrew` -> **Barleybrew** (Rejold Barleybrew), `Ironband` -> **Ironband**
+  (Prospector Ironband), `Wizbang` -> **Wizbang** (Wizbang Cranktoggle),
+  `Grimbooze` -> **Grimbooze** (Grimbooze Thunderbrew), `Remtravel` -> **Remtravel**
+  (Prospector Remtravel), `Stonebrow` -> **Stonebrow** (Foreman Stonebrow)
+- `Stormpike` -> **Foudrepique**, `Gramma` -> **Mamie** et `Ma` -> **Maman** restent traduits :
+  Wowhead /forever/ donne « Montagnard Foudrepique », « Mamie Stonefield », « Maman Stonefield »
+- `Gahz'ridian Detector` -> **Détecteur Gahz'ridian** (Wowhead `item:9978`) : le dump le donnait
+  aussi, mais son nom anglais n'est adosse a aucun identifiant des bases, le garde-fou du build
+  l'ecarte, d'ou l'entree manuelle
+
+## Formes composees des prenoms (lues sur Wowhead /forever/)
+
+Le guide ecrit le prenom seul ; la forme composee tranche la valeur, et elle est lue sur
+Wowhead /forever/ (options `--tous` et `--liste` de `wowhead_names.py`). Forever garde le nom
+de famille en anglais, sauf `Foudrepique`, `Mamie`, `Maman`, `Stonefield` et `Froncebouille`.
+
+| Nom du guide | Forme composee | Source | Nom frFR du client |
+|---|---|---|---|
+| `Aldren` | Aldren Cordon (prénom seul) | `creature` des bases Guidelime | Aldren Cordon |
+| `Glynda` | Sentinel Glynda Nal'shea (prénom seul) | `creature` des bases Guidelime | Sentinelle Glynda Nal'Shea |
+| `Alanndarian` | Alanndarian Nightsong (Wowhead Forever) | `wowhead.json` | Alanndarian Nightsong |
+| `Argos` | Argos Nightwhisper (Wowhead Forever) | `wowhead.json` | Argos Nightwhisper |
+| `Ariena` | Ariena Stormfeather (Wowhead Forever) | `wowhead.json` | Ariena Stormfeather |
+| `Balthule` | Balthule Shadowstrike (Wowhead Forever) | `wowhead.json` | Balthule Shadowstrike |
+| `Barin` | Senator Barin Redstone (Wowhead Forever) | `wowhead.json` | Sénateur Barin Redstone |
+| `Barithras` | Barithras Moonshade (Wowhead Forever) | `wowhead.json` | Barithras Moonshade |
+| `Barleybrew` | Rejold Barleybrew (Wowhead Forever) | `wowhead.json` | Rejold Barleybrew |
+| `Baros` | Baros Alexston (Wowhead Forever) | `wowhead.json` | Baros Alexston |
+| `Bernice` | "Auntie" Bernice Stonefield (Wowhead Forever) | `wowhead.json` | "Tatie" Bernice Stonefield |
+| `Cerellean` | Cerellean Whiteclaw (Wowhead Forever) | `wowhead.json` | Cerellean Whiteclaw |
+| `Daryl` | Daryl Riknussun (Wowhead Forever) | `wowhead.json` | Daryl Riknussun |
+| `Eagan` | Eagan Peltskinner (Wowhead Forever) | `wowhead.json` | Eagan le tanneur |
+| `Elaine` | Elaine Carevin (Wowhead Forever) | `wowhead.json` | Elaine Carevin |
+| `Falkhaan` | Falkhaan Isenstrider (Wowhead Forever) | `wowhead.json` | Falkhaan Isenstrider |
+| `Furen` | Furen Longbeard (Wowhead Forever) | `wowhead.json` | Furen Longbeard |
+| `Gershala` | Gershala Nightwhisper (Wowhead Forever) | `wowhead.json` | Gershala Nightwhisper |
+| `Golnir` | Golnir Bouldertoe (Wowhead Forever) | `wowhead.json` | Golnir Bouldertoe |
+| `Gramma` | Gramma Stonefield (Wowhead Forever) | `wowhead.json` | Mamie Stonefield |
+| `Grimand` | Grimand Elmore (Wowhead Forever) | `wowhead.json` | Grimand Elmore |
+| `Gryan` | Gryan Stoutmantle (Wowhead Forever) | `wowhead.json` | Gryan Stoutmantle |
+| `Gubber` | Gubber Blump (Wowhead Forever) | `wowhead.json` | Gubber Blump |
+| `Gwennyth` | Gwennyth Bly'Leggonde (Wowhead Forever) | `wowhead.json` | Gwennyth Bly'Leggonde |
+| `Hegnar` | Hegnar Rumbleshot (Wowhead Forever) | `wowhead.json` | Hegnar Rumbleshot |
+| `Ironband` | Prospector Ironband (Wowhead Forever) | `wowhead.json` | Prospecteur Ironband |
+| `Jern` | Jern Hornhelm (Wowhead Forever) | `wowhead.json` | Jern Hornhelm |
+| `Ma` | Ma Stonefield (Wowhead Forever) | `wowhead.json` | Maman Stonefield |
+| `Magmar` | Magmar Fellhew (Wowhead Forever) | `wowhead.json` | Magmar Fellhew |
+| `Marleth` | Marleth Barleybrew (Wowhead Forever) | `wowhead.json` | Marleth Barleybrew |
+| `Martie` | Martie Jainrose (Wowhead Forever) | `wowhead.json` | Martie Jainrose |
+| `Maybell` | Maybell Maclure (Wowhead Forever) | `wowhead.json` | Maybell Maclure |
+| `Mehr` | Senator Mehr Stonehallow (Wowhead Forever) | `wowhead.json` | Sénateur Mehr Stonehallow |
+| `Milly` | Milly Osworth (Wowhead Forever) | `wowhead.json` | Milly Osworth |
+| `Milton` | Milton Sheaf (Wowhead Forever) | `wowhead.json` | Milton Sheaf |
+| `Morgan` | Morgan Pestle (Wowhead Forever) | `wowhead.json` | Morgan Pestle |
+| `Osric` | Osric Strang (Wowhead Forever) | `wowhead.json` | Osric Strang |
+| `Ragnar` | Ragnar Thunderbrew (Wowhead Forever) | `wowhead.json` | Ragnar Thunderbrew |
+| `Rejold` | Rejold Barleybrew (Wowhead Forever) | `wowhead.json` | Rejold Barleybrew |
+| `Remtravel` | Prospector Remtravel (Wowhead Forever) | `wowhead.json` | Prospecteur Remtravel |
+| `Remy` | Remy "Two Times" (Wowhead Forever) | `wowhead.json` | Remy "Deux fois" |
+| `Sara` | Sara Timberlain (Wowhead Forever) | `wowhead.json` | Sara Timberlain |
+| `Senir` | Senir Whitebeard (Wowhead Forever) | `wowhead.json` | Senir Whitebeard |
+| `Stonebrow` | Foreman Stonebrow (Wowhead Forever) | `wowhead.json` | Contremaître Stonebrow |
+| `Stormpike` | Mountaineer Stormpike (Wowhead Forever) | `wowhead.json` | Montagnard Foudrepique |
+| `Tannok` | Tannok Frosthammer (Wowhead Forever) | `wowhead.json` | Tannok Frosthammer |
+| `Tharek` | Tharek Blackstone (Wowhead Forever) | `wowhead.json` | Tharek Blackstone |
+| `Tharnariun` | Tharnariun Treetender (Wowhead Forever) | `wowhead.json` | Tharnariun Treetender |
+| `Thundris` | Thundris Windweaver (Wowhead Forever) | `wowhead.json` | Thundris Windweaver |
+| `Tinkee` | Tinkee Steamboil (Wowhead Forever) | `wowhead.json` | Tinkee Steamboil |
+| `Tommy` | Tommy Joe Stonefield (Wowhead Forever) | `wowhead.json` | Tommy Joe Stonefield |
+| `Tundra` | Tundra MacGrann (Wowhead Forever) | `wowhead.json` | Tundra MacGrann |
+| `Tysha` | Sentinel Tysha Moonblade (Wowhead Forever) | `wowhead.json` | Sentinelle Tysha Moonblade |
+| `Verna` | Verna Furlbrow (Wowhead Forever) | `wowhead.json` | Verna Froncebouille |
+| `Verner` | Verner Osgood (Wowhead Forever) | `wowhead.json` | Verner Osgood |
+| `Vidra` | Vidra Hearthstove (Wowhead Forever) | `wowhead.json` | Vidra Hearthstove |
+| `Viktori` | Viktori Prism'Antras (Wowhead Forever) | `wowhead.json` | Viktori Prism'Antras |
+| `Wizbang` | Wizbang Cranktoggle (Wowhead Forever) | `wowhead.json` | Wizbang Cranktoggle |
+| `Yanni` | Yanni Stoutheart (Wowhead Forever) | `wowhead.json` | Yanni Stoutheart |
+
+Lot `noms-67.json` : deux objectifs de quete de Riverglades (Forever) que le client ne nomme pas
+(le dump rend une valeur vide) et que Wowhead ne connait pas comme objets : traduction descriptive,
+comme les libelles de Shaper's Terrace. `Crystal` -> **Cristal** (objectif de « Preuve profitable »,
+`quest:95934`) et `Volcanic Vents` -> **Évents volcaniques** (objectif de « Du gaz en or »,
+`quest:96063`).
+## Bilan des noms passes en anglais (dump du 24/12, PNJ compris)
+
+Forever garde en anglais des noms de famille que les bases frFR de Guidelime traduisent ; le guide
+les rend donc en anglais. Le dump client du 24/12 (objets 493/494, quetes 1937/1940, **PNJ 367/367**
+via `NpcDB.name` de QuestieDB — le client n'expose aucune API de nom de PNJ) confronte les 131 noms
+concernes :
+
+- **105 confirmes par le client** (le nom francais du client est le nom anglais) : Dungar Longdrink,
+  Felnok Steelspring, Flint Shadowmore, Hemet Nesingwary, Kayneth Stillwind, Kharan Mighthammer,
+  Morbent Fel, Nessa Shadowsong, Rellian Greenspyre, Rhapsody Shindigger, Ribbly Screwspigot,
+  Thadius Grimshade, Thundris Windweaver, Vorlus Vilehoof, Evoroot, Thunder Ale, Ariena Stormfeather,
+  Yanni Stoutheart, Belandiel Longvol… (liste complete dans `machine/client.json`).
+- **0 contredit** : aucune valeur n'a eu a etre corrigee dans `correction/noms-verifies.json`.
+- **26 sans valeur client** : les formes composees de prenoms que les guides ne citent jamais avec
+  un identifiant (`Gryan Stoutmantle`, `Wizbang Cranktoggle`, `Tinkee Steamboil`, `Rejold Barleybrew`…).
+  Elles restent sur Wowhead /forever/ (section « Formes composees des prenoms »).
+
+Le client traduit aussi les titres (« Barkeep Dobbins » -> « Dobbins le tavernier », « Innkeeper
+Zizplink » -> « Aubergiste Zizplink ») : le dump les porte, ils passent devant les bases.
+
+Lot `noms-68.json` : mots generiques du guide que le dump avait accroches a un autre objet par un
+vote de ligne (`Chest` -> « Butin de Lamora », `Clam` -> « Chapeau de Robbie », `Key` -> « Cle de
+Cozzle », `Seeds` -> « Graine de zephyr », `Potions` -> « Manuel : Bandage en tisse-mage »,
+`Scrolls` -> « Manuel : Bandage epais en soie », `Scourgestones` -> « Brevet de l'Aube d'argent »,
+`Druids` -> « Druides blesses soignes », `Ve'han` -> « Baton de la montagne », `Lunaclaw` ->
+« Poussiere de lune cenarienne »). Traduction retenue, verifiee sur Wowhead /forever/ quand
+l'entite existe : `Lunaclaw` -> **Lunegriffe** (`npc:12138`), `Scourgestones` -> **Pierres du
+Fleau** (`item:12843`, « Pierre du Fleau des corrupteurs »), `Ve'han` -> **Ve'han** (« Corne de
+Ve'han », `item:275736`). `Bloodied Insignias` -> **Insignes ensanglantes** : le titre de quete
+singulier (`Insigne ensanglante`, `quest:95195`) ne se resout pas au pluriel que le guide ecrit.
+
+### Contre-verification : ces noms anglais sont bien ceux du client
+
+Le dump des PNJ passe par QuestieDB : on a verifie que les 112 noms ou le client rend l'anglais la ou
+une base frFR de Guidelime donnait du francais ne sont pas un repli de QuestieDB en anglais. Chacun a
+ete interroge sur Wowhead /forever/ frFR (`nether.wowhead.com/forever/tooltip/npc/<id>/frFR`, identifiant
+lu dans le dump) : **98 identiques, 0 different, 14 sans reponse** (identifiant absent du dump pour ce
+nom). Exemple : `npc:829` -> « Adlin Pridedrift », `npc:5114` -> « Bilban Tosslespanner », `npc:2461`
+-> « Bailey Stonemantle », `npc:7823` -> « Bera Stonehammer ».

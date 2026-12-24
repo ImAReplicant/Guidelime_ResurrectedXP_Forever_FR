@@ -8,7 +8,7 @@ Guidelime.registerGuide([==[
 [A Warrior][G 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ Rendre [QT1791 La Vigie des vents] \\ Accepter [QA1712 Cyclonien]
 [A Warrior][G 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ Accepter [QA1712 Cyclonien]
 [A Warrior][A Softcore][OC]Mourir volontairement et réapparaître à Austrivage \\ (ignorer si vous êtes déjà à Forgefer)[TAR6491-]
-[A Warrior][A Hardcore][OC][L 42.92,85.06 Western Plaguelands]Parler à *Bibilfaz Siffleplume* \\ Prendre le vol vers [F]Austrivage \\ (ignorer si vous êtes déjà à Forgefer)[TAR12596-]
+[A Warrior][A Hardcore][OC][L 42.92,85.06 Western Plaguelands]Parler à *Bibilfaz Featherwhistle* \\ Prendre le vol vers [F]Austrivage \\ (ignorer si vous êtes déjà à Forgefer)[TAR12596-]
 [A Warrior][OC][L 50.57,69.7 Hillsbrad Foothills]Se rendre au quai d'Austrivage. Prendre le bateau pour Sombrivage \\ Monter votre *Secourisme* en attendant \\ (ignorer si vous êtes déjà à Forgefer)
 [A Mage][OC]Se téléporter à Darnassus \\ (uniquement si vous connaissez Téléportation : Darnassus)
 [A Mage][OC][L 29.47,41.4 Darnassus]Traverser le portail violet vers le village de Rut'theran
@@ -19,7 +19,7 @@ Guidelime.registerGuide([==[
 [A Warrior][OC]Prendre le bateau pour Sombrivage
 [A Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][G 22.61,56.08 Stormwind City]Prendre le bateau pour Sombrivage \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses)
 [A Mage][OC][L 22.61,56.08 Stormwind City]Prendre le bateau pour Sombrivage \\ (ignorer si vous êtes déjà en Désolace) \\ (ignorer si vous êtes déjà aux Serres-Rocheuses) \\ (uniquement si vous êtes à Hurlevent)
-[OC][L 36.34,45.57 Darkshore]Depuis Auberdine, parler à *Caylais Plumelune* \\ Prendre le vol vers le pic des Serres-Rocheuses \\ Si vous avez volé avec *Vesprystus*, continuer aux Serres-Rocheuses.[TAR3841-]
+[OC][L 36.34,45.57 Darkshore]Depuis Auberdine, parler à *Caylais Moonfeather* \\ Prendre le vol vers le pic des Serres-Rocheuses \\ Si vous avez volé avec *Vesprystus*, continuer aux Serres-Rocheuses.[TAR3841-]
 [OC][L 50.29,52.94 Stonetalon Mountains]Monter par le chemin de terre au nord de la retraite du Rocher-du-Soleil
 [OC][L 40.75,52.58 Stonetalon Mountains]Cliquer sur *Litière de poche* sur la caisse \\ Rendre [QT79192 Tort-tue] \\ Accepter [QA79980 Décaniller]
 [OC][L 40.19,50.8 Stonetalon Mountains]Suivre le sentier à travers les montagnes
@@ -55,7 +55,7 @@ Guidelime.registerGuide([==[
 [G 66.44,11.81 Desolace]Parler à *Vahlarriel Tueur-de-démons* \\ Rendre [QT1465 La recherche de Vahlarriel] \\ Accepter [QA1438 La recherche de Vahlarriel] \\ Accepter [QA97284 La vengeance de Vahlarriel]
 [G 71.6,45.6 Desolace]Tuer *Kolkar*. Les fouiller pour leurs *Charmes* \\ [QC1384,1 Raid sur les Kolkar]
 [G 62.31,38.96 Desolace]Parler à *Bibbly F'ibulleur* \\ Accepter [QA5501 Collectionneur d'os]
-[OC]Tuer *Augures de la Lame ardentes*, *Saccageurs de la Lame ardentes*, *Adeptes de la Lame ardentes* et *Gangreliges de la Lame ardentes* \\ [QC97284,1 La vengeance de Vahlarriel] \\ [QC97284,2 La vengeance de Vahlarriel] \\ [QC97284,3 La vengeance de Vahlarriel] \\ [QC97284,4 La vengeance de Vahlarriel]
+[OC]Tuer *Augures de la Lame ardente*, *Saccageurs de la Lame ardente*, *Adeptes de la Lame ardente* et *Gangreliges de la Lame ardente* \\ [QC97284,1 La vengeance de Vahlarriel] \\ [QC97284,2 La vengeance de Vahlarriel] \\ [QC97284,3 La vengeance de Vahlarriel] \\ [QC97284,4 La vengeance de Vahlarriel]
 [OC][G 55.75,28.88,110 Desolace]Se rendre à la forteresse de la Hache-tonnerre
 [G 55.17,30.15 Desolace]Monter dans la tour de guet \\ Tuer *Prophète de la Lame ardente* au sommet de la tour. Le fouiller pour *Sceptre* \\ Il n'y a peut-être qu'un seul *Prophète de la Lame ardente*. Vous devrez peut-être attendre un respawn \\ [QC5741,1 Sceptre de lumière]
 [OC][G 55.31,27.45,25 Desolace]Entrer dans la forteresse principale
@@ -66,19 +66,19 @@ Guidelime.registerGuide([==[
 [OC][G 54.86,26.12 Desolace]Parler à *Dalinda Malem* \\ Rendre [QT1439 À la recherche de Tyranis]
 [G 54.86,26.12 Desolace]Parler à *Dalinda Malem* \\ Cela lancera une quête d'escorte \\ Accepter [QA1440 Le retour vers Vahlarriel] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 58.26,30.94 Desolace]Sortir de la forteresse de la Hache-tonnerre en sécurité avec *Dalinda Malem* \\ [QC1440,1 Le retour vers Vahlarriel]
-[G 54.2,30.4,50 Desolace]Tuer *Augures de la Lame ardentes*, *Saccageurs de la Lame ardentes*, *Adeptes de la Lame ardentes* et *Gangreliges de la Lame ardentes* \\ [QC97284,1 La vengeance de Vahlarriel] \\ [QC97284,2 La vengeance de Vahlarriel] \\ [QC97284,3 La vengeance de Vahlarriel] \\ [QC97284,4 La vengeance de Vahlarriel]
+[G 54.2,30.4,50 Desolace]Tuer *Augures de la Lame ardente*, *Saccageurs de la Lame ardente*, *Adeptes de la Lame ardente* et *Gangreliges de la Lame ardente* \\ [QC97284,1 La vengeance de Vahlarriel] \\ [QC97284,2 La vengeance de Vahlarriel] \\ [QC97284,3 La vengeance de Vahlarriel] \\ [QC97284,4 La vengeance de Vahlarriel]
 [G 38.88,27.16 Desolace]Parler à *Azore Aldamort* \\ Rendre [QT5741 Sceptre de lumière] \\ Accepter [QA6027 Le Livre des Anciens]
 [OC]Tuer *Ondulames maudits*. Les fouiller pour *Clé d'or de Rackmore* \\ [QC6161,2 Revendiquer le trésor de Rackmore !]
-[OC]Tuer *Chasses-marée Ondulames* et *Sorcières des mers Ondulames*. Les fouiller pour *Sacoche de Karnitol* \\ [QC1456,1 L'épave de Karnitol]
+[OC]Tuer *Chasses-marée Ondulames* et *Sorcières des mers Ondulame*. Les fouiller pour *Sacoche de Karnitol* \\ [QC1456,1 L'épave de Karnitol]
 [OC][G 30.12,10.42,225 Desolace]Nager jusqu'à l'île de Ranazjar
-[G 28.25,6.67 Desolace]Cliquer sur *Statue de serpent* pour invoquer *Seigneur Kragaru* \\ Tuer *Seigneur Kragaru*. Le fouiller pour *Livre des Anciens* \\ [QC6027,1 Le Livre des Anciens]
-[G 30.8,8 Desolace]Tuer *Chasses-marée Ondulames* et *Sorcières des mers Ondulames*. Les fouiller pour *Sacoche de Karnitol* \\ Vous pouvez aussi trouver *Chasses-marée Ondulames* et *Sorcières des mers Ondulames* dans l'eau \\ [QC1456,1 L'épave de Karnitol]
+[G 28.25,6.67 Desolace]Cliquer sur *Statue de serpent* pour invoquer *Seigneur Kragaru* \\ Tuer *Seigneur Kragaru*. Le fouiller pour *Le Livre des Anciens* \\ [QC6027,1 Le Livre des Anciens]
+[G 30.8,8 Desolace]Tuer *Chasses-marée Ondulames* et *Sorcières des mers Ondulame*. Les fouiller pour *Sacoche de Karnitol* \\ Vous pouvez aussi trouver *Chasses-marée Ondulames* et *Sorcières des mers Ondulame* dans l'eau \\ [QC1456,1 L'épave de Karnitol]
 [G 30.8,8 Desolace]Tuer *Ondulames maudits*. Les fouiller pour *Clé d'or de Rackmore* \\ [QC6161,2 Revendiquer le trésor de Rackmore !]
 [G 30,8.71 Desolace]Cliquer sur *Coffre de Rackmore* au sol \\ Rendre [QT6161 Revendiquer le trésor de Rackmore !]
 [G 38.88,27.16 Desolace]Parler à *Azore Aldamort* \\ Rendre [QT6027 Le Livre des Anciens]
 [G 36.23,79.25 Desolace]Parler à *Uthek la Sage* \\ Rendre [QT1384 Raid sur les Kolkar] \\ Accepter [QA1370 Voleur de viande]
 [OC]Fouiller *Os de kodo* autour du cimetière \\ Les fouiller peut faire apparaître *Apparitions de kodo*. Les *Apparitions de kodo* ne lâchent pas *Os de kodo* \\ [QC5501,1 Collectionneur d'os]
-[G 51.67,58.24 Desolace][L 60.86,61.86 Desolace]Utiliser *Kombobulateur kodo* sur *Anciens kodos* et *Kodos mourants*. Les ramener à *Smeed* \\ Vous ne pouvez rapporter qu'un *Kodo dompté* à la fois \\ Parler à *Kodo dompté* une fois ramené à *Smeed* \\ [QC5561,1 Le rassemblement des kodos] \\ (ignorer si vous êtes au-dessus du niveau 36 : cocher l'étape)[UI13892-]
+[G 51.67,58.24 Desolace][L 60.86,61.86 Desolace]Utiliser *Kombobulateur Kodo* sur *Anciens kodos* et *Kodos mourants*. Les ramener à *Smeed* \\ Vous ne pouvez rapporter qu'un *Kodo dompté* à la fois \\ Parler à *Kodo dompté* une fois ramené à *Smeed* \\ [QC5561,1 Le rassemblement des kodos] \\ (ignorer si vous êtes au-dessus du niveau 36 : cocher l'étape)[UI13892-]
 [G 52.5,58.56 Desolace]Fouiller *Os de kodo* autour du cimetière \\ Les fouiller peut faire apparaître *Apparitions de kodo*. Les *Apparitions de kodo* ne lâchent pas *Os de kodo* \\ [QC5501,1 Collectionneur d'os]
 [OC][G 60.86,61.86 Desolace]Parler à *Smeed Fouillevis* \\ Rendre [QT5561 Le rassemblement des kodos]
 [OC]Si vous êtes au-dessus du niveau 36 et que *Le rassemblement des kodos* est encore inachevée, l'abandonner \\ (si Guidelime réaffiche la ligne précédente qui accepte *Le rassemblement des kodos* après que vous l'ayez abandonnée : cocher cette ligne)
@@ -96,7 +96,7 @@ Guidelime.registerGuide([==[
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1459 Des réactifs pour les Récupérateurs]
 [G 66.74,10.87 Desolace]Parler à *Caporal Melkins* \\ Rendre [QT1387 La prime aux centaures]
 [G 66.44,11.81 Desolace]Parler à *Vahlarriel Tueur-de-démons* \\ Rendre [QT1440 Le retour vers Vahlarriel] \\ Rendre [QT97284 La vengeance de Vahlarriel]
-[L 64.66,10.54 Desolace][TAR6706-]Parler à *Baritanas Ruisseciel* \\ Prendre le vol vers [F Gadgetzan]
+[L 64.66,10.54 Desolace][TAR6706-]Parler à *Baritanas Skyriver* \\ Prendre le vol vers [F Gadgetzan]
 [OC][G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes
 [G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Rendre [QT1112 Les pièces détachées de Kravel]
 [G 80.18,75.88 Thousand Needles]Parler à *Pozzik* \\ Rendre [QT1183 Mécénat gobelin] \\ Accepter [QA1186 Le dix-huitième pilote]
@@ -106,6 +106,6 @@ Guidelime.registerGuide([==[
 [G 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Accepter [QA1106 Martek l'Exilé]
 [G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Accepter [QA1115 Le marchand de rumeurs]
 [OC][G 51.01,29.34 Tanaris]Aller à l'endroit indiqué
-[OC][L 51.01,29.34 Tanaris]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers [F]Cabestan[TAR7823-]
+[OC][L 51.01,29.34 Tanaris]Parler à *Bera Stonehammer* \\ Prendre le vol vers [F]Cabestan[TAR7823-]
 [OC][G 63.74,38.66 The Barrens]Prendre le bateau vers la baie du Butin
 ]==], "RestedXP Forever Speedrun (A) FR")

@@ -14,7 +14,7 @@ Guidelime.registerGuide([==[
 [A Druid][OC][G 48,67.2 Moonglade]Aller à l'endroit indiqué
 [A Druid][OC][L 48,67.2 Moonglade]Parler à *Sindrayl* \\ Prendre le vol vers [F]Berceau-de-l'Hiver[TAR10897-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F]Baie du Butin[TAR352-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le vol vers [F]Baie du Butin[TAR352-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 25.8,73.1 Stranglethorn Vale]Prendre le bateau vers Cabestan
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 63.08,37.16 The Barrens]Aller à l'endroit indiqué
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 63.08,37.16 The Barrens]Parler à *Bragok* \\ Prendre le vol vers Berceau-de-l'Hiver[TAR16227-]
@@ -22,17 +22,17 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][L 59.6,18 Winterspring]Lancer *Apprivoiser une bête* sur un *Hurleur du Berceau-de-l'Hiver* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 8)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [A Hunter][OC]Se rendre à Everlook
 [A Hunter][OC][L 60.39,37.92 Winterspring]Parler à *Azzleby* \\ Sortir votre familier[TAR11119-]
-[OC][L 61.45,36.97 Winterspring]Parler à *Izzy Fauchsou* \\ Retirer les objets suivants de votre banque : \\ *Lettre de Brikolette* \\ (uniquement si vous êtes sur Felnok Steelspring)[TAR13917-]
+[OC][L 61.45,36.97 Winterspring]Parler à *Izzy Coppergrab* \\ Retirer les objets suivants de votre banque : \\ *Lettre de Brikolette* \\ (uniquement si vous êtes sur Felnok Steelspring)[TAR13917-]
 [G 61.36,38.84 Winterspring]Parler à *Aubergiste Vizzie* \\ Lier votre pierre de foyer à [S Everlook][TAR11118-]
-[G 61.63,38.61 Winterspring]Parler à *Felnok Ressordacier* \\ Rendre [QT4808 Felnok Steelspring] \\ Accepter [QA4809 Cornes de Noroît]
+[G 61.63,38.61 Winterspring]Parler à *Felnok Steelspring* \\ Rendre [QT4808 Felnok Steelspring] \\ Accepter [QA4809 Cornes de Noroît]
 [A Hunter][G 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Accepter [QA969 Que la chance soit avec vous]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Accepter [QA969 Que la chance soit avec vous] \\ (quête de groupe : facultative, à ignorer en solo)
 [G 60.88,37.62 Winterspring]Parler à *Umi Sarcafroisse* \\ Accepter [QA3783 Yéti ? Y es-tu ?]
 [G 66.3,42.6 Winterspring]Tuer *Yétis Chardons de glace* et *Chardons de glace insoumis*. Les fouiller pour leur *Fourrure épaisse de yéti* \\ [QC3783,1 Yéti ? Y es-tu ?] \\ Si vous collectez *Cornes de Noroît*, fouiller les chillwinds et chimères proches pour *Cornes intactes de Noroît* en chemin. Rester sur la route des yétis.
 [G 60.88,37.62 Winterspring]Parler à *Umi Sarcafroisse* \\ Rendre [QT3783 Yéti ? Y es-tu ?] \\ Accepter [QA977 Yéti ? Y es-tu ?]
 [OC][G 68,37.71 Winterspring]Tuer *Chamans Tombes-hiver*, *Protecteurs Tombes-hiver* et *Ursas Tombes-hiver* \\ Abandonner cette quête si le village est trop bondé \\ [QC8464,1 Les Tombe-hiver s'agitent] \\ [QC8464,2 Les Tombe-hiver s'agitent] \\ [QC8464,3 Les Tombe-hiver s'agitent]
-[G 69.75,38.24 Winterspring]Tuer *Grand chef Tombe-hiver*. Le fouiller pour son *Journal mal écrit* \\ [QC5121,1 Le grand chef Tombe-hiver]
-[O][L 69.75,38.24 Winterspring]Si *Grand chef Tombe-hiver* a lâché *Journal mal écrit*, l'utiliser pour lancer la quête \\ Accepter [QA5123 Le dernier morceau][UI12842-]
+[G 69.75,38.24 Winterspring]Tuer *Le grand chef Tombe-hiver*. Le fouiller pour son *Journal mal écrit* \\ [QC5121,1 Le grand chef Tombe-hiver]
+[O][L 69.75,38.24 Winterspring]Si *Le grand chef Tombe-hiver* a lâché *Journal mal écrit*, l'utiliser pour lancer la quête \\ Accepter [QA5123 Le dernier morceau][UI12842-]
 [G 68,37.71 Winterspring]Tuer *Chamans Tombes-hiver*, *Protecteurs Tombes-hiver* et *Ursas Tombes-hiver* \\ Abandonner cette quête si le village est trop bondé \\ [QC8464,1 Les Tombe-hiver s'agitent] \\ [QC8464,2 Les Tombe-hiver s'agitent] \\ [QC8464,3 Les Tombe-hiver s'agitent]
 [OC][G 67.59,42.96,35 Winterspring]Passer par ce point de passage
 [OC][G 67.97,41.44,30 Winterspring]Entrer dans la grotte des yétis
@@ -46,13 +46,13 @@ Guidelime.registerGuide([==[
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Everlook] \\ Acheter nourriture/eau si nécessaire
 [G 60.88,37.62 Winterspring]Parler à *Umi Sarcafroisse* \\ Rendre [QT977 Yéti ? Y es-tu ?] \\ Accepter [QA5163 Yéti ? Y es-tu ?]
 [G 61.54,38.61 Winterspring]Utiliser *Yéti mécanique d'Umi* sur *Legacki* \\ [QC5163,1 Yéti ? Y es-tu ?][UI12928-]
-[O][L 61.63,38.61 Winterspring]Parler à *Felnok Ressordacier* \\ Rendre [QT4809 Cornes de Noroît]
+[O][L 61.63,38.61 Winterspring]Parler à *Felnok Steelspring* \\ Rendre [QT4809 Cornes de Noroît]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Rendre [QT969 Que la chance soit avec vous]
 [A Hunter][OC][L 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Rendre [QT969 Que la chance soit avec vous]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Abandonner Que la chance soit avec vous si vous ne l'avez pas terminée
 [A Hunter][OC]Abandonner Que la chance soit avec vous si vous ne l'avez pas terminée \\ (si Guidelime réaffiche la ligne précédente qui accepte *Que la chance soit avec vous* après que vous l'ayez abandonnée : cocher cette ligne)
 [O][L 61.45,36.97 Winterspring]Aller à l'endroit indiqué
-[O][L 61.45,36.97 Winterspring]Parler à *Izzy Fauchsou* \\ Retirer de votre banque : \\ *Lettre de Rabine* \\ *Griffes argentées* \\ *Coeur d'arbrefer* \\ *Cadavre de Trey Sancteforge* (si vous l'avez) \\ *Tête du seigneur des ténèbres Gangr'dan* (si vous l'avez)[TAR13917-]
+[O][L 61.45,36.97 Winterspring]Parler à *Izzy Coppergrab* \\ Retirer de votre banque : \\ *Lettre de Rabine* \\ *Griffes argentées* \\ *Coeur d'Arbrefer* \\ *Cadavre de Trey Sancteforge* (si vous l'avez) \\ *Tête du seigneur des ténèbres Gangr'dan* (si vous l'avez)[TAR13917-]
 [G 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT5121 Le grand chef Tombe-hiver]
 [O][L 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT5123 Le dernier morceau] \\ Accepter [QA5128 Paroles du Grand Chef]
 [OC][G 27.74,34.5 Winterspring]Parler à *Salfa* \\ Rendre [QT8464 Les Tombe-hiver s'agitent]
@@ -79,16 +79,16 @@ Guidelime.registerGuide([==[
 [OC][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Accepter [QA4507 Le pion prend la reine] \\ (uniquement si vous avez rendu Fiasco dans la jungle)
 [G 51.06,26.87 Tanaris]Utiliser *Yéti mécanique d'Umi* sur *Saupoudr* \\ [QC5163,2 Yéti ? Y es-tu ?][UI12928-]
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Accepter [QA4504 Ultra collant]
-[A Softcore][OC]Ouvrir *Fournitures d'Eridan* pour *Livre d'Aquor*, *Griffes argentées* et *Coeur d'arbrefer* \\ Récupérer [CI11169,1] \\ Récupérer [CI11172,11] \\ Récupérer [CI11173,1] \\ (uniquement si vous avez rendu Coeur d'argent)[UI11617-]
+[A Softcore][OC]Ouvrir *Fournitures d'Eridan* pour *Livre d'Aquor*, *Griffes argentées* et *Coeur d'Arbrefer* \\ Récupérer [CI11169,1] \\ Récupérer [CI11172,11] \\ Récupérer [CI11173,1] \\ (uniquement si vous avez rendu Coeur d'argent)[UI11617-]
 [A Softcore][OC][L 68.98,41.63 Tanaris]Se rendre à la crique des Rigger perdus \\ (uniquement si vous avez rendu Coeur d'argent)
 [A Softcore][OC][L 70.43,49.9 Tanaris]Utiliser *Livre d'Aquor* pour invoquer *Aquementas* au cercle d'invocation de pierre de la crique des Rigger perdus \\ (uniquement si vous avez rendu Coeur d'argent)[UI11617-][UI11169-]
 [A Softcore][OC][L 70.43,49.9 Tanaris]Tuer *Aquementas* \\ [QC4005,1 Aquementas][UI11617-][UI11169-]
-[A Hardcore][OC]Ouvrir *Fournitures d'Eridan* pour *Livre d'Aquor*, *Griffes argentées* et *Coeur d'arbrefer* \\ Récupérer [CI11169,1] \\ Récupérer [CI11172,11] \\ Récupérer [CI11173,1] \\ (uniquement si vous avez rendu Coeur d'argent)[UI11617-]
+[A Hardcore][OC]Ouvrir *Fournitures d'Eridan* pour *Livre d'Aquor*, *Griffes argentées* et *Coeur d'Arbrefer* \\ Récupérer [CI11169,1] \\ Récupérer [CI11172,11] \\ Récupérer [CI11173,1] \\ (uniquement si vous avez rendu Coeur d'argent)[UI11617-]
 [A Hardcore][OC][L 68.98,41.63 Tanaris]Se rendre à la crique des Rigger perdus \\ (uniquement si vous avez rendu Coeur d'argent)
 [A Hardcore][OC][L 70.43,49.9 Tanaris]Utiliser *Livre d'Aquor* pour invoquer *Aquementas* au cercle d'invocation de pierre de la crique des Rigger perdus \\ (uniquement si vous avez rendu Coeur d'argent)[UI11617-][UI11169-]
 [A Hardcore][OC][L 70.43,49.9 Tanaris]Tuer *Aquementas* \\ [QC4005,1 Aquementas][UI11617-][UI11169-]
-[OC][G 51.01,29.34,30 Tanaris]Retrouver *Bera Martel-de-pierre* à Gadgetzan. Si vous êtes allé à la crique des Rigger perdus, revenir au nord-ouest vers la ville.
-[L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers le cratère d'Un'Goro [F Refuge des Marshal]
+[OC][G 51.01,29.34,30 Tanaris]Retrouver *Bera Stonehammer* à Gadgetzan. Si vous êtes allé à la crique des Rigger perdus, revenir au nord-ouest vers la ville.
+[L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Stonehammer* \\ Prendre le vol vers le cratère d'Un'Goro [F Refuge des Marshal]
 [A Softcore][OC][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Rendre [QT4005 Aquementas] \\ Accepter [QA3961 L'aventure de Linken]
 [A Hardcore][OC][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Rendre [QT4005 Aquementas] \\ Accepter [QA3961 L'aventure de Linken]
 [A Softcore][OC][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3961 L'aventure de Linken] \\ Accepter [QA3962 C'est dangereux d'y aller seul]
@@ -122,7 +122,7 @@ Guidelime.registerGuide([==[
 [A Cooking285][G 51.89,39.16 Silithus]Parler à *Calandrath* \\ Rendre [QT8313 Partager la connaissance] \\ Accepter [QA8317 Un coup de main à la cuisine]
 [A Cooking285][OC]Tuer *Frappeurs térébrants*. Les fouiller pour leur *Viande de ver des sables* \\ Inutile de réunir tous les *Viande de ver des sables* maintenant \\ Récupérer 10x *Viande de ver des sables*
 [O]Tuer *Frappeurs térébrants* \\ Tuer *Glisseuses du sable*. Les fouiller pour leurs *Crocs de glisseuse du sable* \\ Tuer *Scorpides Cinglepierres*. Les fouiller pour leurs *Dards de scorpide* \\ [QC8280,1 Sécuriser les lignes d'approvisionnement] \\ [QC8277,2 Venin mortel du désert] \\ [QC8277,1 Venin mortel du désert]
-[G 63.72,48.98 Silithus]Tuer *Druides torturés* et *Sentinelles torturées*. À leur mort, un *Bourdon de la Ruche'Ashi* peut apparaître et vous devrez aussi le tuer \\ *Bourdons de la Ruche'Ashi* peut lâcher *Lettre perdue de Brann Barbe-de-bronze* \\ Utiliser *Lettre perdue de Brann Barbe-de-bronze* pour lancer la quête \\ [QC1125,1 Les esprits de Sudevent] \\ [QC1125,2 Les esprits de Sudevent] \\ Récupérer 1x *Lettre perdue de Brann Barbe-de-bronze* \\ Accepter *Lettre perdue de Brann Barbe-de-bronze* (facultatif)[UI20461-]
+[G 63.72,48.98 Silithus]Tuer *Druides torturés* et *Sentinelles torturées*. À leur mort, un *Bourdon de la Ruche'Ashi* peut apparaître et vous devrez aussi le tuer \\ *Bourdons de la Ruche'Ashi* peut lâcher *Lettre perdue de Brann Bronzebeard* \\ Utiliser *Lettre perdue de Brann Bronzebeard* pour lancer la quête \\ [QC1125,1 Les esprits de Sudevent] \\ [QC1125,2 Les esprits de Sudevent] \\ Récupérer 1x *Lettre perdue de Brann Bronzebeard* \\ Accepter *Lettre perdue de Brann Bronzebeard* (facultatif)[UI20461-]
 [G 81.87,18.93 Silithus]Parler à *Layo Heurtétoile* \\ Rendre [QT1125 Les esprits de Sudevent] \\ Accepter [QA1126 Une ruche dans la tour]
 [G 60.35,52.56 Silithus]Monter dans la tour du village de Southwind. Entrer dans la tour fait apparaître 3 *Bourdons de la Ruche'Ashi* que vous devrez tuer \\ Cliquer sur *Alvéole de la Ruche'Ashi* au sommet de la tour. Cela fera apparaître 2 *Embusquées de la Ruche'Ashi* \\ Tuer *Embusquées de la Ruche'Ashi*. Les fouiller pour *Objet silithide incrusté* \\ [QC1126,1 Une ruche dans la tour]
 [G 81.87,18.93 Silithus]Parler à *Layo Heurtétoile* \\ Rendre [QT1126 Une ruche dans la tour] \\ Accepter [QA6844 Umber, Archiviste]
@@ -164,12 +164,12 @@ Guidelime.registerGuide([==[
 [G 48.57,37.78 Silithus]Parler à *Bor Crin-sauvage* \\ Rendre [QT8318 Communications secrètes]
 [G 49.2,34.18 Silithus]Parler à *Commandant Mar'alith* \\ Rendre [QT8287 Un terrible but]
 [G 51.61,38.52 Silithus]Parler à *Noggle Kalefragile* à l'étage \\ Rendre [QT8282 La sacoche perdue de Noggle]
-[A Hardcore][A IT11179][OC][L 50.58,34.45 Silithus]Si *C'est dangereux d'y aller seul* est terminée, parler à *Nébul Danseciel* \\ Prendre le vol vers le cratère d'Un'Goro [F Refuge des Marshal][TAR15177-]
+[A Hardcore][A IT11179][OC][L 50.58,34.45 Silithus]Si *C'est dangereux d'y aller seul* est terminée, parler à *Cloud Skydancer* \\ Prendre le vol vers le cratère d'Un'Goro [F Refuge des Marshal][TAR15177-]
 [A Hardcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
-[A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]Si *C'est dangereux d'y aller seul* est terminée, parler à *Nébul Danseciel* \\ Prendre le vol vers le cratère d'Un'Goro [F Refuge des Marshal][TAR15177-]
+[A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]Si *C'est dangereux d'y aller seul* est terminée, parler à *Cloud Skydancer* \\ Prendre le vol vers le cratère d'Un'Goro [F Refuge des Marshal][TAR15177-]
 [A Softcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Parler à *Linken* \\ Rendre [QT3962 C'est dangereux d'y aller seul]
 [OC]Abandonner *C'est dangereux d'y aller seul* UNIQUEMENT si elle est encore incomplète et que vous l'ignorez — si elle est terminée, la garder pour le rendu facultatif de *Linken*
-[A IT11179<1][O][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Nébul Danseciel* ou *Gryfe* \\ Prendre le vol vers [F Gadgetzan][TAR15177-][TAR10583-]
+[A IT11179<1][O][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Parler à *Cloud Skydancer* ou *Gryfe* \\ Prendre le vol vers [F Gadgetzan][TAR15177-][TAR10583-]
 [O][L 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* si *Le pion prend la reine* est prête ou s'il vous manque sa suite \\ Rendre [QT4507 Le pion prend la reine] \\ Accepter [QA4508 Le calme avant la tempête]
 [OC]Abandonner *Le pion prend la reine* uniquement si elle est incomplète et que vous l'ignorez.
 [G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Rendre [QT4504 Ultra collant]

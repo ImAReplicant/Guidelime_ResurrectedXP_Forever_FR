@@ -7,7 +7,7 @@ Guidelime.registerGuide([==[
 [G 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Rendre [QT4493 La marche des silithides] \\ Accepter [QA4496 Fiasco dans la jungle]
 [G 51.81,28.66 Tanaris]Parler à *Marin Brouillecaboche* \\ Rendre [QT2661 Livraison pour Marin] \\ Accepter [QA2662 Elixir Noggenfogger] \\ Rendre [QA2662-][QT2662 Elixir Noggenfogger]
 [G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3444 Le Cercle de pierres]
-[L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Martel-de-pierre* \\ Prendre le vol vers Un'Goro [F Refuge des Marshal]
+[L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Stonehammer* \\ Prendre le vol vers Un'Goro [F Refuge des Marshal]
 [G 43.95,7.14 Un'Goro Crater][G 43.89,7.24 Un'Goro Crater]Parler à *Williden Marshal* et *Hol'anyee Marshal* \\ Accepter [QA3881 Le sauvetage de l'expédition] \\ Accepter [QA3883 Ecologie étrangère]
 [A IT11186>6][O][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ (uniquement si vous avez 7 cristaux de puissance verts : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance bleus : sinon cocher l'étape) \\ (uniquement si vous avez 7 cristaux de puissance jaunes : sinon cocher l'étape)
 [G 43.53,8.44 Un'Goro Crater]Cliquer sur *Avis de recherche* \\ Accepter [QA4501 Attention aux pterreurdactyles]
@@ -24,7 +24,7 @@ Guidelime.registerGuide([==[
 [A IT11510<1][OR][G 79.93,49.9 Un'Goro Crater]Ouvrir *Sacoche de Torwa* et prendre *Echantillon de phéromone préservé* pour la dalle de pierre. [QC4292,1 -][CI11570,1][UI11568-]
 [OR][G 79.93,49.9 Un'Goro Crater]Utiliser *Viande de battrodon préservée* sur la dalle de pierre, puis *Echantillon de phéromone préservé* dessus pour invoquer *Lar'korwi* \\ Tuer *Lar'korwi*. Le fouiller pour sa *Tête* \\ [QC4292,1 Un appât pour Lar'korwi][CI11510,1-][UI11568-][UI11569-][UI11570-]
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT4289 Les gorilles d'Un'Goro] \\ Accepter [QA4301 Le puissant U'cha] \\ Rendre [QT4292 Un appât pour Lar'korwi]
-[A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristal* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
+[A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristaux* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Accepter [QA87492 Cristal insolite]
 [G 66.17,75.16 Un'Goro Crater]Fouiller *Cristal bleu abîmé* au sol \\ [QC87492,1 Cristal insolite]
 [G 44.3,90.4,40 Un'Goro Crater]Tuer *Pterreurdactyles* \\ [QC4501,1 Attention aux pterreurdactyles]
@@ -61,13 +61,13 @@ Guidelime.registerGuide([==[
 [OC][L 45.5,24.5 Un'Goro Crater]Fouiller *Humus d'Un'Goro* au sol \\ Récupérer [CI11018,25] \\ (uniquement si vous n'avez pas fait La terre d'Un'Goro)
 [G 71.64,75.96 Un'Goro Crater]Fouiller *Humus d'Un'Goro* au sol \\ [QC4496,2 Fiasco dans la jungle] \\ Parler à *Torwa le Guide* \\ Rendre [QT4301 Le puissant U'cha]
 [G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT87492 Cristal insolite]
-[A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristal* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
+[A IT280459][G 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Utiliser *Écaille imprégnée de cristaux* pour lancer la quête \\ Accepter [QA87494 Contamination microcristalline] \\ Rendre [QT87494 Contamination microcristalline][UI280459-]
 [OC]Retourner en courant à Gadgetzan, à Tanaris
 [A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits de Gadgetzan une fois à Tanaris[TAR6491-]
 [G 50.89,26.96 Tanaris]Parler à *Alchimiste Pilonzugg* \\ Rendre [QT4496 Fiasco dans la jungle]
 [OR][G 45.5,24.5 Un'Goro Crater]Retourner au Cratère d'Un'Goro et fouiller *Humus d'Un'Goro* au sol jusqu'à en avoir 20 (vous en avez besoin pour Jenal à Darnassus) \\ Récupérer [QA3764-][CI11018,20]
 [OC][G 52.3,28.92 Tanaris]Aller à l'endroit indiqué
-[OC][L 52.3,28.92 Tanaris]Parler à *Vribleronce* \\ Retirer les objets suivants de votre banque : \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Eau de puits de lune purifiée* \\ *Plumes de chouettard lunaires* (si vous les avez) \\ *Epée d'entraînement de Linken*[TAR7799-]
+[OC][L 52.3,28.92 Tanaris]Parler à *Gimblethorn* \\ Retirer les objets suivants de votre banque : \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Eau de puits de lune purifiée* \\ *Plumes de Chouettard lunaire* (si vous les avez) \\ *Epée d'entraînement de Linken*[TAR7799-]
 [A Warrior,Rogue]Retourner à l'auberge [H Ratchet] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Retourner à l'auberge [H Ratchet] \\ Acheter nourriture/eau si nécessaire
 [G 62.45,38.73 The Barrens]Parler à *Liv Rafistolier* \\ Rendre [QT4502 Activité volcanique]
@@ -88,15 +88,15 @@ Guidelime.registerGuide([==[
 [OC][L 64.02,23 Darnassus]Parler à *Raedon Heurtebrune* \\ Faire les quêtes de tissu de Darnassus. Il vous faudra 3 piles de chaque tissu. Ignorer cette étape si vous ne pouvez pas toutes les faire \\ Rendre [QA7792-][QT7792 Un don de laine] \\ Rendre [QA7798-][QT7798 Un don de soie] \\ Rendre [QA7799-][QT7799 Un don de tisse-mage] \\ Rendre [QA7800-][QT7800 Un don d'étoffe runique]
 [G 39.31,84.67 Darnassus]Utiliser *Fiole d'Eridan* au puits de lune dans le temple de la Lune \\ [QC4441,1 Anciens corrompus][UI11682-]
 [A Priest][G 37.9,82.74 Darnassus]Parler à *Jandria* \\ [T]Apprendre vos sorts de classe[TAR4091-]
-[A Warrior][G 58.72,34.91 Darnassus]Parler à *Arias'ta Chantelame* \\ [T]Apprendre vos sorts de classe[TAR4087-]
+[A Warrior][G 58.72,34.91 Darnassus]Parler à *Arias'ta Bladesinger* \\ [T]Apprendre vos sorts de classe[TAR4087-]
 [G 67.43,15.66 Darnassus]Parler à *Saelienne l'aubergiste* \\ Accepter [QA3763 L'aide à l'archidruide Staghelm]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 36.6,42.4,60 Darnassus][G 37.6,16.2,60 Darnassus][G 52.6,19.2,60 Darnassus][G 56.6,8.8,50 Darnassus][G 65.4,15.8,50 Darnassus][G 60.8,23.4,50 Darnassus][G 62.4,55.6,50 Darnassus][G 68,59.2,50 Darnassus][G 63.8,72.2,50 Darnassus][G 60.2,67.8,50 Darnassus][G 49.2,80.8,50 Darnassus][G 39.6,74.6,50 Darnassus][G 38.6,47,50 Darnassus][G 61.6,40.6 Darnassus]Parler à *Héraut Traquelune* \\ *Héraut Traquelune* patrouille dans tout Darnassus \\ Accepter [QA1047 La nouvelle frontière]
 [A Hunter][G 36.6,42.4,60 Darnassus][G 37.6,16.2,60 Darnassus][G 52.6,19.2,60 Darnassus][G 56.6,8.8,50 Darnassus][G 65.4,15.8,50 Darnassus][G 60.8,23.4,50 Darnassus][G 62.4,55.6,50 Darnassus][G 68,59.2,50 Darnassus][G 63.8,72.2,50 Darnassus][G 60.2,67.8,50 Darnassus][G 49.2,80.8,50 Darnassus][G 39.6,74.6,50 Darnassus][G 38.6,47,50 Darnassus][G 61.6,40.6 Darnassus]Parler à *Héraut Traquelune* \\ *Héraut Traquelune* patrouille dans tout Darnassus \\ Lancer *Œil d'aigle* pour la trouver plus vite \\ Accepter [QA1047 La nouvelle frontière]
 [G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Rendre [QT3763 L'aide à l'archidruide Staghelm] \\ Accepter [QA3764 La terre d'Un'Goro] \\ Rendre [QT1047 La nouvelle frontière] \\ Accepter [QA6761 La nouvelle frontière]
 [G 31.48,8.24 Darnassus]Parler à *Jenal* \\ Rendre [QT3764 La terre d'Un'Goro]
 [G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Accepter [QA3781 La recherche sur la Fibre d'aurore]
-[G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* à l'étage intermédiaire \\ Rendre [QT3781 La recherche sur la Fibre d'aurore] \\ Rendre [QT6761 La nouvelle frontière] \\ Accepter [QA6762 Rabine Saturna]
-[A Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ [T]Apprendre vos sorts de classe[TAR4217-]
+[G 35.37,8.4 Darnassus]Parler à *Mathrengyl Bearwalker* à l'étage intermédiaire \\ Rendre [QT3781 La recherche sur la Fibre d'aurore] \\ Rendre [QT6761 La nouvelle frontière] \\ Accepter [QA6762 Rabine Saturna]
+[A Druid][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Bearwalker* \\ [T]Apprendre vos sorts de classe[TAR4217-]
 [A Rogue][G 31.21,17.72,8 Darnassus][G 36.99,21.9 Darnassus]Parler à *Syurna* \\ [T]Apprendre vos sorts de classe[TAR4163-]
 [A Hunter][G 40.38,8.55 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe[TAR4146-]
 [OC][L 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran

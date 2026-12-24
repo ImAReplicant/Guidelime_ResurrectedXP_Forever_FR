@@ -5,7 +5,7 @@ Guidelime.registerGuide([==[
 [NX 24-27 Bois de la Pénombre/Les Carmines]
 [OC][G 8.51,55.7,70 Wetlands]Sauter du bateau quand il est le plus proche de la côte du port de Menethil \\ Nager vers le port de Menethil
 [G 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Accepter [QA484 Les peaux de jeune crocilisque]
-[G 7.95,56.38 Wetlands]Parler à *Dewin Scintillaube* \\ [V]Acheter autant de *Potions de soins* que possible \\ Objet à stock limité. Ignorer cette étape si *Dewin Scintillaube* n'en a pas[TAR1453-]
+[G 7.95,56.38 Wetlands]Parler à *Dewin Shimmerdawn* \\ [V]Acheter autant de *Potions de soins* que possible \\ Objet à stock limité. Ignorer cette étape si *Dewin Shimmerdawn* n'en a pas[TAR1453-]
 [G 8.36,58.53 Wetlands]Parler à *Karl Boran* \\ Accepter [QA279 Griffes des profondeurs]
 [A NightElf,Skyborne][G 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le [P Wetlands] point de vol \\ (si vous connaissez déjà ce point de vol, cocher cette étape)[TAR1571-]
 [G 10.89,59.66 Wetlands]Parler à *Premier officier Fitzsimmons* \\ Accepter [QA288 La IIIe flotte] \\ Accepter [QA463 Le Gouverneur vert]
@@ -61,13 +61,13 @@ Retourner à l'auberge [H Menethil Harbor]
 [G 8.36,58.53 Wetlands]Parler à *Karl Boran* \\ Rendre [QT279 Griffes des profondeurs] \\ Accepter [QA281 Récupération de marchandises]
 [L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer] \\ (si vous ne connaissez pas encore le point de vol de Forgefer, descendre par voie de terre depuis les Paluns en passant par Loch Modan et Dun Morogh jusqu'à Forgefer et cocher cette étape en arrivant)
 [A IT5352][O]Utiliser *Livre : Les puissances d'en-bas* pour lancer la quête \\ Accepter [QA968 Les puissances d'en-bas][UI5352-]
-[A Human,NightElf,Gnome,Skyborne][A Guns<1][G 61.18,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre* à l'intérieur \\ Apprendre Armes à feu [SK Guns 1 -][TAR11865-]
+[A Human,NightElf,Gnome,Skyborne][A Guns<1][G 61.18,89.51 Ironforge]Parler à *Buliwyf Stonehand* à l'intérieur \\ Apprendre Armes à feu [SK Guns 1 -][TAR11865-]
 [A IT5352<1][OC][L 24.94,73.66 Ironforge]Récolter 4 *Potions de mana mineures* et 2 *Elixirs de robustesse mineures* \\ Vous pouvez les acheter à l'hôtel des ventes, les échanger ou utiliser *Alchimie* si vous l'avez pour les fabriquer \\ Si vous ne pouvez pas les obtenir, ignorer cette étape \\ Récupérer [CI2455,4] \\ Récupérer [CI2458,2] \\ (uniquement si vous êtes sur Un vieux collègue)
 [A IT5352<1][O][L 50.83,5.61 Ironforge]Parler à *Gerrig Poigne-d'os* \\ Rendre [QT968 Les puissances d'en-bas] \\ Cocher cette étape si vous partez sans la récompense facultative.
 [A IT5352>0][OC][L 24.94,73.66 Ironforge]Récolter 4 *Potions de mana mineures* et 2 *Elixirs de robustesse mineures* \\ Vous pouvez les acheter à l'hôtel des ventes, les échanger ou utiliser *Alchimie* si vous l'avez pour les fabriquer \\ Si vous ne pouvez pas les obtenir, ignorer cette étape \\ Récupérer [CI2455,4] \\ Récupérer [CI2458,2] \\ (uniquement si vous êtes sur Un vieux collègue)
 [A IT5352>0][O][L 50.83,5.61 Ironforge]Parler à *Gerrig Poigne-d'os* \\ Rendre [QT968 Les puissances d'en-bas] \\ Cocher cette étape si vous partez sans la récompense facultative.
-[A IT4371<1][C][G 67.84,42.5 Ironforge]Acheter *Tube en bronze* chez *Coupebraquet Tournepignon* pour *Les yeux dans les étoiles*. \\ Cocher cette étape si le vendeur n'a plus de stock. \\ Récupérer [CI4371,1][TAR5175-]
-[A IT4371][O][OR][V]Terminer l'échange avec *Coupebraquet Tournepignon* une fois que vous avez le tube pour *Viktori Prism'Antras*.[QC174-][CI4371,1][TAR5175-]
+[A IT4371<1][C][G 67.84,42.5 Ironforge]Acheter *Tube en bronze* chez *Gearcutter Cogspinner* pour *Les yeux dans les étoiles*. \\ Cocher cette étape si le vendeur n'a plus de stock. \\ Récupérer [CI4371,1][TAR5175-]
+[A IT4371][O][OR][V]Terminer l'échange avec *Gearcutter Cogspinner* une fois que vous avez le tube pour *Viktori Prism'Antras*.[QC174-][CI4371,1][TAR5175-]
 [G 72.08,51.87 Ironforge]Parler à *Lomac Rubangrenage* \\ Rendre [QT1072 Un vieux collègue]
 [A IT2455>3][OC][L 72.08,51.87 Ironforge]Parler à *Lomac Rubangrenage* \\ Accepter [QA1073 Inaptitude + Produits chimiques = Rigolo] \\ Rendre [QT1073 Inaptitude + Produits chimiques = Rigolo] \\ (uniquement si vous avez 2 élixirs de robustesse mineure)
 [OC][G 76.61,51.28,10 Ironforge]Prendre le tram vers Hurlevent

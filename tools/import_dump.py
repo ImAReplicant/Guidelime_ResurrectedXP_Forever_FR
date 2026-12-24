@@ -44,6 +44,30 @@ def partage(name, key, known, claims):
     return any(not meme_nom(autre, name) for autre in claims.get(key, ()))
 
 
+def pnj_nomme(name, fr):
+    """Un PNJ sans nom anglais dans les bases ne se verifie que par son nom : il garde son prenom
+    ou son nom (« Belandiel Farflight » -> « Belandiel Longvol »). Un vote de ligne qui accroche
+    un objet a une creature (« apprentice's herb pouch » -> « Uualia Solcrête ») n'en partage
+    aucun et tombe."""
+    mots = lambda s: {m.lower() for m in re.findall(r"[A-Za-zÀ-ÿœŒ']{3,}", s)}
+    return bool(mots(name) & mots(fr))
+
+
+def propre(fr):
+    """Le client prefixe les objets inutilises par « [INUTILISÉ] » : le crochet ouvrirait une
+    balise dans le guide (« utiliser *[INUTILISÉ] Fiole rayée* » casse le fichier Lua). Un nom
+    vide (« » pour un objectif non renseigne) masquerait la valeur des bases."""
+    fr = re.sub(r"^\s*\[[^\]]*\]\s*", "", fr or "").strip()
+    return "" if "[" in fr or "]" in fr else fr
+
+
+def titre_de_quete(name, key, titres):
+    """Le nom du guide est aussi un titre de quete connu, et l'identifiant n'est pas celui d'une
+    quete : le dump accroche ce nom a un objet (« Saving Sunnyglade » -> « Souvenirs des
+    fermiers »), alors que les dictionnaires de quetes donnent « Sauver Clairsoleil »."""
+    return not key.startswith("quest:") and name.lower() in titres
+
+
 def selftest():
     """Auto-controle du garde-fou : python3 tools/import_dump.py --selftest"""
     rev = {"Aileron de murloc": {"murloc fin"}, "Bâtonnet de domptage": {"taming rod"},
@@ -70,6 +94,21 @@ def selftest():
     # le garde-fou « identifiant » compare avec la meme regle de pluriel que les autres
     assert meme_nom("Small Throwing Knife", "small throwing knives"), "pluriel en -ves non reconnu"
     assert not meme_nom("Walking Stick", "Tephri Thriceforged")
+    # un PNJ sans nom anglais dans les bases n'est garde que s'il partage un mot avec le guide
+    assert pnj_nomme("Belandiel Farflight", "Belandiel Longvol"), "PNJ renomme refuse a tort"
+    assert pnj_nomme("Innkeeper Zizplink", "Aubergiste Zizplink"), "titre traduit refuse a tort"
+    assert not pnj_nomme("apprentice's herb pouch", "Uualia Solcrête"), "vote sur une creature accepte"
+    assert not pnj_nomme("zephrali greatstaff", "Falfaan Demivent"), "vote sur une creature accepte"
+    # un nom du dump garde son crochet ou son vide hors du guide
+    assert propre("[INUTILISÉ] Fiole rayée") == "Fiole rayée", "prefixe non retire"
+    assert propre("  ") == "", "nom vide garde"
+    assert propre("[A] B [C]") == "", "crochet interne garde"
+    # un titre de quete connu ne prend pas le nom d'un objet ; une quete garde le sien
+    titres = {"saving sunnyglade", "carnage"}
+    assert titre_de_quete("Saving Sunnyglade", "item:266148", titres), "titre de quete accepte"
+    assert titre_de_quete("Carnage", "item:280331", titres), "titre de quete accepte"
+    assert not titre_de_quete("Saving Sunnyglade", "quest:94877", titres), "quete refusee a tort"
+    assert not titre_de_quete("Chest", "questobj:95124#2", titres), "mot courant refuse a tort"
     print("selftest : OK")
 
 
@@ -104,9 +143,11 @@ def main():
                        r"Chercher|Trouver|Détruire|Detruire|Ouvrir|Cliquer|Collecter|Récolter|"
                        r"Lire|Suivre|Escorter|Sauver|Aider|Ramener|Livrer|Attendre|Voir)\b")
     claims = rivaux(name_ids)
+    quest_ids = json.load(open(os.path.join(GL, "quest_ids.json"), encoding="utf-8"))
+    titres = {t.lower() for t in quest_ids}
     # un compteur par cause : un nom reste en anglais pour trois raisons differentes, et la
     # correction n'est pas la meme
-    ecartes = {"identifiant": 0, "partage": 0, "nom vole": 0}
+    ecartes = {"identifiant": 0, "partage": 0, "nom vole": 0, "vote": 0, "titre": 0}
     details = []  # (cause, nom, identifiant, valeur FR) : le compteur seul ne dit pas quoi corriger
     for name, key in name_ids.items():
         if name.lower() in auto_noms:
@@ -115,13 +156,8 @@ def main():
         # qu'une valeur d'un appariement plus ancien (« Khardan » -> « Bâton court »)
         if name in auto_ids:
             continue
-        fr = dump.get(key)
+        fr = propre(dump.get(key))
         if not fr:
-            continue
-        # le client prefixe les objets inutilises par « [INUTILISÉ] » : le crochet ouvrirait une
-        # balise dans le guide (« utiliser *[INUTILISÉ] Fiole rayée* » casse le fichier Lua)
-        fr = re.sub(r"^\s*\[[^\]]*\]\s*", "", fr).strip()
-        if "[" in fr or "]" in fr:
             continue
         # un objectif de quete ne doit fournir qu'un nom propre, pas "Tuer X: 20/20" ni
         # une phrase entiere ("Aider le Puant a recolter les Feuilles de Haricots des marais"),
@@ -146,19 +182,34 @@ def main():
             ecartes["nom vole"] += 1
             details.append(("nom vole", name, key, fr))
             continue
+        # un PNJ dont l'identifiant n'a pas de nom anglais dans les bases ne peut etre verifie
+        # que par son nom : un PNJ garde son prenom ou son nom (« Belandiel Farflight » ->
+        # « Belandiel Longvol »), un vote de ligne qui accroche un objet a une creature non
+        # (« apprentice's herb pouch » -> « Uualia Solcrête »)
+        if key.startswith("creature:") and not known:
+            if not pnj_nomme(name, fr):
+                ecartes["vote"] += 1
+                details.append(("vote", name, key, fr))
+                continue
+        # un nom du guide qui est aussi un titre de quete connu ne prend pas le nom d'un objet :
+        # le titre est deja traduit par les dictionnaires de quetes (« Saving Sunnyglade » ->
+        # « Sauver Clairsoleil », pas « Souvenirs des fermiers »)
+        if titre_de_quete(name, key, titres):
+            ecartes["titre"] += 1
+            details.append(("titre", name, key, fr))
+            continue
         noms[name] = fr
 
     # tout identifiant dumpe dont on connait le nom anglais (base Guidelime) devient une paire EN->FR
     if en_ids:
         for key, en in en_ids.items():
-            fr = dump.get(key)
+            fr = propre(dump.get(key))
             if fr and en not in noms:
                 noms[en] = fr
 
     quetes = {}
-    quest_ids = json.load(open(os.path.join(GL, "quest_ids.json"), encoding="utf-8"))
     for title, qid in quest_ids.items():
-        fr = dump.get("quest:%d" % qid)
+        fr = (dump.get("quest:%d" % qid) or "").strip()
         if fr:
             quetes[title] = fr
 
@@ -167,9 +218,9 @@ def main():
     json.dump({"noms": noms, "quetes": quetes}, open(path, "w", encoding="utf-8"),
               ensure_ascii=False, indent=0, sort_keys=True)
     print("importes depuis le client : %d noms, %d titres de quetes | ecartes : %d identifiant,"
-          " %d partage, %d nom vole -> %s"
+          " %d partage, %d nom vole, %d vote, %d titre -> %s"
           % (len(noms), len(quetes), ecartes["identifiant"], ecartes["partage"],
-             ecartes["nom vole"], path))
+             ecartes["nom vole"], ecartes["vote"], ecartes["titre"], path))
     # une paire ecartee est peut-etre juste : nommer les 20 premieres, comme build_fr.py
     for cause, nom, key, fr in details[:20]:
         print("  ecarte (%s) %-30r %-16s %r" % (cause, nom, key, fr))

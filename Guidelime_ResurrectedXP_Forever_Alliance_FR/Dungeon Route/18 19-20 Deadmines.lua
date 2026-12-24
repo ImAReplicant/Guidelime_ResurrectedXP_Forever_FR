@@ -5,12 +5,12 @@ Guidelime.registerGuide([==[
 [NX 20-21 Sombrivage/Orneval]
 [G 60.39,75.27 Stormwind City]Parler à *Aubergiste Allison* \\ Lier votre pierre de foyer à [S Stormwind City] \\ (ignorer si votre pierre de foyer est déjà liée à Hurlevent : cocher l'étape)[TAR6740-]
 [A Human,Gnome,Skyborne][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A Human,Gnome,Skyborne][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
+[A Human,Gnome,Skyborne][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
 [A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
+[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
 [A NightElf][OC]Sortir de Hurlevent. Se rendre à la marche de l'Ouest
 [A Dwarf,Hunter][OC]Sortir de Hurlevent. Se rendre à la marche de l'Ouest
-[G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Accepter [QA65 La Confrérie défias]
+[G 56.33,47.52 Westfall]Parler à *Gryan Stoutmantle* \\ Accepter [QA65 La Confrérie défias]
 [A Human,Gnome][OC][G 56.55,52.64 Westfall]Aller à l'endroit indiqué
 [A Human,Gnome][OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F Comté-du-Lac]. Si Comté-du-Lac est indisponible, cocher ce vol et suivre la route à l'est à travers la forêt d'Elwynn jusqu'aux Carmines.[TAR523-]
 [A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 56.55,52.64 Westfall]Aller à l'endroit indiqué
@@ -26,7 +26,7 @@ Guidelime.registerGuide([==[
 [G 22.26,44.07,8 Redridge Mountains][G 21.39,45.34 Redridge Mountains]Parler à *Wiley le noir* à l'intérieur, à l'étage \\ Rendre [QT65 La Confrérie défias] \\ Accepter [QA132 La Confrérie défias]
 [A Rogue][G 22.98,52.02 Redridge Mountains]Parler à *Lucius* \\ Rendre [QT2281 Le Rendez-vous des Carmines] \\ Accepter [QA2282 La scierie d'Alther]
 [G 24.22,53.63 Redridge Mountains]Parler à *Shawn* \\ Accepter [QA3741 Le collier d'Hilary]
-[G 14.07,51.75,70 Redridge Mountains][G 33,54.49,70 Redridge Mountains][L 22.71,56.05 Redridge Mountains][L 21.47,50.63 Redridge Mountains][L 18.87,55.17 Redridge Mountains][L 26.03,54.21 Redridge Mountains][L 28.94,55.34 Redridge Mountains]Sauter dans le lac \\ Ouvrir *Boue luisante*. Le fouiller pour *Collier d'Hilary* \\ Il a plusieurs points d'apparition dans le lac \\ [QC3741,1 Le collier d'Hilary]
+[G 14.07,51.75,70 Redridge Mountains][G 33,54.49,70 Redridge Mountains][L 22.71,56.05 Redridge Mountains][L 21.47,50.63 Redridge Mountains][L 18.87,55.17 Redridge Mountains][L 26.03,54.21 Redridge Mountains][L 28.94,55.34 Redridge Mountains]Sauter dans le lac \\ Ouvrir *Boue luisante*. Le fouiller pour *Le collier d'Hilary* \\ Il a plusieurs points d'apparition dans le lac \\ [QC3741,1 Le collier d'Hilary]
 [G 36.43,54.68 Redridge Mountains]Ouvrir *Coffre englouti*. Le fouiller pour *Boîte d'outils d'Oslow* \\ [QC125,1 Les outils perdus]
 [A Rogue][OC]Se rendre à la scierie d'Alther
 [A Rogue][G 46.76,45.12 Redridge Mountains]Vous DEVEZ faire ceci pour votre quête *Poisons* plus tard \\ Se placer sur le point de passage. Positionner la caméra et le curseur pour pouvoir cliquer sur 3 *Coffrets d'entraînement* à la fois sans bouger \\ Ouvrir *Coffrets d'entraînement* au sol à la scierie d'Alther jusqu'à atteindre 80 en *Crochetage* [SK Lockpicking 80]
@@ -36,8 +36,8 @@ Guidelime.registerGuide([==[
 [G 24.15,53.63 Redridge Mountains]Parler à *Hilary* \\ Rendre [QT3741 Le collier d'Hilary]
 [A Rogue][O]Détruire *Certificat des voleurs*. Vous n'en avez pas besoin [CI7907,0-]
 [OC][G 25.5,59.42 Redridge Mountains]Aller à l'endroit indiqué
-[OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le vol vers [F Colline des sentinelles][TAR931-]
-[G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Rendre [QT132 La Confrérie défias] \\ Accepter [QA135 La Confrérie défias]
+[OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Stormfeather* \\ Prendre le vol vers [F Colline des sentinelles][TAR931-]
+[G 56.33,47.52 Westfall]Parler à *Gryan Stoutmantle* \\ Rendre [QT132 La Confrérie défias] \\ Accepter [QA135 La Confrérie défias]
 [OC][G 56.55,52.64 Westfall]Aller à l'endroit indiqué
 [OC][L 56.55,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F Hurlevent][TAR523-]
 [OC][G 77.63,66.22,20 Stormwind City][G 80.36,70.98,20 Stormwind City]Suivre les points de passage lime dans l'ordre
@@ -46,15 +46,15 @@ Guidelime.registerGuide([==[
 [A Rogue][OC][L 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Accepter [QA2360 Mathias et les Défias] \\ (à partir du niveau 20)
 [O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre les quêtes plus vite à la marche de l'Ouest : \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ *Flasque d'huile* \\ Récupérer [CI814,5][TAR15659-]
 [OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
-[G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Rendre [QT141 La Confrérie défias] \\ Accepter [QA142 La Confrérie défias]
+[OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
+[G 56.33,47.52 Westfall]Parler à *Gryan Stoutmantle* \\ Rendre [QT141 La Confrérie défias] \\ Accepter [QA142 La Confrérie défias]
 [A Druid][G 52.86,53.71 Westfall]Parler à *Aubergiste Heather* \\ Lier votre pierre de foyer à [S Westfall][TAR8931-]
 [OC][G 44.5,69.62,55 Westfall]Se rendre à Moonbrook
 [G 44.5,69.62 Westfall]Tuer *Messager défias*. Le fouiller pour son *Message mystérieux* \\ *Messager défias* apparaît à Moonbrook. Il marche sur la route au nord de Moonbrook, jusqu'à la carrière de la Côte d'or et la mine de Jangolode. Si vous ne le voyez pas sur la route, attendre qu'il apparaisse à Moonbrook \\ [QC142,1 La Confrérie défias]
-[G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Rendre [QT142 La Confrérie défias]
+[G 56.33,47.52 Westfall]Parler à *Gryan Stoutmantle* \\ Rendre [QT142 La Confrérie défias]
 [G 55.68,47.5 Westfall]Parler à *Le traître défias* \\ Vous devrez peut-être attendre l'apparition de *Le traître défias* s'il n'est pas là \\ Accepter [QA155 La Confrérie défias]
 [G 42.56,71.71 Westfall]Escorter *Le traître défias* jusqu'aux Mortemines \\ [QC155,1 La Confrérie défias]
-[G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Rendre [QT155 La Confrérie défias] \\ Accepter [QA166 La Confrérie défias]
+[G 56.33,47.52 Westfall]Parler à *Gryan Stoutmantle* \\ Rendre [QT155 La Confrérie défias] \\ Accepter [QA166 La Confrérie défias]
 [G 56.67,47.35 Westfall]Parler à *Eclaireur Riell* au sommet de la tour \\ Accepter [QA214 Les masques rouges en soie]
 [OC][G 42.65,71.38 Westfall][L 56.45,69.98 Westfall][L 56.43,74.34 Westfall][L 59.38,74.18 Westfall][L 60.87,74.36 Westfall][L 60.9,77.64 Westfall][L 63.44,77.34 Westfall][L 65.2,75.29 Westfall][L 63.59,72.86 Westfall][L 63.83,70.13 Westfall]Farmer *Gnolls* au sud de la colline des Sentinelles en formant un groupe pour les Mortemines \\ Une fois votre groupe formé, se rendre à Moonbrook
 [OC][G 42.55,71.69 Westfall]Entrer dans la cache des Defias avec votre groupe
@@ -77,7 +77,7 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* \\ [QC166,1 La Confrérie dé
 [A Druid]Retourner à l'auberge [H Sentinel Hill]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 37.41,50.7 Westfall]Cliquer sur *Restes brûlés* au sol \\ Accepter [QA79008 … et cette note que vous avez trouvée]
 [OC][G 56.33,47.52,100 Westfall]Se rendre à la colline des Sentinelles
-[G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Rendre [QT166 La Confrérie défias]
+[G 56.33,47.52 Westfall]Parler à *Gryan Stoutmantle* \\ Rendre [QT166 La Confrérie défias]
 [O][L 56.67,47.35 Westfall]Parler à *Eclaireur Riell* au sommet de la tour \\ Rendre [QT214 Les masques rouges en soie]
 [OC](si vous êtes au-dessus du niveau 19, passer directement à : Parler à Ariena Stormfeather ou Thor)
 [L 56.55,52.64 Westfall][TAR523-]Parler à *Thor* \\ Prendre le vol vers les Carmines [F Comté-du-Lac] \\ (ignorer si vous êtes au-dessus du niveau 19 : cocher l'étape)
@@ -95,15 +95,15 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* \\ [QC166,1 La Confrérie dé
 [G 28.41,48.97 Redridge Mountains]Parler à *Maréchal Marris* \\ Rendre [QT20 La menace des Rochenoires] \\ Rendre [QT98387 Barricade rochenoire]
 [OC][L 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT95999 AVIS DE RECHERCHE : incinérateur Gar'im]
 [XP20 Farmer jusqu'au niveau 20]
-[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][OR][OC][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Parler à *Ariena Plumorage* ou *Thor* \\ Prendre le vol vers [F Hurlevent] \\ Ou, si le vol n'est pas disponible et que votre pierre de foyer est prête et liée à Hurlevent, revenir à [H Stormwind] à la place. Cocher cette étape si vous êtes déjà à Hurlevent.[TAR931-][TAR523-]
-[A Rogue,Druid][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Parler à *Ariena Plumorage* ou *Thor* \\ Prendre le vol vers [F Hurlevent] \\ Cocher cette étape si vous êtes déjà à Hurlevent.[TAR931-][TAR523-]
+[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][OR][OC][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Parler à *Ariena Stormfeather* ou *Thor* \\ Prendre le vol vers [F Hurlevent] \\ Ou, si le vol n'est pas disponible et que votre pierre de foyer est prête et liée à Hurlevent, revenir à [H Stormwind] à la place. Cocher cette étape si vous êtes déjà à Hurlevent.[TAR931-][TAR523-]
+[A Rogue,Druid][L 25.5,59.42 Redridge Mountains][L 56.55,52.64 Westfall]Parler à *Ariena Stormfeather* ou *Thor* \\ Prendre le vol vers [F Hurlevent] \\ Cocher cette étape si vous êtes déjà à Hurlevent.[TAR931-][TAR523-]
 [A Rogue][OC][L 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe \\ (uniquement si vous n'êtes pas sur Mathias et les Défias) \\ (ignorer si vous connaissez déjà Camouflage (rang 2)) \\ (niveaux 20-21 uniquement)[TAR918-]
 [A Rogue][G 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Accepter [QA2360 Mathias et les Défias]
 [A IT6452<1][A Rogue][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A IT6452<1][A Rogue][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
+[A IT6452<1][A Rogue][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][G 10.43,53.97 Duskwood]Tuer *Araignées Tisses-venin pygmées* et *Araignées Tisses-venin*. Les fouiller pour *Petite glande à venin* et leurs *Pattes d'araignée fondantes* \\ Il vous faut *Petite glande à venin* pour fabriquer ensuite *Anti-venin* et retirer le malus *Toucher de Zanzil* \\ Garder *Pattes d'araignée fondantes* pour plus tard \\ Si vous avez un ami paladin, druide ou chaman, vous pouvez ignorer cette étape et lui demander de le retirer \\ Récupérer [CI1475,1] \\ Récupérer 6x *Patte d'araignée fondante*
 [A IT6452>0][A Rogue][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A IT6452>0][A Rogue][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
+[A IT6452>0][A Rogue][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
 [A Rogue][OC]==ATTENTION À LA SECTION SUIVANTE== \\ Appuyer sur Échap, puis aller dans -> Options -> Commandes \\ Cocher « Activer la touche d'interaction » et assigner l'option « Interagir avec la cible » à une touche \\ Il est aussi recommandé d'activer les barres de nom ennemies (touche par défaut : V) pour voir les ennemis derrière certains angles dans la tour
 [A Rogue][G 68.5,70.08 Westfall]Parler à *Agent Kearnen* \\ Vous DEVEZ terminer cette quête pour débloquer *Poisons*. \\ Rendre [QT2360 Mathias et les Défias] \\ Accepter [QA2359 La Tour de Klaven]
 [A Rogue][G 71.49,73.49,30 Westfall]*Vol à la tire* *Pantin défias déformé*. Le fouiller pour *Clé de la tour défias* \\ Vous devez être dans *Camouflage* pour utiliser *Vol à la tire* \\ *Pantin défias déformé* apparaît à l'entrée de la tour, puis patrouille à l'extérieur \\ Attention : il inflige BEAUCOUP de dégâts. Si votre *Camouflage* se brise, utiliser vite *Sprint* et fuir \\ [QC2359,2 La Tour de Klaven] \\ Vidéo explicative ICI : https://www.youtube.com/watch?v=5sIew15IcG0
@@ -125,7 +125,7 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* \\ [QC166,1 La Confrérie dé
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe[TAR5479-][TAR5480-]
 [G 70.31,40.81 Stormwind City]Parler à *Wilder Crispechardon* \\ Rendre [QT167 Oh, mon frère…]
 [O][L 70.31,40.81 Stormwind City]Parler à *Wilder Crispechardon* \\ Rendre [QT168 À la recherche de Cartes du Syndicat des Mineurs]
-[A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]
+[A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brightspear* \\ [T]Apprendre vos sorts de classe[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier[TAR2879-]
 [G 62.63,34.11 Stormwind City]Parler à *Shoni la Silencieuse* \\ Rendre [QT2040 Assaut souterrain]
 [A Shaman][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
@@ -143,7 +143,7 @@ Tuer *Edwin VanCleef*. Le fouiller pour sa *Tête* \\ [QC166,1 La Confrérie dé
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent
 [A Paladin][G 49.71,48.63,10 Stormwind City][G 49.6,49.83 Stormwind City]Parler à *Arthur le Fidèle* \\ [T]Apprendre vos sorts de classe[TAR5491-]
 [A Priest][G 49.5,45.22 Stormwind City]Parler à *Frère Joshua* \\ [T]Apprendre vos sorts de classe[TAR5489-]
-[G 36.24,67.61 Stormwind City]Parler à *Argos Murmenuit* \\ Accepter [QA3765 La dépravation au loin]
+[G 36.24,67.61 Stormwind City]Parler à *Argos Nightwhisper* \\ Accepter [QA3765 La dépravation au loin]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][A First Aid1][OC]Monter votre *Secourisme* en attendant le bateau pour Sombrivage si besoin
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][G 22.61,56.08 Stormwind City]Prendre le bateau pour Sombrivage
 [OC]Abandonner AVIS DE RECHERCHE : incinérateur Gar'im

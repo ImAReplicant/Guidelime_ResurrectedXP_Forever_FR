@@ -9,7 +9,8 @@ l'entrée de build.
 
 ```
 Guidelime_ResurrectedXP_Forever_Alliance_FR/   l'addon publié (généré, voir plus bas)
-  Speedrun/ Dungeon Route/ Riverglades/        121 guides traduits
+  Speedrun/ Dungeon Route/ Riverglades/        172 guides traduits
+  Dungeon Quests/ Mage AoE/                    (les cinq dossiers de l'amont)
   Media/Icon.tga, Media/icon-256.png           icônes (tools/make_icon.sh)
 upstream/Guidelime_ResurrectedXP_Forever_Alliance/   guides EN d'origine — entrée de build, jamais publiée
 tools/                                         chaîne de production (Python 3, sans dépendance)
@@ -124,15 +125,23 @@ rouge (`release.py --selftest` exige cette section). La section créée est un *
   `glossaire/PREUVES-noms.md` (nom → forme composée du client → preuve → nom frFR). Le fichier est lu par
   `build_fr.py --selftest` : un lot de noms absent de sa ligne « couvre les lots », ou une preuve qui
   contredit les bases, fait échouer le build.
-- `glossaire/trad/` est fusionné **par paliers**, pas par nom de fichier : `manuel/`, puis `machine/`
-  (`wowhead.json`, `wowhead-quetes.json`, `client.json`, `sv.json`), puis `correction/`. Une clé du palier suivant écrase celle
-  du précédent ; le nom d'un fichier ne porte aucune priorité. `merge_trad()` **fait échouer le build**
-  dès que deux fichiers du palier `manuel/` donnent des valeurs différentes pour la même clé (une clé
-  recopiée à l'identique passe). Une source machine qui écrase une entrée de `manuel/` est annoncée sans
-  échouer ; le palier `correction/` écrase **tout** sans rien dire, machine comme manuel — c'est son rôle,
-  et le chemin documenté pour un nom faux (`correction/noms-verifies.json`). Un `.json` posé à la racine de
-  `trad/` n'est **pas** fusionné : le build l'annonce et l'ignore, comme une section mal nommée (un
-  `"guide"` au lieu de `"guides"`).
+- `glossaire/trad/` est fusionné **par paliers**, pas par nom de fichier : `machine/`
+  (`wowhead.json`, `wowhead-quetes.json`, `client.json`, `sv.json`), puis `manuel/`, puis `correction/`.
+  Une clé du palier suivant écrase celle du précédent : la main de l'homme passe avant la machine, qui
+  passe avant les bases Guidelime (hors paliers). Le nom d'un fichier ne porte aucune priorité.
+  `merge_trad()` **fait échouer le build** dès que deux fichiers du palier `manuel/` donnent des valeurs
+  différentes pour la même clé (une clé recopiée à l'identique passe). Une entrée de `manuel/` qui écrase
+  une source machine est annoncée sans échouer ; le palier `correction/` écrase **tout** sans rien dire,
+  machine comme manuel — c'est son rôle, et le chemin documenté pour un nom que la machine voit autrement
+  (`correction/noms-verifies.json`). Un `.json` posé à la racine de `trad/` n'est **pas** fusionné : le
+  build l'annonce et l'ignore, comme une section mal nommée (un `"guide"` au lieu de `"guides"`).
+- **Le client fait foi sur les noms** : une valeur de `machine/` passe devant les bases Guidelime frFR
+  (localisation plus ancienne, qui traduit des noms de famille que Forever garde en anglais). Le dump
+  `client.json` n'écrase une base que si son nom anglais est adossé à un identifiant des bases
+  (`en_ids.json`) ; `wowhead.json`, vérifié par nom, passe toujours. Une valeur machine au singulier est
+  accordée au pluriel quand le guide écrit un pluriel (`Black Broodlings` → « Rejetons noirs »). Les
+  noms de PNJ du dump viennent de QuestieDB, qui suit le client (contre-vérifié sur Wowhead `/forever/`,
+  cf. `glossaire/PREUVES-noms.md`).
 - La section de `CHANGELOG.md` d'une version est **lue par les joueurs** : les détails d'outillage
   (`glossaire/`, `tools/`, `CI`, `RAPPORT-`) vont dans le corps du commit, pas dans le journal.
   `release.py` échoue si la section de la version courante manque et avertit si elle cite de l'outillage.
@@ -197,6 +206,12 @@ courante.
 - `glossaire/trad/machine/client.json` ne peut être régénéré qu'avec un dump client (`gen_dump.py` +
   `import_dump.py`) ; sinon on corrige à la main dans `correction/` et `validate.py` signale les entrées
   douteuses.
+- Le dump des **PNJ** passe par QuestieDB (`NpcDB.name(id)`) : le client Forever n'expose aucune API de
+  nom de créature (`C_CreatureInfo.GetCreatureInfo` absent, `C_TooltipInfo.GetCreatureByID` absent,
+  `GetHyperlink("npc:…")` muet). QuestieDB suit le client : les 98 noms de PNJ que Wowhead `/forever/`
+  a permis de confronter rendent tous la même valeur anglaise que lui (`glossaire/PREUVES-noms.md`).
+  Sans QuestieDB installé, le dump annonce « collecté : … 0 PNJ » (367 attendus) ; la ligne
+  « INCOMPLET » ne signale que le délai de 5 min atteint.
 - `wowhead_names.py` est limité par le débit de Wowhead : lancer par lots (`--limit`, `--delay`), il
   reprend là où il s'est arrêté et patiente sur un 403.
 - Le contrôle de syntaxe Lua de `validate.py` n'a lieu **qu'en CI** (le workflow installe `lua5.1`) ou

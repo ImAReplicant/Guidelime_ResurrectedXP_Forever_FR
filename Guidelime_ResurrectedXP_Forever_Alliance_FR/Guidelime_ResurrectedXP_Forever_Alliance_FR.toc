@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: Guidelime |cff2a9df4ResurrectedXP Forever FR|r (Alliance)
 ## Author: RestedXP (route), converted for Guidelime, traduction FR non officielle
-## Version: 1.10.2-fr.2
+## Version: 1.10.2-fr.3
 ## Dependencies: Guidelime, Questie, QuestieDB
 ## Notes: Traduction francaise du guide RestedXP Forever (Alliance) pour Guidelime.
 ## IconTexture: Interface\AddOns\Guidelime_ResurrectedXP_Forever_Alliance_FR\Media\Icon.tga
@@ -134,3 +134,50 @@ Riverglades\01 38-40 Riverglades I (Standalone Speedrun).lua
 Riverglades\02 38-40 Riverglades I (Standalone Dungeon).lua
 Riverglades\03 44-45 Riverglades II (Standalone Speedrun).lua
 Riverglades\04 44-45 Riverglades II (Standalone Dungeon).lua
+Dungeon Quests\01 15-30 01 Hall of Thanes.lua
+Dungeon Quests\02 15-30 02 Ruins of Lordaeron.lua
+Dungeon Quests\03 15-30 03 The Deadmines.lua
+Dungeon Quests\04 15-30 04 Shadowfang Keep.lua
+Dungeon Quests\05 15-30 05 Blackfathom Deeps.lua
+Dungeon Quests\06 15-30 06 The Stockade.lua
+Dungeon Quests\07 15-30 07 Excavation Site Wetlands.lua
+Dungeon Quests\08 30-50 08 Gnomeregan.lua
+Dungeon Quests\09 30-50 09 City of Dalaran.lua
+Dungeon Quests\10 30-50 10 Razorfen Kraul.lua
+Dungeon Quests\11 30-50 11 The Drowned City.lua
+Dungeon Quests\12 30-50 12 Scarlet Monastery.lua
+Dungeon Quests\13 30-50 13 Razorfen Downs.lua
+Dungeon Quests\14 30-50 14 Uldaman.lua
+Dungeon Quests\15 30-50 15 Zul'Farrak.lua
+Dungeon Quests\16 30-50 16 Alcaz Prison.lua
+Dungeon Quests\17 50-60 17 Maraudon.lua
+Dungeon Quests\18 50-60 18 Sunken Temple.lua
+Dungeon Quests\19 50-60 19 Blackrock Depths.lua
+Dungeon Quests\20 50-60 20 Lower Blackrock Spire.lua
+Dungeon Quests\21 50-60 21 Upper Blackrock Spire.lua
+Dungeon Quests\22 50-60 22 Scholomance.lua
+Dungeon Quests\23 50-60 23 Stratholme.lua
+Dungeon Quests\24 50-60 24 Dire Maul (East).lua
+Dungeon Quests\25 50-60 25 Dire Maul (West).lua
+Dungeon Quests\26 50-60 26 Dire Maul (North).lua
+Dungeon Quests\27 50-60 27 Shaper's Terrace.lua
+Mage AoE\01 1-10 ADV Elwynn Forest Human Mage AoE.lua
+Mage AoE\02 1-10 ADV Dun Morogh Gnome Mage AoE.lua
+Mage AoE\03 1-10 Elwynn Forest Mage AoE.lua
+Mage AoE\04 1-10 Dun Morogh Mage AoE.lua
+Mage AoE\05 10-11 ADV Dun Morogh Human Mage AoE.lua
+Mage AoE\06 10-12 ADV Darkshore 1 Mage AoE.lua
+Mage AoE\07 10-12 LAUNCH ADV Darkshore 1 Mage AoE.lua
+Mage AoE\08 10-12 Loch Modan Mage AoE.lua
+Mage AoE\09 12-14 ADV Loch Modan Mage AoE.lua
+Mage AoE\10 12-18 Darkshore Mage AoE.lua
+Mage AoE\11 14-16 ADV Darkshore 2 Mage AoE.lua
+Mage AoE\12 16-18 ADV Westfall Mage AoE.lua
+Mage AoE\13 18-20 ADV Darkshore 3 Mage AoE.lua
+Mage AoE\14 18-21 Redridge Mage AoE.lua
+Mage AoE\15 20-22 ADV Redridge 1 Mage AoE.lua
+Mage AoE\16 21-22 Duskwood Mage AoE.lua
+Mage AoE\17 22-26 Wetlands Mage AoE.lua
+Mage AoE\18 26-31 Duskwood Part 2 Mage AoE.lua
+Mage AoE\19 31-33 Hillsbrad Mage AoE.lua
+Mage AoE\20 33-60 Mage AoE.lua

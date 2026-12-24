@@ -9,14 +9,14 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Gnome,Warrior][OC](si vous êtes au-dessus du niveau 14, passer directement à : Parler à Wu ou Ilsa)
 [A Human,Dwarf,Gnome,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC](si vous êtes au-dessus du niveau 14, passer directement à : Parler à Catherine Leland)
 [G 60.39,75.27 Stormwind City]Parler à *Aubergiste Allison* \\ Lier votre pierre de foyer à [S Stormwind City] \\ (ignorer si votre pierre de foyer est déjà liée à Hurlevent : cocher l'étape)[TAR6740-]
-[A Human,Skyborne][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre les quêtes plus vite à la marche de l'Ouest : \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ *Viande filandreuse de vautour* \\ *Oeil de murloc* \\ *Groin de broche-tripes* \\ *Okra* \\ *Foie de broche-tripes* \\ *Isoressort de golem* \\ Récupérer [CI729,3] \\ Récupérer [CI730,3] \\ Récupérer [CI731,3] \\ Récupérer [CI732,3] \\ Récupérer [CI723,8] \\ Récupérer [CI255007,14]
-[A Dwarf,Gnome,Hunter][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre les quêtes plus vite à la marche de l'Ouest : \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ *Viande filandreuse de vautour* \\ *Oeil de murloc* \\ *Groin de broche-tripes* \\ *Okra* \\ *Foie de broche-tripes* \\ *Isoressort de golem* \\ Récupérer [CI729,3] \\ Récupérer [CI730,3] \\ Récupérer [CI731,3] \\ Récupérer [CI732,3] \\ Récupérer [CI723,8] \\ Récupérer [CI255007,14]
+[A Human,Skyborne][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre les quêtes plus vite à la marche de l'Ouest : \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ *Viande filandreuse de vautour* \\ *Oeil de murloc* \\ *Groin de Broche-tripes* \\ *Okra* \\ *Foie de Broche-tripes* \\ *Isoressort de golem* \\ Récupérer [CI729,3] \\ Récupérer [CI730,3] \\ Récupérer [CI731,3] \\ Récupérer [CI732,3] \\ Récupérer [CI723,8] \\ Récupérer [CI255007,14]
+[A Dwarf,Gnome,Hunter][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre les quêtes plus vite à la marche de l'Ouest : \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ *Viande filandreuse de vautour* \\ *Oeil de murloc* \\ *Groin de Broche-tripes* \\ *Okra* \\ *Foie de Broche-tripes* \\ *Isoressort de golem* \\ Récupérer [CI729,3] \\ Récupérer [CI730,3] \\ Récupérer [CI731,3] \\ Récupérer [CI732,3] \\ Récupérer [CI723,8] \\ Récupérer [CI255007,14]
 [A Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 61.16,70.68 Stormwind City]Pour *La tourte au foie de Broche-tripes*, acheter les *Foies de broche-tripes* manquants [CI723,8] s'il vous reste le rendu. Cocher si vous partez sans.
 [A Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 61.16,70.68 Stormwind City]Pour *Le ragoût de la marche de l'Ouest*, acheter ici les ingrédients manquants s'il vous reste le rendu à faire \\ Récupérer [CI729,3], [CI730,3], [CI731,3] et [CI732,3].
 [A Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre les quêtes plus vite à la marche de l'Ouest : \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ *Isoressort de golem* \\ Récupérer [CI255007,14]
-[A Human,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Rendre [QT6261 Dungar Longdrink] \\ Accepter [QA6285 Aller voir Lewis]
-[A Human,Dwarf,Gnome][L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles]
-[A Skyborne][G 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le [P Stormwind] point de vol \\ Si vous connaissez déjà ce point de vol, cocher cette étape.[TAR352-]
+[A Human,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Rendre [QT6261 Dungar Longdrink] \\ Accepter [QA6285 Aller voir Lewis]
+[A Human,Dwarf,Gnome][L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Longdrink* \\ Prendre le vol vers [F Colline des sentinelles]
+[A Skyborne][G 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le [P Stormwind] point de vol \\ Si vous connaissez déjà ce point de vol, cocher cette étape.[TAR352-]
 [OC][G 19,81 Elwynn Forest]Se rendre à la marche de l'Ouest
 [G 59.95,19.35 Westfall]Parler à *Froncebouille le fermier* \\ Accepter [QA64 Le cadeau oublié]
 [G 59.92,19.42 Westfall]Parler à *Verna Froncebouille* \\ Accepter [QA36 Le ragoût de la marche de l'Ouest] \\ Accepter [QA151 Pauvre Vieille Blanchy !]
@@ -25,10 +25,10 @@ Guidelime.registerGuide([==[
 [A Dwarf,Gnome,Skyborne][G 56.04,31.23 Westfall]Parler à *Saldean le fermier* \\ Accepter [QA9 Les champs de mort] \\ Accepter [QA109 Aller voir Gryan Stoutmantle]
 [G 56.4,30.5 Westfall]Parler à *Salma Saldean* \\ Rendre [QT36 Le ragoût de la marche de l'Ouest] \\ Accepter [QA38 Le ragoût de la marche de l'Ouest] \\ Accepter [QA22 La tourte au foie de Broche-tripes]
 [A Human,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 57,47.17 Westfall]Parler à *Intendant Lewis* \\ Rendre [QT6285 Aller voir Lewis]
-[A Dwarf,Gnome,Hunter][OC][G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Rendre [QT109 Aller voir Gryan Stoutmantle]
-[A Skyborne][OC][G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Rendre [QT109 Aller voir Gryan Stoutmantle]
-[A Human,Dwarf,Gnome][G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Accepter [QA12 La milice du peuple]
-[A Skyborne][G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Accepter [QA12 La milice du peuple] \\ Rendre [QT98021 En route pour la colline des Sentinelles]
+[A Dwarf,Gnome,Hunter][OC][G 56.33,47.52 Westfall]Parler à *Gryan Stoutmantle* \\ Rendre [QT109 Aller voir Gryan Stoutmantle]
+[A Skyborne][OC][G 56.33,47.52 Westfall]Parler à *Gryan Stoutmantle* \\ Rendre [QT109 Aller voir Gryan Stoutmantle]
+[A Human,Dwarf,Gnome][G 56.33,47.52 Westfall]Parler à *Gryan Stoutmantle* \\ Accepter [QA12 La milice du peuple]
+[A Skyborne][G 56.33,47.52 Westfall]Parler à *Gryan Stoutmantle* \\ Accepter [QA12 La milice du peuple] \\ Rendre [QT98021 En route pour la colline des Sentinelles]
 [A Human][G 54,53 Westfall]Parler à *Eclaireur Galiaan* \\ Accepter [QA153 Les masques en cuir rouge]
 [A Dwarf,Gnome,Skyborne][G 54,53 Westfall]Parler à *Eclaireur Galiaan* \\ Accepter [QA153 Les masques en cuir rouge]
 [G 52.86,53.71 Westfall]Parler à *Aubergiste Heather* \\ [V]Acheter nourriture/eau si nécessaire[TAR8931-]
@@ -69,8 +69,8 @@ Guidelime.registerGuide([==[
 [G 56.4,30.5 Westfall]Parler à *Salma Saldean* \\ Rendre [QT38 Le ragoût de la marche de l'Ouest] \\ Rendre [QT22 La tourte au foie de Broche-tripes]
 [G 48.36,46.73 Westfall]Tuer *Trappeurs défias* et *Contrebandiers défias*. Les fouiller pour leurs *masques en cuir rouge* \\ C'est une zone à respawn dynamique : si vous en tuez assez, ils continueront d'apparaître \\ [QC12,1 La milice du peuple] \\ [QC12,2 La milice du peuple] \\ [QC153,1 Les masques en cuir rouge]
 [G 48.36,46.73 Westfall]Tuer *Trappeurs défias* et *Contrebandiers défias* ici. \\ [QC12,1 La milice du peuple] \\ [QC12,2 La milice du peuple]
-[G 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Rendre [QT12 La milice du peuple]
-[OC][L 56.33,47.52 Westfall]Parler à *Gryan Roidemantel* \\ Accepter [QA65 La Confrérie défias] \\ (à partir du niveau 14)
+[G 56.33,47.52 Westfall]Parler à *Gryan Stoutmantle* \\ Rendre [QT12 La milice du peuple]
+[OC][L 56.33,47.52 Westfall]Parler à *Gryan Stoutmantle* \\ Accepter [QA65 La Confrérie défias] \\ (à partir du niveau 14)
 [G 54,53 Westfall]Parler à *Eclaireur Galiaan* \\ Rendre [QT153 Les masques en cuir rouge]
 [G 52.48,52.95 Westfall]Parler à *Alba Lunepâle* \\ Rendre [QT92742 Tester les puits] \\ Rendre [QT92744 Des branchies de Murloc]
 [A Human,Dwarf,Gnome][OC]Retourner à l'auberge [H Stormwind] \\ (uniquement si votre pierre de foyer est liée à Hurlevent) \\ (uniquement si votre pierre de foyer est prête)
@@ -85,20 +85,20 @@ Guidelime.registerGuide([==[
 [A Skyborne]Utiliser *Pipeau du dératiseur* sur *Rats des profondeurs* dans le tram des profondeurs \\ [QC6661,1 Chasse au rat dans les profondeurs][UI17117-]
 [A Skyborne]Parler à *Monty* dans le tram des profondeurs \\ Rendre [QT6661 Chasse au rat dans les profondeurs]
 [A Skyborne][G 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Prendre le [P Ironforge] point de vol[TAR1573-]
-[A Skyborne,Warrior][G 62.24,89.63 Ironforge]Parler à *Bixi Oscillognon*. \\ Apprendre *Armes de jet*. [LE Thrown 1 -]
-[A Skyborne,Warrior][G 61.18,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre*. \\ Apprendre *Masses à deux mains*. [LE TwoHandedMaces 1 -]
-[A Skyborne,Warrior][G 62.38,88.67 Ironforge]Parler à *Brenwyn Hiémacier* en bas \\ Acheter *Couteaux de lancer aiguisés* chez elle \\ Récupérer [CI3107,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR5120-]
+[A Skyborne,Warrior][G 62.24,89.63 Ironforge]Parler à *Bixi Wobblebonk*. \\ Apprendre *Armes de jet*. [LE Thrown 1 -]
+[A Skyborne,Warrior][G 61.18,89.51 Ironforge]Parler à *Buliwyf Stonehand*. \\ Apprendre *Masses à deux mains*. [LE TwoHandedMaces 1 -]
+[A Skyborne,Warrior][G 62.38,88.67 Ironforge]Parler à *Brenwyn Wintersteel* en bas \\ Acheter *Couteaux de lancer aiguisés* chez elle \\ Récupérer [CI3107,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR5120-]
 [A Skyborne,Warrior][A IT3107][OC]Équiper *Couteaux de lancer aiguisés* \\ (si c'est une amélioration)[UI3107-]
 [A Skyborne][OC]Retourner à l'auberge [H Stormwind] \\ (uniquement si votre pierre de foyer est liée à Hurlevent) \\ (uniquement si votre pierre de foyer est prête)
 [A Skyborne][OC][L 78,51.4 Ironforge]Si votre pierre de foyer est en recharge ou non liée à Hurlevent, prendre le tram des profondeurs à Forgefer et le suivre jusqu'à Hurlevent
-[A Cooking<50][G 64.84,72.16 Stormwind City]Parler à *Thurman Mullby* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez lui \\ Sert à fabriquer *Feux de camp basiques* sur les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1285-]
+[A Cooking<50][G 64.84,72.16 Stormwind City]Parler à *Thurman Mullby* \\ Acheter *Bois simple* et *Silex et amadou* chez lui \\ Sert à fabriquer *Feux de camp basiques* sur les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1285-]
 [A Cooking<50][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter des Morceaux de viande de sanglier et/ou de la Viande de loup filandreuse pour monter votre *Cuisine* plus tard \\ Vous aurez besoin de 50 *Cuisine* pour une quête à Sombre-Comté plus tard \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Acheter les objets suivants pour rendre plus vite vos quêtes à Sombrivage : \\ *Viande de trotteur* \\ *Mérou de Sombrivage* \\ Morceaux de viande de sanglier \\ Viande de loup filandreuse \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6] \\ Récupérer 50x *Morceau de viande de sanglier* \\ Récupérer 50x *Viande de loup filandreuse*[TAR15659-]
 [A Cooking50][O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Acheter les objets suivants pour rendre plus vite vos quêtes à Sombrivage : \\ *Viande de trotteur* \\ *Mérou de Sombrivage* \\ Récupérer [CI5469,5] \\ Récupérer [CI12238,6][TAR15659-]
 [A Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous connaissez déjà Attaque pernicieuse (rang 3) : cocher l'étape)[TAR918-]
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous connaissez déjà Cri démoralisant : cocher l'étape)[TAR5479-][TAR5480-]
 [G 55.09,69.77 Stormwind City]Parler à *Catherine Leland* \\ Acheter un *Verroterie brillante* et trois *Asticots* chez elle. C'est pour une quête à 900 xp \\ Récupérer [CI6529,1] \\ Récupérer [CI6530,3][TAR5494-]
 [OC][G 57.74,47.87 Stormwind City]Parler à *Baros Alexston* \\ Rendre [QT399 Débuts modestes]
-[A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* à l'intérieur \\ Si vous venez d'apprendre vos sorts, ignorer cette étape \\ [T]Apprendre vos sorts de classe[TAR5515-]
+[A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brightspear* à l'intérieur \\ Si vous venez d'apprendre vos sorts, ignorer cette étape \\ [T]Apprendre vos sorts de classe[TAR5515-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe \\ (ignorer si vous connaissez déjà Corruption (rang 2) : cocher l'étape)[TAR5495-]
@@ -113,5 +113,5 @@ Guidelime.registerGuide([==[
 [G 26.12,47.03 Stormwind City]Parler à *Gilbert Gray* \\ Accepter [QA95065 L'heure de la pêche] \\ Rendre [QT95065 L'heure de la pêche]
 [A First Aid1][OC][G 22.61,56.08 Stormwind City]Monter votre *Secourisme* en attendant le bateau pour Sombrivage si besoin \\ Prendre le bateau pour Sombrivage
 [OC][G 22.61,56.08 Stormwind City]Prendre le bateau pour Sombrivage
-[A Cooking1][A Cooking<50][O]En attendant le bateau, utiliser un feu proche ou allumer *Feu de camp basique* si vous avez *Bois simple* et *Pierre à feu et amadou*. Cuisiner votre *Morceau de viande de sanglier* en *Viande de sanglier rôtie* et votre *Viande de loup filandreuse* en *Viande de loup grillée*. Viser 50 en Cuisine pour le bois de la Pénombre. Cocher cette étape si vous avez déjà quitté le quai.[CI769,0-][CI2672,0-]
+[A Cooking1][A Cooking<50][O]En attendant le bateau, utiliser un feu proche ou allumer *Feu de camp basique* si vous avez *Bois simple* et *Silex et amadou*. Cuisiner votre *Morceau de viande de sanglier* en *Viande de sanglier rôtie* et votre *Viande de loup filandreuse* en *Viande de loup grillée*. Viser 50 en Cuisine pour le bois de la Pénombre. Cocher cette étape si vous avez déjà quitté le quai.[CI769,0-][CI2672,0-]
 ]==], "RestedXP Forever Speedrun (A) FR")

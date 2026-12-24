@@ -31,7 +31,7 @@ Parler à *Capitaine Truman* \\ *Capitaine Truman* est de retour au début du do
 [A Human,Dwarf,Gnome,Skyborne][G 56.32,53.98,350 Stormwind City]Rejoindre Hurlevent. Si vous êtes à Forgefer, prendre le tram des profondeurs jusqu'au quartier des nains à Hurlevent.
 [A NightElf][OC][G 76.61,51.28,10 Ironforge]Prendre le tram vers Hurlevent
 [A NightElf][G 62.63,34.1 Stormwind City]Parler à *Shoni la Silencieuse* \\ Accepter [QA2040 Assaut souterrain]
-[A NightElf][G 64.62,37.22 Stormwind City]Parler à *Furen Barbe-longue* \\ Rendre [QT1338 La mission de Foudrepique]
+[A NightElf][G 64.62,37.22 Stormwind City]Parler à *Furen Longbeard* \\ Rendre [QT1338 La mission de Foudrepique]
 [A NightElf][G 70.31,40.81 Stormwind City]Parler à *Wilder Crispechardon* \\ Accepter [QA167 Oh, mon frère…] \\ Accepter [QA168 À la recherche de Cartes du Syndicat des Mineurs]
 [A NightElf][O][L 68.6,28.19 Stormwind City]Aller vers *La Bibliothèque de Hurlevent* et parler à *Dame Dena Kennedy* \\ Elle se déplace un peu dans la galerie royale \\ Rendre [QT95189 Écu de Lordaeron]
 [A NightElf][O][L 56.32,53.98 Stormwind City]Parler à *Directrice de l'orphelinat Rossignol* \\ Rendre [QT92415 N'oublie pas que je t'aime] \\ Accepter [QA95161 N'oublie pas que je t'aime]
@@ -42,7 +42,7 @@ Parler à *Capitaine Truman* \\ *Capitaine Truman* est de retour au début du do
 [A NightElf,Rogue][OC][G 80.55,70.96,5 Stormwind City]Entrer au QG du SI:7. Monter vers *Renzik "le kriss"*
 [A NightElf,Rogue][G 78.29,71.13 Stormwind City]Parler à *Renzik "le kriss"* \\ Accepter [QA2281 Le Rendez-vous des Carmines]
 [A NightElf][G 60.39,75.27 Stormwind City]Parler à *Aubergiste Allison* \\ Lier votre pierre de foyer à [S Stormwind City][TAR6740-]
-[A NightElf][G 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le [P Stormwind] Point de vol[TAR352-]
+[A NightElf][G 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le [P Stormwind] Point de vol[TAR352-]
 [A NightElf][G 69.18,82.73 Stormwind City]Parler à *Général Marcus Jonathan* \\ Rendre [QT95195 Insigne ensanglanté]
 [A Human,Dwarf,Gnome,Skyborne][O][L 56.32,53.98 Stormwind City]Parler à *Directrice de l'orphelinat Rossignol* \\ Rendre [QT92415 N'oublie pas que je t'aime] \\ Accepter [QA95161 N'oublie pas que je t'aime]
 [A Human,Dwarf,Gnome,Skyborne][G 62.63,34.1 Stormwind City]Parler à *Shoni la Silencieuse* \\ Accepter [QA2040 Assaut souterrain]
@@ -56,7 +56,7 @@ Parler à *Capitaine Truman* \\ *Capitaine Truman* est de retour au début du do
 [A Human,Dwarf,Gnome,Skyborne,Rogue][OC][G 80.55,70.96,5 Stormwind City]Entrer au QG du SI:7. Monter vers *Renzik "le kriss"*
 [A Human,Dwarf,Gnome,Skyborne,Rogue][G 78.29,71.13 Stormwind City]Parler à *Renzik "le kriss"* \\ Accepter [QA2281 Le Rendez-vous des Carmines]
 [A Warrior][OC][L 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 20)[TAR5479-][TAR5480-]
-[A Hunter][OC][L 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* à l'intérieur \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 20)[TAR5515-]
+[A Hunter][OC][L 67.35,36.25 Stormwind City]Parler à *Einris Brightspear* à l'intérieur \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 20)[TAR5515-]
 [A Druid][OC][L 36.39,64.21 Stormwind City]Parler à *Theridran* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 20)[TAR5505-]
 [A Warlock][OC][L 40.72,84.87 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][OC][L 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 20)[TAR5495-]

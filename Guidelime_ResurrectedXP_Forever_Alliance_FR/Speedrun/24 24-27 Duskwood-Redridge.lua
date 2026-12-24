@@ -3,17 +3,17 @@ Guidelime.registerGuide([==[
 [D Route speedrun RestedXP Forever (sans donjons), 1-60. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 27-29 Les Paluns/Hautebrande]
-[A IT4371<1][C][G 62.4,29.88 Stormwind City]Parler à *Billibub Tournepignon*. Acheter un *Tube en bronze* s'il en a en stock. \\ S'il n'en a pas en stock, cocher cette étape et continuer. \\ Récupérer [CI4371,1][TAR5519-]
+[A IT4371<1][C][G 62.4,29.88 Stormwind City]Parler à *Billibub Cogspinner*. Acheter un *Tube en bronze* s'il en a en stock. \\ S'il n'en a pas en stock, cocher cette étape et continuer. \\ Récupérer [CI4371,1][TAR5519-]
 [A IT4371][O][OR][L 62.4,29.88 Stormwind City]Garder *Tube en bronze* pour *Les yeux dans les étoiles*. [V][QC174-][CI4371,1][TAR5519-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Entrer à L'Agneau assassiné. Descendre
 [A Warlock][G 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe[TAR5495-]
-[A Warlock][G 39.54,84.52 Stormwind City]Parler à *Crépi Roncebaie* \\ [V]Acheter *Grimoires* pour votre *Succube* que vous aurez dans un instant. Si vous avez de l'or en plus, en acheter aussi pour votre *Marcheur du Vide*[TAR5520-]
+[A Warlock][G 39.54,84.52 Stormwind City]Parler à *Spackle Thornberry* \\ [V]Acheter *Grimoires* pour votre *Succube* que vous aurez dans un instant. Si vous avez de l'or en plus, en acheter aussi pour votre *Marcheur du Vide*[TAR5520-]
 [A Warlock][O][L 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Si c'est prêt, rendre [QT65602 Qu'est-ce que l'amour ?] \\ Puis accepter [QA65603 Le lien] si c'est proposé
 [A Warlock][G 39.22,85.22 Stormwind City]Parler à *Gakin le Tisse-noir* \\ Rendre [QT1738 Le cœur du bois] \\ Pour *Succube*, accepter [QA1739 Le lien]
 [A Warlock][OC][G 39.18,86.88,18 Stormwind City][G 37.63,85.95,18 Stormwind City][G 40.03,85.95,18 Stormwind City]Suivre les points de passage lime dans l'ordre
 [A Warlock][OC][G 39.14,84.33 Stormwind City]Aller à l'endroit indiqué
-[A Warlock][OC][L 39.14,84.33 Stormwind City]Se rendre au niveau inférieur de L'Agneau assassiné \\ Utiliser *Noyau du cœur du bois* pour faire apparaître *Succube invoquée*[UI6913-]
+[A Warlock][OC][L 39.14,84.33 Stormwind City]Se rendre au niveau inférieur de L'Agneau assassiné \\ Utiliser *Noyau du coeur du bois* pour faire apparaître *Succube invoquée*[UI6913-]
 [A Warlock][G 39.14,84.33 Stormwind City]Tuer *Succube invoquée* \\ [QC1739,1 Le lien][UI6913-]
 [A Warlock][A IT190186][O][L 39.14,84.33 Stormwind City]Au fond de L'Agneau assassiné, utiliser *Figurine en bois* pour invoquer et vaincre *Figurine en bois* \\ [QC65603,1 Le lien][UI190186-]
 [A Warlock][OC]Vous pouvez maintenant utiliser *Succube* ou *Marcheur du Vide* comme familier \\ *Succube* inflige de gros dégâts, tandis que *Marcheur du Vide* apporte plus de survie
@@ -34,12 +34,12 @@ Guidelime.registerGuide([==[
 [A Cooking<50][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre vos quêtes plus vite dans le bois de la Pénombre \\ Cela vous fera gagner du temps, vous n'aurez pas à courir après les monstres. Ignorer cette étape si vous ne voulez rien acheter \\ Note : monter aussi votre *Cuisine* à 50 pour une quête facile à 2000 xp dans le bois de la Pénombre. Acheter autant de *Morceau de viande de sanglier* ou de Viande de loup filandreuse qu'il faut pour atteindre 50. Vous pourrez les cuisiner à l'auberge du bois de la Pénombre \\ *Steak de loup* \\ *Patte d'araignée fondante* \\ *Flasque d'huile* \\ Récupérer [CI1015,10] \\ Récupérer [CI2251,6] \\ Récupérer [CI814,5][TAR15659-] \\ Si vous n'avez pas de *Tube en bronze* et devez encore en donner un à *Viktori Prism'Antras* pour *Les yeux dans les étoiles*, en profiter pour en chercher un à l'hôtel des ventes.
 [A Cooking50][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre vos quêtes plus vite dans le bois de la Pénombre \\ Cela vous fera gagner du temps, vous n'aurez pas à courir après les monstres. Ignorer cette étape si vous ne voulez rien acheter \\ *Steak de loup* \\ *Patte d'araignée fondante* \\ *Flasque d'huile* \\ Récupérer [CI1015,10] \\ Récupérer [CI2251,6] \\ Récupérer [CI814,5][TAR15659-] \\ Si vous n'avez pas de *Tube en bronze* et devez encore en donner un à *Viktori Prism'Antras* pour *Les yeux dans les étoiles*, en profiter pour en chercher un à l'hôtel des ventes.
 [A NightElf,Dwarf,Gnome,Skyborne][OC][G 74.76,93.38 Stormwind City]Se rendre dans la forêt d'Elwynn \\ (ignorer si vous êtes au-dessus du niveau 24)
-[A Human][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers la marche de l'Ouest \\ (ignorer si vous êtes au-dessus du niveau 24)[TAR352-]
+[A Human][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le vol vers la marche de l'Ouest \\ (ignorer si vous êtes au-dessus du niveau 24)[TAR352-]
 [G 7.72,33.3 Duskwood]Parler à *Lars* \\ N'accepter PAS la quête La vengeance de Sven auprès de *Sven Yorgen* \\ Accepter [QA226 Des loups aux trousses] \\ (ignorer si vous êtes au-dessus du niveau 24 : cocher l'étape)
 [A Cooking50][O]Tuer *Loups redoutables affamés* et *Loups redoutables enragés* en chemin. Les fouiller pour leurs *Steaks de loup* \\ Attention : les *Loups redoutables affamés* ont *Portée d'aggro accrue* et *Loups redoutables enragés* lancent *Rage* (réduit TOUTE régénération de vie de 50%) \\ Pas besoin de tuer tous les *Loups* maintenant. Garder les *Steaks de loup* pour une quête ultérieure \\ [QC226,1 Des loups aux trousses] \\ [QC226,2 Des loups aux trousses] \\ Récupérer [CI1015,10] \\ (ignorer si vous êtes déjà à Sombre-Comté)
 [A Cooking<50][O]Tuer *Loups redoutables affamés* et *Loups redoutables enragés* en chemin \\ Attention : les *Loups redoutables affamés* ont *Portée d'aggro accrue* et *Loups redoutables enragés* lancent *Rage* (réduit TOUTE régénération de vie de 50%) \\ Pas besoin de tuer tous les *Loups* maintenant \\ [QC226,1 Des loups aux trousses] \\ [QC226,2 Des loups aux trousses] \\ (ignorer si vous êtes déjà à Sombre-Comté)
-[A Human][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Si vous êtes à Hurlevent, niveau 25 ou plus, et connaissez la route, prendre le vol vers [F Comté-du-Lac][TAR352-]
-[A Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Si vous êtes à Hurlevent, niveau 25 ou plus, et connaissez la route, prendre le vol vers [F Comté-du-Lac][TAR352-]
+[A Human][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Si vous êtes à Hurlevent, niveau 25 ou plus, et connaissez la route, prendre le vol vers [F Comté-du-Lac][TAR352-]
+[A Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Si vous êtes à Hurlevent, niveau 25 ou plus, et connaissez la route, prendre le vol vers [F Comté-du-Lac][TAR352-]
 [G 75.81,45.29,85 Duskwood]Se rendre à Sombre-Comté. Depuis Lars à l'ouest du bois de la Pénombre, suivre la route à l'est. Depuis Hurlevent, suivre la route par Comté-de-l'Or puis à l'est par Elwynn jusqu'à Trois-Chemins aux Carmines. Depuis Comté-du-Lac ou Trois-Chemins, prendre la route au sud vers le bois de la Pénombre.
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 67.9,31.1 Duskwood]Guetter *Traqueur perdu*, un PNJ fantôme spectral. Vous pouvez le trouver juste au nord de Sombre-Comté ; l'emplacement est marqué sur votre carte \\ Si vous le trouvez, le tuer et le fouiller pour *Dague d'Ira*. L'utiliser pour accepter la quête \\ Accepter [QA96137 Dague d'Ira][UI281143-]
 [A Hunter][OC][L 67.9,31.1 Duskwood]Guetter *Traqueur perdu*, un PNJ fantôme spectral. Vous pouvez le trouver juste au nord de Sombre-Comté ; l'emplacement est marqué sur votre carte \\ Utiliser *Œil d'aigle* et *Pistage des morts-vivants* pour le chercher \\ Si vous le trouvez, le tuer et le fouiller pour *Dague d'Ira*. L'utiliser pour accepter la quête \\ Accepter [QA96137 Dague d'Ira][UI281143-]
@@ -54,7 +54,7 @@ Guidelime.registerGuide([==[
 [OC]Abandonner La vengeance de Sven
 [G 75.33,48.69 Duskwood]Parler à *Elaine Carevin* \\ Accepter [QA164 Livraison à Sven] \\ Si vous ne pouvez pas prendre cette quête, abandonner La vengeance de Sven de votre journal
 [G 77.49,44.29 Duskwood]Parler à *Felicia Maline* \\ Prendre le [P Duskwood] Point de vol[TAR2409-]
-[A IT4371<1][OC][G 77.99,48.33 Duskwood]Parler à *Herbel Brimborion*. Acheter un *Tube en bronze* s'il en a en stock. \\ S'il n'en a pas en stock, cocher cette étape. \\ Récupérer [CI4371,1][TAR3133-]
+[A IT4371<1][OC][G 77.99,48.33 Duskwood]Parler à *Herble Baubbletump*. Acheter un *Tube en bronze* s'il en a en stock. \\ S'il n'en a pas en stock, cocher cette étape. \\ Récupérer [CI4371,1][TAR3133-]
 [A IT4371][G 79.8,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Accepter [QA174 Les yeux dans les étoiles] \\ Rendre [QT174 Les yeux dans les étoiles]
 [O]Guetter *Un vieux livre d'histoire*. C'est une chute commune à tout le bois de la Pénombre \\ Ne pas lancer encore la quête associée \\ Récupérer [CI2794,1] \\ Cocher ce rappel si vous avez déjà donné le livre à Milton Sheaf.
 [OC][L 79.8,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Accepter [QA175 Les yeux dans les étoiles] \\ (uniquement si vous avez rendu la partie précédente)
@@ -119,12 +119,12 @@ Guidelime.registerGuide([==[
 [A Druid][G 52.53,40.57 Moonglade]Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Druid][OC][G 44.15,45.22 Moonglade]Aller à l'endroit indiqué
 [A Druid][OC][L 44.15,45.22 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers [F]Teldrassil[TAR11800-]
-[A Druid,NightElf,Skyborne][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Pasdelours* \\ Rendre [QT5061 Forme aquatique]
+[A Druid,NightElf,Skyborne][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Bearwalker* \\ Rendre [QT5061 Forme aquatique]
 [A Rogue][A IT7908][OC]Prendre le vol de *Thor* de la colline des Sentinelles vers Hurlevent, ou utiliser votre pierre de foyer si elle y est liée et prête.
 [A Rogue][A IT7908][OC][G 77.63,66.22,20 Stormwind City][G 80.36,70.98,20 Stormwind City]Suivre les points de passage lime dans l'ordre
 [A Rogue][A IT7908][OC][G 80.55,70.96,10 Stormwind City]Entrer au QG du SI:7. Monter vers *Maître Mathias Shaw*
 [A Rogue][A IT7908][G 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Si vous avez encore *Toucher de Zanzil*, utiliser *Anti-venin*, utiliser *Forme de pierre* en tant que nain, ou demander à un paladin, druide ou chaman de le soigner. Pour fabriquer *Anti-venin*, l'apprendre auprès de *Shaina Fuller* à la cathédrale de la Lumière, à [L 53,44.67 Stormwind City] avec 80 en Secourisme et utiliser *Petite glande à venin*. \\ Penser à rééquiper votre arme principale si vous avez pris *Dague* plus tôt \\ Rendre [QT2359 La Tour de Klaven]
-[A Rogue][G 73.87,44.4,180 Duskwood]Retourner à Sombre-Comté. Utiliser la pierre de foyer si elle y est liée et prête. Sinon, prendre le vol depuis *Thor* à la colline des Sentinelles si vous êtes à la marche de l'Ouest, ou depuis *Dungar Grangodet* si vous venez de rendre la tour de Klaven à Hurlevent.
+[A Rogue][G 73.87,44.4,180 Duskwood]Retourner à Sombre-Comté. Utiliser la pierre de foyer si elle y est liée et prête. Sinon, prendre le vol depuis *Thor* à la colline des Sentinelles si vous êtes à la marche de l'Ouest, ou depuis *Dungar Longdrink* si vous venez de rendre la tour de Klaven à Hurlevent.
 [A Paladin][G 42.5,88.6 Westfall]Parler à *Daphne Morpuits* \\ Rendre [QT1650 Le Tome de la bravoure] \\ Accepter [QA1651 Le Tome de la bravoure]
 [A Paladin][G 42.5,88.6 Westfall]Défendre *Daphne Morpuits* contre l'attaque des *Défias*. Garder Daphne en vie et survivre à la défense. \\ [QC1651,1 Le Tome de la bravoure] \\ Parler à *Daphne Morpuits* \\ Rendre [QT1651 Le Tome de la bravoure] \\ Accepter [QA1652 Le Tome de la bravoure]
 [A Warrior][OC]Retourner à l'auberge [H Darkshire] \\ Acheter de la nourriture si nécessaire \\ (uniquement si votre pierre de foyer est prête)
@@ -141,7 +141,7 @@ Guidelime.registerGuide([==[
 [OC][L 79.8,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Rendre [QT177 Les yeux dans les étoiles]
 [A NightElf,Dwarf,Gnome,Skyborne,Hunter][OC][G 81.83,19.77,60 Duskwood]Passer par ce point de passage
 [A NightElf,Dwarf,Gnome,Skyborne,Hunter][OC][G 93.93,10.67,60 Duskwood]Se rendre aux Carmines
-[A NightElf,Dwarf,Gnome,Skyborne,Hunter][G 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le [P Redridge Mountains] point de vol[TAR931-]
+[A NightElf,Dwarf,Gnome,Skyborne,Hunter][G 25.5,59.42 Redridge Mountains]Parler à *Ariena Stormfeather* \\ Prendre le [P Redridge Mountains] point de vol[TAR931-]
 [A Human][OC][G 77.49,44.29 Duskwood]Aller à l'endroit indiqué
 [A Human][OC][L 77.49,44.29 Duskwood]Parler à *Felicia Maline* \\ Prendre le vol vers les Carmines [F]Comté-du-Lac[TAR2409-]
 [A NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 77.49,44.29 Duskwood]Aller à l'endroit indiqué
@@ -173,7 +173,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 75.08,37.05 Redridge Mountains]Tuer *Lieutenant Tripecroc*. Le fouiller pour sa *Patte* \\ *Lieutenant Tripecroc* engage le combat avec 2 *Gnolls* supplémentaires \\ [QC180,1 ON RECHERCHE : lieutenant Fangore]
 [A Hunter][OC]Le détour du camp de Render est facultatif. Amener un autre joueur pour *La prime rochenoire* et l'escorte *Keeshan*, sauf si vous êtes sûr de pouvoir les faire en solo. Cocher les objectifs que vous laissez inachevés.
 [A Hunter][OC][L 28.76,7.21 Redridge Mountains]Se rendre au camp de Render, au nord des Carmines
-[A Hunter][O][L 23.8,13.2 Redridge Mountains]Tuer *Champions Rochenoires* \\ [QC128,1 La prime rochenoire]
+[A Hunter][O][L 23.8,13.2 Redridge Mountains]Tuer *Champions rochenoires* \\ [QC128,1 La prime rochenoire]
 [A Hunter][O][L 23.3,12.56 Redridge Mountains]Parler à *Caporal Keeshan* au fond du rocher de Render \\ Accepter [QA219 Porté disparu]
 [A Hunter][O][L 28.33,48.5 Redridge Mountains]Escorter *Caporal Keeshan* jusqu'à Comté-du-Lac \\ Attention à ne pas aggro trop de monstres juste après la grotte \\ [QC219,1 Porté disparu]
 [A Hunter][O][L 28.41,48.96 Redridge Mountains]Parler à *Maréchal Marris* \\ Rendre [QT219 Porté disparu]
@@ -182,7 +182,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][G 28.41,48.96 Redridge Mountains]Parler à *Maréchal Marris* \\ Rendre [QT20 La menace des Rochenoires]
 [A Hunter][OC][G 28.41,48.96 Redridge Mountains]Parler à *Maréchal Marris* \\ Rendre [QT98387 Barricade rochenoire]
 [OC][L 27.01,48.7 Redridge Mountains]Parler à *Contremaître Oslow* \\ Rendre [QT98386 La scierie d'Alther]
-[OC][L 25.76,46.44 Redridge Mountains]Parler à *Dorin Lame-chantante* \\ Accepter [QA95772 À la recherche de Lame-chantante] \\ (uniquement si vous êtes aux Carmines)
+[OC][L 25.76,46.44 Redridge Mountains]Parler à *Dorin Songblade* \\ Accepter [QA95772 À la recherche de Lame-chantante] \\ (uniquement si vous êtes aux Carmines)
 [A Hunter][OC][L 22.64,47.38 Redridge Mountains]Parler à *Chef des docks Baren* \\ Rendre [QT150 Les braconniers murlocs]
 [OC][L 21.17,46.58 Redridge Mountains]Parler à *Garde Berton* \\ Accepter [QA386 Ce qui se passait ailleurs…] \\ (uniquement si vous êtes aux Carmines)
 [A Hunter][OC][L 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT95999 AVIS DE RECHERCHE : incinérateur Gar'im] \\ Rendre [QT180 ON RECHERCHE : lieutenant Fangore]
@@ -191,13 +191,13 @@ Guidelime.registerGuide([==[
 [A Hunter][G 24.62,44.26 Redridge Mountains]Parler à *Bailli Conacher* \\ Rendre [QT91 La loi de Solomon]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 24.62,44.26 Redridge Mountains]Parler à *Bailli Conacher* \\ Accepter [QA91 La loi de Solomon] \\ (ignorer si vous êtes au-dessus du niveau 27 : cocher l'étape)
 [A Hunter][OC][L 26.44,57.85 Redridge Mountains]Parler à *Garde Howe* \\ Rendre [QT128 La prime rochenoire]
-[OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le vol vers [F]Bois de la Pénombre \\ (uniquement si vous êtes aux Carmines)[TAR931-]
+[OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Stormfeather* \\ Prendre le vol vers [F]Bois de la Pénombre \\ (uniquement si vous êtes aux Carmines)[TAR931-]
 [A Cooking50][OC]Tuer *Loups* dans tout le bois de la Pénombre. Les fouiller pour leurs *Steaks de loup* \\ Récupérer [CI1015,10] \\ (ignorer si vous avez déjà rendu Kébab de loup assaisonné)
 [G 81.98,59.08 Duskwood]Parler à *Marie l'aveugle* \\ Rendre [QT149 Mèche de cheveux fantômes] \\ Accepter [QA154 Rendre le peigne]
 [O]Détruire *Souvenirs des Valor*. Vous n'en avez plus besoin [CI281149,0-]
 [G 75.81,45.29 Duskwood]Parler à *Madame Eva* à l'intérieur \\ Rendre [QT154 Rendre le peigne] \\ Accepter [QA157 Apporter la mèche]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O]Guetter *Défenseur perdu*, un PNJ fantôme spectral. Vous pouvez le trouver à la ferme de Sven ou au verger pourrissant \\ Si vous le trouvez, le tuer et le fouiller pour *Épée de Silvia*. L'utiliser pour accepter la quête \\ Accepter [QA79363 L'épée de Silvia][UI281145-]
-[A Hunter][O]Guetter *Défenseur perdu*, un PNJ fantôme spectral. Vous pouvez le trouver à la ferme de Sven ou au verger pourrissant \\ Utiliser *Œil d'aigle* et *Pistage des morts-vivants* pour le chercher \\ Si vous le trouvez, le tuer et le fouiller pour *Épée de Silvia*. L'utiliser pour accepter la quête \\ Accepter [QA79363 L'épée de Silvia][UI281145-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O]Guetter *Défenseur perdu*, un PNJ fantôme spectral. Vous pouvez le trouver à la ferme de Sven ou au verger pourrissant \\ Si vous le trouvez, le tuer et le fouiller pour *L'épée de Silvia*. L'utiliser pour accepter la quête \\ Accepter [QA79363 L'épée de Silvia][UI281145-]
+[A Hunter][O]Guetter *Défenseur perdu*, un PNJ fantôme spectral. Vous pouvez le trouver à la ferme de Sven ou au verger pourrissant \\ Utiliser *Œil d'aigle* et *Pistage des morts-vivants* pour le chercher \\ Si vous le trouvez, le tuer et le fouiller pour *L'épée de Silvia*. L'utiliser pour accepter la quête \\ Accepter [QA79363 L'épée de Silvia][UI281145-]
 [OC]Attention à ne pas croiser *Balafré* l'abomination qui patrouille parfois la route entre Colline-aux-Corbeaux et Sombre-Comté \\ Il apparaît quand un joueur termine la série de quêtes de l'ermite et il est extrêmement dangereux si vous l'aggro
 [OC]Tuer *Jeunes Ravageurs noirs* et *Ravageurs noirs* en allant à la ferme de Sven. Pas besoin de terminer maintenant \\ [QC96137,1 Dague d'Ira] \\ [QC96137,2 Dague d'Ira]
 [OC]Tuer *Lames nocturnes défias* et *Enchanteurs défias* en allant à la quête suivante. Pas besoin de terminer maintenant \\ [QC79363,1 L'épée de Silvia] \\ [QC79363,2 L'épée de Silvia]
@@ -224,19 +224,19 @@ Guidelime.registerGuide([==[
 [OC][G 40.72,84.87,15 Stormwind City]Sortir de L'Agneau assassiné
 [G 42.53,72.35 Stormwind City]Parler à *Conservateur Folsom* \\ Rendre [QT70 La légende de Stalvan] \\ Accepter [QA72 La légende de Stalvan]
 [G 42.46,72.04 Stormwind City]Cliquer sur *Caisse scellée* au sol \\ Rendre [QT72 La légende de Stalvan] \\ Accepter [QA74 La légende de Stalvan]
-[A Druid][G 35.85,67.38 Stormwind City]Parler à *Sheldras Arbrelune* \\ [T]Apprendre vos sorts de classe[TAR5504-]
+[A Druid][G 35.85,67.38 Stormwind City]Parler à *Sheldras Moontree* \\ [T]Apprendre vos sorts de classe[TAR5504-]
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent
 [A Paladin][G 50.48,47.49 Stormwind City]Parler à *Duthorian Rall* \\ Rendre [QT1652 Le Tome de la bravoure]
 [A Paladin][G 49.71,48.63,10 Stormwind City][G 49.6,49.83 Stormwind City]Parler à *Arthur le Fidèle* \\ [T]Apprendre vos sorts de classe[TAR5491-]
 [A Priest][G 49.5,45.22 Stormwind City]Parler à *Frère Joshua* \\ [T]Apprendre vos sorts de classe[TAR5489-]
-[A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brillelance* \\ [T]Apprendre vos sorts de classe[TAR5515-]
+[A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brightspear* \\ [T]Apprendre vos sorts de classe[TAR5515-]
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe[TAR5479-][TAR5480-]
 [A Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe[TAR918-]
 [A Mage][OC][G 63.11,74.9 Stormwind City]Parler à *Kyra Boucher* \\ Acheter 2 *Rune de téléportation* chez elle \\ Récupérer [CI17031,2][TAR1275-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.29,72.23 Stormwind City]Aller à l'endroit indiqué
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][O][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers le bois de la Pénombre [F Darkshire][TAR352-] \\ Si vous êtes déjà dans le bois de la Pénombre, cocher ce vol.
-[A Mage][O][L 71.29,72.23 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers le bois de la Pénombre [F Darkshire][TAR352-] \\ Si vous êtes déjà dans le bois de la Pénombre, cocher ce vol.
-[A IT4371<1][OC][G 77.99,48.33 Duskwood]Parler à *Herbel Brimborion*. Acheter un *Tube en bronze* s'il en a en stock. \\ S'il n'en a pas en stock, cocher cette étape. \\ Récupérer [CI4371,1][TAR3133-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][O][L 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le vol vers le bois de la Pénombre [F Darkshire][TAR352-] \\ Si vous êtes déjà dans le bois de la Pénombre, cocher ce vol.
+[A Mage][O][L 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le vol vers le bois de la Pénombre [F Darkshire][TAR352-] \\ Si vous êtes déjà dans le bois de la Pénombre, cocher ce vol.
+[A IT4371<1][OC][G 77.99,48.33 Duskwood]Parler à *Herble Baubbletump*. Acheter un *Tube en bronze* s'il en a en stock. \\ S'il n'en a pas en stock, cocher cette étape. \\ Récupérer [CI4371,1][TAR3133-]
 [A IT4371][G 79.8,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Accepter [QA174 Les yeux dans les étoiles] \\ Rendre [QT174 Les yeux dans les étoiles]
 [OC][L 79.8,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Accepter [QA175 Les yeux dans les étoiles] \\ (uniquement si vous avez rendu la partie précédente)
 [OC][L 81.98,59.08 Duskwood]Parler à *Marie l'aveugle* \\ Rendre [QT175 Les yeux dans les étoiles] \\ Accepter [QA177 Les yeux dans les étoiles] \\ (uniquement si vous avez rendu la partie précédente)
@@ -280,7 +280,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 26.44,57.85 Redridge Mountains]Parler à *Garde Howe* \\ Accepter [QA128 La prime rochenoire] \\ (ignorer si vous êtes au-dessus du niveau 27 : cocher l'étape)
 [A Warlock][OC][L 28.41,48.96 Redridge Mountains]Parler à *Maréchal Marris* \\ Accepter [QA19 Tharil'zun] \\ (ignorer si vous êtes au-dessus du niveau 27) \\ (route solo : ignorer si vous avez fait la version groupe)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 28.41,48.96 Redridge Mountains]Parler à *Maréchal Marris* \\ Accepter [QA19 Tharil'zun] \\ Accepter [QA115 Magie des Ténèbres] \\ (ignorer si vous êtes au-dessus du niveau 27) \\ (quête de groupe : facultative, à ignorer en solo)
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 25.91,47.3 Redridge Mountains]Parler à *Verner Bongoulot* \\ Accepter [QA126 Les collines aux hurlements] \\ (ignorer si vous êtes au-dessus du niveau 27)
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 25.91,47.3 Redridge Mountains]Parler à *Verner Osgood* \\ Accepter [QA126 Les collines aux hurlements] \\ (ignorer si vous êtes au-dessus du niveau 27)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 24.54,46.17 Redridge Mountains]Cliquer sur *Avis de recherche* \\ Accepter [QA169 Avis de recherche : Gath'Ilzogg] \\ (ignorer si vous êtes au-dessus du niveau 27) \\ (quête de groupe : facultative, à ignorer en solo)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 24.62,44.26 Redridge Mountains]Parler à *Bailli Conacher* \\ Accepter [QA91 La loi de Solomon] \\ (ignorer si vous êtes au-dessus du niveau 27 : cocher l'étape)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 21.66,46.43 Redridge Mountains]Cliquer sur *Avis de recherche* \\ Accepter [QA180 ON RECHERCHE : lieutenant Fangore] \\ (ignorer si vous êtes au-dessus du niveau 27 : cocher l'étape)
@@ -306,7 +306,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 58.16,49.84 Redridge Mountains]Cliquer sur *Une jarre vide* sur le tonneau au sommet de la tour de Stonewatch \\ Ne pas accepter la suite \\ Rendre [QT248 En regardant plus loin]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 35.21,14.66,40 Redridge Mountains]Passer par ce point de passage
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 28.76,7.21,20 Redridge Mountains]Se rendre au camp de Render, au nord des Carmines
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 23.8,13.2 Redridge Mountains]Tuer *Champions Rochenoires* \\ [QC128,1 La prime rochenoire]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 23.8,13.2 Redridge Mountains]Tuer *Champions rochenoires* \\ [QC128,1 La prime rochenoire]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Softcore][A IT4371<1][OC][L 66.06,21.96 Burning Steppes]S'il vous faut encore *Tube en bronze* pour *Les yeux dans les étoiles*, passer la quête d'escorte, courir au nord vers les Steppes ardentes, mourir volontairement, acheter *Tube en bronze* chez *Yuka Fermevanne* dans la grotte de Crête-de-Flammes et retourner aux Carmines par la pierre de foyer \\ Cocher cette étape si vous êtes au-dessus du niveau 27 ou si vous passez ce détour. Récupérer [CI4371,1][TAR9544-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Softcore][A IT4371][O][OR][L 66.06,21.96 Burning Steppes]Garder *Tube en bronze* pour *Les yeux dans les étoiles*. [V][QC174-][CI4371,1][TAR9544-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 23.3,12.56 Redridge Mountains]Parler à *Caporal Keeshan* au fond du rocher de Render \\ Accepter [QA219 Porté disparu] \\ (ignorer si vous êtes au-dessus du niveau 27 : cocher l'étape)
@@ -314,7 +314,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 28.42,48.97 Redridge Mountains]Parler à *Maréchal Marris* \\ Rendre [QT19 Tharil'zun]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 28.42,48.97 Redridge Mountains]Parler à *Maréchal Marris* \\ Rendre [QT115 Magie des Ténèbres]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 28.42,48.97 Redridge Mountains]Parler à *Maréchal Marris* \\ Rendre [QT219 Porté disparu]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 25.88,47.27 Redridge Mountains]Parler à *Verner Bongoulot* \\ Rendre [QT126 Les collines aux hurlements]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 25.88,47.27 Redridge Mountains]Parler à *Verner Osgood* \\ Rendre [QT126 Les collines aux hurlements]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][G 24.62,44.26 Redridge Mountains]Parler à *Bailli Conacher* \\ Rendre [QT91 La loi de Solomon]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT169 Avis de recherche : Gath'Ilzogg]
 [A Warrior,Paladin,Rogue,Shaman,Mage,Druid][G 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT180 ON RECHERCHE : lieutenant Fangore]
@@ -322,6 +322,6 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 26.44,57.85 Redridge Mountains]Parler à *Garde Howe* \\ Rendre [QT128 La prime rochenoire]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O]Si vous avez fini les Carmines et qu'il reste *Tharil'zun* inachevée, vous pouvez l'abandonner. Cocher ce rappel si vous gardez la quête. \\ [QC19-]
 [A Mage][A IT17031][OC]Se téléporter à Hurlevent
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Plumorage* \\ Prendre le vol vers [F]Hurlevent[TAR931-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 25.5,59.42 Redridge Mountains]Parler à *Ariena Stormfeather* \\ Prendre le vol vers [F]Hurlevent[TAR931-]
 [A Hunter][OC][L 77.49,44.29 Duskwood]Parler à *Felicia Maline* \\ Prendre le vol vers [F]Hurlevent[TAR2409-]
 ]==], "RestedXP Forever Speedrun (A) FR")

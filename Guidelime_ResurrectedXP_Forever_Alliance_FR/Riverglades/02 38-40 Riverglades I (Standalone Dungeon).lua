@@ -38,20 +38,20 @@ Guidelime.registerGuide([==[
 [OC]Tuer *Ecumeur du Crépuscule*. \\ [QC94877,1 Sauver Clairsoleil]
 [G 51.14,57.22 Riverglades]Cliquer sur *Caisse de contremaître* dans la brouette cassée. \\ [QC95943,1 Calvaire de contremaître]
 [OC]Cliquer sur *Page du Crépuscule*. \\ [QC94879,1 Chutes d'informations]
-[OC]Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. Récupérer *Charmes du Crépuscule* sur les néophytes et les ombremages. \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ Garder *Journal du maréchal de camp* s'il tombe.
+[OC]Tuer *Néophytes du Crépuscule*, *Ténébromanciens du Crépuscule* et *Pillards du Crépuscule*. Récupérer *Charmes du Crépuscule* sur les néophytes et les ombremages. \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ Garder *Registre du grand maréchal* s'il tombe.
 [O][L 47.32,51.42 Riverglades]Passer par l'eau et parler à *Fuzzle*. \\ Si *Fuzzle* est absent, continuer. Vous pourrez réessayer plus tard. \\ Accepter [QA94961 Mordre la main]
 [O]Si vous faites *Mordre la main*, récupérer *Os de doigts du Crépuscule* sur les monstres du Crépuscule locaux en chemin. \\ [QC94961,1 Mordre la main]
-[OC]Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. \\ Les fouiller pour *Charme du Crépuscule* et *Journal du maréchal de camp*. \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ Récupérer [CI266427,1] \\ (uniquement si vous n'êtes pas sur Mordre la main)
+[OC]Tuer *Néophytes du Crépuscule*, *Ténébromanciens du Crépuscule* et *Pillards du Crépuscule*. \\ Les fouiller pour *Charme du Crépuscule* et *Registre du grand maréchal*. \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ Récupérer [CI266427,1] \\ (uniquement si vous n'êtes pas sur Mordre la main)
 [G 52.77,42.36 Riverglades]Parler à *Fermier Elbrim*. \\ Accepter [QA94829 Nos pertes]
-[OC]Tuer *Néophytes du Crépuscule* et *Ombremages du Crépuscule*. \\ Les fouiller pour *Charme du Crépuscule* et *Journal du maréchal de camp*. \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ Récupérer [CI266427,1] \\ (uniquement si vous n'êtes pas sur Mordre la main)
-[OC]Tuer *Néophytes du Crépuscule* et *Ombremages du Crépuscule*. \\ Les fouiller pour *Charme du Crépuscule*, *Os de doigt du Crépuscule* et *Journal du maréchal de camp*. \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ [QC94961,1 Mordre la main] \\ Récupérer [CI266427,1] \\ (si vous avez pris Mordre la main)
+[OC]Tuer *Néophytes du Crépuscule* et *Ténébromanciens du Crépuscule*. \\ Les fouiller pour *Charme du Crépuscule* et *Registre du grand maréchal*. \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ Récupérer [CI266427,1] \\ (uniquement si vous n'êtes pas sur Mordre la main)
+[OC]Tuer *Néophytes du Crépuscule* et *Ténébromanciens du Crépuscule*. \\ Les fouiller pour *Charme du Crépuscule*, *Os de doigt du Crépuscule* et *Registre du grand maréchal*. \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ [QC94961,1 Mordre la main] \\ Récupérer [CI266427,1] \\ (si vous avez pris Mordre la main)
 [OC][L 53.22,45.62 Riverglades]Tuer *Pillards du Crépuscule*. Les fouiller pour *Souvenirs des fermiers*. \\ *Sauver Clairsoleil* (facultatif) \\ Récupérer [CI266148,5] \\ (moins si certains comptent déjà pour Nos pertes)
 [G 47.12,44.49,30 Riverglades]Placer *Souvenirs des fermiers* sur *Tombes* à l'ouest de Elbrim's Farm \\ [QC94829,1 Nos pertes]
 [G 52.78,42.34 Riverglades]Parler à *Fermier Elbrim*. \\ Rendre [QT94829 Nos pertes] \\ Accepter [QA94858 Tout ce qu'il reste]
 [G 53.61,44.89 Riverglades]Tuer *Fermière convertie* dans la hutte. Les fouiller pour *Médaillon endommagé*. \\ [QC94858,2 Tout ce qu'il reste]
 [G 53.73,44.81 Riverglades]Cliquer sur *Poupée abandonnée* \\ [QC94858,1 Tout ce qu'il reste]
 [G 52.78,42.36 Riverglades]Parler à *Fermier Elbrim*. \\ Rendre [QT94858 Tout ce qu'il reste]
-[OC]Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. \\ Les fouiller pour *Charme du Crépuscule* et *Journal du maréchal de camp*. \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ Récupérer [CI266427,1] \\ (uniquement si vous n'êtes pas sur Mordre la main)
+[OC]Tuer *Néophytes du Crépuscule*, *Ténébromanciens du Crépuscule* et *Pillards du Crépuscule*. \\ Les fouiller pour *Charme du Crépuscule* et *Registre du grand maréchal*. \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux] \\ Récupérer [CI266427,1] \\ (uniquement si vous n'êtes pas sur Mordre la main)
 [OC][L 49.88,46.15 Riverglades]Entrer dans les cryptes et progresser
 [OC][L 47.57,49.63 Riverglades]Descendre par le trou. \\ Descendre lentement pour éviter *Ritualiste du Crépuscule*. \\ (uniquement si vous n'êtes pas sur Purge indifférenciée ou Abominables magies) \\ (uniquement si vous n'avez pas fait Purge indifférenciée ou Abominables magies)
 [G 47.71,49.15,10 Riverglades][G 47.7,47.37 Riverglades]Rester à droite pour éviter *Ritualiste du Crépuscule*. \\ Parler à *Apprentie Claire*. \\ Accepter [QA95643 Purge indifférenciée] \\ Accepter [QA95642 Abominables magies]
@@ -68,17 +68,17 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock][OC][L 49.9,46.02 Riverglades]Sortir des cryptes \\ (uniquement si vous êtes à Clairsoleil)
 [A Rogue,Druid][OC][L 49.9,46.02 Riverglades]Sortir des cryptes \\ Éviter les dégâts de chute en descendant pour rester camouflé. \\ (uniquement si vous êtes à Clairsoleil)
 [O][L 47.32,51.42 Riverglades]Parler à *Fuzzle*. \\ C'est votre dernière occasion d'accepter la quête de *Fuzzle* sur cette route. S'il n'est toujours pas là, attendre son retour, ou cocher cette étape pour passer la chaîne *Mordre la main* et continuer. \\ Accepter [QA94961 Mordre la main]
-[O][L 45.77,51.03 Riverglades]Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. Les fouiller pour *Os de doigt du Crépuscule*. \\ [QC94961,1 Mordre la main] \\ Si vous avez ignoré Mordre la main, cocher les étapes restantes de Fuzzle.
+[O][L 45.77,51.03 Riverglades]Tuer *Néophytes du Crépuscule*, *Ténébromanciens du Crépuscule* et *Pillards du Crépuscule*. Les fouiller pour *Os de doigt du Crépuscule*. \\ [QC94961,1 Mordre la main] \\ Si vous avez ignoré Mordre la main, cocher les étapes restantes de Fuzzle.
 [O][L 47.31,51.35 Riverglades]Parler à *Fuzzle* dans la cage. \\ Si *Fuzzle* n'est pas là, attendre son retour. \\ Rendre [QT94961 Mordre la main] \\ Accepter [QA94963 Mordre la main] \\ (accepter manuellement quand vous êtes prêt à escorter ; maintenir Maj près du PNJ, ou Guidelime accepte cette quête immédiatement)
 [O][L 41.59,47.73 Riverglades]Escorter *Fuzzle* jusqu'au trésor en restant près de lui. Le laisser prendre le premier coup. \\ À la fin de l'escorte, tuer *Fuzzle* quand il devient hostile. Tuer les deux *Nervis des Carmines* qu'il invoque ou sortir de leur portée. \\ Valider les objectifs du Crépuscule en chemin, en gardant *Fuzzle* en vue. \\ [QC94963,1 Mordre la main]
 [O][L 41.59,47.73 Riverglades]Tuer *Fuzzle* quand il devient hostile. Tuer les deux *Nervis des Carmines* qu'il invoque ou sortir de leur portée. \\ Cliquer sur *Trésor*. \\ Si vous avez ignoré l'escorte, ignorer cette étape. \\ Rendre [QT94963 Mordre la main]
 [OC][L 45,49.44 Riverglades]Faire le tour de cette zone
 Cliquer sur *Page du Crépuscule*. \\ [QC94879,1 Chutes d'informations]
-Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Crépuscule*. Récupérer *Charmes du Crépuscule* sur les néophytes et les ombremages. \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux]
-[A IT266427]Cliquer sur *Journal du maréchal de camp*. \\ Accepter [QA94885 Registre du grand maréchal][UI266427-]
-[OR]S'il vous manque encore *Journal du maréchal de camp*, en fouiller un sur les monstres du Crépuscule ici. \\ [QC94885 -] \\ [CI266427,1]
+Tuer *Néophytes du Crépuscule*, *Ténébromanciens du Crépuscule* et *Pillards du Crépuscule*. Récupérer *Charmes du Crépuscule* sur les néophytes et les ombremages. \\ [QC94877,1 Sauver Clairsoleil] \\ [QC94877,2 Sauver Clairsoleil] \\ [QC94877,3 Sauver Clairsoleil] \\ [QC94881,1 De curieux bijoux]
+[A IT266427]Cliquer sur *Registre du grand maréchal*. \\ Accepter [QA94885 Registre du grand maréchal][UI266427-]
+[OR]S'il vous manque encore *Registre du grand maréchal*, en fouiller un sur les monstres du Crépuscule ici. \\ [QC94885 -] \\ [CI266427,1]
 [O]Tuer *Gueule-Fantôme*. Le fouiller pour *Croc de Ghostmaw*. \\ Ghostmaw est un crocodile élite qui peut être n'importe où le long de la rive. Se grouper ou ignorer cette quête s'il est trop difficile. \\ Vous aurez d'autres occasions de le tuer plus tard. \\ [QC95991,1 AVIS DE RECHERCHE : Gueule-Fantôme]
-[OC]Tuer *Oracles aileron-de-boue* et *Guerriers aileron-de-boue* en chemin. \\ C'est plus rapide de finir la quête plus tard. \\ [QC94614,2 Démons d'eau douce] \\ [QC94614,1 Démons d'eau douce]
+[OC]Tuer *Oracles aileron-fangeux* et *Guerriers aileron-fangeux* en chemin. \\ C'est plus rapide de finir la quête plus tard. \\ [QC94614,2 Démons d'eau douce] \\ [QC94614,1 Démons d'eau douce]
 [G 41.13,62.91 Riverglades]Parler à *Halligan Turner*. \\ Rendre [QT95330 Âme bienveillante] \\ Accepter [QA94842 Engrais douteux] \\ Accepter [QA94931 Scies volées]
 [OC][G 42.58,62.9,40 Riverglades][G 42.51,66.4,40 Riverglades][G 44.42,68.37,40 Riverglades]Tuer *Écrevisse géante* en chemin. Les fouiller pour *Carapace d'écrevisse géante*. \\ Vous aurez d'autres occasions de les tuer plus tard. \\ [QC94842,1 Engrais douteux]
 [G 46.08,71.02 Riverglades]Parler à *Kurty*. \\ Accepter [QA94857 Si un arbre tombe et que personne ne l'entend…]
@@ -89,7 +89,7 @@ Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Cr
 [G 66.76,81.11 Riverglades]Parler à *Ashe Ambrehall*. \\ Rendre [QT94879 Chutes d'informations] \\ Rendre [QT94881 De curieux bijoux] \\ Accepter [QA94907 Un petit service]
 [O][L 66.76,81.11 Riverglades]Si vous avez apporté *Une troublante découverte*, parler à *Ashe Ambrehall*. \\ Rendre [QT94884 Une troublante découverte]
 [G 66.67,81.01 Riverglades]Parler à *Demar Brant*. \\ Rendre [QT94877 Sauver Clairsoleil] \\ Rendre [QT94885 Registre du grand maréchal] \\ Accepter [QA95329 Un guetteur sachant guetter…] \\ Accepter [QA94887 Il faut sauver le maréchal Ryan] \\ Accepter [QA94886 Le front ouest]
-[O]Supprimer *Journal du maréchal de camp* de vos sacs, ce n'est plus nécessaire [CI266427,0-]
+[O]Supprimer *Registre du grand maréchal* de vos sacs, ce n'est plus nécessaire [CI266427,0-]
 [OC][L 66.85,79.93 Riverglades]Sortir de la salle du trône par la sortie de l'étage. \\ Éviter l'entrée principale.
 [G 66.11,79.64 Riverglades]Parler à *Amber Murmelame*. \\ Rendre [QT95156 Empaillés et embrochés] \\ Accepter [QA95184 Des lames des plus affûtées]
 [A IT7964>7][G 66.15,79.6 Riverglades]Parler à *Amber Murmelame*. \\ Rendre [QT95184 Des lames des plus affûtées]
@@ -112,15 +112,15 @@ Tuer *Néophytes du Crépuscule*, *Ombremages du Crépuscule* et *Pillards du Cr
 [OC]Tuer *Coyotes des plaines*. Les fouiller pour *Peau de coyote*. \\ [QC95913,1 Digne d'une princesse]
 [G 53.83,86.25 Riverglades]Tuer *Fourre-Suie* dans une petite grotte. \\ Le fouiller pour *Fourrure de Fourre-Suie*. \\ [QC94617,1 Vils coyotes]
 [G 54.4,83.13,30 Riverglades]Tuer *Coyotes des plaines*. Les fouiller pour *Peau de coyote*. \\ [QC95913,1 Digne d'une princesse]
-[O]Cliquer sur *Fumier frais*. \\ [QC94842,2 Engrais douteux]
-[OC]Tuer *Oracles aileron-de-boue* et *Guerriers aileron-de-boue*. Les fouiller pour *Tête de murloc aileron-de-boue*. \\ [QC94614,2 Démons d'eau douce] \\ [QC94614,1 Démons d'eau douce] \\ [QC94842,3 Engrais douteux]
+[O]Cliquer sur *Purin frais*. \\ [QC94842,2 Engrais douteux]
+[OC]Tuer *Oracles aileron-fangeux* et *Guerriers aileron-fangeux*. Les fouiller pour *Tête de Murloc aileron-fangeux*. \\ [QC94614,2 Démons d'eau douce] \\ [QC94614,1 Démons d'eau douce] \\ [QC94842,3 Engrais douteux]
 [G 43.39,82.41 Riverglades]Parler à *Eleanor Holmsby*. \\ Accepter [QA94999 Des yeux pour le guetteur]
 [G 43.34,82.64 Riverglades]Parler à *Robbie Holmsby*. \\ Accepter [QA94923 Chapeau bas]
-[G 49.3,78.66 Riverglades]Cliquer sur *Chapeau de Robbie* \\ [QC94923,1 Chapeau bas]
-[G 49.44,79.52,40 Riverglades]Tuer *Oracles aileron-de-boue* et *Guerriers aileron-de-boue*. Les fouiller pour *Tête de murloc aileron-de-boue*. \\ [QC94614,2 Démons d'eau douce] \\ [QC94614,1 Démons d'eau douce] \\ [QC94842,3 Engrais douteux]
-[G 49.44,79.52,40 Riverglades]Tuer *Oracles aileron-de-boue* et *Guerriers aileron-de-boue*. [QC94614,2 Démons d'eau douce] \\ [QC94614,1 Démons d'eau douce]
+[G 49.3,78.66 Riverglades]Cliquer sur *Palourde* \\ [QC94923,1 Chapeau bas]
+[G 49.44,79.52,40 Riverglades]Tuer *Oracles aileron-fangeux* et *Guerriers aileron-fangeux*. Les fouiller pour *Tête de Murloc aileron-fangeux*. \\ [QC94614,2 Démons d'eau douce] \\ [QC94614,1 Démons d'eau douce] \\ [QC94842,3 Engrais douteux]
+[G 49.44,79.52,40 Riverglades]Tuer *Oracles aileron-fangeux* et *Guerriers aileron-fangeux*. [QC94614,2 Démons d'eau douce] \\ [QC94614,1 Démons d'eau douce]
 [G 43.36,82.64 Riverglades]Parler à *Robbie Holmsby*. \\ Rendre [QT94923 Chapeau bas]
-[G 45.05,81.7,40 Riverglades]Cliquer sur *Fumier frais*. \\ [QC94842,2 Engrais douteux]
+[G 45.05,81.7,40 Riverglades]Cliquer sur *Purin frais*. \\ [QC94842,2 Engrais douteux]
 [G 53.78,66.45 Riverglades]Parler à *Cheval perdu*. \\ Rendre [QT94618 Les montures en fuite de Charron] \\ Accepter [QA94992 Sauvetage et rassemblage]
 Escorter *Cheval perdu* jusqu'à *Benjy Charron*. \\ Tuer tous les *Rôdeurs coyotes* qui attaquent *Cheval perdu*. \\ [QC94992,1 Sauvetage et rassemblage]
 [G 54.93,73.03 Riverglades]Parler à *Benjy Charron*. \\ Rendre [QT94617 Vils coyotes] \\ Rendre [QT94614 Démons d'eau douce] \\ Rendre [QT94992 Sauvetage et rassemblage]
@@ -129,14 +129,14 @@ Escorter *Cheval perdu* jusqu'à *Benjy Charron*. \\ Tuer tous les *Rôdeurs coy
 [O][L 62.04,56.46 Riverglades]Utiliser *Flasque vide* près de la fissure d'eau. \\ [QC96084,1 Quelque chose dans l'eau][UI281229-]
 [G 59.53,63.98 Riverglades]Parler à *Guetteur Cornelius*. \\ Rendre [QT95983 Un festin pour les busards] \\ Accepter [QA95984 Le chant du trotteur]
 [OC]Tuer *Patriarche des plaines sauvages*. Les fouiller pour *Peau de lion précieuse*. \\ [QC94925,1 Commerce de fourrure]
-[OC]Tuer *Braconniers Rog'mar*. \\ [QC94924,1 La chasse aux chasseurs]
+[OC]Tuer *Braconniers de Rog'mar*. \\ [QC94924,1 La chasse aux chasseurs]
 [G 59.85,61.31,40 Riverglades]Tuer *Haut-trotteur en maraude*. Les fouiller pour *Bec de haut-trotteur intact*. \\ [QC95984,1 Le chant du trotteur]
 [G 59.52,63.97 Riverglades]Parler à *Guetteur Cornelius*. \\ Rendre [QT95984 Le chant du trotteur] \\ Accepter [QA95986 Le roi des plaines Sauvages]
 [OC]Tuer *Patriarche des plaines sauvages*. Les fouiller pour *Peau de lion précieuse*. \\ [QC94925,1 Commerce de fourrure]
 [O][L 59.45,53.91 Riverglades]Utiliser *Appel des hauts-trotteurs* au point de passage pour l'invoquer. \\ Se préparer avant d'utiliser l'appel : *Ombassa* apparaît et vous attaque immédiatement. \\ Tuer *Ombassa*. Le fouiller pour *Appel des hauts-trotteurs*. \\ Ombassa est un élite. S'assurer de pouvoir le vaincre avant de l'invoquer : on ne peut l'invoquer qu'une fois toutes les 5 minutes. Ignorer ou se grouper si besoin. \\ [QC95986,1 Le roi des plaines Sauvages][UI271779-]
-[OC]Tuer *Braconniers Rog'mar*. \\ [QC94924,1 La chasse aux chasseurs]
+[OC]Tuer *Braconniers de Rog'mar*. \\ [QC94924,1 La chasse aux chasseurs]
 [G 60.98,51.78,40 Riverglades]Tuer *Patriarche des plaines sauvages*. Les fouiller pour *Peau de lion précieuse*. \\ [QC94925,1 Commerce de fourrure]
-[G 57.9,49.89,40 Riverglades]Tuer *Braconniers Rog'mar*. \\ [QC94924,1 La chasse aux chasseurs]
+[G 57.9,49.89,40 Riverglades]Tuer *Braconniers de Rog'mar*. \\ [QC94924,1 La chasse aux chasseurs]
 [G 59.5,63.92 Riverglades]Parler à *Guetteur Cornelius*. \\ Rendre [QT94924 La chasse aux chasseurs] \\ Accepter [QA95064 Mesures préventives] \\ Accepter [QA95426 Fournitures de Rog'mar] \\ Rendre [QT94925 Commerce de fourrure] \\ Accepter [QA94928 De la fourrure pour Friz]
 [O][L 59.5,63.92 Riverglades]Si vous avez obtenu *Appel des hauts-trotteurs*, parler à *Guetteur Cornelius*. \\ Rendre [QT95986 Le roi des plaines Sauvages]
 [G 59.5,63.92 Riverglades]Parler à *Guetteur Cornelius*. \\ Accepter [QA96125 Besoin de repos]
@@ -155,11 +155,11 @@ Cliquer sur *Arbrisseau planté*. \\ [QC94843,1 De la graine à la pousse]
 [G 36.37,75.76 Riverglades]Parler à *Gardien Fredericks*. \\ Rendre [QT94999 Des yeux pour le guetteur]
 [OC]Tuer *Mystiques des Carmines* et *Trappeurs des Carmines*. \\ [QC94678,1 Infestation gnolle] \\ [QC94678,2 Infestation gnolle]
 [G 31.87,65.7,25 Riverglades][G 30.22,69.06 Riverglades]Parler à *Gélinda Resplencuivre*. \\ Accepter [QA95792 Nettoyage de cavité] \\ Accepter [QA95934 Preuve profitable]
-[O]Tuer *Guerriers écaille-de-braise* et *Whelps écaille-de-braise*. \\ [QC95792,2 Nettoyage de cavité] \\ [QC95792,1 Nettoyage de cavité]
-[G 30.17,73.54 Riverglades]Cliquer sur *Draconite cubique*. \\ [QC95934,1 Preuve profitable]
+[O]Tuer *Guerriers cendrécailles* et *Dragonnets cendrécailles*. \\ [QC95792,2 Nettoyage de cavité] \\ [QC95792,1 Nettoyage de cavité]
+[G 30.17,73.54 Riverglades]Cliquer sur *Cristal*. \\ [QC95934,1 Preuve profitable]
 [O][L 31.51,73.2 Riverglades]Tuer *Scaldaron*. Le fouiller pour *Tête de Scaldaron* pour lancer une quête. \\ Scaldaron est un élite très difficile. Se grouper ou ignorer cette étape si vous ne pouvez pas le vaincre. \\ Il réapparaît en 1 heure ou plus. Ignorer cette étape s'il n'est pas là. \\ Récupérer [CI271612,1]
 [A IT271612]Cliquer sur l'objet dans la fenêtre des objets actifs pour accepter sa quête. \\ Accepter [QA95935 Glorieux dracocide][UI271612-]
-[G 30.62,71.78,35 Riverglades]Tuer *Guerriers écaille-de-braise* et *Whelps écaille-de-braise*. \\ [QC95792,2 Nettoyage de cavité] \\ [QC95792,1 Nettoyage de cavité]
+[G 30.62,71.78,35 Riverglades]Tuer *Guerriers cendrécailles* et *Dragonnets cendrécailles*. \\ [QC95792,2 Nettoyage de cavité] \\ [QC95792,1 Nettoyage de cavité]
 [G 30.21,69.08 Riverglades]Parler à *Gélinda Resplencuivre*. \\ Rendre [QT95792 Nettoyage de cavité] \\ Rendre [QT95934 Preuve profitable]
 [OC][G 30.17,61.01,40 Riverglades][G 27.99,60.66,40 Riverglades]Tuer *Mystiques des Carmines*, *Trappeurs des Carmines* et *Brutes des Carmines*. \\ [QC94678,1 Infestation gnolle] \\ [QC94678,2 Infestation gnolle] \\ [QC94678,3 Infestation gnolle]
 [G 23.71,67.84 Riverglades]Parler à *Eclaireur Bolain*. \\ Accepter [QA95147 L'éclaireur perdu]

@@ -4,8 +4,8 @@ Guidelime.registerGuide([==[
 [GA Alliance,Dwarf,Gnome,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock]
 [NX 13-15 Marche de l'Ouest]
 [A Dwarf,Paladin][OC][G 35.24,32.79,20 Ironforge][G 27.21,12.55,20 Ironforge]Suivre les points de passage lime dans l'ordre
-[A Dwarf,Paladin][OC][G 23.13,6.14,12 Ironforge]Se diriger vers *Brandur Martel-de-fer*
-[A Dwarf,Paladin][G 23.13,6.14 Ironforge]Parler à *Brandur Martel-de-fer* \\ Accepter [QA2999 Le Tome de divinité]
+[A Dwarf,Paladin][OC][G 23.13,6.14,12 Ironforge]Se diriger vers *Brandur Ironhammer*
+[A Dwarf,Paladin][G 23.13,6.14 Ironforge]Parler à *Brandur Ironhammer* \\ Accepter [QA2999 Le Tome de divinité]
 [A Dwarf,Paladin][OC][G 25.4,2.68,10 Ironforge][G 23.62,2.54,10 Ironforge][G 22.01,4.53,10 Ironforge][G 21.83,7.65,10 Ironforge][G 23.77,11.64,10 Ironforge]Suivre les points de passage lime dans l'ordre
 [A Dwarf,Paladin][OC][G 27.62,12.18,12 Ironforge]Se diriger vers *Tiza Forgeguerre* à l'étage
 [A Dwarf,Paladin][G 27.62,12.18 Ironforge]Parler à *Tiza Forgeguerre* à l'étage \\ Rendre [QT2999 Le Tome de divinité] \\ Accepter [QA1645 Le Tome de divinité] \\ Rendre [QA1645-][QT1645 Le Tome de divinité]
@@ -19,10 +19,10 @@ Guidelime.registerGuide([==[
 [A Dwarf,Paladin][G 27.62,12.18 Ironforge]Parler à *Tiza Forgeguerre* à l'étage \\ Rendre [QT1778 Le Tome de divinité] \\ Accepter [QA1779 Le Tome de divinité]
 [A Dwarf,Paladin][G 23.54,8.3 Ironforge]Parler à *Muiredon Forgeguerre* à l'étage \\ Rendre [QT1779 Le Tome de divinité] \\ Accepter [QA1783 Le Tome de divinité]
 [A Paladin][OC][L 55.5,47.74 Ironforge]Depuis Forgefer, parler à *Gryth Thurden* \\ Prendre le vol vers [F Thelsamar][TAR1573-]
-[OC][L 34.83,49.28 Loch Modan]Si *Les boudins de Thelsamar* est prête, la rendre à *Vidra Poêlâtre* dans *Auberge de la Fortebière*. Si la quête est inachevée, continuer et utiliser le rendu plus tard, après avoir réuni les composants.
-[G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ [V]Acheter *Petites sacoches marron* chez elle si nécessaire[TAR1682-]
-[A Warrior,Rogue][G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Pain fraîchement cuit* si nécessaire[TAR6734-]
-[A Paladin,Priest,Shaman,Mage,Warlock,Druid][G 35.53,48.4 Loch Modan]Parler à *Poêlâtre l'aubergiste* \\ [V]Acheter *Pain fraîchement cuit* et *Lait glacé* chez elle si besoin[TAR6734-]
+[OC][L 34.83,49.28 Loch Modan]Si *Les boudins de Thelsamar* est prête, la rendre à *Vidra Hearthstove* dans *Auberge de la Fortebière*. Si la quête est inachevée, continuer et utiliser le rendu plus tard, après avoir réuni les composants.
+[G 34.76,48.62 Loch Modan]Parler à *Yanni Stoutheart* \\ [V]Acheter *Petites sacoches marron* chez elle si nécessaire[TAR1682-]
+[A Warrior,Rogue][G 35.53,48.4 Loch Modan]Parler à *Hearthstove l'aubergiste* \\ [V]Acheter *Pain fraîchement cuit* si nécessaire[TAR6734-]
+[A Paladin,Priest,Shaman,Mage,Warlock,Druid][G 35.53,48.4 Loch Modan]Parler à *Hearthstove l'aubergiste* \\ [V]Acheter *Pain fraîchement cuit* et *Lait glacé* chez elle si besoin[TAR6734-]
 [A Dwarf,Gnome][G 37.02,47.81 Loch Modan]Parler à *Brock Cherchepierre* \\ Rendre [QT6392 Retourner vers Brock]
 [G 36.6,48.3 Loch Modan]Parler à *Grenhild Sombreserre* \\ Accepter [QA86667 Enneigement]
 [OC][G 22.67,70.44,20 Loch Modan]Passer par ce point de passage
@@ -47,8 +47,8 @@ Guidelime.registerGuide([==[
 [OC][G 35.5,18.9,20 Loch Modan]Entrer dans la mine du Ru d'argent
 [A Warrior,Paladin][G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs* dans la mine. Les fouiller pour *Equipement de mineur* \\ [QC307,1 Bas les pattes !]
 [A Rogue,Priest,Shaman,Mage,Warlock,Druid][G 35.93,22.55 Loch Modan]Ouvrir *Caisses de la Ligue des mineurs* dans la mine. Les fouiller pour *Equipement de mineur* \\ [QC307,1 Bas les pattes !]
-[A Warrior,Paladin][OR][G 42.87,9.88 Loch Modan]Parler à *Nillen Andemar* \\ Acheter *Masse lourde à pointes* OU *Maillet en bois de fer* chez lui (s'ils sont dispo) \\ Si vous n'avez pas les moyens, farmer l'argent sur les *Rats des tunnels* proches jusqu'à avoir assez \\ Faire vite, un autre joueur pourrait l'acheter avant vous \\ Si vous ne voulez pas faire ça ou préférez acheter une arme moins chère/meilleure à l'HV bientôt, ignorer cette étape \\ Récupérer [CI4778,1] \\ Récupérer [CI4777,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR222-]
-[A Warrior,Paladin][A IT4778][OC]Équiper *Masse lourde à pointes* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI4778-]
+[A Warrior,Paladin][OR][G 42.87,9.88 Loch Modan]Parler à *Nillen Andemar* \\ Acheter *Lourde masse à pointes* OU *Maillet en bois de fer* chez lui (s'ils sont dispo) \\ Si vous n'avez pas les moyens, farmer l'argent sur les *Rats des tunnels* proches jusqu'à avoir assez \\ Faire vite, un autre joueur pourrait l'acheter avant vous \\ Si vous ne voulez pas faire ça ou préférez acheter une arme moins chère/meilleure à l'HV bientôt, ignorer cette étape \\ Récupérer [CI4778,1] \\ Récupérer [CI4777,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR222-]
+[A Warrior,Paladin][A IT4778][OC]Équiper *Lourde masse à pointes* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI4778-]
 [A Warrior,Paladin][A IT4777][OC]Équiper *Maillet en bois de fer* \\ (si c'est une amélioration) \\ (à partir du niveau 13)[UI4777-]
 [A Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][G 35.48,16.82,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ [QC416,1 Chasse au rat]
 [A Shaman][G 35.48,16.82,50 Loch Modan]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles* \\ Tuer *Géomanciens Rats des tunnels*. Les fouiller pour leur *Goudron de feu* \\ Les *Géomanciens Rats des tunnels* ne se trouvent que dans la mine \\ [QC416,1 Chasse au rat] \\ [QC94466,1 L'appel du feu]
@@ -61,8 +61,8 @@ Guidelime.registerGuide([==[
 [O]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT416 Chasse au rat]
 [OC][G 35.27,47.75,10 Loch Modan]Passer par ce point de passage
 [OC][G 35.43,48.24,12 Loch Modan]Entrer à l'auberge Stoutlager
-[G 34.83,49.28 Loch Modan]Parler à *Vidra Poêlâtre* \\ Rendre [QT418 Les boudins de Thelsamar]
-[A Cooking1][A Cooking<50][G 34.76,48.62 Loch Modan]Parler à *Yanni Rudecoeur* \\ Acheter *Bois simple* et *Pierre à feu et amadou* chez elle \\ Sert à fabriquer *Feux de camp basiques* sur les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1682-]
+[G 34.83,49.28 Loch Modan]Parler à *Vidra Hearthstove* \\ Rendre [QT418 Les boudins de Thelsamar]
+[A Cooking1][A Cooking<50][G 34.76,48.62 Loch Modan]Parler à *Yanni Stoutheart* \\ Acheter *Bois simple* et *Silex et amadou* chez elle \\ Sert à fabriquer *Feux de camp basiques* sur les bateaux pour monter votre compétence *Cuisine* sans perdre de temps \\ Vous aurez besoin de 50 *Cuisine* pour une quête dans le bois de la Pénombre plus tard \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR1682-]
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT416 Chasse au rat]
 [G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres*. Les fouiller pour leurs *Dents de pierre de trogg* \\ Attention : *Eclaireurs Brisepierres* lancent *Tir* (sort à distance : 14-20 dégâts) \\ Zone à respawn rapide. Vous ne devriez pas avoir besoin de bouger d'ici \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi] \\ [QC267,1 La menace trogg]
 [OC][L 26.67,56.94 Loch Modan][XP13+9600 Farmer jusqu'à 9600+/11400 xp] \\ Si vous prévoyez de faire le donjon Hall of Thanes à Forgefer plus tard, ignorer cette étape
@@ -95,34 +95,34 @@ Guidelime.registerGuide([==[
 [A Dwarf,Paladin][G 77.83,61.78 Dun Morogh]Tuer *Espions sombrefer*. Les fouiller pour *Script sombrefer* \\ [QC1784,1 Le Tome de divinité]
 [A Dwarf,Paladin][OC]Retourner à l'auberge [H Ironforge] \\ (uniquement si votre pierre de foyer est prête)
 [A Dwarf,Paladin][OC][L 14.9,87.1 Ironforge]Retourner à Forgefer
-[A Rogue][G 61.18,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre* à l'intérieur \\ [T]Apprendre Haches à une main[TAR11865-]
-[A Paladin][G 24.55,4.49 Ironforge]Parler à *Beldruk Ruinefront* \\ [T]Apprendre vos sorts de classe[TAR5148-]
+[A Rogue][G 61.18,89.51 Ironforge]Parler à *Buliwyf Stonehand* à l'intérieur \\ [T]Apprendre Haches à une main[TAR11865-]
+[A Paladin][G 24.55,4.49 Ironforge]Parler à *Beldruk Doombrow* \\ [T]Apprendre vos sorts de classe[TAR5148-]
 [A Dwarf,Paladin][OC][G 25.27,1.53,6 Ironforge]Passer par ce point de passage
 [A Dwarf,Paladin][OC][G 24.35,11.9,10 Ironforge]Se diriger vers *Muiredon* à l'étage
 [A Dwarf,Paladin][G 23.54,8.3 Ironforge]Parler à *Muiredon Forgeguerre* \\ Rendre [QT1784 Le Tome de divinité] \\ Accepter [QA1785 Le Tome de divinité]
 [A Dwarf,Paladin][G 27.63,12.19 Ironforge]Parler à *Tiza Forgeguerre* \\ Rendre [QT1785 Le Tome de divinité]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
 [A Mage][G 27.18,8.6 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
-[A Priest][G 25.21,10.76 Ironforge]Parler à *Toldren Fer-du-fond* \\ [T]Apprendre vos sorts de classe[TAR5143-]
-[A Rogue][G 51.49,15.33 Ironforge]Parler à *Phenwick* \\ [T]Apprendre vos sorts de classe[TAR5167-]
-[A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantin* \\ [T]Apprendre vos sorts de classe[TAR5172-]
-[A Warlock][OC][G 53.16,7.04,10 Ironforge]Entrer chez *Jubahl Cherchecadavre*
-[A Warlock][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoire de Consumer l'ombre (rang 1)* et *Grimoire de Sacrifice (rang 1)* si vous en avez les moyens[TAR6382-]
+[A Priest][G 25.21,10.76 Ironforge]Parler à *Toldren Deepiron* \\ [T]Apprendre vos sorts de classe[TAR5143-]
+[A Rogue][G 51.49,15.33 Ironforge]Parler à *Fenthwick* \\ [T]Apprendre vos sorts de classe[TAR5167-]
+[A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantine* \\ [T]Apprendre vos sorts de classe[TAR5172-]
+[A Warlock][OC][G 53.16,7.04,10 Ironforge]Entrer chez *Jubahl Cherche-corps*
+[A Warlock][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherche-corps* \\ [V]Acheter *Grimoire de Consumer l'ombre (rang 1)* et *Grimoire de Sacrifice (rang 1)* si vous en avez les moyens[TAR6382-]
 [A Warrior][OC][G 67.4,84.91,15 Ironforge]Passer par ce point de passage
-[A Warrior][OC][G 65.9,88.41,12 Ironforge]Se diriger vers *Bilban Cléamornifles*
-[A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
-[OC][G 67.84,42.46 Ironforge]Parler à *Coupebraquet Tournepignon* \\ [V]Acheter *Tube en bronze* chez lui si c'est disponible[TAR5175-]
+[A Warrior][OC][G 65.9,88.41,12 Ironforge]Se diriger vers *Bilban Tosslespanner*
+[A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Tosslespanner* \\ [T]Apprendre vos sorts de classe[TAR5114-]
+[OC][G 67.84,42.46 Ironforge]Parler à *Gearcutter Cogspinner* \\ [V]Acheter *Tube en bronze* chez lui si c'est disponible[TAR5175-]
 [OC][G 78,51.4 Ironforge]Prendre le tram des profondeurs
 [A Gnome,Warrior,Paladin][OC]Monter votre *Secourisme* en attendant le tram vers Hurlevent si besoin \\ Prendre le tram des profondeurs vers Hurlevent
 [A Dwarf,Warrior,Paladin,Rogue][OC]Monter votre *Secourisme* en attendant le tram vers Hurlevent si besoin \\ Prendre le tram des profondeurs vers Hurlevent
 [A Gnome,Rogue][OC]Monter votre *Secourisme* en attendant le tram vers Hurlevent si besoin \\ Il vous faudra 80 en *Secourisme* pour une quête au niveau 24 \\ Prendre le tram des profondeurs vers Hurlevent
 [A Priest,Shaman,Mage,Warlock,Druid][OC]Prendre le tram des profondeurs vers Hurlevent
-[OC][G 62.4,29.88 Stormwind City]Parler à *Billibub Tournepignon* \\ [V]Acheter *Tube en bronze* chez lui si c'est disponible[TAR5519-]
+[OC][G 62.4,29.88 Stormwind City]Parler à *Billibub Cogspinner* \\ [V]Acheter *Tube en bronze* chez lui si c'est disponible[TAR5519-]
 [OC][L 57.74,47.87 Stormwind City]Parler à *Baros Alexston* \\ Accepter [QA399 Débuts modestes] \\ (uniquement si vous êtes niveau 15 ou plus ; la quête elle-même est disponible à partir du niveau 10)
 [A Rogue][OC][L 64.07,68.36 Stormwind City]Parler à *Marda Weller* \\ Acheter jusqu'à 2 *Cimeterres* chez elle si vous en avez les moyens, ou mieux à l'hôtel des ventes \\ Récupérer [CI2027,1] \\ (uniquement si vous avez au moins 38 pièces d'argent et 15 de cuivre) \\ (si c'est une amélioration)[TAR1287-]
 [A Rogue][A IT2027][OC]Équiper *Cimeterre* \\ (si c'est une amélioration) \\ (à partir du niveau 14)[UI2027-]
-[A Priest,Mage,Warlock][OC][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter *Grande baguette magique* si vous en avez les moyens \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Récupérer [CI11288,1] \\ (si c'est une amélioration)[TAR15659-]
-[A Priest,Mage,Warlock][A IT11288][OC]Équiper *Grande baguette magique* \\ (si c'est une amélioration)[UI11288-]
+[A Priest,Mage,Warlock][OC][G 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter *Baguette magique supérieure* si vous en avez les moyens \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Récupérer [CI11288,1] \\ (si c'est une amélioration)[TAR15659-]
+[A Priest,Mage,Warlock][A IT11288][OC]Équiper *Baguette magique supérieure* \\ (si c'est une amélioration)[UI11288-]
 [A Priest,Mage,Warlock][A IT11288<1][OC][L 52.86,74.82 Stormwind City]Parler à *Ardwyn Cailen* \\ Acheter *Baguette de fonte* chez elle \\ Récupérer [CI5208,1] \\ (uniquement si vous avez au moins 33 pièces d'argent et 40 de cuivre) \\ (si c'est une amélioration)[TAR1312-]
 [A Priest,Mage,Warlock][A IT5208][OC]Équiper *Baguette de fonte* \\ (si c'est une amélioration)[UI5208-]
 Continuer avec [LI 13-15 Marche de l'Ouest] quand vous êtes prêt à quitter Hurlevent.
