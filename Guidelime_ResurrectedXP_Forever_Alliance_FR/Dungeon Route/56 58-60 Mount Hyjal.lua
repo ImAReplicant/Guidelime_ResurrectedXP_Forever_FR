@@ -3,19 +3,19 @@ Guidelime.registerGuide([==[
 [D Route de leveling RestedXP Forever avec donjons, 1-60. Donjons de cette route : AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 59-59 Berceau-de-l'Hiver/Silithus partie 1]
-[G 61.63,38.61 Winterspring]Parler à *Felnok Ressordacier* \\ Rendre [QT4808 Felnok Steelspring] \\ Accepter [QA4809 Cornes de Noroît]
+[G 61.63,38.61 Winterspring]Parler à *Felnok Steelspring* \\ Rendre [QT4808 Felnok Steelspring] \\ Accepter [QA4809 Cornes de Noroît]
 [O][L 61.35,38.84 Winterspring]Parler à *Aubergiste Vizzie* \\ Lier votre pierre de foyer à *Long-guet* \\ (ignorer si vous êtes déjà au Mont Hyjal ou si votre pierre de foyer est déjà liée à Everlook : cocher l'étape)[TAR11118-]
 [G 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Accepter [QA969 Que la chance soit avec vous]
-[O][L 60.76,37.79 Winterspring]Parler à *Evie Tourbouillon* \\ Accepter [QA92859 Le voile des étendues sauvages hivernales] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
+[O][L 60.76,37.79 Winterspring]Parler à *Evie Whirlbrew* \\ Accepter [QA92859 Le voile des étendues sauvages hivernales] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [O]Tuer *Petites Noroîts*, *Chimères Noroîts* et *Ravageurs Noroîts*. Les fouiller pour leurs *Cornes intactes de Noroît* \\ Ne pas faire de détour pour terminer ça maintenant \\ [QC4809,1 Cornes de Noroît]
 [O]Tuer et fouiller les *Chimères* et *Chouettes* \\ [QC92859,1 Le voile des étendues sauvages hivernales] \\ [QC92859,2 Le voile des étendues sauvages hivernales] \\ (ignorer si vous êtes déjà au Mont Hyjal)
-[G 51.97,30.39 Winterspring][G 52.14,30.43 Winterspring]Parler à *Wynd Pistenuit* et *Jaron Sculptepierre* \\ Rendre [QT5250 Pluie-d'Etoiles] \\ Accepter [QA4861 Les Indomptables enragés]
-[O][L 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Accepter [QA5087 Les messagers des Tombe-hiver]
+[G 51.97,30.39 Winterspring][G 52.14,30.43 Winterspring]Parler à *Wynd Nightchaser* et *Jaron Stoneshaper* \\ Rendre [QT5250 Pluie-d'Etoiles] \\ Accepter [QA4861 Les Indomptables enragés]
+[O][L 31.27,45.16 Winterspring]Parler à *Donova Snowden* \\ Accepter [QA5087 Les messagers des Tombe-hiver]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 28.07,35.29 Winterspring][L 28.02,36.46 Winterspring][L 28.32,37.14 Winterspring][L 28.47,37.92 Winterspring][L 28.53,39.39 Winterspring][L 28.8,39.76 Winterspring][L 29.32,40.86 Winterspring][L 29.91,42.27 Winterspring][L 30.44,42.54 Winterspring][L 31.65,42.44 Winterspring][L 32.6,42.17 Winterspring][L 33.59,41.99 Winterspring][L 34.67,41.91 Winterspring]Tuer *Les messagers des Tombe-hiver*. Les fouiller pour leur *Caisse des Tombe-hiver* \\ Leur point d'apparition est à l'ouest du Berceau-de-l'Hiver près du tunnel des Timbermaw. Leur parcours de patrouille est marqué sur votre carte \\ [QC5087,1 Les messagers des Tombe-hiver]
 [A Hunter][OC][L 28.07,35.29 Winterspring][L 28.02,36.46 Winterspring][L 28.32,37.14 Winterspring][L 28.47,37.92 Winterspring][L 28.53,39.39 Winterspring][L 28.8,39.76 Winterspring][L 29.32,40.86 Winterspring][L 29.91,42.27 Winterspring][L 30.44,42.54 Winterspring][L 31.65,42.44 Winterspring][L 32.6,42.17 Winterspring][L 33.59,41.99 Winterspring][L 34.67,41.91 Winterspring]Tuer *Les messagers des Tombe-hiver*. Les fouiller pour leur *Caisse des Tombe-hiver* \\ Leur point d'apparition est à l'ouest du Berceau-de-l'Hiver près du tunnel des Timbermaw. Leur parcours de patrouille est marqué sur votre carte \\ Utiliser *Œil d'aigle* pour essayer de les trouver \\ [QC5087,1 Les messagers des Tombe-hiver]
 [O][L 66.4,47.2 Winterspring][L 61.16,24.29 Winterspring]Tuer et fouiller les *Chimères* et *Chouettes* \\ [QC92859,1 Le voile des étendues sauvages hivernales] \\ [QC92859,2 Le voile des étendues sauvages hivernales] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
-[O][L 60.78,37.8 Winterspring]Parler à *Evie Tourbouillon* \\ Rendre [QT92859 Le voile des étendues sauvages hivernales] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
-[O][A IT281234<1][L 60.78,37.8 Winterspring]Parler à *Evie Tourbouillon* si vous avez déjà terminé *Le voile des étendues sauvages hivernales* et qu'il ne vous reste plus *Potion de dissimulation du Berceau-de-l'Hiver* \\ Récolter 5 *Fourrure de chimère noroît* et 5 *Plumes de chouette du Berceau-de-l'Hiver* et rendre la quête répétable avant d'entrer dans Darkwhisper Gorge \\ Accepter [QA98462 Le voile des étendues sauvages hivernales] \\ Rendre [QT98462 Le voile des étendues sauvages hivernales] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
+[O][L 60.78,37.8 Winterspring]Parler à *Evie Whirlbrew* \\ Rendre [QT92859 Le voile des étendues sauvages hivernales] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
+[O][A IT281234<1][L 60.78,37.8 Winterspring]Parler à *Evie Whirlbrew* si vous avez déjà terminé *Le voile des étendues sauvages hivernales* et qu'il ne vous reste plus *Potion de dissimulation du Berceau-de-l'Hiver* \\ Récolter 5 *Fourrure de chimère noroît* et 5 *Plumes de chouette du Berceau-de-l'Hiver* et rendre la quête répétable avant d'entrer dans Darkwhisper Gorge \\ Accepter [QA98462 Le voile des étendues sauvages hivernales] \\ Rendre [QT98462 Le voile des étendues sauvages hivernales] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [OC]Aller au sud jusqu'à Dun Mandarr
 [G 58.99,59.78 Winterspring]Cliquer sur *Caisse endommagée* au sol \\ Rendre [QT4861 Les Indomptables enragés] \\ Accepter [QA4863 Les Indomptables enragés] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [G 61.44,60.69 Winterspring]Cliquer sur *Chariot de Jaron* \\ Rendre [QT4863 Les Indomptables enragés] \\ Accepter [QA4864 Les Indomptables enragés] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
@@ -24,14 +24,14 @@ Guidelime.registerGuide([==[
 [O][L 63.07,59.48 Winterspring]Parler à *Ranshalla* \\ Rendre [QT979 Trouver Ranshalla] \\ Passer la quête d'escorte suivante \\ (ignorer si vous n'avez pas *Trouver Ranshalla* ou êtes déjà au Mont Hyjal : cocher l'étape)
 [G 65.52,60.29,70 Winterspring]Tuer *Chouettards affolés*, *Chouettards lunaires* et *Chouettards berserks*. Les fouiller pour *Amulette de la plume bleue* \\ [QC4864,2 Les Indomptables enragés] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
 [G 59.06,68.33 Winterspring]Fouiller *Eclats cognegivre* au sol, dispersés autour de la gorge de Froide-Haleine \\ Utiliser *Potion de dissimulation du Berceau-de-l'Hiver* pour éviter d'être tué par *Géants Cognegivres* \\ [QC969,1 Que la chance soit avec vous] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
-[O][L 31.27,45.16 Winterspring]Si vous avez rendu *Les nouvelles sources* (980) et que vous n'avez pas accepté *Sources étranges*, passer voir *Donova Antreneige* avant de traverser Darkwhisper Gorge \\ Accepter [QA4842 Sources étranges] \\ (ignorer si vous êtes déjà au Mont Hyjal)
+[O][L 31.27,45.16 Winterspring]Si vous avez rendu *Les nouvelles sources* (980) et que vous n'avez pas accepté *Sources étranges*, passer voir *Donova Snowden* avant de traverser Darkwhisper Gorge \\ Accepter [QA4842 Sources étranges] \\ (ignorer si vous êtes déjà au Mont Hyjal)
 [O][L 59.88,73.95 Winterspring]Explorer Darkwhisper Gorge. Vous pouvez le faire sans attirer les élites proches \\ [QC4842,1 Sources étranges] \\ (ignorer si vous êtes déjà au Mont Hyjal : cocher l'étape)
-[OC]Utiliser *Potion de dissimulation du Berceau-de-l'Hiver* pour éviter d'être tué par l'élite *Démons* \\ Ne pas entrer dans Darkwhisper Gorge sans *Potion de dissimulation du Berceau-de-l'Hiver* — si vous n'en avez pas, terminer d'abord la quête répétable *Le voile des étendues sauvages hivernales* chez *Evie Tourbouillon* à Everlook \\ (ignorer si vous êtes déjà au Mont Hyjal)[UI281234-]
+[OC]Utiliser *Potion de dissimulation du Berceau-de-l'Hiver* pour éviter d'être tué par l'élite *Démons* \\ Ne pas entrer dans Darkwhisper Gorge sans *Potion de dissimulation du Berceau-de-l'Hiver* — si vous n'en avez pas, terminer d'abord la quête répétable *Le voile des étendues sauvages hivernales* chez *Evie Whirlbrew* à Everlook \\ (ignorer si vous êtes déjà au Mont Hyjal)[UI281234-]
 [OC][L 59.9,77.3 Winterspring][L 61.2,80.8 Winterspring][L 58.3,81.7 Winterspring][L 55.8,81.9 Winterspring][L 54.6,84.4 Winterspring][L 51.3,84.1 Winterspring]Suivre les points de passage lime dans l'ordre \\ (ignorer si vous êtes déjà au Mont Hyjal)
 [OC][L 47.63,81.63 Winterspring]Traverser Darkwhisper Gorge jusqu'au Mont Hyjal \\ (ignorer si vous êtes déjà au Mont Hyjal)[UI281234-]
-[G 79.92,70.63 Mount Hyjal]Parler à *Quintus Wainworth* \\ Rendre [QT92842 Un cousin à l'étranger] (de *Officier de l'Aube d'argent Purecarde* aux Maleterres de l'Ouest si vous l'avez pris) \\ Accepter [QA96833 Mâchoires venimeuses]
+[G 79.92,70.63 Mount Hyjal]Parler à *Quintus Wainworth* \\ Rendre [QT92842 Un cousin à l'étranger] (de *Officier de l'Aube d'argent Pureheart* aux Maleterres de l'Ouest si vous l'avez pris) \\ Accepter [QA96833 Mâchoires venimeuses]
 [G 75.27,77.49 Mount Hyjal]Cliquer sur *Rouage détaché* au sol \\ Accepter [QA94479 Ça peut toujours servir]
-[G 73.37,81.84 Mount Hyjal]Parler à *Ketharas* \\ Rendre [QT96833 Mâchoires venimeuses] \\ Rendre [QT94479 Ça peut toujours servir] \\ Rendre [QT91952 La corruption et sa source] (de *Greta Sabot-de-mousse* à Gangrebois si vous l'avez pris) \\ Accepter [QA96796 Atelier dans les bois] \\ Accepter [QA95569 Une lueur d'espoir pour les oisillons] \\ Accepter [QA95568 Les graines d'une nouvelle saison]
+[G 73.37,81.84 Mount Hyjal]Parler à *Ketharas* \\ Rendre [QT96833 Mâchoires venimeuses] \\ Rendre [QT94479 Ça peut toujours servir] \\ Rendre [QT91952 La corruption et sa source] (de *Greta Mosshoof* à Gangrebois si vous l'avez pris) \\ Accepter [QA96796 Atelier dans les bois] \\ Accepter [QA95569 Une lueur d'espoir pour les oisillons] \\ Accepter [QA95568 Les graines d'une nouvelle saison]
 [G 72.4,78,50 Mount Hyjal]Fouiller *Œufs de chouette* et *Graines non corrompues* au sol \\ Chercher de petites fleurs blanches au sol et des nids d'oiseaux près des arbres \\ [QC95569,1 Une lueur d'espoir pour les oisillons] \\ [QC95568,1 Les graines d'une nouvelle saison]
 [G 73.32,81.84 Mount Hyjal]Parler à *Ketharas* \\ Rendre [QT95568 Les graines d'une nouvelle saison] \\ Rendre [QT95569 Une lueur d'espoir pour les oisillons] \\ Accepter [QA93747 Que la violence s'efface dans la verdure] \\ Accepter [QA93759 Les trésors de la nature]
 [O]Chercher *Tubercules-flèche écarlates*, ils ressemblent à des plantes vertes au sol \\ [QC93759,2 Les trésors de la nature]
@@ -73,7 +73,7 @@ Guidelime.registerGuide([==[
 [G 48.25,85.62 Mount Hyjal]Parler à *Corbeau curieux* \\ Rendre [QT95317 Prise de notes] \\ Accepter [QA95380 Une source prolifique] \\ Accepter [QA96262 Pommes de pin piquantes]
 [OC]Tuer *Gelées nocives*. Les fouiller pour leur *Limon de gelée gangrenée* \\ Fouiller *Cristaux de gelée gangrenée* dans les mares de gelée \\ Donner la priorité à *Gelées nocives*, car les apparitions peuvent être limitées \\ [QC95319,1 Collection cristalline] \\ [QC95380,1 Une source prolifique]
 [G 36.69,78.26 Mount Hyjal]Parler à *Vélician* \\ Accepter [QA96321 Le dieu mourant]
-[G 45.4,89.7,15 Mount Hyjal][L 45.38,89.61 Mount Hyjal]Chercher *Pomme de pin piquante* près des arbres \\ [QC96262,1 Pommes de pin piquantes]
+[G 45.4,89.7,15 Mount Hyjal][L 45.38,89.61 Mount Hyjal]Chercher *Pommes de pin piquantes* près des arbres \\ [QC96262,1 Pommes de pin piquantes]
 [OC]Tuer *Gelées nocives*. Les fouiller pour leur *Limon de gelée gangrenée* \\ Fouiller *Cristaux de gelée gangrenée* dans les mares de gelée \\ Donner la priorité à *Gelées nocives*, car les apparitions peuvent être limitées \\ [QC95319,1 Collection cristalline] \\ [QC95380,1 Une source prolifique]
 [G 47.98,82.65 Mount Hyjal]Fouiller *Cristal de gelée gangrenée immaculé* \\ [QC95319,2 Collection cristalline]
 [G 48.14,79.33,50 Mount Hyjal]Tuer *Gelées nocives*. Les fouiller pour leur *Limon de gelée gangrenée* \\ Fouiller *Cristaux de gelée gangrenée* dans les mares de gelée \\ Donner la priorité à *Gelées nocives*, car les apparitions peuvent être limitées \\ [QC95319,1 Collection cristalline] \\ [QC95380,1 Une source prolifique]
@@ -103,20 +103,20 @@ Guidelime.registerGuide([==[
 [OC]Retourner à l'auberge [H Everlook] \\ (uniquement si votre pierre de foyer est prête et liée à Everlook)
 [G 61.92,38.3 Winterspring]Parler à *Sorcier-docteur Mau'ari* \\ Rendre [QT969 Que la chance soit avec vous]
 [O]Tuer *Ursa Tombe-hiver*, *Chamans Tombes-hiver* et *Protecteurs Tombes-hiver* \\ S'il y a trop de concurrence, ignorer cette étape \\ [QC8464,1 Les Tombe-hiver s'agitent] \\ [QC8464,2 Les Tombe-hiver s'agitent] \\ [QC8464,3 Les Tombe-hiver s'agitent]
-[O][L 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT5087 Les messagers des Tombe-hiver]
-[O][L 69.75,38.24 Winterspring]Tuer *Grand chef Tombe-hiver*. Le fouiller pour son *Journal mal écrit* \\ Utiliser *Journal mal écrit* pour lancer la quête \\ Récupérer 1x *Journal mal écrit* \\ Accepter [QA5123 Le dernier morceau][UI12842-]
+[O][L 31.27,45.16 Winterspring]Parler à *Donova Snowden* \\ Rendre [QT5087 Les messagers des Tombe-hiver]
+[O][L 69.75,38.24 Winterspring]Tuer *Le grand chef Tombe-hiver*. Le fouiller pour son *Journal mal écrit* \\ Utiliser *Journal mal écrit* pour lancer la quête \\ Récupérer 1x *Journal mal écrit* \\ Accepter [QA5123 Le dernier morceau][UI12842-]
 [G 67.6,34.1,50 Winterspring]Tuer *Ursa Tombe-hiver*, *Chamans Tombes-hiver* et *Protecteurs Tombes-hiver* \\ S'il y a trop de concurrence, ignorer cette étape \\ [QC8464,1 Les Tombe-hiver s'agitent] \\ [QC8464,2 Les Tombe-hiver s'agitent] \\ [QC8464,3 Les Tombe-hiver s'agitent]
-[G 52.14,30.43 Winterspring]Parler à *Jaron Sculptepierre* au village de Pluie-d'Étoiles \\ Rendre [QT4864 Les Indomptables enragés] \\ (ignorer si vous êtes déjà au Mont Hyjal ou si vous n'avez pas *Amulette de la plume bleue* : cocher l'étape)
-[O][L 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT5123 Le dernier morceau]
-[O][L 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Rendre [QT4842 Sources étranges]
-[O][L 31.27,45.16 Winterspring]Parler à *Donova Antreneige* \\ Accepter [QA5128 Paroles du Grand Chef]
+[G 52.14,30.43 Winterspring]Parler à *Jaron Stoneshaper* au village de Pluie-d'Étoiles \\ Rendre [QT4864 Les Indomptables enragés] \\ (ignorer si vous êtes déjà au Mont Hyjal ou si vous n'avez pas *Amulette de la plume bleue* : cocher l'étape)
+[O][L 31.27,45.16 Winterspring]Parler à *Donova Snowden* \\ Rendre [QT5123 Le dernier morceau]
+[O][L 31.27,45.16 Winterspring]Parler à *Donova Snowden* \\ Rendre [QT4842 Sources étranges]
+[O][L 31.27,45.16 Winterspring]Parler à *Donova Snowden* \\ Accepter [QA5128 Paroles du Grand Chef]
 [OC][G 27.74,34.5 Winterspring]Parler à *Salfa* \\ Rendre [QT8464 Les Tombe-hiver s'agitent]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 66.3,2.9 Felwood][L 62.33,36.64 Winterspring][L 54.97,82.83 Mount Hyjal]Prendre le vol vers [F]Reflet-de-Lune depuis *Maethrya* à Everlook ou *Jacinth* au Mont Hyjal \\ Depuis l'ouest du Berceau-de-l'Hiver, prendre plutôt le tunnel furbolg à travers Gangrebois
-[G 56.19,30.38 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT92612 De l'aide de Reflet-de-Lune] \\ Accepter [QA96209 Orokai l'ancien]
+[G 56.19,30.38 Moonglade]Parler à *Dendrite Starblaze* \\ Rendre [QT92612 De l'aide de Reflet-de-Lune] \\ Accepter [QA96209 Orokai l'ancien]
 [G 41.49,43.7 Moonglade]Parler à *Orokai* \\ Rendre [QT96209 Orokai l'ancien] \\ Accepter [QA95006 Puissance dérobée]
 [G 40.66,43.61 Moonglade]Parler à *Orokai*, puis attendre la fin du roleplay \\ [QC95006,1 Puissance dérobée]
-[G 56.16,30.55 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT95006 Puissance dérobée] \\ Accepter [QA93773 Le Pacte]
+[G 56.16,30.55 Moonglade]Parler à *Dendrite Starblaze* \\ Rendre [QT95006 Puissance dérobée] \\ Accepter [QA93773 Le Pacte]
 [OC]Retourner à l'auberge [H Everlook] \\ (uniquement si votre pierre de foyer est prête et liée à Everlook)
 [OC][L 48.06,67.39 Moonglade]Parler à *Sindrayl* \\ Prendre le vol vers [F]Everlook \\ (ignorer si vous êtes déjà à Berceau-de-l'Hiver)[TAR10897-]
 [G 61.31,36.97 Winterspring]Parler à *Nami* \\ Rendre [QT92008 Pièces de premier choix] \\ Accepter [QA92009 Cargaison délicate]
@@ -210,16 +210,16 @@ Guidelime.registerGuide([==[
 [G 27.04,50.13 Mount Hyjal]Parler à *Marrosis* \\ Rendre [QT96957 Reposer ses vieux os]
 [O]Tuer tous les *Renards feuillerousses* que vous voyez ! Les fouiller pour leurs *Queues* \\ [QC92014,1 Renardière]
 [G 42.1,52.02 Mount Hyjal]Parler à *Lisbael Hauteplume* \\ Accepter [QA96145 Par-delà ailes et griffes]
-[O]Tuer *Harpies aile-de-ver*, les fouiller pour leurs *Torches de survivant* \\ Ne pas faire de détour pour la terminer maintenant ! \\ [QC93827,1 Protections balayées par le vent]
+[O]Tuer *Harpies aile-de-ver*, les fouiller pour leurs *Amulettes* \\ Ne pas faire de détour pour la terminer maintenant ! \\ [QC93827,1 Protections balayées par le vent]
 [G 48.6,56.26 Mount Hyjal]Cliquer sur *Excroissance corrompue* sur l'arbre \\ Accepter [QA96296 Corruption fétide]
 [O]Fouiller *Excroissances corrompues* \\ On en trouve sur les flancs des arbres et des troncs \\ [QC96296,1 Corruption fétide]
 [G 54.37,63.84 Mount Hyjal]Parler à *Seigneur du ciel Omnuron* \\ Rendre [QT92171 Prendre de la hauteur] \\ Accepter [QA92500 Un morceau de ciel] \\ Accepter [QA91883 La lance du seigneur du ciel]
 [G 54.4,63.88 Mount Hyjal]Parler à *Phoebe Hauteplume* \\ Rendre [QT96145 Par-delà ailes et griffes] \\ Accepter [QA96252 Trésors ternis] \\ Accepter [QA92147 Requête hauteplume]
-[O]Tuer *Harpies aile-de-ver*, les fouiller pour leurs *Plumules* et *Torches de survivant* \\ [QC93827,1 Protections balayées par le vent] \\ [QC92147,1 Requête hauteplume]
+[O]Tuer *Harpies aile-de-ver*, les fouiller pour leurs *Plumules* et *Amulettes* \\ [QC93827,1 Protections balayées par le vent] \\ [QC92147,1 Requête hauteplume]
 [O]Fouiller *Bracelets* dans les nids de harpies au sol \\ [QC96252,1 Trésors ternis]
 [O]Tuer *Zarrat Aile-de-ver*. La fouiller pour *Lance d'Omnuron* \\ Elle est *Camouflé* et patrouille dans la zone \\ [QC91883,1 La lance du seigneur du ciel]
 [G 47.79,59.4 Mount Hyjal]Fouiller *Le Joyau de l'horizon* au sol \\ [QC92500,1 Un morceau de ciel]
-[G 45,59.4,30 Mount Hyjal]Finir la zone des harpies : tuer *Zarrat Aile-de-ver* pour *Lance d'Omnuron* (elle est *Camouflé* et patrouille dans la zone), fouiller *Bracelets* dans les nids de harpies au sol et *Excroissances corrompues* sur les flancs des arbres, et tuer *Harpies aile-de-ver* pour leurs *Plumules* et *Torches de survivant* \\ [QC91883,1 La lance du seigneur du ciel] \\ [QC96252,1 Trésors ternis] \\ [QC96296,1 Corruption fétide] \\ [QC93827,1 Protections balayées par le vent] \\ [QC92147,1 Requête hauteplume]
+[G 45,59.4,30 Mount Hyjal]Finir la zone des harpies : tuer *Zarrat Aile-de-ver* pour *Lance d'Omnuron* (elle est *Camouflé* et patrouille dans la zone), fouiller *Bracelets* dans les nids de harpies au sol et *Excroissances corrompues* sur les flancs des arbres, et tuer *Harpies aile-de-ver* pour leurs *Plumules* et *Amulettes* \\ [QC91883,1 La lance du seigneur du ciel] \\ [QC96252,1 Trésors ternis] \\ [QC96296,1 Corruption fétide] \\ [QC93827,1 Protections balayées par le vent] \\ [QC92147,1 Requête hauteplume]
 [G 54.36,63.84 Mount Hyjal]Parler à *Seigneur du ciel Omnuron* \\ Rendre [QT91883 La lance du seigneur du ciel]
 [G 54.42,63.86 Mount Hyjal]Parler à *Phoebe Hauteplume* \\ Rendre [QT96252 Trésors ternis] \\ Rendre [QT92147 Requête hauteplume] \\ Rendre [QT96296 Corruption fétide]
 [G 35.5,54.4,50 Mount Hyjal]Finir de tuer *Renards feuillerousses* pour leurs *Queues* \\ [QC92014,1 Renardière]
@@ -301,7 +301,7 @@ Guidelime.registerGuide([==[
 [G 68.38,46.72 Mount Hyjal]Parler à *Marn Eucorne* \\ Rendre [QT96302 Absolution totale]
 [O]Utiliser *Branche enchantée* sur les feux follets qui flottent autour du Puits d'Éternité \\ [QC96303,1 Brume du souvenir][UI273857-]
 [G 74.34,36.59 Mount Hyjal]Nager profondément dans le Puits d'Éternité jusqu'à ce que la quête se termine. Vous ne vous noierez pas en le faisant \\ [QC92016,1 Examen radiculaire]
-[G 76.65,35.1 Mount Hyjal]Entrer dans la hutte par le côté pour éviter de combattre les monstres de l'entrée \\ Utiliser *Bâton de la montagne* sur *Bâton de la montagne* pour l'affaiblir, puis le tuer \\ [QC92833,1 La chute de Ve'han][UI267079-]
+[G 76.65,35.1 Mount Hyjal]Entrer dans la hutte par le côté pour éviter de combattre les monstres de l'entrée \\ Utiliser *Bâton de la montagne* sur *Ve'han* pour l'affaiblir, puis le tuer \\ [QC92833,1 La chute de Ve'han][UI267079-]
 [G 76.85,35.39 Mount Hyjal]Cliquer sur *Étagère de livres* dans la hutte \\ Accepter [QA93521 Le provocateur des dieux]
 [G 76.5,39.32,50 Mount Hyjal]Utiliser *Branche enchantée* sur les feux follets qui flottent autour du Puits d'Éternité \\ [QC96303,1 Brume du souvenir][UI273857-]
 [OC]Tuer *Sabre-de-nuit gardien*. Le fouiller pour *Cuissot de sabre-de-nuit tendre* \\ Ce sont des *Camouflé*, attention ! \\ Récupérer [CI274151,1]
@@ -323,14 +323,14 @@ Guidelime.registerGuide([==[
 [OC][L 73.62,39.25 Mount Hyjal]Entrer dans le Puits d'Éternité pour purifier le cœur \\ [QC96301,1 Expurgation et conséquences]
 [OC][L 68.42,46.7 Mount Hyjal]Parler à *Marn Eucorne* \\ Rendre [QT96301 Expurgation et conséquences]
 [L 68.66,44.15 Mount Hyjal][TAR41861-]Parler à *Fayran Elthas* \\ Prendre le vol vers [F Long-guet]
-[G 60.88,37.62 Winterspring]Parler à *Umi Sarcafroisse* \\ Accepter [QA3783 Yéti ? Y es-tu ?]
+[G 60.88,37.62 Winterspring]Parler à *Umi Rumplesnicker* \\ Accepter [QA3783 Yéti ? Y es-tu ?]
 [G 61.33,38.87 Winterspring]Parler à *Aubergiste Vizzie* \\ Rendre [QT93197 Rétablissement des communications] \\ Accepter [QA93406 Livraison décongelée]
 [G 66.3,42.6 Winterspring]Tuer *Yétis Chardons de glace* et *Chardons de glace insoumis*. Les fouiller pour leur *Fourrure épaisse de yéti* \\ Fouiller *Courrier manquant* pour *Livraison décongelée* si l'un d'eux tombe en chemin \\ [QC3783,1 Yéti ? Y es-tu ?]
 [G 66.17,44.89 Winterspring]Tuer *Yétis Chardons de glace*. Les fouiller pour *Courrier manquant* \\ [QC93406,1 Livraison décongelée]
-[G 60.88,37.62 Winterspring]Parler à *Umi Sarcafroisse* \\ Rendre [QT3783 Yéti ? Y es-tu ?] \\ Accepter [QA977 Yéti ? Y es-tu ?]
+[G 60.88,37.62 Winterspring]Parler à *Umi Rumplesnicker* \\ Rendre [QT3783 Yéti ? Y es-tu ?] \\ Accepter [QA977 Yéti ? Y es-tu ?]
 [G 61.33,38.82 Winterspring]Parler à *Aubergiste Vizzie* \\ Rendre [QT93406 Livraison décongelée] \\ Accepter [QA93269 Des lettres au sommet]
 [G 66.4,47.2,75 Winterspring][L 60.2,24.6 Winterspring]Tuer *Petites Noroîts*, *Chimères Noroîts* et *Ravageurs Noroîts*. Les fouiller pour leurs *Cornes intactes de Noroît* \\ [QC4809,1 Cornes de Noroît]
-[OC][G 61.63,38.61 Winterspring]Parler à *Felnok Ressordacier* \\ Rendre [QT4809 Cornes de Noroît]
+[OC][G 61.63,38.61 Winterspring]Parler à *Felnok Steelspring* \\ Rendre [QT4809 Cornes de Noroît]
 [OC][L 62.33,36.64 Winterspring]Parler à *Maethrya* \\ Prendre le vol vers [F]Tainted Foothills \\ (ignorer si vous êtes déjà au Mont Hyjal)[TAR11138-]
 [G 73.31,81.69 Mount Hyjal]Parler à *Ketharas* \\ Rendre [QT93848 Un excellent travail]
 [OC]Retourner à l'auberge [H Summit of Eternity] \\ (uniquement si votre pierre de foyer est prête)
@@ -344,7 +344,7 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 8.32,46.04 Mount Hyjal]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà aux chutes de la Vénéneuse) (ignorer si vous êtes déjà à la rivière de la Vénéneuse)
 [A Softcore][OC][L 8.32,46.04 Mount Hyjal]Aller à l'ouest vers Elderwild, monter sur votre monture et sauter du balcon dans Gangrebois, puis ressusciter auprès du Gardien des esprits à l'atterrissage \\ Vous pouvez éviter de mourir des dégâts de chute avec des immunités comme *Potion d'invulnérabilité limitée* ou la chute lente \\ Si vous utilisez des objets de chute lente comme *Elixir Noggenfogger*, descendre de monture avant de sauter \\ (ignorer si vous êtes déjà aux chutes de la Vénéneuse) \\ (ignorer si vous êtes déjà à la rivière de la Vénéneuse)
 [A Hardcore][OC]Se rendre au Sanctuaire d'Émeraude à Gangrebois \\ (si vous avez pris Paroles du Grand Chef)
-[O][L 51.14,81.75 Felwood]Parler à *Kelek Gardeciel* \\ Rendre [QT5128 Paroles du Grand Chef]
+[O][L 51.14,81.75 Felwood]Parler à *Kelek Skykeeper* \\ Rendre [QT5128 Paroles du Grand Chef]
 [OC]Se rendre à Hurlevent
 [G 78.35,70.85 Stormwind City]Parler à *Maître Mathias Shaw* \\ Rendre [QT96529 L'offre de Shaw]
 [OC]Se rendre à Comté-de-l'Or, dans la forêt d'Elwynn

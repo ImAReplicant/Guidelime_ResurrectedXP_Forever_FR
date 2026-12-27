@@ -30,7 +30,7 @@ Parler à *Domestique fantomatique* \\ Rendre [QT96395 Une rancune ancestrale]
 Tuer *Apparitions enragées* et *Ames tourmentées* \\ Terminer ceci maintenant, vous n'aurez peut-être pas l'occasion de finir plus tard \\ [QC96394,1 Les morts sans repos] \\ [QC96394,2 Les morts sans repos]
 [OC]Fouiller *Héritage nain* au sol dans le Hall of Thanes \\ Vous pouvez aussi en récolter beaucoup à la fin du donjon \\ [QC96403,1 Précieux héritages]
 Tuer *Durgen Mornemartel*. Le fouiller pour *Tête de Durgen Mornemartel* \\ [QC96393,1 Incursion dans le Vieux Forgefer]
-Loot and use the *Treaty of Understanding* \\ Accepter [QA98423 Le traité d'entente][UI281030-]
+Fouiller et utiliser *Traité d'entente* \\ Accepter [QA98423 Le traité d'entente][UI281030-]
 Fouiller *Héritage nain* au sol dans le Hall of Thanes \\ [QC96403,1 Précieux héritages]
 [OC]Sortir du Hall of Thanes. Le plus rapide est de courir tout droit dans le couloir depuis la salle du boss final
 [G 32.2,44.44 Ironforge]Parler à *Thom Filch* \\ Rendre [QT96403 Précieux héritages]
@@ -38,17 +38,17 @@ Fouiller *Héritage nain* au sol dans le Hall of Thanes \\ [QC96403,1 Précieux 
 [OC][G 35.47,51.91,10 Ironforge]Retourner à *Afadra Mur-de-Dun* en haut de la rampe
 [G 32.66,47.66 Ironforge]Parler à *Afadra Mur-de-Dun* \\ Rendre [QT96394 Les morts sans repos]
 [OC][G 40.05,49.61,10 Ironforge][G 47.72,49.5,10 Ironforge][G 46.29,59.68,10 Ironforge]Suivre les points de passage lime dans l'ordre
-[OC][G 43.56,51.79,10 Ironforge]Monter la rampe vers *Roi Magni Barbe-de-bronze*
-[G 39.08,56.19 Ironforge]Parler à *Roi Magni Barbe-de-bronze* \\ Rendre [QT96393 Incursion dans le Vieux Forgefer] \\ Rendre [QT98423 Le traité d'entente]
+[OC][G 43.56,51.79,10 Ironforge]Monter la rampe vers *Roi Magni Bronzebeard*
+[G 39.08,56.19 Ironforge]Parler à *Roi Magni Bronzebeard* \\ Rendre [QT96393 Incursion dans le Vieux Forgefer] \\ Rendre [QT98423 Le traité d'entente]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
-[A Paladin][G 23.14,6.15 Ironforge]Parler à *Brandur Martel-de-fer* \\ [T]Apprendre vos sorts de classe[TAR5149-]
-[A Priest][G 25.21,10.76 Ironforge]Parler à *Toldren Fer-du-fond* \\ [T]Apprendre vos sorts de classe[TAR5143-]
+[A Paladin][G 23.14,6.15 Ironforge]Parler à *Brandur Ironhammer* \\ [T]Apprendre vos sorts de classe[TAR5149-]
+[A Priest][G 25.21,10.76 Ironforge]Parler à *Toldren Deepiron* \\ [T]Apprendre vos sorts de classe[TAR5143-]
 [A Mage][G 27.18,8.6 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
-[A Rogue][G 51.49,15.33 Ironforge]Parler à *Phenwick* \\ [T]Apprendre vos sorts de classe[TAR5167-]
-[A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantin* \\ [T]Apprendre vos sorts de classe[TAR5172-]
-[A Warlock][OC][L 52.7,6.07 Ironforge]Parler à *Jubahl Cherchecadavre* \\ [V]Acheter *Grimoire de Sacrifice (rang 1)* \\ (ignorer si vous connaissez déjà ce rang de Sacrifice)[TAR6382-]
-[A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Cléamornifles* \\ [T]Apprendre vos sorts de classe[TAR5114-]
-[A Hunter][G 69.87,82.89 Ironforge]Parler à *Regnus Tonnegranit* \\ [T]Apprendre vos sorts de classe[TAR5117-]
-[A Hunter][G 61.18,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre* \\ Apprendre *Armes à feu* [LE Guns 1 -][TAR11865-]
-[A Druid][G 61.18,89.51 Ironforge]Parler à *Buliwyf Main-de-pierre* \\ [T]Apprendre Masses à deux mains[TAR11865-]
+[A Rogue][G 51.49,15.33 Ironforge]Parler à *Fenthwick* \\ [T]Apprendre vos sorts de classe[TAR5167-]
+[A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantine* \\ [T]Apprendre vos sorts de classe[TAR5172-]
+[A Warlock][OC][L 52.7,6.07 Ironforge]Parler à *Jubahl Cherche-corps* \\ [V]Acheter *Grimoire de Sacrifice (rang 1)* \\ (ignorer si vous connaissez déjà ce rang de Sacrifice)[TAR6382-]
+[A Warrior][G 65.9,88.41 Ironforge]Parler à *Bilban Tosslespanner* \\ [T]Apprendre vos sorts de classe[TAR5114-]
+[A Hunter][G 69.87,82.89 Ironforge]Parler à *Regnus Thundergranite* \\ [T]Apprendre vos sorts de classe[TAR5117-]
+[A Hunter][G 61.18,89.51 Ironforge]Parler à *Buliwyf Stonehand* \\ Apprendre *Armes à feu* [LE Guns 1 -][TAR11865-]
+[A Druid][G 61.18,89.51 Ironforge]Parler à *Buliwyf Stonehand* \\ [T]Apprendre Masses à deux mains[TAR11865-]
 ]==], "RestedXP Forever Donjons (A) FR")

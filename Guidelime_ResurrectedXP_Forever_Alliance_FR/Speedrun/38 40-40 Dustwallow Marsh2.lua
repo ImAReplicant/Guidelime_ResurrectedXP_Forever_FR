@@ -7,8 +7,8 @@ Guidelime.registerGuide([==[
 [OC][G 5.08,63.41 Wetlands]Monter votre *Secourisme* en attendant \\ Prendre le bateau vers Theramore
 [A Warlock][OC][G 67.48,51.3 Dustwallow Marsh]Aller à l'endroit indiqué
 [A Warlock][OC][L 67.48,51.3 Dustwallow Marsh]Parler à *Baldruc* \\ Prendre le vol vers [F]Cabestan[TAR4321-]
-[A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Taillevide* \\ Rendre [QT4965 Connaissance de l'Orbe d'Orahil]
-[A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Taillevide* \\ Accepter [QA1799 Fragments de l'Orbe d'Orahil] \\ Cocher cette étape si Menara ne la propose pas.
+[A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Voidrender* \\ Rendre [QT4965 Connaissance de l'Orbe d'Orahil]
+[A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Voidrender* \\ Accepter [QA1799 Fragments de l'Orbe d'Orahil] \\ Cocher cette étape si Menara ne la propose pas.
 [A Warlock][G 62.63,35.5 The Barrens]Parler à *Strahad Farsan* \\ Rendre [QT4487 Invoquer un Palefroi corrompu]
 [A Warlock][G 62.63,35.5 The Barrens]Parler à *Strahad Farsan* \\ Accepter [QA4490 Invoquer un Palefroi corrompu] \\ Rendre [QA4490-][QT4490 Invoquer un Palefroi corrompu]
 [A Warlock][O][L 62.64,35.3 The Barrens]Si vous voulez la voie du chien de gangre, parler à *Acolyte Wytula* et accepter [QA4962 Un éclat de gangrechien]. Si vous préférez la voie infernale, parler à *Acolyte Magaz* dans la même tour pour la partie facultative [QA4963 Eclat d'Infernal]. Cocher cette offre facultative si vous avez choisi l'autre voie ou aucune.[TAR6252-]
@@ -35,23 +35,23 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][L 45.24,24.65 Dustwallow Marsh]Parler à *Soldat Hendel* \\ Blizzard a modifié cette quête : elle ne vous active plus le flag JcJ sur les serveurs Hardcore officiels \\ Rendre [QT1266 Un diplomate a disparu] \\ Accepter [QA1324 Un diplomate a disparu] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [OC][L 45.24,24.65 Dustwallow Marsh]Vaincre *Soldat Hendel*. Il vous attaquera avec 2 *Sentinelles de Theramore* \\ Les deux se réinitialiseront une fois *Soldat Hendel* maîtrisé \\ [QC1324,1 Un diplomate a disparu]
 [OC][L 45.19,24.29 Dustwallow Marsh]Parler à *Archimage Tervosh* \\ Rendre [QT1324 Un diplomate a disparu]
-[OC][L 45.22,24.23 Dustwallow Marsh]Parler à *Dame Jaina Portvaillant* \\ Rendre [QA1267-][QT1267 Un diplomate a disparu]
+[OC][L 45.22,24.23 Dustwallow Marsh]Parler à *Dame Jaina Proudmoore* \\ Rendre [QA1267-][QT1267 Un diplomate a disparu]
 [OC][G 35.15,38.26 Dustwallow Marsh]Parler à *Pilebou Piessale* \\ Rendre [QT1177 Faim !]
 [OC][G 35.74,53.99,45 Dustwallow Marsh]Se rendre à la tour de Lost Point
 [OC]Abandonner *Faim !* uniquement si elle est inachevée et que vous l'ignorez. Garder une *Faim !* terminée dans votre journal pour la rendre à *Pilebou Piessale* (35.15,38.26 Marécage d'Âprefange).
 [OC][L 36.09,54.3 Dustwallow Marsh]Si *Balos Jacken* est hostile, le combattre jusqu'à 10% de vie pour qu'il se rende. Lui parler ensuite. \\ Rendre [QT1286 Les déserteurs]
 [O][G 36.09,54.3 Dustwallow Marsh]Accepter [QA1287 Les déserteurs] auprès de *Balos Jacken*.
 [G 46.6,50.9,70 Dustwallow Marsh]Tuer *Limons des marais corrosifs*. Les fouiller pour *Épée d'entraînement de Jameson* \\ [QC98233,1 L'épée dans la vase]
-[G 54.07,56.49 Dustwallow Marsh]Ouvrir *Caisse du Bidulium*. Le fouiller pour *Lance-hydroglycérine* \\ [QC1187,1 Les trucs de Razzeric]
+[G 54.07,56.49 Dustwallow Marsh]Ouvrir *Caisse pour le Bidulium*. Le fouiller pour *Lance-hydroglycérine* \\ [QC1187,1 Les trucs de Razzeric]
 [OC][G 66.34,45.47 Dustwallow Marsh]Se rendre à l'île de Theramore
 [G 65.54,45.45 Dustwallow Marsh]Parler à *Garde Jameson* \\ Rendre [QT98233 L'épée dans la vase]
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1222 Sauvetage du Puant]
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1204 Soupe de Rochefange aux insectes]
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Accepter [QA1258 ... Et des bestioles]
 [OC][L 68.21,48.62 Dustwallow Marsh]Parler à *Capitaine Garran Vimaire* \\ Rendre [QT1287 Les déserteurs]
-[A NightElf][OC]If this is an alt character and you have over 90 gold total on your account, send yourself gold and head to Darnassus to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous connaissez déjà Apprentice Riding)
-[A NightElf][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus \\ (uniquement si vous êtes à Teldrassil) \\ (ignorer si vous connaissez déjà Apprentice Riding)
-[A NightElf][OC][L 38.69,15.86 Darnassus]Parler à *Jartsam* \\ [T]Apprendre *Apprentice Riding* \\ (Only if you are in Darnassus)[TAR4753-]
-[A NightElf][OC][L 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran \\ (Only if you are in Darnassus)
+[A NightElf][OC]S'il s'agit d'un personnage secondaire et que vous avez plus de 90 pièces d'or au total sur votre compte, envoyez-vous de l'or, puis se rendre à Darnassus pour obtenir votre monture \\ Si vous n'avez pas assez d'or et ne pouvez pas vous le permettre, passer cette étape \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous connaissez déjà Apprenti cavalier)
+[A NightElf][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus \\ (uniquement si vous êtes à Teldrassil) \\ (ignorer si vous connaissez déjà Apprenti cavalier)
+[A NightElf][OC][L 38.69,15.86 Darnassus]Parler à *Jartsam* \\ [T]Apprendre *Apprenti cavalier* \\ (uniquement si vous êtes à Darnassus)[TAR4753-]
+[A NightElf][OC][L 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran \\ (uniquement si vous êtes à Darnassus)
 [A NightElf][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Désolace \\ (uniquement si vous êtes à Teldrassil)[TAR3838-]
 ]==], "RestedXP Forever Speedrun (A) FR")

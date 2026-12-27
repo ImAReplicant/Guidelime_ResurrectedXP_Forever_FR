@@ -32,6 +32,9 @@ jobs:
       - name: Auto-controle de la recherche Wowhead
         run: python3 tools/wowhead_names.py --selftest
 
+      - name: Auto-controle de la base QuestieDB
+        run: python3 tools/questie_names.py --selftest
+
       - name: Auto-controle de la mise a jour amont
         run: python3 tools/update_upstream.py --selftest
 

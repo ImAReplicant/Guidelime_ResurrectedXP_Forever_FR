@@ -4,11 +4,11 @@ Addon séparé : `Guidelime_ResurrectedXP_Forever_Alliance_FR/`. Les guides angl
 `upstream/Guidelime_ResurrectedXP_Forever_Alliance/`) servent d'entrée de build et ne sont pas distribués
 ici ; les deux addons peuvent être installés en même temps (groupes de guides distincts, suffixés « FR »).
 
-**Périmètre traduit : `Speedrun/` (61 guides), `Dungeon Route/` (58) et `Riverglades/` (4), soit 123 guides.
-`Dungeon Quests/` (26) et `Mage AoE/` (20) ne sont pas traduits** — ils restent disponibles en anglais
-dans l'addon d'origine. Pour les ajouter : ajouter les deux dossiers à `DIRS` dans `tools/addon.py` (seul
-endroit à éditer : build, extraction, dump et validation le lisent là), relancer la chaîne, puis traduire les
-nouvelles chaînes listées dans `RAPPORT-traduction.md`.
+**Périmètre traduit : `Speedrun/` (63 guides), `Dungeon Route/` (58), `Riverglades/` (4),
+`Dungeon Quests/` (27) et `Mage AoE/` (20), soit 172 guides** — les cinq dossiers de l'amont. Pour en
+ajouter un autre : l'ajouter à `DIRS` dans `tools/addon.py` (seul endroit à éditer : build, extraction,
+dump et validation le lisent là), relancer la chaîne, puis traduire les nouvelles chaînes listées dans
+`RAPPORT-traduction.md`.
 
 ## Installation
 
@@ -35,7 +35,7 @@ le tableau ci-dessous indique seulement la source de chaque type de texte.
 |---|---|
 | Instructions hors balises | glossaire manuel (`glossaire/trad/manuel/`) — 100 % des occurrences |
 | Titres de quêtes | base `questsDB_frFR` + `import_sv.py` + `import_dump.py` |
-| Noms de PNJ / objets / objets interactifs | bases frFR de Guidelime + résolution par identifiant + Wowhead Forever + dump client + glossaire |
+| Noms de PNJ / objets / objets interactifs | bases frFR de Guidelime + résolution par identifiant + Wowhead Forever + dump client + QuestieDB + glossaire |
 | Titres de guides, détails de guides | glossaire manuel — 100 % |
 
 Tous les textes des guides sont en français : instructions, titres de quêtes, noms de PNJ et d'objets.
@@ -54,6 +54,7 @@ dans `[A …]`/`[GA …]`. La progression automatique est donc strictement ident
 ```
 python3 tools/extract.py        # 1. extrait les unités à traduire + les noms FR des bases Guidelime
 python3 tools/wowhead_names.py  # 1b. complète les noms restants via la base Wowhead Forever (réseau)
+python3 tools/questie_names.py  # 1c. noms FR de la base QuestieDB Forever (réseau, tag épinglé)
 python3 tools/build_fr.py       # 2. génère l'addon FR + RAPPORT-traduction.md
 python3 tools/build_fr.py --selftest   #    auto-contrôle des heuristiques (pluriel, registre, rangs)
 python3 tools/validate.py       # 3. vérifie l'intégrité (code de sortie 1 si erreur)
@@ -82,14 +83,25 @@ Le résultat est écrit dans `glossaire/auto_noms_ids.json` (nom → nom FR), `g
 (nom → identifiant), `glossaire/quest_ids.json` (titre de quête → id) et `glossaire/en_ids.json`
 (identifiant → nom anglais), tous régénérés par `extract.py`.
 
-Les noms importés du client (`machine/client.json`) sont appariés par identifiant et ne remplacent jamais un
-nom des bases Guidelime frFR : `build_fr.py` écarte les entrées en conflit, elles ne servent que pour le
-contenu absent de ces bases. `machine/wowhead.json` reçoit le même traitement.
+**Ce que le joueur lit fait foi** : les noms du dump client (`machine/client.json`) et de Wowhead
+`/forever/` (`machine/wowhead.json`) passent devant les bases Guidelime frFR, qui viennent d'une
+localisation plus ancienne (elles traduisent des noms de famille que Forever garde en anglais :
+`Dungar Longdrink`, `Tinkee Steamboil`, `Thundris Windweaver`…). Une valeur au singulier (machine,
+manuelle ou de `correction/`) est mise au pluriel quand le guide écrit un pluriel (`Black Broodlings`
+→ « Rejetons noirs »), sauf si le nom n'en est pas un (`Capitaine Aransas`, `Le Minage pour les
+nuls`). Le dump est apparié par identifiant : son nom anglais doit être adossé à un identifiant des
+bases (`en_ids.json`), sinon l'appariement est douteux et la base reste ; Wowhead, lui, est vérifié
+par nom et passe toujours. La base QuestieDB (`machine/questie.json`) est appariée par identifiant
+elle aussi, mais elle vient **en dernier recours** : sa l10n Forever garde parfois les noms propres
+anglais (`Continuer vers Stormwind`, `Garde de Stormwind`), elle ne remplace donc que la base
+Guidelime, jamais une source vérifiée.
 
-Une correction manuelle de nom va dans le palier **`correction/`** (`correction/noms-verifies.json`) : elle
-gagne sur tout le reste, sans message. Le build échoue si deux fichiers du palier `manuel/` donnent deux
-valeurs pour la même clé, et se contente d'un avertissement quand une source machine écrase une entrée
-manuelle placée dans `manuel/`.
+**La main de l'homme passe avant la machine** : une entrée de `manuel/` l'emporte sur une valeur
+machine, et le build l'annonce sans échouer. Une correction manuelle de nom va dans le palier
+**`correction/`** (`correction/noms-verifies.json`) : elle gagne sur tout le reste, sans message — c'est
+là que vont les noms que le client confirme contre une entrée `manuel/` plus ancienne (`Crawler
+Spittle` → « Bave de clampant », `Croaky's Head` → « Tête de Coassie »). Le build échoue si deux
+fichiers du palier `manuel/` donnent deux valeurs pour la même clé.
 
 ### Compléter les noms restants via Wowhead (sans lancer WoW)
 
@@ -111,7 +123,10 @@ d'appeler le tooltip (la recherche renvoie aussi des homonymes) ; pour un identi
 `glossaire/trad/machine/wowhead.json`, dans le palier machine : les fichiers du client et des
 SavedVariables y sont fusionnés **après** lui, donc ils restent prioritaires. Le tool est reprenable
 (les noms déjà résolus ne sont pas réinterrogés) et limitable : `--limit N`, `--delay S` ; sur un 403 de
-Wowhead il patiente puis reprend là où il s'était arrêté.
+Wowhead il patiente puis reprend là où il s'était arrêté. `--tous` interroge aussi les noms que les
+bases Guidelime résolvent déjà (c'est ce qui a montré que Forever garde `Tinkee Steamboil`,
+`Wizbang Cranktoggle`…). `--liste <fichier>` restreint la passe aux noms du fichier (un par ligne),
+dans cet ordre — il vérifie donc aussi les noms déjà résolus, sans `--tous`.
 
 `--quetes` applique la même mécanique aux **titres de quêtes** et écrit
 `glossaire/trad/machine/wowhead-quetes.json` (même palier, juste après `wowhead.json`) ; `--check` et
@@ -120,6 +135,18 @@ Wowhead il patiente puis reprend là où il s'était arrêté.
 `python3 tools/wowhead_names.py --check` compare, lui, les noms Wowhead aux noms lus dans le client
 (`machine/client.json`) et liste les divergences : écarts de capitalisation (`Une Note chiffonnée` côté
 Wowhead) et entrées client douteuses, où un objectif de quête a été pris pour un nom propre.
+
+`tools/questie_names.py` ajoute la base [QuestieDB](https://github.com/Questie/QuestieDB) comme source
+machine **hors ligne au build** : il télécharge au tag épinglé (`TAG`) la l10n frFR Forever
+(`l10n/Forever/lookup{Quests,Npcs,Items,Objects}/frFR.lua`) et les noms anglais correspondants
+(`data/Forever/forever*DB.lua`), joint par identifiant, garde les seuls noms et titres cités par les
+guides — hors clés déjà portées par une source plus prioritaire — et écrit
+`glossaire/trad/machine/questie.json`. C'est la source la moins prioritaire (première de
+`MACHINE_ORDRE`) : elle ne remplace que la base Guidelime frFR. Sa l10n Forever garde parfois les noms
+propres anglais : 8 noms où elle contredit le client sont écrasés par
+`correction/noms-verifies.json` ; là où elle contredit la base, Wowhead `/forever/` lui donne raison
+295 fois sur 297 (`glossaire/PREUVES-noms.md`). `--cache <dossier>` réutilise les fichiers téléchargés
+(défaut `/tmp/questiedb-fr`).
 
 Le client reste la référence d'affichage ; il reste nécessaire pour les sorts et les quelques PNJ absents
 de Wowhead (`Read Ley Line`, `Jenna`, `Glyx`). Deux imports complémentaires :
@@ -130,7 +157,8 @@ python3 tools/import_sv.py ~/.../WTF/Account/<COMPTE>/SavedVariables
 
 # 2. dump complet depuis le client (objets, PNJ, quetes)
 python3 tools/gen_dump.py                       # génère l'addon Guidelime_FR_Dump/
-# copier Guidelime_FR_Dump/ dans Interface/AddOns/, lancer WoW, attendre le message de fin, se déconnecter
+# copier Guidelime_FR_Dump/ dans Interface/AddOns/, lancer WoW avec QuestieDB (seule source des noms de
+# PNJ : le client n'expose aucune API de nom de créature), attendre le message de fin, se déconnecter
 python3 tools/import_dump.py ~/.../WTF/Account/<COMPTE>/SavedVariables/Guidelime_FR_Dump.lua
 python3 tools/build_fr.py && python3 tools/validate.py
 ```
@@ -139,11 +167,13 @@ python3 tools/build_fr.py && python3 tools/validate.py
 `glossaire/trad/machine/sv.json`, fusionnés comme les autres fichiers de glossaire. À relancer après chaque
 ajout de guide.
 
-`import_dump.py` écarte trois familles de paires et compte chaque cause dans sa sortie
-(`ecartes : N identifiant, N partage, N nom vole`) : un identifiant dont la base Guidelime donne un
+`import_dump.py` écarte cinq familles de paires et compte chaque cause dans sa sortie
+(`ecartes : N identifiant, N partage, N nom vole, N vote, N titre`) : un identifiant dont la base Guidelime donne un
 autre nom anglais, un identifiant revendiqué par plusieurs noms différents que les bases ne départagent
-pas, et un nom français déjà porté par une autre entrée des bases (une bête qui prendrait le nom de
-l'objet qu'elle lâche, `murlocs` → « Aileron de murloc »). Un nom manquant après un import vient souvent
+pas, un nom français déjà porté par une autre entrée des bases (une bête qui prendrait le nom de
+l'objet qu'elle lâche, `murlocs` → « Aileron de murloc »), un PNJ sans nom anglais dans les bases dont
+le nom ne partage aucun mot avec le guide (vote de ligne qui accroche un objet à une créature) et un
+nom du guide qui est aussi un titre de quête connu (`Saving Sunnyglade`). Un nom manquant après un import vient souvent
 de là ; son garde-fou se contrôle avec `python3 tools/import_dump.py --selftest`.
 
 `tools/extract.py` lit les bases de Guidelime ; par défaut dans `/tmp/gl/Guidelime`, sinon :
@@ -175,14 +205,15 @@ celle du précédent :
 
 | Palier | Contenu | Fusionné |
 |---|---|---|
-| `manuel/` | traductions écrites à la main (`clauses-00.json`, `noms-05.json`…) | en premier |
-| `machine/` | `wowhead.json`, `wowhead-quetes.json`, puis `client.json`, puis `sv.json` : la référence d'affichage | au milieu |
+| `machine/` | `questie.json`, puis `wowhead.json`, `wowhead-quetes.json`, puis `client.json`, puis `sv.json` : la référence d'affichage | en premier |
+| `manuel/` | traductions écrites à la main (`clauses-00.json`, `noms-05.json`…) — la main de l'homme passe avant la machine | au milieu |
 | `correction/` | `noms-verifies.json` : corrections assumées — écrase **tout**, machine comme manuel | en dernier |
 
 Le nom d'un fichier ne porte donc **aucune priorité** : `<section>-<lot>.json` sert seulement à retrouver
 un lot dans un `ls`. Pour ajouter une traduction, créer un fichier dans `manuel/` (ou compléter un lot
-existant) ; une correction d'un nom machine va dans `correction/`. Chaque fichier porte une ou plusieurs
-sections :
+existant) : elle l'emporte sur la machine, qui l'annonce sans échouer. Pour imposer une valeur contre une
+entrée déjà écrite à la main, ou contre un nom que la machine voit autrement, passer par `correction/`.
+Chaque fichier porte une ou plusieurs sections :
 
 ```json
 {
