@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [G 27.05,48.64 Redridge Mountains]Parler à *Contremaître Oslow* \\ Accepter [QA125 Les outils perdus]
 [G 25.85,47.24 Redridge Mountains]Parler à *Verner Osgood* \\ Accepter [QA118 Le prix des fers]
 [G 24.63,44.26 Redridge Mountains]Dans l'hôtel de ville \\ Parler à *Bailli Conacher* \\ Accepter [QA91 La loi de Solomon]
-[G 24.9,44.45 Redridge Mountains]Entrer dans le bâtiment \\ Parler à *Magistrat Salomon* \\ Accepter [QA120 Un message pour Hurlevent]
+[G 24.9,44.45 Redridge Mountains]Entrer dans le bâtiment \\ Parler à *Magistrat Solomon* \\ Accepter [QA120 Un message pour Hurlevent]
 [G 22.63,47.38 Redridge Mountains]Parler à *Chef des docks Baren* \\ Accepter [QA127 Criée aux poissons]
 [G 21.66,46.42 Redridge Mountains]Accepter [QA180 ON RECHERCHE : lieutenant Fangore]
 [G 22,45.65 Redridge Mountains]Dans l'auberge \\ Parler à *Darcy* \\ Accepter [QA129 Un repas gratuit]
@@ -34,7 +34,7 @@ Guidelime.registerGuide([==[
 [A Gnome][OC][G 56.55,52.65 Westfall]Aller à l'endroit indiqué
 [A Gnome][OC][L 56.55,52.65 Westfall]Retourner à l'auberge [H Lakeshire] si votre pierre de foyer est prête. Sinon, prendre le point de vol de la marche de l'Ouest et prendre le vol vers [F]Comté-du-Lac.
 [G 25.88,47.27 Redridge Mountains]Parler à *Verner Osgood* \\ Rendre [QT119 Le retour chez Verner] \\ Accepter [QA122 Les écailles de dragonnet] \\ Accepter [QA124 Le hurlement des gnolls]
-[G 24.84,44.46 Redridge Mountains]Entrer dans le donjon \\ Parler à *Magistrat Salomon* \\ Rendre [QT121 Un message pour Hurlevent] \\ Accepter [QA143 Un message pour la marche de l'Ouest]
+[G 24.84,44.46 Redridge Mountains]Entrer dans le donjon \\ Parler à *Magistrat Solomon* \\ Rendre [QT121 Un message pour Hurlevent] \\ Accepter [QA143 Un message pour la marche de l'Ouest]
 [G 21.38,45.35 Redridge Mountains]Monter au dernier étage de l'auberge \\ Parler à *Wiley le noir* \\ Rendre [QT65 La Confrérie défias] \\ Accepter [QA132 La Confrérie défias]
 [G 24.15,53.63 Redridge Mountains]Parler à *Hilary* \\ Rendre [QT3741 Le collier d'Hilary]
 [O]Farmer les 3 premiers objets pour Goulash des Carmines en faisant vos autres quêtes. Récupérer aussi assez de Morceaux de viande de sanglier pour atteindre 50 en Cuisine \\ Essayer de se concentrer sur les broche-tripes, ne pas se soucier de la viande d'araignée pour l'instant \\ Récupérer [CI2296,5] \\ Récupérer [CI1080,5] \\ Récupérer [CI1081,5]

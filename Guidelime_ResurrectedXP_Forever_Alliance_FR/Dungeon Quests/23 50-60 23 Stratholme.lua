@@ -29,11 +29,11 @@ Tuer *Archiviste Galford*. Cliquer sur *Archives écarlates* sur la table \\ [QC
 [OC]Si possible, retourner dès maintenant à la chapelle de l'Espoir de la Lumière pour rendre « L'archiviste » AVANT de tuer *Grand croisé Dathrohan* *(Balnazzar)*, cela vous permettra de fouiller *Tête de Balnazzar*
 [O][L 71.63,50.08 Eastern Plaguelands]Parler à *Le duc Nicholas Zverenhoff* \\ Rendre [QT5251 L'archiviste] \\ Vous pouvez rendre L'archiviste maintenant ou après la passe ; cette étape reste affichée jusqu'à ce que vous le fassiez. Si vous ignorez les suites de Balnazzar et du baron, cocher leurs étapes facultatives.
 [O]Tuer *Grand croisé Dathrohan* *(Balnazzar)*. Le fouiller pour *Tête de Balnazzar*. L'utiliser pour lancer la quête \\ Récupérer 1x *Tête de Balnazzar* \\ Accepter [QA5262 La vérité vient du ciel]
-[OC]Si possible, retourner encore une fois à la chapelle de l'Espoir de la Lumière pour obtenir la quête suivante, tuer *Baron Vaillefendre*
+[OC]Si possible, retourner encore une fois à la chapelle de l'Espoir de la Lumière pour obtenir la quête suivante, tuer *Baron Rivendare*
 [O][L 71.63,50.08 Eastern Plaguelands]Parler à *Le duc Nicholas Zverenhoff* \\ Rendre [QT5262 La vérité vient du ciel] \\ Accepter [QA5263 Au-dessus et au-delà]
-[O]Tuer *Baron Vaillefendre*. Le fouiller pour sa *Tête* \\ [QC5263,1 Au-dessus et au-delà]
+[O]Tuer *Baron Rivendare*. Le fouiller pour sa *Tête* \\ [QC5263,1 Au-dessus et au-delà]
 [OC]Utiliser *Libérateur d'Egan* sur *Citoyens spectraux* et *Citoyen fantomatique*. \\ *Âmes tourmentées* apparaîtra. L'utiliser aussi sur eux \\ [QC5282,1 Âmes tourmentées][UI13289-] \\ Tuer *Morts-vivants*. Les fouiller pour leurs *Echantillons de chair pestiférées* \\ [QC5212,1 La chair ne ment pas]
-Tuer *Baron Vaillefendre*. Ensuite, cliquer sur *Le cadeau de Menethil* dans le cercle orange au sol \\ Rendre [QT5463 Le cadeau de Menethil] \\ Accepter [QA5464 Le cadeau de Menethil]
+Tuer *Baron Rivendare*. Ensuite, cliquer sur *Le cadeau de Menethil* dans le cercle orange au sol \\ Rendre [QT5463 Le cadeau de Menethil] \\ Accepter [QA5464 Le cadeau de Menethil]
 Utiliser *Libérateur d'Egan* sur *Citoyens spectraux* et *Citoyen fantomatique*. \\ *Âmes tourmentées* apparaîtra. L'utiliser aussi sur eux \\ [QC5282,1 Âmes tourmentées][UI13289-]
 Tuer *Morts-vivants*. Les fouiller pour leurs *Echantillons de chair pestiférées* \\ [QC5212,1 La chair ne ment pas]
 [OC]Se rendre à Terrordale

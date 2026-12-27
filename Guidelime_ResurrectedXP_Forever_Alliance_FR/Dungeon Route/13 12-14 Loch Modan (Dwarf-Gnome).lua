@@ -7,23 +7,23 @@ Guidelime.registerGuide([==[
 [A Dwarf,Paladin][OC][G 23.13,6.14,12 Ironforge]Se diriger vers *Brandur Ironhammer*
 [A Dwarf,Paladin][G 23.13,6.14 Ironforge]Parler à *Brandur Ironhammer* \\ Accepter [QA2999 Le Tome de divinité]
 [A Dwarf,Paladin][OC][G 25.4,2.68,10 Ironforge][G 23.62,2.54,10 Ironforge][G 22.01,4.53,10 Ironforge][G 21.83,7.65,10 Ironforge][G 23.77,11.64,10 Ironforge]Suivre les points de passage lime dans l'ordre
-[A Dwarf,Paladin][OC][G 27.62,12.18,12 Ironforge]Se diriger vers *Tiza Forgeguerre* à l'étage
-[A Dwarf,Paladin][G 27.62,12.18 Ironforge]Parler à *Tiza Forgeguerre* à l'étage \\ Rendre [QT2999 Le Tome de divinité] \\ Accepter [QA1645 Le Tome de divinité] \\ Rendre [QA1645-][QT1645 Le Tome de divinité]
+[A Dwarf,Paladin][OC][G 27.62,12.18,12 Ironforge]Se diriger vers *Tiza Battleforge* à l'étage
+[A Dwarf,Paladin][G 27.62,12.18 Ironforge]Parler à *Tiza Battleforge* à l'étage \\ Rendre [QT2999 Le Tome de divinité] \\ Accepter [QA1645 Le Tome de divinité] \\ Rendre [QA1645-][QT1645 Le Tome de divinité]
 [A Dwarf,Paladin][G 27.62,12.18 Ironforge]Utiliser *Tome de divinité* pour lancer la quête \\ Accepter [QA1646 Le Tome de divinité][UI6916-]
-[A Dwarf,Paladin][G 27.62,12.18 Ironforge]Parler à *Tiza Forgeguerre* à l'étage \\ Rendre [QT1646 Le Tome de divinité] \\ Accepter [QA1647 Le Tome de divinité]
+[A Dwarf,Paladin][G 27.62,12.18 Ironforge]Parler à *Tiza Battleforge* à l'étage \\ Rendre [QT1646 Le Tome de divinité] \\ Accepter [QA1647 Le Tome de divinité]
 [A Dwarf,Paladin][G 21.75,51.73,20 Ironforge]Parler à *John Turner* \\ *John Turner* patrouille sur l'anneau extérieur de Forgefer, entre la taverne Stonefire et le centre des visiteurs \\ Rendre [QT1647 Le Tome de divinité] \\ Accepter [QA1648 Le Tome de divinité] \\ Rendre [QA1648-][QT1648 Le Tome de divinité] \\ Accepter [QA1778 Le Tome de divinité]
 [A Dwarf,Paladin][OC][G 27.23,12.72,15 Ironforge]Passer par ce point de passage
-[A Dwarf,Paladin][OC][G 25.4,2.68,12 Ironforge]Se diriger vers l'escalier sous *Tiza Forgeguerre*
+[A Dwarf,Paladin][OC][G 25.4,2.68,12 Ironforge]Se diriger vers l'escalier sous *Tiza Battleforge*
 [A Dwarf,Paladin][OC][G 25.4,2.68,10 Ironforge][G 23.62,2.54,10 Ironforge][G 22.01,4.53,10 Ironforge][G 21.83,7.65,10 Ironforge][G 23.77,11.64,10 Ironforge]Suivre les points de passage lime dans l'ordre
-[A Dwarf,Paladin][OC][G 27.62,12.18,12 Ironforge]Se diriger vers *Tiza Forgeguerre* à l'étage
-[A Dwarf,Paladin][G 27.62,12.18 Ironforge]Parler à *Tiza Forgeguerre* à l'étage \\ Rendre [QT1778 Le Tome de divinité] \\ Accepter [QA1779 Le Tome de divinité]
-[A Dwarf,Paladin][G 23.54,8.3 Ironforge]Parler à *Muiredon Forgeguerre* à l'étage \\ Rendre [QT1779 Le Tome de divinité] \\ Accepter [QA1783 Le Tome de divinité]
+[A Dwarf,Paladin][OC][G 27.62,12.18,12 Ironforge]Se diriger vers *Tiza Battleforge* à l'étage
+[A Dwarf,Paladin][G 27.62,12.18 Ironforge]Parler à *Tiza Battleforge* à l'étage \\ Rendre [QT1778 Le Tome de divinité] \\ Accepter [QA1779 Le Tome de divinité]
+[A Dwarf,Paladin][G 23.54,8.3 Ironforge]Parler à *Muiredon Battleforge* à l'étage \\ Rendre [QT1779 Le Tome de divinité] \\ Accepter [QA1783 Le Tome de divinité]
 [A Paladin][OC][L 55.5,47.74 Ironforge]Depuis Forgefer, parler à *Gryth Thurden* \\ Prendre le vol vers [F Thelsamar][TAR1573-]
 [OC][L 34.83,49.28 Loch Modan]Si *Les boudins de Thelsamar* est prête, la rendre à *Vidra Hearthstove* dans *Auberge de la Fortebière*. Si la quête est inachevée, continuer et utiliser le rendu plus tard, après avoir réuni les composants.
 [G 34.76,48.62 Loch Modan]Parler à *Yanni Stoutheart* \\ [V]Acheter *Petites sacoches marron* chez elle si nécessaire[TAR1682-]
 [A Warrior,Rogue][G 35.53,48.4 Loch Modan]Parler à *Hearthstove l'aubergiste* \\ [V]Acheter *Pain fraîchement cuit* si nécessaire[TAR6734-]
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][G 35.53,48.4 Loch Modan]Parler à *Hearthstove l'aubergiste* \\ [V]Acheter *Pain fraîchement cuit* et *Lait glacé* chez elle si besoin[TAR6734-]
-[A Dwarf,Gnome][G 37.02,47.81 Loch Modan]Parler à *Brock Cherchepierre* \\ Rendre [QT6392 Retourner vers Brock]
+[A Dwarf,Gnome][G 37.02,47.81 Loch Modan]Parler à *Brock Stoneseeker* \\ Rendre [QT6392 Retourner vers Brock]
 [G 36.6,48.3 Loch Modan]Parler à *Grenhild Sombreserre* \\ Accepter [QA86667 Enneigement]
 [OC][G 22.67,70.44,20 Loch Modan]Passer par ce point de passage
 [OC][G 19.6,63.1,5 Loch Modan]Se rendre sur la plaque de neige juste à la sortie du tunnel du col de la porte sud
@@ -70,13 +70,13 @@ Guidelime.registerGuide([==[
 [A Shaman][OC][G 30.9,63.61,15 Loch Modan]Remonter le sentier vers *Braldir Houppecendre*
 [A Shaman][G 32.16,65.99 Loch Modan]Parler à *Braldir Houppecendre* \\ Rendre [QT94466 L'appel du feu] \\ Accepter [QA94467 L'appel du feu]
 [A Shaman][OC][G 31.91,64.42 Loch Modan]Aller à l'endroit indiqué
-[A Shaman][OC][L 31.91,64.42 Loch Modan]Continuer sur le sentier \\ Utiliser *Le sapta de feu* à côté de la statue de pierre pour invoquer *Manifestation de feu mineure*[UI6636-]
+[A Shaman][OC][L 31.91,64.42 Loch Modan]Continuer sur le sentier \\ Utiliser *Sapta de feu* à côté de la statue de pierre pour invoquer *Manifestation de feu mineure*[UI6636-]
 [A Shaman][G 31.91,64.42 Loch Modan]Tuer *Manifestation de feu mineure*. Le fouiller pour *Braise rougeoyante* \\ [QC94467,1 L'appel du feu]
 [A Shaman][G 31.79,64.53 Loch Modan]Cliquer sur *Brasero de la Flamme Dormante* \\ Rendre [QT94467 L'appel du feu] \\ Accepter [QA94468 L'appel du feu]
 [OC][G 24.78,70.17,10 Loch Modan]Passer par ce point de passage
 [OC][G 23.73,75.52,15 Loch Modan]Monter le chemin de terre puis sauter dans le bunker
-[O][G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Rendre [QT267 La menace trogg]
-[O][L 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Rendre [QT224 À la défense des terres du roi]
+[O][G 23.23,73.67 Loch Modan]Parler à *Capitaine Rugelfuss* dans le bunker \\ Rendre [QT267 La menace trogg]
+[O][L 22.07,73.13 Loch Modan]Parler à *Montagnard Cobbleflint* \\ Rendre [QT224 À la défense des terres du roi]
 [A Shaman][OC][G 19.15,62.16,20 Loch Modan]Passer par ce point de passage
 [A Shaman][OC][G 86.08,50.94,20 Dun Morogh]Passer par le col de la porte sud
 [A Shaman][OC][G 86.81,46.95,25 Dun Morogh]Passer par ce point de passage
@@ -84,7 +84,7 @@ Guidelime.registerGuide([==[
 [A Shaman][G 87.56,43.65 Dun Morogh]Parler à *Bruegs Flammené* \\ Rendre [QT94468 L'appel du feu]
 [A Shaman][OC][L 23.47,48.28 Loch Modan]Descendre prudemment la montagne jusqu'à Loch Modan
 [OC][L 48.07,39.69 Loch Modan]Cliquer sur *Boîte de pêche abandonnée* au fond du lac \\ NOTE : cela peut apparaître à plusieurs endroits différents. Nager dans les environs jusqu'à voir le point d'exclamation sur votre minicarte \\ Attention aux *Jeune Battrodon* de haut niveau \\ Accepter [QA86614 L'argent des vagues] \\ (à partir du niveau 13)
-[OC][L 39.62,39.64 Loch Modan]Parler à *Khara Eau-profonde* \\ Rendre [QT86614 L'argent des vagues] \\ (à partir du niveau 13)
+[OC][L 39.62,39.64 Loch Modan]Parler à *Khara Deepwater* \\ Rendre [QT86614 L'argent des vagues] \\ (à partir du niveau 13)
 [A Gnome][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
 [A Dwarf,Warrior,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
 [A Dwarf,Paladin][OC][G 21.5,67.84,20 Loch Modan][G 21.39,66.36,20 Loch Modan][G 21.11,65.01,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 16.34,58.52,20 Loch Modan]Suivre les points de passage lime dans l'ordre
@@ -99,8 +99,8 @@ Guidelime.registerGuide([==[
 [A Paladin][G 24.55,4.49 Ironforge]Parler à *Beldruk Doombrow* \\ [T]Apprendre vos sorts de classe[TAR5148-]
 [A Dwarf,Paladin][OC][G 25.27,1.53,6 Ironforge]Passer par ce point de passage
 [A Dwarf,Paladin][OC][G 24.35,11.9,10 Ironforge]Se diriger vers *Muiredon* à l'étage
-[A Dwarf,Paladin][G 23.54,8.3 Ironforge]Parler à *Muiredon Forgeguerre* \\ Rendre [QT1784 Le Tome de divinité] \\ Accepter [QA1785 Le Tome de divinité]
-[A Dwarf,Paladin][G 27.63,12.19 Ironforge]Parler à *Tiza Forgeguerre* \\ Rendre [QT1785 Le Tome de divinité]
+[A Dwarf,Paladin][G 23.54,8.3 Ironforge]Parler à *Muiredon Battleforge* \\ Rendre [QT1784 Le Tome de divinité] \\ Accepter [QA1785 Le Tome de divinité]
+[A Dwarf,Paladin][G 27.63,12.19 Ironforge]Parler à *Tiza Battleforge* \\ Rendre [QT1785 Le Tome de divinité]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
 [A Mage][G 27.18,8.6 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 [A Priest][G 25.21,10.76 Ironforge]Parler à *Toldren Deepiron* \\ [T]Apprendre vos sorts de classe[TAR5143-]

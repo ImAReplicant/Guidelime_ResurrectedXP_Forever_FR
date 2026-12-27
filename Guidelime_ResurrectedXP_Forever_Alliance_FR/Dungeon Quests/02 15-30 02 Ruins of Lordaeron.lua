@@ -29,7 +29,7 @@ Parler à *Capitaine Truman* \\ *Capitaine Truman* est de retour au début du do
 [OC]Se rendre à Hurlevent
 [G 69.18,82.73 Stormwind City]Parler à *Général Marcus Jonathan* \\ Rendre [QT95195 Insigne ensanglanté]
 [O][L 70.22,31.34 Stormwind City][L 68.6,28.19 Stormwind City]Aller à la bibliothèque de Hurlevent et chercher *Dame Dena Kennedy* dans la galerie royale \\ Elle se déplace un peu dans la galerie royale \\ Rendre [QT95189 Écu de Lordaeron]
-[O][L 56.32,53.98 Stormwind City]Parler à *Directrice de l'orphelinat Rossignol* \\ Rendre [QT92415 N'oublie pas que je t'aime] \\ Accepter [QA95161 N'oublie pas que je t'aime]
+[O][L 56.32,53.98 Stormwind City]Parler à *Directrice de l'orphelinat Nightingale* \\ Rendre [QT92415 N'oublie pas que je t'aime] \\ Accepter [QA95161 N'oublie pas que je t'aime]
 [OC][L 73.28,44.76 Duskwood]La dernière quête que vous avez, « N'oublie pas que je t'aime », se rend à *Avette Fellwood* à Sombre-Comté, dans le bois de la Pénombre. Elle ne rapporte que 180XP et un collier. Vous pouvez la rendre maintenant ou plus tard, quand vous serez dans le bois de la Pénombre \\ Ignorer cette étape si vous voulez le faire plus tard \\ Rendre [QT95161 N'oublie pas que je t'aime][TAR228-]
 Vous avez terminé le guide de quêtes des ruines de Lordaeron. Sélectionner un nouveau guide
 ]==], "RestedXP Forever Quêtes de donjons (A) FR")

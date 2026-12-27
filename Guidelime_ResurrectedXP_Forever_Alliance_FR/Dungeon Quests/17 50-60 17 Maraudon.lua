@@ -25,7 +25,7 @@ Guidelime.registerGuide([==[
 [OC]Utiliser *Fiole céruléenne remplie* sur les petites fleurs/plantes dans l'Orange \\ Tuer les *Engeances de Noxxious* invoqués \\ [QC7041,1 La corruption de Vylelangue][UI17696-]
 [A IT17758<1][OR][QC7067,1 -]Utiliser *Amulette des esprits* sur *Esprit de Veng* \\ Tuer *Veng*. Le fouiller pour *Gemme du cinquième khan* \\ *Veng* patrouille À L'INTÉRIEUR de l'instance orange de Maraudon \\ Récupérer [CI17765,1][UI17757-]
 Utiliser *Fiole céruléenne remplie* sur les petites fleurs/plantes dans l'Orange \\ Tuer les *Engeances de Noxxious* invoqués \\ [QC7041,1 La corruption de Vylelangue][UI17696-]
-Tuer *Noxcion*. Le fouiller pour *Bâtonnet de Celebras* \\ Tuer *Seigneur Vylelangue*. Le fouiller pour *Diamant de Celebras* \\ *Noxcion* est dans la section orange et *Seigneur Vylelangue* dans la violette \\ [QC7044,2 Légendes de Maraudon] \\ [QC7044,1 Légendes de Maraudon]
+Tuer *Noxxion*. Le fouiller pour *Bâtonnet de Celebras* \\ Tuer *Seigneur Vylelangue*. Le fouiller pour *Diamant de Celebras* \\ *Noxxion* est dans la section orange et *Seigneur Vylelangue* dans la violette \\ [QC7044,2 Légendes de Maraudon] \\ [QC7044,1 Légendes de Maraudon]
 [A IT17758<1][OR][QC7067,1 -]Utiliser *Amulette des esprits* sur *Esprit de Maraudos* \\ Tuer *Maraudos*. Le fouiller pour *Gemme du quatrième khan* \\ *Maraudos* patrouille À L'INTÉRIEUR de l'instance violette de Maraudon \\ Récupérer [CI17764,1][UI17757-]
 [A IT17761]Une fois les cinq *Gemmes des khans* en main, canaliser n'importe lequel pour créer *Amulette d'union* \\ [QC7067,1 Les instructions du paria][UI17761-][UI17762-][UI17763-][UI17764-][UI17765-]
 Tuer *Celebras le Maudit* puis parler à *Celebras le Racheté* \\ Rendre [QT7044 Légendes de Maraudon]

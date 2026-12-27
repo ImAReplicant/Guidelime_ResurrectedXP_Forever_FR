@@ -12,9 +12,9 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 4.61,57.26 Wetlands]Prendre le bateau pour Sombrivage
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 36.34,45.57 Darkshore]Aller à l'endroit indiqué
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 36.34,45.57 Darkshore]Parler à *Caylais Moonfeather* \\ Prendre le vol vers [F]Teldrassil[TAR3841-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT3661 Dans les faveurs d'Elune ?]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Ignorer cette étape si vous êtes sous le niveau 52. Vous le ferez plus tard \\ Accepter [QA978 Les Indomptables lunaires] \\ (à partir du niveau 52)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Calmevent* à l'étage \\ Rendre [QT2944 Le Preneur d'images FX]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambersky* \\ Rendre [QT3661 Dans les faveurs d'Elune ?]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambersky* \\ Ignorer cette étape si vous êtes sous le niveau 52. Vous le ferez plus tard \\ Accepter [QA978 Les Indomptables lunaires] \\ (à partir du niveau 52)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Lightwind* à l'étage \\ Rendre [QT2944 Le Preneur d'images FX]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus
 [A Mage][OC]Se téléporter à Darnassus
 [OC][G 39.7,42.1 Darnassus]Aller à l'endroit indiqué
@@ -26,17 +26,17 @@ Guidelime.registerGuide([==[
 [A Warrior][G 58.72,34.91 Darnassus]Parler à *Arias'ta Bladesinger* \\ [T]Apprendre vos sorts de classe[TAR4087-]
 [A Priest][G 37.9,82.74 Darnassus]Parler à *Jandria* \\ [T]Apprendre vos sorts de classe[TAR4091-] \\ Si vous commencez la chaîne du temple englouti d'Ogtinc, vous pouvez acheter un *Ichor de non-mort* à l'hôtel des ventes de Darnassus [L 56.37,51.82 Darnassus] ou en garder un des Highborne d'Azshara.
 [A Rogue][G 31.21,17.72,8 Darnassus][G 36.99,21.9 Darnassus]Parler à *Syurna* \\ [T]Apprendre vos sorts de classe[TAR4163-]
-[G 39.26,92.84,10 Darnassus][G 41.83,85.62 Darnassus]Parler à *Gracina Forcesprit* \\ Rendre [QT162 L'ascension des silithides] \\ Accepter [QA4493 La marche des silithides]
+[G 39.26,92.84,10 Darnassus][G 41.83,85.62 Darnassus]Parler à *Gracina Spiritmight* \\ Rendre [QT162 L'ascension des silithides] \\ Accepter [QA4493 La marche des silithides]
 [A IT11018>19][G 67.43,15.66 Darnassus]Parler à *Saelienne l'aubergiste* \\ Accepter [QA3763 L'aide à l'archidruide Staghelm]
-[A IT11018>19][O][G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Rendre [QT3763 L'aide à l'archidruide Staghelm]
-[A IT11018>19][G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Forteramure* au sommet de l'arbre \\ Accepter [QA3764 La terre d'Un'Goro]
+[A IT11018>19][O][G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Staghelm* au sommet de l'arbre \\ Rendre [QT3763 L'aide à l'archidruide Staghelm]
+[A IT11018>19][G 34.81,9.26 Darnassus]Parler à *Archidruide Fandral Staghelm* au sommet de l'arbre \\ Accepter [QA3764 La terre d'Un'Goro]
 [A IT11018>19][O][G 31.48,8.24 Darnassus]Parler à *Jenal* \\ Rendre [QT3764 La terre d'Un'Goro]
 [A Priest][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Ichor de non-mort* chez *Commissaire-priseur de Darnassus* s'il vous en faut un pour *L'ichor de non-mort* plus tard. \\ Si vous avez déjà rendu l'Ichor ou voulez passer l'achat, cocher cette étape et continuer. \\ Récupérer [CI7972,1][TAR8669-][TAR8723-]
 [A Warlock][OC][G 56.37,51.82 Darnassus][L 56.25,54.04 Darnassus]Acheter *Gangrétoffe* chez *Commissaire-priseur de Darnassus* s'il vous en faut encore pour *La demande d'un diablotin* ou *Chaud et piquant* à Gangrebois. \\ Si vous avez déjà rendu le tissu gangrené ou voulez passer l'achat, cocher cette étape et continuer. \\ Récupérer [CI14256,1][TAR8669-][TAR8723-]
 [OC][G 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran
-[A Mage][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Rendre [QT3661 Dans les faveurs d'Elune ?]
-[A Mage][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambreciel* \\ Ignorer cette étape si vous êtes sous le niveau 52. Vous le ferez plus tard \\ Accepter [QA978 Les Indomptables lunaires] \\ (à partir du niveau 52)
-[A Mage][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Calmevent* à l'étage \\ Rendre [QT2944 Le Preneur d'images FX]
+[A Mage][G 55.5,92.05 Teldrassil]Parler à *Erelas Ambersky* \\ Rendre [QT3661 Dans les faveurs d'Elune ?]
+[A Mage][OC][L 55.5,92.05 Teldrassil]Parler à *Erelas Ambersky* \\ Ignorer cette étape si vous êtes sous le niveau 52. Vous le ferez plus tard \\ Accepter [QA978 Les Indomptables lunaires] \\ (à partir du niveau 52)
+[A Mage][G 55.09,91.67,10 Teldrassil][G 55.41,92.23 Teldrassil]Parler à *Daryn Lightwind* à l'étage \\ Rendre [QT2944 Le Preneur d'images FX]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Druid][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ Si vous n'avez pas le point de vol d'Azshara, prendre le vol vers Orneval et courir vers l'est[TAR3838-]
 [A Priest,Mage,Warlock][OC][G 58.39,94.01 Teldrassil]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà à Azshara) (ignorer si vous êtes déjà à Orneval)
 [A Priest,Mage,Warlock][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Azshara \\ Si vous n'avez pas le point de vol d'Azshara, prendre le vol vers Orneval et courir vers l'est[TAR3838-]

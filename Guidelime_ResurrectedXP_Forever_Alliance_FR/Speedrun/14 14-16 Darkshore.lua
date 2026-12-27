@@ -67,7 +67,7 @@ Guidelime.registerGuide([==[
 [G 38.84,43.42 Darkshore]Parler à *Tharnariun Treetender* \\ Rendre [QT2118 Terres malades] \\ Accepter [QA2138 Nettoyage de l'infection]
 [G 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT984 Quelle est l'ampleur de la menace ?] \\ Accepter [QA985 Quelle est l'ampleur de la menace ?] \\ Accepter [QA4761 Thundris Windweaver]
 [A NightElf,Warrior,Rogue][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Steelhand* \\ Accepter [QA982 Océan profond, mer immense] \\ (à partir du niveau 13)
-[A NightElf,Warrior,Rogue][G 38.25,41.01 Darkshore][G 38.19,40.93 Darkshore]Parler à *Kurdram Martel-de-pierre* et *Delfrum Barbe-de-silex* \\ Apprendre *Minage* [SK Mining 1 -] (cocher si vous n'apprenez pas Minage) \\ Apprendre *Forge* [SK Blacksmithing 1 -] (cocher si vous n'apprenez pas Forge) \\ Cela vous permettra de fabriquer *Pierres à aiguiser grossières* qui augmentent vos dégâts de mêlée de 2 \\ Si vous ne voulez pas faire ceci, ignorer cette étape
+[A NightElf,Warrior,Rogue][G 38.25,41.01 Darkshore][G 38.19,40.93 Darkshore]Parler à *Kurdram Stonehammer* et *Delfrum Flintbeard* \\ Apprendre *Minage* [SK Mining 1 -] (cocher si vous n'apprenez pas Minage) \\ Apprendre *Forge* [SK Blacksmithing 1 -] (cocher si vous n'apprenez pas Forge) \\ Cela vous permettra de fabriquer *Pierres à aiguiser grossières* qui augmentent vos dégâts de mêlée de 2 \\ Si vous ne voulez pas faire ceci, ignorer cette étape
 [A NightElf,Warrior,Rogue][A Mining1][G 38.14,41.11 Darkshore]Parler à *Elisa Steelhand* \\ Acheter *Pioche de mineur* chez elle \\ Récupérer [CI2901,1][TAR6300-]
 [A NightElf,Warrior,Rogue][A Mining1][OC]Lancer *Détection des minéraux*
 [A Human,Dwarf,Gnome,Skyborne][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Steelhand* \\ Accepter [QA982 Océan profond, mer immense] \\ (à partir du niveau 13)
@@ -150,7 +150,7 @@ Guidelime.registerGuide([==[
 [O]Tuer *Ours des chardons enragés* quand vous les trouvez à Sombrivage \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Druid][G 37.1,62.17 Darkshore]Cliquer sur *La tortue de mer échouée* \\ Accepter [QA4722 La tortue de mer échouée]
 [A NightElf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 37.1,62.17 Darkshore]Cliquer sur *La tortue de mer échouée* \\ Accepter [QA4722 La tortue de mer échouée]
-[O][G 42.02,58.87,50 Darkshore]Tuer *Anaya Coursaurore*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
+[O][G 42.02,58.87,50 Darkshore]Tuer *Anaya Dawnrunner*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Hunter,Druid][OC][L 40.3,59.73 Darkshore]Parler à *Sentinelle Tysha Moonblade* \\ Accepter [QA953 La chute d'Ameth'Aran] \\ (ignorer si vous êtes déjà niveau 17 ou plus)
 [A NightElf][OC][L 40.3,59.73 Darkshore]Parler à *Sentinelle Tysha Moonblade* \\ Accepter [QA953 La chute d'Ameth'Aran] \\ (ignorer si vous êtes déjà niveau 17 ou plus)
 [A Human,Dwarf,Gnome,Skyborne,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][A Cooking<10][OC][L 46.92,48.63 Darkshore]Tuer *Sélénien*. Les fouiller pour leurs Petits œufs \\ Servira à monter votre *Cuisine* jusqu'au niveau 10 plus tard \\ Récupérer [CI6889,10] \\ (uniquement si vous connaissez Cuisine)
@@ -160,7 +160,7 @@ Guidelime.registerGuide([==[
 [O][L 42.37,61.81 Darkshore]Cliquer sur *Flamme antique* \\ [QC957,1 Bashal'Aran]
 [OC][L 43.3,58.7 Darkshore]Cliquer sur *Le Lai d'Ameth'Aran* \\ [QC953,1 La chute d'Ameth'Aran]
 [G 45.19,58.48 Darkshore]Tuer *Jai'vhanel*. Le fouiller pour *Plume de Jai'vhanel* \\ [QC98025,1 ON RECHERCHE : Jai'vhanel]
-[A NightElf][L 42.49,60.68 Darkshore]Terminer ceci avant de continuer \\ Tuer *Anaya Coursaurore*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
+[A NightElf][L 42.49,60.68 Darkshore]Terminer ceci avant de continuer \\ Tuer *Anaya Dawnrunner*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
 [O][L 40.3,59.73 Darkshore]Parler à *Sentinelle Tysha Moonblade* \\ Rendre [QT953 La chute d'Ameth'Aran]
 [OC]Tuer *Jeunes trotteurs des forêts*. Les fouiller pour leur *Viande de trotteur* \\ Attention : ils lancent *Fuite* sous 30% de vie \\ Récupérer [CI5469,5] \\ (ignorer si vous avez déjà rendu Brouet de trotteur)
 [A Human,Dwarf,Gnome,Skyborne,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][G 37.1,62.17 Darkshore]Cliquer sur *La tortue de mer échouée* \\ Accepter [QA4722 La tortue de mer échouée]
@@ -185,7 +185,7 @@ Guidelime.registerGuide([==[
 [G 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT985 Quelle est l'ampleur de la menace ?] \\ Accepter [QA986 Un maître perdu]
 [OC][G 39.28,43.12,6 Darkshore]Passer par ce point de passage
 [OC][G 39.16,43.19,6 Darkshore]Monter à l'étage
-[G 39.04,43.56 Darkshore]Parler à *Sentinelle Elissa Brise-stellaire* à l'étage \\ Accepter [QA965 La Tour d'Althalaxx]
+[G 39.04,43.56 Darkshore]Parler à *Sentinelle Elissa Starbreeze* à l'étage \\ Accepter [QA965 La Tour d'Althalaxx]
 [A Cooking<50][A IT6889][O][G 38.11,41.17 Darkshore]Parler à *Gorbold Steelhand* \\ [V]Acheter *Épices douces* chez lui jusqu'à avoir au moins autant de *Épices douces* que de *Petits œufs* actuellement \\ Récupérer 50x *Épices douces* \\ Récupérer 50x *Petit œuf*[TAR6301-]
 [A NightElf][G 38.11,41.17 Darkshore]Parler à *Gorbold Steelhand* \\ Acheter *Verroterie brillante* et trois *Asticots* chez lui. Vous en aurez bientôt besoin pour une quête à Hurlevent \\ Récupérer [CI6529,1] \\ Récupérer [CI6530,3][TAR6301-]
 [G 38.11,41.17 Darkshore]Parler à *Gorbold Steelhand* \\ Accepter [QA982 Océan profond, mer immense]

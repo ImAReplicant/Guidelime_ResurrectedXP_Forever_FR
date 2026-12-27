@@ -34,14 +34,14 @@ Guidelime.registerGuide([==[
 [A Hardcore][OC][L 45.24,24.65 Dustwallow Marsh]Parler à *Soldat Hendel* \\ Blizzard a modifié cette quête : elle ne vous active plus le flag JcJ sur les serveurs Hardcore officiels \\ Rendre [QT1266 Un diplomate a disparu] \\ Accepter [QA1324 Un diplomate a disparu] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [OC][L 45.24,24.65 Dustwallow Marsh]Vaincre *Soldat Hendel*. Il vous attaquera avec 2 *Sentinelles de Theramore* \\ Les deux se réinitialiseront une fois *Soldat Hendel* maîtrisé \\ [QC1324,1 Un diplomate a disparu]
 [OC][L 45.19,24.29 Dustwallow Marsh]Parler à *Archimage Tervosh* \\ Rendre [QT1324 Un diplomate a disparu]
-[OC][L 45.22,24.23 Dustwallow Marsh]Parler à *Dame Jaina Portvaillant* \\ Rendre [QA1267-][QT1267 Un diplomate a disparu]
+[OC][L 45.22,24.23 Dustwallow Marsh]Parler à *Dame Jaina Proudmoore* \\ Rendre [QA1267-][QT1267 Un diplomate a disparu]
 [OC][G 35.15,38.26 Dustwallow Marsh]Parler à *Pilebou Piessale* \\ Rendre [QT1177 Faim !]
 [OC][G 35.74,53.99,45 Dustwallow Marsh]Se rendre à la tour de Lost Point
 [OC]Abandonner Faim ! si vous n'avez pas terminé cette quête
 [OC][L 36.09,54.3 Dustwallow Marsh]Attaquer *Balos Jacken* jusqu'à 10% de vie pour qu'il se rende
 [G 36.09,54.3 Dustwallow Marsh]Parler à *Balos Jacken* \\ Rendre [QT1286 Les déserteurs] \\ Accepter [QA1287 Les déserteurs]
 [G 46.6,50.9,70 Dustwallow Marsh]Tuer *Limons des marais corrosifs*. Les fouiller pour *Épée d'entraînement de Jameson* \\ [QC98233,1 L'épée dans la vase]
-[G 54.07,56.49 Dustwallow Marsh]Ouvrir *Caisse du Bidulium*. Le fouiller pour *Lance-hydroglycérine* \\ [QC1187,1 Les trucs de Razzeric]
+[G 54.07,56.49 Dustwallow Marsh]Ouvrir *Caisse pour le Bidulium*. Le fouiller pour *Lance-hydroglycérine* \\ [QC1187,1 Les trucs de Razzeric]
 [A Softcore]Farmer jusqu'à ce que votre pierre de foyer soit sous 10 min \\ (cocher une fois la recharge de votre pierre de foyer sous 10 min)
 [A Softcore][OC]Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [A Hardcore][OC][G 66.34,45.47 Dustwallow Marsh]Farmer en revenant vers l'île de Theramore
@@ -56,9 +56,9 @@ Guidelime.registerGuide([==[
 [OC][G 52.25,28 Tanaris]Aller à l'endroit indiqué
 [O]Si vous avez apprivoisé un *Scorpide chasseur* temporaire pour *Griffe (rang 6)* et que vous l'avez appris, parler à *Laziphus* pour abandonner uniquement ce familier temporaire et reprendre votre familier habituel en écurie (ne pas abandonner *Scorpide chasseur* permanent ; passer cette étape si vous avez ignoré le détour ou si votre familier habituel est déjà actif).[TAR9985-]
 [OC][G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes
-[G 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Accepter [QA1106 Martek l'Exilé]
-[OC][L 78.14,77.12 Thousand Needles]Parler à *Lachnouf Zéboulon* \\ Rendre [QT1107 Les nageoires incrustées]
-[G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Attendre environ 10 secondes sa conversation avant d'accepter Retour à Baie-du-Butin \\ Rendre [QT1117 Des rumeurs pour Kravel] \\ Accepter [QA1118 Retour à Baie-du-Butin]
+[G 78.06,77.13 Thousand Needles]Parler à *Fizzle Brassbolts* \\ Accepter [QA1106 Martek l'Exilé]
+[OC][L 78.14,77.12 Thousand Needles]Parler à *Wizzle Brassbolts* \\ Rendre [QT1107 Les nageoires incrustées]
+[G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbeard* \\ Attendre environ 10 secondes sa conversation avant d'accepter Retour à Baie-du-Butin \\ Rendre [QT1117 Des rumeurs pour Kravel] \\ Accepter [QA1118 Retour à Baie-du-Butin]
 [OC][G 80.33,76.1 Thousand Needles]Parler à *Razzeric* \\ Rendre [QT1187 Les trucs de Razzeric]
 [OC][L 80.33,76.1 Thousand Needles]Parler à *Razzeric* \\ Accepter [QA1188 La sécurité d'abord]
 [OC]Retourner à l'auberge [H Menethil] \\ Acheter nourriture/eau si nécessaire

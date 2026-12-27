@@ -15,7 +15,7 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | Descriptions de guides | 21 | 21 | 0 | 0 / 172 (0.0%) |
 | Vols | 41 | 41 | 0 | 0 / 292 (0.0%) |
 
-## Noms abreges resolus par suffixe (70)
+## Noms abreges resolus par suffixe (69)
 
 | Nom du guide | Nom des bases | Traduction retenue |
 |---|---|---|
@@ -71,7 +71,6 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 | `Rainer` | `deputy rainer` | Adjoint Rainer |
 | `Renegades` | `blackrock renegade` | Renégats Rochenoires |
 | `Rugelfuss` | `captain rugelfuss` | Capitaine Rudagite |
-| `Skeleton Key` | `unfinished skeleton key` | Clé squelette inachevée |
 | `Skitterer Fangs` | `sand skitterer fang` | Crocs de glisseuse du sable |
 | `Slitherblades` | `accursed slitherblade` | Ondulames maudits |
 | `Snuffbox` | `snellig's snuffbox` | Tabatière de Snellig |

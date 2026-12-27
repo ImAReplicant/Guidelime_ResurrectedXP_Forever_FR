@@ -45,6 +45,8 @@ python3 tools/extract.py --selftest    # auto-contrôle de l'appariement nom →
 python3 tools/wowhead_names.py    # complète les noms restants via Wowhead /forever/ (réseau)
 python3 tools/wowhead_names.py --quetes   # idem pour les titres de quêtes (machine/wowhead-quetes.json)
 python3 tools/wowhead_names.py --selftest  # auto-contrôle hors réseau
+python3 tools/questie_names.py    # noms FR de la base QuestieDB (tag épinglé, réseau) -> machine/questie.json
+python3 tools/questie_names.py --selftest  # auto-contrôle hors réseau
 python3 tools/import_dump.py --selftest   # auto-contrôle du garde-fou de l'import du dump client
 python3 tools/bump_version.py <version>   # version FR -fr.1 + section CHANGELOG (fait par la CI)
 python3 tools/bump_version.py --selftest  # auto-contrôle de la remontée de version
@@ -142,6 +144,16 @@ rouge (`release.py --selftest` exige cette section). La section créée est un *
   accordée au pluriel quand le guide écrit un pluriel (`Black Broodlings` → « Rejetons noirs »). Les
   noms de PNJ du dump viennent de QuestieDB, qui suit le client (contre-vérifié sur Wowhead `/forever/`,
   cf. `glossaire/PREUVES-noms.md`).
+- `machine/questie.json` (`tools/questie_names.py`, tag QuestieDB épinglé, `l10n/Forever` joint aux
+  noms anglais de `data/Forever`) est la source machine **la moins prioritaire** : `MACHINE_ORDRE` la
+  place en premier, elle ne remplace donc que la base Guidelime frFR, jamais `wowhead*`, `client.json`,
+  `sv.json`, `manuel/` ni `correction/`. Le tool écarte les clés déjà portées par ces sources (même sous
+  une autre casse : `client.json` garde `faded photograph`) et n'apparie que la casse ignorée : le
+  pluriel d'un nom absent de la base reste à `build_fr.py`. Sa l10n Forever garde parfois les noms
+  propres anglais (« Continuer vers Stormwind », « Garde de Stormwind », « Requête de Stormpike ») :
+  8 noms où elle contredit le client sont écrasés par `correction/noms-verifies.json`. Là où elle
+  contredit la base (297 noms : noms de famille et titres que Forever garde en anglais), Wowhead
+  `/forever/` lui donne raison 295 fois sur 297, cf. `glossaire/PREUVES-noms.md`.
 - La section de `CHANGELOG.md` d'une version est **lue par les joueurs** : les détails d'outillage
   (`glossaire/`, `tools/`, `CI`, `RAPPORT-`) vont dans le corps du commit, pas dans le journal.
   `release.py` échoue si la section de la version courante manque et avertit si elle cite de l'outillage.

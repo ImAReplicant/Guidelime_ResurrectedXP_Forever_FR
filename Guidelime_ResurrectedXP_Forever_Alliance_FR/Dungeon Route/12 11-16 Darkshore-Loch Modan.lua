@@ -55,7 +55,7 @@ Guidelime.registerGuide([==[
 [G 38.84,43.42 Darkshore]Parler à *Tharnariun Treetender* \\ Rendre [QT2118 Terres malades] \\ Accepter [QA2138 Nettoyage de l'infection]
 [G 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT984 Quelle est l'ampleur de la menace ?] \\ Accepter [QA985 Quelle est l'ampleur de la menace ?] \\ Accepter [QA4761 Thundris Windweaver]
 [A Warrior,Rogue][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Steelhand* \\ Accepter [QA982 Océan profond, mer immense] \\ (à partir du niveau 13)
-[A Warrior,Rogue][G 38.25,41.01 Darkshore][G 38.19,40.93 Darkshore]Parler à *Kurdram Martel-de-pierre* et *Delfrum Barbe-de-silex* \\ Apprendre *Minage* [SK Mining 1 -] (cocher si vous n'apprenez pas Minage) \\ Apprendre *Forge* [SK Blacksmithing 1 -] (cocher si vous n'apprenez pas Forge) \\ Cela vous permettra de fabriquer *Pierres à aiguiser grossières* qui augmentent vos dégâts de mêlée de 2 \\ Si vous ne voulez pas faire ceci, ignorer cette étape
+[A Warrior,Rogue][G 38.25,41.01 Darkshore][G 38.19,40.93 Darkshore]Parler à *Kurdram Stonehammer* et *Delfrum Flintbeard* \\ Apprendre *Minage* [SK Mining 1 -] (cocher si vous n'apprenez pas Minage) \\ Apprendre *Forge* [SK Blacksmithing 1 -] (cocher si vous n'apprenez pas Forge) \\ Cela vous permettra de fabriquer *Pierres à aiguiser grossières* qui augmentent vos dégâts de mêlée de 2 \\ Si vous ne voulez pas faire ceci, ignorer cette étape
 [A Warrior,Rogue][A Mining1][G 38.14,41.11 Darkshore]Parler à *Elisa Steelhand* \\ Acheter *Pioche de mineur* chez elle \\ Récupérer [CI2901,1][TAR6300-]
 [A Warrior,Rogue][A Mining1][OC]Lancer *Détection des minéraux*
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Steelhand* \\ Accepter [QA982 Océan profond, mer immense] \\ (à partir du niveau 13)
@@ -107,14 +107,14 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 39.27,53.09,50 Darkshore]Tuer *Guides Noirbois* et *Messagers du Vent Noirbois* \\ [QC985,1 Quelle est l'ampleur de la menace ?] \\ [QC985,2 Quelle est l'ampleur de la menace ?]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Ours des chardons enragés* \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection] \\ (ignorer si vous êtes déjà à Ameth'Aran)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 37.1,62.17 Darkshore]Cliquer sur *La tortue de mer échouée* \\ Accepter [QA4722 La tortue de mer échouée]
-[OC][G 42.02,58.87,50 Darkshore]Tuer *Anaya Coursaurore*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
+[OC][G 42.02,58.87,50 Darkshore]Tuer *Anaya Dawnrunner*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
 [OC][L 40.3,59.73 Darkshore]Parler à *Sentinelle Tysha Moonblade* \\ Accepter [QA953 La chute d'Ameth'Aran] \\ (ignorer si vous êtes déjà niveau 17 ou plus)
 [OC][L 43.79,58.96 Darkshore]Tuer *Biens-née maudites*, *Biens-né frémissants* et *Biens-née gémissantes*. Les fouiller pour leurs *Reliques* \\ [QC958,1 Les outils des Bien-nés]
 [OC][L 42.65,63.15 Darkshore]Cliquer sur *La chute d'Ameth'Aran* \\ [QC953,2 La chute d'Ameth'Aran]
 [OC][L 42.37,61.81 Darkshore]Cliquer sur *Flamme antique* \\ [QC957,1 Bashal'Aran]
 [OC][L 43.3,58.7 Darkshore]Cliquer sur *Le Lai d'Ameth'Aran* \\ [QC953,1 La chute d'Ameth'Aran]
 [G 45.19,58.48 Darkshore]Tuer *Jai'vhanel*. Le fouiller pour *Plume de Jai'vhanel* \\ [QC98025,1 ON RECHERCHE : Jai'vhanel]
-[G 42.02,58.87,50 Darkshore]Tuer *Anaya Coursaurore*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
+[G 42.02,58.87,50 Darkshore]Tuer *Anaya Dawnrunner*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
 [OC][L 40.3,59.73 Darkshore]Parler à *Sentinelle Tysha Moonblade* \\ Rendre [QT953 La chute d'Ameth'Aran]
 [O]Tuer *Ours des chardons enragés* \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
 [A Hunter][G 37.1,62.17 Darkshore]Cliquer sur *La tortue de mer échouée* \\ Accepter [QA4722 La tortue de mer échouée]
@@ -130,7 +130,7 @@ Guidelime.registerGuide([==[
 [G 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT985 Quelle est l'ampleur de la menace ?] \\ Accepter [QA986 Un maître perdu]
 [OC][G 39.28,43.12,6 Darkshore]Passer par ce point de passage
 [OC][G 39.16,43.19,6 Darkshore]Monter à l'étage
-[G 39.04,43.56 Darkshore]Parler à *Sentinelle Elissa Brise-stellaire* à l'étage \\ Accepter [QA965 La Tour d'Althalaxx]
+[G 39.04,43.56 Darkshore]Parler à *Sentinelle Elissa Starbreeze* à l'étage \\ Accepter [QA965 La Tour d'Althalaxx]
 [A Cooking1][A Cooking<50][A IT6889][OC][G 38.11,41.17 Darkshore]Parler à *Gorbold Steelhand* \\ [V]Acheter *Épices douces* chez lui jusqu'à avoir au moins autant de *Épices douces* que de *Petits œufs* actuellement \\ Récupérer 50x *Épices douces* \\ Récupérer 50x *Petit œuf*[TAR6301-]
 [G 38.11,41.17 Darkshore]Parler à *Gorbold Steelhand* \\ Acheter *Verroterie brillante* et trois *Asticots* chez lui. Vous en aurez bientôt besoin pour une quête à Hurlevent \\ Récupérer [CI6529,1] \\ Récupérer [CI6530,3][TAR6301-]
 [OC][L 38.11,41.17 Darkshore]Parler à *Gorbold Steelhand* \\ Rendre [QT982 Océan profond, mer immense]
@@ -178,10 +178,10 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC]Se rendre à Dun Morogh
 [OC][G 59.9,49.5,30 Dun Morogh][G 61.2,47.2,15 Dun Morogh]Suivre les points de passage lime dans l'ordre
 [G 62.1,47.3,20 Dun Morogh]Monter la rampe vers *Vagash*
-[OC]Kiter *Vagash* jusqu'à *Rudra Distillambre* \\ Éviter de vous approcher : il lance *Rugissement glacial* qui vous étourdit 3 secondes
-[G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Accepter [QA314 Protection du troupeau]
+[OC]Kiter *Vagash* jusqu'à *Rudra Amberstill* \\ Éviter de vous approcher : il lance *Rugissement glacial* qui vous étourdit 3 secondes
+[G 63.08,49.85 Dun Morogh]Parler à *Rudra Amberstill* \\ Accepter [QA314 Protection du troupeau]
 [G 62.8,54.6,10 Dun Morogh]Kiter *Vagash* dans *Montagnard de Dun Morogh* \\ S'assurer de lui infliger au moins 50% des dégâts \\ [QC314,1 Protection du troupeau]
-[G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Rendre [QT314 Protection du troupeau]
+[G 63.08,49.85 Dun Morogh]Parler à *Rudra Amberstill* \\ Rendre [QT314 Protection du troupeau]
 [G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Accepter [QA96392 Le guet de Farsen]
 [G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* et choisir l'option de vision lointaine. Une fois l'objectif validé, appuyer sur Échap pour fermer. \\ [QC96392,1 Le guet de Farsen]
 [G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96392 Le guet de Farsen]
@@ -189,10 +189,10 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96391 La carte souterraine] \\ Accepter [QA96393 Incursion dans le Vieux Forgefer]
 [OC][G 16.49,58.42,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 20.75,64.33,20 Loch Modan][G 21.39,66.36,20 Loch Modan]Suivre les points de passage lime dans l'ordre
 [OC][G 21.5,67.84 Loch Modan]Passer par le col de la porte sud vers Loch Modan
-[G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Accepter [QA224 À la défense des terres du roi]
+[G 22.07,73.13 Loch Modan]Parler à *Montagnard Cobbleflint* \\ Accepter [QA224 À la défense des terres du roi]
 [OC][G 23.27,75.65,12 Loch Modan]Passer par ce point de passage
 [OC][G 23.12,73.93,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
-[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Accepter [QA267 La menace trogg]
+[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rugelfuss* dans le bunker \\ Accepter [QA267 La menace trogg]
 [G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres*. Les fouiller pour leurs *Dents de pierre de trogg* \\ Attention : *Eclaireurs Brisepierres* lancent *Tir* (sort à distance : 14-20 dégâts) \\ Zone à respawn rapide. Vous ne devriez pas avoir besoin de bouger d'ici \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi] \\ [QC267,1 La menace trogg]
 [OC]Se rendre à Thelsamar
 [OC][L 36.72,41.97 Loch Modan]Si *Montagnard Kadrell* le propose, accepter [QA1339 La mission du Montagnard Foudrepique]. Cocher cette étape s'il ne le propose pas.
@@ -201,8 +201,8 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan
 [OC][G 24.78,70.17,10 Loch Modan]Passer par ce point de passage
 [OC][G 23.73,75.52,15 Loch Modan]Monter le chemin de terre puis sauter dans le bunker
-[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Rendre [QT267 La menace trogg]
-[G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Rendre [QT224 À la défense des terres du roi]
+[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rugelfuss* dans le bunker \\ Rendre [QT267 La menace trogg]
+[G 22.07,73.13 Loch Modan]Parler à *Montagnard Cobbleflint* \\ Rendre [QT224 À la défense des terres du roi]
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan \\ (ignorer si vous êtes déjà au poste d'Algaz)
 [OC][G 23.49,18.01,15 Loch Modan]Se rendre au poste d'Algaz
 [OC][G 24.28,17.96,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
@@ -235,13 +235,13 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC][G 82.92,59.37,80 Loch Modan]Passer par ce point de passage
 [OC][G 83.28,62.97,25 Loch Modan]Se diriger vers *Daryl le Jeune*
 [G 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Rendre [QT257 La fanfaronnade d'un chasseur]
-[G 81.76,61.66 Loch Modan]Parler à *Marek Cœur-de-fer* \\ Accepter [QA385 Chasse aux crocilisques] \\ Accepter [QA86758 Remuer le couteau dans la plaie]
+[G 81.76,61.66 Loch Modan]Parler à *Marek Ironheart* \\ Accepter [QA385 Chasse aux crocilisques] \\ Accepter [QA86758 Remuer le couteau dans la plaie]
 [OC]Tuer *Crocilisques du loch*. Les fouiller pour leur *Viande* et *Peau* \\ [QC385,1 Chasse aux crocilisques] \\ [QC385,2 Chasse aux crocilisques]
 [G 62,44 Loch Modan]Tuer *Daguecroc*, il patrouille peut-être le long de la rive. Le fouiller pour *Couteau de chasse-croc de Marek* \\ [QC86758,1 Remuer le couteau dans la plaie]
-[G 63.56,47.92 Loch Modan]Parler à *Bingles Explonheimer* \\ Rendre [QT2039 Trouvez Bingles]
+[G 63.56,47.92 Loch Modan]Parler à *Bingles Blastenheimer* \\ Rendre [QT2039 Trouvez Bingles]
 [OC][G 54.7,38.3,200 Loch Modan]Se rendre sur l'île au milieu du loch
 [G 54.72,38.15 Loch Modan]Tuer *Crocilisques du loch*. Les fouiller pour leur *Viande* et *Peau* \\ [QC385,1 Chasse aux crocilisques] \\ [QC385,2 Chasse aux crocilisques]
-[G 81.76,61.66 Loch Modan]Parler à *Marek Cœur-de-fer* \\ Rendre [QT385 Chasse aux crocilisques] \\ Rendre [QT86758 Remuer le couteau dans la plaie]
+[G 81.76,61.66 Loch Modan]Parler à *Marek Ironheart* \\ Rendre [QT385 Chasse aux crocilisques] \\ Rendre [QT86758 Remuer le couteau dans la plaie]
 [OC][L 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Accepter [QA258 Le défi d'un chasseur] \\ (ignorer si vous êtes déjà niveau 16 ou plus)
 [OC][L 69.45,39.18 Loch Modan]Tuer *Anciens sangliers des montagnes* \\ Vous devez finir cette quête et revenir voir *Daryl le Jeune* en moins de 12 minutes. En cas d'échec, abandonner la quête et la reprendre \\ [QC258,1 Le défi d'un chasseur]
 [OC][L 83.28,62.97 Loch Modan]Se diriger vers *Daryl le Jeune* \\ (si vous avez pris Le défi d'un chasseur)
@@ -249,13 +249,13 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [XP16-2360 Farmer jusqu'à être à 2360 xp du niveau 16 (12.040/14.400)]
 [A Softcore][OC]Sauter hors du pavillon et mourir sur les monstres en dessous \\ Mourir et réapparaître au cimetière de Thelsamar
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Parler à *Jern Hornhelm* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
-[G 40.28,39.28,5 Loch Modan][G 39.62,39.64 Loch Modan]Parler à *Khara Eau-profonde* \\ Rendre [QT86614 L'argent des vagues]
+[G 40.28,39.28,5 Loch Modan][G 39.62,39.64 Loch Modan]Parler à *Khara Deepwater* \\ Rendre [QT86614 L'argent des vagues]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][L 44.15,45.23 Moonglade][TAR11800-]Parler à *Silva Fil'naveth* \\ Prendre le vol vers le village de Rut'theran [F Rut'theran]
 [A Druid][OC][G 55.95,89.88 Teldrassil]Prendre le portail violet vers Darnassus
 [A Druid,NightElf][G 35.38,8.4 Darnassus]Parler à *Mathrengyl Bearwalker* \\ Accepter [QA26 Une leçon à apprendre] \\ Apprendre vos sorts de classe
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
-[A Druid,NightElf][G 56.1,30.7 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT26 Une leçon à apprendre] \\ Accepter [QA29 L'épreuve du lac]
+[A Druid,NightElf][G 56.1,30.7 Moonglade]Parler à *Dendrite Starblaze* \\ Rendre [QT26 Une leçon à apprendre] \\ Accepter [QA29 L'épreuve du lac]
 [A Druid][G 52.6,51.6 Moonglade]Nager jusqu'au lac Elune'Ara \\ Ouvrir *Conteneur de babioles*. Le fouiller pour *Colifichet du sanctuaire* \\ Il peut apparaître à différents endroits sous l'eau \\ Récupérer [CI15877,1]
 [A Druid][A IT15877][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][G 36.03,41.37 Moonglade]Utiliser *Colifichet du sanctuaire* à l'arbre du sanctuaire de Remulos \\ [QC29,1 L'épreuve du lac][UI15877-]

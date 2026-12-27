@@ -3,11 +3,11 @@ Guidelime.registerGuide([==[
 [D Guides de quêtes de donjon RestedXP Forever : prendre et terminer toutes les quêtes d'un donjon. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [A Paladin][OC]Se rendre aux Maleterres de l'Ouest \\ (à partir du niveau 50)
-[A Paladin][O][L 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA8414 La dissipation du mal] \\ (à partir du niveau 50)
+[A Paladin][O][L 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Valorfist* \\ Accepter [QA8414 La dissipation du mal] \\ (à partir du niveau 50)
 [A Paladin][O][L 50.01,76.9 Western Plaguelands]Tuer *Ecorcheurs Squelettes* et *Goules écumantes*. Les fouiller pour leurs *Pierres du Fléau des serviteurs* \\ [QC8414,1 La dissipation du mal]
 [A Paladin][O][L 51.99,82.85 Western Plaguelands]Parler à *Grand prêtre Thel'danis* \\ Rendre [QT8414 La dissipation du mal] \\ Accepter [QA8416 Pierres du Fléau inertes]
-[A Paladin][O][L 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT8416 Pierres du Fléau inertes] \\ Accepter [QA8418 Forger la pierre de pouvoir]
-[A Hunter][O]Au niveau 50 ou plus, parler à votre *maître des chasseurs* à Darnassus (*Dorion*), Forgefer (*Olmin Burningbeard*) ou Hurlevent (*Ulfir Barbe-de-fer*) \\ Accepter [QA8151 Le charme du chasseur] \\ Cocher cette étape si vous ignorez la chaîne de classe.
+[A Paladin][O][L 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Valorfist* \\ Rendre [QT8416 Pierres du Fléau inertes] \\ Accepter [QA8418 Forger la pierre de pouvoir]
+[A Hunter][O]Au niveau 50 ou plus, parler à votre *maître des chasseurs* à Darnassus (*Dorion*), Forgefer (*Olmin Burningbeard*) ou Hurlevent (*Ulfir Ironbeard*) \\ Accepter [QA8151 Le charme du chasseur] \\ Cocher cette étape si vous ignorez la chaîne de classe.
 [A Hunter][OC]Se rendre à Azshara \\ (à partir du niveau 50)
 [A Hunter][O][L 42.4,42.62 Azshara]Parler à *Ogtinc* \\ Rendre [QT8151 Le charme du chasseur] \\ Accepter [QA8153 La ramure de coursier] \\ (à partir du niveau 50)
 [A Hunter][O][L 57.2,21.2 Azshara]Tuer *Coursiers Sabots-de-mousse*. Les fouiller pour leurs *Ramures de coursier parfaites* \\ [QC8153,1 La ramure de coursier]
@@ -43,14 +43,14 @@ Guidelime.registerGuide([==[
 [A Rogue][O][L 26.47,46.27 Azshara]Après avoir accepté *La clé d'azur*, parler à *Nyrill* \\ Rendre *Le voyage de retour* pour être téléporté de nouveau en bas[TAR8399-] \\ Cocher cette étape après vous être téléporté ou si vous ignorez la quête de classe.
 [A Mage][O][L 26.47,46.27 Azshara]Après avoir accepté *Détruire Morphaz*, parler à *Nyrill* \\ Rendre *Le voyage de retour* pour être téléporté de nouveau en bas[TAR8399-] \\ Cocher cette étape après vous être téléporté ou si vous ignorez la quête de classe.
 [A Druid][OC]Se rendre au Cratère d'Un'Goro \\ (à partir du niveau 50)
-[A Druid][O][L 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Accepter [QA9052 Le poison de Pétale-de-sang] \\ (à partir du niveau 50)
+[A Druid][O][L 71.64,75.96 Un'Goro Crater]Parler à *Torwa Pathfinder* \\ Accepter [QA9052 Le poison de Pétale-de-sang] \\ (à partir du niveau 50)
 [A Druid][O][L 48.8,85.3 Un'Goro Crater]Tuer *Dards Gorishis* et *Guêpes Gorishis*. Les fouiller pour leurs *Dards de Gorishi* \\ [QC9052,1 Le poison de Pétale-de-sang]
 [A Druid][O][L 45.5,24.5 Un'Goro Crater]Ouvrir *Pousses de Pétale-de-sang* au sol. Les fouiller pour *Chapeaux de sang* \\ [QC9052,2 Le poison de Pétale-de-sang]
-[A Druid][O][L 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT9052 Le poison de Pétale-de-sang] \\ Accepter [QA9051 Test de toxicité]
+[A Druid][O][L 71.64,75.96 Un'Goro Crater]Parler à *Torwa Pathfinder* \\ Rendre [QT9052 Le poison de Pétale-de-sang] \\ Accepter [QA9051 Test de toxicité]
 [A Druid][O]Chercher un *Diablosaure* ou *Diablosaure Cuiracier*. Éviter *Diablosaures Rex* \\ Vous devriez voir leurs patrouilles sur votre carte \\ La méthode est de spammer *Hibernation*. Ne spammer que *Hibernation* et rien d'autre. Si ça casse trop tôt, recommencer à spammer *Hibernation* : ils courent à 170 % de vitesse de déplacement, vous ne pouvez pas semer un *Diablosaure* \\ Utiliser *Aiguillon de diablosaure* dessus une fois qu'il a été *Hiberné* \\ Passer en *Forme de voyage* et s'enfuir pour le réinitialiser ensuite \\ [QC9051,1 Test de toxicité][UI22432-]
-[A Druid][O][L 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT9051 Test de toxicité] \\ Accepter [QA9053 Un meilleur ingrédient]
+[A Druid][O][L 71.64,75.96 Un'Goro Crater]Parler à *Torwa Pathfinder* \\ Rendre [QT9051 Test de toxicité] \\ Accepter [QA9053 Un meilleur ingrédient]
 [A Warlock][O][OR]Au niveau 50 ou plus, choisir une façon de commencer la chaîne de classe. À Hurlevent, parler à *Demisette Cloyce* [L 39.2,85 Stormwind City] ou à Forgefer à *Eglantine* [L 50.34,5.66 Ironforge] pour accepter [QA8419 La demande d'un diablotin]. Sinon, aller directement voir *Démonet* [L 41.52,44.99 Felwood] et accepter [QA8420 Chaud et piquant]. Vous pouvez l'accepter avant d'avoir le tissu gangrené. Cocher cette étape si vous ignorez la chaîne de classe.
-[A Warlock][O][OR][QC8419-][QC8420-][L 39.45,84.55 Felwood]Apporter un *Gangrétoffe* à *Démonet* à Gangrebois. L'acheter à l'hôtel des ventes avant de quitter la ville ou le fouiller sur un *Satyre Jadefeu* ou *Gangrelige Jadefeu* au sud de Gangrebois. Récolter [CI14256,1]. Cocher cette étape si vous ignorez la chaîne de classe.
+[A Warlock][O][OR][QC8419-][QC8420-][L 39.45,84.55 Felwood]Apporter un *Gangrétoffe* à *Démonet* à Gangrebois. L'acheter à l'hôtel des ventes avant de quitter la ville ou le fouiller sur un *Satyre Jadefeu* ou *Lige de la corruption Jadefeu* au sud de Gangrebois. Récolter [CI14256,1]. Cocher cette étape si vous ignorez la chaîne de classe.
 [A Warlock][A IT14256][OC][G 41.52,44.99,30 Felwood]Apporter votre *Gangrétoffe* à *Démonet* à Gangrebois.
 [A Warlock][A IT14256][OR][O][L 41.52,44.99 Felwood]Apporter votre *Gangrétoffe* à *Démonet*. Rendre celle des deux quêtes que vous avez acceptée \\ [QT8419 La demande d'un diablotin] ou [QT8420 Chaud et piquant].
 [A Warlock][O][L 41.52,44.99 Felwood]Après avoir livré le tissu gangrené, parler à *Démonet* pour accepter [QA8421 L'anti-étoffe des héros]. Cocher cette étape si vous ignorez la suite.
@@ -59,11 +59,11 @@ Guidelime.registerGuide([==[
 [A Warlock][O][L 41.52,44.99 Felwood]Quand les deux matériaux sont prêts, les apporter à *Démonet* pour rendre [QT8421 L'anti-étoffe des héros].
 [A Warlock][O][L 41.52,44.99 Felwood]Après avoir livré le bois pourri et l'essence de venin de sang, parler à *Démonet* pour accepter [QA8422 Les trolls d'un même plumage…]. Cocher cette étape si vous ignorez la quête de classe.
 [A Warrior][OC]Se rendre aux Terres foudroyées \\ (à partir du niveau 50)
-[A Warrior][O][L 34.29,66.13 Swamp of Sorrows]Parler à *Héros de la Horde tombé au combat* \\ Accepter [QA8423 Fraternité entre guerriers] \\ (à partir du niveau 50)
+[A Warrior][O][L 34.29,66.13 Swamp of Sorrows]Parler à *Héros déchu de la Horde* \\ Accepter [QA8423 Fraternité entre guerriers] \\ (à partir du niveau 50)
 [A Warrior][O][L 49,36.6 Blasted Lands]Tuer *Sangliers infernaux* \\ [QC8423,1 Fraternité entre guerriers]
-[A Warrior][O][L 34.29,66.13 Swamp of Sorrows]Parler à *Héros de la Horde tombé au combat* \\ Rendre [QT8423 Fraternité entre guerriers] \\ Accepter [QA8424 La guerre contre les liges d'ombre]
+[A Warrior][O][L 34.29,66.13 Swamp of Sorrows]Parler à *Héros déchu de la Horde* \\ Rendre [QT8423 Fraternité entre guerriers] \\ Accepter [QA8424 La guerre contre les liges d'ombre]
 [A Warrior][O][L 63.6,39.2 Blasted Lands]Tuer *Adeptes liges d'ombre*, *Sectateurs liges d'ombre* et *Nervis liges d'ombre* \\ [QC8424,1 La guerre contre les liges d'ombre] \\ [QC8424,2 La guerre contre les liges d'ombre] \\ [QC8424,3 La guerre contre les liges d'ombre]
-[A Warrior][O][L 34.29,66.13 Swamp of Sorrows]Parler à *Héros de la Horde tombé au combat* \\ Rendre [QT8424 La guerre contre les liges d'ombre] \\ Accepter [QA8425 Plumes vaudou]
+[A Warrior][O][L 34.29,66.13 Swamp of Sorrows]Parler à *Héros déchu de la Horde* \\ Rendre [QT8424 La guerre contre les liges d'ombre] \\ Accepter [QA8425 Plumes vaudou]
 [A Shaman][OC]Se rendre à Forgefer \\ (à partir du niveau 50)
 [A Shaman][OC]Parler à un *Commissaire-priseur* dans une capitale \\ Acheter ce qui suit à l'hôtel des ventes. Vous en aurez besoin plus tard pour votre quête de classe du temple englouti \\ Ignorer cette étape si vous ne pouvez pas les obtenir \\ Récupérer [CI7070,1] \\ Récupérer [CI7069,1] \\ Récupérer [CI7068,1] \\ Récupérer [CI7067,1]
 [A Shaman][OC][L 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Pour la quête de classe de chaman, prendre le vol vers *Refuge de l'Ornière* dans les Hautes-terres Arathies. Cocher cette étape après votre arrivée ou si vous ignorez la quête de classe.[TAR1573-]
@@ -77,16 +77,16 @@ Guidelime.registerGuide([==[
 [OC]Se rendre aux Hinterlands
 [G 33.75,75.21 The Hinterlands]Parler à *Exilé atal'ai* \\ Accepter [QA1446 Jammal'an le Prophète]
 [OC]Se rendre à Feralas
-[G 31.83,45.61 Feralas]Parler à *Angelas Lunebise* \\ Accepter [QA3445 Le Temple englouti]
+[G 31.83,45.61 Feralas]Parler à *Angelas Moonbreeze* \\ Accepter [QA3445 Le Temple englouti]
 [OC]Se rendre à Tanaris
-[G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3445 Le Temple englouti] \\ Accepter [QA3444 Le Cercle de pierres]
+[G 52.71,45.92 Tanaris]Parler à *Marvon Rivetseeker* \\ Rendre [QT3445 Le Temple englouti] \\ Accepter [QA3444 Le Cercle de pierres]
 [OC]Se rendre à Cabestan, dans les Tarides
 [G 62.5,38.55 The Barrens]Ouvrir *Coffre de Marvon*. Le fouiller pour *Cercle de pierres* \\ [QC3444,1 Le Cercle de pierres]
 [OC]Se rendre à Tanaris
-[G 52.71,45.92 Tanaris]Parler à *Marvon Chercherivet* \\ Rendre [QT3444 Le Cercle de pierres] \\ Accepter [QA3446 Dans les profondeurs] \\ Accepter [QA3447 Le secret du cercle]
+[G 52.71,45.92 Tanaris]Parler à *Marvon Rivetseeker* \\ Rendre [QT3444 Le Cercle de pierres] \\ Accepter [QA3446 Dans les profondeurs] \\ Accepter [QA3447 Le secret du cercle]
 [O][L 66.99,22.35 Tanaris]Parler à *Yeh'kinya* \\ Accepter [QA3528 Le dieu Hakkar] \\ (nécessite *L'œuf antique* terminée)
 [OC]Se rendre à Hurlevent
-[O][L 69.45,40.39 Stormwind City]Parler à *Brohann Ventrabière* \\ Accepter [QA1475 Dans le temple d'Atal'Hakkar] \\ (nécessite *L'histoire de Rhapsody* terminée)
+[O][L 69.45,40.39 Stormwind City]Parler à *Brohann Caskbelly* \\ Accepter [QA1475 Dans le temple d'Atal'Hakkar] \\ (nécessite *L'histoire de Rhapsody* terminée)
 [OC]Fouiller *Tablettes atal'ai* au sol \\ Ils peuvent être fouillés en chemin vers le portail de l'instance, ainsi qu'à l'intérieur du temple englouti \\ [QC1475,1 Dans le temple d'Atal'Hakkar]
 [OC]Commencer à chercher un groupe pour le temple englouti. Si vous formez encore le groupe, vous pouvez farmer les monstres aux Terres foudroyées avant de partir pour le donjon.
 [OC][G 69.98,53.16 Swamp of Sorrows]Se rendre au temple englouti une fois votre groupe prêt
@@ -109,16 +109,16 @@ Tuer *Jammal'an le Prophète*. Le fouiller pour sa *Tête* \\ Vous devez tuer le
 [A Mage][OC]Tuer *Morphaz*. Le fouiller pour *Fragment d'arcane* \\ [QC8253,1 Détruire Morphaz]
 [O]Tuer *Ombre d'Eranikus*. Le fouiller pour *Essence d'Eranikus* \\ Utiliser *Essence d'Eranikus* pour lancer la quête \\ S'assurer d'avoir tué tous les *Ancien draconien* du niveau supérieur avant d'attaquer *Ombre d'Eranikus*, sinon ils vous aggro tous \\ Récupérer 1x *Essence d'Eranikus* \\ Accepter [QA3373 L'Essence d'Eranikus]
 [O]Si vous avez lancé la quête avec l'essence, cliquer sur *Réceptacle d'essence* \\ Rendre [QT3373 L'Essence d'Eranikus]
-[A Warrior][O][L 34.29,66.13 Swamp of Sorrows]Parler à *Héros de la Horde tombé au combat* \\ Il est fortement conseillé de choisir *Diamond Flask* comme récompense. Les autres récompenses sont très bonnes aussi, mais vous ne remplacerez jamais *Diamond Flask* \\ Rendre [QT8425 Plumes vaudou]
+[A Warrior][O][L 34.29,66.13 Swamp of Sorrows]Parler à *Héros déchu de la Horde* \\ Il est fortement conseillé de choisir *Diamond Flask* comme récompense. Les autres récompenses sont très bonnes aussi, mais vous ne remplacerez jamais *Diamond Flask* \\ Rendre [QT8425 Plumes vaudou]
 [O][L 65.54,24.34 Blasted Lands]Se rendre à Hurlevent. Si vous volez depuis le donjon de Nethergarde, parler à *Alexandra Constantine* et prendre le vol vers [F]Hurlevent (cocher cette étape si vous rentrez par la pierre de foyer ou prenez un portail)[TAR8609-]
-[O][L 69.45,40.39 Stormwind City]Parler à *Brohann Ventrabière* \\ Rendre [QT1475 Dans le temple d'Atal'Hakkar]
+[O][L 69.45,40.39 Stormwind City]Parler à *Brohann Caskbelly* \\ Rendre [QT1475 Dans le temple d'Atal'Hakkar]
 [A Druid][O][L 66.99,22.35 Tanaris]Une fois *Le dieu Hakkar* terminée, se rendre au port de Steamwheedle, à Tanaris, et parler à *Yeh'kinya* \\ Rendre [QT3528 Le dieu Hakkar]
 [A Paladin][OC]Se rendre aux Maleterres de l'Ouest \\ (uniquement si Forger la pierre de pouvoir est terminée)
-[A Paladin][O][L 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT8418 Forger la pierre de pouvoir]
+[A Paladin][O][L 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Valorfist* \\ Rendre [QT8418 Forger la pierre de pouvoir]
 [A Hunter][O][L 42.4,42.62 Azshara]Se rendre à Azshara et parler à *Ogtinc* \\ Rendre [QT8232 Le drake vert]
 [A Druid][OC]Se rendre au Cratère d'Un'Goro \\ (uniquement si Un meilleur ingrédient est terminée)
-[A Druid][O][L 71.64,75.96 Un'Goro Crater]Parler à *Torwa le Guide* \\ Rendre [QT9053 Un meilleur ingrédient]
-[A Priest][O][L 51.21,82.1 Felwood]Après avoir fouillé le sang sur *Morphaz* dans le temple englouti, retourner voir *Greta Sabot-de-mousse* à Gangrebois pour rendre [QT8257 Le sang de Morphaz]. Cocher cette étape si vous reportez le retour.
+[A Druid][O][L 71.64,75.96 Un'Goro Crater]Parler à *Torwa Pathfinder* \\ Rendre [QT9053 Un meilleur ingrédient]
+[A Priest][O][L 51.21,82.1 Felwood]Après avoir fouillé le sang sur *Morphaz* dans le temple englouti, retourner voir *Greta Mosshoof* à Gangrebois pour rendre [QT8257 Le sang de Morphaz]. Cocher cette étape si vous reportez le retour.
 [A Warlock][OC]Se rendre à Gangrebois \\ (uniquement si Les trolls d'un même plumage… est terminée)
 [A Warlock][O][L 41.52,44.99 Felwood]Après avoir récolté les six plumes vaudou dans le temple englouti, parler à *Démonet* pour rendre [QT8422 Les trolls d'un même plumage…]. Cocher cette étape si vous reportez le retour.
 [A Rogue][O][L 86.02,78.88 Alterac Mountains]Se rendre dans les contreforts de Hillsbrad puis au manoir de Ravenholdt, dans les monts Alterac. Parler à *Seigneur Jorach Ravenholdt* à l'étage \\ Rendre [QT8236 La clé d'azur]

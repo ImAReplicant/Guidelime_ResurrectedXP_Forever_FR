@@ -184,9 +184,9 @@ Tuer *Mystiques des Carmines*, *Trappeurs des Carmines* et *Brutes des Carmines*
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 60.66,81.49 Riverglades]Parler à *Gretchen Maibaie*. \\ Prendre le vol vers Hurlevent[TAR257087-]
 [A Mage][OC]Se téléporter à Hurlevent
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
-[A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Breuvage de respiration aquatique* \\ *Lettre décodée* \\ *Lettre de recommandation* \\ *Sacoche de Karnitol* \\ *Sac de bracelets d'élémentaires d'eau* \\ *Les nageoires incrustées* \\ *Tête d'Aileron boueux*[TAR2456-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Breuvage de respiration aquatique* \\ *Lettre décodée* \\ *Lettre de recommandation* \\ *Sacoche de Karnitol* \\ *Sac de bracelets d'élémentaire d'eau* \\ *Les nageoires incrustées* \\ *Tête d'Aileron boueux*[TAR2456-]
 [A Shaman,Warlock][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
-[A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Lettre décodée* \\ *Lettre de recommandation* \\ *Sacoche de Karnitol* \\ *Sac de bracelets d'élémentaires d'eau* \\ *Les nageoires incrustées* \\ *Tête d'Aileron boueux*[TAR2456-]
+[A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Lettre décodée* \\ *Lettre de recommandation* \\ *Sacoche de Karnitol* \\ *Sac de bracelets d'élémentaire d'eau* \\ *Les nageoires incrustées* \\ *Tête d'Aileron boueux*[TAR2456-]
 [OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ *Perles bleues* (si vous en avez) \\ *Etoffe de soie* (si vous en avez) \\ *Essais de Khadgar sur la convergence dimensionnelle* (si vous l'avez)[TAR2456-]
 [A Hunter][A IT11307<1][G 58.52,69.01 Stormwind City]Parler à *Frederick Stover* à l'intérieur, au niveau supérieur \\ Vérifier si *Frederick* a *Arc long massif* en stock (objet à stock limité, il n'en a pas toujours). Si oui, l'acheter. C'est une arme TRÈS PUISSANTE niveau 42+ \\ Racheter *Flèches rasoir* si nécessaire \\ Ignorer cette étape s'il n'en a pas \\ Récupérer [CI11307,1] \\ (uniquement si c'est une amélioration pour votre équipement actuel : sinon cocher l'étape)[TAR1298-]
 [A Priest][OC][G 52.83,74.84 Stormwind City]Parler à *Ardwyn Cailen* \\ Acheter *Baguette de Pitchwood* chez elle si c'est mieux que votre baguette actuelle. L'équiper au niveau 40 \\ Récupérer [CI5238,1][TAR1312-]
@@ -199,8 +199,8 @@ Tuer *Mystiques des Carmines*, *Trappeurs des Carmines* et *Brutes des Carmines*
 [G 50.31,45.48 Stormwind City]Parler à *Archevêque Benedictus* \\ Accepter [QA3636 Apportez la Lumière]
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe[TAR5479-][TAR5480-]
 [A Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe[TAR918-]
-[G 76.94,47.83 Stormwind City]Parler à *Comte Remington Bellornière* \\ Accepter [QA543 La tiare de Perenolde]
-[O][L 69.45,40.39 Stormwind City]Parler à *Brohann Ventrabière* \\ Rendre [QT1448 À la recherche du temple] \\ Accepter [QA1449 Vers les Hinterlands] \\ Si vous avez fouillé l'étang des Larmes, faire ce rendu ; sinon cocher cette étape.
+[G 76.94,47.83 Stormwind City]Parler à *Comte Remington Ridgewell* \\ Accepter [QA543 La tiare de Perenolde]
+[O][L 69.45,40.39 Stormwind City]Parler à *Brohann Caskbelly* \\ Rendre [QT1448 À la recherche du temple] \\ Accepter [QA1449 Vers les Hinterlands] \\ Si vous avez fouillé l'étang des Larmes, faire ce rendu ; sinon cocher cette étape.
 [A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brightspear* \\ [T]Apprendre vos sorts de classe[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* \\ [T]Apprendre les sorts de votre familier[TAR2879-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage

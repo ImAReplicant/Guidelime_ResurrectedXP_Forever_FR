@@ -30,9 +30,9 @@ Guidelime.registerGuide([==[
 [A Cooking10][OC]Tuer *Jeunes trotteurs des forêts*. Les fouiller pour leur *Viande de trotteur* \\ Récupérer [CI5469,5] \\ (ignorer si vous avez déjà rendu Brouet de trotteur)
 [G 47.11,48.63 Darkshore]Monter jusqu'à *Le cristal rouge* \\ Penser à tirer les *Séléniens déchaînés* qui sont liés entre eux \\ [QC4811,1 Le cristal rouge]
 [OC][L 42.37,61.82 Darkshore]Se diriger vers *Flamme antique* \\ (uniquement si vous êtes sur Bashal'Aran)
-[OC][L 42.45,60.66 Darkshore]Tuer *Anaya Coursaurore*. La fouiller pour *Pendentif d'Anaya* \\ [QC963,1 Un amour éternel]
+[OC][L 42.45,60.66 Darkshore]Tuer *Anaya Dawnrunner*. La fouiller pour *Pendentif d'Anaya* \\ [QC963,1 Un amour éternel]
 [G 42.37,61.82 Darkshore]Cliquer sur *Flamme antique* \\ Sort de 5 secondes d'incantation \\ [QC957,1 Bashal'Aran]
-[G 43.25,62.41,50 Darkshore]Tuer *Anaya Coursaurore*. La fouiller pour *Pendentif d'Anaya* \\ [QC963,1 Un amour éternel]
+[G 43.25,62.41,50 Darkshore]Tuer *Anaya Dawnrunner*. La fouiller pour *Pendentif d'Anaya* \\ [QC963,1 Un amour éternel]
 [A Cooking10][OC]Tuer *Jeunes trotteurs des forêts*. Les fouiller pour leur *Viande de trotteur* \\ Récupérer [CI5469,5] \\ (ignorer si vous avez déjà rendu Brouet de trotteur)
 [OC]Tuer *Traquelunes chétifs* et *Traquelunes*. Les fouiller pour leurs *Crocs de traquelune* \\ [QC1002,1 Bigobox 323]
 [OC]Garder *Yeux de murloc* que vous fouillez sur les *Cours-la-côte Grisebrumes* et *Prophètes Grisebrumes*

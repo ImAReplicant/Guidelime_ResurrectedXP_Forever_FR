@@ -145,7 +145,7 @@ Guidelime.registerGuide([==[
 [G 25.5,7.04 Ironforge]Parler à *Milituus Cyclonoeil* \\ [T]Apprendre *Téléportation : Forgefer*[TAR2489-]
 [OC]===ATTENTION=== \\ Respec dans la spé givre AoE
 [G 27.18,8.6 Ironforge]Parler à *Dink* \\ [T]Apprendre Blizzard[TAR7312-]
-[A IT5352][O][L 51.08,8.04 Ironforge][L 50.84,5.64 Ironforge]Aller à la caverne abandonnée et entrer dans le bâtiment \\ Parler à *Gerrig Poigne-d'os* \\ Rendre [QT968 Les puissances d'en-bas] \\ Puis continuer jusqu'à Gryth pour le vol \\ Pour sauter cette visite facultative, cocher cette étape.
+[A IT5352][O][L 51.08,8.04 Ironforge][L 50.84,5.64 Ironforge]Aller à la caverne abandonnée et entrer dans le bâtiment \\ Parler à *Gerrig Bonegrip* \\ Rendre [QT968 Les puissances d'en-bas] \\ Puis continuer jusqu'à Gryth pour le vol \\ Pour sauter cette visite facultative, cocher cette étape.
 [O]Après le vol existant vers le port de Menethil, choisir manuellement *RestedXP Forever Mage AoE (A)* et sélectionner *22-26 Les Paluns Mage AoE*. \\ Y garder *Mystérieux fossile* pour Flagongut. Le guide *26-31 Bois de la Pénombre partie 2 Mage AoE* suivant propose des retours facultatifs pour les quêtes prêtes héritées de cette route avancée, dont les livraisons précédentes du bois de la Pénombre et *Le retour chez Verner*. \\ Garder *Miroir de Marie* si vous l'avez récolté pour le rendu facultatif de Viktori là-bas. \\ Cocher ce rappel une fois terminé.
 [OC]Commencer à spammer *Invocation d'eau r3* pour invoquer autant d'eau que possible avant de prendre le vol
 [OC][G 55.5,47.7 Ironforge]Aller à l'endroit indiqué

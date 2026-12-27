@@ -35,7 +35,7 @@ le tableau ci-dessous indique seulement la source de chaque type de texte.
 |---|---|
 | Instructions hors balises | glossaire manuel (`glossaire/trad/manuel/`) — 100 % des occurrences |
 | Titres de quêtes | base `questsDB_frFR` + `import_sv.py` + `import_dump.py` |
-| Noms de PNJ / objets / objets interactifs | bases frFR de Guidelime + résolution par identifiant + Wowhead Forever + dump client + glossaire |
+| Noms de PNJ / objets / objets interactifs | bases frFR de Guidelime + résolution par identifiant + Wowhead Forever + dump client + QuestieDB + glossaire |
 | Titres de guides, détails de guides | glossaire manuel — 100 % |
 
 Tous les textes des guides sont en français : instructions, titres de quêtes, noms de PNJ et d'objets.
@@ -54,6 +54,7 @@ dans `[A …]`/`[GA …]`. La progression automatique est donc strictement ident
 ```
 python3 tools/extract.py        # 1. extrait les unités à traduire + les noms FR des bases Guidelime
 python3 tools/wowhead_names.py  # 1b. complète les noms restants via la base Wowhead Forever (réseau)
+python3 tools/questie_names.py  # 1c. noms FR de la base QuestieDB Forever (réseau, tag épinglé)
 python3 tools/build_fr.py       # 2. génère l'addon FR + RAPPORT-traduction.md
 python3 tools/build_fr.py --selftest   #    auto-contrôle des heuristiques (pluriel, registre, rangs)
 python3 tools/validate.py       # 3. vérifie l'intégrité (code de sortie 1 si erreur)
@@ -90,7 +91,10 @@ manuelle ou de `correction/`) est mise au pluriel quand le guide écrit un pluri
 → « Rejetons noirs »), sauf si le nom n'en est pas un (`Capitaine Aransas`, `Le Minage pour les
 nuls`). Le dump est apparié par identifiant : son nom anglais doit être adossé à un identifiant des
 bases (`en_ids.json`), sinon l'appariement est douteux et la base reste ; Wowhead, lui, est vérifié
-par nom et passe toujours.
+par nom et passe toujours. La base QuestieDB (`machine/questie.json`) est appariée par identifiant
+elle aussi, mais elle vient **en dernier recours** : sa l10n Forever garde parfois les noms propres
+anglais (`Continuer vers Stormwind`, `Garde de Stormwind`), elle ne remplace donc que la base
+Guidelime, jamais une source vérifiée.
 
 **La main de l'homme passe avant la machine** : une entrée de `manuel/` l'emporte sur une valeur
 machine, et le build l'annonce sans échouer. Une correction manuelle de nom va dans le palier
@@ -131,6 +135,18 @@ dans cet ordre — il vérifie donc aussi les noms déjà résolus, sans `--tous
 `python3 tools/wowhead_names.py --check` compare, lui, les noms Wowhead aux noms lus dans le client
 (`machine/client.json`) et liste les divergences : écarts de capitalisation (`Une Note chiffonnée` côté
 Wowhead) et entrées client douteuses, où un objectif de quête a été pris pour un nom propre.
+
+`tools/questie_names.py` ajoute la base [QuestieDB](https://github.com/Questie/QuestieDB) comme source
+machine **hors ligne au build** : il télécharge au tag épinglé (`TAG`) la l10n frFR Forever
+(`l10n/Forever/lookup{Quests,Npcs,Items,Objects}/frFR.lua`) et les noms anglais correspondants
+(`data/Forever/forever*DB.lua`), joint par identifiant, garde les seuls noms et titres cités par les
+guides — hors clés déjà portées par une source plus prioritaire — et écrit
+`glossaire/trad/machine/questie.json`. C'est la source la moins prioritaire (première de
+`MACHINE_ORDRE`) : elle ne remplace que la base Guidelime frFR. Sa l10n Forever garde parfois les noms
+propres anglais : 8 noms où elle contredit le client sont écrasés par
+`correction/noms-verifies.json` ; là où elle contredit la base, Wowhead `/forever/` lui donne raison
+295 fois sur 297 (`glossaire/PREUVES-noms.md`). `--cache <dossier>` réutilise les fichiers téléchargés
+(défaut `/tmp/questiedb-fr`).
 
 Le client reste la référence d'affichage ; il reste nécessaire pour les sorts et les quelques PNJ absents
 de Wowhead (`Read Ley Line`, `Jenna`, `Glyx`). Deux imports complémentaires :
@@ -189,7 +205,7 @@ celle du précédent :
 
 | Palier | Contenu | Fusionné |
 |---|---|---|
-| `machine/` | `wowhead.json`, `wowhead-quetes.json`, puis `client.json`, puis `sv.json` : la référence d'affichage | en premier |
+| `machine/` | `questie.json`, puis `wowhead.json`, `wowhead-quetes.json`, puis `client.json`, puis `sv.json` : la référence d'affichage | en premier |
 | `manuel/` | traductions écrites à la main (`clauses-00.json`, `noms-05.json`…) — la main de l'homme passe avant la machine | au milieu |
 | `correction/` | `noms-verifies.json` : corrections assumées — écrase **tout**, machine comme manuel | en dernier |
 

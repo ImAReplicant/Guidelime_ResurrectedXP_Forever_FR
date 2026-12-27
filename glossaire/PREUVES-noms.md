@@ -628,3 +628,321 @@ ete interroge sur Wowhead /forever/ frFR (`nether.wowhead.com/forever/tooltip/np
 lu dans le dump) : **98 identiques, 0 different, 14 sans reponse** (identifiant absent du dump pour ce
 nom). Exemple : `npc:829` -> « Adlin Pridedrift », `npc:5114` -> « Bilban Tosslespanner », `npc:2461`
 -> « Bailey Stonemantle », `npc:7823` -> « Bera Stonehammer ».
+
+## Noms adoptés depuis QuestieDB, confirmés sur Wowhead /forever/
+
+`glossaire/trad/machine/questie.json` (`tools/questie_names.py`) est la source machine la moins
+prioritaire : il ne passe jamais devant le dump client, Wowhead ni une décision manuelle, et ne
+remplace donc que la base Guidelime frFR. Ses 297 noms divergents ont été confrontés un par un à
+Wowhead /forever/ frFR (`nether.wowhead.com/forever/tooltip/<type>/<id>?locale=frFR`) : Questie rend
+la forme du client dans 295 cas (nom de famille ou titre gardé en anglais en Forever : `Roi Magni
+Bronzebeard`, `Alchimiste Pestlezugg`), `Seal of Ascension` est confirmé par Wowhead Classic (Forever
+n'y porte pas de nom frFR) et `Corruption` est identique en anglais. Huit noms où Questie contredit
+le client — `Furlbrow's Pocket Watch`, `Furlbrow's Wardrobe`, `Prospector Stormpike`, `Stormpike's
+Request`, `Stormwind Guard`, `The Deed to Southshore`, `Warsong Outrider` (Wowhead donne la forme de la
+base) et `Stormwind Seasoning Herbs` (sans réponse) — sont écrasés par
+`correction/noms-verifies.json` (Questie les porte encore, la correction passe après). La colonne
+« Forme composée vérifiée » recopie la clé : c'est le nom anglais lui-même qui a été interrogé, et la
+colonne « Nom frFR du client » recoupe `machine/questie.json` — seule la colonne « Preuve »
+(identifiant interrogé) est neuve. La mention Wowhead dans la Preuve fait sauter le contrôle des
+bases à `selftest_preuves` : ces noms ne s'y vérifient pas.
+
+| Nom du guide | Forme composée vérifiée | Preuve | Nom frFR du client |
+|---|---|---|---|
+| `A Faded Journal Page` | A Faded Journal Page | `item:921` (Wowhead Forever) | Une vieille page de journal |
+| `Alchemist Pestlezugg` | Alchemist Pestlezugg | `npc:5594` (Wowhead Forever) | Alchimiste Pestlezugg |
+| `Anaya Dawnrunner` | Anaya Dawnrunner | `npc:3667` (Wowhead Forever) | Anaya Dawnrunner |
+| `Andre Firebeard` | Andre Firebeard | `npc:7883` (Wowhead Forever) | Andre Barbe-en-feu |
+| `Angelas Moonbreeze` | Angelas Moonbreeze | `npc:7900` (Wowhead Forever) | Angelas Moonbreeze |
+| `Annals of Darrowshire` | Annals of Darrowshire | `item:12900` (Wowhead Forever) | Annales de Darrowshire |
+| `Arch Druid Fandral Staghelm` | Arch Druid Fandral Staghelm | `npc:3516` (Wowhead Forever) | Archidruide Fandral Staghelm |
+| `Archaeologist Flagongut` | Archaeologist Flagongut | `npc:2911` (Wowhead Forever) | Archéologue Flagongut |
+| `Archmage Ansirem Runeweaver` | Archmage Ansirem Runeweaver | `npc:2543` (Wowhead Forever) | Archimage Ansirem Runeweaver |
+| `Argent Officer Pureheart` | Argent Officer Pureheart | `npc:10840` (Wowhead Forever) | Officier de l'Aube d'argent Pureheart |
+| `Ashenvale Bear` | Ashenvale Bear | `npc:3809` (Wowhead Forever) | Ours d’Ashenvale |
+| `Ashlan Stonesmirk` | Ashlan Stonesmirk | `npc:1073` (Wowhead Forever) | Ashlan Stonesmirk |
+| `Astarii Starseeker` | Astarii Starseeker | `npc:4090` (Wowhead Forever) | Astarii Starseeker |
+| `Athridas Bearmantle` | Athridas Bearmantle | `npc:2078` (Wowhead Forever) | Athridas Bearmantle |
+| `Aurora Skycaller` | Aurora Skycaller | `npc:10304` (Wowhead Forever) | Aurora Skycaller |
+| `Ayanna Everstride` | Ayanna Everstride | `npc:3596` (Wowhead Forever) | Ayanna Everstride |
+| `Bag of Water Elemental Bracers` | Bag of Water Elemental Bracers | `item:3960` (Wowhead Forever) | Sac de bracelets d'élémentaire d'eau |
+| `Balir Frosthammer` | Balir Frosthammer | `npc:713` (Wowhead Forever) | Balir Frosthammer |
+| `Barnil Stonepot` | Barnil Stonepot | `npc:716` (Wowhead Forever) | Barnil Stonepot |
+| `Baron Rivendare` | Baron Rivendare | `npc:10440` (Wowhead Forever) | Baron Rivendare |
+| `Beetix Ficklespragg` | Beetix Ficklespragg | `npc:15189` (Wowhead Forever) | Beetix Ficklespragg |
+| `Beldin Steelgrill` | Beldin Steelgrill | `npc:1376` (Wowhead Forever) | Beldin Steelgrill |
+| `Bibbly F'utzbuckle` | Bibbly F'utzbuckle | `npc:11438` (Wowhead Forever) | Bibbly F'utzbuckle |
+| `Bingles Blastenheimer` | Bingles Blastenheimer | `npc:6577` (Wowhead Forever) | Bingles Blastenheimer |
+| `Blazerunner` | Blazerunner | `npc:9376` (Wowhead Forever) | Blazerunner |
+| `Blood of Innocents` | Blood of Innocents | `item:13523` (Wowhead Forever) | Sang des innocents |
+| `Bookie Herod's Records` | Bookie Herod's Records | `object:287` (Wowhead Forever) | Archives d'Herod la Paperasse |
+| `Bookie Herod's Strongbox` | Bookie Herod's Strongbox | `object:288` (Wowhead Forever) | Coffre-fort d'Herod la Paperasse |
+| `Bor Wildmane` | Bor Wildmane | `npc:15306` (Wowhead Forever) | Bor Wildmane |
+| `Brewmeister Bilger` | Brewmeister Bilger | `npc:2705` (Wowhead Forever) | Brasseur Bilger |
+| `Brock Stoneseeker` | Brock Stoneseeker | `npc:1681` (Wowhead Forever) | Brock Stoneseeker |
+| `Brohann Caskbelly` | Brohann Caskbelly | `npc:5384` (Wowhead Forever) | Brohann Caskbelly |
+| `Captain Keelhaul` | Captain Keelhaul | `npc:2548` (Wowhead Forever) | Capitaine Keelhaul |
+| `Captain Rugelfuss` | Captain Rugelfuss | `npc:1092` (Wowhead Forever) | Capitaine Rugelfuss |
+| `Captain Steelgut` | Captain Steelgut | `npc:2769` (Wowhead Forever) | Capitaine Steelgut |
+| `Captain Stillwater` | Captain Stillwater | `npc:2550` (Wowhead Forever) | Capitaine Stillwater |
+| `Captain Stoutfist` | Captain Stoutfist | `npc:2104` (Wowhead Forever) | Capitaine Stoutfist |
+| `Captured Arko'narin` | Captured Arko'narin | `npc:11016` (Wowhead Forever) | Arko'narin capturée |
+| `Carlin Redpath` | Carlin Redpath | `npc:11063` (Wowhead Forever) | Carlin Redpath |
+| `Caz Twosprocket` | Caz Twosprocket | `npc:4941` (Wowhead Forever) | Caz Twosprocket |
+| `Chief Archaeologist Greywhisker` | Chief Archaeologist Greywhisker | `npc:2912` (Wowhead Forever) | Chef archéologue Greywhisker |
+| `Chief Engineer Bilgewhizzle` | Chief Engineer Bilgewhizzle | `npc:7407` (Wowhead Forever) | Ingénieur en chef Bilgewhizzle |
+| `Commander Althea Ebonlocke` | Commander Althea Ebonlocke | `npc:264` (Wowhead Forever) | Commandant Althea Ebonlocke |
+| `Commander Ashlam Valorfist` | Commander Ashlam Valorfist | `npc:10838` (Wowhead Forever) | Commandant Ashlam Valorfist |
+| `Corithras Moonrage` | Corithras Moonrage | `npc:3515` (Wowhead Forever) | Corithras Moonrage |
+| `Corruption` | Corruption | `item:12782` (nom identique en frFR) | Corruption |
+| `Count Remington Ridgewell` | Count Remington Ridgewell | `npc:2285` (Wowhead Forever) | Comte Remington Ridgewell |
+| `Courier Hammerfall` | Courier Hammerfall | `npc:10877` (Wowhead Forever) | Messager Hammerfall |
+| `Crank Fizzlebub` | Crank Fizzlebub | `npc:2498` (Wowhead Forever) | Crank Fizzlebub |
+| `Curgle Cranklehop` | Curgle Cranklehop | `npc:7763` (Wowhead Forever) | Curgle Cranklehop |
+| `Cyrus Therepentous` | Cyrus Therepentous | `npc:9459` (Wowhead Forever) | Cyrus Therepentous |
+| `Dal Bloodclaw` | Dal Bloodclaw | `npc:3987` (Wowhead Forever) | Dal Griffesang |
+| `Daphne Stilwell` | Daphne Stilwell | `npc:6182` (Wowhead Forever) | Daphne Stilwell |
+| `Daryn Lightwind` | Daryn Lightwind | `npc:7907` (Wowhead Forever) | Daryn Lightwind |
+| `Dashel Stonefist` | Dashel Stonefist | `npc:4961` (Wowhead Forever) | Dashel Stonefist |
+| `Delfrum Flintbeard` | Delfrum Flintbeard | `npc:6299` (Wowhead Forever) | Delfrum Flintbeard |
+| `Dendrite Starblaze` | Dendrite Starblaze | `npc:11802` (Wowhead Forever) | Dendrite Starblaze |
+| `Dinita Stonemantle` | Dinita Stonemantle | `npc:7292` (Wowhead Forever) | Dinita Stonemantle |
+| `Dirania Silvershine` | Dirania Silvershine | `npc:8583` (Wowhead Forever) | Dirania Silvershine |
+| `Doctor Draxlegauge` | Doctor Draxlegauge | `npc:2774` (Wowhead Forever) | Docteur Draxlegauge |
+| `Donova Snowden` | Donova Snowden | `npc:9298` (Wowhead Forever) | Donova Snowden |
+| `Doomrigger's Coffer` | Doomrigger's Coffer | `object:175382` (Wowhead Forever) | Coffret de Doomrigger |
+| `Dorius Stonetender` | Dorius Stonetender | `npc:8284` (Wowhead Forever) | Dorius Stonetender |
+| `Dragonmaw Catapult` | Dragonmaw Catapult | `object:1609` (Wowhead Forever) | Catapulte des Dragonmaw |
+| `Durnan Furcutter` | Durnan Furcutter | `npc:836` (Wowhead Forever) | Durnan Furcutter |
+| `Earth Sapta` | Earth Sapta | `item:6635` (Wowhead Forever) | Sapta de terre |
+| `Ebenezer Rustlocke's Corpse` | Ebenezer Rustlocke's Corpse | `object:2652` (Wowhead Forever) | Cadavre d'Ebenezer Rustlocke |
+| `Einar Stonegrip` | Einar Stonegrip | `npc:2093` (Wowhead Forever) | Einar Stonegrip |
+| `Erelas Ambersky` | Erelas Ambersky | `npc:7916` (Wowhead Forever) | Erelas Ambersky |
+| `Eridan Bluewind` | Eridan Bluewind | `npc:9116` (Wowhead Forever) | Eridan Bluewind |
+| `Evie Whirlbrew` | Evie Whirlbrew | `npc:11188` (Wowhead Forever) | Evie Whirlbrew |
+| `Falfindel Waywarder` | Falfindel Waywarder | `npc:4048` (Wowhead Forever) | Falfindel Waywarder |
+| `Fallen Hero of the Horde` | Fallen Hero of the Horde | `npc:7572` (Wowhead Forever) | Héros déchu de la Horde |
+| `Falstad Wildhammer` | Falstad Wildhammer | `npc:5635` (Wowhead Forever) | Falstad Wildhammer |
+| `Felstone Field Cauldron Key` | Felstone Field Cauldron Key | `item:13194` (Wowhead Forever) | Clé du chaudron du Champ de Felstone |
+| `Fin Fizracket` | Fin Fizracket | `npc:2486` (Wowhead Forever) | Fin Fizracket |
+| `Fine Crab Chunks` | Fine Crab Chunks | `item:12237` (Wowhead Forever) | Belle chair de crabe |
+| `Fineous Darkvire` | Fineous Darkvire | `npc:9056` (Wowhead Forever) | Fineous Darkvire |
+| `Fiora Longears` | Fiora Longears | `npc:4456` (Wowhead Forever) | Fiora Longears |
+| `Fire Sapta` | Fire Sapta | `item:6636` (Wowhead Forever) | Sapta de feu |
+| `First Witherbark Cage` | First Witherbark Cage | `object:144066` (Wowhead Forever) | Première cage Witherbark |
+| `Fizzle Brassbolts` | Fizzle Brassbolts | `npc:4454` (Wowhead Forever) | Fizzle Brassbolts |
+| `Fizzle Brassbolts' Letter` | Fizzle Brassbolts' Letter | `item:5827` (Wowhead Forever) | Lettre de Fizzle Brassbolts |
+| `Flagongut's Fossil` | Flagongut's Fossil | `item:5234` (Wowhead Forever) | Fossile de Flagongut |
+| `Fleet Master Seahorn` | Fleet Master Seahorn | `npc:2487` (Wowhead Forever) | Amiral Seahorn |
+| `Fool's Stout Report` | Fool's Stout Report | `item:5807` (Wowhead Forever) | Rapport sur la bière du sot |
+| `Fraggar Thundermantle` | Fraggar Thundermantle | `npc:7884` (Wowhead Forever) | Fraggar Thundermantle |
+| `Franclorn Forgewright` | Franclorn Forgewright | `npc:8888` (Wowhead Forever) | Franclorn Forgewright |
+| `Frankal Stonebridge` | Frankal Stonebridge | `npc:15171` (Wowhead Forever) | Frankal Stonebridge |
+| `Frostmane Headhunter` | Frostmane Headhunter | `npc:1123` (Wowhead Forever) | Chasseur de têtes Frostmane |
+| `Frostmane Hideskinner` | Frostmane Hideskinner | `npc:1122` (Wowhead Forever) | Ecorcheur Frostmane |
+| `Frostmane Troll Whelp` | Frostmane Troll Whelp | `npc:706` (Wowhead Forever) | Jeune troll Frostmane |
+| `Galen Goodward` | Galen Goodward | `npc:5391` (Wowhead Forever) | Galen Goodward |
+| `Garrick Padfoot` | Garrick Padfoot | `npc:103` (Wowhead Forever) | Garrick Padfoot |
+| `Gaxim Rustfizzle` | Gaxim Rustfizzle | `npc:4077` (Wowhead Forever) | Gaxim Rustfizzle |
+| `Gazlowe` | Gazlowe | `npc:3391` (Wowhead Forever) | Gazlowe |
+| `Geologist Larksbane` | Geologist Larksbane | `npc:15183` (Wowhead Forever) | Géologue Larksbane |
+| `Gerrig Bonegrip` | Gerrig Bonegrip | `npc:2786` (Wowhead Forever) | Gerrig Bonegrip |
+| `Ghak Healtouch` | Ghak Healtouch | `npc:1470` (Wowhead Forever) | Ghak Healtouch |
+| `Gilshalan Windwalker` | Gilshalan Windwalker | `npc:2082` (Wowhead Forever) | Gilshalan Windwalker |
+| `Ginro Hearthkindle` | Ginro Hearthkindle | `npc:7880` (Wowhead Forever) | Ginro Hearthkindle |
+| `Gizmorium Shipping Crate` | Gizmorium Shipping Crate | `object:20727` (Wowhead Forever) | Caisse pour le Bidulium |
+| `Glorin Steelbrow` | Glorin Steelbrow | `npc:1217` (Wowhead Forever) | Glorin Steelbrow |
+| `Gracina Spiritmight` | Gracina Spiritmight | `npc:7740` (Wowhead Forever) | Gracina Spiritmight |
+| `Grand Mason Marblesten` | Grand Mason Marblesten | `npc:2790` (Wowhead Forever) | Maître-maçon Marblesten |
+| `Gregor Greystone` | Gregor Greystone | `npc:10431` (Wowhead Forever) | Gregor Greystone |
+| `Grelin Whitebeard` | Grelin Whitebeard | `npc:786` (Wowhead Forever) | Grelin Whitebeard |
+| `Grelin Whitebeard's Journal` | Grelin Whitebeard's Journal | `item:2004` (Wowhead Forever) | Journal de Grelin Whitebeard |
+| `Greta Mosshoof` | Greta Mosshoof | `npc:10922` (Wowhead Forever) | Greta Mosshoof |
+| `Guarded Thunder Ale Barrel` | Guarded Thunder Ale Barrel | `object:269` (Wowhead Forever) | Tonneau de Thunder Ale gardé |
+| `Hammertoe Grez` | Hammertoe Grez | `npc:2909` (Wowhead Forever) | Hammertoe Grez |
+| `Hammertoe's Amulet` | Hammertoe's Amulet | `item:4635` (Wowhead Forever) | Amulette de Hammertoe |
+| `Hands Springsprocket` | Hands Springsprocket | `npc:6782` (Wowhead Forever) | Hands Springsprocket |
+| `Hansel Heavyhands` | Hansel Heavyhands | `npc:14627` (Wowhead Forever) | Hansel Heavyhands |
+| `Haughty Modiste` | Haughty Modiste | `npc:15165` (Wowhead Forever) | Modiste arrogante |
+| `Helendis Riverhorn` | Helendis Riverhorn | `npc:9562` (Wowhead Forever) | Helendis Riverhorn |
+| `Helene Peltskinner` | Helene Peltskinner | `npc:6306` (Wowhead Forever) | Helene Peltskinner |
+| `Heralath Fallowbrook` | Heralath Fallowbrook | `npc:4510` (Wowhead Forever) | Heralath Fallowbrook |
+| `Herald Moonstalker` | Herald Moonstalker | `npc:10878` (Wowhead Forever) | Héraut Moonstalker |
+| `Herod` | Herod | `npc:3975` (Wowhead Forever) | Herod |
+| `High Inquisitor Whitemane` | High Inquisitor Whitemane | `npc:3977` (Wowhead Forever) | Grand Inquisiteur Whitemane |
+| `High Interrogator Gerstahn` | High Interrogator Gerstahn | `npc:9018` (Wowhead Forever) | Grand Interrogateur Gerstahn |
+| `High Tinker Mekkatorque` | High Tinker Mekkatorque | `npc:7937` (Wowhead Forever) | Grand Bricoleur Mekkatorque |
+| `Hornizz Brimbuzzle` | Hornizz Brimbuzzle | `npc:6019` (Wowhead Forever) | Hornizz Brimbuzzle |
+| `Howin Kindfeather` | Howin Kindfeather | `npc:11810` (Wowhead Forever) | Howin Kindfeather |
+| `Islen Waterseer` | Islen Waterseer | `npc:5901` (Wowhead Forever) | Islen Waterseer |
+| `Jadefire Felsworn` | Jadefire Felsworn | `npc:7109` (Wowhead Forever) | Lige de la corruption Jadefeu |
+| `Jalinda Sprig` | Jalinda Sprig | `npc:9561` (Wowhead Forever) | Jalinda Sprig |
+| `Janice Felstone` | Janice Felstone | `npc:10778` (Wowhead Forever) | Janice Felstone |
+| `Jaron Stoneshaper` | Jaron Stoneshaper | `npc:10301` (Wowhead Forever) | Jaron Stoneshaper |
+| `Jer'kai Moonweaver` | Jer'kai Moonweaver | `npc:7957` (Wowhead Forever) | Jer'kai Moonweaver |
+| `Jessica Redpath` | Jessica Redpath | `npc:11629` (Wowhead Forever) | Jessica Redpath |
+| `Jessir Moonbow` | Jessir Moonbow | `npc:11019` (Wowhead Forever) | Jessir Moonbow |
+| `Jhordy Lapforge` | Jhordy Lapforge | `npc:14743` (Wowhead Forever) | Jhordy Lapforge |
+| `Jitters` | Jitters | `npc:288` (Wowhead Forever) | La Tremblotte |
+| `Joseph Redpath's Monument` | Joseph Redpath's Monument | `object:176145` (Wowhead Forever) | Monument de Joseph Redpath |
+| `Kaela Shadowspear` | Kaela Shadowspear | `npc:4080` (Wowhead Forever) | Kaela Shadowspear |
+| `Karna Remtravel` | Karna Remtravel | `npc:9618` (Wowhead Forever) | Karna Remtravel |
+| `Kelek Skykeeper` | Kelek Skykeeper | `npc:10920` (Wowhead Forever) | Kelek Skykeeper |
+| `Kerlonian Evershade` | Kerlonian Evershade | `npc:11218` (Wowhead Forever) | Kerlonian Evershade |
+| `Khara Deepwater` | Khara Deepwater | `npc:1684` (Wowhead Forever) | Khara Deepwater |
+| `Kindal Moonweaver` | Kindal Moonweaver | `npc:7956` (Wowhead Forever) | Kindal Moonweaver |
+| `King Magni Bronzebeard` | King Magni Bronzebeard | `npc:2784` (Wowhead Forever) | Roi Magni Bronzebeard |
+| `Kirsta Deepshadow` | Kirsta Deepshadow | `npc:11610` (Wowhead Forever) | Kirsta Deepshadow |
+| `Klaven Mortwake's Journal` | Klaven Mortwake's Journal | `item:7908` (Wowhead Forever) | Journal de Klaven Mortwake |
+| `Klockmort Spannerspan` | Klockmort Spannerspan | `npc:6169` (Wowhead Forever) | Klockmort Spannerspan |
+| `Knot Thimblejack` | Knot Thimblejack | `npc:14338` (Wowhead Forever) | Knot Thimblejack |
+| `Kor'gresh Coldrage` | Kor'gresh Coldrage | `npc:2793` (Wowhead Forever) | Kor'gresh Coldrage |
+| `Kravel Koalbeard` | Kravel Koalbeard | `npc:4452` (Wowhead Forever) | Kravel Koalbeard |
+| `Krom Stoutarm` | Krom Stoutarm | `npc:6294` (Wowhead Forever) | Krom Stoutarm |
+| `Krom Stoutarm's Treasure` | Krom Stoutarm's Treasure | `item:8027` (Wowhead Forever) | Trésor de Krom Stoutarm |
+| `Kurdram Stonehammer` | Kurdram Stonehammer | `npc:6297` (Wowhead Forever) | Kurdram Stonehammer |
+| `Laden Dew Gland` | Laden Dew Gland | `item:8428` (Wowhead Forever) | Glande de rosée remplie |
+| `Lady Jaina Proudmoore` | Lady Jaina Proudmoore | `npc:4968` (Wowhead Forever) | Dame Jaina Proudmoore |
+| `Laris Geardawdle` | Laris Geardawdle | `npc:9616` (Wowhead Forever) | Laris Geardawdle |
+| `Latronicus Moonspear` | Latronicus Moonspear | `npc:7877` (Wowhead Forever) | Latronicus Moonspear |
+| `Layo Starstrike` | Layo Starstrike | `npc:13220` (Wowhead Forever) | Layo Starstrike |
+| `Ley Hunter` | Ley Hunter | `npc:4685` (Wowhead Forever) | Chasseur Ley |
+| `Librarian Mae Paledust` | Librarian Mae Paledust | `npc:3979` (Wowhead Forever) | Bibliothécaire Mae Paledust |
+| `Lieutenant Fangore` | Lieutenant Fangore | `npc:703` (Wowhead Forever) | Lieutenant Fangore |
+| `Liladris Moonriver` | Liladris Moonriver | `npc:11219` (Wowhead Forever) | Liladris Moonriver |
+| `Liv Rizzlefix` | Liv Rizzlefix | `npc:8496` (Wowhead Forever) | Liv Rizzlefix |
+| `Lomac Gearstrip` | Lomac Gearstrip | `npc:4081` (Wowhead Forever) | Lomac Gearstrip |
+| `Longbraid the Grim` | Longbraid the Grim | `npc:1071` (Wowhead Forever) | Longbraid le Macabre |
+| `Longtooth Runner` | Longtooth Runner | `npc:5286` (Wowhead Forever) | Messager Longues-dents |
+| `Lookout Captain Lolo Longstriker` | Lookout Captain Lolo Longstriker | `npc:14634` (Wowhead Forever) | Capitaine de guet Lolo Longstriker |
+| `Lord Ello Ebonlocke` | Lord Ello Ebonlocke | `npc:263` (Wowhead Forever) | Seigneur Ello Ebonlocke |
+| `Lord Falconcrest` | Lord Falconcrest | `npc:2597` (Wowhead Forever) | Seigneur Falconcrest |
+| `Lost Thunderbrew Recipe` | Lost Thunderbrew Recipe | `item:11312` (Wowhead Forever) | Recette perdue de la Thunderbrew |
+| `Lothos Riftwaker` | Lothos Riftwaker | `npc:14387` (Wowhead Forever) | Lothos Riftwaker |
+| `Lucien Tosselwrench` | Lucien Tosselwrench | `npc:2920` (Wowhead Forever) | Lucien Tosselwrench |
+| `Magistrate Solomon` | Magistrate Solomon | `npc:344` (Wowhead Forever) | Magistrat Solomon |
+| `Magregan Deepshadow` | Magregan Deepshadow | `npc:2932` (Wowhead Forever) | Magregan Deepshadow |
+| `Mardant Strongoak` | Mardant Strongoak | `npc:3597` (Wowhead Forever) | Mardant Strongoak |
+| `Marek Ironheart` | Marek Ironheart | `npc:1154` (Wowhead Forever) | Marek Ironheart |
+| `Marez Cowl` | Marez Cowl | `npc:2783` (Wowhead Forever) | Marez Cowl |
+| `Marin Noggenfogger` | Marin Noggenfogger | `npc:7564` (Wowhead Forever) | Marin Noggenfogger |
+| `Marlene Redpath` | Marlene Redpath | `npc:10927` (Wowhead Forever) | Marlene Redpath |
+| `Marshal Redpath` | Marshal Redpath | `npc:2263` (Wowhead Forever) | Maréchal Redpath |
+| `Marshal Windsor's Lost Information` | Marshal Windsor's Lost Information | `item:11464` (Wowhead Forever) | Les informations égarées du maréchal Windsor |
+| `Marvon Rivetseeker` | Marvon Rivetseeker | `npc:7771` (Wowhead Forever) | Marvon Rivetseeker |
+| `Master Mechanic Castpipe` | Master Mechanic Castpipe | `npc:7950` (Wowhead Forever) | Maître mécanicien Castpipe |
+| `Master Smith Burninate` | Master Smith Burninate | `npc:14624` (Wowhead Forever) | Maître forgeron Burninate |
+| `Maxwort Uberglint` | Maxwort Uberglint | `npc:9536` (Wowhead Forever) | Maxwort Uberglint |
+| `Mayara Brightwing` | Mayara Brightwing | `npc:9565` (Wowhead Forever) | Mayara Brightwing |
+| `Mekgineer Thermaplugg` | Mekgineer Thermaplugg | `npc:7800` (Wowhead Forever) | Mekgénieur Thermaplugg |
+| `Melithar Staghelm` | Melithar Staghelm | `npc:2077` (Wowhead Forever) | Melithar Staghelm |
+| `Menara Voidrender` | Menara Voidrender | `npc:6266` (Wowhead Forever) | Menara Voidrender |
+| `Merrin Rockweaver` | Merrin Rockweaver | `npc:1076` (Wowhead Forever) | Merrin Rockweaver |
+| `Mistina Steelshield` | Mistina Steelshield | `npc:14723` (Wowhead Forever) | Mistina Steelshield |
+| `Monument of Franclorn Forgewright` | Monument of Franclorn Forgewright | `object:164689` (Wowhead Forever) | Monument de Franclorn Forgewright |
+| `Moon Over the Vale` | Moon Over the Vale | `object:57` (Wowhead Forever) | Lune surplombant la Vallée |
+| `Motley Garmason` | Motley Garmason | `npc:1074` (Wowhead Forever) | Motley Garmason |
+| `Mountaineer Barleybrew` | Mountaineer Barleybrew | `npc:1959` (Wowhead Forever) | Montagnard Barleybrew |
+| `Mountaineer Cobbleflint` | Mountaineer Cobbleflint | `npc:1089` (Wowhead Forever) | Montagnard Cobbleflint |
+| `Mountaineer Pebblebitty` | Mountaineer Pebblebitty | `npc:3836` (Wowhead Forever) | Montagnarde Pebblebitty |
+| `Muiredon Battleforge` | Muiredon Battleforge | `npc:6178` (Wowhead Forever) | Muiredon Battleforge |
+| `Mulgris Deepriver` | Mulgris Deepriver | `npc:10739` (Wowhead Forever) | Mulgris Deepriver |
+| `Myriam Moonsinger` | Myriam Moonsinger | `npc:12866` (Wowhead Forever) | Myriam Moonsinger |
+| `Mysterious Artifact` | Mysterious Artifact | `item:10442` (Wowhead Forever) | Artefact mystérieux |
+| `Noggle Ficklespragg` | Noggle Ficklespragg | `npc:15190` (Wowhead Forever) | Noggle Ficklespragg |
+| `Nori Pridedrift` | Nori Pridedrift | `npc:12738` (Wowhead Forever) | Nori Pridedrift |
+| `Noxxion` | Noxxion | `npc:13282` (Wowhead Forever) | Noxxion |
+| `Oglethorpe Obnoticus` | Oglethorpe Obnoticus | `npc:7406` (Wowhead Forever) | Oglethorpe Obnoticus |
+| `Orendil Broadleaf` | Orendil Broadleaf | `npc:3847` (Wowhead Forever) | Orendil Broadleaf |
+| `Ormer Ironbraid` | Ormer Ironbraid | `npc:1078` (Wowhead Forever) | Ormer Ironbraid |
+| `Orphan Matron Nightingale` | Orphan Matron Nightingale | `npc:14450` (Wowhead Forever) | Directrice de l'orphelinat Nightingale |
+| `Ozzie Togglevolt` | Ozzie Togglevolt | `npc:1268` (Wowhead Forever) | Ozzie Togglevolt |
+| `Pamela Redpath` | Pamela Redpath | `npc:10926` (Wowhead Forever) | Pamela Redpath |
+| `Pelturas Whitemoon` | Pelturas Whitemoon | `npc:3894` (Wowhead Forever) | Pelturas Whitemoon |
+| `Pilot Bellowfiz` | Pilot Bellowfiz | `npc:1378` (Wowhead Forever) | Pilote Bellowfiz |
+| `Pilot Hammerfoot` | Pilot Hammerfoot | `npc:1960` (Wowhead Forever) | Pilote Hammerfoot |
+| `Pilot Longbeard` | Pilot Longbeard | `npc:2092` (Wowhead Forever) | Pilote Longbeard |
+| `Pilot Stonegear` | Pilot Stonegear | `npc:1377` (Wowhead Forever) | Pilote Stonegear |
+| `Princess Moira Bronzebeard` | Princess Moira Bronzebeard | `npc:8929` (Wowhead Forever) | Princesse Moira Bronzebeard |
+| `Professor Phizzlethorpe` | Professor Phizzlethorpe | `npc:2768` (Wowhead Forever) | Professeur Phizzlethorpe |
+| `Prospector Ironboot` | Prospector Ironboot | `npc:10460` (Wowhead Forever) | Prospecteur Ironboot |
+| `Quintis Jonespyre` | Quintis Jonespyre | `npc:7879` (Wowhead Forever) | Quintis Jonespyre |
+| `Raedon Duskstriker` | Raedon Duskstriker | `npc:14725` (Wowhead Forever) | Raedon Duskstriker |
+| `Raene Wolfrunner` | Raene Wolfrunner | `npc:3691` (Wowhead Forever) | Raene Wolfrunner |
+| `Razzle Sprysprocket` | Razzle Sprysprocket | `npc:1269` (Wowhead Forever) | Razzle Sprysprocket |
+| `Redpath's Shield` | Redpath's Shield | `item:12955` (Wowhead Forever) | Bouclier de Redpath |
+| `Remains of Trey Lightforge` | Remains of Trey Lightforge | `npc:11020` (Wowhead Forever) | Cadavre de Trey Lightforge |
+| `Rhag Garmason` | Rhag Garmason | `npc:1075` (Wowhead Forever) | Rhag Garmason |
+| `Rizzle's Unguarded Plans` | Rizzle's Unguarded Plans | `object:20805` (Wowhead Forever) | Plans de Rizzle |
+| `Roetten Stonehammer` | Roetten Stonehammer | `npc:5637` (Wowhead Forever) | Roetten Stonehammer |
+| `Rudra Amberstill` | Rudra Amberstill | `npc:1265` (Wowhead Forever) | Rudra Amberstill |
+| `Rumbleshot's Ammo` | Rumbleshot's Ammo | `item:13850` (Wowhead Forever) | Munitions de Rumbleshot |
+| `Rutgar Glyphshaper` | Rutgar Glyphshaper | `npc:15170` (Wowhead Forever) | Rutgar Glyphshaper |
+| `Ryedol's Lucky Pick` | Ryedol's Lucky Pick | `item:4616` (Wowhead Forever) | Piolet porte-bonheur de Ryedol |
+| `Sandfury Executioner` | Sandfury Executioner | `npc:7274` (Wowhead Forever) | Bourreau Sandfury |
+| `Scholar Runethorn` | Scholar Runethorn | `npc:14374` (Wowhead Forever) | Erudite Runethorn |
+| `Scorched Basilisk` | Scorched Basilisk | `npc:4041` (Wowhead Forever) | Basilic cramoisi |
+| `Scrap Metal` | Scrap Metal | `item:4630` (Wowhead Forever) | Morceaux de métal |
+| `Seal of Ascension` | Seal of Ascension | `item:12344` (Wowhead Classic : Forever ne porte pas de nom frFR) | Sceau d'ascension |
+| `Second Witherbark Cage` | Second Witherbark Cage | `object:144067` (Wowhead Forever) | Deuxième cage Witherbark |
+| `Secret Plans: Fiery Flux` | Secret Plans: Fiery Flux | `item:18922` (Wowhead Forever) | Plans secrets : Flux embrasé |
+| `Security Chief Bilgewhizzle` | Security Chief Bilgewhizzle | `npc:7882` (Wowhead Forever) | Chef de la sécurité Bilgewhizzle |
+| `Senior Surveyor Fizzledowser` | Senior Surveyor Fizzledowser | `npc:7724` (Wowhead Forever) | Grand Géomètre Fizzledowser |
+| `Sentinel Arynia Cloudsbreak` | Sentinel Arynia Cloudsbreak | `npc:3519` (Wowhead Forever) | Sentinelle Arynia Cloudsbreak |
+| `Sentinel Dalia Sunblade` | Sentinel Dalia Sunblade | `npc:8396` (Wowhead Forever) | Sentinelle Dalia Sunblade |
+| `Sentinel Elissa Starbreeze` | Sentinel Elissa Starbreeze | `npc:3657` (Wowhead Forever) | Sentinelle Elissa Starbreeze |
+| `Sentinel Kyra Starsong` | Sentinel Kyra Starsong | `npc:2081` (Wowhead Forever) | Sentinelle Kyra Starsong |
+| `Sentinel Melyria Frostshadow` | Sentinel Melyria Frostshadow | `npc:3880` (Wowhead Forever) | Sentinelle Melyria Frostshadow |
+| `Sentinel Velene Starstrike` | Sentinel Velene Starstrike | `npc:3885` (Wowhead Forever) | Sentinelle Velene Starstrike |
+| `Shadow Hunter Knife` | Shadow Hunter Knife | `item:5040` (Wowhead Forever) | Couteau de chasseur d'ombre |
+| `Shadow Lord Fel'dan` | Shadow Lord Fel'dan | `npc:9517` (Wowhead Forever) | Seigneur des ténèbres Fel'dan |
+| `Shadow Lord Fel'dan's Head` | Shadow Lord Fel'dan's Head | `item:13207` (Wowhead Forever) | Tête du Seigneur des ténèbres Fel'dan |
+| `Shandris Feathermoon` | Shandris Feathermoon | `npc:3936` (Wowhead Forever) | Shandris Feathermoon |
+| `Shay Leafrunner` | Shay Leafrunner | `npc:7774` (Wowhead Forever) | Shay Leafrunner |
+| `Shindrell Swiftfire` | Shindrell Swiftfire | `npc:3845` (Wowhead Forever) | Shindrell Swiftfire |
+| `Sigrun Ironhew` | Sigrun Ironhew | `npc:2860` (Wowhead Forever) | Sigrun Ironhew |
+| `Skeleton Key` | Skeleton Key | `item:13704` (Wowhead Forever) | Clé squelette |
+| `Skullsplitter Fetish` | Skullsplitter Fetish | `item:2466` (Wowhead Forever) | Fétiche Skullsplitter |
+| `Smeed Scrabblescrew` | Smeed Scrabblescrew | `npc:11596` (Wowhead Forever) | Smeed Scrabblescrew |
+| `Spark Nilminer` | Spark Nilminer | `npc:9272` (Wowhead Forever) | Spark Nilminer |
+| `Spigot Operator Luglunket` | Spigot Operator Luglunket | `npc:7408` (Wowhead Forever) | Opérateur du robinet Luglunket |
+| `Sprinkle` | Sprinkle | `npc:7583` (Wowhead Forever) | Sprinkle |
+| `Sprogger` | Sprogger | `npc:2594` (Wowhead Forever) | Sprogger |
+| `Sputtervalve` | Sputtervalve | `npc:3442` (Wowhead Forever) | Sputtervalve |
+| `Stalvan Mistmantle` | Stalvan Mistmantle | `npc:315` (Wowhead Forever) | Stalvan Mistmantle |
+| `Sten Stoutarm` | Sten Stoutarm | `npc:658` (Wowhead Forever) | Sten Stoutarm |
+| `Symbol of Lost Honor` | Symbol of Lost Honor | `item:14625` (Wowhead Forever) | Symbole de l’honneur perdu |
+| `Syral Bladeleaf` | Syral Bladeleaf | `npc:2083` (Wowhead Forever) | Syral Bladeleaf |
+| `Talin Keeneye` | Talin Keeneye | `npc:714` (Wowhead Forever) | Talin Keeneye |
+| `Tallonkai Swiftroot` | Tallonkai Swiftroot | `npc:3567` (Wowhead Forever) | Tallonkai Swiftroot |
+| `Taronn Redfeather` | Taronn Redfeather | `npc:10921` (Wowhead Forever) | Taronn Redfeather |
+| `Tarrel Rockweaver` | Tarrel Rockweaver | `npc:2096` (Wowhead Forever) | Tarrel Rockweaver |
+| `Tenaron Stormgrip` | Tenaron Stormgrip | `npc:3514` (Wowhead Forever) | Tenaron Stormgrip |
+| `The Sparklematic 5200` | The Sparklematic 5200 | `object:142487` (Wowhead Forever) | Le Décapeur 5200 |
+| `Third Witherbark Cage` | Third Witherbark Cage | `object:144068` (Wowhead Forever) | Troisième cage Witherbark |
+| `Thyn'tel Bladeweaver` | Thyn'tel Bladeweaver | `npc:8026` (Wowhead Forever) | Thyn'tel Bladeweaver |
+| `Tinkee's Letter` | Tinkee's Letter | `item:12438` (Wowhead Forever) | Lettre de Tinkee |
+| `Tiza Battleforge` | Tiza Battleforge | `npc:6179` (Wowhead Forever) | Tiza Battleforge |
+| `Torwa Pathfinder` | Torwa Pathfinder | `npc:9619` (Wowhead Forever) | Torwa Pathfinder |
+| `Trenton Lighthammer` | Trenton Lighthammer | `npc:7804` (Wowhead Forever) | Trenton Lighthammer |
+| `Treshala Fallowbrook` | Treshala Fallowbrook | `npc:4521` (Wowhead Forever) | Treshala Fallowbrook |
+| `Troyas Moonbreeze` | Troyas Moonbreeze | `npc:7764` (Wowhead Forever) | Troyas Moonbreeze |
+| `Tyrande Whisperwind` | Tyrande Whisperwind | `npc:7999` (Wowhead Forever) | Tyrande Whisperwind |
+| `Ulfir Ironbeard` | Ulfir Ironbeard | `npc:5516` (Wowhead Forever) | Ulfir Ironbeard |
+| `Umi Rumplesnicker` | Umi Rumplesnicker | `npc:10305` (Wowhead Forever) | Umi Rumplesnicker |
+| `Unguarded Thunder Ale Barrel` | Unguarded Thunder Ale Barrel | `object:270` (Wowhead Forever) | Tonneau de Thunder Ale non gardé |
+| `Vahlarriel Demonslayer` | Vahlarriel Demonslayer | `npc:5642` (Wowhead Forever) | Vahlarriel Demonslayer |
+| `Vestia Moonspear` | Vestia Moonspear | `npc:7878` (Wowhead Forever) | Vestia Moonspear |
+| `Violet Tragan` | Violet Tragan | `item:8526` (Wowhead Forever) | Tragan violet |
+| `Wanted Poster: Deathclasp` | Wanted Poster: Deathclasp | `object:180448` (Wowhead Forever) | Avis de recherche : Poigne-de-mort |
+| `Wharfmaster Lozgil` | Wharfmaster Lozgil | `npc:4631` (Wowhead Forever) | Maître Lozgil |
+| `William Pestle` | William Pestle | `npc:253` (Wowhead Forever) | William Pestle |
+| `Windcaller Proudhorn` | Windcaller Proudhorn | `npc:15191` (Wowhead Forever) | Imploratrice céleste Proudhorn |
+| `Wizzle Brassbolts` | Wizzle Brassbolts | `npc:4453` (Wowhead Forever) | Wizzle Brassbolts |
+| `Wrecked Row Boat` | Wrecked Row Boat | `object:164909` (Wowhead Forever) | Epave de barque |
+| `Wynd Nightchaser` | Wynd Nightchaser | `npc:11079` (Wowhead Forever) | Wynd Nightchaser |
+| `Xiggs Fuselighter` | Xiggs Fuselighter | `npc:8517` (Wowhead Forever) | Xiggs Fuselighter |
+| `Zamael Lunthistle` | Zamael Lunthistle | `npc:8436` (Wowhead Forever) | Zamael Lunthistle |
+| `Zenn Foulhoof` | Zenn Foulhoof | `npc:2150` (Wowhead Forever) | Zenn Foulhoof |
+| `Ziz Fizziks` | Ziz Fizziks | `npc:4201` (Wowhead Forever) | Ziz Fizziks |
+| `Zorbin Fandazzle` | Zorbin Fandazzle | `npc:14637` (Wowhead Forever) | Zorbin Fandazzle |

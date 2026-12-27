@@ -16,17 +16,17 @@ Guidelime.registerGuide([==[
 [OC][G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1459 Des réactifs pour les Récupérateurs]
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Accepter [QA1466 Des réactifs pour les Récupérateurs]
 [OC][G 47.83,61.82,90 Desolace]Se rendre à *Hornizz*, au cimetière des kodos
-[G 47.83,61.82 Desolace]Parler à *Hornizz Razzkankan* \\ Accepter [QA6134 Chasse à l'ectoplasme]
+[G 47.83,61.82 Desolace]Parler à *Hornizz Brimbuzzle* \\ Accepter [QA6134 Chasse à l'ectoplasme]
 [G 36.23,79.25 Desolace]Parler à *Uthek la Sage* \\ Rendre [QT1373 Ongeku] \\ Accepter [QA1374 Khan Jehn]
-[A Warlock][O]Canaliser *Rubis de Felhas* sur un *Chasseur tellurique*, *Mange-mana* ou *Chasseur de mages* juste avant qu'il meure \\ [QC4962,1 Un éclat de gangrechien][UI12647-]
+[A Warlock][O]Canaliser *Rubis de Felhas* sur un *Chasseur Ley*, *Mange-mana* ou *Chasseur de mages* juste avant qu'il meure \\ [QC4962,1 Un éclat de gangrechien][UI12647-]
 [G 53.6,77.6,70 Desolace][G 48.8,77.6,70 Desolace][G 51.72,83.92 Desolace]Tuer *Chasseurs telluriques*, *Manges-mana* et *Chasseurs de mages*. Les fouiller pour leurs *Cerveaux* \\ Tuer *Soeurs du Néant*, *Vierges du Néant* et *Ensorceleuses du Néant*. Les fouiller pour leurs *Ailes* \\ Tuer *Capitaines de la Garde funeste*. Les fouiller pour leur *Sang* \\ Prioriser *Capitaines de la Garde funeste*, leur respawn peut être long. Les *Gardes funestes* normaux ne lâchent pas *Sang*. Vous pouvez aussi demander à quelqu'un de vous inviter pour changer de layer \\ [QC1466,1 Des réactifs pour les Récupérateurs] \\ [QC1466,2 Des réactifs pour les Récupérateurs] \\ [QC1466,3 Des réactifs pour les Récupérateurs]
 [OC]Tuer *Ravageurs morts-vivant* \\ [QC261,1 Sur le chemin écarlate]
 [G 64,91.7 Desolace]Utiliser *Caisse d'aimants fantômes* au val des Ossements, entre les deux squelettes géants \\ Tuer les *Spectres de centaure* qui en apparaissent. Les fouiller pour leur *Fantôms-o-plasme* \\ [QC6134,1 Chasse à l'ectoplasme]
 [G 64,91.7,70 Desolace]Tuer *Ravageurs morts-vivant* \\ [QC261,1 Sur le chemin écarlate]
 [G 65.94,80.4 Desolace]Tuer *Khan Jehn*. Le fouiller pour sa *Tête* \\ [QC1374,1 Khan Jehn]
-[A Softcore][O][G 47.83,61.82 Desolace]Parler à *Hornizz Razzkankan* \\ Rendre [QT6134 Chasse à l'ectoplasme]
+[A Softcore][O][G 47.83,61.82 Desolace]Parler à *Hornizz Brimbuzzle* \\ Rendre [QT6134 Chasse à l'ectoplasme]
 [G 36.23,79.25 Desolace]Parler à *Uthek la Sage* \\ Rendre [QT1374 Khan Jehn]
-[A Hardcore][O][G 47.83,61.82 Desolace]Parler à *Hornizz Razzkankan* \\ Rendre [QT6134 Chasse à l'ectoplasme]
+[A Hardcore][O][G 47.83,61.82 Desolace]Parler à *Hornizz Brimbuzzle* \\ Rendre [QT6134 Chasse à l'ectoplasme]
 [A Softcore][OC][G 41.13,91.72,50 Desolace]Passer par ce point de passage
 [A Softcore][OC][G 45.8,3.9 Feralas]Se rendre à Feralas
 [OC]Abandonner Chasse à l'ectoplasme si vous ne l'avez pas terminée \\ (si Guidelime réaffiche la ligne précédente qui accepte *Chasse à l'ectoplasme* après que vous l'ayez abandonnée : cocher cette ligne)
@@ -42,9 +42,9 @@ Guidelime.registerGuide([==[
 [A Hunter][O][L 54.07,32.21 Tanaris]Lancer *Apprivoiser une bête* sur un *Scorpide chasseur* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 6)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php
 [A Hunter][O][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Abandonner *Scorpide chasseur* \\ Reprendre votre familier principal[TAR9985-]
 [G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes
-[G 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Accepter [QA1106 Martek l'Exilé]
-[O][L 78.14,77.12 Thousand Needles]Parler à *Lachnouf Zéboulon* \\ Rendre [QT1107 Les nageoires incrustées]
-[G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Rendre [QT1117 Des rumeurs pour Kravel] \\ Accepter [QA1118 Retour à Baie-du-Butin]
+[G 78.06,77.13 Thousand Needles]Parler à *Fizzle Brassbolts* \\ Accepter [QA1106 Martek l'Exilé]
+[O][L 78.14,77.12 Thousand Needles]Parler à *Wizzle Brassbolts* \\ Rendre [QT1107 Les nageoires incrustées]
+[G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbeard* \\ Rendre [QT1117 Des rumeurs pour Kravel] \\ Accepter [QA1118 Retour à Baie-du-Butin]
 [G 80.33,76.1 Thousand Needles]Parler à *Razzeric* \\ Rendre [QT1187 Les trucs de Razzeric] \\ Accepter [QA1188 La sécurité d'abord]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ (à partir du niveau 40)
 [A Druid][OC][L 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 40)[TAR12042-]

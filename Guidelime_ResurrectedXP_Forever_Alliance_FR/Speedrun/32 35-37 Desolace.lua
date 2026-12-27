@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D Route speedrun RestedXP Forever (sans donjons), 1-60. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]
 [NX 36-38 Vallée de Strangleronce II]
-[G 67.91,17.5,25 Ironforge][G 69.93,21.25 Ironforge]Parler à *Roetten Martel-de-pierre* \\ *Roetten Martel-de-pierre* patrouille dans la salle des Explorateurs \\ Accepter [QA1453 Les affaires de Récupérateurs SA en Désolace]
+[G 67.91,17.5,25 Ironforge][G 69.93,21.25 Ironforge]Parler à *Roetten Stonehammer* \\ *Roetten Stonehammer* patrouille dans la salle des Explorateurs \\ Accepter [QA1453 Les affaires de Récupérateurs SA en Désolace]
 [A Warrior][OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Austrivage[TAR1573-]
 [A Warrior][G 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ Rendre [QT1791 La Vigie des vents] \\ Accepter [QA1712 Cyclonien]
 [A Warrior][G 80.5,66.92 Alterac Mountains]Parler à *Bath'rah la Vigie des vents* \\ Accepter [QA1712 Cyclonien]
@@ -30,7 +30,7 @@ Guidelime.registerGuide([==[
 [G 66.52,7.91 Desolace]Parler à *Frère Anton* \\ Accepter [QA261 Sur le chemin écarlate]
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1453 Les affaires de Récupérateurs SA en Désolace] \\ Accepter [QA1458 Des réactifs pour les Récupérateurs] \\ Accepter [QA1454 L'épave de Karnitol]
 [G 66.74,10.87 Desolace][G 66.66,10.94 Desolace]Parler à *Caporal Melkins* et *Capitaine Pentigast* \\ Accepter [QA1387 La prime aux centaures] \\ Accepter [QA1382 Une étrange alliance]
-[G 66.44,11.81 Desolace]Parler à *Vahlarriel Tueur-de-démons* \\ Accepter [QA1437 La recherche de Vahlarriel]
+[G 66.44,11.81 Desolace]Parler à *Vahlarriel Demonslayer* \\ Accepter [QA1437 La recherche de Vahlarriel]
 [G 72.51,17.93 Desolace]Tuer *Satyres Fielfurie*. Les fouiller pour leurs *Griffes* et *Cornes* \\ [QC1458,1 Des réactifs pour les Récupérateurs] \\ [QC1458,2 Des réactifs pour les Récupérateurs]
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1458 Des réactifs pour les Récupérateurs] \\ Accepter [QA1459 Des réactifs pour les Récupérateurs]
 [OC]Tuer *Scorpashis mordeurs* et *Flagellants scorpashis*. Les fouiller pour leur *Venin* \\ Tuer *Vieux kodos*. Les fouiller pour leurs *Peaux* \\ Vous devrez peut-être tuer *Basilics Mâchesables* pour forcer l'apparition de *Scorpashis mordeurs* et *Flagellants scorpashis* \\ [QC1459,1 Des réactifs pour les Récupérateurs] \\ [QC1459,2 Des réactifs pour les Récupérateurs]
@@ -42,7 +42,7 @@ Guidelime.registerGuide([==[
 [A Warlock][OC]Se buffer avec *Respiration interminable*
 [A Shaman][A IT17057][OC]Se buffer avec *Respiration aquatique*
 [G 33.2,31.6 Desolace]Tuer *Pinceurs Claquesecs* et *Rampants Claquesecs*. Les fouiller pour *Clé d'argent de Rackmore* \\ [QC6161,1 Revendiquer le trésor de Rackmore !]
-[G 60.86,61.86 Desolace]Parler à *Smeed Fouillevis* \\ Accepter [QA5561 Le rassemblement des kodos]
+[G 60.86,61.86 Desolace]Parler à *Smeed Scrabblescrew* \\ Accepter [QA5561 Le rassemblement des kodos]
 [G 69.4,73.4 Desolace]Tuer *Centaures Magram*. Les fouiller pour leurs *Oreilles* \\ Continuer à tuer *Centaures Magram* jusqu'à atteindre la réputation *amicale* avec les centaures du clan Gelkis \\ [QC1387,1 La prime aux centaures] \\ [QC1382,1 Une étrange alliance]
 [G 69.4,73.4 Desolace]Fouiller *Oreilles de centaure* sur les centaures Magram. [QC1387,1 La prime aux centaures]
 [G 64,91.7,70 Desolace]Tuer *Ravageurs morts-vivant* \\ [QC261,1 Sur le chemin écarlate]
@@ -52,9 +52,9 @@ Guidelime.registerGuide([==[
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Nijel's Point] \\ Acheter nourriture/eau si nécessaire
 [G 66.52,7.91 Desolace]Parler à *Frère Anton* \\ Rendre [QT261 Sur le chemin écarlate] \\ Accepter [QA1052 Sur le chemin écarlate]
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1455 L'épave de Karnitol] \\ Accepter [QA1456 L'épave de Karnitol]
-[G 66.44,11.81 Desolace]Parler à *Vahlarriel Tueur-de-démons* \\ Rendre [QT1465 La recherche de Vahlarriel] \\ Accepter [QA1438 La recherche de Vahlarriel] \\ Accepter [QA97284 La vengeance de Vahlarriel]
+[G 66.44,11.81 Desolace]Parler à *Vahlarriel Demonslayer* \\ Rendre [QT1465 La recherche de Vahlarriel] \\ Accepter [QA1438 La recherche de Vahlarriel] \\ Accepter [QA97284 La vengeance de Vahlarriel]
 [G 71.6,45.6 Desolace]Tuer *Kolkar*. Les fouiller pour leurs *Charmes* \\ [QC1384,1 Raid sur les Kolkar]
-[G 62.31,38.96 Desolace]Parler à *Bibbly F'ibulleur* \\ Accepter [QA5501 Collectionneur d'os]
+[G 62.31,38.96 Desolace]Parler à *Bibbly F'utzbuckle* \\ Accepter [QA5501 Collectionneur d'os]
 [OC]Tuer *Augures de la Lame ardente*, *Saccageurs de la Lame ardente*, *Adeptes de la Lame ardente* et *Gangreliges de la Lame ardente* \\ [QC97284,1 La vengeance de Vahlarriel] \\ [QC97284,2 La vengeance de Vahlarriel] \\ [QC97284,3 La vengeance de Vahlarriel] \\ [QC97284,4 La vengeance de Vahlarriel]
 [OC][G 55.75,28.88,110 Desolace]Se rendre à la forteresse de la Hache-tonnerre
 [G 55.17,30.15 Desolace]Monter dans la tour de guet \\ Tuer *Prophète de la Lame ardente* au sommet de la tour. Le fouiller pour *Sceptre* \\ Il n'y a peut-être qu'un seul *Prophète de la Lame ardente*. Vous devrez peut-être attendre un respawn \\ [QC5741,1 Sceptre de lumière]
@@ -80,12 +80,12 @@ Guidelime.registerGuide([==[
 [OC]Fouiller *Os de kodo* autour du cimetière \\ Les fouiller peut faire apparaître *Apparitions de kodo*. Les *Apparitions de kodo* ne lâchent pas *Os de kodo* \\ [QC5501,1 Collectionneur d'os]
 [G 51.67,58.24 Desolace][L 60.86,61.86 Desolace]Utiliser *Kombobulateur Kodo* sur *Anciens kodos* et *Kodos mourants*. Les ramener à *Smeed* \\ Vous ne pouvez rapporter qu'un *Kodo dompté* à la fois \\ Parler à *Kodo dompté* une fois ramené à *Smeed* \\ [QC5561,1 Le rassemblement des kodos] \\ (ignorer si vous êtes au-dessus du niveau 36 : cocher l'étape)[UI13892-]
 [G 52.5,58.56 Desolace]Fouiller *Os de kodo* autour du cimetière \\ Les fouiller peut faire apparaître *Apparitions de kodo*. Les *Apparitions de kodo* ne lâchent pas *Os de kodo* \\ [QC5501,1 Collectionneur d'os]
-[OC][G 60.86,61.86 Desolace]Parler à *Smeed Fouillevis* \\ Rendre [QT5561 Le rassemblement des kodos]
+[OC][G 60.86,61.86 Desolace]Parler à *Smeed Scrabblescrew* \\ Rendre [QT5561 Le rassemblement des kodos]
 [OC]Si vous êtes au-dessus du niveau 36 et que *Le rassemblement des kodos* est encore inachevée, l'abandonner \\ (si Guidelime réaffiche la ligne précédente qui accepte *Le rassemblement des kodos* après que vous l'ayez abandonnée : cocher cette ligne)
 [G 70.9,75.5,50 Desolace]Ouvrir *Sacs de viande*. Les fouiller pour *Viandes grossièrements séchées* \\ [QC1370,1 Voleur de viande]
 [G 52.19,57.5,70 Desolace]Tuer *Vieux kodos*. Les fouiller pour leurs *Peaux de vieux kodos* \\ Vous devez faire cette étape maintenant \\ [QC1459,2 Des réactifs pour les Récupérateurs]
 [OC]Tuer *Scorpashis mordeurs*, *Flagellants scorpashis* et *Empoisonneurs scorpashis*. Les fouiller pour leur *Venin* \\ [QC1459,1 Des réactifs pour les Récupérateurs]
-[G 62.32,38.98 Desolace]Parler à *Bibbly F'ibulleur* \\ Rendre [QT5501 Collectionneur d'os]
+[G 62.32,38.98 Desolace]Parler à *Bibbly F'utzbuckle* \\ Rendre [QT5501 Collectionneur d'os]
 [G 43.6,75.2 Desolace]Tuer *Scorpashis mordeurs*, *Flagellants scorpashis* et *Empoisonneurs scorpashis*. Les fouiller pour leur *Venin* \\ Vous devrez peut-être tuer *Basilics Mâchesables* pour forcer l'apparition de *Scorpashis mordeurs* et *Flagellants scorpashis* \\ Vous devez faire cette étape maintenant \\ [QC1459,1 Des réactifs pour les Récupérateurs]
 [A Softcore][OC]Si vous êtes encore près de la chasse aux scorpashi et voulez prendre le raccourci, mourir ici et ressusciter auprès de *Gardien des âmes*. Si vous marchez ou avez déjà réapparu, continuer vers le point de passage suivant.[TAR6491-]
 [OC][G 36.23,79.25,80 Desolace]Se rendre à *Uthek la Sage*, au sud de la Désolace
@@ -95,16 +95,16 @@ Guidelime.registerGuide([==[
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1456 L'épave de Karnitol] \\ Accepter [QA1457 L'épave de Karnitol]
 [G 66.2,9.63 Desolace]Parler à *Kreldig Ungor* \\ Rendre [QT1459 Des réactifs pour les Récupérateurs]
 [G 66.74,10.87 Desolace]Parler à *Caporal Melkins* \\ Rendre [QT1387 La prime aux centaures]
-[G 66.44,11.81 Desolace]Parler à *Vahlarriel Tueur-de-démons* \\ Rendre [QT1440 Le retour vers Vahlarriel] \\ Rendre [QT97284 La vengeance de Vahlarriel]
+[G 66.44,11.81 Desolace]Parler à *Vahlarriel Demonslayer* \\ Rendre [QT1440 Le retour vers Vahlarriel] \\ Rendre [QT97284 La vengeance de Vahlarriel]
 [L 64.66,10.54 Desolace][TAR6706-]Parler à *Baritanas Skyriver* \\ Prendre le vol vers [F Gadgetzan]
 [OC][G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes
-[G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Rendre [QT1112 Les pièces détachées de Kravel]
+[G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbeard* \\ Rendre [QT1112 Les pièces détachées de Kravel]
 [G 80.18,75.88 Thousand Needles]Parler à *Pozzik* \\ Rendre [QT1183 Mécénat gobelin] \\ Accepter [QA1186 Le dix-huitième pilote]
 [G 80.33,76.1 Thousand Needles]Parler à *Razzeric* \\ Rendre [QT1186 Le dix-huitième pilote] \\ Accepter [QA1187 Les trucs de Razzeric]
-[G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Accepter [QA1114 Une livraison pour les gnomes]
-[G 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Rendre [QT1114 Une livraison pour les gnomes]
-[G 78.06,77.13 Thousand Needles]Parler à *Féplouf Zéboulon* \\ Accepter [QA1106 Martek l'Exilé]
-[G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbarbe* \\ Accepter [QA1115 Le marchand de rumeurs]
+[G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbeard* \\ Accepter [QA1114 Une livraison pour les gnomes]
+[G 78.06,77.13 Thousand Needles]Parler à *Fizzle Brassbolts* \\ Rendre [QT1114 Une livraison pour les gnomes]
+[G 78.06,77.13 Thousand Needles]Parler à *Fizzle Brassbolts* \\ Accepter [QA1106 Martek l'Exilé]
+[G 77.78,77.26 Thousand Needles]Parler à *Kravel Koalbeard* \\ Accepter [QA1115 Le marchand de rumeurs]
 [OC][G 51.01,29.34 Tanaris]Aller à l'endroit indiqué
 [OC][L 51.01,29.34 Tanaris]Parler à *Bera Stonehammer* \\ Prendre le vol vers [F]Cabestan[TAR7823-]
 [OC][G 63.74,38.66 The Barrens]Prendre le bateau vers la baie du Butin

@@ -53,7 +53,7 @@ Guidelime.registerGuide([==[
 [G 27.04,48.63 Redridge Mountains]Parler à *Contremaître Oslow* \\ Accepter [QA125 Les outils perdus]
 [G 25.88,47.27 Redridge Mountains]Parler à *Verner Osgood* \\ Accepter [QA118 Le prix des fers]
 [OC][L 24.29,46.17 Redridge Mountains]Cliquer sur *Avis de recherche* \\ Accepter [QA95999 AVIS DE RECHERCHE : incinérateur Gar'im] \\ (quête de groupe : facultative, à ignorer en solo)
-[G 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Accepter [QA120 Un message pour Hurlevent]
+[G 24.89,44.45 Redridge Mountains]Parler à *Magistrat Solomon* \\ Accepter [QA120 Un message pour Hurlevent]
 [G 22.61,47.4 Redridge Mountains]Parler à *Chef des docks Baren* \\ Accepter [QA127 Criée aux poissons]
 [G 21.71,44.4 Redridge Mountains]Parler à *Darcy* \\ *Darcy* se promène dans l'auberge \\ Accepter [QA129 Un repas gratuit]
 [G 22.26,44.07,8 Redridge Mountains][G 21.39,45.34 Redridge Mountains]Parler à *Wiley le noir* à l'étage \\ Rendre [QT65 La Confrérie défias]
@@ -88,7 +88,7 @@ Guidelime.registerGuide([==[
 [OC][G 28.41,48.97,150 Redridge Mountains]Se rendre à Comté-du-Lac
 [G 28.41,48.97 Redridge Mountains]Parler à *Maréchal Marris* \\ Rendre [QT20 La menace des Rochenoires] \\ Rendre [QT98387 Barricade rochenoire]
 [G 27.04,48.63 Redridge Mountains]Parler à *Contremaître Oslow* \\ Rendre [QT125 Les outils perdus] \\ Accepter [QA89 Le pont sur le lac]
-[OC][L 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT95999 AVIS DE RECHERCHE : incinérateur Gar'im]
+[OC][L 24.89,44.45 Redridge Mountains]Parler à *Magistrat Solomon* \\ Rendre [QT95999 AVIS DE RECHERCHE : incinérateur Gar'im]
 [O][L 22.63,47.38 Redridge Mountains]Parler à *Chef des docks Baren* \\ Accepter [QA150 Les braconniers murlocs] \\ Rendre [QT150 Les braconniers murlocs] \\ (à partir du niveau 20)
 [G 22.63,47.38 Redridge Mountains]Parler à *Chef des docks Baren* \\ Rendre [QT127 Criée aux poissons]
 [A Druid][G 21.71,44.8 Redridge Mountains]Parler à *Brianna l'aubergiste* \\ Lier votre pierre de foyer à [S Lakeshire][TAR6727-]
@@ -105,9 +105,9 @@ Guidelime.registerGuide([==[
 [A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus [F]Teldrassil[TAR11800-]
 [A Druid][G 35.32,8.29 Darnassus]Parler à *Mathrengyl Bearwalker* \\ Accepter [QA98393 L'esprit du Grand félin]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
-[A Human,NightElf,Dwarf,Gnome,Druid][G 56.22,30.64 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT98393 L'esprit du Grand félin] \\ Accepter [QA98394 L'esprit du Grand félin]
-[A Skyborne,Druid][G 56.22,30.64 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT98393 L'esprit du Grand félin] \\ Accepter [QA98341 L'esprit du Grand félin du vent]
-[A Skyborne,Druid][O][L 56.22,30.64 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT94914 Reflet-de-Lune]
+[A Human,NightElf,Dwarf,Gnome,Druid][G 56.22,30.64 Moonglade]Parler à *Dendrite Starblaze* \\ Rendre [QT98393 L'esprit du Grand félin] \\ Accepter [QA98394 L'esprit du Grand félin]
+[A Skyborne,Druid][G 56.22,30.64 Moonglade]Parler à *Dendrite Starblaze* \\ Rendre [QT98393 L'esprit du Grand félin] \\ Accepter [QA98341 L'esprit du Grand félin du vent]
+[A Skyborne,Druid][O][L 56.22,30.64 Moonglade]Parler à *Dendrite Starblaze* \\ Rendre [QT94914 Reflet-de-Lune]
 [A Human,NightElf,Dwarf,Gnome,Druid][G 54.53,74.88 Moonglade]Parler à *Esprit du Grand félin* \\ Rendre [QT98394 L'esprit du Grand félin] \\ Accepter [QA98396 L'esprit du Grand félin]
 [A Skyborne,Druid][G 42.08,72.49,10 Moonglade][G 43.89,73.43 Moonglade]Parler à *Avatar de Saeyleenan* \\ Rendre [QT98341 L'esprit du Grand félin du vent] \\ Accepter [QA98404 L'esprit du Grand félin du vent]
 [A Druid][OC][G 72.15,62.18 Moonglade]Se rendre aux tanières de Stormrage
@@ -119,8 +119,8 @@ Guidelime.registerGuide([==[
 [A Skyborne,Druid][G 72.47,65.92 Moonglade]Cliquer sur le petit orbe à côté de la statue de chat \\ Fouiller *Relique du Croc* \\ [QC98404,1 L'esprit du Grand félin du vent]
 [A Human,NightElf,Dwarf,Gnome,Druid][G 54.53,74.88 Moonglade]Parler à *Esprit du Grand félin* \\ Rendre [QT98396 L'esprit du Grand félin] \\ Accepter [QA98731 Bénédiction de l'esprit du Grand félin]
 [A Skyborne,Druid][G 43.93,73.41 Moonglade]Parler à *Avatar de Saeyleenan* \\ Rendre [QT98404 L'esprit du Grand félin du vent] \\ Accepter [QA98738 Bénédiction de l'esprit du Grand félin du vent]
-[A Human,NightElf,Dwarf,Gnome,Druid][G 56.19,30.54 Moonglade]Se téléporter à Reflet-de-Lune et parler à *Dendrite Brasétoile* \\ Rendre [QT98731 Bénédiction de l'esprit du Grand félin] \\ Accepter [QA98397 En route vers Darnassus]
-[A Skyborne,Druid][G 56.19,30.54 Moonglade]Se téléporter à Reflet-de-Lune et parler à *Dendrite Brasétoile* \\ Rendre [QT98738 Bénédiction de l'esprit du Grand félin du vent] \\ Accepter [QA98397 En route vers Darnassus]
+[A Human,NightElf,Dwarf,Gnome,Druid][G 56.19,30.54 Moonglade]Se téléporter à Reflet-de-Lune et parler à *Dendrite Starblaze* \\ Rendre [QT98731 Bénédiction de l'esprit du Grand félin] \\ Accepter [QA98397 En route vers Darnassus]
+[A Skyborne,Druid][G 56.19,30.54 Moonglade]Se téléporter à Reflet-de-Lune et parler à *Dendrite Starblaze* \\ Rendre [QT98738 Bénédiction de l'esprit du Grand félin du vent] \\ Accepter [QA98397 En route vers Darnassus]
 [A Druid][OC][G 44.15,45.23 Moonglade]Aller à l'endroit indiqué
 [A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus [F]Teldrassil[TAR11800-]
 [A Druid][G 35.34,8.28 Darnassus]Parler à *Mathrengyl Bearwalker* \\ Rendre [QT98397 En route vers Darnassus]
@@ -161,7 +161,7 @@ Guidelime.registerGuide([==[
 [A Rogue][G 68.5,70.08 Westfall]Parler à *Agent Kearnen* \\ Vous DEVEZ terminer cette quête pour débloquer *Poisons*. \\ Rendre [QT2360 Mathias et les Défias] \\ Accepter [QA2359 La Tour de Klaven]
 [A Rogue][G 71.49,73.49,30 Westfall]*Vol à la tire* *Pantin défias déformé*. Le fouiller pour *Clé de la tour défias* \\ Vous devez être dans *Camouflage* pour utiliser *Vol à la tire* \\ *Pantin défias déformé* apparaît à l'entrée de la tour, puis patrouille à l'extérieur \\ Attention : il inflige BEAUCOUP de dégâts. Si votre *Camouflage* se brise, utiliser vite *Sprint* et fuir \\ [QC2359,2 La Tour de Klaven] \\ Vidéo explicative ICI : https://www.youtube.com/watch?v=5sIew15IcG0
 [A Rogue][A IT15396][OC]Équiper *Dague de Curvewood* pour cette quête si vous n'avez pas déjà *Dague* d'équipé[UI15396-]
-[A Rogue][G 70.42,74.03 Westfall]Monter au 2e étage supérieur de la tour. Pendant *Camouflage*, si les *Sentinelles de la tour Defias* ne sont pas à côté de vous, sauter sur la chaise, puis sur la lampe, puis sur la bibliothèque au-dessus du point de passage \\ Faire *Sortir du camouflage* manuellement, puis appuyer sur votre touche « Interagir avec la cible » pour ouvrir *Coffre du bois de la Pénombre*. Le fouiller pour *Journal de Klaven Morteveille* \\ NOTE : votre *Camouflage* cessera temporairement de fonctionner après avoir fouillé *Journal de Klaven Morteveille* \\ Se préparer à fuir si vous ne tuez pas les *Sentinelles de la tour Defias* du 2e étage. Ils vous aggro probablement en permanence (sans vous attaquer) quand vous êtes sur la bibliothèque, car c'est un point d'évasion \\ Si vous avez *Dague* dans vos sacs ou équipé, vous pouvez lancer *Embuscade* sur les *Patrouilleurs défias* et *Sentinelles de la tour Defias* à l'intérieur pour les tuer instantanément. Se préparer à fuir après le premier *Sentinelle défias de la tour* et se rappeler qu'on peut vous toucher d'en haut. C'est plus lent, mais BEAUCOUP plus sûr \\ Attention : les *Pantin défias déformé* et *Pantins défias* peuvent être à l'entrée de la tour si vous devez en sortir en courant \\ [QC2359,1 La Tour de Klaven] \\ Vidéo explicative ICI : https://www.youtube.com/watch?v=5sIew15IcG0
+[A Rogue][G 70.42,74.03 Westfall]Monter au 2e étage supérieur de la tour. Pendant *Camouflage*, si les *Sentinelles de la tour Defias* ne sont pas à côté de vous, sauter sur la chaise, puis sur la lampe, puis sur la bibliothèque au-dessus du point de passage \\ Faire *Sortir du camouflage* manuellement, puis appuyer sur votre touche « Interagir avec la cible » pour ouvrir *Coffre du bois de la Pénombre*. Le fouiller pour *Journal de Klaven Mortwake* \\ NOTE : votre *Camouflage* cessera temporairement de fonctionner après avoir fouillé *Journal de Klaven Mortwake* \\ Se préparer à fuir si vous ne tuez pas les *Sentinelles de la tour Defias* du 2e étage. Ils vous aggro probablement en permanence (sans vous attaquer) quand vous êtes sur la bibliothèque, car c'est un point d'évasion \\ Si vous avez *Dague* dans vos sacs ou équipé, vous pouvez lancer *Embuscade* sur les *Patrouilleurs défias* et *Sentinelles de la tour Defias* à l'intérieur pour les tuer instantanément. Se préparer à fuir après le premier *Sentinelle défias de la tour* et se rappeler qu'on peut vous toucher d'en haut. C'est plus lent, mais BEAUCOUP plus sûr \\ Attention : les *Pantin défias déformé* et *Pantins défias* peuvent être à l'entrée de la tour si vous devez en sortir en courant \\ [QC2359,1 La Tour de Klaven] \\ Vidéo explicative ICI : https://www.youtube.com/watch?v=5sIew15IcG0
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452<1][OC]Fabriquer *Anti-venin* [CI6452,1] \\ (uniquement si vous connaissez Anti-venin)
 [A Human,NightElf,Gnome,Skyborne,Rogue][A IT6452][OC]Si *Toucher de Zanzil* est encore actif, utiliser *Anti-venin* dans vos sacs.[UI6452-]
 [A Dwarf,Rogue][OC]Si *Toucher de Zanzil* est encore actif, lancer *Forme de pierre*.
@@ -184,7 +184,7 @@ Guidelime.registerGuide([==[
 [OC][L 3.49,71.41 Redridge Mountains][L 70.98,72.64 Stormwind City]Se rendre aux Carmines \\ Prendre le vol vers les Carmines [F]Comté-du-Lac \\ Si vous êtes à Comté-de-l'Or, il sera plus rapide de prendre le vol depuis Hurlevent \\ Si vous êtes à la tour d'Azora, courir simplement jusqu'aux Carmines
 [G 25.88,47.27 Redridge Mountains]Parler à *Verner Osgood* \\ Rendre [QT119 Le retour chez Verner] \\ Accepter [QA124 Le hurlement des gnolls]
 [G 25.88,47.27 Redridge Mountains]Parler à *Verner Osgood* \\ Accepter [QA122 Les écailles de dragonnet]
-[G 24.22,45.33,15 Redridge Mountains][G 24.89,44.45 Redridge Mountains]Parler à *Magistrat Salomon* \\ Rendre [QT121 Un message pour Hurlevent]
+[G 24.22,45.33,15 Redridge Mountains][G 24.89,44.45 Redridge Mountains]Parler à *Magistrat Solomon* \\ Rendre [QT121 Un message pour Hurlevent]
 [G 22.63,47.38 Redridge Mountains]Parler à *Chef des docks Baren* \\ Rendre [QT127 Criée aux poissons] \\ Accepter [QA150 Les braconniers murlocs] \\ Rendre [QT150 Les braconniers murlocs]
 [A IT2296>4][G 17.58,43.83 Redridge Mountains]Parler à *Chef Breanna* \\ Rendre [QT92 Goulash des Carmines] \\ (uniquement si vous avez 5 viandes de condor coriaces : sinon cocher l'étape) \\ (uniquement si vous avez 5 viandes d'araignée croustillantes : sinon cocher l'étape)
 [OC]Tuer *Dragonnets noirs*. Les fouiller pour leurs *Écailles* \\ [QC122,1 Les écailles de dragonnet]

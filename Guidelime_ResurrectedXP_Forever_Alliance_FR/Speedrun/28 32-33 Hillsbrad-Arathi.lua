@@ -21,7 +21,7 @@ Guidelime.registerGuide([==[
 [G 51.46,58.39 Hillsbrad Foothills]Parler à *Lieutenant Farren Orinelle* \\ Rendre [QT536 Le long de la côte] \\ Accepter [QA559 La preuve de Farren]
 [G 33.19,69.1,50 Hillsbrad Foothills]Tuer *Chasses-marée Ailerons déchirés*, *Oracles Ailerons déchirés*, *Cours-la-côte Ailerons déchirés* et *Marches-boue Ailerons déchirés*. Les fouiller pour leurs *Têtes* \\ [QC559,1 La preuve de Farren]
 [G 51.46,58.39 Hillsbrad Foothills]Parler à *Lieutenant Farren Orinelle* \\ Rendre [QT559 La preuve de Farren] \\ Accepter [QA560 La preuve de Farren]
-[G 49.47,58.73 Hillsbrad Foothills]Parler à *Maréchal Senterouge* \\ Rendre [QT560 La preuve de Farren] \\ Accepter [QA561 La preuve de Farren]
+[G 49.47,58.73 Hillsbrad Foothills]Parler à *Maréchal Redpath* \\ Rendre [QT560 La preuve de Farren] \\ Accepter [QA561 La preuve de Farren]
 [G 48.14,59.12 Hillsbrad Foothills]Parler à *Magistrat Henry Maleb* \\ Accepter [QA505 Syndicat d'assassins]
 [OC][L 48.14,59.12 Hillsbrad Foothills]Parler à *Magistrat Henry Maleb* \\ Ne pas accepter la suite \\ Rendre [QT522 Contrat de l'assassin]
 [G 51.46,58.39 Hillsbrad Foothills]Parler à *Lieutenant Farren Orinelle* \\ Rendre [QT561 La preuve de Farren] \\ Accepter [QA562 Hurlevent me voilà]
@@ -38,7 +38,7 @@ Guidelime.registerGuide([==[
 [G 34.3,83.5,50 Alterac Mountains]Se rendre sur la colline la plus à l'ouest des monts Alterac
 [O][L 30.92,84.58 Alterac Mountains]Tuer *Lions des montagnes* et *Lions des montagnes massifs* \\ Vérifier la colline la plus à l'ouest pour toutes les apparitions avant d'aller vers l'est, et tuer tous les *Lions des montagnes massifs* croisés : l'objectif est difficile à valider si vous en passez \\ [QC564,1 Un problème très coûteux] \\ [QC564,2 Un problème très coûteux]
 [OC]Tuer *Larrons du Syndicat* et *Détrousseurs du Syndicat* \\ Tuer tous les *Syndicat* du camp sur la colline à l'ouest de la route. Cet objectif peut être difficile si vous passez des monstres et devrez revenir en arrière \\ [QC505,1 Syndicat d'assassins] \\ [QC505,2 Syndicat d'assassins]
-[G 58.32,67.95 Alterac Mountains]Cliquer sur *Documents du syndicat* sur la table \\ Accepter [QA510 Documents d'annonce d'attaque] \\ Accepter [QA511 Lettre codée]
+[G 58.32,67.95 Alterac Mountains]Cliquer sur *Documents du Syndicat* sur la table \\ Accepter [QA510 Documents d'annonce d'attaque] \\ Accepter [QA511 Lettre codée]
 [G 58.31,67.92,90 Alterac Mountains]Tuer *Larrons du Syndicat* et *Détrousseurs du Syndicat* \\ [QC505,1 Syndicat d'assassins] \\ [QC505,2 Syndicat d'assassins]
 [G 38.78,91.07,65 Alterac Mountains]Finir de tuer *Lions des montagnes* et continuer à tuer tous les *Lions des montagnes massifs* croisés \\ [QC564,1 Un problème très coûteux]
 [G 71.4,68.6 Alterac Mountains][L 75.1,64.4 Alterac Mountains][L 78.7,61.2 Alterac Mountains][L 80.8,55.7 Alterac Mountains][L 83.1,52.2 Alterac Mountains][L 69.8,73.7 Alterac Mountains][L 68.2,77.1 Alterac Mountains][L 69.7,72.7 Alterac Mountains]Tuer *Gueules d'acier*. Les fouiller pour leur *Viande de tortue* \\ Remonter et descendre la rivière jusqu'à terminer \\ Attention à ne pas croiser *Narillasanz*, un dragon rouge élite niveau 44 qui patrouille parfois dans la zone \\ Récupérer [CI3712,10][TAR2447-]

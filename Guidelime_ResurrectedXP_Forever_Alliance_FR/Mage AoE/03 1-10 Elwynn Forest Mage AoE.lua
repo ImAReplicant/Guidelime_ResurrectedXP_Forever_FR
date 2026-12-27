@@ -39,7 +39,7 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 39.5,60.5,200 Elwynn Forest]Mourir et réapparaître auprès du Gardien des esprits, ou courir jusqu'à Comté-de-l'Or
 [G 41.7,65.9 Elwynn Forest][V]vendre les objets inutiles, réparer
 [G 42.11,65.93 Elwynn Forest]Parler à *Maréchal Dughan* \\ Rendre [QT54 Rapport pour Comté-de-l'Or] \\ Accepter [QA62 La mine de Fargodeep]
-[G 42.9,65.7,15 Elwynn Forest][G 43.28,65.72 Elwynn Forest]Immédiatement à votre gauche en entrant dans l'auberge \\ Parler à *William Pilon* \\ Accepter [QA60 Les bougies de kobolds]
+[G 42.9,65.7,15 Elwynn Forest][G 43.28,65.72 Elwynn Forest]Immédiatement à votre gauche en entrant dans l'auberge \\ Parler à *William Pestle* \\ Accepter [QA60 Les bougies de kobolds]
 [G 43.77,65.8 Elwynn Forest]Parler à *Aubergiste Farley* \\ Rendre [QT2158 Repos et détente]
 [G 43.77,65.8 Elwynn Forest]Parler à *Aubergiste Farley* \\ Lier votre pierre de foyer à [S Goldshire] \\ Si elle est déjà liée ici, cocher cette étape.
 [XP6 Farmer jusqu'au niveau 6]
@@ -69,7 +69,7 @@ Terminer ceci avant de continuer \\ Prendre de la Poudre d'or sur les kobolds vo
 [G 42.1,67.3 Elwynn Forest]Parler à *Remy "Deux fois"* \\ Rendre [QT47 L'échange de poussière d'or] \\ Accepter [QA40 Péril en la rivière]
 [G 41.7,65.9 Elwynn Forest][V]vendre les objets inutiles, réparer
 [G 42.11,65.93 Elwynn Forest]Parler à *Maréchal Dughan* \\ Rendre [QT40 Péril en la rivière] \\ Accepter [QA35 Inquiétudes supplémentaires] \\ Rendre [QT62 La mine de Fargodeep] \\ Accepter [QA76 La mine Veine-de-jaspe]
-[G 43.28,65.72 Elwynn Forest]Parler à *William Pilon* \\ Rendre [QT60 Les bougies de kobolds] \\ Accepter [QA61 Une cargaison pour Hurlevent] \\ Rendre [QT107 Note pour William] \\ Accepter [QA112 À la recherche du varech]
+[G 43.28,65.72 Elwynn Forest]Parler à *William Pestle* \\ Rendre [QT60 Les bougies de kobolds] \\ Accepter [QA61 Une cargaison pour Hurlevent] \\ Rendre [QT107 Note pour William] \\ Accepter [QA112 À la recherche du varech]
 [XP8 Farmer jusqu'au niveau 8]
 [OC][L 44,65.9 Elwynn Forest][V]Acheter un sac de 6 emplacements à Brog \\ (uniquement si vous avez au moins 12 pièces d'argent et 50 de cuivre)
 [G 43.7,66.4,12 Elwynn Forest][G 43.2,66.2 Elwynn Forest][T]Monter à l'étage. Apprendre vos sorts de classe
@@ -103,11 +103,11 @@ Terminer ceci avant de continuer \\ Prendre de la Poudre d'or sur les kobolds vo
 [A Softcore][G 25.51,59.4 Redridge Mountains]Prendre le [P Redridge Mountains] point de vol
 [A Hardcore][G 25.51,59.4 Redridge Mountains]Courir vers le point de vol. Faire extrêmement attention à n'aggro aucun monstre ni à mourir en chemin. Rester sur la route et ouvrir l'œil \\ Prendre le [P Redridge Mountains] point de vol
 Retourner à l'auberge [H Goldshire]
-[G 43.28,65.72 Elwynn Forest]Ne pas attendre son événement RP \\ Parler à *William Pilon* \\ Rendre [QT112 À la recherche du varech]
+[G 43.28,65.72 Elwynn Forest]Ne pas attendre son événement RP \\ Parler à *William Pestle* \\ Rendre [QT112 À la recherche du varech]
 [G 42.2,65.8 Elwynn Forest]Parler à *Maréchal Dughan* \\ Rendre [QT39 Remettre le rapport de Thomas] \\ Rendre [QT76 La mine Veine-de-jaspe] \\ Accepter [QA239 Au secours de la garnison du ruisseau de l'ouest !]
 [G 41.71,65.54 Elwynn Forest]Parler à *Argus le forgeron* \\ Accepter [QA1097 La quête d'Elmore]
 [G 41.7,65.9 Elwynn Forest][V]vendre les objets inutiles, réparer
-[G 43.28,65.72 Elwynn Forest]Parler à *William Pilon* \\ Accepter [QA114 La fuite]
+[G 43.28,65.72 Elwynn Forest]Parler à *William Pestle* \\ Accepter [QA114 La fuite]
 [G 43.2,89.6 Elwynn Forest]Sortir de l'auberge en courant et aller au sud \\ Parler à *Maybell Maclure* \\ Rendre [QT114 La fuite]
 [G 34.66,84.48 Elwynn Forest]Parler à *Maman Stonefield* \\ Rendre [QT88 Princesse doit mourir !]
 [G 24.2,74.5 Elwynn Forest]Parler à *Adjoint Rainer* \\ Rendre [QT239 Au secours de la garnison du ruisseau de l'ouest !]
@@ -133,11 +133,11 @@ Parler à *Monty* \\ Rendre [QT6661 Chasse au rat dans les profondeurs]
 [G 55.5,47.74 Ironforge]Prendre le [P Ironforge] point de vol
 [G 27.17,8.57 Ironforge][T]Apprendre vos sorts de classe
 [OC][G 53.5,34.9,100 Dun Morogh]Sortir de Forgefer en courant
-[G 60.1,52.6,50 Dun Morogh][G 63.1,49.8 Dun Morogh]Parler à *Rudra Distillambre* \\ Accepter [QA314 Protection du troupeau]
+[G 60.1,52.6,50 Dun Morogh][G 63.1,49.8 Dun Morogh]Parler à *Rudra Amberstill* \\ Accepter [QA314 Protection du troupeau]
 [OC][G 62.3,50.3,14 Dun Morogh]Passer par ce point de passage
 [OC][G 62.2,49.4,12 Dun Morogh]Monter cette partie de la montagne
 [G 62.6,46.1 Dun Morogh][L 62.78,54.6 Dun Morogh]Tuer Vagash. Le fouiller pour son Croc \\ Le kiter vers le garde au sud du ranch. S'assurer de lui infliger plus de 51% des dégâts \\ Attention, cette quête peut être difficile \\ [QC314,1 Protection du troupeau]
-[G 63.1,49.8 Dun Morogh]Parler à *Rudra Distillambre* \\ Rendre [QT314 Protection du troupeau]
+[G 63.1,49.8 Dun Morogh]Parler à *Rudra Amberstill* \\ Rendre [QT314 Protection du troupeau]
 [G 68.6,54.7 Dun Morogh]Farmer un peu en chemin \\ [V]Vendre, acheter à manger et à boire
 [G 68.7,56 Dun Morogh]Parler à *Sénateur Mehr Stonehallow* \\ Accepter [QA433 Le serviteur public]
 [G 69.08,56.33 Dun Morogh]Parler à *Contremaître Stonebrow* \\ Accepter [QA432 Ces satanés troggs !]
@@ -148,9 +148,9 @@ Parler à *Monty* \\ Rendre [QT6661 Chasse au rat dans les profondeurs]
 [G 68.7,56 Dun Morogh]Parler à *Sénateur Mehr Stonehallow* \\ Rendre [QT433 Le serviteur public]
 Farmer jusqu'au [XP11]
 [G 68.6,54.7 Dun Morogh]vendre les objets inutiles, acheter 30 boissons niveau 5 à Kazan \\ [T]Apprendre la Cuisine auprès de Ghilm. Cela vous servira à prendre 2 quêtes supplémentaires plus tard
-[G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Accepter [QA419 Le pilote perdu]
+[G 83.89,39.19 Dun Morogh]Parler à *Pilote Hammerfoot* \\ Accepter [QA419 Le pilote perdu]
 [G 79.7,36.2 Dun Morogh]Cliquer sur *Un cadavre de nain* au sol. \\ Rendre [QT419 Le pilote perdu] \\ Accepter [QA417 La revanche du pilote]
 [G 80,36.4 Dun Morogh]Tuer Griffe galeuse. Le fouiller pour sa Griffe \\ [QC417,1 La revanche du pilote]
-[G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Rendre [QT417 La revanche du pilote]
+[G 83.89,39.19 Dun Morogh]Parler à *Pilote Hammerfoot* \\ Rendre [QT417 La revanche du pilote]
 [G 84.4,31.1,25 Dun Morogh]Traverser le tunnel vers Loch Modan
 ]==], "RestedXP Forever Mage AoE (A) FR")

@@ -38,8 +38,8 @@ Fouiller *Héritage nain* au sol dans le Hall of Thanes \\ [QC96403,1 Précieux 
 [OC][G 35.47,51.91,10 Ironforge]Retourner à *Afadra Mur-de-Dun* en haut de la rampe
 [G 32.66,47.66 Ironforge]Parler à *Afadra Mur-de-Dun* \\ Rendre [QT96394 Les morts sans repos]
 [OC][G 40.05,49.61,10 Ironforge][G 47.72,49.5,10 Ironforge][G 46.29,59.68,10 Ironforge]Suivre les points de passage lime dans l'ordre
-[OC][G 43.56,51.79,10 Ironforge]Monter la rampe vers *Roi Magni Barbe-de-bronze*
-[G 39.08,56.19 Ironforge]Parler à *Roi Magni Barbe-de-bronze* \\ Rendre [QT96393 Incursion dans le Vieux Forgefer] \\ Rendre [QT98423 Le traité d'entente]
+[OC][G 43.56,51.79,10 Ironforge]Monter la rampe vers *Roi Magni Bronzebeard*
+[G 39.08,56.19 Ironforge]Parler à *Roi Magni Bronzebeard* \\ Rendre [QT96393 Incursion dans le Vieux Forgefer] \\ Rendre [QT98423 Le traité d'entente]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
 [A Paladin][G 23.14,6.15 Ironforge]Parler à *Brandur Ironhammer* \\ [T]Apprendre vos sorts de classe[TAR5149-]
 [A Priest][G 25.21,10.76 Ironforge]Parler à *Toldren Deepiron* \\ [T]Apprendre vos sorts de classe[TAR5143-]

@@ -53,14 +53,14 @@ Guidelime.registerGuide([==[
 [A Shaman][A IT2495][OC]Équiper *Bâton de marche* \\ (si c'est une amélioration)[UI2495-]
 [G 45.34,51.94 Dun Morogh]Parler à *Tognus Flintfire* \\ Accepter [QA98321 Cargaison de Flammesilex]
 [OC]Tuer *Sangliers des rochers*. Les fouiller pour des Morceaux de viande de sanglier et *Côtes de sanglier des rochers* \\ Récupérer [CI769,4] \\ Récupérer [CI2886,6]
-[G 49.43,48.41 Dun Morogh][G 49.62,48.61 Dun Morogh]Parler à *Pilote Claquesoufflet* et *Pilote Engrepierre* \\ Ne tuer aucun *Jeunes ours noirs* en chemin \\ Accepter [QA317 Ravitailler le Crache-vapeur] \\ Accepter [QA313 L'antre Gris]
-[G 50.44,49.09 Dun Morogh][G 50.08,49.42 Dun Morogh]Parler à *Beldin Grillacier* et *Loslor Rudge* \\ Rendre [QT400 Des outils pour Steelgrill] \\ Accepter [QA5541 Munitions pour Rumbleshot]
+[G 49.43,48.41 Dun Morogh][G 49.62,48.61 Dun Morogh]Parler à *Pilote Bellowfiz* et *Pilote Stonegear* \\ Ne tuer aucun *Jeunes ours noirs* en chemin \\ Accepter [QA317 Ravitailler le Crache-vapeur] \\ Accepter [QA313 L'antre Gris]
+[G 50.44,49.09 Dun Morogh][G 50.08,49.42 Dun Morogh]Parler à *Beldin Steelgrill* et *Loslor Rudge* \\ Rendre [QT400 Des outils pour Steelgrill] \\ Accepter [QA5541 Munitions pour Rumbleshot]
 [A Warrior,Paladin,Rogue][A Blacksmithing1][G 50.08,49.42 Dun Morogh]Parler à *Loslor Rudge* \\ Acheter *Pioche de mineur* \\ Si vous n'en avez pas les moyens, ignorer cette étape \\ Récupérer [CI2901,1][TAR1694-]
 [O]Tuer *Jeunes ours noirs*. Les fouiller pour leur *Fourrure d'ours épaisse* \\ Tuer *Grands sangliers des rochers* et *Sangliers des rochers*. Les fouiller pour leurs Morceaux de viande de sanglier et *Côtes de sanglier des rochers* \\ [QC317,2 Ravitailler le Crache-vapeur] \\ [QC317,1 Ravitailler le Crache-vapeur] \\ Récupérer [CI2886,6]
 [A Warrior,Paladin,Rogue][A Blacksmithing1][OC][G 50.01,50.31 Dun Morogh]Parler à *Yarr Hammerstone* à l'intérieur, en bas \\ Si vous n'en avez pas les moyens, ignorer cette étape \\ [T]Apprendre *Minage*[TAR5392-]
 [A Warrior,Paladin,Rogue][A Mining1][OC]Lancer *Détection des minéraux*
 [OC]Parler à *Montagnarde Gretchen* \\ Rendre [QT98322 Sécuriser la montagne] \\ Accepter [QA98319 Sécuriser la montagne]
-[G 44.13,56.95 Dun Morogh]Ouvrir *Caisse de munitions*. Le fouiller pour *Munitions de Grondetrait* \\ [QC5541,1 Munitions pour Rumbleshot]
+[G 44.13,56.95 Dun Morogh]Ouvrir *Caisse de munitions*. Le fouiller pour *Munitions de Rumbleshot* \\ [QC5541,1 Munitions pour Rumbleshot]
 [G 44.13,56.95 Dun Morogh]Parler à *Montagnarde Gretchen* \\ Rendre [QT98322 Sécuriser la montagne] \\ Accepter [QA98319 Sécuriser la montagne]
 [O]Tuer tous les types de *Wendigos*. Les fouiller pour leurs *Peaux de wendigo* \\ Fouiller *Cargaisons de Flammesilex* au sol dans la grotte de Grizzled Den \\ [QC313,1 L'antre Gris] \\ [QC98321,1 Cargaison de Flammesilex]
 [OC][G 42.17,53.18,20 Dun Morogh]Entrer dans la grotte de la tanière grisonnante
@@ -70,8 +70,8 @@ Guidelime.registerGuide([==[
 [A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes* \\ (uniquement si vous êtes dans la tanière grisonnante)[TAR6491-]
 [G 43.7,65.3,60 Dun Morogh][G 45.13,64.7,60 Dun Morogh][G 47.66,64.04,60 Dun Morogh][G 49.48,62.37,60 Dun Morogh][G 49.16,59.84,60 Dun Morogh][G 48.52,57.09,60 Dun Morogh][G 46.28,59.8,60 Dun Morogh][G 43.45,58.76,60 Dun Morogh][G 44.97,55.08,60 Dun Morogh][G 43.75,51.88,60 Dun Morogh][G 44.9,50.14,60 Dun Morogh][G 48.09,49.9,60 Dun Morogh][G 49.18,51.01,60 Dun Morogh][G 50.55,51.78,60 Dun Morogh]Tuer *Jeunes ours noirs* ou *Ours Griffeglaces*. Les fouiller pour leur *Fourrure d'ours épaisse* \\ Tuer *Grands sangliers des rochers* et *Sangliers des rochers*. Les fouiller pour leurs Morceaux de viande de sanglier et *Côtes de sanglier des rochers* \\ [QC317,2 Ravitailler le Crache-vapeur] \\ [QC317,1 Ravitailler le Crache-vapeur] \\ Récupérer 6x *Côtes de sanglier des rochers*
 [OC]Tuer *Grands sangliers des rochers* et *Sangliers des rochers*. Les fouiller pour *Côtes de sanglier des rochers*. \\ Récupérer [CI2886,6]
-[G 49.62,48.56 Dun Morogh]Parler à *Pilote Engrepierre* \\ Rendre [QT313 L'antre Gris]
-[G 49.43,48.41 Dun Morogh]Parler à *Pilote Claquesoufflet* \\ Rendre [QT317 Ravitailler le Crache-vapeur] \\ Accepter [QA318 L'Evershine]
+[G 49.62,48.56 Dun Morogh]Parler à *Pilote Stonegear* \\ Rendre [QT313 L'antre Gris]
+[G 49.43,48.41 Dun Morogh]Parler à *Pilote Bellowfiz* \\ Rendre [QT317 Ravitailler le Crache-vapeur] \\ Accepter [QA318 L'Evershine]
 [G 45.32,51.93 Dun Morogh]Parler à *Tognus Flintfire* \\ Rendre [QT98321 Cargaison de Flammesilex]
 [XP7 Farmer jusqu'au niveau 7]
 [G 46.77,53.81 Dun Morogh]Parler à *Senir Whitebeard* \\ Accepter [QA287 Le repaire des Frostmane]
@@ -101,7 +101,7 @@ Guidelime.registerGuide([==[
 [G 47.38,52.52 Dun Morogh]Parler à *Belm l'aubergiste* à l'intérieur \\ Acheter *Bière au malt Rhapsody* chez lui (et *Thunder Ale* si vous rendez *Bières rivales*) \\ [QC384,2 Côtes de sanglier à la bière]
 [OC][L 47.38,52.52 Dun Morogh]Parler à *Belm l'aubergiste* à l'intérieur \\ Acheter *Thunder Ale* chez lui \\ Récupérer [CI2686,1]
 [OC][L 47.64,52.65 Dun Morogh]Parler à *Jarven Thunderbrew* en bas \\ Rendre *Distraire Jarven*[TAR1373-]
-[G 47.72,52.7 Dun Morogh]Cliquer sur *Tonneau de Tonneblonde non gardé* \\ Rendre [QT310 Bières rivales] \\ Accepter [QA311 Retour chez Marleth]
+[G 47.72,52.7 Dun Morogh]Cliquer sur *Tonneau de Thunder Ale non gardé* \\ Rendre [QT310 Bières rivales] \\ Accepter [QA311 Retour chez Marleth]
 [A Priest][G 47.34,52.19 Dun Morogh]Parler à *Maxan Anvol* à l'intérieur \\ [T]Apprendre vos sorts de classe
 [A Mage][G 47.5,52.08 Dun Morogh]Parler à *Magis Sparkmantle* à l'intérieur, à l'étage \\ [T]Apprendre vos sorts de classe[TAR1228-]
 [A Paladin][G 47.6,52.07 Dun Morogh]Parler à *Azar Stronghammer* à l'intérieur, à l'étage \\ [T]Apprendre vos sorts de classe[TAR1232-]
@@ -114,19 +114,19 @@ Guidelime.registerGuide([==[
 [A Hunter][G 57.73,44.88 Dun Morogh]Parler à *Père Gavin* \\ Rendre [QT99158 Aube sur les montagnes]
 [A Hunter][OC][G 61.36,47.07,40 Dun Morogh]Monter le chemin de terre
 [A Hunter][OC]Kiter *Vagash* jusqu'à *Rudra* \\ Référence vidéo : https://www.youtube.com/watch?v=ZJX6sCkm5JY
-[A Hunter][G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Accepter [QA314 Protection du troupeau]
+[A Hunter][G 63.08,49.85 Dun Morogh]Parler à *Rudra Amberstill* \\ Accepter [QA314 Protection du troupeau]
 [A Hunter][G 62.54,46.2 Dun Morogh]Tuer *Vagash*. Le fouiller pour son *Croc* \\ Le kiter vers le garde au sud du ranch. S'assurer de lui infliger plus de 51% des dégâts \\ Regarder la vidéo ci-dessous avant d'essayer de tuer *Vagash*. C'est faisable en solo avec n'importe quelle classe \\ Référence vidéo : https://www.youtube.com/watch?v=ZJX6sCkm5JY \\ [QC314,1 Protection du troupeau]
-[A Hunter][G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Rendre [QT314 Protection du troupeau]
+[A Hunter][G 63.08,49.85 Dun Morogh]Parler à *Rudra Amberstill* \\ Rendre [QT314 Protection du troupeau]
 [A Hunter][G 69.08,56.33 Dun Morogh]Parler à *Contremaître Stonebrow* \\ Accepter [QA432 Ces satanés troggs !]
 [A Hunter][G 70.07,57.03,45 Dun Morogh]Tuer 6 *Brises-crâne Mâcherocs* devant la mine. \\ Si vous fouillez *Tonnelet de poudre vide*, l'utiliser pour accepter *Poudre explosive volée* (facultatif). \\ [QC432,1 Ces satanés troggs !][UI268548-]
 [A Hunter][OC][L 69.2,54.8 Dun Morogh]Parler à *Responsable Thesten* \\ Rendre [QT95213 Poudre explosive volée] \\ Accepter [QA95214 Poudre explosive volée]
 [A Hunter][G 69.08,56.33 Dun Morogh]Parler à *Contremaître Stonebrow* \\ Rendre [QT432 Ces satanés troggs !]
-[A Hunter][G 81.2,42.7,45 Dun Morogh][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Accepter [QA419 Le pilote perdu]
+[A Hunter][G 81.2,42.7,45 Dun Morogh][G 83.89,39.19 Dun Morogh]Parler à *Pilote Hammerfoot* \\ Accepter [QA419 Le pilote perdu]
 [A Hunter][G 79.67,36.17 Dun Morogh]Cliquer sur *Un cadavre de nain* au sol \\ Rendre [QT419 Le pilote perdu] \\ Accepter [QA417 La revanche du pilote]
 [A Hunter][G 78.97,37.14 Dun Morogh]Tuer *Griffe galeuse*. Le fouiller pour sa *Griffe* \\ [QC417,1 La revanche du pilote]
-[A Hunter][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Rendre [QT417 La revanche du pilote]
+[A Hunter][G 83.89,39.19 Dun Morogh]Parler à *Pilote Hammerfoot* \\ Rendre [QT417 La revanche du pilote]
 [A Hunter][A Softcore][OC]Mourir sur un des *Sangliers des rochers balafrés* proches et réapparaître auprès de *Gardien des âmes*[TAR6491-]
-[A Hunter][G 46,48.64,10 Dun Morogh][G 45.85,49.36 Dun Morogh]Parler à *Esbrouf Fulgurouage* \\ Accepter [QA412 Opération Recombobulation]
+[A Hunter][G 46,48.64,10 Dun Morogh][G 45.85,49.36 Dun Morogh]Parler à *Razzle Sprysprocket* \\ Accepter [QA412 Opération Recombobulation]
 [OC][L 42.25,45.3 Dun Morogh]Monter la pente jusqu'à Shimmer Ridge
 [G 40.9,45.3,60 Dun Morogh][L 39.5,43 Dun Morogh][L 41.5,36 Dun Morogh]Tuer *Prophètes Crins-de-givre*. Les fouiller pour leur *Chatoyante* \\ Ouvrir *Paniers à chatoyante* au sol. Les fouiller pour leur *Chatoyante* \\ [QC315,1 La bière parfaite]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Druid][G 38.52,53.93 Dun Morogh]Ouvrir *Placard à viande de MacGrann*. Le fouiller pour *Viande séchée de MacGrann* \\ Attendre que *Vieux Barbeglace* sorte de la grotte en patrouille. Une fois sorti, vous pourrez entrer et fouiller *Placard à viande de MacGrann* \\ Vidéo de référence : https://www.youtube.com/watch?v=o55Y3LjgKoE \\ [QC312,1 La réserve volée de Tundra MacGrann]
@@ -140,8 +140,8 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 31.21,39.19,60 Dun Morogh][XP9 Farmer jusqu'au niveau 9]
 [A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes*[TAR6491-]
 [G 46.77,53.81 Dun Morogh]Parler à *Senir Whitebeard* \\ Accepter [QA291 Les rapports]
-[G 49.43,48.41 Dun Morogh]Parler à *Pilote Claquesoufflet* \\ Rendre [QT320 Retour vers Bellowfiz]
-[A Hunter][G 46,48.64,8 Dun Morogh][G 45.85,49.36 Dun Morogh]Parler à *Esbrouf Fulgurouage* \\ Rendre [QT412 Opération Recombobulation]
+[G 49.43,48.41 Dun Morogh]Parler à *Pilote Bellowfiz* \\ Rendre [QT320 Retour vers Bellowfiz]
+[A Hunter][G 46,48.64,8 Dun Morogh][G 45.85,49.36 Dun Morogh]Parler à *Razzle Sprysprocket* \\ Rendre [QT412 Opération Recombobulation]
 [A Hunter][XP10 Farmer jusqu'au niveau 10]
 [A Hunter][G 45.81,53.04 Dun Morogh]Parler à *Grif Wildheart* \\ Accepter [QA6064 Dompter la bête] \\ Apprendre vos sorts de classe
 [A Hunter][G 48.3,56.9 Dun Morogh]Utiliser *Bâtonnet de domptage* sur un *Grand sanglier des rochers* \\ [QC6064,1 Dompter la bête][UI15911-]
@@ -150,7 +150,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 45.81,53.04 Dun Morogh]Parler à *Grif Wildheart* \\ Rendre [QT6084 Dompter la bête] \\ Accepter [QA6085 Dompter la bête]
 [A Hunter][G 50.4,59.7 Dun Morogh]Utiliser *Bâtonnet de domptage* sur un *Ours Griffeglace* \\ [QC6085,1 Dompter la bête][UI15908-]
 [A Hunter][G 45.81,53.04 Dun Morogh]Parler à *Grif Wildheart* \\ Rendre [QT6085 Dompter la bête] \\ Accepter [QA6086 Entraîner la bête]
-[G 50.44,49.09 Dun Morogh]Parler à *Beldin Grillacier* \\ Accepter [QA96408 Une visite à Dun Morogh]
+[G 50.44,49.09 Dun Morogh]Parler à *Beldin Steelgrill* \\ Accepter [QA96408 Une visite à Dun Morogh]
 [A Warrior][OC]Farmer jusqu'à avoir 10 pièces d'argent et 30 de cuivre d'objets à vendre
 [A Warrior][OC][G 47.58,41.58,40 Dun Morogh][G 50.19,40.79,20 Dun Morogh]Suivre les points de passage lime dans l'ordre
 [A Warrior][OC][G 14.9,87.1,40 Ironforge]Se rendre à Forgefer
@@ -166,10 +166,10 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 61.36,47.07,40 Dun Morogh]Monter le chemin de terre
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC]Kiter *Vagash* jusqu'à *Rudra* \\ Référence vidéo : https://www.youtube.com/watch?v=ZJX6sCkm5JY
 [A Mage][OC]Kiter *Vagash* jusqu'à *Rudra* \\ Cliquer ICI si vous avez du mal : https://youtu.be/70PX093soq4?si=-cIoU8WWdbC0IdHZ&t=3193
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Accepter [QA314 Protection du troupeau]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 63.08,49.85 Dun Morogh]Parler à *Rudra Amberstill* \\ Accepter [QA314 Protection du troupeau]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][G 62.54,46.2 Dun Morogh]Tuer *Vagash*. Le fouiller pour son *Croc* \\ Le kiter vers le garde au sud du ranch. S'assurer de lui infliger plus de 51% des dégâts \\ Regarder la vidéo ci-dessous avant d'essayer de tuer *Vagash*. C'est faisable en solo avec n'importe quelle classe \\ Référence vidéo : https://www.youtube.com/watch?v=ZJX6sCkm5JY \\ [QC314,1 Protection du troupeau]
 [A Mage][G 62.54,46.2 Dun Morogh]Tuer *Vagash*. Le fouiller pour son *Croc* \\ Le kiter vers le garde au sud du ranch. S'assurer de lui infliger plus de 51% des dégâts \\ Regarder la vidéo ci-dessous avant d'essayer de tuer *Vagash*. C'est faisable en solo avec n'importe quelle classe \\ Vidéo de référence : https://youtu.be/70PX093soq4?si=-cIoU8WWdbC0IdHZ&t=3193 \\ [QC314,1 Protection du troupeau]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Rendre [QT314 Protection du troupeau]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 63.08,49.85 Dun Morogh]Parler à *Rudra Amberstill* \\ Rendre [QT314 Protection du troupeau]
 [A Cooking<10][O][L 66.36,51.02 Dun Morogh]En allant à la carrière de Gol'Bolar, tuer *Grands sangliers des rochers*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Récupérer [CI769,10]
 [A Cooking<50][O][L 66.36,51.02 Dun Morogh]En allant à la carrière de Gol'Bolar, tuer *Grands sangliers des rochers*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50]
 [G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96408 Une visite à Dun Morogh] \\ Accepter [QA96392 Le guet de Farsen]
@@ -203,14 +203,14 @@ Guidelime.registerGuide([==[
 [OC][L 74.8,56.6 Dun Morogh]Tuer *Embusqués Mâcherocs*. Les fouiller pour leur *Poudre explosive volée* \\ [QC95214,1 Poudre explosive volée]
 [OC][L 69.2,54.8 Dun Morogh]Parler à *Responsable Thesten* \\ Rendre [QT95214 Poudre explosive volée]
 [OC][G 80.56,52.75,70 Dun Morogh][G 82.52,53.17,20 Dun Morogh]Suivre les points de passage lime dans l'ordre
-[OC][G 84.32,51.22,20 Dun Morogh]Se diriger vers *Montagnard Brasselorge* au col de la porte sud
-[G 86.28,48.81 Dun Morogh]Parler à *Montagnard Brasselorge* \\ Rendre [QT413 La bière Shimmer] \\ Accepter [QA414 Bière à Kadrell]
+[OC][G 84.32,51.22,20 Dun Morogh]Se diriger vers *Montagnard Barleybrew* au col de la porte sud
+[G 86.28,48.81 Dun Morogh]Parler à *Montagnard Barleybrew* \\ Rendre [QT413 La bière Shimmer] \\ Accepter [QA414 Bière à Kadrell]
 [OC][G 16.49,58.42,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 20.75,64.33,20 Loch Modan][G 21.39,66.36,20 Loch Modan]Suivre les points de passage lime dans l'ordre
 [OC][G 21.5,67.84 Loch Modan]Passer par le col de la porte sud vers Loch Modan
-[G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Accepter [QA224 À la défense des terres du roi]
+[G 22.07,73.13 Loch Modan]Parler à *Montagnard Cobbleflint* \\ Accepter [QA224 À la défense des terres du roi]
 [OC][G 23.27,75.65,12 Loch Modan]Passer par ce point de passage
 [OC][G 23.12,73.93,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
-[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Accepter [QA267 La menace trogg]
+[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rugelfuss* dans le bunker \\ Accepter [QA267 La menace trogg]
 [A Human,NightElf,Skyborne][O]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT414 Bière à Kadrell] \\ Accepter [QA416 Chasse au rat] \\ Accepter [QA1339 La mission du Montagnard Foudrepique]
 [A Dwarf,Gnome][O]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT414 Bière à Kadrell] \\ Accepter [QA416 Chasse au rat] \\ Accepter [QA1339 La mission du Montagnard Foudrepique]
 [OC][L 34.4,48.28 Loch Modan]Se rendre à Thelsamar \\ (si vous avez encore Bière à Kadrell)
@@ -222,7 +222,7 @@ Guidelime.registerGuide([==[
 [G 35.53,48.4 Loch Modan]Parler à *Hearthstove l'aubergiste* à l'intérieur \\ Lier votre pierre de foyer à [S Thelsamar][TAR6734-]
 [OC][G 35.27,47.75,10 Loch Modan]Sortir de l'auberge Stoutlager
 [A Hunter][G 36.6,48.3 Loch Modan]Parler à *Grenhild Sombreserre* \\ Accepter [QA86667 Enneigement]
-[A Dwarf,Gnome][G 37.02,47.81 Loch Modan]Parler à *Brock Cherchepierre* \\ Accepter [QA6387 L'honneur des étudiants]
+[A Dwarf,Gnome][G 37.02,47.81 Loch Modan]Parler à *Brock Stoneseeker* \\ Accepter [QA6387 L'honneur des étudiants]
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT414 Bière à Kadrell] \\ Accepter [QA416 Chasse au rat] \\ Accepter [QA1339 La mission du Montagnard Foudrepique]
 [A Cooking<10][O]En allant au poste d'Algaz, tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Servira à monter votre *Cuisine* plus tard \\ Vous aurez besoin de 10 *Cuisine* pour une quête à Auberdine plus tard \\ Récupérer [CI769,10]
 [A Cooking<50][O]En allant au poste d'Algaz, tuer *Sangliers des montagnes* à Loch Modan. Les fouiller pour leurs Morceaux de viande de sanglier \\ Servira à monter votre *Cuisine* plus tard \\ Vous aurez besoin de 50 *Cuisine* pour une quête à Sombre-Comté plus tard \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50]
@@ -231,12 +231,12 @@ Guidelime.registerGuide([==[
 [OC][G 24.28,17.96,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
 [G 24.77,18.4 Loch Modan]Parler à *Montagnard Foudrepique* dans le bunker \\ Rendre [QT1339 La mission du Montagnard Foudrepique] \\ Accepter [QA1338 La mission de Foudrepique] \\ Accepter [QA307 Bas les pattes !]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 18.48,17.82,15 Loch Modan]Passer par ce point de passage
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 84.37,31.07,15 Dun Morogh]Passer par le col de la porte nord vers *Pilote Martèlepied*
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Accepter [QA419 Le pilote perdu]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 84.37,31.07,15 Dun Morogh]Passer par le col de la porte nord vers *Pilote Hammerfoot*
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 83.89,39.19 Dun Morogh]Parler à *Pilote Hammerfoot* \\ Accepter [QA419 Le pilote perdu]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 79.67,36.17 Dun Morogh]Cliquer sur *Un cadavre de nain* au sol \\ Rendre [QT419 Le pilote perdu] \\ Accepter [QA417 La revanche du pilote]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 78.97,37.14 Dun Morogh]Tuer *Griffe galeuse*. Le fouiller pour sa *Griffe galeuse* \\ [QC417,1 La revanche du pilote]
-[A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Rendre [QT417 La revanche du pilote]
-[A Rogue][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Choisir *Dague d'artisan*. Le garder pour plus tard \\ Rendre [QT417 La revanche du pilote] (choisir la récompense 1)
+[A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][G 83.89,39.19 Dun Morogh]Parler à *Pilote Hammerfoot* \\ Rendre [QT417 La revanche du pilote]
+[A Rogue][G 83.89,39.19 Dun Morogh]Parler à *Pilote Hammerfoot* \\ Choisir *Dague d'artisan*. Le garder pour plus tard \\ Rendre [QT417 La revanche du pilote] (choisir la récompense 1)
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Thelsamar] \\ Acheter de la nourriture si nécessaire \\ (uniquement si votre pierre de foyer est prête)
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Thelsamar] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête)
 [A Hunter][A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes*[TAR6491-]

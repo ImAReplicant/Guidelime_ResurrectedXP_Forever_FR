@@ -23,7 +23,7 @@ Guidelime.registerGuide([==[
 [A Paladin][A IT2493][OC]Équiper *Maillet en bois* \\ (si c'est une amélioration)[UI2493-]
 [A Priest,Mage,Warlock][OC][L 41.71,65.79 Elwynn Forest]Parler à *Andrew Krighton* \\ [V]Vendre les objets inutiles[TAR2046-]
 [G 42.11,65.93 Elwynn Forest]Parler à *Maréchal Dughan* \\ Rendre [QT54 Rapport pour Comté-de-l'Or] \\ Accepter [QA62 La mine de Fargodeep]
-[G 43.32,65.71 Elwynn Forest]Parler à *William Pilon* \\ Accepter [QA60 Les bougies de kobolds]
+[G 43.32,65.71 Elwynn Forest]Parler à *William Pestle* \\ Accepter [QA60 Les bougies de kobolds]
 [G 43.77,65.8 Elwynn Forest]Parler à *Aubergiste Farley* et lier votre pierre de foyer à [S Goldshire]. Si Comté-de-l'Or est déjà votre foyer, cocher cette étape.
 [A Warrior,Rogue][G 43.77,65.8 Elwynn Forest]Parler à *Aubergiste Farley* \\ Rendre [QT2158 Repos et détente] (choisir la récompense 1)
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 43.77,65.8 Elwynn Forest]Parler à *Aubergiste Farley* \\ Rendre [QT2158 Repos et détente] (choisir la récompense 2)
@@ -106,7 +106,7 @@ Guidelime.registerGuide([==[
 [A Rogue][A IT2494][OC]Équiper *Stylet* \\ (si c'est une amélioration)[UI2494-]
 [A Paladin][A IT2493<1][O][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ Acheter *Maillet en bois* chez elle si vous en avez les moyens \\ Récupérer [CI2493,1] \\ Cocher cette étape si vous n'en avez pas les moyens ou passer l'amélioration.[TAR54-]
 [A Paladin][A IT2493][OC]Équiper *Maillet en bois* \\ (si c'est une amélioration)[UI2493-]
-[G 43.32,65.71 Elwynn Forest]Parler à *William Pilon* \\ Rendre [QT60 Les bougies de kobolds] \\ Accepter [QA61 Une cargaison pour Hurlevent] \\ Rendre [QT107 Note pour William] \\ Accepter [QA112 À la recherche du varech]
+[G 43.32,65.71 Elwynn Forest]Parler à *William Pestle* \\ Rendre [QT60 Les bougies de kobolds] \\ Accepter [QA61 Une cargaison pour Hurlevent] \\ Rendre [QT107 Note pour William] \\ Accepter [QA112 À la recherche du varech]
 [XP8 Farmer jusqu'au niveau 8]
 [A Hunter][G 41.15,66.22 Elwynn Forest]Parler à *Joséphine Carson* \\ [T]Apprendre vos sorts de classe
 [A Warrior][G 41.09,65.77 Elwynn Forest]Parler à *Lyria Du Lac* \\ [T]Apprendre vos sorts de classe[TAR913-]
@@ -214,7 +214,7 @@ Guidelime.registerGuide([==[
 [OC]Retourner à l'auberge [H Goldshire]
 [A Warrior][OC]Attention à votre argent : garder 31 pièces d'argent et 85 de cuivre pour Hurlevent et Forgefer plus tard \\ Vous recevrez 18 pièces d'argent et 25 de cuivre en rendant des quêtes d'ici là \\ (uniquement si vous avez moins de 50 pièces d'argent)
 [A Rogue][OC]Attention à votre argent : essayer de garder 32 pièces d'argent et 8 de cuivre pour Hurlevent plus tard \\ Vous recevrez 16 pièces d'argent et 50 de cuivre en rendant des quêtes d'ici là \\ (uniquement si vous avez moins de 50 pièces d'argent)
-[G 43.32,65.71 Elwynn Forest]Parler à *William Pilon* \\ Rendre [QT112 À la recherche du varech] \\ Accepter [QA114 La fuite]
+[G 43.32,65.71 Elwynn Forest]Parler à *William Pestle* \\ Rendre [QT112 À la recherche du varech] \\ Accepter [QA114 La fuite]
 [A Warrior][OC][G 43.88,66.55,9 Elwynn Forest]Monter à l'étage de l'auberge
 [A Rogue][OC][G 43.88,66.55,9 Elwynn Forest]Monter à l'étage de l'auberge
 [A Warrior,Rogue][G 43.39,65.55 Elwynn Forest]Parler à *Michelle Belle* \\ [T]Apprendre *Secourisme*[TAR2329-]
@@ -223,8 +223,8 @@ Guidelime.registerGuide([==[
 [A Warlock][G 42.11,65.93 Elwynn Forest]Parler à *Maréchal Dughan* \\ Rendre [QT39 Remettre le rapport de Thomas] \\ Rendre [QT76 La mine Veine-de-jaspe] \\ Accepter [QA239 Au secours de la garnison du ruisseau de l'ouest !] \\ Accepter [QA59 Les armures de cuir et d'étoffe] \\ Accepter [QA109 Aller voir Gryan Stoutmantle]
 [OC][L 41.53,65.9 Elwynn Forest]Parler à *Corina Steele* \\ [V]Vendre les objets inutiles \\ (uniquement si vous avez moins de 75 pièces d'argent)[TAR54-]
 [G 41.71,65.54 Elwynn Forest]Parler à *Argus le forgeron* \\ Accepter [QA1097 La quête d'Elmore]
-[O][L 46.6,62.31 Elwynn Forest][L 46.24,62.24 Elwynn Forest]Parler à *Helene Tannepeau* dans la maison \\ Rendre [QT91746 La tête d'Ormepatte]
-[O][L 46.6,62.31 Elwynn Forest][L 46.24,62.24 Elwynn Forest]Parler à *Helene Tannepeau* dans la maison \\ Rendre [QT91751 Des peaux de loups rugueuses]
+[O][L 46.6,62.31 Elwynn Forest][L 46.24,62.24 Elwynn Forest]Parler à *Helene Peltskinner* dans la maison \\ Rendre [QT91746 La tête d'Ormepatte]
+[O][L 46.6,62.31 Elwynn Forest][L 46.24,62.24 Elwynn Forest]Parler à *Helene Peltskinner* dans la maison \\ Rendre [QT91751 Des peaux de loups rugueuses]
 [A Warrior,Hunter,Warlock][XP10 Farmer jusqu'au niveau 10]
 [A Hunter][G 41.15,66.22 Elwynn Forest]Parler à *Joséphine Carson* \\ Accepter [QA94792 Dompter la bête] \\ Apprendre vos sorts de classe
 [A Hunter][G 43.43,79,40 Elwynn Forest]Utiliser *Bâtonnet de domptage* sur un *Sanglier Rochecuir* \\ [QC94792,1 Dompter la bête][UI266158-]
@@ -370,16 +370,16 @@ Parler à *Monty* dans le tram des profondeurs \\ Rendre [QT6661 Chasse au rat d
 [A Cooking<50][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter des Morceaux de viande de sanglier et/ou de la Viande de loup filandreuse pour monter votre *Cuisine* plus tard \\ Vous aurez besoin de 50 *Cuisine* pour une quête à Sombre-Comté plus tard \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Acheter les objets suivants pour rendre une quête plus vite à Loch Modan et monter votre compétence *Cuisine* : \\ *Tripes de sanglier* \\ *Viande d'ours* \\ *Ichor d'araignée* \\ Morceaux de viande de sanglier \\ Viande de loup filandreuse \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Récupérer 50x *Morceau de viande de sanglier* \\ Récupérer 50x *Viande de loup filandreuse*[TAR9859-][TAR8720-][TAR8671-]
 [A Cooking50][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Si vous ne voulez pas ou ne pouvez pas faire ceci, ignorer cette étape \\ Acheter les objets suivants pour rendre une quête plus vite à Loch Modan : \\ *Tripes de sanglier* \\ *Viande d'ours* \\ *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3][TAR9859-][TAR8720-][TAR8671-]
 [OC][G 53.47,35.02 Dun Morogh]Sortir de Forgefer \\ Se rendre à Dun Morogh
-[G 50.44,49.09 Dun Morogh]Parler à *Beldin Grillacier* \\ Accepter [QA96408 Une visite à Dun Morogh]
+[G 50.44,49.09 Dun Morogh]Parler à *Beldin Steelgrill* \\ Accepter [QA96408 Une visite à Dun Morogh]
 [A Cooking<50][O][L 57.94,50.79 Dun Morogh]Tuer *Anciens sangliers des rochers*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Servira à monter votre *Cuisine* plus tard \\ Vous aurez besoin de 50 *Cuisine* pour une quête à Sombre-Comté plus tard \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50]
 [OC][G 61.36,47.07,40 Dun Morogh]Monter le chemin de terre
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 62.78,54.59 Dun Morogh][L 62.54,46.2 Dun Morogh]Kiter *Vagash* jusqu'à *Rudra* \\ Vidéo du pull de Vagash : https://www.youtube.com/watch?v=ZJX6sCkm5JY
 [A Mage][OC][L 62.78,54.59 Dun Morogh][L 62.54,46.2 Dun Morogh]Kiter *Vagash* jusqu'à *Rudra* \\ Vidéo du pull de Vagash en mage : https://youtu.be/Zg4FNWw-P5k?t=3815
 [A Warrior,Rogue][A IT3107][OC]Équiper *Couteaux de lancer aiguisés* \\ (si c'est une amélioration) \\ (à partir du niveau 11)[UI3107-]
-[G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Accepter [QA314 Protection du troupeau]
+[G 63.08,49.85 Dun Morogh]Parler à *Rudra Amberstill* \\ Accepter [QA314 Protection du troupeau]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 62.54,46.2 Dun Morogh][L 62.78,54.59 Dun Morogh]Tuer *Vagash*. Le fouiller pour son *Croc* \\ Le kiter vers le garde au sud du ranch. S'assurer de lui infliger plus de 51% des dégâts \\ Vidéo du pull de Vagash : https://www.youtube.com/watch?v=ZJX6sCkm5JY \\ [QC314,1 Protection du troupeau]
 [A Mage][G 62.54,46.2 Dun Morogh][L 62.78,54.59 Dun Morogh]Tuer *Vagash*. Le fouiller pour son *Croc* \\ Le kiter vers le garde au sud du ranch. S'assurer de lui infliger plus de 51% des dégâts \\ Vidéo du pull de Vagash en mage : https://youtu.be/Zg4FNWw-P5k?t=3815 \\ [QC314,1 Protection du troupeau]
-[G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Rendre [QT314 Protection du troupeau]
+[G 63.08,49.85 Dun Morogh]Parler à *Rudra Amberstill* \\ Rendre [QT314 Protection du troupeau]
 [A Cooking<50][O][L 66.36,51.02 Dun Morogh]Tuer *Grands sangliers des rochers*. Les fouiller pour leurs Morceaux de viande de sanglier \\ Ne pas faire de détour pour farmer ça maintenant. Tuer et fouiller simplement tous les sangliers que vous croisez \\ Récupérer [CI769,50] \\ (ignorer si vous êtes déjà à la carrière de Gol'Bolar)
 [G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96408 Une visite à Dun Morogh] \\ Accepter [QA96392 Le guet de Farsen]
 [OC][L 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* pour voir sa vision lointaine
@@ -401,15 +401,15 @@ Parler à *Monty* dans le tram des profondeurs \\ Rendre [QT6661 Chasse au rat d
 [OC][L 74.8,56.6 Dun Morogh]Tuer *Embusqués Mâcherocs*. Les fouiller pour leur *Poudre explosive volée* \\ [QC95214,1 Poudre explosive volée]
 [OC][L 69.2,54.8 Dun Morogh]Parler à *Responsable Thesten* \\ Rendre [QT95214 Poudre explosive volée]
 [G 64.9,58.5 Dun Morogh]Parler à *Terre-voyant Farsen* \\ Rendre [QT96390 Étouffer le mal dans l'œuf] \\ Rendre [QT96391 La carte souterraine]
-[O]Chez *Terre-voyant Farsen*, accepter [QA96393 Incursion dans le Vieux Forgefer] si vous prévoyez de faire le donjon. Cocher cette étape si vous partez sans. \\ Le garder jusqu'au chapitre *17-18 Hall of Thanes* plus tard. Fouiller *Tête de Durgen Mornemartel* dans le donjon et le rapporter à *Roi Magni Barbe-de-bronze* à Forgefer.
+[O]Chez *Terre-voyant Farsen*, accepter [QA96393 Incursion dans le Vieux Forgefer] si vous prévoyez de faire le donjon. Cocher cette étape si vous partez sans. \\ Le garder jusqu'au chapitre *17-18 Hall of Thanes* plus tard. Fouiller *Tête de Durgen Mornemartel* dans le donjon et le rapporter à *Roi Magni Bronzebeard* à Forgefer.
 [OC][L 69.2,54.8 Dun Morogh]Parler à *Responsable Thesten* \\ Rendre [QT95213 Poudre explosive volée] \\ Accepter [QA95214 Poudre explosive volée]
 [OC][L 74.8,56.6 Dun Morogh]Tuer *Embusqués Mâcherocs*. Les fouiller pour leur *Poudre explosive volée* \\ [QC95214,1 Poudre explosive volée]
 [OC][L 69.2,54.8 Dun Morogh]Parler à *Responsable Thesten* \\ Rendre [QT95214 Poudre explosive volée]
-[G 81.2,42.7,45 Dun Morogh][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Accepter [QA419 Le pilote perdu]
+[G 81.2,42.7,45 Dun Morogh][G 83.89,39.19 Dun Morogh]Parler à *Pilote Hammerfoot* \\ Accepter [QA419 Le pilote perdu]
 [G 79.67,36.17 Dun Morogh]Cliquer sur *Un cadavre de nain* au sol \\ Rendre [QT419 Le pilote perdu] \\ Accepter [QA417 La revanche du pilote]
 [G 78.97,37.14 Dun Morogh]Tuer *Griffe galeuse*. Le fouiller pour sa *Griffe* \\ [QC417,1 La revanche du pilote]
-[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Rendre [QT417 La revanche du pilote]
-[A Rogue][G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Rendre [QT417 La revanche du pilote] (choisir la récompense 1)
+[A Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][G 83.89,39.19 Dun Morogh]Parler à *Pilote Hammerfoot* \\ Rendre [QT417 La revanche du pilote]
+[A Rogue][G 83.89,39.19 Dun Morogh]Parler à *Pilote Hammerfoot* \\ Rendre [QT417 La revanche du pilote] (choisir la récompense 1)
 [A Rogue][A IT2218][OC]Équiper *Dague d'artisan* en main gauche \\ (si c'est une amélioration)[UI2218-]
 [OC][G 84.4,31.1,25 Dun Morogh]Traverser le tunnel vers Loch Modan
 ]==], "RestedXP Forever Donjons (A) FR")

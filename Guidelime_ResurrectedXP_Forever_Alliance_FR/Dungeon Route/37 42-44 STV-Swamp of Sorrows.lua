@@ -23,7 +23,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 49.03,88.29,15 Stormwind City]Se diriger vers *Grand sorcier Andromath* dans la tour des mages
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 48.71,87.62 Stormwind City]Parler à *Grand sorcier Andromath* \\ Accepter [QA1477 Fournitures vitales]
 [A Mage][O][L 50.31,45.48 Stormwind City]Parler à *Archevêque Benedictus* \\ Rendre [QT3636 Apportez la Lumière]
-[O][L 76.94,47.83 Stormwind City]Parler à *Comte Remington Bellornière* \\ Rendre [QT543 La tiare de Perenolde]
+[O][L 76.94,47.83 Stormwind City]Parler à *Comte Remington Ridgewell* \\ Rendre [QT543 La tiare de Perenolde]
 [O][L 77.07,30.21 Stormwind City]Parler à *Milton Sheaf* \\ Rendre [QT542 Les livres de Milton]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][O][L 50.31,45.48 Stormwind City]Parler à *Archevêque Benedictus* \\ Rendre [QT3636 Apportez la Lumière]
 [A Hunter][OC][L 67.32,36.81 Stormwind City]Parler à *Karrina Mekenda* à l'intérieur \\ [T]Apprendre les sorts de votre familier \\ (à partir du niveau 42)[TAR2879-]
@@ -36,12 +36,12 @@ Guidelime.registerGuide([==[
 [A IT4278>3][G 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* \\ Accepter [QA627 Un service pour Krazek] \\ Rendre [QT627 Un service pour Krazek] \\ Accepter [QA622 La cocotte du caporal Kaleb]
 [O][G 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* \\ Accepter [QA622 La cocotte du caporal Kaleb]
 [G 27,77.12 Stranglethorn Vale]Parler à *Kebok* \\ Accepter [QA209 Les défenses Skullsplitter]
-[G 27.17,77.01 Stranglethorn Vale]Parler à *Amiral Corne-de-mer* \\ Rendre [QT669 Le trésor englouti]
+[G 27.17,77.01 Stranglethorn Vale]Parler à *Amiral Seahorn* \\ Rendre [QT669 Le trésor englouti]
 [G 27.28,77.53 Stranglethorn Vale]Parler à *Catelyn la Lame* dans l'auberge \\ Rendre [QT603 La Clé d'Ansirem] \\ Accepter [QA610 Duncan \"le Beau garçon\"]
 [G 27.28,77.53 Stranglethorn Vale]Parler à *Catelyn la Lame* dans l'auberge \\ Accepter [QA610 Duncan \"le Beau garçon\"]
-[OC][L 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Accepter [QA600 La mauvaise mine de la KapitalRisk] \\ Accepter [QA621 Le secret de Zanzil] \\ (uniquement si vous avez rendu Les éclats bleus chantants) \\ (ignorer si vous êtes au-dessus du niveau 42)
-[G 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Accepter [QA621 Le secret de Zanzil]
-[O][L 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente*. Apporter *Plan de Kravel* ; le retirer d'abord de la banque si besoin \\ Rendre [QT1118 Retour à Baie-du-Butin] \\ Maintenir Maj aux rendus de Crank si vous reportez la suite à durée limitée. Cocher cette livraison si vous la laissez pour plus tard.
+[OC][L 27.12,77.21 Stranglethorn Vale]Parler à *Crank Fizzlebub* \\ Accepter [QA600 La mauvaise mine de la KapitalRisk] \\ Accepter [QA621 Le secret de Zanzil] \\ (uniquement si vous avez rendu Les éclats bleus chantants) \\ (ignorer si vous êtes au-dessus du niveau 42)
+[G 27.12,77.21 Stranglethorn Vale]Parler à *Crank Fizzlebub* \\ Accepter [QA621 Le secret de Zanzil]
+[O][L 27.12,77.21 Stranglethorn Vale]Parler à *Crank Fizzlebub*. Apporter *Plan de Kravel* ; le retirer d'abord de la banque si besoin \\ Rendre [QT1118 Retour à Baie-du-Butin] \\ Maintenir Maj aux rendus de Crank si vous reportez la suite à durée limitée. Cocher cette livraison si vous la laissez pour plus tard.
 [G 27.04,77.31 Stranglethorn Vale]Parler à *Skindle l'aubergiste* \\ Lier votre pierre de foyer à [S Booty Bay][TAR6807-]
 [G 26.76,76.38 Stranglethorn Vale]Parler à *Corsaire Bloads* \\ Accepter [QA617 De derrière les fagots]
 [G 27.78,77.07 Stranglethorn Vale]Parler à *MacKinley "Loup des mers"* \\ Accepter [QA606 Effrayer Philippe le Chancelant]
@@ -54,7 +54,7 @@ Guidelime.registerGuide([==[
 [G 28.1,76.22 Stranglethorn Vale]Parler à *Premier officier Crazz* \\ Rendre [QT597 Les boucaniers de la Voile sanglante] \\ Accepter [QA599 Les boucaniers de la Voile sanglante]
 [G 27.28,77.53 Stranglethorn Vale]Parler à *Catelyn la Lame* \\ Rendre [QT610 Duncan \"le Beau garçon\"] \\ Accepter [QA611 La malédiction des marées]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 26.92,77.35 Stranglethorn Vale]Parler à *Deeg* \\ Accepter [QA587 Faire un tabac]
-[G 27.17,77.01 Stranglethorn Vale]Parler à *Amiral Corne-de-mer* \\ Rendre [QT599 Les boucaniers de la Voile sanglante]
+[G 27.17,77.01 Stranglethorn Vale]Parler à *Amiral Seahorn* \\ Rendre [QT599 Les boucaniers de la Voile sanglante]
 [G 28.59,75.9 Stranglethorn Vale]Parler à *Dizzy le Borgne* \\ Accepter [QA576 Gardez un œil dehors]
 [A Hunter][A IT11307][OC]Penser à équiper *Arc long massif* dès le niveau 42 \\ (si c'est une amélioration)
 [OC]Garder les *Crocs de gorille* que vous fouillez. Il vous en faudra 10 pour une quête plus tard \\ Récupérer [CI2799,10]
@@ -86,8 +86,8 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Le colonel
 [A Warlock][G 26.92,77.35 Stranglethorn Vale]Parler à *Deeg* \\ Accepter [QA587 Faire un tabac]
 [A Warlock][G 27,77.12 Stranglethorn Vale]Parler à *Kebok* \\ Rendre [QT209 Les défenses Skullsplitter]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 27,77.12 Stranglethorn Vale]Parler à *Kebok* \\ Rendre [QT209 Les défenses Skullsplitter]
-[O][L 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Rendre [QT600 La mauvaise mine de la KapitalRisk]
-[G 27.17,77.01 Stranglethorn Vale]Parler à *Amiral Corne-de-mer* \\ Accepter [QA604 Les boucaniers de la Voile sanglante]
+[O][L 27.12,77.21 Stranglethorn Vale]Parler à *Crank Fizzlebub* \\ Rendre [QT600 La mauvaise mine de la KapitalRisk]
+[G 27.17,77.01 Stranglethorn Vale]Parler à *Amiral Seahorn* \\ Accepter [QA604 Les boucaniers de la Voile sanglante]
 [G 27.23,76.87 Stranglethorn Vale]Parler à *Baron Revilgaz* \\ Rendre [QT611 La malédiction des marées] \\ (uniquement si vous êtes sur La malédiction des marées : sinon cocher l'étape)
 [OC][G 26.54,76.57 Stranglethorn Vale]Aller à l'endroit indiqué
 [OC][L 26.54,76.57 Stranglethorn Vale][L 26.52,76.47 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Retirer les objets suivants de votre banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Essais de Khadgar sur la convergence dimensionnelle* (si vous l'avez)[TAR2625-][TAR8123-]
@@ -122,21 +122,21 @@ Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen* \\ Tuer *Le colonel
 [OC][G 35.66,10.81,80 Stranglethorn Vale]Se rendre à l'expédition de Nesingwary
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary* \\ Rendre [QT197 Contrôler la population des raptors] \\ Accepter [QA208 La chasse au gros gibier]
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary* \\ Accepter [QA208 La chasse au gros gibier]
-[O][L 35.66,10.53 Stranglethorn Vale]Si vous avez au moins un jeu complet de pages *Les vertes collines de Strangleronce*, parler à *Barnil Potepierre* \\ Accepter [QA338 « Les vertes collines de Strangleronce »]
-[O][L 35.66,10.53 Stranglethorn Vale]Si vous avez les pages du chapitre I (1, 4, 6, 8), parler à *Barnil Potepierre* \\ Accepter [QA339 Chapitre I] \\ Rendre [QT339 Chapitre I]
-[O][L 35.66,10.53 Stranglethorn Vale]Si vous avez les pages du chapitre II (10, 11, 14, 16), parler à *Barnil Potepierre* \\ Accepter [QA340 Chapitre II] \\ Rendre [QT340 Chapitre II]
-[O][L 35.66,10.53 Stranglethorn Vale]Si vous avez les pages du chapitre III (18, 20, 21, 24), parler à *Barnil Potepierre* \\ Accepter [QA341 Chapitre III] \\ Rendre [QT341 Chapitre III]
-[O][L 35.66,10.53 Stranglethorn Vale]Si vous avez les pages du chapitre IV (25, 26, 27), parler à *Barnil Potepierre* \\ Accepter [QA342 Chapitre IV] \\ Rendre [QT342 Chapitre IV]
-[O][L 35.66,10.53 Stranglethorn Vale]Une fois les quatre chapitres terminés, parler à *Barnil Potepierre* \\ Rendre [QT338 « Les vertes collines de Strangleronce »]
+[O][L 35.66,10.53 Stranglethorn Vale]Si vous avez au moins un jeu complet de pages *Les vertes collines de Strangleronce*, parler à *Barnil Stonepot* \\ Accepter [QA338 « Les vertes collines de Strangleronce »]
+[O][L 35.66,10.53 Stranglethorn Vale]Si vous avez les pages du chapitre I (1, 4, 6, 8), parler à *Barnil Stonepot* \\ Accepter [QA339 Chapitre I] \\ Rendre [QT339 Chapitre I]
+[O][L 35.66,10.53 Stranglethorn Vale]Si vous avez les pages du chapitre II (10, 11, 14, 16), parler à *Barnil Stonepot* \\ Accepter [QA340 Chapitre II] \\ Rendre [QT340 Chapitre II]
+[O][L 35.66,10.53 Stranglethorn Vale]Si vous avez les pages du chapitre III (18, 20, 21, 24), parler à *Barnil Stonepot* \\ Accepter [QA341 Chapitre III] \\ Rendre [QT341 Chapitre III]
+[O][L 35.66,10.53 Stranglethorn Vale]Si vous avez les pages du chapitre IV (25, 26, 27), parler à *Barnil Stonepot* \\ Accepter [QA342 Chapitre IV] \\ Rendre [QT342 Chapitre IV]
+[O][L 35.66,10.53 Stranglethorn Vale]Une fois les quatre chapitres terminés, parler à *Barnil Stonepot* \\ Rendre [QT338 « Les vertes collines de Strangleronce »]
 [A IT4852][OC]Utiliser *Bombe aveuglante* sur *Roi Bangalash* quand il est à 55%[UI4852-]
 [G 38.2,35.57 Stranglethorn Vale]Tuer *Roi Bangalash*. Le fouiller pour *Tête de Bangalash* \\ *Roi Bangalash* fait apparaître 2 *Panthères* à 50% de vie. Essayer de le contrôler juste avant 50% pour l'empêcher d'en invoquer \\ Si vous avez gardé *Bombe aveuglante* des Terres ingrates, vous pouvez l'utiliser pour le *Peur*. Cette peur NE se rompt PAS aux dégâts, ce qui est très utile pour le descendre sous 50% pendant qu'il est contrôlé \\ [QC208,1 La chasse au gros gibier] \\ (uniquement si vous êtes sur La chasse au gros gibier : sinon cocher l'étape)[UI4852-]
 [OC][G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary* \\ Rendre [QT208 La chasse au gros gibier]
 [OC]Retourner à l'auberge [H Booty Bay]
-[G 27.14,77.45 Stranglethorn Vale][G 27.12,77.21 Stranglethorn Vale]Parler à *Whiskey Slim* et *Grincheux Bullévente* \\ Accepter [QA580 La bibine perdue de Whiskey Slim] \\ Rendre [QT621 Le secret de Zanzil]
-[O][L 27.12,77.21 Stranglethorn Vale]Après avoir livré *Retour à Baie-du-Butin* et *Le secret de Zanzil*, parler à *Grincheux Bullévente* \\ Accepter [QA1119 La bière du sot] uniquement quand vous êtes prêt à retourner voir Kravel aux plaines Chatoyantes. Son minuteur de deux heures continue hors ligne \\ Pour la reporter, maintenir Maj aux rendus de Crank et cocher cette étape facultative.
+[G 27.14,77.45 Stranglethorn Vale][G 27.12,77.21 Stranglethorn Vale]Parler à *Whiskey Slim* et *Crank Fizzlebub* \\ Accepter [QA580 La bibine perdue de Whiskey Slim] \\ Rendre [QT621 Le secret de Zanzil]
+[O][L 27.12,77.21 Stranglethorn Vale]Après avoir livré *Retour à Baie-du-Butin* et *Le secret de Zanzil*, parler à *Crank Fizzlebub* \\ Accepter [QA1119 La bière du sot] uniquement quand vous êtes prêt à retourner voir Kravel aux plaines Chatoyantes. Son minuteur de deux heures continue hors ligne \\ Pour la reporter, maintenir Maj aux rendus de Crank et cocher cette étape facultative.
 [OC][L 26.92,77.35 Stranglethorn Vale]Parler à *Deeg* \\ Rendre [QT587 Faire un tabac]
 [G 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* \\ Accepter [QA2864 Tran'rek]
-[G 27.17,77.01 Stranglethorn Vale]Parler à *Amiral Corne-de-mer* \\ Rendre [QT604 Les boucaniers de la Voile sanglante]
+[G 27.17,77.01 Stranglethorn Vale]Parler à *Amiral Seahorn* \\ Rendre [QT604 Les boucaniers de la Voile sanglante]
 [G 26.76,76.38 Stranglethorn Vale]Parler à *Corsaire Bloads* \\ Rendre [QT617 De derrière les fagots] \\ Accepter [QA623 De derrière les fagots]
 [OC][G 26.52,76.47 Stranglethorn Vale]Aller à l'endroit indiqué
 [OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Déposer les objets suivants à la banque : \\ *Crocs de gorille* (si vous en avez) \\ *Une note soigneusement pliée* (si vous l'avez)[TAR2625-][TAR8123-]

@@ -20,10 +20,10 @@ Guidelime.registerGuide([==[
 [A Priest][OC][G 23.13,15.94 Ironforge]Parler à *Harick Boulderdrum* en bas \\ Acheter *Baguette de pestilence* si c'est mieux que votre baguette actuelle \\ Récupérer [CI5347,1][TAR5133-]
 [G 63.5,67.3 Ironforge]Parler à *Sara Balloo* \\ Rendre [QT637 Lettre de Sully Balloo]
 [G 63.5,67.3 Ironforge]Parler à *Sara Balloo* après le roleplay. \\ Accepter [QA683 Requête de Sara Balloo]
-[G 39.09,56.19 Ironforge]Parler à *Roi Magni Barbe-de-bronze* dans la salle du trône. \\ Rendre [QT683 Requête de Sara Balloo] \\ Accepter [QA686 Hommage royal]
-[G 39.03,88.05 Ironforge]Parler à *Maître-maçon Marbresten* \\ Rendre [QT686 Hommage royal] \\ Accepter [QA689 Hommage royal]
+[G 39.09,56.19 Ironforge]Parler à *Roi Magni Bronzebeard* dans la salle du trône. \\ Rendre [QT683 Requête de Sara Balloo] \\ Accepter [QA686 Hommage royal]
+[G 39.03,88.05 Ironforge]Parler à *Maître-maçon Marblesten* \\ Rendre [QT686 Hommage royal] \\ Accepter [QA689 Hommage royal]
 [A Hunter][G 61.55,89.43 Ironforge]Parler à *Thalgus Thunderfist* en bas \\ Acheter *Carquois lourd* \\ Récupérer [CI7371,1][TAR7976-]
-[G 72.74,94.03 Ironforge]Parler à *Pilote Barbe-longue* \\ Accepter [QA1179 Les frères Brassbolts]
+[G 72.74,94.03 Ironforge]Parler à *Pilote Longbeard* \\ Accepter [QA1179 Les frères Brassbolts]
 [A Shaman][G 59.83,27.59 Arathi Highlands]Pour *L'appel de l'air*, prendre le vol depuis *Gryth Thurden* à Forgefer [L 55.49,47.72 Ironforge] jusqu'à Refuge Pointe. Sans son point de vol, traverser Loch Modan, Dun Algaz et les Paluns puis le viaduc de Thandol. Depuis Refuge Pointe, prendre le sentier de montagne [L 60.39,27.05 Arathi Highlands] à *Veyric Hametonne*. Rendre [QT94789 L'appel de l'air]. Cocher cette étape pour reporter le détour et continuer vers Hurlevent.
 [A Warrior,Paladin,Hunter,Rogue,Priest,Warlock,Druid][OC][G 78,52,5 Ironforge]Prendre le tram des profondeurs. Prendre le tram vers Hurlevent \\ Monter votre *Secourisme* si besoin en attendant le tram
 [A Shaman][G 66.3,34,420 Stormwind City]Rejoindre Hurlevent. Depuis Refuge Pointe, parler à *Cedrik Prose* [L 45.73,46.09 Arathi Highlands] et prendre le vol vers Hurlevent. Si le vol direct est indisponible, retourner à Forgefer et prendre le tram des profondeurs [L 78,52 Ironforge] jusqu'au quartier des nains. Apprendre Secourisme en attendant si besoin.[TAR2835-]
@@ -61,7 +61,7 @@ Guidelime.registerGuide([==[
 [O][L 80.98,71.65 Duskwood]Tuer *Goule folle*. Le fouiller pour *Miroir de Marie* \\ *Goule folle* peut être à l'intérieur de la chapelle ou se promener dehors \\ [QC177,1 Les yeux dans les étoiles] \\ (uniquement si vous avez rendu la partie précédente)
 [O][L 79.8,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Rendre [QT177 Les yeux dans les étoiles] \\ (uniquement si vous avez rendu la partie précédente)
 [O][L 79.8,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Accepter [QA181 Les yeux dans les étoiles] \\ (uniquement si vous avez rendu la partie précédente)
-[G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Accepter [QA58 Les Veilleurs]
+[G 73.59,46.89 Duskwood]Parler à *Commandant Althea Ebonlocke* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Accepter [QA58 Les Veilleurs]
 [A IT4371<1][OC][L 77.99,48.33 Duskwood]Parler à *Herble Baubbletump* \\ Acheter *Tube en bronze* \\ Porter le tube à *Viktori Prism'Antras* à l'est de Herble. C'est un objet à stock limité. Ignorer cette étape si *Herble Baubbletump* n'en a pas \\ (uniquement si vous n'avez pas fait Les yeux dans les étoiles)[QA174-][QT174-][TAR3133-]
 [G 73.87,44.4 Duskwood]Parler à *Trelayne l'aubergiste* \\ Lier votre pierre de foyer à [S Darkshire][TAR6790-]
 [G 72.55,33.54 Duskwood]Parler à *Gardien Backus*. Il patrouille sur la route au nord de Sombre-Comté \\ Rendre [QT1243 Un diplomate a disparu] \\ Accepter [QA1244 Un diplomate a disparu]
@@ -70,7 +70,7 @@ Guidelime.registerGuide([==[
 [G 61.4,41.2 Duskwood]Tuer *Messagers Plaies-de-nuit* \\ Les *Messagers Plaies-de-nuit* se déplacent très vite et ont un rayon d'aggro plus grand que la normale \\ [QC221,1 Worgens dans les bois]
 [OC][G 84.6,69.37,100 Elwynn Forest]Se rendre au camp de bûcherons de Comté-de-l'Est
 [G 84.6,69.37 Elwynn Forest]Parler à *Maréchal Haggard* \\ Rendre [QT74 La légende de Stalvan] \\ Accepter [QA75 La légende de Stalvan]
-[G 85.7,69.53 Elwynn Forest]Monter à l'étage de la maison \\ Ouvrir *Coffre du maréchal Haggard*. Le fouiller pour *Une page de journal décolorée* \\ [QC75,1 La légende de Stalvan]
+[G 85.7,69.53 Elwynn Forest]Monter à l'étage de la maison \\ Ouvrir *Coffre du maréchal Haggard*. Le fouiller pour *Une vieille page de journal* \\ [QC75,1 La légende de Stalvan]
 [G 84.6,69.37 Elwynn Forest]Parler à *Maréchal Haggard* \\ Rendre [QT75 La légende de Stalvan] \\ Accepter [QA78 La légende de Stalvan]
 [A Human,Paladin][G 72.59,51.42 Elwynn Forest]Utiliser *Symbole de vie* sur *Henze Faulk* \\ [QC1786,1 Le Tome de divinité][UI6866-]
 [A Human,Paladin][OC][G 72.59,51.42 Elwynn Forest]Parler à *Henze Faulk* \\ Rendre [QT1786 Le Tome de divinité] \\ Accepter [QA1787 Le Tome de divinité]
@@ -110,20 +110,20 @@ Guidelime.registerGuide([==[
 [OC][G 73.87,44.41 Duskwood]Parler à *Trelayne l'aubergiste* \\ [V]Acheter nourriture/eau. Il vous faudra au moins 2 piles et demie pour le segment à venir[TAR6790-]
 [G 73.77,44.48 Duskwood]Parler à *Smitts l'aubergiste* dans l'auberge \\ Rendre [QT78 La légende de Stalvan] \\ Accepter [QA79 La légende de Stalvan]
 [A Hunter][G 73.28,44.76 Duskwood]Parler à *Avette Fellwood* \\ [V]Faire le plein de *Flèches rasoir*. Ne pas oublier , une session de farm arrive ![TAR228-]
-[G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT58 Les Veilleurs] \\ Rendre [QT79 La légende de Stalvan] \\ Accepter [QA80 La légende de Stalvan]
+[G 73.59,46.89 Duskwood]Parler à *Commandant Althea Ebonlocke* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT58 Les Veilleurs] \\ Rendre [QT79 La légende de Stalvan] \\ Accepter [QA80 La légende de Stalvan]
 [G 72.53,46.85 Duskwood]Parler à *Greffier Daltry* dans l'hôtel de ville \\ Rendre [QT80 La légende de Stalvan] \\ Accepter [QA97 La légende de Stalvan]
 [G 72.64,47.61 Duskwood]Parler à *Sirra Von'Indi* \\ Rendre [QT225 La tombe effritée] \\ Accepter [QA227 Morgan Ladimore]
 [O][L 72.64,47.61 Duskwood]Parler à *Sirra Von'Indi* \\ Rendre [QT96138 Arc de Merrick] \\ Rendre [QT79362 Bouclier de Grant] \\ Rendre [QT79363 L'épée de Silvia]
-[G 71.93,46.41 Duskwood]Parler à *Seigneur Ello Bouclenoire* \\ Rendre [QT160 Une lettre pour le Maire] \\ Accepter [QA251 La traduction de la lettre d'Abercrombie]
+[G 71.93,46.41 Duskwood]Parler à *Seigneur Ello Ebonlocke* \\ Rendre [QT160 Une lettre pour le Maire] \\ Accepter [QA251 La traduction de la lettre d'Abercrombie]
 [G 72.64,47.61 Duskwood]Parler à *Sirra Von'Indi* \\ Rendre [QT251 La traduction de la lettre d'Abercrombie] \\ Accepter [QA401 Attendre la fin des travaux de Sirra] \\ Rendre [QA401-][QT401 Attendre la fin des travaux de Sirra] \\ Accepter [QA252 La traduction pour Ello]
-[G 71.93,46.41 Duskwood]Parler à *Seigneur Ello Bouclenoire* \\ Rendre [QT252 La traduction pour Ello]
-[G 71.93,46.41 Duskwood]Parler à *Seigneur Ello Bouclenoire* \\ Accepter [QA253 La fiancée de l'Embaumeur]
-[G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT97 La légende de Stalvan] \\ Accepter [QA98 La légende de Stalvan] \\ Rendre [QT227 Morgan Ladimore] \\ Accepter [QA228 Mor'Ladim]
+[G 71.93,46.41 Duskwood]Parler à *Seigneur Ello Ebonlocke* \\ Rendre [QT252 La traduction pour Ello]
+[G 71.93,46.41 Duskwood]Parler à *Seigneur Ello Ebonlocke* \\ Accepter [QA253 La fiancée de l'Embaumeur]
+[G 73.59,46.89 Duskwood]Parler à *Commandant Althea Ebonlocke* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT97 La légende de Stalvan] \\ Accepter [QA98 La légende de Stalvan] \\ Rendre [QT227 Morgan Ladimore] \\ Accepter [QA228 Mor'Ladim]
 [O]Jeter *L'histoire de Morgan Ladimore* [CI2154,0-]
 [G 75.3,48.05 Duskwood]Parler à *Calor* \\ Rendre [QT221 Worgens dans les bois] \\ Accepter [QA222 Worgens dans les bois]
 [G 72.55,33.54 Duskwood]Parler à *Gardien Backus*. Il patrouille sur la route au nord de Sombre-Comté \\ Rendre [QT1244 Un diplomate a disparu] \\ Accepter [QA1245 Un diplomate a disparu]
 [O][G 78.35,35.95 Duskwood]Fouiller *Larme de Tilloa* au sol \\ [QC335,1 Un noble brassage]
-[G 77.3,36.2 Duskwood]Tuer *Stalvan Mantebrume*. Le fouiller pour son *Chevalière des Mantebrume* \\ *Stalvan Mantebrume* frappe assez fort. Le kiter jusqu'en ville et demander l'aide des *Guetteurs* si besoin \\ [QC98,1 La légende de Stalvan]
+[G 77.3,36.2 Duskwood]Tuer *Stalvan Mistmantle*. Le fouiller pour son *Chevalière des Mantebrume* \\ *Stalvan Mistmantle* frappe assez fort. Le kiter jusqu'en ville et demander l'aide des *Guetteurs* si besoin \\ [QC98,1 La légende de Stalvan]
 [L 78.35,35.95 Duskwood]Terminer ceci avant de continuer \\ Fouiller *Larme de Tilloa* au sol \\ [QC335,1 Un noble brassage]
 [G 75.81,45.29 Duskwood]Parler à *Madame Eva* à l'intérieur \\ Rendre [QT98 La légende de Stalvan] \\ Rendre [QT101 Le Totem d'affliction]
 [O][L 79.8,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Rendre [QT181 Les yeux dans les étoiles] \\ (uniquement si vous avez rendu la partie précédente)
@@ -142,7 +142,7 @@ Guidelime.registerGuide([==[
 [O][L 7.78,34.06 Duskwood]Parler à *Sven Yorgen* \\ Rendre [QT55 Morbent Fel]
 [O][L 40.34,8.43 Stranglethorn Vale]Guetter l'événement spécial *Soldat Thorsen*. Il patrouille sur la route depuis le camp des rebelles toutes les 30 minutes \\ *Soldat Thorsen* sera attaqué par 2 *Agents de Kurzen*. Si vous ne voyez pas cet événement, ignorer cette étape \\ Tuer les deux *Agents de Kurzen* puis accepter la quête de *Soldat Thorsen* qui devient disponible après l'avoir sauvé \\ Accepter [QA215 Les secrets de la jungle]
 [OC][G 40.64,3.51 Stranglethorn Vale][L 44.6,87.57 Duskwood]Se rendre dans la vallée de Strangleronce
-[G 35.66,10.53 Stranglethorn Vale][G 35.66,10.81 Stranglethorn Vale]Parler à *Barnil Potepierre* et *Hemet Nesingwary* \\ Accepter [QA583 Bienvenue dans la jungle] \\ Rendre [QT583 Bienvenue dans la jungle]
+[G 35.66,10.53 Stranglethorn Vale][G 35.66,10.81 Stranglethorn Vale]Parler à *Barnil Stonepot* et *Hemet Nesingwary* \\ Accepter [QA583 Bienvenue dans la jungle] \\ Rendre [QT583 Bienvenue dans la jungle]
 [G 35.62,10.62 Stranglethorn Vale][G 35.56,10.55 Stranglethorn Vale]Parler à *Ajeck Rouack* et *Sire S. J. Erlgadin* \\ Accepter [QA185 Maîtrise de la chasse au tigre] \\ Accepter [QA190 Maîtrise de la chasse à la panthère]
 [OC]Tuer *Jeunes panthères* \\ [QC190,1 Maîtrise de la chasse à la panthère]
 [G 35.4,12.5,50 Stranglethorn Vale]Tuer *Jeunes tigres de Strangleronce* \\ [QC185,1 Maîtrise de la chasse au tigre]
@@ -154,9 +154,9 @@ Guidelime.registerGuide([==[
 [A Druid][OC][L 52.53,40.56 Moonglade]Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Darkshire] \\ Acheter de la nourriture si nécessaire \\ (uniquement si votre pierre de foyer est prête)
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Darkshire] \\ Acheter nourriture/eau si nécessaire \\ (uniquement si votre pierre de foyer est prête)
-[OC][G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT228 Mor'Ladim]
-[OC][L 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Accepter [QA229 La fille qui survécut]
-[OC][G 71.93,46.41 Duskwood]Parler à *Seigneur Ello Bouclenoire* \\ Rendre [QT253 La fiancée de l'Embaumeur]
+[OC][G 73.59,46.89 Duskwood]Parler à *Commandant Althea Ebonlocke* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT228 Mor'Ladim]
+[OC][L 73.59,46.89 Duskwood]Parler à *Commandant Althea Ebonlocke* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Accepter [QA229 La fille qui survécut]
+[OC][G 71.93,46.41 Duskwood]Parler à *Seigneur Ello Ebonlocke* \\ Rendre [QT253 La fiancée de l'Embaumeur]
 [OC][L 74.54,46.08 Duskwood]Parler à *Gardienne Ladimore*, elle patrouille autour de la place principale de Sombre-Comté \\ Rendre [QT229 La fille qui survécut] \\ Accepter [QA231 L'amour d'une fille] \\ (si vous avez déjà rendu Mor'Ladim)
 [G 75.3,48.05 Duskwood]Parler à *Calor* \\ Rendre [QT222 Worgens dans les bois] \\ Accepter [QA223 Worgens dans les bois]
 [O]Jeter *Lettre traduite de l'Embaumeur*, vous n'en avez plus besoin [CI3248,0-]
@@ -176,9 +176,9 @@ Guidelime.registerGuide([==[
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe[TAR5479-][TAR5480-]
 [A Warrior][G 80.55,59.87 Stormwind City]Parler à *Wu Shen* \\ Accepter [QA1718 L'île mortelle]
 [A Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe[TAR918-]
-[G 74.26,59.17 Stormwind City]Parler à *Dashel Poing-de-pierre* \\ *Dashel Poing-de-pierre* deviendra hostile après avoir accepté la quête suivante. Vaincre-le \\ Rendre [QT1246 Un diplomate a disparu] \\ Accepter [QA1447 Un diplomate a disparu] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
-[G 74.26,59.17 Stormwind City]Vaincre *Dashel Poing-de-pierre* \\ *Dashel Poing-de-pierre* attaquera aussi avec 2 *Nervis de la vieilles villes*. Les ignorer et se concentrer sur *Dashel Poing-de-pierre* \\ Attention : les *Nervis de la vieilles villes* se réinitialisent quand vous vainquez Dashel, mais redeviennent hostiles après être revenus à leur emplacement d'origine \\ [QC1447,1 Un diplomate a disparu]
-[G 74.26,59.17 Stormwind City]Parler à *Dashel Poing-de-pierre* \\ Rendre [QT1447 Un diplomate a disparu] \\ Accepter [QA1247 Un diplomate a disparu]
+[G 74.26,59.17 Stormwind City]Parler à *Dashel Stonefist* \\ *Dashel Stonefist* deviendra hostile après avoir accepté la quête suivante. Vaincre-le \\ Rendre [QT1246 Un diplomate a disparu] \\ Accepter [QA1447 Un diplomate a disparu] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
+[G 74.26,59.17 Stormwind City]Vaincre *Dashel Stonefist* \\ *Dashel Stonefist* attaquera aussi avec 2 *Nervis de la vieilles villes*. Les ignorer et se concentrer sur *Dashel Stonefist* \\ Attention : les *Nervis de la vieilles villes* se réinitialisent quand vous vainquez Dashel, mais redeviennent hostiles après être revenus à leur emplacement d'origine \\ [QC1447,1 Un diplomate a disparu]
+[G 74.26,59.17 Stormwind City]Parler à *Dashel Stonefist* \\ Rendre [QT1447 Un diplomate a disparu] \\ Accepter [QA1247 Un diplomate a disparu]
 [G 66.02,74.09 Stormwind City]Parler à *Elling Trias* \\ Rendre [QT1247 Un diplomate a disparu] \\ Accepter [QA1248 Un diplomate a disparu]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 53.02,86.64 Stormwind City]Parler à *Collin Mauren* \\ Rendre [QT1078 Des retrouvailles pour Mauren]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 50.51,87.46 Stormwind City]Parler à *Archimage Malin* \\ Accepter [QA690 La demande de Malin]
@@ -206,7 +206,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer \\ Monter votre *Secourisme* si besoin en attendant le tram
 [A Mage][OC]Se téléporter à Forgefer
-[G 67.91,17.5,25 Ironforge][G 69.93,21.25 Ironforge]Parler à *Roetten Martel-de-pierre* \\ *Roetten Martel-de-pierre* patrouille dans la salle des Explorateurs \\ Accepter [QA1453 Les affaires de Récupérateurs SA en Désolace]
+[G 67.91,17.5,25 Ironforge][G 69.93,21.25 Ironforge]Parler à *Roetten Stonehammer* \\ *Roetten Stonehammer* patrouille dans la salle des Explorateurs \\ Accepter [QA1453 Les affaires de Récupérateurs SA en Désolace]
 [A Leatherworking150][G 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Cape d'homme des collines* et *Rouleau d'étoffe de laine* pour une quête facultative à venir dans les contreforts de Hillsbrad \\ Acheter 4 *Minerai de pierre de sang inférieur* pour une quête facultative à venir dans la vallée de Strangleronce \\ Vous pouvez aussi fabriquer *Cape d'homme des collines* avec Travail du cuir \\ Ignorer cette étape si vous ne pouvez pas les obtenir \\ Récupérer [CI3719,1] \\ Récupérer [CI2997,1] \\ Récupérer [CI4278,4][TAR9859-][TAR8720-][TAR8671-]
 [A Leatherworking<150][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Parler à *Commissaire-priseur de Forgefer* \\ Acheter *Cape d'homme des collines* et *Rouleau d'étoffe de laine* pour une quête facultative à venir dans les contreforts de Hillsbrad \\ Acheter 4 *Minerai de pierre de sang inférieur* pour une quête facultative à venir dans la vallée de Strangleronce \\ Ignorer cette étape si vous ne pouvez pas les obtenir \\ Récupérer [CI3719,1] \\ Récupérer [CI2997,1] \\ Récupérer [CI4278,4][TAR9859-][TAR8720-][TAR8671-]
 [A Shaman][OC][L 55.51,47.75 Ironforge]Parler à *Gryth Thurden* \\ Prendre le vol vers [F]Loch Modan \\ (uniquement si vous êtes sur L'appel de l'eau)[TAR1573-]

@@ -19,7 +19,7 @@ Guidelime.registerGuide([==[
 [G 41.9,31.34 Darkshore]Cliquer sur *La créature marine échouée* \\ Accepter [QA4723 La créature marine échouée]
 [OC]Tuer *Jeunes trotteurs des forêts* et *Trotteurs des forêts*. Les fouiller pour leur *Viande de trotteur* \\ Attention : *Jeunes trotteurs des forêts* *Fuite* sous 30% de vie \\ Récupérer [CI5469,5] \\ (ignorer si vous avez déjà rendu Brouet de trotteur)
 [G 44.18,20.6 Darkshore]Cliquer sur *La tortue de mer échouée* \\ Accepter [QA4725 La tortue de mer échouée]
-[OC][G 45,21.34,70 Darkshore][G 47.36,20.56,70 Darkshore][G 48.61,20.74,70 Darkshore][G 49.68,22.47,70 Darkshore][G 49.31,24.27,70 Darkshore]Tuer *Clampants des récifs*. Les fouiller pour leur *Chair de crabe raffinée* \\ Envisager de passer une partie des *Clampants des récifs* niveau 17 si vous obtenez de bonnes chutes. Pas besoin de terminer cette quête maintenant \\ Attention : ils peuvent lancer *Déchirure musculaire*, une attaque instantanée infligeant 30-55 dégâts \\ [QC1138,1 Fruit de la mer]
+[OC][G 45,21.34,70 Darkshore][G 47.36,20.56,70 Darkshore][G 48.61,20.74,70 Darkshore][G 49.68,22.47,70 Darkshore][G 49.31,24.27,70 Darkshore]Tuer *Clampants des récifs*. Les fouiller pour leur *Belle chair de crabe* \\ Envisager de passer une partie des *Clampants des récifs* niveau 17 si vous obtenez de bonnes chutes. Pas besoin de terminer cette quête maintenant \\ Attention : ils peuvent lancer *Déchirure musculaire*, une attaque instantanée infligeant 30-55 dégâts \\ [QC1138,1 Fruit de la mer]
 [G 50.81,25.5 Darkshore]Utiliser *Tube de prélèvement vide* au pied de la rivière Cliffspring \\ [QC4762,1 La Bondissante][UI12350-]
 [OC][L 51.29,24.55 Darkshore]Monter la rampe vers *Bigobox 323* \\ (uniquement si Bigobox 323 est terminée)
 [O][L 51.29,24.55 Darkshore]Cliquer sur *Bigobox 323* au sol \\ Rendre [QT1002 Bigobox 323] \\ Accepter [QA1003 Bigobox 525]
@@ -68,10 +68,10 @@ Guidelime.registerGuide([==[
 [A NightElf,Druid][G 56.25,92.44 Teldrassil]Parler à *Nessa Shadowsong* \\ Rendre [QT6343 Retourner à Nessa]
 [A Druid][OC][G 55.95,89.88 Teldrassil]Prendre le portail violet vers Darnassus
 [A Druid,Human,NightElf,Dwarf,Gnome,Skyborne][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Bearwalker* \\ Accepter [QA26 Une leçon à apprendre] \\ Apprendre vos sorts de classe
-[A NightElf,Druid][G 31.24,84.51 Darnassus]Parler à *Chef archéologue Grisemoustache* \\ Accepter [QA730 Des problèmes à Sombrivage ?] \\ Si vous avez déjà accepté *Les absences du Prospecteur* de votre côté, l'abandonner avant de prendre cette quête.
+[A NightElf,Druid][G 31.24,84.51 Darnassus]Parler à *Chef archéologue Greywhisker* \\ Accepter [QA730 Des problèmes à Sombrivage ?] \\ Si vous avez déjà accepté *Les absences du Prospecteur* de votre côté, l'abandonner avant de prendre cette quête.
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
-[A Druid,Human,NightElf,Dwarf,Gnome,Skyborne][G 56.1,30.7 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT26 Une leçon à apprendre] \\ Accepter [QA29 L'épreuve du lac]
-[A Skyborne,Druid][O][L 56.1,30.7 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT94914 Reflet-de-Lune]
+[A Druid,Human,NightElf,Dwarf,Gnome,Skyborne][G 56.1,30.7 Moonglade]Parler à *Dendrite Starblaze* \\ Rendre [QT26 Une leçon à apprendre] \\ Accepter [QA29 L'épreuve du lac]
+[A Skyborne,Druid][O][L 56.1,30.7 Moonglade]Parler à *Dendrite Starblaze* \\ Rendre [QT94914 Reflet-de-Lune]
 [A Druid][G 52.6,51.6 Moonglade]Nager jusqu'au lac Elune'Ara \\ Ouvrir *Conteneur de babioles*. Le fouiller pour *Colifichet du sanctuaire* \\ Il peut apparaître à différents endroits sous l'eau \\ Récupérer [CI15877,1]
 [A Druid][A IT15877][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid,NightElf,Skyborne][G 36.03,41.37 Moonglade]Utiliser *Colifichet du sanctuaire* à l'arbre du sanctuaire de Remulos \\ [QC29,1 L'épreuve du lac][UI15877-]
@@ -80,7 +80,7 @@ Guidelime.registerGuide([==[
 [A NightElf,Druid][G 37.44,41.84 Darkshore]Parler à *Archéologue Hollee* \\ Rendre [QT730 Des problèmes à Sombrivage ?] \\ Accepter [QA729 Les absences du Prospecteur]
 [A NightElf][G 37.44,41.84 Darkshore]Parler à *Archéologue Hollee* \\ Accepter [QA729 Les absences du Prospecteur]
 [OC][G 42.02,58.87,50 Darkshore][G 43.22,59.69,50 Darkshore][G 43.07,62.45,50 Darkshore][G 42.49,60.68,50 Darkshore]Suivre les points de passage jusqu'à la zone où patrouille Anaya.
-[L 42.49,60.68 Darkshore]Tuer *Anaya Coursaurore*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
+[L 42.49,60.68 Darkshore]Tuer *Anaya Dawnrunner*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
 [G 39.03,67.32,70 Darkshore]Tuer *Ours des chardons enragés* au sud de Sombrivage \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit toute régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
 [A Druid][O]Récolter 5 *Terrestrine* en quêtant \\ [QC6123,1 Rassembler les ingrédients du remède]
 [A Druid][O][L 45.3,53.3 Darkshore]Fouiller *Champignon lunaire* au sol dans les grottes \\ [QC6123,2 Rassembler les ingrédients du remède]
@@ -114,7 +114,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 35.72,83.69 Darkshore]Parler à *Prospecteur Remtravel*. Cela lancera une escorte \\ Accepter [QA731 Les absences du Prospecteur] \\ Cette quête est TRÈS difficile. Vous pouvez ignorer cette étape et revenir au niveau 19 \\ Vidéo explicative : https://www.youtube.com/watch?v=crQAvyRIceU \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [A Hunter]Escorter *Prospecteur Remtravel* à travers le site de fouilles \\ Cette quête est TRÈS difficile. Vous pouvez ignorer cette étape et revenir au niveau 19 \\ Vidéo explicative : https://www.youtube.com/watch?v=crQAvyRIceU \\ [QC731,1 Les absences du Prospecteur]
 [A Hunter][G 31.25,87.42 Darkshore]Cliquer sur *La créature marine échouée* \\ Accepter [QA4733 La créature marine échouée] \\ Cette quête peut être TRÈS difficile. Engager les *Murlocs* un par un, sinon vous risquez d'en aggro plusieurs à la fois \\ Attention : les *Oracles Grisebrumes* infligent des dégâts avec *Éclair* ; ils peuvent aussi se soigner avec *Vague de soins* \\ Vidéo explicative : https://youtu.be/lfQM3Q-Ag5A
-[O]Tuer *Clampants des marées incrustés* et *Clampants des récifs*. Les fouiller pour leur *Chair de crabe raffinée* \\ Attention : *Clampants des récifs* peut lancer *Déchirure musculaire*, une attaque instantanée infligeant 30-55 dégâts \\ [QC1138,1 Fruit de la mer]
+[O]Tuer *Clampants des marées incrustés* et *Clampants des récifs*. Les fouiller pour leur *Belle chair de crabe* \\ Attention : *Clampants des récifs* peut lancer *Déchirure musculaire*, une attaque instantanée infligeant 30-55 dégâts \\ [QC1138,1 Fruit de la mer]
 [A Hunter][G 31.23,85.56 Darkshore]Attention : les *Oracles Grisebrumes* infligent des dégâts avec *Éclair* ; ils peuvent aussi se soigner avec *Vague de soins* \\ Attention : *Chasses-marée Grisebrumes* peuvent lancer *Poisons* en mêlée, laissant un dot de 13 dégâts toutes les 3 secondes pendant 30 secondes \\ Cliquer sur *La tortue de mer échouée* \\ Accepter [QA4732 La tortue de mer échouée]
 [G 31.69,83.7 Darkshore]Attention : les *Oracles Grisebrumes* infligent des dégâts avec *Éclair* ; ils peuvent aussi se soigner avec *Vague de soins* \\ Attention : *Chasses-marée Grisebrumes* peuvent lancer *Poisons* en mêlée, laissant un dot de 13 dégâts toutes les 3 secondes pendant 30 secondes \\ Cliquer sur *La tortue de mer échouée* \\ Accepter [QA4731 La tortue de mer échouée]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 32.64,80.71 Darkshore]Cliquer sur *La créature marine échouée* \\ Accepter [QA4730 La créature marine échouée]
@@ -178,7 +178,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Shaman][OC][G 56.65,13.48 Darkshore]Parler à *Gelkak Gyromast* \\ Rendre [QT2078 La vengeance de Gyromast]
 [A Hunter,Priest,Mage,Warlock,Druid][OC][G 56.65,13.48 Darkshore]Parler à *Gelkak Gyromast* \\ Rendre [QT2078 La vengeance de Gyromast]
 [OC]Abandonner La vengeance de Gyromast \\ (si Guidelime réaffiche la ligne précédente qui accepte *La vengeance de Gyromast* après que vous l'ayez abandonnée : cocher cette ligne)
-[A Druid][O]Tuer *Clampants des marées incrustés*. Les fouiller pour leur *Chair de crabe raffinée* \\ [QC1138,1 Fruit de la mer]
+[A Druid][O]Tuer *Clampants des marées incrustés*. Les fouiller pour leur *Belle chair de crabe* \\ [QC1138,1 Fruit de la mer]
 [A IT7442][O]Après avoir rendu ou définitivement abandonné *La vengeance de Gyromast*, supprimer *Clé de Gyromast* de vos sacs. La garder et cocher cette étape si *La vengeance de Gyromast* est encore dans votre journal. [CI7442,0-]
 [A Hunter][G 48.5,12.3 Darkshore]Nager vers le large et chercher *Maîtresse des bêtes tempécaille*. La tuer et la fouiller pour son *Bâtonnet de domination profonde* \\ [QC87760,1 Plongeur sacré]
 [A Human,Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][OC][L 36.09,44.92 Darkshore]Se rendre à Auberdine \\ (uniquement si votre pierre de foyer est en recharge)
@@ -204,7 +204,7 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Skyborne,Hunter][G 40.38,8.54 Darnassus]Parler à *Jocaste* \\ [T]Apprendre vos sorts de classe[TAR4146-]
 [A Human,Dwarf,Skyborne,Hunter][G 57.56,46.72 Darnassus]Parler à *Ilyenia Moonfire* \\ [T]Apprendre Arcs \\ Apprendre Bâtons[TAR11866-]
 [A Human,Dwarf,Skyborne,Hunter][OC][L 63.27,66.27 Darnassus]Parler à *Landria* \\ Acheter *Arc courbe lourd* pour le niveau 20 et *Carquois moyen* chez elle \\ Récupérer [CI3027,1] \\ Récupérer [CI11362,1] \\ (uniquement si vous avez au moins 73 pièces d'argent et 49 de cuivre) \\ (si c'est une amélioration)[TAR4173-]
-[A Human,Dwarf,Skyborne,Hunter][O][G 31.24,84.51 Darnassus]Parler à *Chef archéologue Grisemoustache* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
+[A Human,Dwarf,Skyborne,Hunter][O][G 31.24,84.51 Darnassus]Parler à *Chef archéologue Greywhisker* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid][G 52.53,40.57 Moonglade]Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Human,Dwarf,Hunter][OC][L 36.09,44.92 Darkshore]Se rendre à Auberdine \\ (uniquement si votre pierre de foyer est en recharge)
@@ -236,7 +236,7 @@ Guidelime.registerGuide([==[
 [A Shaman][OC][L 10.76,56.72 Wetlands]Parler à *Neal Allen* \\ [V]Acheter *Tube en bronze* \\ Objet à stock limité. Ignorer cette étape si *Neal Allen* n'en a pas \\ (uniquement si vous avez au moins 8 pièces d'argent)[TAR1448-]
 [A Shaman][L 9.49,59.69 Wetlands][TAR1571-]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
-[A Shaman][OC][L 50.83,5.61 Ironforge]Parler à *Gerrig Poigne-d'os* \\ Rendre [QT968 Les puissances d'en-bas]
+[A Shaman][OC][L 50.83,5.61 Ironforge]Parler à *Gerrig Bonegrip* \\ Rendre [QT968 Les puissances d'en-bas]
 [A Shaman][OC][G 67.84,42.5 Ironforge]Parler à *Gearcutter Cogspinner* \\ [V]Acheter *Tube en bronze* \\ Objet à stock limité. Ignorer cette étape si *Gearcutter Cogspinner* n'en a pas[TAR5175-]
 [A Shaman][OC][G 78,52,5 Ironforge]Prendre le tram des profondeurs. Prendre le tram vers Hurlevent \\ Monter votre *Secourisme* si besoin en attendant le tram
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Continuer avec [LI 19-20 Les Carmines]

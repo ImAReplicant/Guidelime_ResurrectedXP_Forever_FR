@@ -4,12 +4,12 @@ Guidelime.registerGuide([==[
 [GA Alliance,Mage]
 [NX 12-18 Sombrivage Mage AoE]
 [OC]En quêtant à Loch Modan, garder TOUS les Morceaux de viande de sanglier obtenus et NE PAS les vendre. Vous en aurez besoin plus tard
-[A Gnome][G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Accepter [QA224 À la défense des terres du roi]
-[A Gnome][G 23.23,73.67 Loch Modan]Entrer dans le bunker par derrière \\ Parler à *Capitaine Rudagite* \\ Accepter [QA267 La menace trogg]
+[A Gnome][G 22.07,73.13 Loch Modan]Parler à *Montagnard Cobbleflint* \\ Accepter [QA224 À la défense des terres du roi]
+[A Gnome][G 23.23,73.67 Loch Modan]Entrer dans le bunker par derrière \\ Parler à *Capitaine Rugelfuss* \\ Accepter [QA267 La menace trogg]
 [A Gnome][G 29.9,68.2,45 Loch Modan]Courir jusqu'à l'entrée des troggs
 [A Gnome][G 30,72.4,50 Loch Modan][G 34.7,71.6,50 Loch Modan][G 30.9,81.1,50 Loch Modan]Tuer des troggs Casselance. Les fouiller pour leurs Dents \\ Attention, cette quête peut être difficile. Fuir si vous aggrez 2 monstres à la fois par erreur \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi] \\ [QC267,1 La menace trogg]
-[A Gnome][G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Rendre [QT224 À la défense des terres du roi]
-[A Gnome][G 23.23,73.67 Loch Modan]Entrer dans le bunker par derrière \\ Parler à *Capitaine Rudagite* \\ Rendre [QT267 La menace trogg]
+[A Gnome][G 22.07,73.13 Loch Modan]Parler à *Montagnard Cobbleflint* \\ Rendre [QT224 À la défense des terres du roi]
+[A Gnome][G 23.23,73.67 Loch Modan]Entrer dans le bunker par derrière \\ Parler à *Capitaine Rugelfuss* \\ Rendre [QT267 La menace trogg]
 [A Human][G 24.1,18.2 Loch Modan][V]Vendre et réparer
 [A Human][G 24.76,18.4 Loch Modan]Parler à *Montagnard Foudrepique* \\ Rendre [QT353 Livraison pour Foudrepique] \\ Accepter [QA307 Bas les pattes !]
 [A Human][OC]Tuer des araignées dans la zone pour de l'Ichor d'araignée \\ Récupérer [CI3174,3] \\ Tuer des ours dans la zone pour de la Viande d'ours \\ Récupérer [CI3173,3] \\ Tuer des sangliers dans la zone pour des Boyaux de sanglier \\ Récupérer [CI3172,3]
@@ -44,8 +44,8 @@ Guidelime.registerGuide([==[
 [A Gnome][G 65.94,65.62 Loch Modan]Parler à *Prospecteur Ironband* \\ Accepter [QA298 Compte rendu d'avancement des fouilles]
 [A Gnome][A Softcore][OC][G 68.12,62.98 Loch Modan]Aller à l'endroit indiqué
 [A Gnome][A Softcore][OC][L 68.12,62.98 Loch Modan]Mourir et réapparaître à Thelsamar
-[A Gnome][A Hardcore][G 37.16,46.89,20 Loch Modan][G 37.02,47.81 Loch Modan]Retourner à Thelsamar. Entrer dans le bâtiment \\ Parler à *Brock Cherchepierre* \\ Accepter [QA6387 L'honneur des étudiants] \\ Parler à *Jern Hornhelm* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
-[A Gnome][A Softcore][G 37.16,46.89,20 Loch Modan][G 37.02,47.81 Loch Modan]Entrer dans le bâtiment \\ Parler à *Brock Cherchepierre* \\ Accepter [QA6387 L'honneur des étudiants] \\ Parler à *Jern Hornhelm* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
+[A Gnome][A Hardcore][G 37.16,46.89,20 Loch Modan][G 37.02,47.81 Loch Modan]Retourner à Thelsamar. Entrer dans le bâtiment \\ Parler à *Brock Stoneseeker* \\ Accepter [QA6387 L'honneur des étudiants] \\ Parler à *Jern Hornhelm* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
+[A Gnome][A Softcore][G 37.16,46.89,20 Loch Modan][G 37.02,47.81 Loch Modan]Entrer dans le bâtiment \\ Parler à *Brock Stoneseeker* \\ Accepter [QA6387 L'honneur des étudiants] \\ Parler à *Jern Hornhelm* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
 [A Human,NightElf,Dwarf,Skyborne][L 33.94,50.96 Loch Modan][TAR1572-]Prendre le point de vol de Thelsamar \\ Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer]
 [A Gnome][G 33.94,50.96 Loch Modan]Prendre le point de vol de Thelsamar \\ Parler à *Thorgrum Borrelson* \\ Rendre [QT6387 L'honneur des étudiants] \\ Accepter [QA6391 Voyage vers Forgefer]
 [A Gnome][G 33.94,50.96 Loch Modan][G 55.5,47.7,100 Ironforge]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-] \\ Cocher cette étape si vous êtes déjà arrivé à Forgefer.
@@ -56,7 +56,7 @@ Guidelime.registerGuide([==[
 [A Gnome][G 39.55,57.49 Ironforge]Parler à *Sénateur Barin Redstone* \\ Rendre [QT291 Les rapports]
 [A Gnome][G 55.5,47.7 Ironforge]Parler à *Gryth Thurden* \\ Rendre [QT6388 Gryth Thurden] \\ Accepter [QA6392 Retourner vers Brock]
 [A Gnome][G 55.5,47.7 Ironforge][G 33.94,50.96,100 Loch Modan]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Thelsamar][TAR1573-] \\ Cocher cette étape si vous êtes déjà arrivé à Thelsamar.
-[A Gnome][G 37.16,46.89,20 Loch Modan][G 37.02,47.81 Loch Modan]Entrer dans le bâtiment \\ Parler à *Brock Cherchepierre* \\ Rendre [QT6392 Retourner vers Brock] \\ Parler à *Jern Hornhelm* \\ Rendre [QT302 De l'explosif pour Ironband]
+[A Gnome][G 37.16,46.89,20 Loch Modan][G 37.02,47.81 Loch Modan]Entrer dans le bâtiment \\ Parler à *Brock Stoneseeker* \\ Rendre [QT6392 Retourner vers Brock] \\ Parler à *Jern Hornhelm* \\ Rendre [QT302 De l'explosif pour Ironband]
 [A Gnome]Retourner à l'auberge [H Kharanos]
 [A Gnome][G 47.5,52.08 Dun Morogh][T]Apprendre vos sorts de classe
 [A Hardcore][OC][G 59.43,42.85,150 Dun Morogh]Se rendre au point de saut

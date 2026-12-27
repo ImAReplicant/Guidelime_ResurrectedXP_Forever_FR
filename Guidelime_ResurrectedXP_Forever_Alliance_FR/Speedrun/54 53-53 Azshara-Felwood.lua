@@ -34,20 +34,20 @@ Guidelime.registerGuide([==[
 [OC][G 87.79,43.63,40 Ashenvale][G 83.5,48.46,40 Ashenvale][G 72.72,48.05,40 Ashenvale][G 69.17,50.33,40 Ashenvale][G 54.61,91.95,40 Felwood]Suivre les points de passage lime dans l'ordre
 [OC][G 54.14,86.83 Felwood]Se rendre à Gangrebois
 [G 54.21,86.81 Felwood]Parler à *Arathandris Silversky*. \\ Rendre [QT4101 Purifie Gangrebois]
-[G 51.2,82.2 Felwood]Parler à *Greta Sabot-de-mousse*. \\ Rendre [QT5157 Recueillir de l'eau souillée] \\ Accepter [QA5158 À la recherche de soutien spirituel]
-[G 51.35,81.51 Felwood]Parler à *Eridan Ventebleu*. \\ Rendre [QT4906 Plus de corruption] \\ Rendre [QA939-][QT939 Flûte de Xavaric] \\ Accepter [QA4441 Anciens corrompus]
-[OC][L 51.13,81.75 Felwood]Parler à *Kelek Gardeciel*. \\ Rendre [QT86577 Un échantillon de putrescence]
-[G 50.89,81.62 Felwood]Parler à *Taronn Plume-rouge*. \\ Rendre [QT5156 Enquête sur la corruption]
+[G 51.2,82.2 Felwood]Parler à *Greta Mosshoof*. \\ Rendre [QT5157 Recueillir de l'eau souillée] \\ Accepter [QA5158 À la recherche de soutien spirituel]
+[G 51.35,81.51 Felwood]Parler à *Eridan Bluewind*. \\ Rendre [QT4906 Plus de corruption] \\ Rendre [QA939-][QT939 Flûte de Xavaric] \\ Accepter [QA4441 Anciens corrompus]
+[OC][L 51.13,81.75 Felwood]Parler à *Kelek Skykeeper*. \\ Rendre [QT86577 Un échantillon de putrescence]
+[G 50.89,81.62 Felwood]Parler à *Taronn Redfeather*. \\ Rendre [QT5156 Enquête sur la corruption]
 [A Softcore][OC]Aggro un monstre à Gangrebois et l'emmener en Orneval pour deathskip jusqu'à Astranaar \\ Mourir et réapparaître auprès du Gardien des esprits[TAR6491-]
 [A Softcore][OC][G 34.41,47.99 Ashenvale]Aller à l'endroit indiqué
 [A Softcore][OC][L 34.41,47.99 Ashenvale]Parler à *Daelyshia* \\ Prendre le vol vers [F]Cabestan[TAR4267-]
 [A Hardcore][OC][G 11.9,77.57 Azshara]Aller à l'endroit indiqué
 [A Hardcore][OC][L 11.9,77.57 Azshara]Retourner à Azshara \\ Parler à *Jarrodenus* \\ Prendre le vol vers [F]Cabestan[TAR12577-]
-[G 65.83,43.78 The Barrens]Parler à *Islen Oeil-des-rivières* \\ Rendre [QT5158 À la recherche de soutien spirituel] \\ Si vous venez de la rendre, attendre environ 48 secondes pour le roleplay \\ Accepter [QA5159 L'eau purifiée retourne à Gangrebois]
-[G 62.45,38.73 The Barrens]Parler à *Liv Rafistolier* \\ Accepter [QA4502 Activité volcanique]
+[G 65.83,43.78 The Barrens]Parler à *Islen Waterseer* \\ Rendre [QT5158 À la recherche de soutien spirituel] \\ Si vous venez de la rendre, attendre environ 48 secondes pour le roleplay \\ Accepter [QA5159 L'eau purifiée retourne à Gangrebois]
+[G 62.45,38.73 The Barrens]Parler à *Liv Rizzlefix* \\ Accepter [QA4502 Activité volcanique]
 [G 62.5,38.55 The Barrens]Ouvrir *Coffre de Marvon*. Le fouiller pour *Cercle de pierres* \\ [QC3444,1 Le Cercle de pierres]
 [OC][G 62.64,37.42 The Barrens]Aller à l'endroit indiqué
 [OC][L 62.64,37.42 The Barrens][L 62.68,37.39 The Barrens]Parler à *Fuzruckle* ou *Zikkel* \\ Retirer les objets suivants de votre banque : \\ *Sacoche de Torwa* \\ *Humus d'Un'Goro*[TAR3496-][TAR8119-]
-[OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Fuzruckle* ou *Zikkel* \\ Déposer les objets suivants à la banque : \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Pot de Limon maudit rempli* \\ *Pot de Limon corrompu rempli* \\ *Eau de puits de lune purifiée* \\ *Trousse de dessin*[TAR3496-][TAR8119-]
+[OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Fuzruckle* ou *Zikkel* \\ Déposer les objets suivants à la banque : \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Pot de Limon maudit rempli* \\ *Pot de Limon corrompu rempli* \\ *Eau de Puits de lune purifiée* \\ *Trousse de dessin*[TAR3496-][TAR8119-]
 [L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers [F Gadgetzan]
 ]==], "RestedXP Forever Speedrun (A) FR")

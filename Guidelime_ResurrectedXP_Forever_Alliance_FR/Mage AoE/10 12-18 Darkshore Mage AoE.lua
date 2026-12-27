@@ -30,7 +30,7 @@ Guidelime.registerGuide([==[
 [G 39.37,43.49 Darkshore]Parler à *Terenthis* \\ Rendre [QT984 Quelle est l'ampleur de la menace ?] \\ Accepter [QA985 Quelle est l'ampleur de la menace ?] \\ Accepter [QA4761 Thundris Windweaver]
 [G 39.83,56.11 Darkshore][L 39.74,53.76 Darkshore]Tuer des furbolgs \\ [QC985,1 Quelle est l'ampleur de la menace ?] \\ [QC985,2 Quelle est l'ampleur de la menace ?]
 [G 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT985 Quelle est l'ampleur de la menace ?] \\ Accepter [QA986 Un maître perdu]
-[G 39.04,43.55 Darkshore]Monter à l'étage \\ Parler à *Sentinelle Elissa Brise-stellaire* \\ Accepter [QA965 La Tour d'Althalaxx]
+[G 39.04,43.55 Darkshore]Monter à l'étage \\ Parler à *Sentinelle Elissa Starbreeze* \\ Accepter [QA965 La Tour d'Althalaxx]
 [G 38.11,41.16 Darkshore]Parler à *Gorbold Steelhand* \\ Accepter [QA982 Océan profond, mer immense]
 [G 37.39,40.13 Darkshore]Parler à *Thundris Windweaver* \\ Rendre [QT4761 Thundris Windweaver] \\ Accepter [QA4762 La Bondissante] \\ Accepter [QA954 Bashal'Aran] \\ Accepter [QA958 Les outils des Bien-nés]
 [O]Nager le long de la côte en tuant des batteurs \\ [QC1001,1 Bigobox 411]
@@ -129,10 +129,10 @@ Terminer la quête d'escorte \\ Quand vous tuez le dernier monstre en sortant de
 [L 43.82,82.08 Darkshore]Terminer ceci avant de continuer \\ Tuer les mâles traquelune que vous trouvez, et les matriarches si vous êtes à l'aise. Les fouiller pour des Peaux. Ils partagent leurs apparitions avec les vieux ours des chardons \\ Si vous n'avez vraiment pas de chance avec les apparitions et les taux de butin, vous pouvez ignorer cette quête \\ [QC986,1 Un maître perdu]
 [G 43.55,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT950 La page qui rend fou]
 [OC][G 43.69,76.63 Darkshore][V]Acheter à manger et à boire à Tiyani si besoin
-[G 44.4,76.42 Darkshore]Accepter la quête d'escorte de Kerlonian. S'il n'est pas là, ignorer cette étape \\ Parler à *Kerlonian Eternombre* \\ Accepter [QA5321 Le dormeur s'est éveillé]
+[G 44.4,76.42 Darkshore]Accepter la quête d'escorte de Kerlonian. S'il n'est pas là, ignorer cette étape \\ Parler à *Kerlonian Evershade* \\ Accepter [QA5321 Le dormeur s'est éveillé]
 [OC][G 44.4,76.42 Darkshore]Fouiller le petit coffre gris à côté de Kerlonian \\ Récupérer [CI13536,1]
 [G 26.84,36.74 Ashenvale]Courir au sud vers Orneval. Mettre la Corne du réveil sur vos barres et l'utiliser sur Kerlonian quand il commence à marcher sur place et s'endort \\ [QC5321,1 Le dormeur s'est éveillé]
-[G 27.26,35.58 Ashenvale]Parler à *Liladris Ondelune* \\ Rendre [QT5321 Le dormeur s'est éveillé]
+[G 27.26,35.58 Ashenvale]Parler à *Liladris Moonriver* \\ Rendre [QT5321 Le dormeur s'est éveillé]
 [G 26.19,38.7 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT967 La Tour d'Althalaxx]
 [G 22.64,51.91 Ashenvale]Monter la route au sud. Se diriger vers le sanctuaire d'Aessina \\ Parler à *Therysil* \\ Rendre [QT945 L'évasion de Therylune]
 Retourner à l'auberge [H Auberdine]
@@ -145,7 +145,7 @@ Retourner à l'auberge [H Auberdine]
 [G 33.17,40.17 Darkshore]Aller au bateau du village de Rut'theran, au quai nord d'Auberdine.
 [G 54.91,96.25,100 Teldrassil]Prendre le bateau vers le village de Rut'theran et débarquer.
 [OC][G 55.95,89.86 Teldrassil]Si vous livrez *Les absences du Prospecteur*, prendre le portail violet vers Darnassus.
-[G 31.24,84.49 Darnassus]Parler à *Chef archéologue Grisemoustache* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
+[G 31.24,84.49 Darnassus]Parler à *Chef archéologue Greywhisker* \\ Rendre [QT741 Les absences du Prospecteur] \\ Accepter [QA942 Les absences du Prospecteur]
 [OC][G 58.4,94 Teldrassil]Aller voir *Vesprystus* au village de Rut'theran. Si vous êtes entré dans Darnassus, revenir par le portail violet.
 [L 58.4,94 Teldrassil][TAR3838-]Prendre le point de vol de Teldrassil \\ Prendre le vol vers [F Auberdine]
 [OC][G 32.42,43.75,50 Darkshore]Prendre le bateau vers le port de Menethil

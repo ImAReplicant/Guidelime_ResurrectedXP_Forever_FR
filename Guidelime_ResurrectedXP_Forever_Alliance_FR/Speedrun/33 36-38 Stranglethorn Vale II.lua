@@ -4,7 +4,7 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 38-39 Marais des Chagrins]
 [OC][G 26.54,76.57 Stranglethorn Vale]Aller à l'endroit indiqué
-[OC][L 26.54,76.57 Stranglethorn Vale][L 26.52,76.47 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Déposer les objets suivants à la banque : \\ *Sacoche de Karnitol* \\ *Lettre décodée* \\ *Lettre de recommandation* \\ *Lettre de Féplouf Zéboulon* \\ *Aile de busard*[TAR2625-][TAR8123-]
+[OC][L 26.54,76.57 Stranglethorn Vale][L 26.52,76.47 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Déposer les objets suivants à la banque : \\ *Sacoche de Karnitol* \\ *Lettre décodée* \\ *Lettre de recommandation* \\ *Lettre de Fizzle Brassbolts* \\ *Aile de busard*[TAR2625-][TAR8123-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Retirer *Petite clé en cuivre* de votre banque (si vous l'avez) \\ Retirer *Breuvage de respiration aquatique* de votre banque (si vous en avez) \\ S'il vous manque l'un ou l'autre des objets, ignorer cette étape[TAR2625-][TAR8123-]
 [A Shaman,Warlock][OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Retirer *Petite clé en cuivre* de votre banque (si vous l'avez) \\ S'il vous manque l'un ou l'autre des objets, ignorer cette étape[TAR2625-][TAR8123-]
 [A IT213127][G 28.27,76.36 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Notes mystiques partielles* pour lancer la quête \\ Accepter [QA95384 Notes mystiques partielles] \\ Rendre [QT95384 Notes mystiques partielles][UI213127-]
@@ -32,13 +32,13 @@ Guidelime.registerGuide([==[
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary* \\ Accepter [QA195 Contrôler la population des raptors]
 [G 35.62,10.62 Stranglethorn Vale]Parler à *Ajeck Rouack* \\ Accepter [QA188 Maîtrise de la chasse au tigre]
 [G 35.56,10.55 Stranglethorn Vale]Parler à *Sire S. J. Erlgadin* \\ Accepter [QA192 Maîtrise de la chasse à la panthère]
-[OC][L 43.67,9.37 Stranglethorn Vale]Cliquer sur *Archives d'Hérode la Paperasse* à l'étage de la maison \\ Rendre [QT200 Herod la Paperasse] \\ Accepter [QA328 La clé cachée]
+[OC][L 43.67,9.37 Stranglethorn Vale]Cliquer sur *Archives d'Herod la Paperasse* à l'étage de la maison \\ Rendre [QT200 Herod la Paperasse] \\ Accepter [QA328 La clé cachée]
 [G 44.26,7.91 Stranglethorn Vale]Parler à *Wendel Mathers* dans la tour \\ Accepter [QA97047 Un cuistot en cage]
 [OC]Tuer *Commandos de Kurzen* et *Réducteurs de tête de Kurzen*. Les fouiller pour leur *Etoffe de soie* \\ Se méfier de *Commandos de Kurzen* à *Camouflage* \\ Garder 15 *Etoffe de soie* pour une quête plus tard aux Gorges des Sillons de feu. Inutile de réunir les 15 maintenant \\ Récupérer 15x *Etoffe de soie* \\ [QC574,1 Forces spéciales] \\ [QC574,2 Forces spéciales]
 [OC][G 46.3,7.61,30 Stranglethorn Vale]Entrer dans la réserve (grotte de Kurzen)
 [OC]Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen*. Les fouiller pour *Clé de cage de la base* \\ [QC97047,1 Un cuistot en cage]
 [G 49.62,7.74 Stranglethorn Vale]Ouvrir *Caisse de fournitures de Kurzen*. Le fouiller pour *Uniforme de combat de Kurzen* \\ [QC97047,2 Un cuistot en cage]
-[OC][L 49.62,7.56 Stranglethorn Vale]Cliquer sur *Coffre-fort d'Hérode la Paperasse* au sol \\ Rendre [QT328 La clé cachée] \\ Accepter [QA329 L'espion découvert !]
+[OC][L 49.62,7.56 Stranglethorn Vale]Cliquer sur *Coffre-fort d'Herod la Paperasse* au sol \\ Rendre [QT328 La clé cachée] \\ Accepter [QA329 L'espion découvert !]
 [G 48.76,5.42 Stranglethorn Vale]Tuer *Troupes d'élite de Kurzen* et *Lieutenants de Kurzen*. Les fouiller pour *Clé de cage de la base* \\ [QC97047,1 Un cuistot en cage]
 [G 46.45,6.89,40 Stranglethorn Vale]Tuer *Commandos de Kurzen* et *Réducteurs de tête de Kurzen*. Les fouiller pour leur *Etoffe de soie* \\ Se méfier de *Commandos de Kurzen* à *Camouflage* \\ Garder 15 *Etoffe de soie* pour une quête plus tard aux Gorges des Sillons de feu. Inutile de réunir les 15 maintenant \\ Récupérer 15x *Etoffe de soie* \\ [QC574,1 Forces spéciales] \\ [QC574,2 Forces spéciales]
 [G 44.26,7.91 Stranglethorn Vale]Parler à *Wendel Mathers* dans la tour \\ Rendre [QT97047 Un cuistot en cage] \\ Accepter [QA97048 Retour à bon port]
@@ -53,7 +53,7 @@ Guidelime.registerGuide([==[
 [A Warrior][OC]Tuer *Trolls Scalp-rouge*. Les fouiller pour leurs *Oreilles* et *Défenses* \\ Garder 15 *Etoffe de soie* pour une quête plus tard aux Gorges des Sillons de feu. Inutile de réunir les 15 maintenant \\ [QC189,1 Oreilles de Bloodscalp] \\ [QC1712,2 Cyclonien] \\ Récupérer 15x *Etoffe de soie*
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Tuer *Trolls Scalp-rouge*. Les fouiller pour leurs *Oreilles* \\ Garder 15 *Etoffe de soie* pour une quête plus tard aux Gorges des Sillons de feu. Inutile de réunir les 15 maintenant \\ [QC189,1 Oreilles de Bloodscalp] \\ Récupérer 15x *Etoffe de soie*
 [OC][G 29.47,19.12,70 Stranglethorn Vale]Se rendre aux ruines de Bal'lal
-[G 29.47,19.12 Stranglethorn Vale]Ouvrir *La Lune la Vallée*. Le fouiller pour *La première légende des trolls* \\ [QC207,1 Le mystère de Kurzen]
+[G 29.47,19.12 Stranglethorn Vale]Ouvrir *Lune surplombant la Vallée*. Le fouiller pour *La première légende des trolls* \\ [QC207,1 Le mystère de Kurzen]
 [OC][G 24.66,8.94,70 Stranglethorn Vale]Fouiller *Cargaison volée* au sol \\ [QC97328,1 Tout ce qui vaut cher]
 [OC]Se rendre aux ruines de Zul'Kunda
 [G 23.46,12.8 Stranglethorn Vale]Parler à *Zimmix Krachétincelle* \\ Accepter [QA97329 Où est la clé ?]
@@ -115,8 +115,8 @@ Escorter *Zimmix Krachétincelle* hors des ruines de Zul'Kunda \\ [QC97331,1 La 
 [O][L 28.29,77.59 Stranglethorn Vale]Parler à *Drizzlik* \\ Rendre [QT577 Un peu d'assemblage est nécessaire]
 [G 27.68,76.65 Stranglethorn Vale]Parler à *Capitaine Aransas* \\ Rendre [QT97048 Retour à bon port]
 [A IT213127][G 28.27,76.36 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Notes mystiques partielles* pour lancer la quête \\ Accepter [QA95384 Notes mystiques partielles] \\ Rendre [QT95384 Notes mystiques partielles][UI213127-]
-[G 26.35,73.56 Stranglethorn Vale]Parler à *Maître des quais Lozouïe* \\ Rendre [QT97328 Tout ce qui vaut cher]
-[G 26.35,73.56 Stranglethorn Vale]Parler à *Maître des quais Lozouïe* \\ Rendre [QT97331 La grande évasion de Zimmix] \\ Accepter [QA97332 Une confiance deux fois mal placée]
+[G 26.35,73.56 Stranglethorn Vale]Parler à *Maître Lozgil* \\ Rendre [QT97328 Tout ce qui vaut cher]
+[G 26.35,73.56 Stranglethorn Vale]Parler à *Maître Lozgil* \\ Rendre [QT97331 La grande évasion de Zimmix] \\ Accepter [QA97332 Une confiance deux fois mal placée]
 [G 28.14,78.11 Stranglethorn Vale]Parler à *Glyx Bonbouilleur* \\ [V]Acheter *Potions de soins supérieures* chez lui s'il en a[TAR2848-]
 [XP38 S'assurer d'être niveau 38 avant de commencer le segment suivant]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 27.53,77.79 Stranglethorn Vale][TAR2859-]Parler à *Gyll* \\ Prendre le vol vers [F Hurlevent]

@@ -5,31 +5,31 @@ Guidelime.registerGuide([==[
 [NX 10-12 Sombrivage 1 Mage AoE (avancé)]
 [OC]Supprimer *Pierre de foyer* de vos sacs, ce n'est plus nécessaire [CI6948,0-]
 [OC]Vous avez choisi le guide avancé. C'est le guide le plus rapide pour la classe la plus rapide du jeu (mage Alliance). Vous y verrez donc beaucoup de mécaniques de niche et des pulls AoE très difficiles. Persévérer pendant l'apprentissage ! Bonne chance !
-[G 29.93,71.2 Dun Morogh]Parler à *Sten Rudebras* \\ Accepter [QA179 Tailleur chez les nains]
+[G 29.93,71.2 Dun Morogh]Parler à *Sten Stoutarm* \\ Accepter [QA179 Tailleur chez les nains]
 [G 29.53,73.29,60 Dun Morogh][G 28.56,75.78,60 Dun Morogh][G 27.56,74.33,60 Dun Morogh][G 28.56,72.49,60 Dun Morogh]Tuer *Jeunes loups dépenaillés*. Les fouiller pour leur *Viande de loup coriace* \\ [QC179,1 Tailleur chez les nains]
 [OC][L 30.09,71.56 Dun Morogh]Parler à *Adlin Pridedrift* \\ Vendre les objets inutiles \\ Acheter 15 *Eau de source* chez lui \\ Farmer des *Jeunes loups dépenaillés* en plus si vous n'avez pas assez d'argent \\ Récupérer [CI159,15][TAR829-]
-[G 29.93,71.2 Dun Morogh][G 29.71,71.25 Dun Morogh]Parler à *Sten Rudebras* et *Balir Martel-de-givre* \\ Rendre [QT179 Tailleur chez les nains] (choisir la récompense 3) \\ Accepter [QA233 La distribution du courrier de la Vallée des Frigères] \\ Accepter [QA3114 Note de service glyphée] \\ Accepter [QA170 Une nouvelle menace]
+[G 29.93,71.2 Dun Morogh][G 29.71,71.25 Dun Morogh]Parler à *Sten Stoutarm* et *Balir Frosthammer* \\ Rendre [QT179 Tailleur chez les nains] (choisir la récompense 3) \\ Accepter [QA233 La distribution du courrier de la Vallée des Frigères] \\ Accepter [QA3114 Note de service glyphée] \\ Accepter [QA170 Une nouvelle menace]
 [O][L 27.1,72.55 Dun Morogh][L 26.62,73.55 Dun Morogh][L 25.72,72.26 Dun Morogh][L 24.88,72.33 Dun Morogh][L 24.1,73.75 Dun Morogh][L 24.92,74.7 Dun Morogh][L 21.81,72.58 Dun Morogh][L 19.58,72.09 Dun Morogh][L 20.63,70.41 Dun Morogh]Tuer *Troggs Mâcherocs* et *Troggs Mâcherocs forcenés* \\ [QC170,1 Une nouvelle menace] \\ [QC170,2 Une nouvelle menace]
-[G 22.6,71.43 Dun Morogh]Parler à *Talin Oeil-perçant* \\ Rendre [QT233 La distribution du courrier de la Vallée des Frigères] \\ Accepter [QA183 Chasseur de sangliers] \\ Accepter [QA234 La distribution du courrier de la Vallée des Frigères]
+[G 22.6,71.43 Dun Morogh]Parler à *Talin Keeneye* \\ Rendre [QT233 La distribution du courrier de la Vallée des Frigères] \\ Accepter [QA183 Chasseur de sangliers] \\ Accepter [QA234 La distribution du courrier de la Vallée des Frigères]
 [G 22.28,72.55,45 Dun Morogh]Tuer *Petits sangliers des rochers* \\ [QC183,1 Chasseur de sangliers]
-[G 22.6,71.43 Dun Morogh]Parler à *Talin Oeil-perçant* \\ Rendre [QT183 Chasseur de sangliers]
-[G 25.08,75.71 Dun Morogh]Parler à *Grelin Blanchebarbe* \\ Rendre [QT234 La distribution du courrier de la Vallée des Frigères] \\ Accepter [QA182 La caverne des trolls]
+[G 22.6,71.43 Dun Morogh]Parler à *Talin Keeneye* \\ Rendre [QT183 Chasseur de sangliers]
+[G 25.08,75.71 Dun Morogh]Parler à *Grelin Whitebeard* \\ Rendre [QT234 La distribution du courrier de la Vallée des Frigères] \\ Accepter [QA182 La caverne des trolls]
 [OC]Tuer *Jeunes trolls Frostmanes* \\ [QC182,1 La caverne des trolls]
 [OC][L 26.73,79.72 Dun Morogh]Entrer dans la grotte
 [OC][L 28.29,79.85 Dun Morogh]Tuer *Jeunes trolls Frostmanes* dans la grotte \\ Ouvrir un chemin jusqu'à juste avant la salle du lac gelé \\ [QC182,1 La caverne des trolls] (10 suffisent pour le moment) \\ (le reste se fera plus tard)
-[G 25.78,78.31,40 Dun Morogh]Tuer *Jeunes trolls Frostmanes* en retournant vers *Grelin Blanchebarbe* \\ [QC182,1 La caverne des trolls]
-[G 25.08,75.71 Dun Morogh]Parler à *Grelin Blanchebarbe* \\ S'assurer d'avoir 3 emplacements d'inventaire pour ces rendus et acceptations \\ Rendre [QT182 La caverne des trolls] (choisir la récompense 4) \\ Accepter [QA218 Le journal volé]
+[G 25.78,78.31,40 Dun Morogh]Tuer *Jeunes trolls Frostmanes* en retournant vers *Grelin Whitebeard* \\ [QC182,1 La caverne des trolls]
+[G 25.08,75.71 Dun Morogh]Parler à *Grelin Whitebeard* \\ S'assurer d'avoir 3 emplacements d'inventaire pour ces rendus et acceptations \\ Rendre [QT182 La caverne des trolls] (choisir la récompense 4) \\ Accepter [QA218 Le journal volé]
 [OC][L 29.67,79.68 Dun Morogh]Entrer dans la grotte. Courir par le chemin nettoyé (sans combattre si possible) vers le lac gelé à l'intérieur
-[G 30.48,80.16 Dun Morogh]Tuer les *Jeune troll Crins-de-givre* devant vous \\ Tuer *Grik'nir le Froid*. Le fouiller pour *Journal de Grelin Blanchebarbe* \\ Attention : il lance *Horion de givre* (instantané à distance : inflige 10 dégâts de givre et réduit la vitesse de déplacement de 50 % pendant 8 secondes) \\ [QC218,1 Le journal volé]
-[G 25.08,75.71 Dun Morogh][L 24.98,75.96 Dun Morogh]Parler à *Grelin Blanchebarbe* et *Nori Fièroblique* \\ Rendre [QT218 Le journal volé] \\ Accepter [QA282 Les observations de Senir] \\ Accepter [QA3364 Une livraison de thé brûlant] \\ Note : *Une livraison de thé brûlant* a un minuteur de 5 minutes — le livrer directement à *Durnan Coupefourrure* à Anvilmar avant tout passage chez le marchand facultatif
+[G 30.48,80.16 Dun Morogh]Tuer les *Jeune troll Frostmane* devant vous \\ Tuer *Grik'nir le Froid*. Le fouiller pour *Journal de Grelin Whitebeard* \\ Attention : il lance *Horion de givre* (instantané à distance : inflige 10 dégâts de givre et réduit la vitesse de déplacement de 50 % pendant 8 secondes) \\ [QC218,1 Le journal volé]
+[G 25.08,75.71 Dun Morogh][L 24.98,75.96 Dun Morogh]Parler à *Grelin Whitebeard* et *Nori Pridedrift* \\ Rendre [QT218 Le journal volé] \\ Accepter [QA282 Les observations de Senir] \\ Accepter [QA3364 Une livraison de thé brûlant] \\ Note : *Une livraison de thé brûlant* a un minuteur de 5 minutes — le livrer directement à *Durnan Furcutter* à Anvilmar avant tout passage chez le marchand facultatif
 [OC][L 28.63,68.43 Dun Morogh]Entrer à Anvilmar
 [OC][L 28.66,67.74 Dun Morogh]Parler à *Rybrad Coldbank* \\ [V]Vendre les objets inutiles (seulement après avoir rendu *Une livraison de thé brûlant* ou s'il vous reste beaucoup de temps sur le minuteur de 5 minutes)[TAR945-]
-[G 28.77,66.37 Dun Morogh][G 28.71,66.37 Dun Morogh]Parler à *Durnan Coupefourrure* et *Marryk Nurribit* \\ Rendre [QT3364 Une livraison de thé brûlant] \\ Accepter [QA3365 Rapporter la Tasse] \\ Rendre [QT3114 Note de service glyphée] \\ Apprendre vos sorts de classe (Intelligence des Arcanes, Éclair de givre)
+[G 28.77,66.37 Dun Morogh][G 28.71,66.37 Dun Morogh]Parler à *Durnan Furcutter* et *Marryk Nurribit* \\ Rendre [QT3364 Une livraison de thé brûlant] \\ Accepter [QA3365 Rapporter la Tasse] \\ Rendre [QT3114 Note de service glyphée] \\ Apprendre vos sorts de classe (Intelligence des Arcanes, Éclair de givre)
 [O][L 27.86,76.48 Dun Morogh]Tuer TOUS les *Troggs Mâcherocs* que vous voyez et *Troggs Mâcherocs forcenés* \\ [QC170,1 Une nouvelle menace] \\ [QC170,2 Une nouvelle menace]
-[OC][L 29.71,71.25 Dun Morogh]Parler à *Balir Martel-de-givre* \\ Rendre [QT170 Une nouvelle menace] (choisir la récompense 3)
-[G 24.98,75.96 Dun Morogh]Parler à *Nori Fièroblique* \\ Rendre [QT3365 Rapporter la Tasse]
-[OC][L 29.71,71.25 Dun Morogh]Parler à *Balir Martel-de-givre* \\ Rendre [QT170 Une nouvelle menace] (choisir la récompense 3)
-[G 33.48,71.84 Dun Morogh][G 33.85,72.24 Dun Morogh]Parler à *Montagnard Thalos* et *Mano Engrenaressort* \\ Rendre [QT282 Les observations de Senir] \\ Accepter [QA420 Les observations de Senir] \\ Accepter [QA2160 Des provisions pour Tannok]
+[OC][L 29.71,71.25 Dun Morogh]Parler à *Balir Frosthammer* \\ Rendre [QT170 Une nouvelle menace] (choisir la récompense 3)
+[G 24.98,75.96 Dun Morogh]Parler à *Nori Pridedrift* \\ Rendre [QT3365 Rapporter la Tasse]
+[OC][L 29.71,71.25 Dun Morogh]Parler à *Balir Frosthammer* \\ Rendre [QT170 Une nouvelle menace] (choisir la récompense 3)
+[G 33.48,71.84 Dun Morogh][G 33.85,72.24 Dun Morogh]Parler à *Montagnard Thalos* et *Hands Springsprocket* \\ Rendre [QT282 Les observations de Senir] \\ Accepter [QA420 Les observations de Senir] \\ Accepter [QA2160 Des provisions pour Tannok]
 [O][L 36.51,62.94 Dun Morogh]Tuer *Sangliers des rochers*. Les fouiller pour des Morceaux de viande de sanglier et *Côtes de sanglier des rochers* \\ Attention : ils lancent *Charge* (instantané sur soi : augmente la vitesse de déplacement pendant 3 secondes et inflige 25-70 dégâts de mêlée au contact. Utilisable seulement à distance) \\ Récupérer [CI769,4] \\ Récupérer [CI2886,6]
 [OC]Abandonner Une nouvelle menace \\ (si Guidelime réaffiche la ligne précédente qui accepte *Une nouvelle menace* après que vous l'ayez abandonnée : cocher cette ligne)
 [OC][L 35.65,65.79 Dun Morogh]Traverser le col de Coldridge
@@ -62,7 +62,7 @@ Guidelime.registerGuide([==[
 [G 44.13,56.95 Dun Morogh]Parler à *Montagnarde Gretchen* \\ Rendre [QT98322 Sécuriser la montagne] \\ Accepter [QA98319 Sécuriser la montagne]
 [G 42.57,54.8,10 Dun Morogh]Tuer *Jeunes wendigos* et *Wendigos*. Les fouiller pour leurs *Peaux de wendigo* \\ Attention : ils lancent *Souffle de givre* (en mêlée : inflige 6-10 dégâts de givre) et ont *Résistance au Givre* accru \\ [QC313,1 L'antre Gris]
 [G 42.94,49.62 Dun Morogh]Se rendre sur le cadavre de *Montagnard Cornélius* dans la grotte de la tanière grisonnante \\ Attention aux *Wendigos* de plus haut niveau au fond de la grotte \\ [QC98319,1 Sécuriser la montagne]
-[G 44.13,56.95 Dun Morogh]Ouvrir *Caisse de munitions* au sol. Le fouiller pour *Munitions de Grondetrait* \\ Sort de 5 secondes d'incantation \\ [QC5541,1 Munitions pour Rumbleshot]
+[G 44.13,56.95 Dun Morogh]Ouvrir *Caisse de munitions* au sol. Le fouiller pour *Munitions de Rumbleshot* \\ Sort de 5 secondes d'incantation \\ [QC5541,1 Munitions pour Rumbleshot]
 [G 44.1,57.06 Dun Morogh]Parler à *Montagnarde Gretchen* \\ Rendre [QT98319 Sécuriser la montagne] \\ Accepter [QA98323 Sécuriser la montagne]
 [OC][L 40.68,65.13 Dun Morogh]Tuer *Sangliers des rochers* et *Jeunes Léopards des neiges* en chemin \\ S'il vous faut encore des côtes pour *Côtes de sanglier à la bière*, fouiller les sangliers \\ Attention : les *Sangliers des rochers* lancent *Charge* (instantané sur soi : augmente la vitesse de déplacement pendant 3 secondes et inflige 25-70 dégâts de mêlée au contact. Utilisable seulement à distance) \\ Se diriger vers *Hegnar* \\ (sauter les monstres en plus si vous êtes à moins de 1 000 XP du niveau 7 ou plus) \\ [QC384,1 Côtes de sanglier à la bière]
 [G 40.68,65.13 Dun Morogh]Parler à *Hegnar* \\ Rendre [QT5541 Munitions pour Rumbleshot] \\ Vendre les objets inutiles
@@ -81,14 +81,14 @@ Guidelime.registerGuide([==[
 [OC][G 47.5,52.4,8 Dun Morogh]Passer par ce point de passage
 [OC][G 47.72,52.43,8 Dun Morogh]Descendre
 [OC][L 47.65,52.66 Dun Morogh]Parler à *Jarven Tonnebière* en bas \\ Rendre *Distraire Jarven*[TAR1373-]
-[G 47.72,52.7 Dun Morogh]Continuer à survoler *Tonneau de Tonneblonde gardé* en bas. Attendre que *Tonneau de Tonneblonde gardé* devienne non gardé \\ Cliquer sur *Tonneau de Tonneblonde non gardé* \\ Rendre [QT310 Bières rivales] \\ Accepter [QA311 Retour chez Marleth]
+[G 47.72,52.7 Dun Morogh]Continuer à survoler *Tonneau de Thunder Ale gardé* en bas. Attendre que *Tonneau de Thunder Ale gardé* devienne non gardé \\ Cliquer sur *Tonneau de Thunder Ale non gardé* \\ Rendre [QT310 Bières rivales] \\ Accepter [QA311 Retour chez Marleth]
 [OC][L 47.38,52.52 Dun Morogh]Parler à *Belm l'aubergiste* \\ Compléter jusqu'à 10 *Lait glacé* si vous pouvez vous le permettre. \\ Récupérer [CI1179,10] \\ Cocher cette étape si vous en achetez moins ou sautez l'achat.[TAR1247-]
 [OC][L 46.83,52.36 Dun Morogh]Sortir de l'auberge
 [OC][L 46.83,52.36 Dun Morogh]Parler à *Ragnar* \\ Rendre [QT384 Côtes de sanglier à la bière]
 [OC][G 46.65,47.42,40 Dun Morogh]Aller à l'endroit indiqué
 [OC][L 46.65,47.42 Dun Morogh]Infliger au moins 51 % des dégâts aux *Loups pisteurs des neiges*, *Loups blancs* et *Jeunes ours noirs* voisins. Les tirer vers *Montagnard de Forgefer* pour les tuer plus efficacement \\ Attention : les *Loups pisteurs des neiges* ont *Portée d'aggro accrue* (la portée d'aggro est augmentée d'environ 8 mètres)[TAR727-]
 [OC][L 42.32,45.27 Dun Morogh]Monter la rampe vers *Prophètes Crins-de-givre*
-[OC]Tuer la patrouille de *Chasseur de têtes Crins-de-givre* \\ Attention, il patrouille entre tous les *Prophètes Crins-de-givre* immobiles \\ Attention : ils lancent *Tir* (à distance : inflige 8-15 dégâts) \\ [QC287,1 Le repaire des Frostmane]
+[OC]Tuer la patrouille de *Chasseur de têtes Frostmane* \\ Attention, il patrouille entre tous les *Prophètes Crins-de-givre* immobiles \\ Attention : ils lancent *Tir* (à distance : inflige 8-15 dégâts) \\ [QC287,1 Le repaire des Frostmane]
 [G 41.84,35.63 Dun Morogh]Tuer *Prophètes Crins-de-givre*. Les fouiller pour leur *Chatoyante* \\ Ouvrir *Paniers à chatoyante* au sol. Les fouiller pour leur *Chatoyante* \\ Sort de 5 secondes d'incantation \\ Attention : ils lancent *Éclair* (à distance : inflige 15-30 dégâts de nature) \\ [QC315,1 La bière parfaite]
 [O]Tuer *Grands sangliers des rochers* et *Anciens sangliers des rochers*. Les fouiller pour leurs *Côtes de sanglier des rochers* \\ [QC384,1 Côtes de sanglier à la bière]
 [OC][G 40.45,47.23,40 Dun Morogh][G 37.72,51.88,40 Dun Morogh]Tuer les deux *Anciens sangliers des rochers* en allant à la grotte (s'ils sont là) \\ Attention : ils lancent *Charge* (instantané sur soi : augmente la vitesse de déplacement pendant 3 secondes et inflige 25-85 dégâts de mêlée au contact. Utilisable seulement à distance) \\ [QC319,2 Une faveur pour un tonneau d'Evershine]
@@ -103,8 +103,8 @@ Guidelime.registerGuide([==[
 [G 31.3,39.17,40 Dun Morogh]Tuer *Anciens sangliers des rochers*. Les fouiller pour leurs *Côtes de sanglier des rochers* \\ Attention : ils lancent *Charge* (instantané sur soi : augmente la vitesse de déplacement pendant 3 secondes et inflige 35-85 dégâts de mêlée au contact. Utilisable seulement à distance) \\ [QC384,1 Côtes de sanglier à la bière]
 [OC][G 25.12,49.54,35 Dun Morogh]Passer par ce point de passage
 [OC][G 24.94,50.61,12 Dun Morogh]Entrer dans la grotte par le côté nord
-[G 23.31,51.36 Dun Morogh]Tuer *Chasseurs de têtes Frostmane* dans la grotte \\ Attention : ils lancent *Tir* (à distance : inflige 8-15 dégâts) \\ Attention aux *Chasseur de têtes Crins-de-givre* qui patrouillent à l'intérieur \\ [QC287,1 Le repaire des Frostmane]
-[G 22.9,52.09 Dun Morogh]DESCENDRE PRUDEMMENT sur le rebord en dessous (NE PAS tomber). Descendre doucement le long du rebord jusqu'à valider \\ Attention aux *Ecorcheur Crins-de-givre* en dessous : il peut vous attaquer sur le rebord s'il en est proche \\ Se préparer à lancer *Pierre de foyer* \\ CLIQUER ICI si vous galérez : https://youtu.be/Zg4FNWw-P5k?t=3619 \\ [QC287,2 Le repaire des Frostmane]
+[G 23.31,51.36 Dun Morogh]Tuer *Chasseurs de têtes Frostmane* dans la grotte \\ Attention : ils lancent *Tir* (à distance : inflige 8-15 dégâts) \\ Attention aux *Chasseur de têtes Frostmane* qui patrouillent à l'intérieur \\ [QC287,1 Le repaire des Frostmane]
+[G 22.9,52.09 Dun Morogh]DESCENDRE PRUDEMMENT sur le rebord en dessous (NE PAS tomber). Descendre doucement le long du rebord jusqu'à valider \\ Attention aux *Ecorcheur Frostmane* en dessous : il peut vous attaquer sur le rebord s'il en est proche \\ Se préparer à lancer *Pierre de foyer* \\ CLIQUER ICI si vous galérez : https://youtu.be/Zg4FNWw-P5k?t=3619 \\ [QC287,2 Le repaire des Frostmane]
 [O]Retourner à l'auberge [H Kharanos]
 [G 47.38,52.52 Dun Morogh]Parler à *Belm l'aubergiste* \\ Acheter *Bière au malt Rhapsody* chez lui \\ [QC384,2 Côtes de sanglier à la bière]
 [L 47.5,52.08 Dun Morogh]Parler à *Magis Mantincelle* à l'étage \\ [T]Apprendre vos sorts de classe (Éclair de givre r2, Métamorphose)[TAR1228-]

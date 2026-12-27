@@ -12,20 +12,20 @@ Guidelime.registerGuide([==[
 [A Softcore][G 39.46,81.23 Alterac Mountains]Parler à *Lieutenant Haggerdin* \\ Rendre [QT7261 L'impératif souverain]
 [OC][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers les Maleterres de l'Ouest \\ (uniquement si vous êtes à Austrivage)[TAR2432-]
 [A Softcore][OC][G 42.7,84.03 Western Plaguelands]Se rendre aux Maleterres de l'Ouest
-[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5092 Nettoyer le passage] \\ (nécessite d'avoir d'abord rendu l'une des trois quêtes d'annonce de capitale *Un appel aux armes : les Maleterres*, Hurlevent, Forgefer ou Darnassus)
-[G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA5401 Brevet de l'Aube d'argent] \\ Rendre [QT5401 Brevet de l'Aube d'argent]
-[O][L 42.97,83.55 Western Plaguelands]Au niveau 55 ou plus, parler à *Officier de l'Aube d'argent Purecarde* \\ Accepter [QA92842 Un cousin à l'étranger]
+[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Valorfist* \\ Accepter [QA5092 Nettoyer le passage] \\ (nécessite d'avoir d'abord rendu l'une des trois quêtes d'annonce de capitale *Un appel aux armes : les Maleterres*, Hurlevent, Forgefer ou Darnassus)
+[G 42.97,83.55 Western Plaguelands]Parler à *Officier de l'Aube d'argent Pureheart* \\ Accepter [QA5401 Brevet de l'Aube d'argent] \\ Rendre [QT5401 Brevet de l'Aube d'argent]
+[O][L 42.97,83.55 Western Plaguelands]Au niveau 55 ou plus, parler à *Officier de l'Aube d'argent Pureheart* \\ Accepter [QA92842 Un cousin à l'étranger]
 [OC]Équiper *Brevet de l'Aube d'argent* pour commencer à récolter *Pierres du Fléau*[UI12846-]
 [G 50.01,76.9 Western Plaguelands]Tuer *Ecorcheurs Squelettes* et *Goules écumantes* \\ [QC5092,1 Nettoyer le passage] \\ [QC5092,2 Nettoyer le passage]
-[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5092 Nettoyer le passage]
-[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5215 Les chaudrons du Fléau] \\ Accepter [QA5097 Tout au long des tours de guet]
+[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Valorfist* \\ Rendre [QT5092 Nettoyer le passage]
+[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Valorfist* \\ Accepter [QA5215 Les chaudrons du Fléau] \\ Accepter [QA5097 Tout au long des tours de guet]
 [G 42.97,84.5 Western Plaguelands]Parler à *Grande prêtresse MacDonnell* \\ Rendre [QT5215 Les chaudrons du Fléau] \\ Accepter [QA5216 Cible : le Champ de Felstone]
-[G 37.02,57.14 Western Plaguelands]Tuer *Seigneur du Chaudron Bilegueule*. Le fouiller pour *Clé du chaudron du Champ de Gangrepierre* \\ *Seigneur du Chaudron Bilegueule* peut apparaître quand vous approchez de *Chaudron* \\ [QC5216,1 Cible : le Champ de Felstone]
+[G 37.02,57.14 Western Plaguelands]Tuer *Seigneur du Chaudron Bilegueule*. Le fouiller pour *Clé du chaudron du Champ de Felstone* \\ *Seigneur du Chaudron Bilegueule* peut apparaître quand vous approchez de *Chaudron* \\ [QC5216,1 Cible : le Champ de Felstone]
 [G 37.19,56.86 Western Plaguelands]Cliquer sur *Chaudron du Fléau* \\ Rendre [QT5216 Cible : le Champ de Felstone] \\ Accepter [QA5217 Retour au camp du Noroît]
 [G 42.97,84.5 Western Plaguelands]Parler à *Grande prêtresse MacDonnell* \\ Rendre [QT5217 Retour au camp du Noroît] \\ Accepter [QA5219 Cible : les Larmes de Dalson]
 [OC][L 43.61,84.51 Western Plaguelands]Parler à *Flint Shadowmore* \\ Rendre [QT6184 Flint Shadowmore] \\ Accepter [QA6185 Les Maleterres de l'Est]
 [G 46.56,71.16 Western Plaguelands][L 46.68,71.14 Western Plaguelands]Utiliser *Torche-balise* à côté de l'entrée de la tour. Vous pouvez le faire sans aggro l'élite *Chef de guerre Squelette* à l'intérieur \\ [QC5097,4 Tout au long des tours de guet][UI12815-]
-[G 53.73,64.66 Western Plaguelands]Parler à *Mulgris Rivière-profonde* \\ *Goules glaciales* lancent *Gel instantané*. Ce sort étourdit 5 secondes. Éviter d'en aggro plusieurs à la fois \\ Accepter [QA4984 La faune et la flore souffrent aussi]
+[G 53.73,64.66 Western Plaguelands]Parler à *Mulgris Deepriver* \\ *Goules glaciales* lancent *Gel instantané*. Ce sort étourdit 5 secondes. Éviter d'en aggro plusieurs à la fois \\ Accepter [QA4984 La faune et la flore souffrent aussi]
 [O][L 49.2,58.4 Western Plaguelands][L 51.6,47.6 Western Plaguelands][L 43,48.2 Western Plaguelands][L 43.4,57.8 Western Plaguelands][L 46.6,40.4 Western Plaguelands]Tuer *Loups malades* \\ *Loups malades* partagent leurs apparitions avec *Rôdeuses putrides*. Vous devrez peut-être les tuer pour forcer l'apparition de *Loups malades* \\ [QC4984,1 La faune et la flore souffrent aussi]
 [G 44.25,63.13 Western Plaguelands][L 44.22,63.32 Western Plaguelands]Se placer dans l'embrasure de la tour et utiliser *Torche-balise*. Vous pouvez le faire sans attirer *Chef de guerre Squelette* élite à l'intérieur \\ [QC5097,3 Tout au long des tours de guet][UI12815-]
 [G 47.8,50.67 Western Plaguelands]Entrer dans la grange des Larmes de Dalson \\ Cliquer sur *Journal de Mme Dalson* au sol \\ Accepter [QA5058 Journal de Mme Dalson] \\ Rendre [QA5058-][QT5058 Journal de Mme Dalson]
@@ -38,21 +38,21 @@ Guidelime.registerGuide([==[
 [O][L 38.16,57.1 Western Plaguelands]Tuer *Goule jacassante* qui patrouille au champ de Felstone. Fouiller son *Autre demi-charme porte-bonheur* et l'utiliser pour reconstituer le charme. [QC5051,1 Deux moitiés deviennent Une][TAR10801-][UI12722-]
 [O][L 38.4,54.05 Western Plaguelands]Entrer dans la maison et parler à *Janice* à travers le plancher depuis le rez-de-chaussée \\ Rendre [QT5051 Deux moitiés deviennent Une]
 [G 46.6,40.4,70 Western Plaguelands]Tuer *Loups malades* \\ *Loups malades* partagent leurs apparitions avec *Rôdeuses putrides*. Vous devrez peut-être les tuer pour forcer l'apparition de *Loups malades* \\ [QC4984,1 La faune et la flore souffrent aussi]
-[OC][G 51.92,28.06,40 Western Plaguelands]Se diriger vers le nord en direction de *Kirsta Fondombre*
-[G 51.92,28.06 Western Plaguelands]Parler à *Kirsta Fondombre* \\ Accepter [QA6004 Un travail inachevé]
+[OC][G 51.92,28.06,40 Western Plaguelands]Se diriger vers le nord en direction de *Kirsta Deepshadow*
+[G 51.92,28.06 Western Plaguelands]Parler à *Kirsta Deepshadow* \\ Accepter [QA6004 Un travail inachevé]
 [G 50.85,40.68,60 Western Plaguelands]Tuer *Médecins écarlates*, *Chasseurs écarlates*, *Mages écarlates* et *Chevaliers écarlates* \\ *Médecins écarlates* et *Chasseurs écarlates* partagent leurs apparitions \\ *Mages écarlates* et *Chevaliers écarlates* partagent leurs apparitions \\ [QC6004,1 Un travail inachevé] \\ [QC6004,2 Un travail inachevé] \\ [QC6004,3 Un travail inachevé] \\ [QC6004,4 Un travail inachevé]
-[G 51.92,28.06 Western Plaguelands]Parler à *Kirsta Fondombre* \\ Rendre [QT6004 Un travail inachevé] \\ Accepter [QA6023 Un travail inachevé]
+[G 51.92,28.06 Western Plaguelands]Parler à *Kirsta Deepshadow* \\ Rendre [QT6004 Un travail inachevé] \\ Accepter [QA6023 Un travail inachevé]
 [G 57.83,36.1 Western Plaguelands]Tuer *Veneur Radley* \\ [QC6023,1 Un travail inachevé]
 [G 54.52,23.82 Western Plaguelands]Tuer *Cavalier Durgen* \\ *Cavalier Durgen* patrouille de haut en bas dans la tour. Attendre en bas qu'il vienne à vous plutôt que d'entrer \\ [QC6023,2 Un travail inachevé]
-[G 51.92,28.06 Western Plaguelands]Parler à *Kirsta Fondombre* \\ Rendre [QT6023 Un travail inachevé] \\ Accepter [QA6025 Un travail inachevé]
+[G 51.92,28.06 Western Plaguelands]Parler à *Kirsta Deepshadow* \\ Rendre [QT6023 Un travail inachevé] \\ Accepter [QA6025 Un travail inachevé]
 [OC][G 45.7,18.8 Western Plaguelands]Se rendre à Âtreval
 [G 45.7,18.8 Western Plaguelands]Monter dans la tour d'Âtreval \\ Vous pouvez courir directement au sommet et sauter en bas, ou nettoyer en montant \\ Éviter *Haut Protecteur Lorik*, un élite puissant qui rôde à Âtreval \\ Cette quête peut être difficile. L'ignorer si vous n'êtes pas à l'aise pour aller à Âtreval \\ [QC6025,1 Un travail inachevé] \\ Vidéo de référence : https://youtu.be/4yPKmQNIDqY
-[OC][G 51.92,28.06 Western Plaguelands]Parler à *Kirsta Fondombre* \\ Rendre [QT6025 Un travail inachevé]
+[OC][G 51.92,28.06 Western Plaguelands]Parler à *Kirsta Deepshadow* \\ Rendre [QT6025 Un travail inachevé]
 [OC]Abandonner Un travail inachevé \\ (si Guidelime réaffiche la ligne précédente qui accepte *Un travail inachevé* après que vous l'ayez abandonnée : cocher cette ligne)
 [G 42.33,66.1 Western Plaguelands][L 42.42,66.22 Western Plaguelands]Se placer dans l'embrasure de la tour et utiliser *Torche-balise*. Vous pouvez le faire sans attirer *Chef de guerre Squelette* élite à l'intérieur \\ [QC5097,2 Tout au long des tours de guet][UI12815-]
 [G 40.12,71.56 Western Plaguelands][L 40.04,71.71 Western Plaguelands]Se placer dans l'embrasure de la tour et utiliser *Torche-balise*. Vous pouvez le faire sans attirer *Chef de guerre Squelette* élite à l'intérieur \\ [QC5097,1 Tout au long des tours de guet][UI12815-]
 [OC]Retourner au camp du Souffle-glacé
-[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Rendre [QT5097 Tout au long des tours de guet] \\ Accepter [QA5533 Scholomance]
+[G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Valorfist* \\ Rendre [QT5097 Tout au long des tours de guet] \\ Accepter [QA5533 Scholomance]
 [G 42.67,83.77 Western Plaguelands]Parler à *Alchimiste Arbington* \\ Rendre [QT5533 Scholomance]
 [G 42.97,84.5 Western Plaguelands]Parler à *Grande prêtresse MacDonnell* \\ Rendre [QT5220 Retour au camp du Noroît] \\ Accepter [QA5222 Cible : le Repaire putride]
 [O]Supprimer *Torche-balise* [CI12815,0-]
@@ -60,7 +60,7 @@ Guidelime.registerGuide([==[
 [G 53.02,65.72 Western Plaguelands]Cliquer sur *Chaudron du Fléau* \\ Rendre [QT5222 Cible : le Repaire putride] \\ Accepter [QA5223 Retour au camp du Noroît]
 [OC]Retourner au camp du Souffle-glacé
 [G 42.97,84.5 Western Plaguelands]Parler à *Grande prêtresse MacDonnell* \\ Rendre [QT5223 Retour au camp du Noroît] \\ Accepter [QA5225 Cible : la Flétrissure de Gahrron]
-[G 53.73,64.66 Western Plaguelands]Parler à *Mulgris Rivière-profonde* \\ *Goules glaciales* lancent *Gel instantané*. Ce sort étourdit 5 secondes. Éviter d'en aggro plusieurs à la fois \\ Rendre [QT4984 La faune et la flore souffrent aussi]
+[G 53.73,64.66 Western Plaguelands]Parler à *Mulgris Deepriver* \\ *Goules glaciales* lancent *Gel instantané*. Ce sort étourdit 5 secondes. Éviter d'en aggro plusieurs à la fois \\ Rendre [QT4984 La faune et la flore souffrent aussi]
 [G 62.64,58.94 Western Plaguelands]Tuer *Seigneur du Chaudron Irâme*. Le fouiller pour *Clé du chaudron de la Flétrissure de Gahrron* \\ *Seigneur du Chaudron Irâme* peut apparaître quand vous approchez de *Chaudron* \\ [QC5225,1 Cible : la Flétrissure de Gahrron]
 [G 62.57,58.57 Western Plaguelands]Cliquer sur *Chaudron du Fléau* \\ Rendre [QT5225 Cible : la Flétrissure de Gahrron] \\ Accepter [QA5226 Retour au camp du Noroît]
 [OC][G 6.96,55.83 Eastern Plaguelands]Se rendre aux Maleterres de l'Est
@@ -73,7 +73,7 @@ Guidelime.registerGuide([==[
 [A Mage][OC][L 43.61,84.51 Western Plaguelands]Parler à *Flint Shadowmore* \\ Rendre [QT6185 Les Maleterres de l'Est] \\ Accepter [QA6186 La venue du Flétrisseur]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 43.61,84.51 Western Plaguelands]Parler à *Flint Shadowmore* \\ Rendre [QT6185 Les Maleterres de l'Est]
 [G 42.97,84.5 Western Plaguelands]Parler à *Grande prêtresse MacDonnell* \\ Rendre [QT5226 Retour au camp du Noroît]
-[A Alliance][G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Vaillepoing* \\ Accepter [QA5237 Mission accomplie !] \\ Rendre [QA5237-][QT5237 Mission accomplie !]
+[A Alliance][G 42.7,84.03 Western Plaguelands]Parler à *Commandant Ashlam Valorfist* \\ Accepter [QA5237 Mission accomplie !] \\ Rendre [QA5237-][QT5237 Mission accomplie !]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC]Retourner à l'auberge [H Southshore] \\ (uniquement si votre pierre de foyer est prête)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 42.92,85.06 Western Plaguelands]Parler à *Bibilfaz Featherwhistle* \\ Prendre le vol vers [F]Austrivage \\ (ignorer si vous êtes déjà dans les contreforts de Hillsbrad)[TAR12596-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 50.63,69.67 Hillsbrad Foothills]Prendre le bateau pour Sombrivage \\ (ignorer si vous êtes déjà à Berceau-de-l'Hiver)

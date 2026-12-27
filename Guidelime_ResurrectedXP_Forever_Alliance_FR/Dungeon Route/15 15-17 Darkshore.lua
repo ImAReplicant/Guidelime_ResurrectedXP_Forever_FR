@@ -53,14 +53,14 @@ Guidelime.registerGuide([==[
 [OC][L 45.39,36.47 Darkshore]Tuer *Satyres Deth'ryll*. Les fouiller pour *Ancien sceau de pierre de lune* \\ Attention : ils n'ont pas de respawn dynamique \\ [QC956,1 Bashal'Aran] \\ (uniquement si vous avez rendu la partie précédente)
 [O][L 44.17,36.29 Darkshore]Parler à *Asterion* \\ Rendre [QT956 Bashal'Aran] \\ Accepter [QA957 Bashal'Aran]
 [G 47.31,48.68 Darkshore]Monter jusqu'à *Cristal rouge mystérieux* \\ Attention aux deux groupes de 2 *Séléniens déchaînés* à l'ouest de *Cristal rouge mystérieux* : les duos les plus proches sont liés entre eux \\ [QC4811,1 Le cristal rouge]
-[OC][G 42.02,58.87,50 Darkshore]Tuer *Anaya Coursaurore*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
+[OC][G 42.02,58.87,50 Darkshore]Tuer *Anaya Dawnrunner*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
 [OC][L 43.79,58.96 Darkshore]Tuer *Biens-née maudites*, *Biens-né frémissants* et *Biens-née gémissantes*. Les fouiller pour leurs *Reliques* \\ [QC958,1 Les outils des Bien-nés]
 [OC][L 40.3,59.73 Darkshore]Parler à *Sentinelle Tysha Moonblade* \\ Accepter [QA953 La chute d'Ameth'Aran] \\ (ignorer si vous êtes déjà niveau 17 ou plus)
 [OC][L 42.65,63.15 Darkshore]Cliquer sur *La chute d'Ameth'Aran* \\ [QC953,2 La chute d'Ameth'Aran]
 [OC][L 42.37,61.81 Darkshore]Cliquer sur *Flamme antique* \\ [QC957,1 Bashal'Aran]
 [OC][L 43.3,58.7 Darkshore]Cliquer sur *Le Lai d'Ameth'Aran* \\ [QC953,1 La chute d'Ameth'Aran]
 [G 45.19,58.48 Darkshore]Tuer *Jai'vhanel*. Le fouiller pour *Plume de Jai'vhanel* \\ [QC98025,1 ON RECHERCHE : Jai'vhanel]
-[G 42.02,58.87,50 Darkshore]Tuer *Anaya Coursaurore*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
+[G 42.02,58.87,50 Darkshore]Tuer *Anaya Dawnrunner*. La fouiller pour son *Pendentif* \\ [QC963,1 Un amour éternel]
 [OC]Tuer *Ours des chardons enragés* \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
 [OC][L 40.3,59.73 Darkshore]Parler à *Sentinelle Tysha Moonblade* \\ Rendre [QT953 La chute d'Ameth'Aran]
 [G 37.1,62.17 Darkshore]Cliquer sur *La tortue de mer échouée* \\ Accepter [QA4722 La tortue de mer échouée]
@@ -80,7 +80,7 @@ Guidelime.registerGuide([==[
 [G 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT985 Quelle est l'ampleur de la menace ?]
 [OC][G 39.28,43.12,6 Darkshore]Passer par ce point de passage
 [OC][G 39.16,43.19,6 Darkshore]Monter à l'étage
-[G 39.04,43.56 Darkshore]Parler à *Sentinelle Elissa Brise-stellaire* à l'étage \\ Accepter [QA965 La Tour d'Althalaxx]
+[G 39.04,43.56 Darkshore]Parler à *Sentinelle Elissa Starbreeze* à l'étage \\ Accepter [QA965 La Tour d'Althalaxx]
 [G 47.31,48.68 Darkshore]Cliquer sur *Cristal rouge mystérieux* \\ Attention aux 2 groupes de 2 *Séléniens déchaînés* à l'ouest de *Cristal rouge mystérieux* : les duos les plus proches sont liés entre eux \\ Rendre [QT4812 Comme l'eau tombe en cascade] \\ Accepter [QA4813 Les fragments à l'intérieur]
 [OC]Tuer *Ours des chardons enragés* \\ Attention : ils lancent *Rage* si vous ne les tuez pas assez vite (mêlée instantanée : réduit TOUTE régénération de vie de 50% pendant 10 minutes) \\ [QC2138,1 Nettoyage de l'infection]
 [OC][L 44.17,36.29 Darkshore]Parler à *Asterion* \\ Rendre [QT957 Bashal'Aran]
@@ -106,8 +106,8 @@ Guidelime.registerGuide([==[
 [A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus[TAR11800-]
 [A Druid,Human,Dwarf,Gnome,Skyborne][G 35.37,8.4 Darnassus]Parler à *Mathrengyl Bearwalker* \\ Accepter [QA26 Une leçon à apprendre] \\ Apprendre vos sorts de classe
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
-[A Druid,Human,Dwarf,Gnome,Skyborne][G 56.1,30.7 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT26 Une leçon à apprendre] \\ Accepter [QA29 L'épreuve du lac]
-[A Skyborne,Druid][O][L 56.1,30.7 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT94914 Reflet-de-Lune]
+[A Druid,Human,Dwarf,Gnome,Skyborne][G 56.1,30.7 Moonglade]Parler à *Dendrite Starblaze* \\ Rendre [QT26 Une leçon à apprendre] \\ Accepter [QA29 L'épreuve du lac]
+[A Skyborne,Druid][O][L 56.1,30.7 Moonglade]Parler à *Dendrite Starblaze* \\ Rendre [QT94914 Reflet-de-Lune]
 [A Druid][G 52.6,51.6 Moonglade]Nager jusqu'au lac Elune'Ara \\ Ouvrir *Conteneur de babioles*. Le fouiller pour *Colifichet du sanctuaire* \\ Il peut apparaître à différents endroits sous l'eau \\ Récupérer [CI15877,1]
 [A Druid][A IT15877][OC]Lancer Téléportation : Reflet-de-Lune
 [A Druid,Human,Dwarf,Gnome,Skyborne][G 36.03,41.37 Moonglade]Utiliser *Colifichet du sanctuaire* à l'arbre du sanctuaire de Remulos \\ [QC29,1 L'épreuve du lac][UI15877-]

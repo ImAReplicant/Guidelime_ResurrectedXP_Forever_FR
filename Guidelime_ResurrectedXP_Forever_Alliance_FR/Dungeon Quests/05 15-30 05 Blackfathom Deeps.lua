@@ -2,7 +2,7 @@ Guidelime.registerGuide([==[
 [N 20-30 05 Profondeurs de Brassenoire][GL OFF]
 [D Guides de quêtes de donjon RestedXP Forever : prendre et terminer toutes les quêtes d'un donjon. Converti depuis le guide RestedXP pour Guidelime. Commencer au niveau 20 ou plus pour toutes les prises de quêtes requises.]
 [GA Alliance]
-[O][L 50.83,5.61 Ironforge]Au niveau 18 ou plus, visiter *Gerrig Poigne-d'os* à Forgefer avant d'entrer dans les profondeurs de Brassenoire. Accepter [QA971 La connaissance des profondeurs] \\ Si *Les puissances d'en-bas* est active dans votre journal, *Gerrig Poigne-d'os* ne proposera pas *La connaissance des profondeurs* avant que vous ne lui ayez d'abord rendu *Les puissances d'en-bas*. \\ Cocher cette étape si vous êtes sous le niveau 18, ne pouvez pas encore rendre *Les puissances d'en-bas*, ou ignorez ce détour.
+[O][L 50.83,5.61 Ironforge]Au niveau 18 ou plus, visiter *Gerrig Bonegrip* à Forgefer avant d'entrer dans les profondeurs de Brassenoire. Accepter [QA971 La connaissance des profondeurs] \\ Si *Les puissances d'en-bas* est active dans votre journal, *Gerrig Bonegrip* ne proposera pas *La connaissance des profondeurs* avant que vous ne lui ayez d'abord rendu *Les puissances d'en-bas*. \\ Cocher cette étape si vous êtes sous le niveau 18, ne pouvez pas encore rendre *Les puissances d'en-bas*, ou ignorez ce détour.
 [OC]Se rendre à Hurlevent
 [G 36.24,67.61 Stormwind City]Parler à *Argos Nightwhisper* \\ Accepter [QA3765 La dépravation au loin]
 [OC]Se rendre à Darnassus \\ Acheter un portail à un mage si c'est possible, sinon se rendre aux Paluns et prendre le bateau vers Auberdine, puis un autre bateau vers Darnassus
@@ -36,6 +36,6 @@ Tuer *Nagas* et *Satyres*. Les fouiller pour leurs *Troncs cérébraux corrompus
 [OC]Se rendre à Forgefer
 [OC][G 32.29,44.05 Darkshore]Prendre le bateau vers le port de Menethil, puis prendre le vol vers Forgefer
 [OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer][TAR1571-]
-[O][L 50.83,5.61 Ironforge]Si vous avez le manuscrit de Lorgalis, parler à *Gerrig Poigne-d'os* \\ Rendre [QT971 La connaissance des profondeurs]
+[O][L 50.83,5.61 Ironforge]Si vous avez le manuscrit de Lorgalis, parler à *Gerrig Bonegrip* \\ Rendre [QT971 La connaissance des profondeurs]
 Vous avez terminé le guide de quêtes des profondeurs de Brassenoire. Sélectionner un nouveau guide
 ]==], "RestedXP Forever Quêtes de donjons (A) FR")

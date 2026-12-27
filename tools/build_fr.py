@@ -28,9 +28,11 @@ CORRECTION = "correction"  # corrections assumees d'une source machine (chemin d
 # une valeur machine n'efface une decision manuelle que par correction/, qui le dit
 PALIERS = (MACHINE, MANUEL, CORRECTION)
 # ordre des sources machine : la derniere fait foi. Le client voit le jeu, il bat Wowhead ; les
-# titres de quetes memorises par d'autres addons battent le dump du client. Pas de numero dans ces
+# titres de quetes memorises par d'autres addons battent le dump du client. QuestieDB vient en
+# dernier recours : sa l10n Forever garde parfois les noms propres anglais (« Continuer vers
+# Stormwind »), elle ne doit jamais passer devant une source verifiee. Pas de numero dans ces
 # noms : la priorite est ici, pas dans un tri alphabetique.
-MACHINE_ORDRE = ("wowhead.json", "wowhead-quetes.json", "client.json", "sv.json")
+MACHINE_ORDRE = ("questie.json", "wowhead.json", "wowhead-quetes.json", "client.json", "sv.json")
 EN = os.path.join(ROOT, "upstream", "Guidelime_ResurrectedXP_Forever_Alliance")
 SEP = "\\" * 2
 TAG = re.compile(r"\[([^\]]*)\]")
@@ -169,6 +171,9 @@ def merge_trad(directory=None, auto=None, en_ids=None):
     d = directory or os.path.join(GL, "trad")
     origin = {}
     messages = []  # (texte, fatal) : un seul point d'impression, un seul format a retoucher
+    # ecrasements non fatals, agreges par (section, fichier, source ecrasee) : une ligne par cle
+    # noierait le reste de la sortie (questie.json en produit une quinzaine a chaque build)
+    ecrase = {}
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
         if f.endswith(".json"):
             # un fichier pose a la racine serait ignore en silence : c'est le piege a eviter
@@ -211,15 +216,22 @@ def merge_trad(directory=None, auto=None, en_ids=None):
                                              % (key, nom, src, k), True))
                         elif palier == MACHINE and src_palier == MACHINE:
                             # deux sources machine divergent : la derniere gagne, le dire
-                            messages.append(("glossaire : %s de %s ecrase %s : %r"
-                                             % (key, nom, src, k), False))
+                            ecrase.setdefault((key, nom, src), []).append(k)
                         elif palier == MANUEL and src_palier == MACHINE:
                             # une entree manuelle ecrase une source machine : le dire, sans echouer
-                            messages.append(("glossaire : %s de %s ecrase %s : %r"
-                                             % (key, nom, src, k), False))
+                            ecrase.setdefault((key, nom, src), []).append(k)
                         # une correction ecrase sans rien dire : c'est son role
                     merged[key][k] = v
                     origin[(key, k)] = (nom, palier)
+    for (key, nom, src), cles_ecrasees in ecrase.items():
+        if len(cles_ecrasees) == 1:
+            messages.append(("glossaire : %s de %s ecrase %s : %r"
+                             % (key, nom, src, cles_ecrasees[0]), False))
+        else:
+            messages.append(("glossaire : %s de %s ecrase %s : %d cles (%s, ...)"
+                             % (key, nom, src, len(cles_ecrasees),
+                                ", ".join(repr(c) for c in sorted(cles_ecrasees)[:3])),
+                             False))
     fatales = 0
     for text, fatal in messages:
         print(text)

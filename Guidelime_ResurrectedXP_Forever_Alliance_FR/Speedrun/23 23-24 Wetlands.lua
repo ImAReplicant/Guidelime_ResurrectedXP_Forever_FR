@@ -18,8 +18,8 @@ Guidelime.registerGuide([==[
 [G 10.89,59.66 Wetlands]Parler à *Premier officier Fitzsimmons* \\ Accepter [QA288 La IIIe flotte] \\ Accepter [QA463 Le Gouverneur vert]
 [G 10.69,60.95 Wetlands]Parler à *Helbrek l'aubergiste* \\ Lier votre pierre de foyer à [S Menethil Harbor]. Si vous y êtes déjà lié, cocher cette étape.[TAR1464-]
 [G 10.69,60.95 Wetlands]Parler à *Helbrek l'aubergiste* \\ Acheter *Cruche d'hydromiel nain* \\ [QC288,1 La IIIe flotte]
-[OC][G 10.37,61.02,8 Wetlands]Monter vers *Archéologue Outrepanse*
-[G 10.84,60.44 Wetlands]Parler à *Archéologue Outrepanse* à l'étage \\ Rendre [QT942 Les absences du Prospecteur]
+[OC][G 10.37,61.02,8 Wetlands]Monter vers *Archéologue Flagongut*
+[G 10.84,60.44 Wetlands]Parler à *Archéologue Flagongut* à l'étage \\ Rendre [QT942 Les absences du Prospecteur]
 [G 10.5,60.2 Wetlands]Parler à *Samor Festivus* à l'étage \\ [V]Acheter autant de *Potions de soins* que possible \\ Objet à stock limité. Ignorer cette étape si *Samor Festivus* n'en a pas[TAR1457-]
 [G 10.89,59.66 Wetlands]Parler à *Premier officier Fitzsimmons* \\ Rendre [QT288 La IIIe flotte]
 [G 11.87,58.77 Wetlands]Parler à *Caitlin Grassman* \\ Rendre [QT95737 À la recherche de Caitlin]
@@ -31,7 +31,7 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Gnome,NightElf,Skyborne][G 16.26,39.41 Wetlands]Tuer *Murlocs Branchies-bleue* \\ Tuer *Enfourneur*. Le fouiller pour sa *Tête* \\ *Enfourneur* patrouille un peu dans les marais \\ [QC279,1 Griffes des profondeurs] \\ [QC279,2 Griffes des profondeurs]
 [A IT4371<1][C][G 26.4,25.76 Wetlands]Acheter *Tube en bronze* chez *Fradd Swiftgear* pour *Les yeux dans les étoiles*. \\ Cocher cette étape si le vendeur n'a plus de stock. \\ Récupérer [CI4371,1][TAR2682-]
 [A IT4371][O][OR][V]Terminer l'échange avec *Fradd Swiftgear* une fois que vous avez le tube pour *Viktori Prism'Antras*.[QC174-][CI4371,1][TAR2682-]
-[G 49.35,42.11 Wetlands]Parler à *Howin Genteplume* \\ Accepter [QA98245 Travail d'aiguille tranchegueule] \\ Accepter [QA98246 Période de disette]
+[G 49.35,42.11 Wetlands]Parler à *Howin Kindfeather* \\ Accepter [QA98245 Travail d'aiguille tranchegueule] \\ Accepter [QA98246 Période de disette]
 [A Warrior][OC][G 50.2,37.73 Wetlands]Parler à *Kixxle* \\ [V]Acheter autant de *Potions de soins* que possible \\ Acheter *Vietérule* si *Kixxle* en a en stock. Vous en aurez besoin pour la quête *Hache tourbillon* plus tard \\ Si vous prévoyez de faire le monastère écarlate pour *Bonebiter*, vous pouvez ignorer cette étape \\ Objets à stock limité. Ignorer cette étape si *Kixxle* n'en a pas[TAR8305-]
 [A Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 50.2,37.73 Wetlands]Parler à *Kixxle* \\ [V]Acheter autant de *Potions de soins* que possible \\ Objet à stock limité. Ignorer cette étape si *Kixxle* n'en a pas[TAR8305-]
 [G 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT463 Le Gouverneur vert]
@@ -79,10 +79,10 @@ Guidelime.registerGuide([==[
 [A Priest][G 25.21,10.76 Ironforge]Parler à *Toldren Deepiron* \\ [T]Apprendre vos sorts de classe[TAR5143-]
 [A Mage][G 27.18,8.6 Ironforge]Parler à *Dink* \\ [T]Apprendre vos sorts de classe[TAR7312-]
 [A Warlock][G 50.34,5.66 Ironforge]Parler à *Eglantine* \\ [T]Apprendre vos sorts de classe[TAR5172-]
-[O][L 50.83,5.61 Ironforge]Parler à *Gerrig Poigne-d'os* \\ Rendre [QT968 Les puissances d'en-bas] \\ Cocher cette étape si vous partez sans la récompense facultative.
+[O][L 50.83,5.61 Ironforge]Parler à *Gerrig Bonegrip* \\ Rendre [QT968 Les puissances d'en-bas] \\ Cocher cette étape si vous partez sans la récompense facultative.
 [A IT4371<1][C][G 67.84,42.5 Ironforge]Acheter *Tube en bronze* chez *Gearcutter Cogspinner* pour *Les yeux dans les étoiles*. \\ Cocher cette étape si le vendeur n'a plus de stock. \\ Récupérer [CI4371,1][TAR5175-]
 [A IT4371][O][OR][V]Terminer l'échange avec *Gearcutter Cogspinner* une fois que vous avez le tube pour *Viktori Prism'Antras*.[QC174-][CI4371,1][TAR5175-]
-[G 72.08,51.87 Ironforge]Parler à *Lomac Rubangrenage* \\ Rendre [QT1072 Un vieux collègue]
-[A IT2455>3][OC][L 72.08,51.87 Ironforge]Parler à *Lomac Rubangrenage* \\ Accepter [QA1073 Inaptitude + Produits chimiques = Rigolo] \\ Rendre [QT1073 Inaptitude + Produits chimiques = Rigolo] \\ (uniquement si vous avez 2 élixirs de robustesse mineure)
+[G 72.08,51.87 Ironforge]Parler à *Lomac Gearstrip* \\ Rendre [QT1072 Un vieux collègue]
+[A IT2455>3][OC][L 72.08,51.87 Ironforge]Parler à *Lomac Gearstrip* \\ Accepter [QA1073 Inaptitude + Produits chimiques = Rigolo] \\ Rendre [QT1073 Inaptitude + Produits chimiques = Rigolo] \\ (uniquement si vous avez 2 élixirs de robustesse mineure)
 [OC][G 76.61,51.28,10 Ironforge]Prendre le tram vers Hurlevent
 ]==], "RestedXP Forever Speedrun (A) FR")

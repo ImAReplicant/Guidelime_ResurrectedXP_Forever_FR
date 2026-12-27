@@ -4,9 +4,9 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 39-40 Riverglades]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Druid][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
-[A Warrior,Paladin,Hunter,Rogue,Priest,Druid][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard \\ *Les nageoires incrustées* \\ *Perles bleues* \\ *Sac de bracelets d'élémentaires d'eau* \\ *Breuvage de respiration aquatique*[TAR2456-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Druid][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard \\ *Les nageoires incrustées* \\ *Perles bleues* \\ *Sac de bracelets d'élémentaire d'eau* \\ *Breuvage de respiration aquatique*[TAR2456-]
 [A Shaman,Warlock][OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
-[A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard \\ *Les nageoires incrustées* \\ *Perles bleues* \\ *Sac de bracelets d'élémentaires d'eau*[TAR2456-]
+[A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ Tous les *Collines vertes de Strangleronce - Pages* que vous avez trouvés \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard \\ *Les nageoires incrustées* \\ *Perles bleues* \\ *Sac de bracelets d'élémentaire d'eau*[TAR2456-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 60.39,75.27 Stormwind City]Parler à *Aubergiste Allison* \\ Lier votre pierre de foyer à [S Stormwind City] \\ (uniquement si vous n'êtes pas sur De la Poussière de rêve dans les marécages)[TAR6740-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Entrer à L'Agneau assassiné et descendre
@@ -18,7 +18,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Se rendre à la cathédrale de Hurlevent
 [A Paladin][G 49.71,48.63,10 Stormwind City][G 49.6,49.83 Stormwind City]Parler à *Arthur le Fidèle* \\ [T]Apprendre vos sorts de classe[TAR5491-]
 [A Priest][G 49.5,45.22 Stormwind City]Parler à *Frère Joshua* \\ [T]Apprendre vos sorts de classe[TAR5489-]
-[G 69.45,40.39 Stormwind City]Parler à *Brohann Ventrabière* \\ Accepter [QA1448 À la recherche du temple]
+[G 69.45,40.39 Stormwind City]Parler à *Brohann Caskbelly* \\ Accepter [QA1448 À la recherche du temple]
 [A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.55,59.87 Stormwind City]Parler à *Wu Shen* ou *Ilsa Corbin* \\ [T]Apprendre vos sorts de classe[TAR5479-][TAR5480-]
 [A Rogue][G 77.44,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ [T]Apprendre vos sorts de classe[TAR918-]
 [A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brightspear* \\ [T]Apprendre vos sorts de classe[TAR5515-]
@@ -27,7 +27,7 @@ Guidelime.registerGuide([==[
 [A Mage][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ *Etoffe de soie* - S'assurer d'en avoir 15 pour plus tard[TAR2456-]
 [O][L 61.16,70.68 Stormwind City]Parler à *Commissaire-priseur Jaxon* \\ Acheter les objets suivants pour rendre plus vite les quêtes à Riverglades bientôt \\ Ignorer cette étape si vous ne voulez rien acheter \\ *Etoffe de tisse-mage* \\ *Pierre à aiguiser solide* \\ Récupérer [CI4338,20] \\ Récupérer [CI7964,8][TAR15659-]
 [L 71.29,72.23 Stormwind City][TAR352-]Parler à *Dungar Longdrink* \\ Prendre le vol vers [F Darkshire]
-[G 73.59,46.89 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT228 Mor'Ladim] \\ Accepter [QA229 La fille qui survécut]
+[G 73.59,46.89 Duskwood]Parler à *Commandant Althea Ebonlocke* \\ Elle est peut-être morte ou occupée à combattre *Balafré* s'il attaque Sombre-Comté. Dans ce cas, farmer des monstres près de la ville jusqu'à son retour ou changer de layer (si possible) \\ Rendre [QT228 Mor'Ladim] \\ Accepter [QA229 La fille qui survécut]
 [G 74.54,46.08 Duskwood]Parler à *Gardienne Ladimore*, elle patrouille autour de la place principale de Sombre-Comté \\ Rendre [QT229 La fille qui survécut]
 [OC][G 6.59,60.19 Swamp of Sorrows][L 89.75,41.31 Duskwood]Se rendre au marais des Chagrins
 [OC]En quêtant au marais des Chagrins, attention à *Explorateurs de Pierrêche* : on les trouve sur les routes et dans les camps dispersés dans la zone. \\ Bien qu'inoffensifs seuls, toute action hostile envers eux VOUS ACTIVE LE FLAG JcJ[TAR862-]
@@ -48,7 +48,7 @@ Guidelime.registerGuide([==[
 [OC][L 63.26,22.35 Swamp of Sorrows]Fouiller *Les cristaux de draenéthyste* au sol \\ [QC1389,1 Les cristaux de draenéthyste]
 [OC][G 57.29,30.73,200 Swamp of Sorrows]Se rendre au sanctuaire en friche
 [G 64.47,18.31 Swamp of Sorrows]Ouvrir *Coffre de la caravane*. Le fouiller pour *Composants pour les sorciers* \\ [QC1421,1 Le chariot perdu]
-[G 65.47,18.15 Swamp of Sorrows]Parler à *Galen Bonnegarde* \\ Cela lancera une quête d'escorte \\ Accepter [QA1393 L'évasion de Galen] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
+[G 65.47,18.15 Swamp of Sorrows]Parler à *Galen Goodward* \\ Cela lancera une quête d'escorte \\ Accepter [QA1393 L'évasion de Galen] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [G 53.05,29.64 Swamp of Sorrows]Escorter *Galen* à travers le sanctuaire en friche en lieu sûr \\ [QC1393,1 L'évasion de Galen]
 [G 60.54,23.18 Swamp of Sorrows]Tuer *Ongeku*. Le fouiller pour son *Éclat* \\ *Ongeku* peut être à un emplacement aléatoire dans le sanctuaire en friche \\ [QC1373,1 Ongeku]
 [G 57.43,26.08,70 Swamp of Sorrows]Fouiller *Les cristaux de draenéthyste* au sol \\ [QC1389,1 Les cristaux de draenéthyste]

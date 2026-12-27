@@ -5,15 +5,15 @@ Guidelime.registerGuide([==[
 [NX 51-52 Gorges des Sillons de feu]
 [G 26.69,73.61 Stranglethorn Vale]Parler à *Capitaine Hecklebury Smotts* \\ Accepter [QA8551 Le coffre du capitaine]
 [O][L 27.38,74.11 Stranglethorn Vale]Parler à *Caravanier Ruzzgot* à la baie du Butin \\ Rendre [QT95295 Je connais un type…] \\ Pour reporter cette visite facultative, cocher cette étape.
-[G 27.62,76.73 Stranglethorn Vale]Parler à *Fin Bulboucan* \\ Accepter [QA348 La fièvre de Strangleronce] \\ (ignorer si vous êtes au-dessus du niveau 51 : cocher l'étape)
+[G 27.62,76.73 Stranglethorn Vale]Parler à *Fin Fizracket* \\ Accepter [QA348 La fièvre de Strangleronce] \\ (ignorer si vous êtes au-dessus du niveau 51 : cocher l'étape)
 [G 27.78,77.07 Stranglethorn Vale]Parler à *MacKinley "Loup des mers"* \\ Rendre [QT2874 Livraison à MacKinley]
 [G 27.14,77.45 Stranglethorn Vale]Parler à *Whiskey Slim* \\ Rendre [QT580 La bibine perdue de Whiskey Slim]
-[G 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Rendre [QT1122 Le compte rendu à Fizzlebub]
+[G 27.12,77.21 Stranglethorn Vale]Parler à *Crank Fizzlebub* \\ Rendre [QT1122 Le compte rendu à Fizzlebub]
 [O][L 26.54,76.57 Stranglethorn Vale][L 26.52,76.47 Stranglethorn Vale]Parler à *Viznik Fouinelor* ou *Rickle Fouinelor* \\ Retirer les objets suivants de votre banque : \\ *Crocs de gorille* (si vous en avez) \\ *Une note soigneusement pliée* (si vous l'avez)[TAR2625-][TAR8123-]
-[O][L 28.36,76.36 Stranglethorn Vale]Parler à *Orguignard Odipnoticus* \\ Rendre [QT2767 Sauvez OOX-22/FE !]
-[O][L 28.36,76.36 Stranglethorn Vale]Parler à *Orguignard Odipnoticus* \\ Rendre [QT648 À la rescousse de OOX-17/TN !]
-[O][L 28.36,76.36 Stranglethorn Vale]Parler à *Orguignard Odipnoticus* \\ Rendre [QT836 À la rescousse de OOX-09/HL !]
-[O][L 28.36,76.36 Stranglethorn Vale]Parler à *Orguignard Odipnoticus* \\ Accepter [QA3721 Un OOX rien que pour vous] \\ Rendre [QA3721-][QT3721 Un OOX rien que pour vous]
+[O][L 28.36,76.36 Stranglethorn Vale]Parler à *Oglethorpe Obnoticus* \\ Rendre [QT2767 Sauvez OOX-22/FE !]
+[O][L 28.36,76.36 Stranglethorn Vale]Parler à *Oglethorpe Obnoticus* \\ Rendre [QT648 À la rescousse de OOX-17/TN !]
+[O][L 28.36,76.36 Stranglethorn Vale]Parler à *Oglethorpe Obnoticus* \\ Rendre [QT836 À la rescousse de OOX-09/HL !]
+[O][L 28.36,76.36 Stranglethorn Vale]Parler à *Oglethorpe Obnoticus* \\ Accepter [QA3721 Un OOX rien que pour vous] \\ Rendre [QA3721-][QT3721 Un OOX rien que pour vous]
 [A Warrior,Paladin,Rogue,Mage][OC][L 23.24,71.92 Stranglethorn Vale]Tuer *Mok'rash*. Le fouiller pour *Echarpe à monogramme* \\ Utiliser *Echarpe à monogramme* pour lancer la quête \\ Kiter *Mok'rash* autour de la statue de gobelin géante si besoin \\ Son temps de réapparition est long. Ignorer cette étape s'il n'est pas là \\ Accepter [QA8552 L'écharpe à monogramme] \\ Vidéo de référence : https://youtu.be/ZaSOwy1h-ZI \\ (quête de groupe (2+ joueurs) : facultative, à ignorer en solo)[UI3985-]
 [A Hunter,Shaman][O][L 23.24,71.92 Stranglethorn Vale]Tuer *Mok'rash*. Le fouiller pour *Echarpe à monogramme* \\ Utiliser *Echarpe à monogramme* pour lancer la quête \\ Kiter *Mok'rash* autour de la statue de gobelin géante si besoin \\ Son temps de réapparition est long. Ignorer cette étape s'il n'est pas là \\ Accepter [QA8552 L'écharpe à monogramme] \\ Vidéo de référence : https://youtu.be/ZaSOwy1h-ZI[UI3985-]
 [A Priest][O][L 23.24,71.92 Stranglethorn Vale]Tuer *Mok'rash*. Le fouiller pour *Echarpe à monogramme* \\ Utiliser *Echarpe à monogramme* pour lancer la quête \\ Kiter *Mok'rash* autour de la statue de gobelin géante si besoin \\ Lancer *Peur* sur lui à répétition \\ Une fois à 60%, le kiter jusqu'à la baie du Butin avec *Lévitation* \\ Son temps de réapparition est long. Ignorer cette étape s'il n'est pas là \\ Accepter [QA8552 L'écharpe à monogramme] \\ Vidéo de référence : https://www.youtube.com/watch?v=xw2mGnQaCQM[UI3985-]
@@ -34,8 +34,8 @@ Guidelime.registerGuide([==[
 [OC][L 28.97,73.05 Stranglethorn Vale]Se rendre à la baie du Butin
 [O][L 26.69,73.61 Stranglethorn Vale]Parler à *Capitaine Hecklebury Smotts* \\ Rendre [QT8551 Le coffre du capitaine]
 [O][L 26.69,73.61 Stranglethorn Vale]Parler à *Capitaine Hecklebury Smotts* \\ Rendre [QT8552 L'écharpe à monogramme]
-[O][L 26.69,73.61 Stranglethorn Vale][L 26.66,73.64 Stranglethorn Vale]Parler à *Capitaine Hecklebury Smotts* et *Bizutard* \\ Accepter [QA8553 Le sabre du capitaine Smott] \\ Rendre [QT8553 Le sabre du capitaine Smott]
-[O][L 27.62,76.73 Stranglethorn Vale]Parler à *Fin Bulboucan* \\ Rendre [QT348 La fièvre de Strangleronce]
+[O][L 26.69,73.61 Stranglethorn Vale][L 26.66,73.64 Stranglethorn Vale]Parler à *Capitaine Hecklebury Smotts* et *Sprogger* \\ Accepter [QA8553 Le sabre du capitaine Smott] \\ Rendre [QT8553 Le sabre du capitaine Smott]
+[O][L 27.62,76.73 Stranglethorn Vale]Parler à *Fin Fizracket* \\ Rendre [QT348 La fièvre de Strangleronce]
 [OC]Uniquement si vous passez la quête de groupe inachevée, abandonner *Le coffre du capitaine* \\ (si Guidelime réaffiche la ligne précédente qui accepte *Le coffre du capitaine* après que vous l'ayez abandonnée : cocher cette ligne)
 [OC]Abandonner La fièvre de Strangleronce \\ (si Guidelime réaffiche la ligne précédente qui accepte *La fièvre de Strangleronce* après que vous l'ayez abandonnée : cocher cette ligne)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Abandonner Message dans une bouteille
@@ -55,7 +55,7 @@ Guidelime.registerGuide([==[
 [OC][G 77.63,66.22,20 Stormwind City][G 80.36,70.98,20 Stormwind City]Suivre les points de passage lime dans l'ordre
 [OC][G 80.55,70.96,5 Stormwind City]Entrer au QG du SI:7. Monter vers *Maître Mathias Shaw*
 [G 78.31,70.74 Stormwind City]Parler à *Maître Mathias Shaw* \\ Accepter [QA95194 Notre homme se trouve à Theramore]
-[G 69.45,40.39 Stormwind City]Parler à *Brohann Ventrabière* \\ Rendre [QT1469 L'histoire de Rhapsody]
+[G 69.45,40.39 Stormwind City]Parler à *Brohann Caskbelly* \\ Rendre [QT1469 L'histoire de Rhapsody]
 [A IT266428][O][L 50.17,51.66 Stormwind City]Parler à *Abigail Lawson* sur le parvis de la cathédrale \\ Rendre [QT94893 Derniers mots] \\ Pour reporter cette visite facultative, cocher cette étape.
 [A IT265837][O][L 80.19,38.36 Stormwind City]Parler à *Généralissime Bolvar Fordragon* au donjon de Hurlevent \\ Rendre [QT94894 La menace du Crépuscule] \\ Pour reporter cette visite facultative, cocher cette étape.
 [A Hunter][G 67.35,36.25 Stormwind City]Parler à *Einris Brightspear* \\ [T]Apprendre vos sorts de classe[TAR5515-]

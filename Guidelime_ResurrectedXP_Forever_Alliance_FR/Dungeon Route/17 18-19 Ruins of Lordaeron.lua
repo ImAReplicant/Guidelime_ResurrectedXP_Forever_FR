@@ -34,7 +34,7 @@ Parler à *Capitaine Truman* \\ *Capitaine Truman* est de retour au début du do
 [A NightElf][G 64.62,37.22 Stormwind City]Parler à *Furen Longbeard* \\ Rendre [QT1338 La mission de Foudrepique]
 [A NightElf][G 70.31,40.81 Stormwind City]Parler à *Wilder Crispechardon* \\ Accepter [QA167 Oh, mon frère…] \\ Accepter [QA168 À la recherche de Cartes du Syndicat des Mineurs]
 [A NightElf][O][L 68.6,28.19 Stormwind City]Aller vers *La Bibliothèque de Hurlevent* et parler à *Dame Dena Kennedy* \\ Elle se déplace un peu dans la galerie royale \\ Rendre [QT95189 Écu de Lordaeron]
-[A NightElf][O][L 56.32,53.98 Stormwind City]Parler à *Directrice de l'orphelinat Rossignol* \\ Rendre [QT92415 N'oublie pas que je t'aime] \\ Accepter [QA95161 N'oublie pas que je t'aime]
+[A NightElf][O][L 56.32,53.98 Stormwind City]Parler à *Directrice de l'orphelinat Nightingale* \\ Rendre [QT92415 N'oublie pas que je t'aime] \\ Accepter [QA95161 N'oublie pas que je t'aime]
 [A NightElf,Rogue][A Lockpicking<1][G 77.43,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ Apprendre *Crochetage* [SK Lockpicking 1 -][TAR918-]
 [A NightElf,Rogue][OC][G 77.63,66.22,20 Stormwind City]Passer par ce point de passage
 [A NightElf,Rogue][OC][L 77.43,65.31 Stormwind City]Parler à *Osborne l'homme de la nuit* \\ Apprendre *Crochetage*, vous en aurez bientôt besoin pour votre quête de classe de voleur \\ [T]Apprendre *Crochetage* \\ Au niveau 20 ou plus, apprendre vos autres sorts de classe lors de la même visite.[TAR918-]
@@ -44,7 +44,7 @@ Parler à *Capitaine Truman* \\ *Capitaine Truman* est de retour au début du do
 [A NightElf][G 60.39,75.27 Stormwind City]Parler à *Aubergiste Allison* \\ Lier votre pierre de foyer à [S Stormwind City][TAR6740-]
 [A NightElf][G 71.29,72.23 Stormwind City]Parler à *Dungar Longdrink* \\ Prendre le [P Stormwind] Point de vol[TAR352-]
 [A NightElf][G 69.18,82.73 Stormwind City]Parler à *Général Marcus Jonathan* \\ Rendre [QT95195 Insigne ensanglanté]
-[A Human,Dwarf,Gnome,Skyborne][O][L 56.32,53.98 Stormwind City]Parler à *Directrice de l'orphelinat Rossignol* \\ Rendre [QT92415 N'oublie pas que je t'aime] \\ Accepter [QA95161 N'oublie pas que je t'aime]
+[A Human,Dwarf,Gnome,Skyborne][O][L 56.32,53.98 Stormwind City]Parler à *Directrice de l'orphelinat Nightingale* \\ Rendre [QT92415 N'oublie pas que je t'aime] \\ Accepter [QA95161 N'oublie pas que je t'aime]
 [A Human,Dwarf,Gnome,Skyborne][G 62.63,34.1 Stormwind City]Parler à *Shoni la Silencieuse* \\ Accepter [QA2040 Assaut souterrain]
 [A Human,Dwarf,Gnome,Skyborne][G 70.31,40.81 Stormwind City]Parler à *Wilder Crispechardon* \\ Accepter [QA167 Oh, mon frère…] \\ Accepter [QA168 À la recherche de Cartes du Syndicat des Mineurs]
 [A Human,Dwarf,Gnome,Skyborne][O][L 68.6,28.19 Stormwind City]Aller vers *La Bibliothèque de Hurlevent* et parler à *Dame Dena Kennedy* \\ Elle se déplace un peu dans la galerie royale \\ Rendre [QT95189 Écu de Lordaeron]

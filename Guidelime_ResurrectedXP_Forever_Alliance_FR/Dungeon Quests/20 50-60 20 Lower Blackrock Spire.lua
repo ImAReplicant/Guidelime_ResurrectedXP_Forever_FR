@@ -3,10 +3,10 @@ Guidelime.registerGuide([==[
 [D Guides de quêtes de donjon RestedXP Forever : prendre et terminer toutes les quêtes d'un donjon. Converti depuis le guide RestedXP pour Guidelime. Commencer au niveau 55 ou plus pour toutes les prises de quêtes requises.]
 [GA Alliance]
 [OC]Se rendre à Tanaris
-[O][L 66.88,24.03 Tanaris]Parler à *Prospecteur Botte-de-fer* \\ Accepter [QA4788 Les dernières tablettes] \\ (nécessite *Les tablettes perdues de Mosh'aru* terminée)
+[O][L 66.88,24.03 Tanaris]Parler à *Prospecteur Ironboot* \\ Accepter [QA4788 Les dernières tablettes] \\ (nécessite *Les tablettes perdues de Mosh'aru* terminée)
 [OC]Commencer à chercher un groupe pour le pic de Blackrock inférieur en récupérant toutes les quêtes
 [OC]Se rendre aux Steppes ardentes
-[G 85.82,68.95 Burning Steppes]Parler à *Helendis Ruissecorne* \\ Accepter [QA4701 Abattez-la]
+[G 85.82,68.95 Burning Steppes]Parler à *Helendis Riverhorn* \\ Accepter [QA4701 Abattez-la]
 [G 65.8,22 Burning Steppes]Parler à *Kibler* \\ Accepter [QA4862 Mauvais] \\ Accepter [QA4729 Les animaux exotiques de Kibler]
 [OC]Se rendre au mont Blackrock
 [OC][G 32.9,25.36 Burning Steppes]Entrer dans le pic de Blackrock
@@ -26,11 +26,11 @@ Tuer *Halycon* \\ [QC4701,1 Abattez-la]
 Parler à *Warosh* \\ Rendre [QT4867 Urok Hurleruine]
 [OC]Se rendre aux Steppes ardentes
 [G 65.8,22 Burning Steppes]Parler à *Kibler* \\ Rendre [QT4862 Mauvais] \\ Rendre [QT4729 Les animaux exotiques de Kibler]
-[G 85.82,68.95 Burning Steppes]Parler à *Helendis Ruissecorne* \\ Rendre [QT4701 Abattez-la]
+[G 85.82,68.95 Burning Steppes]Parler à *Helendis Riverhorn* \\ Rendre [QT4701 Abattez-la]
 [O][L 84.74,69.02 Burning Steppes]Parler à *Maréchal Maxwell* \\ Rendre [QT5002 Message à Maxwell]
 [O][L 84.74,69.02 Burning Steppes]Parler à *Maréchal Maxwell* \\ Rendre [QT5089 Ordres du général Drakkisath]
 [OC]Se rendre à Tanaris \\ (uniquement si Les dernières tablettes est terminée)
-[O][G 66.88,24.03 Tanaris]Parler à *Prospecteur Botte-de-fer* \\ Rendre [QT4788 Les dernières tablettes] \\ Accepter [QA8181 La confrontation avec Yeh'kinya]
+[O][G 66.88,24.03 Tanaris]Parler à *Prospecteur Ironboot* \\ Rendre [QT4788 Les dernières tablettes] \\ Accepter [QA8181 La confrontation avec Yeh'kinya]
 [O][L 66.99,22.35 Tanaris]Parler à *Yeh'kinya* \\ Rendre [QT8181 La confrontation avec Yeh'kinya]
 Vous avez terminé le guide de quêtes du pic de Blackrock inférieur. Sélectionner un nouveau guide
 ]==], "RestedXP Forever Quêtes de donjons (A) FR")

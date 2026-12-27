@@ -77,13 +77,13 @@ Retourner à l'auberge [H Azshara]
 [OC]Retourner à Halte de Talrendis
 [G 11.81,78.35 Azshara]Parler à *Commandante Chantevrai* \\ Rendre [QT88813 Couper la tête du serpent] \\ Rendre [QT89470 Sinistres nouvelles]
 [L 11.9,77.57 Azshara][TAR12577-]Parler à *Jarrodenus* \\ Prendre le vol vers [F Ratchet]
-[G 62.45,38.73 The Barrens]Parler à *Liv Rafistolier* \\ Accepter [QA4502 Activité volcanique]
+[G 62.45,38.73 The Barrens]Parler à *Liv Rizzlefix* \\ Accepter [QA4502 Activité volcanique]
 [G 62.5,38.55 The Barrens]Ouvrir *Coffre de Marvon*. Le fouiller pour *Cercle de pierres* \\ [QC3444,1 Le Cercle de pierres]
 [G 62.05,39.41 The Barrens]Parler à *Wiley l'aubergiste* \\ Lier votre pierre de foyer à [S Ratchet][TAR6791-]
-[G 65.83,43.78 The Barrens]Parler à *Islen Oeil-des-rivières* \\ Rendre [QT5158 À la recherche de soutien spirituel] \\ Si vous venez de la rendre, attendre environ 48 secondes pour le roleplay \\ Accepter [QA5159 L'eau purifiée retourne à Gangrebois] \\ Si vous avez fait la route de groupe ici, vérifier s'il y a une suite disponible avant de continuer.
+[G 65.83,43.78 The Barrens]Parler à *Islen Waterseer* \\ Rendre [QT5158 À la recherche de soutien spirituel] \\ Si vous venez de la rendre, attendre environ 48 secondes pour le roleplay \\ Accepter [QA5159 L'eau purifiée retourne à Gangrebois] \\ Si vous avez fait la route de groupe ici, vérifier s'il y a une suite disponible avant de continuer.
 [OC][G 62.68,37.39 The Barrens]Aller à l'endroit indiqué
 [OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Fuzruckle* ou *Zikkel* \\ Retirer les objets suivants de votre banque : \\ *Sacoche de Torwa* \\ *Humus d'Un'Goro*[TAR3496-][TAR8119-]
-[OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Fuzruckle* ou *Zikkel* \\ Déposer les objets suivants à la banque : \\ *Eau de puits de lune purifiée* \\ *Trousse de dessin* \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Pot de Limon maudit rempli* \\ *Pot de Limon corrompu rempli*[TAR3496-][TAR8119-]
+[OC][L 62.68,37.39 The Barrens][L 62.64,37.42 The Barrens]Parler à *Fuzruckle* ou *Zikkel* \\ Déposer les objets suivants à la banque : \\ *Eau de Puits de lune purifiée* \\ *Trousse de dessin* \\ *Fiole d'Eridan* \\ *Balise cénarienne* \\ *Pot de Limon maudit rempli* \\ *Pot de Limon corrompu rempli*[TAR3496-][TAR8119-]
 [L 63.08,37.16 The Barrens][TAR16227-]Parler à *Bragok* \\ Prendre le vol vers le Marécage d'Âprefange [F Theramore]
 [OC]Commencer à chercher un groupe pour le donjon de la Prison d'Alcaz. Vous ferez une quête préalable à l'île de Theramore, qui ne prend que deux minutes
 [G 66.22,45.06 Dustwallow Marsh]Parler à *Sully McLeary* \\ [QC95194,1 Notre homme se trouve à Theramore] \\ Rendre [QT95194 Notre homme se trouve à Theramore] \\ Accepter [QA95196 Surveillez vos arrières]

@@ -11,9 +11,9 @@ Guidelime.registerGuide([==[
 [G 75.8,45.35 Duskwood]Entrer dans le bâtiment \\ Parler à *Madame Eva* \\ Accepter [QA101 Le Totem d'affliction]
 [G 76.29,45.28 Duskwood]Aller derrière Eva \\ Acheter 2 runes de téléportation à Alyssa \\ Récupérer [CI17031,2]
 [A Cooking50][G 73.83,44.05 Duskwood]Entrer dans l'auberge \\ Parler à *Chef Grual* \\ Accepter [QA90 Kébab de loup assaisonné]
-[G 73.57,46.85 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Accepter [QA56 Les Veilleurs]
+[G 73.57,46.85 Duskwood]Parler à *Commandant Althea Ebonlocke* \\ Accepter [QA56 Les Veilleurs]
 [G 45.12,67.03 Duskwood]Si Stitches vient de tuer ce PNJ, ignorer la quête. \\ Parler à *Gardien Dodds* \\ Accepter [QA245 Les plaies à huit pattes]
-[G 18.22,56.22 Duskwood]Parler à *La Tremblote* \\ Rendre [QT163 Colline-aux-Corbeaux] \\ Accepter [QA5 L'estomac qui gargouille]
+[G 18.22,56.22 Duskwood]Parler à *La Tremblotte* \\ Rendre [QT163 Colline-aux-Corbeaux] \\ Accepter [QA5 L'estomac qui gargouille]
 [OC]commencer à AoE les monstres de quête nécessaires par groupes de 3 ou plus que vous voyez. \\ Garder ce tutoriel ouvert dans un autre onglet pour la section AoE du bois de la Pénombre si besoin : \\ CLIQUER ICI : https://youtu.be/SxMc2GoP33c?t=376
 [OC]Longer la côte vers le camp de Sven. Tuer des araignées en chemin et garder leurs Pattes d'araignée gluantes \\ [QC245,1 Les plaies à huit pattes]
 [G 7.8,34.05 Duskwood]Parler à *Sven Yorgen* \\ Rendre [QT164 Livraison à Sven] \\ Accepter [QA95 La vengeance de Sven] \\ Parler à *Lars* \\ Accepter [QA226 Des loups aux trousses]
@@ -39,7 +39,7 @@ Terminer ceci avant de continuer \\ AoE les loups tout le long de la côte \\ [Q
 [G 32.19,49.27,90 Elwynn Forest]Sortir de Hurlevent
 [G 45.5,48.25,40 Elwynn Forest][G 48.82,41.65,40 Elwynn Forest][G 49.6,40.41 Elwynn Forest]Courir jusqu'à l'abbaye de Comté-du-Nord \\ Parler à *Frère Paxton* \\ Rendre [QT344 Frère Paxton] \\ Accepter [QA345 Provisions d'encre]
 Retourner à l'auberge [H Lakeshire]. Penser à acheter de la boisson si besoin \\ Acheter nourriture/eau si nécessaire
-[G 24.41,46.05,30 Redridge Mountains][G 24.9,44.45 Redridge Mountains]Entrer dans l'hôtel de ville \\ Parler à *Magistrat Salomon* \\ Rendre [QT144 Un message pour la marche de l'Ouest] \\ Accepter [QA145 Un message pour Darkshire]
+[G 24.41,46.05,30 Redridge Mountains][G 24.9,44.45 Redridge Mountains]Entrer dans l'hôtel de ville \\ Parler à *Magistrat Solomon* \\ Rendre [QT144 Un message pour la marche de l'Ouest] \\ Accepter [QA145 Un message pour Darkshire]
 [G 27.05,48.64 Redridge Mountains]Parler à *Contremaître Oslow* \\ Rendre [QT345 Provisions d'encre] \\ Accepter [QA347 Minerai de rethban]
 [G 13.95,23.48 Redridge Mountains]Entrer dans la grotte. AoE les manouvriers pour du Minerai de Rethban. Ils partagent leurs réapparitions avec les cogneurs \\ Attention : les manouvriers attaquent vite, et les cogneurs frappent et étourdissent \\ [QC347,1 Minerai de rethban]
 [G 22.49,21.78 Redridge Mountains]Tuer Couineur. Le split pull avec Blizzard ou Frappe de flammes, puis le kite en arrière par le chemin des monstres tués \\ [QC126,1 Les collines aux hurlements]
@@ -50,14 +50,14 @@ Retourner à l'auberge [H Lakeshire]. Penser à acheter de la boisson si besoin 
 [G 75.8,45.3 Duskwood]Dans le bâtiment \\ Parler à *Madame Eva* \\ Rendre [QT148 Fournitures en provenance de Darkshire] \\ Accepter [QA149 Mèche de cheveux fantômes]
 [G 73.84,43.21 Duskwood]Parler à *Chef Grual* \\ Rendre [QT5 L'estomac qui gargouille] \\ Accepter [QA93 Gâteaux au crabe brun] \\ Rendre [QT93 Gâteaux au crabe brun] \\ Accepter [QA240 Retour vers la Tremblotte]
 [A Cooking50][OC]Parler à *Chef Grual* \\ Rendre [QT90 Kébab de loup assaisonné]
-[G 72.81,46.83,20 Duskwood][G 71.93,46.42 Duskwood]Parler à *Seigneur Ello Bouclenoire* \\ Rendre [QT145 Un message pour Darkshire]
+[G 72.81,46.83,20 Duskwood][G 71.93,46.42 Duskwood]Parler à *Seigneur Ello Ebonlocke* \\ Rendre [QT145 Un message pour Darkshire]
 [G 81.77,59.37 Duskwood]Parler à *Marie l'aveugle* \\ Rendre [QT149 Mèche de cheveux fantômes] \\ Accepter [QA154 Rendre le peigne]
 [O][L 81.77,59.37 Duskwood]Si vous avez livré *Tube en bronze*, parler à *Marie l'aveugle* \\ Rendre [QT175 Les yeux dans les étoiles] \\ Accepter [QA177 Les yeux dans les étoiles]
 [O][L 80.87,71.58 Duskwood]Si vous avez accepté *Les yeux dans les étoiles* auprès de *Marie l'aveugle*, tuer la goule démente. La garder hors de portée ou dissiper sa Malédiction du sang, et la garder ralentie \\ [QC177,1 Les yeux dans les étoiles]
 [G 79.22,70.97 Duskwood]Tuer les monstres de la zone \\ [QC56,1 Les Veilleurs] \\ [QC56,2 Les Veilleurs]
 [O][L 79.8,48.01 Duskwood]Si vous avez terminé *Les yeux dans les étoiles*, parler à *Viktori Prism'Antras* \\ Rendre [QT177 Les yeux dans les étoiles] \\ Accepter [QA181 Les yeux dans les étoiles]
 [G 75.8,45.3 Duskwood]Parler à *Madame Eva* \\ Rendre [QT154 Rendre le peigne] \\ Accepter [QA157 Apporter la mèche]
-[G 73.58,46.91 Duskwood]Parler à *Commandant Althea Bouclenoire* \\ Rendre [QT56 Les Veilleurs] \\ Accepter [QA57 Les Veilleurs]
+[G 73.58,46.91 Duskwood]Parler à *Commandant Althea Ebonlocke* \\ Rendre [QT56 Les Veilleurs] \\ Accepter [QA57 Les Veilleurs]
 [XP22 Farmer jusqu'au niveau 22]
 [OC]Se téléporter à Hurlevent
 [G 48.21,87.21 Stormwind City]Respec en givre AoE (si vous n'y avez pas mis de talents au départ) \\ [T]Apprendre vos sorts de classe \\ S'ASSURER de garder au moins 30 pièces d'argent pour plus tard (10 pour une autre rune, 20 pour la téléportation vers Forgefer)
@@ -69,7 +69,7 @@ Retourner à l'auberge [H Lakeshire]. Penser à acheter de la boisson si besoin 
 [G 55.03,54.16 Stormwind City]Courir devant la cathédrale \\ Parler à *Frère Kristoff* \\ Rendre [QT346 Retourner voir Frère Kristoff]
 [OC][G 68.95,31,30 Stormwind City]Prendre le tram des profondeurs vers Forgefer
 [G 78,51.4,80 Ironforge]Prendre le tram des profondeurs vers Forgefer et sortir de la station au village des bricoleurs.
-[G 51.08,8.04,20 Ironforge][G 50.84,5.64 Ironforge]Entrer dans le bâtiment \\ Parler à *Gerrig Poigne-d'os* \\ Rendre [QT968 Les puissances d'en-bas]
+[G 51.08,8.04,20 Ironforge][G 50.84,5.64 Ironforge]Entrer dans le bâtiment \\ Parler à *Gerrig Bonegrip* \\ Rendre [QT968 Les puissances d'en-bas]
 [G 25.51,7.08 Ironforge][T]Parler à Milstaff. Apprendre Téléportation : Forgefer
 [L 55.51,47.75 Ironforge][TAR1573-]Prendre le vol vers [F Port de Menethil]
 ]==], "RestedXP Forever Mage AoE (A) FR")

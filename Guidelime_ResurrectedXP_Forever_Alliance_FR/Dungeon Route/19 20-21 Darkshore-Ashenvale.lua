@@ -8,9 +8,9 @@ Guidelime.registerGuide([==[
 [A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus[TAR11800-]
 [A Druid][G 35.32,8.29 Darnassus]Parler à *Mathrengyl Bearwalker* \\ Accepter [QA98393 L'esprit du Grand félin]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune
-[A Human,NightElf,Dwarf,Gnome,Druid][G 56.22,30.64 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT98393 L'esprit du Grand félin] \\ Accepter [QA98394 L'esprit du Grand félin]
-[A Skyborne,Druid][G 56.22,30.64 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT98393 L'esprit du Grand félin] \\ Accepter [QA98341 L'esprit du Grand félin du vent]
-[A Skyborne,Druid][O][L 56.22,30.64 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT94914 Reflet-de-Lune]
+[A Human,NightElf,Dwarf,Gnome,Druid][G 56.22,30.64 Moonglade]Parler à *Dendrite Starblaze* \\ Rendre [QT98393 L'esprit du Grand félin] \\ Accepter [QA98394 L'esprit du Grand félin]
+[A Skyborne,Druid][G 56.22,30.64 Moonglade]Parler à *Dendrite Starblaze* \\ Rendre [QT98393 L'esprit du Grand félin] \\ Accepter [QA98341 L'esprit du Grand félin du vent]
+[A Skyborne,Druid][O][L 56.22,30.64 Moonglade]Parler à *Dendrite Starblaze* \\ Rendre [QT94914 Reflet-de-Lune]
 [A Human,NightElf,Dwarf,Gnome,Druid][G 54.53,74.88 Moonglade]Parler à *Esprit du Grand félin* \\ Rendre [QT98394 L'esprit du Grand félin] \\ Accepter [QA98396 L'esprit du Grand félin]
 [A Skyborne,Druid][G 42.08,72.49,10 Moonglade][G 43.89,73.43 Moonglade]Parler à *Avatar de Saeyleenan* \\ Rendre [QT98341 L'esprit du Grand félin du vent] \\ Accepter [QA98404 L'esprit du Grand félin du vent]
 [A Druid][OC][G 72.15,62.18 Moonglade]Se rendre aux tanières de Stormrage
@@ -22,8 +22,8 @@ Guidelime.registerGuide([==[
 [A Skyborne,Druid][G 72.47,65.92 Moonglade]Cliquer sur le petit orbe à côté de la statue de chat \\ Fouiller *Relique du Croc* \\ [QC98404,1 L'esprit du Grand félin du vent]
 [A Human,NightElf,Dwarf,Gnome,Druid][G 54.53,74.88 Moonglade]Parler à *Esprit du Grand félin* \\ Rendre [QT98396 L'esprit du Grand félin] \\ Accepter [QA98731 Bénédiction de l'esprit du Grand félin]
 [A Skyborne,Druid][G 43.93,73.41 Moonglade]Parler à *Avatar de Saeyleenan* \\ Rendre [QT98404 L'esprit du Grand félin du vent] \\ Accepter [QA98738 Bénédiction de l'esprit du Grand félin du vent]
-[A Human,NightElf,Dwarf,Gnome,Druid][G 56.19,30.54 Moonglade]Se téléporter à Reflet-de-Lune et parler à *Dendrite Brasétoile* \\ Rendre [QT98731 Bénédiction de l'esprit du Grand félin] \\ Accepter [QA98397 En route vers Darnassus]
-[A Skyborne,Druid][G 56.19,30.54 Moonglade]Se téléporter à Reflet-de-Lune et parler à *Dendrite Brasétoile* \\ Rendre [QT98738 Bénédiction de l'esprit du Grand félin du vent] \\ Accepter [QA98397 En route vers Darnassus]
+[A Human,NightElf,Dwarf,Gnome,Druid][G 56.19,30.54 Moonglade]Se téléporter à Reflet-de-Lune et parler à *Dendrite Starblaze* \\ Rendre [QT98731 Bénédiction de l'esprit du Grand félin] \\ Accepter [QA98397 En route vers Darnassus]
+[A Skyborne,Druid][G 56.19,30.54 Moonglade]Se téléporter à Reflet-de-Lune et parler à *Dendrite Starblaze* \\ Rendre [QT98738 Bénédiction de l'esprit du Grand félin du vent] \\ Accepter [QA98397 En route vers Darnassus]
 [A Druid][OC][G 44.15,45.23 Moonglade]Aller à l'endroit indiqué
 [A Druid][OC][L 44.15,45.23 Moonglade]Parler à *Silva Fil'naveth* \\ Prendre le vol vers Darnassus[TAR11800-]
 [A Druid][G 35.34,8.28 Darnassus]Parler à *Mathrengyl Bearwalker* \\ Rendre [QT98397 En route vers Darnassus]
@@ -39,7 +39,7 @@ Guidelime.registerGuide([==[
 [G 38.33,43.04 Darkshore]Parler à *Gershala Nightwhisper* \\ Rendre [QT3765 La dépravation au loin]
 [A IT5386>4][O][L 39.37,43.48 Darkshore]Parler à *Terenthis* \\ Rendre [QT986 Un maître perdu] \\ Pour reporter cette visite facultative, cocher cette étape.
 [G 38.84,43.42 Darkshore]Parler à *Tharnariun Treetender* \\ Accepter [QA2139 Espoir de Tharnariun]
-[G 39.04,43.56 Darkshore]Parler à *Sentinelle Elissa Brise-stellaire* à l'étage \\ Accepter [QA965 La Tour d'Althalaxx]
+[G 39.04,43.56 Darkshore]Parler à *Sentinelle Elissa Starbreeze* à l'étage \\ Accepter [QA965 La Tour d'Althalaxx]
 [A IT12346][O][L 37.78,44.06 Darkshore]Utiliser *Bol de purification vide* au puits de lune d'Auberdine \\ Récupérer [CI12347,1] \\ (uniquement si vous êtes sur La corruption des Noirbois) \\ (ignorer si vous êtes au-dessus du niveau 21)[UI12346-]
 [O][L 44.17,36.29 Darkshore]Parler à *Asterion* \\ Rendre [QT957 Bashal'Aran] \\ Si vous avez passé Ancient Flame, vous pouvez reporter ce rendu.
 [OR][QC4763,1 -][A IT12355<1][O][L 50.66,34.94 Darkshore][L 52.38,33.39 Darkshore]Ouvrir *Réserves de céréales des Noirbois*. Le fouiller pour l'échantillon de céréale de Blackwood \\ Fouiller ceci fera apparaître 2 *Furbolgs Noirbois* qui vous aggro et courent vers vous. Se préparer à les combattre ou à les réinitialiser \\ Si vous voyez *Xabraxxis* crier dans le chat ou quelqu'un se battre contre lui, l'aider. Ouvrir *Sac des démons de Xabraxxis* qu'il laisse au sol. Le fouiller pour *Talisman de corruption* \\ Récupérer [CI12342,1] \\ (uniquement si vous êtes sur La corruption des Noirbois) \\ (ignorer si vous êtes au-dessus du niveau 21)
@@ -76,7 +76,7 @@ Guidelime.registerGuide([==[
 [A Druid][G 52.53,40.57 Moonglade]Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Druid][G 36,41.4 Moonglade]Utiliser *Demi-pendentif d'agilité aquatique* pour le combiner avec *Demi-pendentif d'endurance aquatique* au sanctuaire de Remulos \\ [QC272,1 L'épreuve du lion de mer][UI15883-]
 [A Druid][OC]Lancer Téléportation : Reflet-de-Lune \\ Cela vous évitera de revenir en courant
-[A Druid][G 56.21,30.64 Moonglade]Parler à *Dendrite Brasétoile* \\ Rendre [QT272 L'épreuve du lion de mer] \\ Accepter [QA5061 Forme aquatique]
+[A Druid][G 56.21,30.64 Moonglade]Parler à *Dendrite Starblaze* \\ Rendre [QT272 L'épreuve du lion de mer] \\ Accepter [QA5061 Forme aquatique]
 [OC]Retourner à l'auberge [H Auberdine] \\ (uniquement si votre pierre de foyer est liée à Auberdine) \\ (uniquement si votre pierre de foyer est prête)
 [A Druid][OC][L 48.11,67.35 Moonglade]Si votre pierre de foyer n'est pas disponible, parler à *Sindrayl* et prendre le vol vers [F Auberdine] à Sombrivage. Si ce vol n'est pas disponible, prendre le vol de druide avec *Silva Fil'naveth* [L 44.15,45.23 Moonglade] vers le village de Rut'theran, puis voler ou prendre le bateau vers Auberdine.[TAR10897-]
 [A !Druid][OC]Retourner à Auberdine
@@ -117,25 +117,25 @@ Escorter *Prospecteur Remtravel* à travers le site de fouilles \\ [QC731,1 Les 
 [G 31.23,85.56 Darkshore]Attention : les *Oracles Grisebrumes* infligent des dégâts avec *Éclair* ; ils peuvent aussi se soigner avec *Vague de soins* \\ Cliquer sur *La tortue de mer échouée* \\ Accepter [QA4732 La tortue de mer échouée] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [G 31.25,87.42 Darkshore]Cliquer sur *La créature marine échouée* \\ Accepter [QA4733 La créature marine échouée] \\ Attention : les *Oracles Grisebrumes* infligent des dégâts avec *Éclair* ; ils peuvent aussi se soigner avec *Vague de soins* \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [G 43.56,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT950 La page qui rend fou]
-[G 44.4,76.42 Darkshore]Parler à *Kerlonian Eternombre* pour lancer l'escorte \\ Ignorer cette étape s'il n'est pas là. Son respawn peut prendre jusqu'à 25 minutes \\ Quête à durée limitée : vous devez l'escorter jusqu'à son sac en 20 minutes \\ Accepter [QA5321 Le dormeur s'est éveillé] \\ (uniquement si vous avez rendu La page qui rend fou : sinon cocher l'étape)
+[G 44.4,76.42 Darkshore]Parler à *Kerlonian Evershade* pour lancer l'escorte \\ Ignorer cette étape s'il n'est pas là. Son respawn peut prendre jusqu'à 25 minutes \\ Quête à durée limitée : vous devez l'escorter jusqu'à son sac en 20 minutes \\ Accepter [QA5321 Le dormeur s'est éveillé] \\ (uniquement si vous avez rendu La page qui rend fou : sinon cocher l'étape)
 [G 41.76,90.02 Darkshore]Escorter *Kerlonian* jusqu'à son sac à Sombrivage \\ Utiliser *Corne de l'éveil* dès que *Kerlonian* s'endort à côté de lui \\ Éviter de courir sur la route principale autant que possible. Les ennemis n'apparaissent que si vous êtes sur la route \\ [QC5321,1 Le dormeur s'est éveillé][UI13536-]
 [OC][G 29.7,13.6 Ashenvale]Partir vers le sud en Orneval
 [OC]Abandonner Nettoyage de l'infection \\ Abandonner Bigobox 323
-[G 27.26,35.58 Ashenvale]Parler à *Liladris Ondelune* \\ Rendre [QT5321 Le dormeur s'est éveillé]
+[G 27.26,35.58 Ashenvale]Parler à *Liladris Moonriver* \\ Rendre [QT5321 Le dormeur s'est éveillé]
 [G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT967 La Tour d'Althalaxx] \\ Accepter [QA970 La Tour d'Althalaxx]
-[G 26.43,38.59 Ashenvale]Parler à *Orendil Largefeuille* \\ Accepter [QA1010 Les Cheveux de Bathran] \\ Si vous avez rejoint cette route sous le niveau 20, atteindre le niveau 20 avant de prendre cette quête.
+[G 26.43,38.59 Ashenvale]Parler à *Orendil Broadleaf* \\ Accepter [QA1010 Les Cheveux de Bathran] \\ Si vous avez rejoint cette route sous le niveau 20, atteindre le niveau 20 avant de prendre cette quête.
 [G 31.25,30.7 Ashenvale]Tuer *Sectateurs de la Rive noire* et *Adeptes de la Rive noire*. Les fouiller pour *Gemme d'âme luminescente* \\ [QC970,1 La Tour d'Althalaxx] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [A Herbalism1][G 31.89,22.53 Ashenvale]Ouvrir *Bottes de plantes* au sol. Les fouiller pour *Cheveus de Bathran* \\ Ils ressemblent à de petits sacs bruns, parfois à moitié enterrés. Ils sont difficiles à voir \\ S'assurer d'avoir *Découverte d'herbes* activé pour les voir sur la minicarte \\ [QC1010,1 Les Cheveux de Bathran]
 [A Herbalism<1][G 31.89,22.53 Ashenvale]Ouvrir *Bottes de plantes* au sol. Les fouiller pour *Cheveus de Bathran* \\ Ils ressemblent à de petits sacs bruns, parfois à moitié enterrés. Ils sont difficiles à voir \\ [QC1010,1 Les Cheveux de Bathran]
-[G 26.43,38.59 Ashenvale]Parler à *Orendil Largefeuille* \\ Rendre [QT1010 Les Cheveux de Bathran] \\ Accepter [QA1020 Jouvence d'Orendil]
+[G 26.43,38.59 Ashenvale]Parler à *Orendil Broadleaf* \\ Rendre [QT1010 Les Cheveux de Bathran] \\ Accepter [QA1020 Jouvence d'Orendil]
 [G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT970 La Tour d'Althalaxx] \\ (ignorer si vous êtes au-dessus du niveau 21 : cocher l'étape)
 [OC][QT970 -]Abandonner *La tour d'Althalaxx* (si vous avez ignoré la récupération de *Gemme d'âme luminescente* ci-dessus) \\ (si Guidelime réaffiche la ligne précédente qui accepte *La tour d'Althalaxx* après que vous l'ayez abandonnée : cocher cette ligne)
 [OC]Se rendre à Astranaar
 [G 34.4,48 Ashenvale]Parler à *Daelyshia* \\ Prendre le [P Astranaar] Point de vol[TAR4267-]
-[G 34.67,48.83 Ashenvale]Parler à *Shindrell Prestefeu* \\ Accepter [QA1008 La grève de Zoram]
+[G 34.67,48.83 Ashenvale]Parler à *Shindrell Swiftfire* \\ Accepter [QA1008 La grève de Zoram]
 [G 34.89,49.79 Ashenvale]Parler à *Sentinelle Thenysil* \\ Accepter [QA1070 De garde dans les Serres-Rocheuses]
 [G 35.76,49.1 Ashenvale]Parler à *Faldreas Goeth'Shael* \\ Accepter [QA1056 Voyage au pic des Serres-Rocheuses]
-[G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Accepter [QA991 Le nettoyage selon Raene] \\ Accepter [QA1054 Diminution de la menace]
+[G 36.61,49.58 Ashenvale]Parler à *Raene Wolfrunner* \\ Accepter [QA991 Le nettoyage selon Raene] \\ Accepter [QA1054 Diminution de la menace]
 [G 36.99,49.22 Ashenvale]Parler à *Kimlya l'aubergiste* \\ Lier votre pierre de foyer à [S Astranaar][TAR6738-]
-[G 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Rendre [QT1020 Jouvence d'Orendil] \\ Accepter [QA1033 Larme d'Elune]
+[G 37.36,51.79 Ashenvale]Parler à *Pelturas Whitemoon* \\ Rendre [QT1020 Jouvence d'Orendil] \\ Accepter [QA1033 Larme d'Elune]
 ]==], "RestedXP Forever Donjons (A) FR")

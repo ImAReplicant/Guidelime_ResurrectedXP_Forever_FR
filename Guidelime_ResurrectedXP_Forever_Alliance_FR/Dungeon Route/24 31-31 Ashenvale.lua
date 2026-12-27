@@ -15,18 +15,18 @@ Guidelime.registerGuide([==[
 [G 37.1,8.1 Stonetalon Mountains]Parler à *Gardien Albagorm* \\ Rendre [QT1057 À la reconquête du Val calciné] \\ Accepter [QA1059 À la reconquête du Val calciné]
 [L 36.44,7.18 Stonetalon Mountains][TAR4407-]Parler à *Teloren* \\ Prendre le vol vers [F Astranaar]
 [A Shaman][G 34.17,47.79 Ashenvale][QC94500,1 L'appel de l'eau] \\ Utiliser *Outre bleue encore vide* dans le lac autour d'Astranaar[UI265772-]
-[G 34.67,48.83 Ashenvale]Parler à *Shindrell Prestefeu* \\ Accepter [QA4581 Kayneth Stillwind]
-[G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Accepter [QA1054 Diminution de la menace]
+[G 34.67,48.83 Ashenvale]Parler à *Shindrell Swiftfire* \\ Accepter [QA4581 Kayneth Stillwind]
+[G 36.61,49.58 Ashenvale]Parler à *Raene Wolfrunner* \\ Accepter [QA1054 Diminution de la menace]
 [OC][G 34.69,44.3,30 Ashenvale][G 35.43,41.46,30 Ashenvale][G 36.28,38.48,30 Ashenvale]Suivre les points de passage lime dans l'ordre
 [OC][G 36.83,37.56,30 Ashenvale]Se rendre au village de Thistlefur. Suivre la flèche pour un raccourci
-[G 39.59,36.31 Ashenvale]Tuer *Dal Griffe-de-sang*. Le fouiller pour son *Crâne* \\ *Dal Griffe-de-sang* patrouille au village de Thistlefur \\ [QC1054,1 Diminution de la menace]
+[G 39.59,36.31 Ashenvale]Tuer *Dal Griffesang*. Le fouiller pour son *Crâne* \\ *Dal Griffesang* patrouille au village de Thistlefur \\ [QC1054,1 Diminution de la menace]
 [G 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Accepter [QA973 La Tour d'Althalaxx]
 [G 25.27,60.68 Ashenvale]Tuer *Ilkrud Magthrull*. Le fouiller pour son *Grimoire* \\ *Ilkrud Magthrull* lance *Gardiens d'Ilkrud*, un sort de 5 secondes qui invoque 2 marcheurs du Vide. L'interrompre si possible \\ S'ouvrir une sortie si besoin pour pouvoir tout réinitialiser avec *Succube* \\ [QC973,1 La Tour d'Althalaxx]
-[G 22.23,52.98 Ashenvale]Parler à *Sentinelle Melyria Ombregivre* \\ Accepter [QA1022 Le Val hurlant]
+[G 22.23,52.98 Ashenvale]Parler à *Sentinelle Melyria Frostshadow* \\ Accepter [QA1022 Le Val hurlant]
 [G 21.73,53.34 Ashenvale]Parler à *Illiyana* \\ Accepter [QA1021 Vil satyre ! dryades en danger !]
 [O][L 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT973 La Tour d'Althalaxx] \\ Accepter [QA1140 La Tour d'Althalaxx] \\ Si vous passez la partie des cercles d'emprisonnement, cocher ses étapes facultatives restantes.
-[G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1054 Diminution de la menace] \\ Accepter [QA1024 Le nettoyage selon Raene] \\ Accepter [QA1025 Une défense agressive]
-[G 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Accepter [QA1035 Le lac Tombeciel]
+[G 36.61,49.58 Ashenvale]Parler à *Raene Wolfrunner* \\ Rendre [QT1054 Diminution de la menace] \\ Accepter [QA1024 Le nettoyage selon Raene] \\ Accepter [QA1025 Une défense agressive]
+[G 37.36,51.79 Ashenvale]Parler à *Pelturas Whitemoon* \\ Accepter [QA1035 Le lac Tombeciel]
 [G 53.53,46.21 Ashenvale]Parler à *Shael'dryn* \\ Rendre [QT1024 Le nettoyage selon Raene] \\ Accepter [QA1026 Le nettoyage selon Raene]
 [OC][L 55,32.8 Ashenvale]Tuer *Anciens flétris* et *Anciens affolés*. Les fouiller pour *Clé en bois* \\ Récupérer [CI5475,1] \\ (si vous avez pris Le nettoyage selon Raene)
 [G 54.42,35.4 Ashenvale]Ouvrir *Coffre usé*. Le fouiller pour *Hampe en fer* \\ [QC1026,1 Le nettoyage selon Raene]
@@ -37,16 +37,16 @@ Guidelime.registerGuide([==[
 [G 77.99,42.41 Ashenvale]Tuer *Geltharis*. Le fouiller pour sa *Branche* \\ [QC1031,1 La branche de Cénarius]
 [G 85.23,44.71 Ashenvale]Parler à *Kayneth Stillwind* \\ Rendre [QT4581 Kayneth Stillwind] \\ Accepter [QA1011 Les maladies des Réprouvés]
 [L 11.9,77.57 Azshara][TAR12577-]Parler à *Jarrodenus* \\ Prendre le point de vol d'Azshara \\ Prendre le vol vers [F Astranaar]
-[G 22.23,52.98 Ashenvale]Parler à *Sentinelle Melyria Ombregivre* \\ Rendre [QT1022 Le Val hurlant] \\ Accepter [QA1037 Velinde Starsong]
+[G 22.23,52.98 Ashenvale]Parler à *Sentinelle Melyria Frostshadow* \\ Rendre [QT1022 Le Val hurlant] \\ Accepter [QA1037 Velinde Starsong]
 [G 21.73,53.34 Ashenvale]Parler à *Illiyana* \\ Rendre [QT1031 La branche de Cénarius] \\ Accepter [QA1032 Mort aux satyres !]
 [G 53.53,46.21 Ashenvale]Parler à *Shael'dryn* \\ Rendre [QT1026 Le nettoyage selon Raene] \\ Accepter [QA1027 Le nettoyage selon Raene]
 [OC][G 53.75,63.49,70 Ashenvale][G 54.17,61.69,70 Ashenvale]Suivre les points de passage lime dans l'ordre
 [OC][G 50.08,59.94,70 Ashenvale]Aller à l'endroit indiqué
 [OC][L 50.08,59.94 Ashenvale]Tuer quelques *Guerriers Viles-sylve* et *Totémiques Viles-sylve* avant de descendre vers *Les élémentaires d'eau* \\ Attention : les *Ursas Viles-sylve* peuvent *Rosser* en vous touchant 3 fois d'un coup \\ Vous tuerez le reste après avoir terminé la quête des brassards élémentaires \\ [QC1025,4 Une défense agressive] (5 suffisent pour le moment) \\ [QC1025,3 Une défense agressive] (4 suffisent pour le moment) \\ (cocher cette ligne à ce compte : le reste se fera plus tard)
-[G 49.79,67.21 Ashenvale]Parler à *Sentinelle Velene Heurtétoile* \\ Accepter [QA1016 Les bracelets d'élémentaire]
+[G 49.79,67.21 Ashenvale]Parler à *Sentinelle Velene Starstrike* \\ Accepter [QA1016 Les bracelets d'élémentaire]
 [G 48.9,70.05,60 Ashenvale]Tuer *Elémentaires d'eau souillés*. Les fouiller pour leurs *Brassards* \\ Récupérer [CI12220,5]
 Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Les bracelets d'élémentaire][UI5456-]
-[G 49.79,67.21 Ashenvale]Parler à *Sentinelle Velene Heurtétoile* \\ Rendre [QT1016 Les bracelets d'élémentaire]
+[G 49.79,67.21 Ashenvale]Parler à *Sentinelle Velene Starstrike* \\ Rendre [QT1016 Les bracelets d'élémentaire]
 [G 50.08,59.94,70 Ashenvale]Tuer *Guerriers Viles-sylve*, *Totémiques Viles-sylve*, *Ursas Viles-sylve* et un *Protecteur Vile-sylve* \\ Attention : les *Ursas Viles-sylve* peuvent *Rosser* en vous touchant 3 fois d'un coup \\ Les *Totémiques Viles-sylve* partagent leurs apparitions avec *Guerriers Viles-sylve*. Vous devrez peut-être revenir en arrière et tuer les respawns si vous n'avez pas eu de chance \\ [QC1025,4 Une défense agressive] \\ [QC1025,3 Une défense agressive] \\ [QC1025,2 Une défense agressive] \\ [QC1025,1 Une défense agressive]
 [G 66.65,82.19 Ashenvale]Tuer *Oracle Sombretaillis*. Le fouiller pour *Pierre de lune tombée* \\ [QC1035,1 Le lac Tombeciel]
 [G 62.98,71.58 Ashenvale]Cliquer sur *Collier en croissant luisant* dans l'eau \\ Accepter [QA98027 Le collier de lune resplendissante]
@@ -63,8 +63,8 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [OC][G 57.37,50.95,20 Ashenvale]Se diriger vers *Autel caché*
 [G 56.32,49.19 Ashenvale]Cliquer sur *Autel caché* \\ Rendre [QT1028 Le nettoyage selon Raene] \\ Accepter [QA1055 Le nettoyage selon Raene]
 [G 53.53,46.21 Ashenvale]Parler à *Shael'dryn* \\ Rendre [QT1055 Le nettoyage selon Raene] \\ Accepter [QA1029 Le nettoyage selon Raene]
-[O][L 37.36,51.79 Ashenvale]Parler à *Pelturas Blanchelune* \\ Rendre [QT1035 Le lac Tombeciel]
-[G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1025 Une défense agressive] \\ Rendre [QT1029 Le nettoyage selon Raene] \\ Accepter [QA1030 Le nettoyage selon Raene]
+[O][L 37.36,51.79 Ashenvale]Parler à *Pelturas Whitemoon* \\ Rendre [QT1035 Le lac Tombeciel]
+[G 36.61,49.58 Ashenvale]Parler à *Raene Wolfrunner* \\ Rendre [QT1025 Une défense agressive] \\ Rendre [QT1029 Le nettoyage selon Raene] \\ Accepter [QA1030 Le nettoyage selon Raene]
 [G 36.62,49.98 Ashenvale]Parler à *Maliynn* \\ Rendre [QT98027 Le collier de lune resplendissante]
 [OC][L 51.44,75 Ashenvale]Se diriger vers *Krolg* \\ (uniquement si vous êtes sur Le nettoyage selon Raene)
 [OC]Utiliser *Bâtonnet de transformation de Dartol* pour vous transformer en furbolg \\ (uniquement si vous êtes sur Le nettoyage selon Raene)[UI5462-]
@@ -73,8 +73,8 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [OC][L 51.44,75 Ashenvale]Se diriger vers *Krolg* \\ (uniquement si vous êtes sur Le nettoyage selon Raene)
 [OC]Utiliser *Bâtonnet de transformation de Dartol* pour vous transformer en furbolg \\ (uniquement si vous êtes sur Le nettoyage selon Raene)[UI5462-]
 [G 50.84,75.07 Ashenvale]Parler à *Krolg* \\ Vous devez utiliser *Bâtonnet de transformation de Dartol* pour vous transformer en furbolg avant de parler à *Krolg* \\ Rendre [QT1045 Le nettoyage selon Raene] \\ Accepter [QA1046 Le nettoyage selon Raene][UI5462-]
-[OC][L 36.61,49.58 Ashenvale]Se diriger vers *Raene Mène-loup* à Astranaar \\ (si vous avez pris Le nettoyage selon Raene)
-[G 36.61,49.58 Ashenvale]Parler à *Raene Mène-loup* \\ Rendre [QT1046 Le nettoyage selon Raene] \\ Ce rendu donne 3050 xp et consomme *Bâtonnet de transformation de Dartol*. Si vous gardez la baguette, abandonner cette dernière partie puis cocher la récupération de *Krolg* réapparue pour Le nettoyage selon Raene. Continuer vers *Illiyana*.
+[OC][L 36.61,49.58 Ashenvale]Se diriger vers *Raene Wolfrunner* à Astranaar \\ (si vous avez pris Le nettoyage selon Raene)
+[G 36.61,49.58 Ashenvale]Parler à *Raene Wolfrunner* \\ Rendre [QT1046 Le nettoyage selon Raene] \\ Ce rendu donne 3050 xp et consomme *Bâtonnet de transformation de Dartol*. Si vous gardez la baguette, abandonner cette dernière partie puis cocher la récupération de *Krolg* réapparue pour Le nettoyage selon Raene. Continuer vers *Illiyana*.
 [G 21.73,53.34 Ashenvale]Parler à *Illiyana* \\ Rendre [QT1032 Mort aux satyres !]
 [O][L 26.19,38.69 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT1140 La Tour d'Althalaxx]
 [L 34.41,47.98 Ashenvale][TAR4267-]Parler à *Daelyshia* \\ Prendre le vol vers [F Rut'theran]
@@ -82,9 +82,9 @@ Utiliser *Parchemin de divination* pour créer *Parchemin divin* \\ [QC1016,1 Le
 [A Mage][OC][L 40.6,82.13 Darnassus]Parler à *Elissa Dumas* \\ [T]Apprendre Téléportation : Darnassus \\ (à partir du niveau 30)[TAR4165-]
 [A Priest][OC][L 37.9,82.74 Darnassus]Parler à *Jandria* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 30)[TAR4091-]
 [A Warrior][OC][L 58.72,34.9 Darnassus]Parler à *Arias'ta Bladesinger* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 30)[TAR4087-]
-[G 61.78,39.18 Darnassus]Parler à *Thyn'tel Tisselame* \\ Rendre [QT1037 Velinde Starsong] \\ Accepter [QA1038 Les effets personnels de Velinde]
+[G 61.78,39.18 Darnassus]Parler à *Thyn'tel Bladeweaver* \\ Rendre [QT1037 Velinde Starsong] \\ Accepter [QA1038 Les effets personnels de Velinde]
 [G 62.29,83.29 Darnassus]Monter dans le baraquement des Sentinelles et traverser le pont suspendu \\ Ouvrir *Placard de Velinde*. Le fouiller pour *Journal de Velinde* \\ [QC1038,1 Les effets personnels de Velinde]
-[G 61.78,39.18 Darnassus]Parler à *Thyn'tel Tisselame* \\ Rendre [QT1038 Les effets personnels de Velinde] \\ Accepter [QA1039 Le port des Tarides]
+[G 61.78,39.18 Darnassus]Parler à *Thyn'tel Bladeweaver* \\ Rendre [QT1038 Les effets personnels de Velinde] \\ Accepter [QA1039 Le port des Tarides]
 [OC][G 39.7,42.1 Darnassus]Aller à l'endroit indiqué
 [OC][L 39.7,42.1 Darnassus]Parler à *Garryeth*, *Lairn* ou *Idriana* \\ Déposer les objets suivants à la banque : \\ *Racine de Musquash*[TAR4209-][TAR4208-][TAR4155-]
 [A Druid][OC][L 34.77,7.37 Darnassus]Parler à *Denatharion* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 30)[TAR4218-]

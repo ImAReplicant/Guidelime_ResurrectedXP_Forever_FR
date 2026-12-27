@@ -23,14 +23,14 @@ Guidelime.registerGuide([==[
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1260 Morgan Stern]
 [A Warlock][OC][G 67.48,51.3 Dustwallow Marsh]Aller à l'endroit indiqué
 [A Warlock][OC][L 67.48,51.3 Dustwallow Marsh]Parler à *Baldruc* \\ Prendre le vol vers [F]Cabestan[TAR4321-]
-[A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Taillevide* \\ Rendre [QT4965 Connaissance de l'Orbe d'Orahil]
+[A Warlock][G 62.51,35.45 The Barrens]Parler à *Menara Voidrender* \\ Rendre [QT4965 Connaissance de l'Orbe d'Orahil]
 [A Warlock][G 62.63,35.5 The Barrens]Parler à *Strahad Farsan* \\ Rendre [QT4487 Invoquer un Palefroi corrompu]
 [A Warlock][G 62.63,35.5 The Barrens]Parler à *Strahad Farsan* \\ Accepter [QA4490 Invoquer un Palefroi corrompu] \\ Rendre [QA4490-][QT4490 Invoquer un Palefroi corrompu]
 [A Warlock][L 63.08,37.16 The Barrens][L 67.48,51.3 Dustwallow Marsh][TAR16227-][TAR4321-]Parler à *Bragok* ou *Baldruc* \\ Prendre le vol vers [F Thalanaar]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][L 67.48,51.3 Dustwallow Marsh][TAR4321-]Parler à *Baldruc* \\ Prendre le vol vers [F Thalanaar]
-[G 49.01,94.94 The Barrens]Parler à *Myriam Chantelune* \\ Accepter [QA6626 L'hôte du mal]
+[G 49.01,94.94 The Barrens]Parler à *Myriam Moonsinger* \\ Accepter [QA6626 L'hôte du mal]
 [G 48.23,92.31,70 The Barrens]Tuer *Gardes de guerre de Tranchebauge*, *Tisseurs d'épines de Tranchebauge* et *Sectateurs de la Tête de Mort* \\ Cette quête se valide à l'extérieur de l'instance \\ [QC6626,1 L'hôte du mal] \\ [QC6626,2 L'hôte du mal] \\ [QC6626,3 L'hôte du mal]
-[G 49.01,94.94 The Barrens]Parler à *Myriam Chantelune* \\ Rendre [QT6626 L'hôte du mal]
+[G 49.01,94.94 The Barrens]Parler à *Myriam Moonsinger* \\ Rendre [QT6626 L'hôte du mal]
 [OC][G 49.26,93.08,30 The Barrens]Passer par ce point de passage
 [OC][G 50.88,92.88 The Barrens]Entrer dans les Souilles de Tranchebauge
 Parler à *Belnistrasz* \\ Prendre le chemin de gauche et rester à gauche jusqu'aux enclos du Meurtre pour atteindre *Belnistrasz* \\ Ne pas accepter L'extinction de l'idole avant que le reste du groupe soit prêt: cela lance l'escorte. \\ Accepter [QA3523 Le Fléau des Souilles] \\ Rendre [QT3523 Le Fléau des Souilles] \\ Accepter [QA3525 L'extinction de l'idole] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte ces quêtes immédiatement)
@@ -59,7 +59,7 @@ Fouiller *L'œil du Porte-froid* à côté du feu de camp \\ [QC96773,1 L'œil d
 [A Hardcore][OC][L 45.24,24.65 Dustwallow Marsh]Parler à *Soldat Hendel* \\ Blizzard a modifié cette quête : elle ne vous active plus le flag JcJ sur les serveurs Hardcore officiels \\ Rendre [QT1266 Un diplomate a disparu] \\ Accepter [QA1324 Un diplomate a disparu] \\ (maintenir Maj chez le PNJ, sinon Guidelime accepte la quête immédiatement)
 [OC][L 45.24,24.65 Dustwallow Marsh]Vaincre *Soldat Hendel*. Il vous attaquera avec 2 *Sentinelles de Theramore* \\ Les deux se réinitialiseront une fois *Soldat Hendel* maîtrisé \\ [QC1324,1 Un diplomate a disparu]
 [OC][L 45.19,24.29 Dustwallow Marsh]Parler à *Archimage Tervosh* \\ Rendre [QT1324 Un diplomate a disparu]
-[O][L 45.22,24.23 Dustwallow Marsh]Parler à *Dame Jaina Portvaillant* \\ Rendre [QA1267-][QT1267 Un diplomate a disparu] \\ (uniquement si vous avez rendu la partie précédente)
+[O][L 45.22,24.23 Dustwallow Marsh]Parler à *Dame Jaina Proudmoore* \\ Rendre [QA1267-][QT1267 Un diplomate a disparu] \\ (uniquement si vous avez rendu la partie précédente)
 [O][G 35.15,38.26 Dustwallow Marsh]Parler à *Pilebou Piessale* \\ Rendre [QT1177 Faim !]
 [OC][G 35.74,53.99,45 Dustwallow Marsh]Se rendre à la tour de Lost Point
 [OC]Si vous avez passé le rendu de Faim ! et avez encore la quête, l'abandonner.
@@ -67,7 +67,7 @@ Fouiller *L'œil du Porte-froid* à côté du feu de camp \\ [QC96773,1 L'œil d
 [O][G 36.09,54.3 Dustwallow Marsh]Parler à *Balos Jacken* \\ Accepter [QA1287 Les déserteurs]
 [G 46.02,57.1 Dustwallow Marsh]Parler à *Tabetha* \\ Accepter [QA2846 La tiare des abysses]
 [G 46.6,50.9,70 Dustwallow Marsh]Tuer *Limons des marais corrosifs*. Les fouiller pour *Épée d'entraînement de Jameson* \\ [QC98233,1 L'épée dans la vase]
-[O][L 54.07,56.49 Dustwallow Marsh]Si vous avez *Les trucs de Razzeric*, fouiller *Lance-hydroglycérine* sur les *Caisse du Bidulium* avant de retourner à Theramore. \\ [QC1187,1 Les trucs de Razzeric]
+[O][L 54.07,56.49 Dustwallow Marsh]Si vous avez *Les trucs de Razzeric*, fouiller *Lance-hydroglycérine* sur les *Caisse pour le Bidulium* avant de retourner à Theramore. \\ [QC1187,1 Les trucs de Razzeric]
 [A IT5862][O][L 80.33,76.1 Thousand Needles]Retour facultatif aux plaines Chatoyantes : apporter *Lance-hydroglycérine* à *Razzeric*. \\ Rendre [QT1187 Les trucs de Razzeric] \\ Si vous voulez continuer, prendre *La sécurité d'abord* chez lui. Vous pourrez livrer le booster à *Shreev* à Gadgetzan pendant *46-48 Feralas/Zul'Farrak*.
 [OC][G 66.34,45.47 Dustwallow Marsh]Se rendre à Theramore
 [G 65.54,45.45 Dustwallow Marsh]Parler à *Garde Jameson* \\ Rendre [QT98233 L'épée dans la vase]

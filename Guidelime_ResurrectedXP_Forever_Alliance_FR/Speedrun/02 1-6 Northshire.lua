@@ -97,7 +97,7 @@ Guidelime.registerGuide([==[
 [A Human,Rogue][G 50.31,39.92 Elwynn Forest]Parler à *Jorik Kerridan* \\ Rendre [QT3102 Lettre codée] \\ Apprendre *Camouflage* \\ Apprendre *Vol à la tire*
 [A !Human,Rogue][G 50.31,39.92 Elwynn Forest]Parler à *Jorik Kerridan* \\ [T]Apprendre *Camouflage* \\ Apprendre *Vol à la tire*
 [A Priest,Mage][G 52.55,48.79,30 Elwynn Forest]Fouiller *Les vendanges de Milly* au sol \\ [QC3904,1 Les vendanges de Milly]
-[G 57.52,48.25 Elwynn Forest]Tuer *Garrick Ladétrousse*. Le fouiller pour sa *Tête* \\ [QC6,1 La prime pour Garrick Padfoot]
+[G 57.52,48.25 Elwynn Forest]Tuer *Garrick Padfoot*. Le fouiller pour sa *Tête* \\ [QC6,1 La prime pour Garrick Padfoot]
 [G 52.55,48.79,30 Elwynn Forest][XP5 Farmer jusqu'au niveau 5]
 [A Softcore][OC]Mourir et réapparaître auprès du *Gardien des âmes*[TAR6491-]
 [A Priest,Mage][G 50.69,39.35 Elwynn Forest]Parler à *Milly Osworth* \\ Rendre [QT3904 Les vendanges de Milly] \\ Accepter [QA3905 Manifeste des vendanges]

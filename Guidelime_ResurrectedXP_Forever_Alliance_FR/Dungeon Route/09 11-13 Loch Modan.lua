@@ -21,8 +21,8 @@ Guidelime.registerGuide([==[
 [G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le [P Thelsamar] point de vol[TAR1572-]
 [OC][G 24.78,70.17,10 Loch Modan]Passer par ce point de passage
 [OC][G 23.73,75.52,15 Loch Modan]Monter le chemin de terre puis sauter dans le bunker
-[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Accepter [QA267 La menace trogg]
-[G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Accepter [QA224 À la défense des terres du roi]
+[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rugelfuss* dans le bunker \\ Accepter [QA267 La menace trogg]
+[G 22.07,73.13 Loch Modan]Parler à *Montagnard Cobbleflint* \\ Accepter [QA224 À la défense des terres du roi]
 [OC][G 19.6,63.1,5 Loch Modan]Se rendre sur la plaque de neige juste à la sortie du tunnel du col de la porte sud
 [G 19.6,63.1 Loch Modan]Utiliser *Bocal en céramique* en vous tenant sur la plaque de neige pour récupérer *Bocal en céramique* \\ [QC86667,1 Enneigement][UI279380-]
 [O]Tuer *Rats des tunnels*. Les fouiller pour leurs *Oreilles de Rat des tunnels* \\ [QC416,1 Chasse au rat]
@@ -51,8 +51,8 @@ Guidelime.registerGuide([==[
 [A NightElf,Dwarf,Gnome,Skyborne,Paladin][G 27.33,56.7 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres* ici. \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi]
 [OC][G 24.78,70.17,10 Loch Modan]Passer par ce point de passage
 [OC][G 23.73,75.52,15 Loch Modan]Monter le chemin de terre puis sauter dans le bunker
-[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* \\ Rendre [QT267 La menace trogg]
-[G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Rendre [QT224 À la défense des terres du roi]
+[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rugelfuss* \\ Rendre [QT267 La menace trogg]
+[G 22.07,73.13 Loch Modan]Parler à *Montagnard Cobbleflint* \\ Rendre [QT224 À la défense des terres du roi]
 [A Warlock][OC][L 27.33,56.7 Loch Modan]Farmer *Troggs* jusqu'à avoir 75 pièces d'argent et 79 de cuivre d'objets à vendre ou d'argent \\ (uniquement si vous avez moins de 75 pièces d'argent et 79 de cuivre)
 [A Warlock][G 27.33,56.7 Loch Modan][XP14 Farmer jusqu'au niveau 14] \\ Prendre le vol vers Forgefer et ignorer cette étape si vous prévoyez de faire le donjon Hall of Thanes
 [A Cooking<50][A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 27.33,56.7 Loch Modan]Continuer à farmer *Troggs* jusqu'à ce que *Pierre de foyer* soit prêt \\ (uniquement si votre pierre de foyer est en recharge)

@@ -5,14 +5,14 @@ Guidelime.registerGuide([==[
 [NX 13-15 Marche de l'Ouest]
 [OC][G 86.2,51.26,15 Dun Morogh]Passer par ce point de passage
 [OC][G 22.07,73.13,20 Loch Modan]Se rendre à Loch Modan
-[G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Accepter [QA224 À la défense des terres du roi]
-[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Accepter [QA267 La menace trogg]
+[G 22.07,73.13 Loch Modan]Parler à *Montagnard Cobbleflint* \\ Accepter [QA224 À la défense des terres du roi]
+[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rugelfuss* dans le bunker \\ Accepter [QA267 La menace trogg]
 [OC][G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT414 Bière à Kadrell] \\ Accepter [QA416 Chasse au rat] \\ Accepter [QA1339 La mission du Montagnard Foudrepique]
 [G 34.83,49.28 Loch Modan]Parler à *Vidra Hearthstove* \\ Accepter [QA418 Les boudins de Thelsamar]
 [G 36.77,46.2 Loch Modan]Si vous êtes passé devant lui plus tôt, parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Accepter [QA416 Chasse au rat] \\ Accepter [QA1339 La mission du Montagnard Foudrepique]
 [G 36.77,46.2 Loch Modan]Parler à *Montagnard Kadrell* \\ Rendre [QT414 Bière à Kadrell]
 [OC][L 35.53,48.4 Loch Modan]Lors de votre première visite, parler à *Hearthstove l'aubergiste* et lier votre pierre de foyer à [S Thelsamar].[TAR6734-]
-[G 37.02,47.81 Loch Modan]Parler à *Brock Cherchepierre* \\ Accepter [QA6387 L'honneur des étudiants]
+[G 37.02,47.81 Loch Modan]Parler à *Brock Stoneseeker* \\ Accepter [QA6387 L'honneur des étudiants]
 [G 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Rendre [QT6387 L'honneur des étudiants] \\ Accepter [QA6391 Voyage vers Forgefer]
 [OC][G 33.94,50.95 Loch Modan][G 55.5,47.74,100 Ironforge]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F Forgefer][TAR1572-]
 [G 51.52,26.31 Ironforge]Parler à *Golnir Bouldertoe* \\ Rendre [QT6391 Voyage vers Forgefer] \\ Accepter [QA6388 Gryth Thurden]
@@ -20,8 +20,8 @@ Guidelime.registerGuide([==[
 [G 70.86,85.83 Ironforge]Parler à *Belia Thundergranite* \\ Rendre [QT6086 Entraîner la bête]
 [G 55.5,47.74 Ironforge]Parler à *Gryth Thurden* \\ Rendre [QT6388 Gryth Thurden] \\ Accepter [QA6392 Retourner vers Brock]
 [OC][G 55.5,47.74 Ironforge][G 33.94,50.95,100 Loch Modan]Si vous êtes à Forgefer, parler à *Gryth Thurden* \\ Prendre le vol vers [F Thelsamar][TAR1573-]
-[G 37.02,47.81,150 Loch Modan]Retrouver *Brock Cherchepierre* à Thelsamar.
-[G 37.02,47.81 Loch Modan]Parler à *Brock Cherchepierre* \\ Rendre [QT6392 Retourner vers Brock]
+[G 37.02,47.81,150 Loch Modan]Retrouver *Brock Stoneseeker* à Thelsamar.
+[G 37.02,47.81 Loch Modan]Parler à *Brock Stoneseeker* \\ Rendre [QT6392 Retourner vers Brock]
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor* \\ En récolter trois de chaque pour [QC418 Les boudins de Thelsamar].
 [A IT2511<1][O][L 35.83,43.46 Loch Modan]Parler à *Vrok Blunderblast* \\ Acheter *Espingole de chasseur* si vous avez au moins 13 pièces d'argent et que c'est une amélioration d'arme.[TAR1469-]
 [A IT2511][O]Équiper *Espingole de chasseur*[UI2511-]
@@ -40,13 +40,13 @@ Guidelime.registerGuide([==[
 [O][L 36.77,46.2 Loch Modan]Si vous êtes passé devant lui plus tôt, parler à *Montagnard Kadrell* \\ *Montagnard Kadrell* patrouille sur la route de Thelsamar \\ Rendre [QT416 Chasse au rat]
 [G 33.88,76.58 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres*. Les fouiller pour leurs *Dents* \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi] \\ [QC267,1 La menace trogg]
 [G 33.88,76.58 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres* ici. \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi]
-[G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Rendre [QT224 À la défense des terres du roi]
-[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* \\ Rendre [QT267 La menace trogg]
+[G 22.07,73.13 Loch Modan]Parler à *Montagnard Cobbleflint* \\ Rendre [QT224 À la défense des terres du roi]
+[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rugelfuss* \\ Rendre [QT267 La menace trogg]
 [OC][G 19.6,63.1,5 Loch Modan]Se rendre sur la plaque de neige juste à la sortie du tunnel du col de la porte sud
 [G 19.6,63.1 Loch Modan]Utiliser *Bocal en céramique* en vous tenant sur la plaque de neige pour récupérer *Bocal en céramique* \\ [QC86667,1 Enneigement][UI279380-]
 [G 41.8,19 Loch Modan]Parler à *Norric Lochthane* \\ Rendre [QT86667 Enneigement]
 [OC][L 50.5,53 Loch Modan]Cliquer sur *Boîte de pêche abandonnée* au fond du lac \\ NOTE : cela peut apparaître à plusieurs endroits différents. Nager dans les environs jusqu'à voir le point d'exclamation sur votre minicarte \\ Attention aux *Jeune Battrodon* de haut niveau \\ Accepter [QA86614 L'argent des vagues] \\ (à partir du niveau 13)
-[OC][L 39.62,39.64 Loch Modan]Parler à *Khara Eau-profonde* \\ Rendre [QT86614 L'argent des vagues]
+[OC][L 39.62,39.64 Loch Modan]Parler à *Khara Deepwater* \\ Rendre [QT86614 L'argent des vagues]
 [OC][G 64.89,66.66,80 Loch Modan]Se rendre au site de fouilles d'Ironband
 [G 65.93,65.62 Loch Modan]Parler à *Prospecteur Ironband* \\ Accepter [QA298 Compte rendu d'avancement des fouilles]
 [OC][G 82.92,59.37,80 Loch Modan]Passer par ce point de passage

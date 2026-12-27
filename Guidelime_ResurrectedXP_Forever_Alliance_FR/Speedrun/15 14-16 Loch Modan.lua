@@ -39,16 +39,16 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC]Se rendre à Dun Morogh
 [OC][G 59.9,49.5,30 Dun Morogh][G 61.2,47.2,15 Dun Morogh]Suivre les points de passage lime dans l'ordre
 [G 62.1,47.3,20 Dun Morogh]Monter la rampe vers *Vagash*
-[OC]Kiter *Vagash* jusqu'à *Rudra Distillambre* \\ Éviter de vous approcher : il lance *Rugissement glacial* qui vous étourdit 3 secondes
-[G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Accepter [QA314 Protection du troupeau]
+[OC]Kiter *Vagash* jusqu'à *Rudra Amberstill* \\ Éviter de vous approcher : il lance *Rugissement glacial* qui vous étourdit 3 secondes
+[G 63.08,49.85 Dun Morogh]Parler à *Rudra Amberstill* \\ Accepter [QA314 Protection du troupeau]
 [G 62.8,54.6,10 Dun Morogh]Kiter *Vagash* dans *Montagnard de Dun Morogh* \\ S'assurer de lui infliger au moins 50% des dégâts \\ [QC314,1 Protection du troupeau]
-[G 63.08,49.85 Dun Morogh]Parler à *Rudra Distillambre* \\ Rendre [QT314 Protection du troupeau]
+[G 63.08,49.85 Dun Morogh]Parler à *Rudra Amberstill* \\ Rendre [QT314 Protection du troupeau]
 [OC][G 16.49,58.42,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 20.75,64.33,20 Loch Modan][G 21.39,66.36,20 Loch Modan]Suivre les points de passage lime dans l'ordre
 [OC][G 21.5,67.84 Loch Modan]Passer par le col de la porte sud vers Loch Modan
-[G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Accepter [QA224 À la défense des terres du roi]
+[G 22.07,73.13 Loch Modan]Parler à *Montagnard Cobbleflint* \\ Accepter [QA224 À la défense des terres du roi]
 [OC][G 23.27,75.65,12 Loch Modan]Passer par ce point de passage
 [OC][G 23.12,73.93,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
-[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Accepter [QA267 La menace trogg]
+[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rugelfuss* dans le bunker \\ Accepter [QA267 La menace trogg]
 [G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres*. Les fouiller pour leurs *Dents de pierre de trogg* \\ Attention : *Eclaireurs Brisepierres* lancent *Tir* (sort à distance : 14-20 dégâts) \\ Zone à respawn rapide. Vous ne devriez pas avoir besoin de bouger d'ici \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi] \\ [QC267,1 La menace trogg]
 [G 26.67,56.94 Loch Modan]Tuer *Troggs Brisepierres* et *Eclaireurs Brisepierres* ici. \\ [QC224,1 À la défense des terres du roi] \\ [QC224,2 À la défense des terres du roi]
 [OC]Se rendre à Thelsamar
@@ -58,8 +58,8 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan
 [OC][G 24.78,70.17,10 Loch Modan]Passer par ce point de passage
 [OC][G 23.73,75.52,15 Loch Modan]Monter le chemin de terre puis sauter dans le bunker
-[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rudagite* dans le bunker \\ Rendre [QT267 La menace trogg]
-[G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Rendre [QT224 À la défense des terres du roi]
+[G 23.23,73.67 Loch Modan]Parler à *Capitaine Rugelfuss* dans le bunker \\ Rendre [QT267 La menace trogg]
+[G 22.07,73.13 Loch Modan]Parler à *Montagnard Cobbleflint* \\ Rendre [QT224 À la défense des terres du roi]
 [OC]Tuer *Anciens ours noirs*. Les fouiller pour leur *Viande d'ours* \\ Tuer *Sangliers des montagnes*. Les fouiller pour leurs *Tripes de sanglier* \\ Tuer *Rôdeuses des forêts*. Les fouiller pour leur *Ichor d'araignée* \\ Récupérer [CI3172,3] \\ Récupérer [CI3173,3] \\ Récupérer [CI3174,3] \\ Garder les Morceaux de viande de sanglier pour monter *Cuisine* plus tard \\ Ne pas faire de détour pour terminer ça maintenant. Vous reviendrez bientôt à Loch Modan
 [OC][G 23.49,18.01,15 Loch Modan]Se rendre au poste d'Algaz
 [OC][G 24.28,17.96,12 Loch Modan]Entrer dans le bunker. Aller au dernier étage
@@ -92,13 +92,13 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC][G 82.92,59.37,80 Loch Modan]Passer par ce point de passage
 [OC][G 83.28,62.97,25 Loch Modan]Se diriger vers *Daryl le Jeune*
 [G 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Rendre [QT257 La fanfaronnade d'un chasseur]
-[G 81.76,61.66 Loch Modan]Parler à *Marek Cœur-de-fer* \\ Accepter [QA385 Chasse aux crocilisques] \\ Accepter [QA86758 Remuer le couteau dans la plaie]
+[G 81.76,61.66 Loch Modan]Parler à *Marek Ironheart* \\ Accepter [QA385 Chasse aux crocilisques] \\ Accepter [QA86758 Remuer le couteau dans la plaie]
 [OC]Tuer *Crocilisques du loch*. Les fouiller pour leur *Viande* et *Peau* \\ [QC385,1 Chasse aux crocilisques] \\ [QC385,2 Chasse aux crocilisques]
 [G 62,44 Loch Modan]Tuer *Daguecroc*, il patrouille peut-être le long de la rive. Le fouiller pour *Couteau de chasse-croc de Marek* \\ [QC86758,1 Remuer le couteau dans la plaie]
-[G 63.56,47.92 Loch Modan]Parler à *Bingles Explonheimer* \\ Rendre [QT2039 Trouvez Bingles]
+[G 63.56,47.92 Loch Modan]Parler à *Bingles Blastenheimer* \\ Rendre [QT2039 Trouvez Bingles]
 [OC][G 54.7,38.3,200 Loch Modan]Se rendre sur l'île au milieu du loch
 [G 54.72,38.15 Loch Modan]Tuer *Crocilisques du loch*. Les fouiller pour leur *Viande* et *Peau* \\ [QC385,1 Chasse aux crocilisques] \\ [QC385,2 Chasse aux crocilisques]
-[G 81.76,61.66 Loch Modan]Parler à *Marek Cœur-de-fer* \\ Rendre [QT385 Chasse aux crocilisques] \\ Rendre [QT86758 Remuer le couteau dans la plaie]
+[G 81.76,61.66 Loch Modan]Parler à *Marek Ironheart* \\ Rendre [QT385 Chasse aux crocilisques] \\ Rendre [QT86758 Remuer le couteau dans la plaie]
 [OC][L 83.49,65.4 Loch Modan]Parler à *Daryl le Jeune* \\ Accepter [QA258 Le défi d'un chasseur] \\ (ignorer si vous êtes déjà niveau 16 ou plus)
 [OC][L 69.45,39.18 Loch Modan]Tuer *Anciens sangliers des montagnes* \\ Vous devez finir cette quête et revenir voir *Daryl le Jeune* en moins de 12 minutes. En cas d'échec, abandonner la quête et la reprendre \\ [QC258,1 Le défi d'un chasseur]
 [OC][L 83.28,62.97 Loch Modan]Se diriger vers *Daryl le Jeune* \\ (si vous avez pris Le défi d'un chasseur)
@@ -106,7 +106,7 @@ Parler à *Monty* sur la plateforme centrale du tram des profondeurs \\ Rendre [
 [OC][L 83.49,65.4 Loch Modan]Si vous avez pris *Le défi d'un chasseur*, revenir à *Daryl le Jeune* dans les 12 minutes. Si le minuteur a expiré, abandonner la quête échouée et continuer vers Thelsamar. \\ Rendre [QT258 Le défi d'un chasseur]
 [A Softcore][OC]Sauter hors du pavillon et mourir sur les monstres en dessous \\ Mourir et réapparaître au cimetière de Thelsamar
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Parler à *Jern Hornhelm* \\ Rendre [QT298 Compte rendu d'avancement des fouilles] \\ Accepter [QA301 Rapport à Forgefer]
-[G 40.28,39.28,5 Loch Modan][G 39.62,39.64 Loch Modan]Parler à *Khara Eau-profonde* \\ Rendre [QT86614 L'argent des vagues]
+[G 40.28,39.28,5 Loch Modan][G 39.62,39.64 Loch Modan]Parler à *Khara Deepwater* \\ Rendre [QT86614 L'argent des vagues]
 [OC][G 33.94,50.95 Loch Modan]Aller à l'endroit indiqué
 [OC][L 33.94,50.95 Loch Modan]Parler à *Thorgrum Borrelson* \\ Prendre le vol vers [F]Forgefer[TAR1572-]
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Rendre [QT301 Rapport à Forgefer]

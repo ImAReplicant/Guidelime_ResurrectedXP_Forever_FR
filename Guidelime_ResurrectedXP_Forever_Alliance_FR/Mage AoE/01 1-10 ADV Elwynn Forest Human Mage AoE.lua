@@ -45,7 +45,7 @@ Guidelime.registerGuide([==[
 [G 50.7,39.35 Elwynn Forest]Parler à *Milly* \\ Rendre [QT3903 Milly Osworth] \\ Accepter [QA3904 Les vendanges de Milly]
 [OC][G 53.68,47.29,35 Elwynn Forest][XP5+1175 Farmer jusqu'à 1175+/2800 xp]
 [OC][G 53.68,47.29,35 Elwynn Forest]Fouiller *Seaux de raisins* au sol \\ Sort de 5 secondes d'incantation \\ [QC3904,1 Les vendanges de Milly]
-[G 57.52,48.25 Elwynn Forest]Tuer *Garrick Ladétrousse*. Le fouiller pour *Tête de Garrick* \\ [QC6,1 La prime pour Garrick Padfoot]
+[G 57.52,48.25 Elwynn Forest]Tuer *Garrick Padfoot*. Le fouiller pour *Tête de Garrick* \\ [QC6,1 La prime pour Garrick Padfoot]
 [G 53.68,47.29,35 Elwynn Forest]Fouiller *Seaux de raisins* au sol \\ Sort de 5 secondes d'incantation \\ [QC3904,1 Les vendanges de Milly]
 [G 53.68,47.29,35 Elwynn Forest][XP5+1175 Farmer jusqu'à 1175+/2800 xp]
 [G 50.7,39.35 Elwynn Forest]Parler à *Milly* \\ Rendre [QT3904 Les vendanges de Milly] \\ Accepter [QA3905 Manifeste des vendanges]
@@ -89,7 +89,7 @@ Guidelime.registerGuide([==[
 [OC][L 43.96,65.92 Elwynn Forest]Parler à *Brog Lacouenne* \\ [V]Acheter *Petite sacoche marron* chez lui \\ (uniquement si vous avez au moins 5 pièces d'argent)[TAR151-]
 [OC][G 43.24,65.96,10 Elwynn Forest]Passer par ce point de passage
 [OC][G 42.88,65.52,12 Elwynn Forest]Sortir de l'auberge
-[G 56.37,66.5 Elwynn Forest]Tuer *Ruisseliers murlocs* et *Murlocs*. Les fouiller pour *Feuille de varech cristallin* \\ Attention : les *Ruisseliers murlocs* ont *Vitesse de déplacement accrue* \\ [QC112,1 À la recherche du varech]
+[G 56.37,66.5 Elwynn Forest]Tuer *Ruisseliers murlocs* et *Murlocs*. Les fouiller pour *Feuille de Varech cristallin* \\ Attention : les *Ruisseliers murlocs* ont *Vitesse de déplacement accrue* \\ [QC112,1 À la recherche du varech]
 [OC][G 61.66,53.96,12 Elwynn Forest]Entrer dans la mine de Veine-de-jaspe
 [G 60.4,50.16 Elwynn Forest]Suivre le chemin du milieu de la grotte \\ Attention : les *Géomanciens kobolds* lancent *Boule de feu* (à distance : inflige environ 30 dégâts) \\ [QC76,1 La mine Veine-de-jaspe]
 [OC][G 60.68,50.84,12 Elwynn Forest][G 61.19,51.47,12 Elwynn Forest]Suivre les points de passage lime dans l'ordre

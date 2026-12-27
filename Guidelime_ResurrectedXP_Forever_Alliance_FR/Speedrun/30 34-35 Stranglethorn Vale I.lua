@@ -4,10 +4,10 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 35-36 Désolace]
 [NX 35-37 Désolace]
-[G 26.35,73.56 Stranglethorn Vale]Parler à *Maître des quais Lozouïe* \\ Rendre [QT1180 Mécénat gobelin] \\ Accepter [QA1181 Mécénat gobelin]
+[G 26.35,73.56 Stranglethorn Vale]Parler à *Maître Lozgil* \\ Rendre [QT1180 Mécénat gobelin] \\ Accepter [QA1181 Mécénat gobelin]
 [OC][L 27.37,74.08 Stranglethorn Vale]Parler à *Caravanier Ruzzgot* \\ Rendre [QT1040 Passage à Baie-du-Butin] \\ Accepter [QA1041 La route de la caravane]
 [A IT213127][G 28.27,76.36 Stranglethorn Vale]Parler à *Dudd Sifflerouleau* \\ Utiliser *Notes mystiques partielles* pour lancer la quête \\ Accepter [QA95384 Notes mystiques partielles] \\ Rendre [QT95384 Notes mystiques partielles][UI213127-]
-[G 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Accepter [QA605 Les éclats bleus chantants]
+[G 27.12,77.21 Stranglethorn Vale]Parler à *Crank Fizzlebub* \\ Accepter [QA605 Les éclats bleus chantants]
 [G 27.04,77.31 Stranglethorn Vale]Parler à *Skindle l'aubergiste* \\ Lier votre pierre de foyer à [S Booty Bay][TAR6807-]
 [G 27,77.12 Stranglethorn Vale][G 26.94,77.21 Stranglethorn Vale]Parler à *Kebok* et *Krazek* à l'étage, au dernier niveau \\ Accepter [QA213 Une ponction musclée] \\ Accepter [QA198 Les marchandises du soldat Thorsen] \\ Accepter [QA201 L'enquête au camp] \\ Accepter [QA616 L'île hantée]
 [G 27.22,76.87 Stranglethorn Vale]Parler à *Baron Revilgaz* \\ Rendre [QT616 L'île hantée] \\ Accepter [QA578 La Pierre des marées] \\ Rendre [QT1181 Mécénat gobelin] \\ Accepter [QA1182 Mécénat gobelin]
@@ -25,7 +25,7 @@ Guidelime.registerGuide([==[
 [G 38,3 Stranglethorn Vale]Parler à *Lieutenant Doren* \\ Accepter [QA200 Herod la Paperasse]
 [A Hunter][G 38,3 Stranglethorn Vale]Parler à *Caporal Bluth* \\ [V]Racheter *Flèches rasoir* si nécessaire[TAR734-]
 [OC][L 24.4,17.2 Stranglethorn Vale][L 48.48,8.85 Stranglethorn Vale][L 32.6,8.8 Stranglethorn Vale][L 36.8,10.6 Stranglethorn Vale][L 40.8,13.8 Stranglethorn Vale]En allant chez Nesingwary, chasser les animaux qu'il vous manque : *Basilics de pierre* et *Basilics de cristal* pour les éclats [QC605 Les éclats bleus chantants], ou *Crocilisques des rivières* pour leurs peaux [QC575 L'offre et la demande]. Sortir de la portée de mêlée quand un basilic commence à lancer *Regard de cristal* pour éviter son étourdissement de six secondes.
-[G 35.66,10.53 Stranglethorn Vale][G 35.66,10.81 Stranglethorn Vale]Parler à *Barnil Potepierre* et *Hemet Nesingwary* \\ Accepter [QA583 Bienvenue dans la jungle] \\ Rendre [QT583 Bienvenue dans la jungle]
+[G 35.66,10.53 Stranglethorn Vale][G 35.66,10.81 Stranglethorn Vale]Parler à *Barnil Stonepot* et *Hemet Nesingwary* \\ Accepter [QA583 Bienvenue dans la jungle] \\ Rendre [QT583 Bienvenue dans la jungle]
 [G 35.66,10.81 Stranglethorn Vale]Parler à *Hemet Nesingwary* \\ Rendre [QT5762 Hemet Nesingwary]
 [G 35.62,10.62 Stranglethorn Vale][G 35.56,10.55 Stranglethorn Vale]Parler à *Ajeck Rouack* et *Sire S. J. Erlgadin* \\ Accepter [QA185 Maîtrise de la chasse au tigre] \\ Accepter [QA190 Maîtrise de la chasse à la panthère]
 [G 35.4,12.5,50 Stranglethorn Vale]Tuer *Jeunes tigres de Strangleronce* \\ [QC185,1 Maîtrise de la chasse au tigre]
@@ -34,7 +34,7 @@ Guidelime.registerGuide([==[
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 44.93,10.25 Stranglethorn Vale]Tuer *Guerriers de la jungle de Kurzen* et *Hommes-médecine Kurzens*. Fouiller *Hommes-médecine Kurzens* pour leurs *Remèdes de la jungle* \\ Garder tous les *Collines vertes de Strangleronce - Pages* que vous trouvez. Échanger ou vendre les doublons \\ [QC203,1 La seconde rébellion] \\ [QC204,1 Mauvaise médecine]
 [OC][L 40.34,8.43 Stranglethorn Vale]Si la patrouille est en cours près du camp des rebelles, sauver *Soldat Thorsen* des deux agents et accepter [QA215 Les secrets de la jungle].
 [G 44.09,9.54 Stranglethorn Vale]Ouvrir *Ravitaillements de Kurzen*. Le fouiller pour *Extraits de fougère vénéneuse* \\ [QC204,2 Mauvaise médecine]
-[OC][L 43.67,9.37 Stranglethorn Vale]Cliquer sur *Archives d'Hérode la Paperasse* à l'étage de la maison \\ Rendre [QT200 Herod la Paperasse] \\ Accepter [QA328 La clé cachée] \\ Si vous avez pris *Herod la Paperasse*, terminer les objectifs Kurzen restants après avoir vérifié les registres.
+[OC][L 43.67,9.37 Stranglethorn Vale]Cliquer sur *Archives d'Herod la Paperasse* à l'étage de la maison \\ Rendre [QT200 Herod la Paperasse] \\ Accepter [QA328 La clé cachée] \\ Si vous avez pris *Herod la Paperasse*, terminer les objectifs Kurzen restants après avoir vérifié les registres.
 [A Warrior][G 44.93,10.25 Stranglethorn Vale]Tuer *Guerriers de la jungle de Kurzen* et *Hommes-médecine Kurzens*. Fouiller *Hommes-médecine Kurzens* pour leurs *Remèdes de la jungle* \\ Les *Hommes-médecine Kurzens* lâchent aussi *Vietérule*. Les garder pour votre quête *Hache tourbillon* plus tard \\ Garder tous les *Collines vertes de Strangleronce - Pages* que vous trouvez. Échanger ou vendre les doublons \\ [QC203,1 La seconde rébellion] \\ [QC204,1 Mauvaise médecine]
 [A Warrior][G 44.93,10.25 Stranglethorn Vale]Tuer *Guerriers de la jungle de Kurzen*. [QC203,1 La seconde rébellion]
 [A Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 44.93,10.25 Stranglethorn Vale]Tuer *Guerriers de la jungle de Kurzen* et *Hommes-médecine Kurzens*. Fouiller *Hommes-médecine Kurzens* pour leurs *Remèdes de la jungle* \\ Garder tous les *Collines vertes de Strangleronce - Pages* que vous trouvez. Échanger ou vendre les doublons \\ [QC203,1 La seconde rébellion] \\ [QC204,1 Mauvaise médecine]
@@ -66,7 +66,7 @@ Guidelime.registerGuide([==[
 [A Druid][G 52.53,40.56 Moonglade]Se téléporter à Reflet-de-Lune \\ Parler à *Loganaar* \\ [T]Apprendre vos sorts de classe[TAR12042-]
 [A Warrior,Rogue][OC]Retourner à l'auberge [H Booty Bay] \\ Acheter de la nourriture si nécessaire
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Retourner à l'auberge [H Booty Bay] \\ Acheter nourriture/eau si nécessaire
-[G 27.12,77.21 Stranglethorn Vale]Parler à *Grincheux Bullévente* \\ Rendre [QT605 Les éclats bleus chantants]
+[G 27.12,77.21 Stranglethorn Vale]Parler à *Crank Fizzlebub* \\ Rendre [QT605 Les éclats bleus chantants]
 [G 27,77.12 Stranglethorn Vale][G 26.94,77.21 Stranglethorn Vale]Parler à *Kebok* et *Krazek* à l'étage, au dernier niveau \\ Rendre [QT213 Une ponction musclée] \\ Rendre [QT201 L'enquête au camp] \\ Rendre [QT210 La cuisine de Krazeck]
 [A IT4278>3][G 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* \\ Accepter [QA627 Un service pour Krazek] \\ Rendre [QT627 Un service pour Krazek] \\ Accepter [QA622 La cocotte du caporal Kaleb]
 [O][G 26.94,77.21 Stranglethorn Vale]Parler à *Krazek* \\ Accepter [QA622 La cocotte du caporal Kaleb]
@@ -108,16 +108,16 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Passer par ce point de passage
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Prendre le tram des profondeurs. Prendre le tram vers Forgefer \\ Monter votre *Secourisme* si besoin en attendant le tram
 [A Mage][OC][G 68.99,30.96,30 Stormwind City]Se téléporter à Forgefer
-[G 67.91,17.5,25 Ironforge][G 69.93,21.25 Ironforge]Parler à *Roetten Martel-de-pierre* \\ *Roetten Martel-de-pierre* patrouille dans la salle des Explorateurs \\ Accepter [QA1453 Les affaires de Récupérateurs SA en Désolace]
+[G 67.91,17.5,25 Ironforge][G 69.93,21.25 Ironforge]Parler à *Roetten Stonehammer* \\ *Roetten Stonehammer* patrouille dans la salle des Explorateurs \\ Accepter [QA1453 Les affaires de Récupérateurs SA en Désolace]
 [G 74.64,11.74 Ironforge]Parler à *Prospecteur Foudrepique* \\ Rendre [QT514 Le maître des lettres]
-[A Warlock][G 74.18,9.37 Ironforge]Parler à *Krom Rudebras* \\ Rendre [QT1758 Tome de la Cabale]
+[A Warlock][G 74.18,9.37 Ironforge]Parler à *Krom Stoutarm* \\ Rendre [QT1758 Tome de la Cabale]
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Parler à *Jubahl Cherche-corps* \\ [V]Acheter *Grimoires* pour votre *Succube* ou *Marcheur du Vide*[TAR6382-]
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Parler à *Eglantine* \\ [T]Apprendre vos sorts de classe[TAR5172-]
 [A Shaman][G 47.17,13.87 Ironforge]Parler à *Eldrun Brise-tempête* \\ [T]Apprendre vos sorts de classe[TAR258098-]
-[OC][G 39.03,88.05 Ironforge]Parler à *Maître-maçon Marbresten* \\ Rendre [QT689 Hommage royal]
+[OC][G 39.03,88.05 Ironforge]Parler à *Maître-maçon Marblesten* \\ Rendre [QT689 Hommage royal]
 [OC]Abandonner la quête « Hommage royal » si vous n'avez pas déjà récolté les éclats de granit à Alterac
-[OC][L 39.03,88.05 Ironforge]Attendre la fin du roleplay avant d'accepter la quête. \\ Parler à *Maître-maçon Marbresten* \\ Accepter [QA700 Hommage royal]
-[OC][L 39.09,56.19 Ironforge]Parler à *Roi Magni Barbe-de-bronze* dans la salle du trône. \\ Rendre [QT700 Hommage royal]
+[OC][L 39.03,88.05 Ironforge]Attendre la fin du roleplay avant d'accepter la quête. \\ Parler à *Maître-maçon Marblesten* \\ Accepter [QA700 Hommage royal]
+[OC][L 39.09,56.19 Ironforge]Parler à *Roi Magni Bronzebeard* dans la salle du trône. \\ Rendre [QT700 Hommage royal]
 [A Hunter]Continuer avec [LI 35-36 Désolace]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Continuer avec [LI 35-37 Désolace]
 ]==], "RestedXP Forever Speedrun (A) FR")
