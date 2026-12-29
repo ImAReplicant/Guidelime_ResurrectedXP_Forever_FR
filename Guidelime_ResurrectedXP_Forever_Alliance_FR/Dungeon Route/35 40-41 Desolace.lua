@@ -40,7 +40,7 @@ Guidelime.registerGuide([==[
 [A Hunter][O][L 52.25,28 Tanaris]Aller à l'endroit indiqué \\ (ignorer si vous connaissez déjà Griffe (rang 6))
 [A Hunter][O][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Scorpide chasseur* bientôt \\ (ignorer si vous connaissez déjà Griffe (rang 6))[TAR9985-]
 [A Hunter][O][L 54.07,32.21 Tanaris]Lancer *Apprivoiser une bête* sur un *Scorpide chasseur* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Griffe (rang 6)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php \\ Cocher cette étape une fois appris \\ (ignorer si vous connaissez déjà Griffe (rang 6))
-[A Hunter][O][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Abandonner *Scorpide chasseur* \\ Reprendre votre familier principal \\ Cocher cette étape une fois terminé \\ (ignorer si vous connaissez déjà Claw (Rank 6) or didn't stable your main pet)[TAR9985-]
+[A Hunter][O][L 52.25,28 Tanaris]Parler à *Laziphus* \\ Abandonner *Scorpide chasseur* \\ Reprendre votre familier principal \\ Cocher cette étape une fois terminé \\ (ignorer si vous connaissez déjà Griffe (rang 6) ou si vous n'avez pas mis votre familier principal à l'écurie)[TAR9985-]
 [G 77.78,77.26,100 Thousand Needles]Se rendre aux plaines Chatoyantes
 [G 78.06,77.13 Thousand Needles]Parler à *Fizzle Brassbolts* \\ Accepter [QA1106 Martek l'Exilé]
 [O][L 78.14,77.12 Thousand Needles]Parler à *Wizzle Brassbolts* \\ Rendre [QT1107 Les nageoires incrustées]

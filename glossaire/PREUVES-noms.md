@@ -404,7 +404,7 @@ est un nom propre absent des bases et du dump : il reste en anglais.
 | Nom du guide | Forme composée vérifiée | Preuve | Nom frFR du client |
 |---|---|---|---|
 | `Apprentice Riding` | Apprentice Riding | `trad/manuel` : « S'il vous manque encore Apprenti cavalier » (clauses 1.10.2) | Apprenti cavalier |
-| `Power Crystal` | Blue Power Crystal | `machine/client.json` | Cristal de puissance bleu |
+| `Power Crystal` | Power Crystals | `correction/noms-verifies.json` : « Power Crystals » (le client garde l'anglais, Wowhead dit « Powers Crystaux ») ; le singulier suit le pluriel | Power Crystal |
 | `Carcass` | Picked Carcass | `machine/wowhead.json` | Carcasse nettoyée |
 | `Fizzgrimble's Mysterious Crate` | Fizzgrimble's Mysterious Crate | `machine/client.json` : « Aubergiste Fizzgrimble » (le client garde Fizzgrimble, la base Guidelime dit « Rouspétille ») | Caisse mystérieuse de Fizzgrimble |
 | `Hungry Crocolisks` | Crocolisk Hunting | `machine/client.json` | Chasse aux crocilisques |

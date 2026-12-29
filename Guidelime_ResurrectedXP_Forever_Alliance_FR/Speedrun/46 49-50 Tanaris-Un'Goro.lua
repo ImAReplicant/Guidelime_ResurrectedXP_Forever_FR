@@ -84,7 +84,7 @@ Guidelime.registerGuide([==[
 [A IT11316>14][O][L 42.94,9.64 Un'Goro Crater][QT4141-]Si vous voulez livrer vos 15 *Pétales-de-sang* maintenant, parler à *Muigin*. Accepter [QA4141 Muigin et Larion] si besoin, puis la rendre pendant cette visite. Cocher cette étape si vous reportez la livraison.
 [O][L 42.94,9.64 Un'Goro Crater]Après avoir rendu *Muigin et Larion*, parler à *Muigin* et accepter [QA4142 Visite à Gregan]. Cocher cette étape si vous ignorez la suite.
 [A IT11116][G 43.95,7.14 Un'Goro Crater]Parler à *Williden Marshal* \\ Récupérer 1x *Un journal abîmé* \\ Accepter [QA3884 Le journal de Williden] \\ Rendre [QT3884 Le journal de Williden][UI11116-]
-[A IT11186>6][O][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Cocher cette étape si vous n'avez pas 7 de chaque *Cristal de puissance*, vous finirez plus tard \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance]
+[A IT11186>6][O][L 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Cocher cette étape si vous n'avez pas 7 de chaque *Power Crystal*, vous finirez plus tard \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance]
 [G 45.23,5.83 Un'Goro Crater]Parler à *Gryfe* \\ Prendre le point de vol du cratère d'Un'Goro [P Marshal's Refuge] \\ Prendre le vol ou la pierre de foyer vers Gadgetzan. S'assurer d'avoir le point de vol avant de vous téléporter[TAR10583-]
 [OC][G 52.3,28.92 Tanaris]Aller à l'endroit indiqué
 [OC][L 52.3,28.92 Tanaris]Parler à *Gimblethorn* \\ Retirer les objets suivants de votre banque : \\ *Une note soigneusement pliée* (si vous l'avez) \\ *Crocs de gorille* (si vous en avez) \\ *Rapport sur la bière du sot* \\ *Porto Pupellyverbos* \\ *Fragment de tablette atal'ai*[TAR7799-]

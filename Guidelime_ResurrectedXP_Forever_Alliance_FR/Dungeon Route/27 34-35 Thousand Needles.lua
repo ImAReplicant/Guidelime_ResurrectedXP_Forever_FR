@@ -12,7 +12,7 @@ Guidelime.registerGuide([==[
 [G 67.88,48.24 Dustwallow Marsh]Parler à *Greffier Lendry* à l'étage du donjon \\ Rendre [QT1302 James Hyal]
 [G 67.92,48.54 Dustwallow Marsh]Parler à *Commandant Samaul* \\ Rendre [QT1264 Un diplomate a disparu] \\ Accepter [QA1265 Un diplomate a disparu]
 [A Hunter][OC][G 66,45.5 Dustwallow Marsh]Aller à l'endroit indiqué
-[A Hunter][OC][L 66,45.5 Dustwallow Marsh]Parler à *Michael* \\ Si vous avez encore le *Rampant des plaines* temporaire, abandonner uniquement ce familier une fois *Morsure (rang 5)* appris \\ Reprendre votre familier habituel à l'écurie. Penser à utiliser *Dressage des bêtes* pour lui apprendre *Morsure (rang 5)*[TAR10047-]
+[A Hunter][OC][L 66,45.5 Dustwallow Marsh]Parler à *Michael* \\ Si vous avez encore le *Rampant des plaines* temporaire, abandonner uniquement ce familier après avoir appris *Morsure (rang 5)* \\ Reprendre votre familier habituel à l'écurie. Penser à utiliser *Dressage des bêtes* pour lui apprendre *Morsure (rang 5)*[TAR10047-]
 [G 66.59,45.22 Dustwallow Marsh]Parler à *Janene l'aubergiste* \\ Lier votre pierre de foyer à [S Theramore][TAR6272-]
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][G 66.46,45.15 Dustwallow Marsh]Parler à *Fiora Longears* \\ Accepter [QA1135 Le venin de Haut-perchoir] \\ (ignorer si vous êtes au-dessus du niveau 33 : cocher l'étape)
 [A Hunter,Rogue][G 66.46,45.15 Dustwallow Marsh]Parler à *Fiora Longears* \\ Accepter [QA1135 Le venin de Haut-perchoir] \\ (ignorer si vous êtes au-dessus du niveau 34 : cocher l'étape)

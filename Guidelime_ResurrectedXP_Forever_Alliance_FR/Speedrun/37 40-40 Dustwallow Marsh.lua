@@ -70,9 +70,9 @@ Guidelime.registerGuide([==[
 [OC][G 80.33,76.1 Thousand Needles]Parler à *Razzeric* \\ Rendre [QT1187 Les trucs de Razzeric]
 [OC][L 80.33,76.1 Thousand Needles]Parler à *Razzeric* \\ Accepter [QA1188 La sécurité d'abord]
 Retourner à l'auberge [H Menethil] \\ Acheter nourriture/eau si nécessaire
-[A Skyborne][OC][G 12.63,51.94 Alterac Mountains]S'il s'agit d'un personnage secondaire et que vous avez plus de 90 pièces d'or au total sur votre compte, envoyez-vous de l'or, puis se rendre à Dalaran. Prendre le zeppelin vers l'île de Zéphras pour obtenir votre monture \\ Si vous n'avez pas assez d'or et ne pouvez pas vous le permettre, passer cette étape \\ (ignorer si vous connaissez déjà Apprenti cavalier)
-[A Skyborne][OC][L 53.83,81.32 Zephras Isle]Parler à *Genn Beautemps*. \\ [T]Apprendre *Apprenti cavalier* \\ (uniquement si vous êtes à l'île de Zéphras)[TAR265756-]
-[A Skyborne][OC]Prendre le zeppelin pour retourner à Dalaran \\ (uniquement si vous êtes à l'île de Zéphras)
+[A Skyborne][OC][G 12.63,51.94 Alterac Mountains]S'il s'agit d'un personnage secondaire et que vous avez plus de 90 pièces d'or au total sur votre compte, envoyez-vous de l'or, puis se rendre à Dalaran. Prendre le zeppelin vers l'île de Zephras pour obtenir votre monture \\ Si vous n'avez pas assez d'or et ne pouvez pas vous le permettre, passer cette étape \\ (ignorer si vous connaissez déjà Apprenti cavalier)
+[A Skyborne][OC][L 53.83,81.32 Zephras Isle]Parler à *Genn Beautemps*. \\ [T]Apprendre *Apprenti cavalier* \\ (uniquement si vous êtes à l'île de Zephras)[TAR265756-]
+[A Skyborne][OC]Prendre le zeppelin pour retourner à Dalaran \\ (uniquement si vous êtes à l'île de Zephras)
 [A Human,NightElf,Dwarf,Gnome][OC][G 9.49,59.69 Wetlands]Aller à l'endroit indiqué \\ (ignorer si vous êtes déjà aux Terres ingrates) (ignorer si vous êtes déjà à Loch Modan) (ignorer si vous êtes déjà à Forgefer)
 [A Human,NightElf,Dwarf,Gnome][OC][L 9.49,59.69 Wetlands][L 49.34,52.27 Hillsbrad Foothills]Parler à *Shellei Brondir* ou *Darla Harris* \\ Prendre le vol vers [F]Forgefer \\ (ignorer si vous êtes déjà aux Terres ingrates) \\ (ignorer si vous êtes déjà à Loch Modan)[TAR1571-][TAR2432-]
 [A Skyborne][OC][L 9.49,59.69 Wetlands][L 49.34,52.27 Hillsbrad Foothills]Parler à *Shellei Brondir* ou *Darla Harris* \\ Prendre le vol vers [F]Forgefer \\ (ignorer si vous êtes déjà aux Terres ingrates) \\ (ignorer si vous êtes déjà à Loch Modan)[TAR1571-][TAR2432-]
