@@ -404,7 +404,7 @@ est un nom propre absent des bases et du dump : il reste en anglais.
 | Nom du guide | Forme composée vérifiée | Preuve | Nom frFR du client |
 |---|---|---|---|
 | `Apprentice Riding` | Apprentice Riding | `trad/manuel` : « S'il vous manque encore Apprenti cavalier » (clauses 1.10.2) | Apprenti cavalier |
-| `Power Crystal` | Power Crystals | `correction/noms-verifies.json` : « Power Crystals » (le client garde l'anglais, Wowhead dit « Powers Crystaux ») ; le singulier suit le pluriel | Power Crystal |
+| `Power Crystal` | Blue Power Crystal | `machine/client.json` : « Cristal de puissance bleu » (objet d'inventaire, comme les liens `[CI11186,7]` de la même étape) | Cristal de puissance bleu |
 | `Carcass` | Picked Carcass | `machine/wowhead.json` | Carcasse nettoyée |
 | `Fizzgrimble's Mysterious Crate` | Fizzgrimble's Mysterious Crate | `machine/client.json` : « Aubergiste Fizzgrimble » (le client garde Fizzgrimble, la base Guidelime dit « Rouspétille ») | Caisse mystérieuse de Fizzgrimble |
 | `Hungry Crocolisks` | Crocolisk Hunting | `machine/client.json` | Chasse aux crocilisques |
@@ -413,6 +413,15 @@ est un nom propre absent des bases et du dump : il reste en anglais.
 | `Nightveiled Rotheap` | Nightveiled Rotheap | Wowhead /forever/ : nom propre Forever absent des bases | Nightveiled Rotheap |
 | `Pellet Gun` | Pellet Gun | Wowhead /forever/ `item:238501` : objet Forever absent des bases | Fusil à plombs |
 | `Shark` | Coral Shark | `machine/questie.json` | Requin du corail |
+
+Deux entités voisines, deux noms : l'objet d'inventaire `Power Crystal` est traduit par le client
+(« Cristal de puissance bleu », comme les liens `[CI11186,7]` de la même étape), tandis que l'objet
+ramassable au sol `Power Crystals` reste en anglais, décision de `correction/noms-verifies.json`
+(Wowhead dit « Powers Crystaux »). Les deux lignes sont distinctes pour ne pas confondre les preuves.
+
+| Nom du guide | Forme composée vérifiée | Preuve | Nom frFR du client |
+|---|---|---|---|
+| `Power Crystals` | Power Crystals | `correction/noms-verifies.json` : identité, le client garde l'anglais | Power Crystals |
 
 ## Noms de vols (section `vols`)
 

@@ -10,11 +10,11 @@ Guidelime.registerGuide([==[
 [L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Stonehammer* \\ Prendre le vol vers Un'Goro [F Refuge des Marshal]
 [G 43.95,7.14 Un'Goro Crater][G 43.89,7.24 Un'Goro Crater]Parler à *Williden Marshal* et *Hol'anyee Marshal* \\ Accepter [QA3881 Le sauvetage de l'expédition] \\ Accepter [QA3883 Ecologie étrangère]
 [G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4285 Le Pylône nord] \\ Accepter [QA4287 Le Pylône est] \\ Accepter [QA4288 Le Pylône ouest]
-[A IT11186>6][OC][L 41.92,2.7 Un'Goro Crater]Si vous avez déjà 7 de chaque *Power Crystal*, parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance]
+[A IT11186>6][OC][L 41.92,2.7 Un'Goro Crater]Si vous avez déjà 7 de chaque *Cristal de puissance*, parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance]
 [G 43.53,8.44 Un'Goro Crater]Cliquer sur *Avis de recherche* \\ Accepter [QA4501 Attention aux pterreurdactyles]
 [G 43.61,8.5 Un'Goro Crater]Parler à *Spraggle Frock* \\ Accepter [QA4492 Perdu !]
 [OC][L 45.5,24.5 Un'Goro Crater]Fouiller *Power Crystals* au sol \\ Terminer ceci maintenant si ce n'est pas déjà fait. Ils sont dispersés au sol dans tout Un'Goro \\ Récupérer [CI11186,7] \\ Récupérer [CI11185,7] \\ Récupérer [CI11184,7] \\ Récupérer [CI11188,7] \\ (ignorer si vous avez déjà rendu Cristaux de puissance)
-[G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ Cocher cette étape si vous n'avez pas 7 de chaque *Power Crystal*.
+[G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ Cocher cette étape si vous n'avez pas 7 de chaque *Cristal de puissance*.
 [OC]Tuer *Pterreurdactyles* \\ [QC4501,1 Attention aux pterreurdactyles]
 [G 56.5,12.49 Un'Goro Crater]Cliquer sur *Pylône de cristal nord* \\ [QC4285,1 Le Pylône nord]
 [G 65.47,16.48 Un'Goro Crater]Tuer *Gorilles d'Un'Goro*, *Marteleurs d'Un'Goro* et *Foudroyeur d'Un'Goro*. Les fouiller pour leurs *Peaux* \\ [QC4289,1 Les gorilles d'Un'Goro] \\ [QC4289,2 Les gorilles d'Un'Goro] \\ [QC4289,3 Les gorilles d'Un'Goro]

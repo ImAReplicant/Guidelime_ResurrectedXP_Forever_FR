@@ -6,10 +6,10 @@ Guidelime.registerGuide([==[
 [A Mage][OC]Se téléporter à Forgefer
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh]Aller au quai de Theramore \\ (ignorer si vous êtes déjà à Forgefer)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 71.4,56.1 Dustwallow Marsh]Prendre le bateau vers le port de Menethil \\ (ignorer si vous êtes déjà à Forgefer)
-[A Skyborne][OC][G 12.63,51.94 Alterac Mountains]S'il s'agit d'un personnage secondaire et que vous avez plus de 90 pièces d'or au total sur votre compte, envoyez-vous de l'or, puis se rendre à Dalaran. Prendre le zeppelin vers l'île de Zephras pour obtenir votre monture \\ Si vous n'avez pas assez d'or et ne pouvez pas vous le permettre, passer cette étape \\ (ignorer si vous connaissez déjà Apprenti cavalier)
-[A Skyborne][OC][L 53.83,81.32 Zephras Isle]Parler à *Genn Beautemps*. \\ [T]Apprendre *Apprenti cavalier* \\ (uniquement si vous êtes à l'île de Zephras)[TAR265756-]
+[A Skyborne][OC][G 12.63,51.94 Alterac Mountains]S'il s'agit d'un personnage secondaire et que vous avez plus de 90 pièces d'or au total sur votre compte, envoyez-vous de l'or, puis se rendre à Dalaran. Prendre le zeppelin vers l'île de Zéphras pour obtenir votre monture \\ Si vous n'avez pas assez d'or et ne pouvez pas vous le permettre, passer cette étape \\ (ignorer si vous connaissez déjà Apprenti cavalier)
+[A Skyborne][OC][L 53.83,81.32 Zephras Isle]Parler à *Genn Beautemps*. \\ [T]Apprendre *Apprenti cavalier* \\ (uniquement si vous êtes à l'île de Zéphras)[TAR265756-]
 [A Skyborne,Mage][OC]Se téléporter à Forgefer \\ (ignorer si vous êtes déjà aux Terres ingrates) \\ (ignorer si vous êtes déjà à Loch Modan)
-[A Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC]Prendre le zeppelin pour retourner à Dalaran \\ (uniquement si vous êtes à l'île de Zephras)
+[A Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC]Prendre le zeppelin pour retourner à Dalaran \\ (uniquement si vous êtes à l'île de Zéphras)
 [A Human,NightElf,Dwarf,Gnome,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Aller à l'emplacement indiqué (ignorer si vous êtes déjà à Forgefer)
 [A Human,NightElf,Dwarf,Gnome,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F]Forgefer \\ (ignorer si vous êtes déjà à Forgefer : cocher l'étape)[TAR1571-]
 [A Skyborne,Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][L 49.34,52.27 Hillsbrad Foothills]Parler à *Shellei Brondir* ou *Darla Harris* \\ Prendre le vol vers [F]Forgefer \\ (ignorer si vous êtes déjà à Forgefer : cocher l'étape)[TAR1571-][TAR2432-]

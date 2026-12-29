@@ -11,13 +11,13 @@ Guidelime.registerGuide([==[
 [L 51.01,29.34 Tanaris][TAR7823-]Parler à *Bera Stonehammer* \\ Prendre le vol vers Un'Goro [F Refuge des Marshal]
 [G 43.95,7.14 Un'Goro Crater][G 43.89,7.24 Un'Goro Crater]Parler à *Williden Marshal* et *Hol'anyee Marshal* \\ Accepter [QA3881 Le sauvetage de l'expédition] \\ Accepter [QA3883 Ecologie étrangère]
 [G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4285 Le Pylône nord] \\ Accepter [QA4287 Le Pylône est] \\ Accepter [QA4288 Le Pylône ouest]
-[A IT11186>6][OC][L 41.92,2.7 Un'Goro Crater]Si vous avez déjà 7 de chaque *Power Crystal*, parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance]
+[A IT11186>6][OC][L 41.92,2.7 Un'Goro Crater]Si vous avez déjà 7 de chaque *Cristal de puissance*, parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance]
 [G 43.5,7.5 Un'Goro Crater]Parler à *Spark Nilminer* \\ Accepter [QA3882 Faites rouler les os]
 [G 43.53,8.44 Un'Goro Crater]Cliquer sur *Avis de recherche* \\ Accepter [QA4501 Attention aux pterreurdactyles]
 [G 43.61,8.5 Un'Goro Crater]Parler à *Spraggle Frock* \\ Accepter [QA4492 Perdu !]
 [G 44.23,11.58 Un'Goro Crater]Parler à *Shizzle* \\ Accepter [QA4503 La machine volante de Shizzle]
 [OC][L 45.5,24.5 Un'Goro Crater]Fouiller *Power Crystals* au sol \\ Terminer ceci maintenant si ce n'est pas déjà fait. Ils sont dispersés au sol dans tout Un'Goro \\ Récupérer [CI11186,7] \\ Récupérer [CI11185,7] \\ Récupérer [CI11184,7] \\ Récupérer [CI11188,7] \\ (ignorer si vous avez déjà rendu Cristaux de puissance)
-[A IT11186>6][G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ Cocher cette étape si vous n'avez pas 7 de chaque *Power Crystal*.
+[A IT11186>6][G 41.92,2.7 Un'Goro Crater]Parler à *J.D. Collie* \\ Accepter [QA4284 Cristaux de puissance] \\ Rendre [QT4284 Cristaux de puissance] \\ Cocher cette étape si vous n'avez pas 7 de chaque *Cristal de puissance*.
 [OC]En chemin, chasser *Dimeurtrodons et jeunes dimeurtrodons* pour *Os de dinosaure* afin d'obtenir *Faites rouler les os* ou des écailles pour *La machine volante de Shizzle*. Chasser *Pterreurdactyles et jeunes pterreurdactyles* pour *Écailles de ptérodactyle membraneuses* du dépliant. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
 [G 56.5,12.49 Un'Goro Crater]Cliquer sur *Pylône de cristal nord* \\ [QC4285,1 Le Pylône nord]
 [OC]En traversant le cratère à l'est, fouiller *Os de dinosaure* pour *Faites rouler les os* et les écailles de dinosaure pour *La machine volante de Shizzle*. Chasser les diémétradons pour les os et écailles, ou les ptérodactyles pour leurs écailles. [QC3882 Faites rouler les os][QC4503 La machine volante de Shizzle]
