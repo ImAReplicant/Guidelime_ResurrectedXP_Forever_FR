@@ -50,27 +50,39 @@ def curse_status(want):
     return "attente", "aucun fichier %s (%d fichier(s) public(s))" % (want, len(files))
 
 
-def wago_status(want):
-    """(etat, detail) : release Wago de cette version, tous canaux confondus.
-
-    Wago rend ses pages en Inertia : les releases sont dans l'attribut data-page, pas dans le HTML.
-    """
+def wago_releases(body):
+    """(label, date) des releases d'une page Wago, lue en Inertia : depuis 2026 le JSON est dans un
+    <script data-page="app"> (page AddonDetails, `metadata.recent_releases`), avant dans l'attribut
+    data-page="…" echappe (`releases.data`)."""
     import html as html_mod
 
+    m = re.search(r'<script[^>]*data-page="app"[^>]*>(.*?)</script>', body, re.S)
+    if m:
+        props = json.loads(m.group(1)).get("props", {})
+        out = [(rel.get("label") or "", rel.get("created_at") or "")
+               for rel in (props.get("releases") or {}).get("data") or []]
+        for rel in ((props.get("metadata") or {}).get("recent_releases") or {}).values():
+            out.append((rel.get("label") or "", rel.get("created_at") or ""))
+        return out
+    m = re.search(r'data-page="([^"]+)"', body)
+    if not m:
+        return []
+    props = json.loads(html_mod.unescape(m.group(1))).get("props", {})
+    return [(rel.get("label") or "", rel.get("created_at") or "")
+            for rel in (props.get("releases") or {}).get("data") or []]
+
+
+def wago_status(want):
+    """(etat, detail) : release Wago de cette version, tous canaux confondus."""
     slug = os.environ.get("WAGO_SLUG", ADDON.lower().replace("_", "-"))
     seen = []
     for stability in ("stable", "beta", "alpha"):
         body = _get(WAGO_PUBLIC % (slug, stability), accept="text/html")
-        m = re.search(r'data-page="([^"]+)"', body)
-        if not m:
-            continue
-        props = json.loads(html_mod.unescape(m.group(1))).get("props", {})
-        for rel in (props.get("releases") or {}).get("data") or []:
-            label = rel.get("label") or ""
+        for label, date in wago_releases(body):
             seen.append(label)
             if want in label:
-                return "publie", "%s | canal %s | %s" % (
-                    label, rel.get("stability"), rel.get("created_at", "")[:10])
+                return "publie", "%s | canal %s%s" % (
+                    label, stability, " | " + date[:10] if date else "")
     return "attente", "aucune release %s (%s)" % (want, ", ".join(seen) or "aucune")
 
 
@@ -231,6 +243,13 @@ def selftest():
     assert file_id('{"error": "invalid game version"}') is None
     assert file_id("") is None
     assert file_id("[1, 2]") is None
+    page = ('<script data-page="app" type="application/json">'
+            '{"props": {"metadata": {"recent_releases": {"forever": {"label": "1.2.3-fr.4"}}}}}</script>')
+    assert wago_releases(page) == [("1.2.3-fr.4", "")], wago_releases(page)
+    vieille = ('<div data-page="{&quot;props&quot;:{&quot;releases&quot;:'
+               '{&quot;data&quot;:[{&quot;label&quot;:&quot;1.2.3-fr.4&quot;}]}}}"></div>')
+    assert wago_releases(vieille) == [("1.2.3-fr.4", "")], wago_releases(vieille)
+    assert wago_releases("<html></html>") == []
     print("selftest : OK")
 
 
