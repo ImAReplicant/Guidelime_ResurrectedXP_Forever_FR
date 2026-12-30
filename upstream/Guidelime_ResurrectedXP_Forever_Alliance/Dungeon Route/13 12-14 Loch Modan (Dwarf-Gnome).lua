@@ -117,7 +117,7 @@ Guidelime.registerGuide([==[
 [A Dwarf,Warrior,Paladin,Rogue][OC]Level your *First Aid* while waiting for the Tram to Stormwind City if needed \\ Take the Deeprun Tram to Stormwind City
 [A Gnome,Rogue][OC]Level your *First Aid* while waiting for the Tram to Stormwind City if needed \\ You will need your *First Aid* to be 80 for a quest at level 24 \\ Take the Deeprun Tram to Stormwind City
 [A Priest,Shaman,Mage,Warlock,Druid][OC]Take the Deeprun Tram to Stormwind City
-[OC][G 62.4,29.88 Stormwind City]Talk to *Billibub Cogspinner* \\ [V]Buy a *Bronze Tube* from him if it's available[TAR5519-]
+[OC][G 62.4,29.88 Stormwind City]Talk to *Billibub Cogspinner* \\ Buy a *Bronze Tube* from him if it's available[TAR5519-]
 [OC][L 57.74,47.87 Stormwind City]Talk to *Baros Alexston* \\ Accept [QA399 Humble Beginnings] \\ (Only if you are level 15 or higher; the quest itself is available from level 10)
 [A Rogue][OC][L 64.07,68.36 Stormwind City]Talk to *Marda Weller* \\ Buy up to 2 *Scimitars* from her if you can afford it or something better from the Auction House \\ Collect [CI2027,1] \\ (Only if you have at least 38s 15c) \\ (If it is an upgrade)[TAR1287-]
 [A Rogue][A IT2027][OC]Equip the *Scimitar* \\ (If it is an upgrade) \\ (From level 14)[UI2027-]

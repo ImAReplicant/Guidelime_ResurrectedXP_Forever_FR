@@ -129,9 +129,9 @@ Terminer la quête d'escorte \\ Quand vous tuez le dernier monstre en sortant de
 [L 43.82,82.08 Darkshore]Terminer ceci avant de continuer \\ Tuer les mâles traquelune que vous trouvez, et les matriarches si vous êtes à l'aise. Les fouiller pour des Peaux. Ils partagent leurs apparitions avec les vieux ours des chardons \\ Si vous n'avez vraiment pas de chance avec les apparitions et les taux de butin, vous pouvez ignorer cette quête \\ [QC986,1 Un maître perdu]
 [G 43.55,76.29 Darkshore]Parler à *Onu* \\ Rendre [QT950 La page qui rend fou]
 [OC][G 43.69,76.63 Darkshore][V]Acheter à manger et à boire à Tiyani si besoin
-[G 44.4,76.42 Darkshore]Accepter la quête d'escorte de Kerlonian. S'il n'est pas là, ignorer cette étape \\ Parler à *Kerlonian Evershade* \\ Accepter [QA5321 Le dormeur s'est éveillé]
+[G 44.4,76.42 Darkshore]Accepter la quête d'escorte de Kerlonian, qui demande le niveau 17. Si vous êtes sous le niveau 17 ou qu'il n'est pas là, passer cette étape \\ Parler à *Kerlonian Evershade* \\ Accepter [QA5321 Le dormeur s'est éveillé]
 [OC][G 44.4,76.42 Darkshore]Fouiller le petit coffre gris à côté de Kerlonian \\ Récupérer [CI13536,1]
-[G 26.84,36.74 Ashenvale]Courir au sud vers Orneval. Mettre la Corne du réveil sur vos barres et l'utiliser sur Kerlonian quand il commence à marcher sur place et s'endort \\ [QC5321,1 Le dormeur s'est éveillé]
+[G 41.76,90.02 Darkshore]Escorter *Kerlonian* jusqu'à son sac à Sombrivage \\ Utiliser *Corne de l'éveil* dès que *Kerlonian* s'endort à côté de lui \\ Éviter de courir sur la route principale autant que possible. Les ennemis n'apparaissent que si vous êtes sur la route \\ [QC5321,1 Le dormeur s'est éveillé][UI13536-]
 [G 27.26,35.58 Ashenvale]Parler à *Liladris Moonriver* \\ Rendre [QT5321 Le dormeur s'est éveillé]
 [G 26.19,38.7 Ashenvale]Parler à *Delgren le Purificateur* \\ Rendre [QT967 La Tour d'Althalaxx]
 [G 22.64,51.91 Ashenvale]Monter la route au sud. Se diriger vers le sanctuaire d'Aessina \\ Parler à *Therysil* \\ Rendre [QT945 L'évasion de Therylune]
@@ -154,9 +154,9 @@ Retourner à l'auberge [H Auberdine]
 [OC]Prendre le tram vers Hurlevent
 [OC][G 62.4,29.88 Stormwind City][V]Acheter un tube de bronze si vous n'en avez pas \\ C'est un objet à stock limité : ignorer cette étape si le PNJ ne l'a pas
 [A Human][OC][G 32.45,50.16 Elwynn Forest]Se rendre à la forêt d'Elwynn
-[A Gnome][G 64.26,70.46,50 Stormwind City][G 70.95,72.51 Stormwind City]Courir jusqu'à Hurlevent et prendre le point de vol \\ Prendre le [P Stormwind City] point de vol
-[A Gnome][OC][G 70.78,75.23,12 Stormwind City]Passer par ce point de passage
-[A Gnome][G 69.95,76.81,18 Stormwind City]Descendre sur le petit rebord en courant dans le mur blanc. Attention. Longer ce rebord vers la sortie de Hurlevent
+[A NightElf,Dwarf,Gnome,Skyborne][G 64.26,70.46,50 Stormwind City][G 70.95,72.51 Stormwind City]Courir jusqu'à Hurlevent et prendre le point de vol \\ Prendre le [P Stormwind City] point de vol
+[A NightElf,Dwarf,Gnome,Skyborne][OC][G 70.78,75.23,12 Stormwind City]Passer par ce point de passage
+[A NightElf,Dwarf,Gnome,Skyborne][G 69.95,76.81,18 Stormwind City]Descendre sur le petit rebord en courant dans le mur blanc. Attention. Longer ce rebord vers la sortie de Hurlevent
 [G 42.97,65.65,15 Elwynn Forest][G 43.81,66.46,15 Elwynn Forest][G 43.25,66.19 Elwynn Forest]Courir à l'étage de l'auberge de Comté-de-l'Or \\ [T]Apprendre vos sorts de classe
 [OC][G 91.42,73.59,125 Elwynn Forest]Courir tout droit à l'est jusqu'aux Carmines. Ranger vos raccourcis en chemin, en vous assurant d'avoir vos sorts bien placés sur vos barres
 ]==], "RestedXP Forever Mage AoE (A) FR")

@@ -39,8 +39,8 @@ Guidelime.registerGuide([==[
 [G 51.01,29.34,150 Tanaris]Arrive in Gadgetzan. Tick this step if you already reached the Shimmering Flats.
 [A Hunter][O][L 52.25,28 Tanaris]Go to the marked location \\ (Skip this if you already know Claw (Rank 6))
 [A Hunter][O][L 52.25,28 Tanaris]Talk to *Laziphus* \\ Stable your pet. You will tame a *Scorpid Hunter* shortly \\ (Skip this if you already know Claw (Rank 6))[TAR9985-]
-[A Hunter][O][L 54.07,32.21 Tanaris]Cast *Tame Beast* on a *Scorpid Hunter* to tame it \\ Attack mobs with it to learn *Claw (Rank 6)* \\ Click here for more info about pet training: https://www.wow-petopia.com/classic/training.php
-[A Hunter][O][L 52.25,28 Tanaris]Talk to *Laziphus* \\ Abandon the *Scorpid Hunter* \\ Withdraw your main pet[TAR9985-]
+[A Hunter][O][L 54.07,32.21 Tanaris]Cast *Tame Beast* on a *Scorpid Hunter* to tame it \\ Attack mobs with it to learn *Claw (Rank 6)* \\ Click here for more info about pet training: https://www.wow-petopia.com/classic/training.php \\ Tick this step off once you have learned it \\ (Skip this if you already know Claw (Rank 6))
+[A Hunter][O][L 52.25,28 Tanaris]Talk to *Laziphus* \\ Abandon the *Scorpid Hunter* \\ Withdraw your main pet \\ Tick this step off when done \\ (Skip this if you already know Claw (Rank 6) or didn't stable your main pet)[TAR9985-]
 [G 77.78,77.26,100 Thousand Needles]Travel to The Shimmering Flats
 [G 78.06,77.13 Thousand Needles]Talk to *Fizzle Brassbolts* \\ Accept [QA1106 Martek the Exiled]
 [O][L 78.14,77.12 Thousand Needles]Talk to *Wizzle Brassbolts* \\ Turn in [QT1107 Encrusted Tail Fins]

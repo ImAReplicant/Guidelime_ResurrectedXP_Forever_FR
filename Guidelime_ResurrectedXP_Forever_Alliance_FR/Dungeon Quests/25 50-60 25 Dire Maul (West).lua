@@ -11,6 +11,7 @@ Vaincre les gardiens des cinq pylônes pour dissiper le champ de force. Entrer d
 [O]Si vous avez pris *Affaires inachevées chez les Gordok* auprès du capitaine Kromcrush dans Hache-tripes (nord), fouiller *Gantelet de puissance gordok* sur *Le coffre du prince* dans la bibliothèque avant de partir \\ [QC7703,1 Affaires inachevées chez les Gordok]
 [A Alliance]Parler à *Ancienne de Shen'Dralar* \\ Elle se trouve dans Hache-tripes (ouest), sur le pont de la partie supérieure \\ Rendre [QT7461 Folie intérieure] \\ Accepter [QA7877 Le trésor des Shen'dralar]
 [A Alliance]Cliquer sur *Trésor des Shen'dralar* \\ Se trouve là où vous avez tué *Prince Tortheldrin* dans la bibliothèque, sous la rampe qui mène à lui \\ Rendre [QT7877 Le trésor des Shen'dralar]
+[A Mage][A Softcore][O]Parler à *Gardien du savoir Lydros* dans la bibliothèque de Hache-tripes \\ Rendre [QT7463 Rafraîchissement arcanique]
 Cliquer sur *Squelette de Telmius Cherche-Rêve* dans la bibliothèque de Hache-tripes \\ Se trouve à côté de *Gardien du savoir Lydros* \\ [QC7482,1 Légendes elfiques]
 [OC]Se rendre à Feralas
 [G 31.8,44.4 Feralas]Parler à *Erudite Runethorn* \\ *Erudite Runethorn* patrouille un peu dans le fort Plume-de-lune \\ Rendre [QT7482 Légendes elfiques]

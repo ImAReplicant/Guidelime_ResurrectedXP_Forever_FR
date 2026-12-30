@@ -49,4 +49,9 @@ Guidelime.registerGuide([==[
 [G 66.34,45.47 Dustwallow Marsh]Talk to *Morgan Stern* \\ Turn in [QT1204 Mudrock Soup and Bugs]
 [G 66.34,45.47 Dustwallow Marsh]Talk to *Morgan Stern* \\ Accept [QA1258 ... and Bugs]
 [OC][L 68.21,48.62 Dustwallow Marsh]Talk to *Captain Garran Vimes* \\ Turn in [QT1287 The Deserters]
+[A NightElf][OC]If this is an alt character and you have over 90 gold total on your account, send yourself gold and head to Darnassus to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (Skip if you are already in Darnassus) \\ (Skip this if you already know Apprentice Riding)
+[A NightElf][OC][L 55.89,89.46 Teldrassil]Take the purple portal into Darnassus \\ (Only if you are in Teldrassil) \\ (Skip this if you already know Apprentice Riding)
+[A NightElf][OC][L 38.69,15.86 Darnassus]Talk to *Jartsam* \\ [T]Train *Apprentice Riding* \\ (Only if you are in Darnassus)[TAR4753-]
+[A NightElf][OC][L 29.47,41.4 Darnassus]Take the purple portal to Rut'theran Village \\ (Only if you are in Darnassus)
+[A NightElf][OC][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Fly to [F]Desolace \\ (Only if you are in Teldrassil)[TAR3838-]
 ]==], "RestedXP Forever Speedrun (A)")

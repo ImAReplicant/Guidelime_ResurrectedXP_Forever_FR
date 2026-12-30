@@ -9,21 +9,22 @@ Guidelime.registerGuide([==[
 [A Gnome][OC][G 63.8,80.9 Stormwind City]Go to the marked location
 [A Gnome][OC][L 63.8,80.9 Stormwind City]Talk to *Newton* \\ Withdraw the following items from your bank: \\ *Murloc Eyes* \\ *Jennea's Flask*[TAR2456-]
 [OC]Talk to *Newton* \\ Deposit the following items into the bank: \\ *Light Feather* \\ *Letter to Delgren* \\ *Wool Cloth* \\ *Small Egg*[TAR2456-]
-[OC][G 59.66,70.75,8 Stormwind City][G 49.99,83.69,12 Stormwind City]Follow the lime waypoints in order
-[OC][G 49.55,85.87,10 Stormwind City]Jump up onto the torch, then drop down to get under Stormwind \\ With Shadows on "Fair" or "Low", get in the middle of Derek the Dinosaur's feet (the lighter part of the dirt) just before the blue void, then walk straight forward \\ NOTE: There is a small chance of dying using this method. You can also walk to the Mage Tower normally if you wish \\ Shortcut video: https://youtu.be/gV8-wgQEomc \\ Travel toward *Jennea*
+[A Softcore][OC][G 59.66,70.75,8 Stormwind City][G 49.99,83.69,12 Stormwind City]Follow the lime waypoints in order
+[A Softcore][OC][G 49.55,85.87,10 Stormwind City]Jump up onto the torch, then drop down to get under Stormwind \\ With Shadows on "Fair" or "Low", get in the middle of Derek the Dinosaur's feet (the lighter part of the dirt) just before the blue void, then walk straight forward \\ NOTE: There is a small chance of dying using this method. You can also walk to the Mage Tower normally if you wish \\ Shortcut video: https://youtu.be/gV8-wgQEomc \\ Travel toward *Jennea*
+[A Hardcore][OC][G 49.55,85.87,10 Stormwind City]Walk to the Mage Tower in the Mage Quarter \\ Travel toward *Jennea*
 [G 49.55,85.87 Stormwind City]Talk to *Jennea* \\ [T]Train your class spells (Flamestrike) \\ Total Cost: 15s[TAR5497-]
 [OC][L 62.59,74.93 Stormwind City]Talk to *Keldric* through the wall \\ [V]Buy *Lesser Healing Potions* from him (if they're up) \\ (Only if you have at least 14s)[TAR1257-]
 [OC][G 63.54,69.13,12 Stormwind City]Go via this waypoint
 [OC][G 63.88,69.08,10 Stormwind City]Travel toward *Woo Ping*
 [G 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train *Daggers*[TAR11867-]
-[A Human,Gnome,Skyborne][OC][G 63.91,69.96,12 Stormwind City][G 68.75,73.77,20 Stormwind City]Follow the lime waypoints in order
-[A Human,Gnome,Skyborne][OC][G 70.95,72.5,10 Stormwind City]Travel toward *Dungar*
+[A Human,NightElf,Dwarf,Gnome,Skyborne][OC][G 63.91,69.96,12 Stormwind City][G 68.75,73.77,20 Stormwind City]Follow the lime waypoints in order
+[A Human,NightElf,Dwarf,Gnome,Skyborne][OC][G 70.95,72.5,10 Stormwind City]Travel toward *Dungar*
 [A Human][G 70.95,72.5 Stormwind City]Talk to *Dungar* \\ Turn in [QT6261 Dungar Longdrink] \\ Accept [QA6285 Return to Lewis]
-[A Human][OC][L 70.95,72.5 Stormwind City]Talk to *Dungar* \\ Fly to [F]Westfall[TAR352-]
-[A Gnome,Skyborne][G 70.95,72.5 Stormwind City]Talk to *Dungar* \\ Get the [P Stormwind City] flight path[TAR352-]
-[A Gnome,Skyborne][OC][G 70.7,75.1,12 Stormwind City]Go via this waypoint
-[A Gnome,Skyborne][OC][G 70.14,82.92,40 Stormwind City]Drop down to the ledge below *Dungar*
-[A Gnome,Skyborne][OC][G 32.1,50.32,40 Elwynn Forest]Exit Stormwind
+[A Human][L 70.95,72.5 Stormwind City][G 58,36,450 Westfall]Talk to *Dungar* \\ Fly to [F Westfall][TAR352-]
+[A NightElf,Dwarf,Gnome,Skyborne][G 70.95,72.5 Stormwind City]Talk to *Dungar* \\ Get the [P Stormwind City] flight path[TAR352-]
+[A NightElf,Dwarf,Gnome,Skyborne][OC][G 70.7,75.1,12 Stormwind City]Go via this waypoint
+[A NightElf,Dwarf,Gnome,Skyborne][OC][G 70.14,82.92,40 Stormwind City]Drop down to the ledge below *Dungar*
+[A NightElf,Dwarf,Gnome,Skyborne][OC][G 32.1,50.32,40 Elwynn Forest]Exit Stormwind
 [A Gnome][G 28.98,61.5 Elwynn Forest]Use *Jennea's Flask* at the waterfall \\ This has a 5 second cast time \\ [QC1861,1 Mirror Lake][UI7207-]
 [G 59.95,19.35 Westfall][G 59.91,19.41 Westfall]Talk to *Farmer Furlbrow* and *Verna* \\ Accept [QA64 The Forgotten Heirloom] \\ Accept [QA109 Report to Gryan Stoutmantle] \\ Accept [QA36 Westfall Stew] \\ Accept [QA151 Poor Old Blanchy]
 [A Gnome][OC]Open the *Sacks of Oats* on the ground. Loot them for *Handfuls of Oats* \\ This has a 5 second cast time \\ [QC151,1 Poor Old Blanchy]
@@ -78,8 +79,9 @@ Guidelime.registerGuide([==[
 [OC]Start spam casting *Conjure Water r2* to conjure as much water as possible before taking the flight
 [OC][G 56.56,52.64 Westfall]Go to the marked location
 [OC][L 56.56,52.64 Westfall]Talk to *Thor* \\ Fly to [F]Stormwind[TAR523-]
-[OC][G 59.66,70.75,8 Stormwind City][G 49.99,83.69,12 Stormwind City]Follow the lime waypoints in order
-[OC][G 49.55,85.87,10 Stormwind City]Jump up onto the torch, then drop down to get under Stormwind \\ With Shadows on "Fair" or "Low", get in the middle of Derek the Dinosaur's feet (the lighter part of the dirt) just before the blue void, then walk straight forward \\ NOTE: There is a small chance of dying using this method. You can also walk to the Mage Tower normally if you wish \\ Shortcut video: https://youtu.be/gV8-wgQEomc \\ Travel toward *Jennea*
+[A Softcore][OC][G 59.66,70.75,8 Stormwind City][G 49.99,83.69,12 Stormwind City]Follow the lime waypoints in order
+[A Softcore][OC][G 49.55,85.87,10 Stormwind City]Jump up onto the torch, then drop down to get under Stormwind \\ With Shadows on "Fair" or "Low", get in the middle of Derek the Dinosaur's feet (the lighter part of the dirt) just before the blue void, then walk straight forward \\ NOTE: There is a small chance of dying using this method. You can also walk to the Mage Tower normally if you wish \\ Shortcut video: https://youtu.be/gV8-wgQEomc \\ Travel toward *Jennea*
+[A Hardcore][OC][G 49.55,85.87,10 Stormwind City]Walk to the Mage Tower in the Mage Quarter \\ Travel toward *Jennea*
 [G 49.55,85.87 Stormwind City]Talk to *Jennea* \\ [T]Train your class spells (Fireball r4) \\ Total Cost: 18s
 [A Gnome][G 49.55,85.87 Stormwind City]Talk to *Jennea* \\ Turn in [QT1861 Mirror Lake] (choose reward 1)
 [OC][G 48.1,88.23,10 Stormwind City][G 49.01,87.82,10 Stormwind City][G 49.44,86.81,8 Stormwind City][G 45.72,87.56,15 Stormwind City][G 43.76,85.89,15 Stormwind City][G 44.49,87.5,10 Stormwind City][G 44.93,86.82,8 Stormwind City]Follow the lime waypoints in order

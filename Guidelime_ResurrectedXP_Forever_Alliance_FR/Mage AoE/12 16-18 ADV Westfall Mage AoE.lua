@@ -9,21 +9,22 @@ Guidelime.registerGuide([==[
 [A Gnome][OC][G 63.8,80.9 Stormwind City]Aller à l'endroit indiqué
 [A Gnome][OC][L 63.8,80.9 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Yeux de murloc* \\ *Flasque de Jennea*[TAR2456-]
 [OC]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ *Plume légère* \\ *Lettre à Delgren* \\ *Etoffe de laine* \\ *Petit œuf*[TAR2456-]
-[OC][G 59.66,70.75,8 Stormwind City][G 49.99,83.69,12 Stormwind City]Suivre les points de passage lime dans l'ordre
-[OC][G 49.55,85.87,10 Stormwind City]Sauter sur la torche, puis descendre pour passer sous Hurlevent \\ Avec les ombres sur « Moyen » ou « Bas », se placer au milieu des pieds de Derek le dinosaure (la partie la plus claire de la terre) juste avant le vide bleu, puis avancer tout droit \\ NOTE : cette méthode comporte un petit risque de mourir. Vous pouvez aussi aller normalement à la tour des mages si vous préférez \\ Vidéo du raccourci : https://youtu.be/gV8-wgQEomc \\ Se diriger vers *Jennea Cannon*
+[A Softcore][OC][G 59.66,70.75,8 Stormwind City][G 49.99,83.69,12 Stormwind City]Suivre les points de passage lime dans l'ordre
+[A Softcore][OC][G 49.55,85.87,10 Stormwind City]Sauter sur la torche, puis descendre pour passer sous Hurlevent \\ Avec les ombres sur « Moyen » ou « Bas », se placer au milieu des pieds de Derek le dinosaure (la partie la plus claire de la terre) juste avant le vide bleu, puis avancer tout droit \\ NOTE : cette méthode comporte un petit risque de mourir. Vous pouvez aussi aller normalement à la tour des mages si vous préférez \\ Vidéo du raccourci : https://youtu.be/gV8-wgQEomc \\ Se diriger vers *Jennea Cannon*
+[A Hardcore][OC][G 49.55,85.87,10 Stormwind City]Aller à la tour des mages du quartier des mages \\ Se diriger vers *Jennea Cannon*
 [G 49.55,85.87 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe (Frappe de flammes) \\ Coût total : 15s[TAR5497-]
 [OC][L 62.59,74.93 Stormwind City]Parler à *Keldric Boucher* à travers le mur \\ [V]Acheter *Potions de soins inférieures* chez lui (s'ils sont en stock) \\ (uniquement si vous avez au moins 14 pièces d'argent)[TAR1257-]
 [OC][G 63.54,69.13,12 Stormwind City]Passer par ce point de passage
 [OC][G 63.88,69.08,10 Stormwind City]Se diriger vers *Woo Ping*
 [G 63.88,69.08 Stormwind City]Parler à *Woo Ping* \\ [T]Apprendre *Dagues*[TAR11867-]
-[A Human,Gnome,Skyborne][OC][G 63.91,69.96,12 Stormwind City][G 68.75,73.77,20 Stormwind City]Suivre les points de passage lime dans l'ordre
-[A Human,Gnome,Skyborne][OC][G 70.95,72.5,10 Stormwind City]Se diriger vers *Dungar Grangodet*
+[A Human,NightElf,Dwarf,Gnome,Skyborne][OC][G 63.91,69.96,12 Stormwind City][G 68.75,73.77,20 Stormwind City]Suivre les points de passage lime dans l'ordre
+[A Human,NightElf,Dwarf,Gnome,Skyborne][OC][G 70.95,72.5,10 Stormwind City]Se diriger vers *Dungar Grangodet*
 [A Human][G 70.95,72.5 Stormwind City]Parler à *Dungar Grangodet* \\ Rendre [QT6261 Dungar Longdrink] \\ Accepter [QA6285 Aller voir Lewis]
-[A Human][OC][L 70.95,72.5 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F]Marche de l'Ouest[TAR352-]
-[A Gnome,Skyborne][G 70.95,72.5 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le [P Stormwind City] point de vol[TAR352-]
-[A Gnome,Skyborne][OC][G 70.7,75.1,12 Stormwind City]Passer par ce point de passage
-[A Gnome,Skyborne][OC][G 70.14,82.92,40 Stormwind City]Descendre sur le rebord en dessous de *Dungar Grangodet*
-[A Gnome,Skyborne][OC][G 32.1,50.32,40 Elwynn Forest]Sortir de Hurlevent
+[A Human][L 70.95,72.5 Stormwind City][G 58,36,450 Westfall]Parler à *Dungar Grangodet* \\ Prendre le vol vers [F Colline des sentinelles][TAR352-]
+[A NightElf,Dwarf,Gnome,Skyborne][G 70.95,72.5 Stormwind City]Parler à *Dungar Grangodet* \\ Prendre le [P Stormwind City] point de vol[TAR352-]
+[A NightElf,Dwarf,Gnome,Skyborne][OC][G 70.7,75.1,12 Stormwind City]Passer par ce point de passage
+[A NightElf,Dwarf,Gnome,Skyborne][OC][G 70.14,82.92,40 Stormwind City]Descendre sur le rebord en dessous de *Dungar Grangodet*
+[A NightElf,Dwarf,Gnome,Skyborne][OC][G 32.1,50.32,40 Elwynn Forest]Sortir de Hurlevent
 [A Gnome][G 28.98,61.5 Elwynn Forest]Utiliser *Flasque de Jennea* à la cascade \\ Sort de 5 secondes d'incantation \\ [QC1861,1 Le lac Miroir][UI7207-]
 [G 59.95,19.35 Westfall][G 59.91,19.41 Westfall]Parler à *Froncebouille le fermier* et *Verna* \\ Accepter [QA64 Le cadeau oublié] \\ Accepter [QA109 Aller voir Gryan Stoutmantle] \\ Accepter [QA36 Le ragoût de la marche de l'Ouest] \\ Accepter [QA151 Pauvre Vieille Blanchy !]
 [A Gnome][OC]Ouvrir *Sacs d'avoine* au sol. Les fouiller pour *Poignées d'avoine* \\ Sort de 5 secondes d'incantation \\ [QC151,1 Pauvre Vieille Blanchy !]
@@ -78,8 +79,9 @@ Guidelime.registerGuide([==[
 [OC]Commencer à spammer *Invocation d'eau r2* pour invoquer autant d'eau que possible avant de prendre le vol
 [OC][G 56.56,52.64 Westfall]Aller à l'endroit indiqué
 [OC][L 56.56,52.64 Westfall]Parler à *Thor* \\ Prendre le vol vers [F]Hurlevent[TAR523-]
-[OC][G 59.66,70.75,8 Stormwind City][G 49.99,83.69,12 Stormwind City]Suivre les points de passage lime dans l'ordre
-[OC][G 49.55,85.87,10 Stormwind City]Sauter sur la torche, puis descendre pour passer sous Hurlevent \\ Avec les ombres sur « Moyen » ou « Bas », se placer au milieu des pieds de Derek le dinosaure (la partie la plus claire de la terre) juste avant le vide bleu, puis avancer tout droit \\ NOTE : cette méthode comporte un petit risque de mourir. Vous pouvez aussi aller normalement à la tour des mages si vous préférez \\ Vidéo du raccourci : https://youtu.be/gV8-wgQEomc \\ Se diriger vers *Jennea Cannon*
+[A Softcore][OC][G 59.66,70.75,8 Stormwind City][G 49.99,83.69,12 Stormwind City]Suivre les points de passage lime dans l'ordre
+[A Softcore][OC][G 49.55,85.87,10 Stormwind City]Sauter sur la torche, puis descendre pour passer sous Hurlevent \\ Avec les ombres sur « Moyen » ou « Bas », se placer au milieu des pieds de Derek le dinosaure (la partie la plus claire de la terre) juste avant le vide bleu, puis avancer tout droit \\ NOTE : cette méthode comporte un petit risque de mourir. Vous pouvez aussi aller normalement à la tour des mages si vous préférez \\ Vidéo du raccourci : https://youtu.be/gV8-wgQEomc \\ Se diriger vers *Jennea Cannon*
+[A Hardcore][OC][G 49.55,85.87,10 Stormwind City]Aller à la tour des mages du quartier des mages \\ Se diriger vers *Jennea Cannon*
 [G 49.55,85.87 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de classe (Boule de feu r4) \\ Coût total : 18s
 [A Gnome][G 49.55,85.87 Stormwind City]Parler à *Jennea Cannon* \\ Rendre [QT1861 Le lac Miroir] (choisir la récompense 1)
 [OC][G 48.1,88.23,10 Stormwind City][G 49.01,87.82,10 Stormwind City][G 49.44,86.81,8 Stormwind City][G 45.72,87.56,15 Stormwind City][G 43.76,85.89,15 Stormwind City][G 44.49,87.5,10 Stormwind City][G 44.93,86.82,8 Stormwind City]Suivre les points de passage lime dans l'ordre

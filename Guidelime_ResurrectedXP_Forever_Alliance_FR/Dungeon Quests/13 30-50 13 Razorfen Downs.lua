@@ -6,7 +6,7 @@ Guidelime.registerGuide([==[
 [OC]Vous allez maintenant faire les souilles de Tranchebauge. Commencer à chercher un groupe en voyageant vers le donjon
 [OC]Se rendre aux Tarides
 [G 49.01,94.94 The Barrens]Parler à *Myriam Moonsinger* \\ Accepter [QA6626 L'hôte du mal]
-[G 48.23,92.31,70 The Barrens]Tuer *Gardes de guerre de Tranchebauge*, *Tisseurs d'épines de Tranchebauge* et *Sectateurs de la Tête de Mort* \\ Cette quête se valide à l'extérieur de l'instance \\ [QC6626,1 L'hôte du mal] \\ [QC6626,2 L'hôte du mal] \\ [QC6626,3 L'hôte du mal]
+[G 48.23,92.31,70 The Barrens]Tuer *Gardes de guerre de Tranchebauge*, *Tisseurs d'épines de Tranchebauge* et *Sectateurs de la Tête de Mort* \\ Cette quête se termine hors de l'instance. Ce sont des élites de niveau 33-34, prévoir un groupe \\ [QC6626,1 L'hôte du mal] \\ [QC6626,2 L'hôte du mal] \\ [QC6626,3 L'hôte du mal]
 [G 49.01,94.94 The Barrens]Parler à *Myriam Moonsinger* \\ Rendre [QT6626 L'hôte du mal]
 [OC][G 49.26,93.08,30 The Barrens]Passer par ce point de passage
 [OC][G 50.88,92.88 The Barrens]Entrer dans les Souilles de Tranchebauge

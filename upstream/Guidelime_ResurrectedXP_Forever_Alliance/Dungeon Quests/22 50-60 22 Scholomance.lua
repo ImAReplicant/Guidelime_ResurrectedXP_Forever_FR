@@ -6,7 +6,6 @@ Guidelime.registerGuide([==[
 [A IT13704<1][OC]You or somebody in your party must have the *Skeleton Key* to enter Scholomance (a Rogue with 300 lockpicking can also open the door) \\ To earn your own key, follow Commander Ashlam Valorfist's quests at Chillwind Camp in the Western Plaguelands.
 [OC]Travel to Light's Hope Chapel in Eastern Plaguelands
 [G 71.66,49.94 Eastern Plaguelands]Talk to *Betina Bigglezink* \\ Accept [QA5529 Plagued Hatchlings]
-[OC][L 71.8,48.52 Eastern Plaguelands]Talk to *Jessica Chambers* \\ Set your Hearthstone to [S Light's Hope Chapel] \\ (Skip this if your Hearthstone is already set to Light's Hope Chapel)[TAR16256-]
 [OC]Travel to Western Plaguelands
 [G 43.4,83.6 Western Plaguelands]Talk to *Weldon Barov* \\ Accept [QA5343 Barov Family Fortune]
 [OC]Travel to the Scholomance entrance
@@ -34,7 +33,8 @@ Loot the *Deeds* throughout Scholomance \\ *The Deed to Southshore* is located i
 [O]Use the *Soulbound Keepsake* on *Ras Frostwhisper* \\ (Return run: only if you are on *The Lich, Ras Frostwhisper*) \\ Kill *Ras Frostwhisper* inside Scholomance. Loot him for his *Head* \\ [QC5466,1 The Lich, Ras Frostwhisper][UI13752-]
 [O][G 70.22,73.71,50 Western Plaguelands][G 70.54,73.99 Western Plaguelands]Return to *Magistrate Marduke* outside the instance \\ Equip the *Spectral Essence* to see him. If you lost it, ask *Eva Sarkhoff* for another \\ Talk to *Magistrate Marduke* \\ Turn in [QT5466 The Lich, Ras Frostwhisper][UI13544-]
 [G 43.4,83.6 Western Plaguelands]Talk to *Weldon Barov* \\ Turn in [QT5343 Barov Family Fortune]
-[OC]Hearth to [H Light's Hope Chapel] \\ (Only if your Hearthstone is ready)
+[OC][G 42.92,85.06 Western Plaguelands]Go to the marked location
+[OC][L 42.92,85.06 Western Plaguelands]Talk to *Bibilfaz Featherwhistle* \\ Fly to [F]Eastern Plaguelands[TAR12596-]
 [OC]Travel to Light's Hope Chapel in Eastern Plaguelands
 [G 71.66,49.94 Eastern Plaguelands]Talk to *Betina Bigglezink* \\ Turn in [QT5529 Plagued Hatchlings]
 [A IT13920]Use the *Healthy Dragon Scale* to accept [QA5582 Healthy Dragon Scale] \\ Talk to *Betina Bigglezink* \\ Turn in [QT5582 Healthy Dragon Scale]

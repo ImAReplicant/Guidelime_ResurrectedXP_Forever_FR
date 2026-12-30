@@ -10,15 +10,14 @@ Guidelime.registerGuide([==[
 [G 52.71,45.92 Tanaris]Talk to *Marvon Rivetseeker* \\ Turn in [QT3444 The Stone Circle]
 [L 51.01,29.34 Tanaris][TAR7823-]Talk to *Bera Stonehammer* \\ Fly to Un'Goro [F Marshal's Refuge]
 [G 43.95,7.14 Un'Goro Crater][G 43.89,7.24 Un'Goro Crater]Talk to *Williden Marshal* and *Hol'anyee Marshal* \\ Accept [QA3881 Expedition Salvation] \\ Accept [QA3883 Alien Ecology]
-[A IT11186>6][G 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Accept [QA4284 Crystals of Power] \\ Turn in [QT4284 Crystals of Power] \\ (Only if you have 7 Green Power Crystal: otherwise tick it off) \\ (Only if you have 7 Blue Power Crystal: otherwise tick it off) \\ (Only if you have 7 Yellow Power Crystal: otherwise tick it off)
-[O][L 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Accept [QA4285 The Northern Pylon] \\ Accept [QA4287 The Eastern Pylon] \\ Accept [QA4288 The Western Pylon]
+[G 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Accept [QA4285 The Northern Pylon] \\ Accept [QA4287 The Eastern Pylon] \\ Accept [QA4288 The Western Pylon]
+[A IT11186>6][OC][L 41.92,2.7 Un'Goro Crater]If you already have 7 of each *Power Crystal*, talk to *J.D. Collie* \\ Accept [QA4284 Crystals of Power] \\ Turn in [QT4284 Crystals of Power]
 [G 43.5,7.5 Un'Goro Crater]Talk to *Spark Nilminer* \\ Accept [QA3882 Roll the Bones]
 [G 43.53,8.44 Un'Goro Crater]Click the *Wanted Poster* \\ Accept [QA4501 Beware of Pterrordax]
 [G 43.61,8.5 Un'Goro Crater]Talk to *Spraggle Frock* \\ Accept [QA4492 Lost!]
 [G 44.23,11.58 Un'Goro Crater]Talk to *Shizzle* \\ Accept [QA4503 Shizzle's Flyer]
 [OC][L 45.5,24.5 Un'Goro Crater]Loot *Power Crystals* on the ground \\ Complete this now if you haven't done so already. They are scattered on the ground throughout Un'Goro \\ Collect [CI11186,7] \\ Collect [CI11185,7] \\ Collect [CI11184,7] \\ Collect [CI11188,7] \\ (Skip if you already turned in Crystals of Power)
-[A IT11186>6][G 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Accept [QA4284 Crystals of Power] \\ Turn in [QT4284 Crystals of Power] \\ (Only if you have 7 Green Power Crystal: otherwise tick it off) \\ (Only if you have 7 Blue Power Crystal: otherwise tick it off) \\ (Only if you have 7 Yellow Power Crystal: otherwise tick it off)
-[O][L 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Accept [QA4285 The Northern Pylon] \\ Accept [QA4287 The Eastern Pylon] \\ Accept [QA4288 The Western Pylon]
+[A IT11186>6][G 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Accept [QA4284 Crystals of Power] \\ Turn in [QT4284 Crystals of Power] \\ Tick this step if you don't have 7 of each *Power Crystal*.
 [OC]While traveling, hunt *Diemetradons and Young Diemetradons* for *Dinosaur Bones* for *Roll the Bones* or scales for *Shizzle's Flyer*. Hunt *Pterrordaxes and Fledgling Pterrordaxes* for the flyer's *Webbed Pterrordax Scales*. [QC3882 Roll the Bones][QC4503 Shizzle's Flyer]
 [G 56.5,12.49 Un'Goro Crater]Click the *Northern Crystal Pylon* \\ [QC4285,1 The Northern Pylon]
 [OC]As you cross the eastern crater, loot *Dinosaur Bones* for *Roll the Bones* and dinosaur scales for *Shizzle's Flyer*. Hunt Diemetradons for bones and scales, or Pterrordaxes for their scales. [QC3882 Roll the Bones][QC4503 Shizzle's Flyer]
@@ -33,12 +32,11 @@ Guidelime.registerGuide([==[
 [OR][G 79.93,49.9 Un'Goro Crater]Use the *Preserved Threshadon Meat* on the stone-slab, then use the *Preserved Pheromone Mixture* on it to summon *Lar'korwi* \\ Kill *Lar'korwi*. Loot him for his *Head* \\ [QC4292,1 The Bait for Lar'korwi][CI11510,1-][UI11568-][UI11569-][UI11570-]
 [OC]On your way to Torwa, hunt Diemetradons for bones or scales and Pterrordaxes for scales if you still need them. [QC3882 Roll the Bones][QC4503 Shizzle's Flyer]
 [G 71.64,75.96 Un'Goro Crater]Talk to *Torwa Pathfinder* \\ Turn in [QT4289 The Apes of Un'Goro] \\ Accept [QA4301 The Mighty U'cha] \\ Turn in [QT4292 The Bait for Lar'korwi]
-[A IT280459][G 71.64,75.96 Un'Goro Crater]Talk to *Torwa Pathfinder* \\ Use the *Crystal Infused Scale* to start the quest \\ Accept [QA87494 Microcrystal Contamination] \\ Turn in [QT87494 Microcrystal Contamination][UI280459-]
 [OC]As you approach Torwa's camp, gather any missing bones or scales from Diemetradons and Pterrordaxes. [QC3882 Roll the Bones][QC4503 Shizzle's Flyer]
 [G 71.64,75.96 Un'Goro Crater]Talk to *Torwa Pathfinder* \\ Accept [QA87492 Uncanny Crystal]
 [G 66.17,75.16 Un'Goro Crater]Loot the *Damaged Blue Crystal* on the ground \\ [QC87492,1 Uncanny Crystal]
 [OC]Kill *Diemetradons* and *Young Diemetradons*. Loot them for their *Dinosaur Bones* and *Webbed Diemetradon Scales* \\ [QC3882,1 Roll the Bones] \\ [QC4503,1 Shizzle's Flyer]
-[G 44.3,90.4,40 Un'Goro Crater]Kill *Pterrordaxes*. Loot them for their *Webbed Pterrordax Scales* \\ You don't need to collect all *Webbed Pterrordax Scales* right now \\ [QC4501,1 Beware of Pterrordax] \\ *Shizzle's Flyer*
+[G 44.3,90.4,40 Un'Goro Crater]Kill *Pterrordaxes*. Loot them for their *Webbed Pterrordax Scales* \\ You don't need to collect all *Webbed Pterrordax Scales* right now \\ [QC4501,1 Beware of Pterrordax]
 [OC][G 49.93,81.7,70 Un'Goro Crater]Enter The Slithering Scar Hive
 [O]Inside the hive, kill *Gorishi* for their *Gorishi Scent Gland* if you are on *Bungle in the Jungle*. If you are on *Alien Ecology*, use the *Unused Scraping Vial* in the circular hatchery room with the hanging larval spawns. \\ [QC4496,1 Bungle in the Jungle][QC3883,1-]
 [G 48.67,85.32 Un'Goro Crater]Enter The Slithering Scar Hive \\ Use the *Unused Scraping Vial* in the centre of the circular hatchery room with the hanging larval spawns \\ [QC3883,1 Alien Ecology][UI11132-]

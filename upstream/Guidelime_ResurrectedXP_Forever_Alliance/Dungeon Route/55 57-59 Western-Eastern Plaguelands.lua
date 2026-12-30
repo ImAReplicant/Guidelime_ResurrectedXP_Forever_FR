@@ -1,6 +1,6 @@
 Guidelime.registerGuide([==[
 [N 57-59 Western/Eastern Plaguelands][GL OFF]
-[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
+[D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime. This chapter is not offered by the default route, which goes through 57-58 Western Plaguelands and 58-60 Mount Hyjal. It is the alternate without Mount Hyjal.]
 [GA Alliance]
 [NX 59-59 Winterspring/Silithus part 1]
 [L 55.49,47.73 Ironforge][TAR1573-]Talk to *Gryth Thurden* \\ Fly to [F Southshore]
@@ -11,7 +11,7 @@ Guidelime.registerGuide([==[
 [O][L 15.3,73.93 Alterac Mountains]Talk to *Archmage Lan'dalock* \\ Turn in [QT96772 The Dragon's Journal]
 [O][L 18.51,65.66 Alterac Mountains]Talk to *Arille Azuregaze* \\ Turn in [QT96609 A Taste of Home]
 [A Hardcore][OC][G 49.34,52.27 Hillsbrad Foothills]Go to the marked location \\ (Skip if you are already in Ravenholdt Manor)
-[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Talk to *Darla Harris* \\ Fly to [F]Western Plaguelands \\ (Skip if you are already in Ravenholdt Manor)[TAR2432-]
+[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Talk to *Darla Harris* \\ Fly to [F Western Plaguelands] \\ (Skip if you are already in Ravenholdt Manor)[TAR2432-]
 [A Softcore][OC][G 42.7,84.03 Western Plaguelands]Travel to Western Plaguelands
 [G 42.7,84.03 Western Plaguelands]Talk to *Commander Ashlam Valorfist* \\ Accept [QA5092 Clear the Way] \\ (Requires turning in one of the three capital *A Call to Arms: The Plaguelands!* breadcrumbs, Stormwind, Ironforge or Darnassus, first)
 [G 42.97,83.55 Western Plaguelands]Talk to *Argent Officer Pureheart* \\ Turn in [QT6028 The Everlook Report]

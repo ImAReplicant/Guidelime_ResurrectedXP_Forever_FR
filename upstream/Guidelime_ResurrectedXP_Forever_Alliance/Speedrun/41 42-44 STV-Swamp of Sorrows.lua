@@ -3,6 +3,8 @@ Guidelime.registerGuide([==[
 [D RestedXP Forever speedrun route (no dungeons), 1-60. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 44-45 Riverglades]
+[A Hunter][OC][L 69.87,82.89 Ironforge]Talk to *Regnus Thundergranite* \\ [T]Train your class spells \\ (Skip if you are already level 42 or higher)[TAR5117-]
+[A Hunter][O][L 70.86,85.84 Ironforge]After your class spells, talk to *Belia Thundergranite* \\ Ensure your pets *Frost Resistance* is maxed \\ (Skip if you are already level 42 or higher) \\ Tick this step when you are done or if you skip it.[TAR10090-]
 [OC][G 35.9,60.17 Ironforge]Go to the marked location
 [OC][L 35.9,60.17 Ironforge]Talk to *Bailey Stonemantle* \\ Withdraw the following items from your bank: \\ *Kravel's Scheme* \\ *Sample Elven Gem* \\ *Perenolde Tiara* (If you have it) \\ *Tomes of Alterac* (If you have it)[TAR2461-]
 [A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells[TAR258098-]
@@ -13,8 +15,6 @@ Guidelime.registerGuide([==[
 [A Warlock][G 51.1,8.7,15 Ironforge][G 50.34,5.66 Ironforge]Talk to *Briarthorn* \\ [T]Train your class spells[TAR5172-]
 [A Warlock][G 53.2,7.8,15 Ironforge][G 52.7,6.07 Ironforge]Talk to *Jubahl Corpseseeker* \\ [V]Buy *Grimoires* for your pets[TAR6382-]
 [A Warrior][G 65.9,88.41 Ironforge]Talk to *Bilban Tosslespanner* \\ [T]Train your class spells[TAR5114-]
-[A Hunter][OC][L 69.87,82.89 Ironforge]Talk to *Regnus Thundergranite* \\ [T]Train your class spells \\ (Skip if you are already level 42 or higher)[TAR5117-]
-[A Hunter][OC][L 70.86,85.84 Ironforge]Talk to *Belia Thundergranite* \\ [T]Ensure your pets *Frost Resistance* is maxed \\ (Skip if you are already level 42 or higher)[TAR10090-]
 [A Hunter][A IT11307<1][G 71.6,66.6 Ironforge]Talk to *Skolmin Goldfury* inside, on the upper level \\ Check if *Skolmin* has a *Massive Longbow* in stock (it's a limited supply item, he won't always have it). If he has one, buy it. It is a VERY POWERFUL level 42+ weapon \\ Restock on *Jagged Arrows* if needed \\ Skip this step if he doesn't have one \\ Collect [CI11307,1] \\ (Only if this is an upgrade for your current gear: otherwise tick it off)[TAR5122-]
 [A Mage][OC]Teleport to Stormwind
 [A Mage][G 48.71,87.62 Stormwind City]Talk to *High Sorcerer Andromath* \\ Accept [QA1477 Vital Supplies]
@@ -23,14 +23,13 @@ Guidelime.registerGuide([==[
 [OC][G 76.94,47.83 Stormwind City]Talk to *Count Remington Ridgewell* \\ Turn in [QT543 The Perenolde Tiara]
 [G 77.07,30.21 Stormwind City]Talk to *Milton Sheaf* \\ Turn in [QT542 Return to Milton]
 [A Hunter][OC][L 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* inside \\ [T]Train your pet spells \\ (From level 42)[TAR2879-]
-[A Hunter][OC][L 67.35,36.25 Stormwind City]Talk to *Einris Brightspear* inside \\ [T]Train your class spells \\ (From level 42)[TAR5515-]
+[A Hunter][O][L 67.35,36.25 Stormwind City]After your pet spells, talk to *Einris Brightspear* inside \\ Train your class spells \\ (From level 42) \\ Tick this step when you are done or if you skip it.[TAR5515-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 49.03,88.29,15 Stormwind City]Travel towards *High Sorcerer Andromath* in the Mage Tower
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 48.71,87.62 Stormwind City]Talk to *High Sorcerer Andromath* \\ Accept [QA1477 Vital Supplies]
 [A Hunter][A IT11307<1][G 58.52,69.01 Stormwind City]Talk to *Frederick Stover* inside, on the upper level \\ Check if *Frederick* has a *Massive Longbow* in stock (it's a limited supply item, he won't always have it). If he has one, buy it. It is a VERY POWERFUL level 42+ weapon \\ Restock on *Jagged Arrows* if needed \\ Skip this step if he doesn't have one \\ Collect [CI11307,1] \\ (Only if this is an upgrade for your current gear: otherwise tick it off)[TAR1298-]
-[OC][G 63.83,80.96 Stormwind City][G 61.16,70.68 Stormwind City]Go to the marked location \\ (Auction House)
-[L 63.83,80.96 Stormwind City][L 61.16,70.68 Stormwind City]Check your bank for any missing *Green Hills of Stranglethorn - Pages* and buy any that you still need from the Auction House \\ Chapter.1 requires: Pages 1,4,6,8 \\ Chapter.2 requires: Pages 10,11,14,16 \\ Chapter.3 requires: Pages 18,20,21,24 \\ Chapter.4 requires: Pages 25,26,27 \\ Place any newly bought Pages into your bank. Skip this step if you aren't able to acquire them[TAR2456-][TAR15659-]
+[O][L 63.83,80.96 Stormwind City][L 61.16,70.68 Stormwind City]Check your bank for any missing *Green Hills of Stranglethorn - Pages* and buy any that you still need from the Auction House \\ Chapter.1 requires: Pages 1,4,6,8 \\ Chapter.2 requires: Pages 10,11,14,16 \\ Chapter.3 requires: Pages 18,20,21,24 \\ Chapter.4 requires: Pages 25,26,27 \\ Place any newly bought Pages into your bank. Tick this step off when you are done or if you aren't able to acquire them[TAR2456-][TAR15659-]
 [L 71.29,72.23 Stormwind City][TAR352-]Talk to *Dungar Longdrink* \\ Fly to [F Booty Bay]
-[OC][L 26.94,77.21 Stranglethorn Vale]Talk to *Krazek* up stairs \\ Turn in [QT1116 Dream Dust in the Swamp]
+[A IT5803>9][O][L 26.94,77.21 Stranglethorn Vale]Talk to *Krazek* up stairs \\ Turn in [QT1116 Dream Dust in the Swamp]
 [A IT4278>3][G 26.94,77.21 Stranglethorn Vale]Talk to *Krazek* \\ Accept [QA627 Favor for Krazek] \\ Turn in [QT627 Favor for Krazek] \\ Accept [QA622 Return to Corporal Kaleb]
 [O][G 26.94,77.21 Stranglethorn Vale]Talk to *Krazek* \\ Accept [QA622 Return to Corporal Kaleb]
 [G 27,77.12 Stranglethorn Vale]Talk to *Kebok* \\ Accept [QA209 Skullsplitter Tusks]
@@ -68,7 +67,7 @@ Guidelime.registerGuide([==[
 [OC][G 46.3,7.61,30 Stranglethorn Vale]Enter The Stockpile (Kurzen's Cave)
 Kill *Kurzen Elites* and *Kurzen Subchiefs* \\ Kill *Colonel Kurzen*. Loot him for his *Head* \\ If you can't kill *Colonel Kurzen* skip this step \\ [QC202,1 Colonel Kurzen] \\ [QC202,2 Colonel Kurzen] \\ [QC202,3 Colonel Kurzen]
 [G 37.83,3.56 Stranglethorn Vale]Talk to *Brother Nimetz* \\ Turn in [QT205 Troll Witchery]
-[OC][G 38.04,3.01 Stranglethorn Vale]Talk to *Lieutenant Doren* \\ Turn in [QT202 Colonel Kurzen]
+[O][L 38.04,3.01 Stranglethorn Vale]Talk to *Lieutenant Doren* \\ Turn in [QT202 Colonel Kurzen]
 [OC][L 37.74,3.3 Stranglethorn Vale]Talk to *Corporal Kaleb* \\ Turn in [QT622 Return to Corporal Kaleb]
 [G 35.56,10.55 Stranglethorn Vale]Talk to *Sir S. J. Erlgadin* \\ Turn in [QT193 Panther Mastery]
 [G 35.66,10.81 Stranglethorn Vale]Talk to *Hemet Nesingwary* \\ Turn in [QT196 Raptor Mastery]
@@ -81,18 +80,17 @@ Kill *Kurzen Elites* and *Kurzen Subchiefs* \\ Kill *Colonel Kurzen*. Loot him f
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage][OC]Pay close attention to your Breath Bar while underwater \\ *Gazban* can cast *Frost Nova*
 [OC][L 24.96,23.59 Stranglethorn Vale]Use *Catelyn's Blade* on the *Altar of the Tides* underwater to summon *Gazban*[UI4027-]
 [G 24.96,23.59 Stranglethorn Vale]Kill *Gazban*. Loot him for the *Stone of the Tides* \\ [QC611,1 The Curse of the Tides] \\ (Only if you are on The Curse of the Tides: otherwise tick it off)
-[A Warrior,Rogue][OC]Hearth to [H Booty Bay] \\ Buy food if needed
-[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Hearth to [H Booty Bay] \\ Buy food/water if needed
+[A Warrior,Rogue][O]Hearth to [H Booty Bay] \\ Buy food if needed \\ Tick this step off if you travel on foot
+[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][O]Hearth to [H Booty Bay] \\ Buy food/water if needed \\ Tick this step off if you travel on foot
 [O][L 27.12,77.21 Stranglethorn Vale]Talk to *Crank Fizzlebub* \\ Turn in [QT600 Venture Company Mining]
 [A Warlock][G 26.92,77.35 Stranglethorn Vale]Talk to *Deeg* \\ Accept [QA587 Up to Snuff]
 [A Warlock][G 27,77.12 Stranglethorn Vale]Talk to *Kebok* \\ Turn in [QT209 Skullsplitter Tusks]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Druid][G 27,77.12 Stranglethorn Vale]Talk to *Kebok* \\ Turn in [QT209 Skullsplitter Tusks]
 [G 27.17,77.01 Stranglethorn Vale]Talk to *Fleet Master Seahorn* \\ Accept [QA604 The Bloodsail Buccaneers]
 [G 27.23,76.87 Stranglethorn Vale]Talk to *Baron Revilgaz* \\ Turn in [QT611 The Curse of the Tides] \\ (Only if you are on The Curse of the Tides: otherwise tick it off)
-[OC][G 26.54,76.57 Stranglethorn Vale]Go to the marked location
+[OC][G 26.54,76.57 Stranglethorn Vale]Go to the marked location. Tick this step if you skip the bank.
 [OC][L 26.54,76.57 Stranglethorn Vale][L 26.52,76.47 Stranglethorn Vale]Talk to *Viznik* or *Rickle* \\ Withdraw the following items from your bank: \\ Any *Green Hills of Stranglethorn - Pages* you found \\ *Khadgar's Essays on Dimensional Convergence* (If you have it)[TAR2625-][TAR8123-]
-[OC][G 26.59,76.35 Stranglethorn Vale]Go to the marked location \\ (Auction House)
-[L 26.59,76.35 Stranglethorn Vale]Talk to *Auctioneer O'reely* \\ Buy any *Green Hills of Stranglethorn - Pages* you are missing \\ Ch.1: 1,4,6,8 \\ Ch.2: 10,11,14,16 \\ Ch.3: 18,20,21,24 \\ Ch.4: 25,26,27 \\ Skip this step if you aren't able to acquire them[TAR15681-]
+[O][L 26.59,76.35 Stranglethorn Vale]Talk to *Auctioneer O'reely* \\ Buy any *Green Hills of Stranglethorn - Pages* you are missing \\ Ch.1: 1,4,6,8 \\ Ch.2: 10,11,14,16 \\ Ch.3: 18,20,21,24 \\ Ch.4: 25,26,27 \\ Tick this step off when you are done or if you aren't able to acquire them[TAR15681-]
 [G 26.9,73.59 Stranglethorn Vale]Talk to *"Shaky" Phillipe* \\ Turn in [QT606 Scaring Shaky] \\ Accept [QA607 Return to MacKinley]
 [G 27.78,77.07 Stranglethorn Vale]Talk to *"Sea Wolf" MacKinley* \\ Turn in [QT607 Return to MacKinley] \\ Accept [QA609 Voodoo Dues]
 [O][L 28.29,77.59 Stranglethorn Vale]Talk to *Drizzlik* \\ Turn in [QT628 Excelsior]
@@ -123,7 +121,7 @@ Kill *Kurzen Elites* and *Kurzen Subchiefs* \\ Kill *Colonel Kurzen*. Loot him f
 [G 35.66,10.81 Stranglethorn Vale]Talk to *Hemet Nesingwary* \\ Accept [QA208 Big Game Hunter]
 [OC][L 35.66,10.53 Stranglethorn Vale]Talk to *Barnil Stonepot* \\ Turn in all your *Green Hills of Stranglethorn - Pages* \\ Skip this step if you don't have all the *Green Hills of Stranglethorn - Chapters* \\ Accept [QA338 The Green Hills of Stranglethorn] \\ Accept [QA339 Chapter I] \\ Accept [QA340 Chapter II] \\ Accept [QA341 Chapter III] \\ Accept [QA342 Chapter IV] \\ Turn in [QT339 Chapter I] \\ Turn in [QT340 Chapter II] \\ Turn in [QT341 Chapter III] \\ Turn in [QT342 Chapter IV] \\ Turn in [QT338 The Green Hills of Stranglethorn]
 [A IT4852][OC]Use the *Flash Bomb* on *King Bangalash* when he is at 55%[UI4852-]
-[G 38.2,35.57 Stranglethorn Vale]Kill *King Bangalash*. Loot him for the *Head of Bangalash* \\ *King Bangalash* will spawn 2 *Panthers* at 50% health. Try to CC him just before 50% if possible so it prevents him from spawning any \\ If you saved the *Flash Bomb* from the Badlands you can use it to *Fear* him. This fear DOES NOT break on damage making it very useful for bringing him below the 50% threshold while CCd \\ [QC208,1 Big Game Hunter] \\ (Only if you are on Big Game Hunter: otherwise tick it off)[UI4852-]
+[G 38.2,35.57 Stranglethorn Vale]Kill *King Bangalash*. Loot him for the *Head of Bangalash* \\ *King Bangalash* will spawn 2 *Panthers* at 50% health. Try to CC him just before 50% if possible so it prevents him from spawning any \\ If you saved the *Flash Bomb* from the Badlands you can use it to *Fear* him. This fear DOES NOT break on damage making it very useful for bringing him below the 50% threshold while CCd \\ [QC208,1 Big Game Hunter] \\ (Only if you are on Big Game Hunter: otherwise tick it off)
 [OC][G 35.66,10.81 Stranglethorn Vale]Talk to *Hemet Nesingwary* \\ Turn in [QT208 Big Game Hunter]
 [OC][G 44.6,86.4 Duskwood]Travel north into Duskwood and head to Darkshire
 [G 75.78,46.16 Duskwood]Talk to *Watchmaster Sorigal* \\ Turn in [QT1477 Vital Supplies] \\ Accept [QA1395 Supplies for Nethergarde]
@@ -131,16 +129,16 @@ Kill *Kurzen Elites* and *Kurzen Subchiefs* \\ Kill *Colonel Kurzen*. Loot him f
 [OC][G 58.43,41.51,50 Deadwind Pass]Travel to Swamp of Sorrows
 [G 22.87,48.18 Swamp of Sorrows]Click *A Soggy Scroll* in the water under the bridge \\ Turn in [QT624 Cortello's Riddle] \\ Accept [QA625 Cortello's Riddle]
 [O]Kill *Swampwalkers*, *Swampwalker Elders*, *Tangled Horrors* and *Mire Lords*. Loot them for *Khadgar's Essays* \\ [QC1364,1 Mazen's Behest]
-[OC][L 26.74,59.82 Swamp of Sorrows]Talk to *Watcher Biggs* \\ Accept [QA1398 Driftwood] \\ (Only if you are on ... and Bugs)
-[OC][L 91.56,70.07 Swamp of Sorrows]Kill *Silt Crawlers* and *Monstrous Crawlers*. Loot them for their *Pristine Crawler Legs* \\ [QC1258,1 ... and Bugs] \\ (Only if you are on Driftwood)
-[OC][L 79.85,7.98 Swamp of Sorrows][L 89.98,25.91 Swamp of Sorrows][L 94.65,49.99 Swamp of Sorrows][L 82.35,92.29 Swamp of Sorrows]Loot *Sundried Driftwood* on the ground along the coast \\ [QC1398,1 Driftwood] \\ (Only if you are on ... and Bugs)
+[O][L 26.74,59.82 Swamp of Sorrows]Talk to *Watcher Biggs* \\ Accept [QA1398 Driftwood] \\ (Only if you are on ... and Bugs) \\ Tick this step off if you skip it
+[O][L 91.56,70.07 Swamp of Sorrows]Kill *Silt Crawlers* and *Monstrous Crawlers*. Loot them for their *Pristine Crawler Legs* \\ [QC1258,1 ... and Bugs] \\ (Only if you are on Driftwood) \\ Tick this step off if you skip it
+[O][L 79.85,7.98 Swamp of Sorrows][L 89.98,25.91 Swamp of Sorrows][L 94.65,49.99 Swamp of Sorrows][L 82.35,92.29 Swamp of Sorrows]Loot *Sundried Driftwood* on the ground along the coast \\ [QC1398,1 Driftwood] \\ (Only if you are on ... and Bugs) \\ Tick this step off if you skip it
 [G 14.97,37.31 Swamp of Sorrows]Kill *Swampwalkers*, *Swampwalker Elders*, *Tangled Horrors* and *Mire Lords*. Loot them for *Khadgar's Essays* \\ The drop rate of this item is very low. Once there is no more to kill in Misty Valley, skip this step \\ [QC1364,1 Mazen's Behest]
 [OC][L 26.74,59.82 Swamp of Sorrows]Talk to *Watcher Biggs* \\ Turn in [QT1398 Driftwood]
 [O][G 26.74,59.82 Swamp of Sorrows]Talk to *Watcher Biggs* \\ Accept [QA1425 Deliver the Shipment]
 [OC][G 51.98,7.43 Blasted Lands][L 33.23,67.31 Swamp of Sorrows]Travel to the Blasted Lands
-[OC][G 67.65,19.16 Blasted Lands]Talk to *Watcher Mahar Ba* atop the Tower \\ Turn in [QT1364 Mazen's Behest]
-[O][L 66.52,21.39 Blasted Lands]If you have the shipment, talk to *Quartermaster Lungertz* and turn in [QT1425 Deliver the Shipment]. Tick this optional step if you are leaving without turning it in.
 [G 66.52,21.39 Blasted Lands]Talk to *Quartermaster Lungertz* \\ Turn in [QT1395 Supplies for Nethergarde]
+[O][L 67.65,19.16 Blasted Lands]Talk to *Watcher Mahar Ba* atop the Tower \\ Turn in [QT1364 Mazen's Behest]
+[O][L 66.52,21.39 Blasted Lands]If you have the shipment, talk to *Quartermaster Lungertz* and turn in [QT1425 Deliver the Shipment]. Tick this optional step if you are leaving without turning it in.
 [OC][L 65.54,24.34 Blasted Lands]Abandon Mazen's Behest
 [L 65.54,24.34 Blasted Lands][TAR8609-]Talk to *Alexandra Constantine* \\ Get the Blasted Lands Flight Path \\ Fly to [F Booty Bay]
 [G 26.92,77.35 Stranglethorn Vale][G 26.94,77.21 Stranglethorn Vale]Talk to *Deeg* and *Krazek* \\ Turn in [QT587 Up to Snuff] \\ Accept [QA2864 Tran'rek]
@@ -150,7 +148,7 @@ Kill *Kurzen Elites* and *Kurzen Subchiefs* \\ Kill *Colonel Kurzen*. Loot him f
 [G 26.76,76.38 Stranglethorn Vale]Talk to *Privateer Bloads* \\ Turn in [QT617 Akiris by the Bundle] \\ Accept [QA623 Akiris by the Bundle]
 [OC][G 26.52,76.47 Stranglethorn Vale]Go to the marked location
 [OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Talk to *Viznik* or *Rickle* \\ Deposit the following items into your bank: \\ *Gorilla Fangs* (If you have any) \\ *Carefully Folded Note* (If you have it)[TAR2625-][TAR8123-]
-[OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Talk to *Viznik* or *Rickle* \\ Withdraw the following items from your bank: \\ *Seaforium Booster*[TAR2625-][TAR8123-]
+[OC][L 26.52,76.47 Stranglethorn Vale][L 26.54,76.57 Stranglethorn Vale]Talk to *Viznik* or *Rickle* \\ Withdraw the following items from your bank: \\ *Seaforium Booster* \\ *Lost Shipping Crate* \\ *Fizzgrimble's Mysterious Crate* \\ *Twice Reordered Package* \\ *Amberhall's Soulstone* \\ *Southern Watch Gnoll Report*[TAR2625-][TAR8123-]
 [G 27.78,77.07 Stranglethorn Vale]Talk to *"Sea Wolf" MacKinley* \\ Turn in [QT609 Voodoo Dues] \\ Accept [QA2872 Stoley's Debt]
 [G 28.59,75.9 Stranglethorn Vale]Talk to *Dizzy One-Eye* \\ Turn in [QT576 Keep An Eye Out]
 ]==], "RestedXP Forever Speedrun (A)")

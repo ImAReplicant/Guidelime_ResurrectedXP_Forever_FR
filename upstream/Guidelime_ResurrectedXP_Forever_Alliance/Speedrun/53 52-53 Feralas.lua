@@ -35,11 +35,12 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 38.2,24.2 Feralas]Go to the marked location
 [A Softcore][OC][L 38.2,24.2 Feralas]Die on the west side of the mountain giant area and respawn at Feathermoon[TAR6491-]
 [A Hardcore][OC][G 31.78,45.5 Feralas][L 38.2,24.2 Feralas]Travel to Feathermoon Stronghold. Swimming across is faster than waiting for the boat \\ Alternatively you may Website Unstuck to Feathermoon Stronghold from the west side of the mountain. The location is marked on your map \\ CLICK HERE: https://us.battle.net/support/en/help/product/wow/197/834/solution
-[A Warrior,Rogue][OC][G 31.04,43.12 Feralas]Talk to *Mardrack Greenwell* \\ There is a grinding session ahead \\ [V]Buy food if needed
-[A Paladin,Priest,Shaman,Warlock,Druid][OC][G 31.04,43.12 Feralas]Talk to *Mardrack Greenwell* \\ There is a grinding session ahead \\ [V]Buy food/water if needed
-[A Hunter][OC][G 31.04,43.12 Feralas][L 30.64,43.43 Feralas]Talk to *Mardrack Greenwell* and *Faralorn* \\ There is a grinding session ahead \\ [V]Buy food/water if needed \\ [V]Buy Ammo if needed
 [G 31.78,45.5 Feralas]Talk to *Troyas Moonbreeze* \\ Turn in [QT2942 The Morrow Stone]
+[A Hunter][O][L 30.64,43.43 Feralas]Before you fly on, talk to *Faralorn* \\ Buy Ammo if needed \\ Tick this step when you are done or if you do not need any.[TAR7942-]
 [O][L 30.63,42.71 Feralas]Talk to *Pratt McGrubben* \\ Turn in [QT7733 Improved Quality]
 [A IT18969][O][G 30.63,42.71 Feralas]Use the *Pristine Yeti Hide* to accept [QA7735 Pristine Yeti Hide], then talk to *Pratt McGrubben* to turn in [QT7735 Pristine Yeti Hide].[UI18969-]
+[A Warrior,Rogue][OC][G 31.04,43.12 Feralas]Talk to *Mardrack Greenwell* \\ There is a grinding session ahead \\ [V]Buy food if needed
+[A Paladin,Priest,Shaman,Warlock,Druid][OC][G 31.04,43.12 Feralas]Talk to *Mardrack Greenwell* \\ There is a grinding session ahead \\ [V]Buy food/water if needed
+[A Hunter][OC][G 31.04,43.12 Feralas]Talk to *Mardrack Greenwell* \\ There is a grinding session ahead \\ [V]Buy food/water if needed
 [L 30.24,43.25 Feralas][TAR8019-]Talk to *Fyldren Moonfeather* \\ Fly to [F Ratchet]
 ]==], "RestedXP Forever Speedrun (A)")

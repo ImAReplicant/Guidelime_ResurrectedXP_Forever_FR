@@ -11,12 +11,12 @@ Guidelime.registerGuide([==[
 [G 50.89,26.96 Tanaris]Talk to *Alchemist Pestlezugg* \\ Turn in [QT82 Noxious Lair Investigation]
 [L 51.01,29.34 Tanaris][TAR7823-]Talk to *Bera Stonehammer* \\ Fly to [F Theramore]
 [A IT9234][O][G 46.02,57.1 Dustwallow Marsh]Talk to *Tabetha* \\ Turn in [QT2846 Tiara of the Deep] \\ To skip this hand-in and advance the arrow, tick this step off.
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh]Return to Theramore Isle. Take the boat to Menethil Harbor \\ (Skip if you are already in The Hinterlands)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to [F]Southshore[TAR1571-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 71.4,56.1 Dustwallow Marsh][G 9.49,59.69 Wetlands]Return to Theramore Isle. Take the boat to Menethil Harbor \\ (Skip if you are already in The Hinterlands)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][G 50.71,58.76,350 Hillsbrad Foothills]Talk to *Shellei Brondir* \\ Fly to [F Southshore] \\ Tick this step if you are already in The Hinterlands or travel another way.[TAR1571-]
 [A Mage][OC]Teleport to Ironforge
 [A Mage][G 27.17,8.58 Ironforge]Talk to *Dink* \\ [T]Train your class spells[TAR7312-]
 [A Mage][OC][G 55.49,47.75 Ironforge]Go to the marked location
-[A Mage][OC][L 55.49,47.75 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Southshore[TAR1573-]
+[A Mage][L 55.49,47.75 Ironforge][G 50.71,58.76,350 Hillsbrad Foothills]Talk to *Gryth Thurden* \\ Fly to [F Southshore] \\ Tick this step if you travel another way.[TAR1573-]
 [OC][G 21.19,81.87,20 Alterac Mountains]Go via this waypoint
 [OC][G 19.45,72.87,25 Alterac Mountains]Travel to Dalaran
 [G 15.3,73.93 Alterac Mountains]Talk to *Archmage Lan'dalock* \\ Accept [QA96772 The Dragon's Journal]
@@ -28,7 +28,6 @@ Guidelime.registerGuide([==[
 [O]Loot the *Lost Gryphon Eggs* on the ground \\ [QC86620,1 Fledgling Rescue]
 [G 26.94,48.59 The Hinterlands]Talk to *Rhapsody Shindigger* \\ Accept [QA1469 Rhapsody's Tale]
 [O]Kill *Witherbark Trolls*. Loot them for their *Tribal Necklaces* \\ Collect [CI9259,5]
-[OC]Abandon Rhapsody's Kalimdor Kocktail
 [G 31.98,57.31 The Hinterlands]Click the *Third Witherbark Cage* \\ [QC2988,3 Witherbark Cages]
 [G 23.28,58.81 The Hinterlands][G 23.12,58.82 The Hinterlands]Click the *First Witherbark Cage* and *Second Witherbark Cage* \\ [QC2988,1 Witherbark Cages] \\ [QC2988,2 Witherbark Cages]
 [G 32.23,58.21 The Hinterlands]Kill *Witherbark Trolls*. Loot them for their *Tribal Necklaces* \\ Collect [CI9259,5]

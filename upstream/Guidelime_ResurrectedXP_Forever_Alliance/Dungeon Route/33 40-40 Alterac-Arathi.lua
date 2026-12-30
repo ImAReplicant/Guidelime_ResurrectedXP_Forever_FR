@@ -22,7 +22,7 @@ Guidelime.registerGuide([==[
 [O][L 54.75,81.87 Arathi Highlands]Kill *Kor'gresh Coldrage*. Loot him for *Trelane's Wand* (skip/tick this step if you prefer not to clear the cave solo) \\ He will cast *Trelane's Freezing Touch* which has a 3 second cast time that silences you for 12 seconds and slows your attack speed by 25% \\ [QC693,1 Wand over Fist]
 [O][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Turn in [QT693 Wand over Fist] (tick this step if you skipped *Wand over Fist*)
 [OC][G 45.73,46.09 Arathi Highlands]Go to the marked location \\ (Skip if you are already in Hillsbrad Foothills)
-[OC][L 45.73,46.09 Arathi Highlands]Talk to *Cedrik Prose* \\ Fly to [F Southshore] \\ (Skip if you are already in Hillsbrad Foothills)[TAR2835-]
+[L 45.73,46.09 Arathi Highlands][G 50.71,58.76,350 Hillsbrad Foothills]Talk to *Cedrik Prose* \\ Fly to [F Southshore][TAR2835-]
 [G 50.57,57.09 Hillsbrad Foothills]Talk to *Loremaster Dibbs* \\ Turn in [QT538 Southshore] \\ Accept [QA540 Preserving Knowledge]
 [O]The *Shadowy Assassin* attack on Southshore is a random event \\ If you ever see a *Shadowy Assassin* in Southshore, kill them. Loot them for the *Assassin's Contract* \\ Use the *Assassin's Contract* to start the quest \\ Skip this step if you don't see the event \\ Accept [QA522 Assassin's Contract][UI3668-]
 [OC][L 50.34,59.04 Hillsbrad Foothills]If you have the Southshore follow-up in your quest log, talk to *Phin Odelic* \\ Turn in [QT661 Hints of a New Plague?]
@@ -147,7 +147,7 @@ Grind mobs until your Hearthstone cooldown is <6min \\ (Tick this once your Hear
 [O][L 46.2,47.75 Arathi Highlands]Talk to *Apprentice Kryten* \\ Turn in [QT694 Trelane's Defenses]
 [O][L 46.2,47.75 Arathi Highlands]Talk to *Apprentice Kryten* \\ Accept [QA695 An Apprentice's Enchantment]
 [O][L 46.65,47.01 Arathi Highlands]Talk to *Skuerto* \\ Turn in [QT695 An Apprentice's Enchantment]
-[A IT4529][O]Delete the *Enchanted Agate* from your bags. You will no longer need it. [CI4529,0-]
+[A IT4529][O]KEEP the *Enchanted Agate* if you plan to continue *Attack on the Tower* (696). Delete the *Enchanted Agate* from your bags ONLY if you are deliberately declining *Attack on the Tower* (696), or tick this step off to keep it. [CI4529,0-]
 [OC][L 45.73,46.09 Arathi Highlands]Talk to *Cedrik Prose* \\ Fly to [F]Southshore \\ (Only if you are on Hints of a New Plague?)[TAR2835-]
 [OC][L 50.34,59.04 Hillsbrad Foothills]Talk to *Phin Odelic* \\ Turn in [QT661 Hints of a New Plague?]
 [A Paladin][OC][L 49.34,52.27 Hillsbrad Foothills][L 45.73,46.09 Arathi Highlands]Talk to *Darla Harris* or *Cedrik Prose* \\ Fly to Ironforge \\ (Only if you have not done The Tome of Nobility)[TAR2432-][TAR2835-]

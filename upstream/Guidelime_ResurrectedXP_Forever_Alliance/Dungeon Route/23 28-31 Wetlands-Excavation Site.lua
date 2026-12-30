@@ -44,7 +44,7 @@ Guidelime.registerGuide([==[
 [OC][L 11.8,57.99 Wetlands]Talk to *Sida* \\ Turn in [QT470 Digging Through the Ooze]
 [G 8.36,58.53 Wetlands]Talk to *Karl Boran* \\ Accept [QA281 Reclaiming Goods]
 [G 8.51,55.7 Wetlands]Talk to *James Halloran* \\ Accept [QA471 Apprentice's Duties]
-[G 8.54,55.73 Wetlands]Talk to *James Halloran* \\ Accept [QA98815 Highland Hides]
+[G 8.54,55.73 Wetlands]Talk to *James Halloran* \\ Accept [QA98815 Highland Hides] \\ (Only if you turned in *Young Crocolisk Skins*: otherwise tick it off)
 [G 7.93,55.82 Wetlands]Talk to *Sylessa Duskwhisper* upstairs \\ Accept [QA98208 Bloom of the Heavens]
 [OC][G 10.28,56.33,20 Wetlands]Go via this waypoint
 [OC][G 9.74,57.87,15 Wetlands]Travel upstairs in Menethil Keep
@@ -161,13 +161,11 @@ Talk to *Ardin Grassman* \\ [QC95647,1 Lost in the Thicket Things] \\ Turn in [Q
 [A IT270865<1][OC][L 38.81,52.39 Wetlands]Talk to *Prospector Whelgar* \\ Accept [QA98824 Prehistoric Prism] \\ (If you already turned in Lost Relic Carry)
 [G 49.8,18.26 Wetlands][G 49.91,18.23 Wetlands]Talk to *Longbraid the Grim* and *Rhag Garmason* \\ Turn in [QT472 Fall of Dun Modr] \\ Accept [QA631 The Thandol Span]
 [OC][L 49.67,18.23 Wetlands][L 49.8,18.26 Wetlands][L 50.05,18.17 Wetlands]Talk to *Motley Garmason*, *Longbraid the Grim* and *Ashlan Stonesmirk* \\ Accept [QA303 The Dark Iron War] \\ Accept [QA304 A Grim Task] \\ Accept [QA88756 Bring Back a Bang] \\ (Group quest (3+ players): optional, skip it when solo)
-[OC][L 60.01,24.35 Wetlands]Kill *Dark Iron Dwarves*, *Dark Iron Tunnelers*, *Dark Iron Saboteurs* and *Dark Iron Demolitionists* \\ Loot the *Stolen Explosives* on the ground \\ *Dark Iron Saboteurs* will cast *Sapper Explode* as they die which deals Fire damage in close proximity \\ *Dark Iron Demolitionists* will continously throw *Bombs* from range \\ [QC303,1 The Dark Iron War] \\ [QC303,2 The Dark Iron War] \\ [QC303,3 The Dark Iron War] \\ [QC303,4 The Dark Iron War] \\ [QC88756,1 Bring Back a Bang] \\ (Group quest (3+ players): optional, skip it when solo)
+[OC][L 60.01,24.35 Wetlands]Kill *Dark Iron Dwarves*, *Dark Iron Tunnelers*, *Dark Iron Saboteurs* and *Dark Iron Demolitionists* \\ Loot the *Stolen Explosives* on the ground \\ *Dark Iron Saboteurs* will cast *Sapper Explode* as they die which deals Fire damage in close proximity \\ *Dark Iron Demolitionists* will continuously throw *Bombs* from range \\ [QC303,1 The Dark Iron War] \\ [QC303,2 The Dark Iron War] \\ [QC303,3 The Dark Iron War] \\ [QC303,4 The Dark Iron War] \\ [QC88756,1 Bring Back a Bang] \\ (Group quest (3+ players): optional, skip it when solo)
 [OC][L 62.48,28.41 Wetlands]Kill *Balgaras the Foul*. Loot him for his *Ear* \\ If he is not at the camps to the south he may also spawn inside one of the buildings to the north in Dun Modr \\ [QC304,1 A Grim Task] \\ (Group quest (3+ players): optional, skip it when solo)
-[OC][L 46.77,16.57 Wetlands]Kill *Dark Iron Dwarves*, *Dark Iron Tunnelers*, *Dark Iron Saboteurs* and *Dark Iron Demolitionists* \\ Loot the *Stolen Explosives* on the ground \\ *Dark Iron Saboteurs* will cast *Sapper Explode* as they die which deals Fire damage in close proximity \\ *Dark Iron Demolitionists* will continously throw *Bombs* from range \\ [QC303,1 The Dark Iron War] \\ [QC303,2 The Dark Iron War] \\ [QC303,3 The Dark Iron War] \\ [QC303,4 The Dark Iron War] \\ [QC88756,1 Bring Back a Bang] \\ (Group quest (3+ players): optional, skip it when solo)
-[OC][L 50.05,18.17 Wetlands]Talk to *Ashlan Stonesmirk* \\ Turn in [QT88756 Bring Back a Bang] \\ (Group quest: optional, skip it when solo)
-[OC][L 49.67,18.23 Wetlands]Talk to *Motley Garmason* \\ Turn in [QT303 The Dark Iron War] \\ (Group quest: optional, skip it when solo)
-[OC][L 49.8,18.26 Wetlands]Talk to *Longbraid the Grim* \\ Turn in [QT304 A Grim Task] \\ (Group quest: optional, skip it when solo)
-[G 51.29,7.95 Wetlands]Click on *Ebenezer Rustlocke's Corpse* \\ Ensure you are on full HP before going down the Spiral Staircase. There are two Elite *Dark Iron Saboteurs*. Cast any crowd-control abilities on them when once you go down and then run past them \\ Turn in [QT631 The Thandol Span] \\ Accept [QA632 The Thandol Span] \\ Click here for a video guide: https://youtu.be/awe7f-iI-ic
+[OC][L 46.77,16.57 Wetlands]Kill *Dark Iron Dwarves*, *Dark Iron Tunnelers*, *Dark Iron Saboteurs* and *Dark Iron Demolitionists* \\ Loot the *Stolen Explosives* on the ground \\ *Dark Iron Saboteurs* will cast *Sapper Explode* as they die which deals Fire damage in close proximity \\ *Dark Iron Demolitionists* will continuously throw *Bombs* from range \\ [QC303,1 The Dark Iron War] \\ [QC303,2 The Dark Iron War] \\ [QC303,3 The Dark Iron War] \\ [QC303,4 The Dark Iron War] \\ [QC88756,1 Bring Back a Bang] \\ Kill *Balgaras the Foul* too if you still need his *Ear* \\ [QC304,1 A Grim Task] \\ (Group quest (3+ players): optional, skip it when solo)
+[OC][L 50.05,18.17 Wetlands]Talk to *Ashlan Stonesmirk*, *Motley Garmason* and *Longbraid the Grim* \\ Turn in [QT88756 Bring Back a Bang] \\ Turn in [QT303 The Dark Iron War] \\ Turn in [QT304 A Grim Task] \\ (Group quest: optional, skip it when solo)
+[G 51.29,7.95 Wetlands]Click on *Ebenezer Rustlocke's Corpse* \\ Ensure you are on full HP before going down the Spiral Staircase. There are two Elite *Dark Iron Saboteurs*. Cast any crowd-control abilities on them once you go down and then run past them \\ (Skip if you do not want to continue the Thandol Span chain: tick it off) \\ Turn in [QT631 The Thandol Span] \\ Accept [QA632 The Thandol Span] \\ Click here for a video guide: https://youtu.be/awe7f-iI-ic
 [G 49.91,18.23 Wetlands]Talk to *Rhag Garmason* \\ Turn in [QT632 The Thandol Span] \\ Accept [QA633 The Thandol Span]
 [G 43.24,92.64 Arathi Highlands]Talk to *Foggy MacKreel* \\ Jump down onto the invisible chain first, then onto the broken beam on the bridge. All classes are able to do this jump. If you are unable to do it, skip this step \\ Accept [QA647 MacKreel's Moonshine] \\ Click here for a video guide: https://youtu.be/YZn1Uy47cb8
 [OC]Keep in mind that MacKreel's Moonshine is a timed quest. You only have 15 minutes to deliver it so do not take breaks during this segment!
@@ -187,7 +185,7 @@ Talk to *Ardin Grassman* \\ [QC95647,1 Lost in the Thicket Things] \\ Turn in [Q
 [A Hunter][OC][G 50.41,58.8 Hillsbrad Foothills]Go to the marked location
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Talk to *Wesley* \\ Stable your pet. You will tame a *Elder Moss Creeper* shortly[TAR9978-]
 [G 49.34,52.27 Hillsbrad Foothills]Talk to *Darla Harris* \\ Get the [P Southshore] Flight Path[TAR2432-]
-[A Hunter][G 56.6,53.8 Hillsbrad Foothills]Cast *Tame Beast* on a *Elder Moss Creeper* to tame it[TAR2348-]
+[A Hunter][G 56.6,53.8 Hillsbrad Foothills]Leave your own pet with *Wesley* at the Southshore stable first if it is still with you \\ Cast *Tame Beast* on a *Elder Moss Creeper* to tame it[TAR2348-]
 [A Hunter]Attack mobs with your tamed *Elder Moss Creeper* until you learn *Bite (Rank 4)*. Tick this step when you have learned it. \\ Click here for more info about pet training: https://www.wow-petopia.com/classic/training.php
 [A Hunter][OC][G 50.41,58.8 Hillsbrad Foothills]Go to the marked location
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Talk to *Wesley* \\ Withdraw your pet from the stable. Remember to use *Beast Training* to teach it Bite* (Rank 4)*[TAR9978-]
@@ -214,9 +212,9 @@ Talk to *Ardin Grassman* \\ [QC95647,1 Lost in the Thicket Things] \\ Turn in [Q
 [G 9.86,57.48 Wetlands]Talk to *Captain Stoutfist* on the top level of the keep \\ Turn in [QT98223 Old Habits]
 [OC][L 9.86,57.48 Wetlands]Talk to *Captain Stoutfist* on the top level of the keep \\ Turn in [QT98293 Forced Disarmament]
 [A Shaman][OC][L 9.54,69.7 Wetlands][XP30 Grind Murlocs to level 30] \\ (Only if Call of Water is complete)
-[A Shaman][OC][L 65.5,76 Wetlands]Travel up the ramp toward *Hervdana Saegrund* inside the cave \\ (Only if you turned in Call of Water)
+[A Shaman][OC][L 65.5,76 Wetlands]Travel up the ramp toward *Hervdana Saegrund* inside the cave \\ (Only if you turned in the previous part of *Call of Water*)
 [A Shaman,Dwarf,Gnome,Skyborne][OC][L 65.77,76.54 Wetlands]Talk to *Hervdana Saegrund* \\ Turn in [QT94500 Call of Water] \\ Accept [QA94501 Call of Water] \\ (Only if you turned in the previous part)
-[A Shaman][OC][L 41.77,19.03 Loch Modan]Return to *Norric Lochthane* in Loch Modan via the Dun Algaz path \\ (Only if you turned in Call of Water)
+[A Shaman][OC][L 41.77,19.03 Loch Modan]Return to *Norric Lochthane* in Loch Modan via the Dun Algaz path \\ (Only if you turned in the previous part of *Call of Water*)
 [A Shaman,Dwarf,Skyborne][OC][L 41.77,19.03 Loch Modan]Talk to *Norric Lochthane* \\ Turn in [QT94501 Call of Water] \\ Accept [QA94502 Call of Water] \\ (Only if you turned in the previous part)
 [A Shaman][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to Ironforge \\ (Only if you are in Loch Modan)[TAR1572-]
 ]==], "RestedXP Forever Dungeon Route (A)")

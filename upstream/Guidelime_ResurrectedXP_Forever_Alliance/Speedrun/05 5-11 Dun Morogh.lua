@@ -23,7 +23,8 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock,Druid][G 47.34,52.19 Dun Morogh]Talk to *Maxan Anvol* \\ Accept [QA99158 Dawn in the Mountains]
 [A Priest][G 47.34,52.19 Dun Morogh]Talk to *Maxan Anvol* \\ Turn in [QT5626 In Favor of the Light] \\ Accept [QA5625 Garments of the Light] \\ Accept [QA99158 Dawn in the Mountains]
 [A Priest][G 45.8,54.57 Dun Morogh]Cast *Lesser Heal* (Rank 2) and then *Power Word: Fortitude* on *Mountaineer Dolf* outside \\ [QC5625,1 Garments of the Light]
-[A Priest][G 47.34,52.19 Dun Morogh]Talk to *Maxan Anvol* inside \\ Turn in [QT5625 Garments of the Light] \\ Train your class spells
+[A Priest][G 47.34,52.19 Dun Morogh]Talk to *Maxan Anvol* inside \\ Turn in [QT5625 Garments of the Light]
+[A Dwarf,Gnome,Priest][O][L 47.34,52.19 Dun Morogh]Talk to *Maxan Anvol* inside \\ Train your class spells \\ Tick this step once you have trained or if you skip it.[TAR1226-]
 [A Mage][G 47.5,52.08 Dun Morogh]Talk to *Magis Sparkmantle* inside upstairs \\ [T]Train your class spells[TAR1228-]
 [A Paladin][G 47.6,52.07 Dun Morogh]Talk to *Azar Stronghammer* inside upstairs \\ [T]Train your class spells[TAR1232-]
 [A Shaman][G 47.59,51.95 Dun Morogh]Talk to *Ingrid Dunwald* inside upstairs \\ [T]Train your class spells
@@ -119,7 +120,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 63.08,49.85 Dun Morogh]Talk to *Rudra Amberstill* \\ Turn in [QT314 Protecting the Herd]
 [A Hunter][G 69.08,56.33 Dun Morogh]Talk to *Foreman Stonebrow* \\ Accept [QA432 Those Blasted Troggs!]
 [A Hunter][G 70.07,57.03,45 Dun Morogh]Kill 6 *Rockjaw Skullthumpers* outside the mine. \\ If you loot an *Empty Powder Keg*, use it to accept *Stolen Blasting Powder* (optional). \\ [QC432,1 Those Blasted Troggs!][UI268548-]
-[A Hunter][OC][L 69.2,54.8 Dun Morogh]Talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
+[A Hunter][OC][L 69.2,54.8 Dun Morogh]If you accepted *Stolen Blasting Powder* from an *Empty Powder Keg*, talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
 [A Hunter][G 69.08,56.33 Dun Morogh]Talk to *Foreman Stonebrow* \\ Turn in [QT432 Those Blasted Troggs!]
 [A Hunter][G 81.2,42.7,45 Dun Morogh][G 83.89,39.19 Dun Morogh]Talk to *Pilot Hammerfoot* \\ Accept [QA419 The Lost Pilot]
 [A Hunter][G 79.67,36.17 Dun Morogh]Click the *Dwarven Corpse* on the ground \\ Turn in [QT419 The Lost Pilot] \\ Accept [QA417 A Pilot's Revenge]
@@ -143,7 +144,8 @@ Guidelime.registerGuide([==[
 [G 49.43,48.41 Dun Morogh]Talk to *Pilot Bellowfiz* \\ Turn in [QT320 Return to Bellowfiz]
 [A Hunter][G 46,48.64,8 Dun Morogh][G 45.85,49.36 Dun Morogh]Talk to *Razzle Sprysprocket* \\ Turn in [QT412 Operation Recombobulation]
 [A Hunter][XP10 Grind to level 10]
-[A Hunter][G 45.81,53.04 Dun Morogh]Talk to *Grif Wildheart* \\ Accept [QA6064 Taming the Beast] \\ Train your class spells
+[A Hunter][G 45.81,53.04 Dun Morogh]Talk to *Grif Wildheart* \\ Accept [QA6064 Taming the Beast]
+[A Dwarf,Hunter][O][L 45.81,53.04 Dun Morogh]Talk to *Grif Wildheart* \\ Train your class spells \\ Tick this step once you have trained or if you skip it.[TAR1231-]
 [A Hunter][G 48.3,56.9 Dun Morogh]Use the *Taming Rod* on a *Large Crag Boar* \\ [QC6064,1 Taming the Beast][UI15911-]
 [A Hunter][G 45.81,53.04 Dun Morogh]Talk to *Grif Wildheart* \\ Turn in [QT6064 Taming the Beast] \\ Accept [QA6084 Taming the Beast]
 [A Hunter][G 49.4,59.4 Dun Morogh]Use the *Taming Rod* on a *Snow Leopard* \\ [QC6084,1 Taming the Beast][UI15913-]
@@ -192,14 +194,14 @@ Guidelime.registerGuide([==[
 [A Cooking<10][O][L 70.84,51.78 Dun Morogh][L 73.53,50.85 Dun Morogh][L 75.35,48.53 Dun Morogh][L 79.88,46.81 Dun Morogh][L 81.04,43.46 Dun Morogh][L 80.58,36.04 Dun Morogh]Kill *Scarred Crag Boars* and *Elder Crag Boars*. Loot them for their Chunks of Boar Meat \\ Collect [CI769,10]
 [A Cooking<50][O][L 70.84,51.78 Dun Morogh][L 73.53,50.85 Dun Morogh][L 75.35,48.53 Dun Morogh][L 79.88,46.81 Dun Morogh][L 81.04,43.46 Dun Morogh][L 80.58,36.04 Dun Morogh]Kill *Scarred Crag Boars* and *Elder Crag Boars*. Loot them for their Chunks of Boar Meat \\ Don't go out of your way to farm this now. Simply kill and loot all the boars you're passing by \\ Collect [CI769,50]
 [O]Kill *Rockjaw Ambushers*. Loot them for the *Empty Powder Keg* \\ Use the *Empty Powder Keg* to start the quest \\ NOTE: This item has a low drop rate. Skip this step if you do not find it by the time you are done with the *Dark Iron Spies* \\ Accept [QA95213 Stolen Blasting Powder][UI268548-]
-[OC][L 69.2,54.8 Dun Morogh]Talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
+[OC][L 69.2,54.8 Dun Morogh]If you accepted *Stolen Blasting Powder* from an *Empty Powder Keg*, talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
 [OC]Kill *Rockjaw Ambushers*. Loot them for their *Stolen Blasting Powder* \\ [QC95214,1 Stolen Blasting Powder]
 [G 77.9,62.3 Dun Morogh]Kill *Dark Iron Spies*. Loot them for the *Dark Iron Map* \\ Use the *Dark Iron Map* to start the quest \\ [QC96390,1 Nip 'Em in the Bud] \\ Accept [QA96391 Underground Map][UI274268-]
 [OC][L 74.8,56.6 Dun Morogh]Kill *Rockjaw Ambushers*. Loot them for their *Stolen Blasting Powder* \\ [QC95214,1 Stolen Blasting Powder]
 [OC][L 69.2,54.8 Dun Morogh]Talk to *Quarrymaster Thesten* \\ Turn in [QT95214 Stolen Blasting Powder]
 [G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Turn in [QT96390 Nip 'Em in the Bud] \\ Turn in [QT96391 Underground Map] \\ Accept [QA96393 Old Ironforge Incursion]
 [O]If you choose to complete *Old Ironforge Incursion*, manually open *RestedXP Forever Dungeon Quests (A)* and select *15-30 01 Hall of Thanes*. \\ It contains the Durgen head objective and King Magni return. Use only the steps for quests you already hold; this speedrun does not require a dungeon or its other pickups. \\ Tick this reminder off if you leave the dungeon quest for later.
-[OC][L 69.2,54.8 Dun Morogh]Talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
+[OC][L 69.2,54.8 Dun Morogh]If you accepted *Stolen Blasting Powder* from an *Empty Powder Keg*, talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
 [OC][L 74.8,56.6 Dun Morogh]Kill *Rockjaw Ambushers*. Loot them for their *Stolen Blasting Powder* \\ [QC95214,1 Stolen Blasting Powder]
 [OC][L 69.2,54.8 Dun Morogh]Talk to *Quarrymaster Thesten* \\ Turn in [QT95214 Stolen Blasting Powder]
 [OC][G 80.56,52.75,70 Dun Morogh][G 82.52,53.17,20 Dun Morogh]Follow the lime waypoints in order
@@ -247,7 +249,8 @@ Guidelime.registerGuide([==[
 [A Dwarf,Gnome][OC][G 56.71,41.94,20 Ironforge][G 55.75,38.13,20 Ironforge][G 51.57,29.96,15 Ironforge][G 49.65,28.2,12 Ironforge]Follow the lime waypoints in order
 [A Dwarf,Gnome][OC][G 51.52,26.31,10 Ironforge]Travel toward *Golnir Bouldertoe* inside the building
 [A Dwarf,Gnome][G 51.52,26.31 Ironforge]Talk to *Golnir Bouldertoe* inside \\ Turn in [QT6391 Ride to Ironforge] \\ Accept [QA6388 Gryth Thurden]
-[A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ Accept [QA94449 Call of Fire] \\ Train your class spells
+[A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ Accept [QA94449 Call of Fire]
+[A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells \\ Tick this step if you have already trained or if you skip it.[TAR258098-]
 [OC][G 44.03,50.07,20 Ironforge]Go via this waypoint
 [OC][G 39.55,57.49,12 Ironforge]Travel toward *Senator Barin Redstone*
 [G 39.55,57.49 Ironforge]Talk to *Senator Barin Redstone* \\ Turn in [QT291 The Reports]
@@ -262,7 +265,8 @@ Guidelime.registerGuide([==[
 [A Warrior][A IT2946][OC]Equip the *Balanced Throwing Daggers* \\ (If it is an upgrade)[UI2946-]
 [A Hunter][OC][G 66.85,83.37,15 Ironforge]Go via this waypoint
 [A Hunter][OC][G 70.86,85.83,15 Ironforge]Travel toward *Belia Thundergranite*
-[A Hunter][G 70.86,85.83 Ironforge]Talk to *Belia Thundergranite* \\ Turn in [QT6086 Training the Beast] \\ Train your pet spells
+[A Hunter][G 70.86,85.83 Ironforge]Talk to *Belia Thundergranite* \\ Turn in [QT6086 Training the Beast]
+[A Dwarf,Hunter][G 70.86,85.83 Ironforge]Talk to *Belia Thundergranite* \\ [T]Train your pet spells \\ Tick this step if you have already trained or if you skip it.[TAR10090-]
 [A Hunter][G 69.88,82.91 Ironforge]Talk to *Regnus Thundergranite* \\ [T]Train your class spells[TAR5117-]
 [A Dwarf,Priest][G 23.22,7.19 Ironforge]Talk to *High Priest Rohan* \\ [T]Train your class spells[TAR11406-]
 [A Priest,Mage,Warlock][O][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Buy the following if you can afford it: \\ *Minor Wizard Oil* and *Smoked Sagefish* \\ Also check for any high DPS *Wand* upgrades that you can use now/soon \\ These will provide a high DPS increase in early levels. If you don't want to or can't do this, skip this step \\ Collect [CI20744,1] \\ Collect [CI21072,20] \\ (Auction House)[TAR9859-][TAR8720-][TAR8671-]
@@ -282,7 +286,8 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Enter Stormwind
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 59.72,33.79 Stormwind City]Talk to *Grimand Elmore* \\ Accept [QA353 Stormpike's Delivery]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 64.62,37.24 Stormwind City]Talk to *Furen Longbeard* \\ Turn in [QT1338 Stormpike's Order]
-[A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.42,59.81 Stormwind City]Talk to *Ilsa Corbin* \\ Train your class spells \\ Accept [QA1638 A Warrior's Training]
+[A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.42,59.81 Stormwind City]Talk to *Ilsa Corbin* \\ Accept [QA1638 A Warrior's Training]
+[A Warrior][O][L 80.42,59.81 Stormwind City]Talk to *Ilsa Corbin* \\ Train your class spells \\ Tick this step once you have trained or if you skip it.[TAR5480-]
 [A Warrior][OC][G 76.06,64.35,17 Stormwind City]Go via this waypoint
 [A Warrior][OC][G 75.15,55.31,12 Stormwind City]Enter the Tavern
 [A Warrior][G 77.13,53.25 Stormwind City]Talk to *Harry Burlguard* \\ Turn in [QT1638 A Warrior's Training] \\ Accept [QA1639 Bartleby the Drunk]

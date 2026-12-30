@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D Route speedrun RestedXP Forever (sans donjons), 1-60. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [NX 51-51 Terres foudroyées]
-[OC]Garder tous les *Etoffe de soie* trouvés pendant ce segment pour une quête plus tard \\ Récupérer [CI4306,15]
+[OC]Garder tous les *Etoffe de soie* trouvés dans ce segment pour une quête plus tard \\ Récupérer [CI4306,15]
 [A Warrior,Hunter,Priest,Shaman,Mage,Warlock][G 38.8,28.51 Searing Gorge]Parler à *Maître forgeron Burninate* \\ Accepter [QA7722 Le Flux embrasé]
 [A Paladin,Rogue,Druid][OC][L 38.8,28.51 Searing Gorge]Parler à *Maître forgeron Burninate* \\ Accepter [QA7722 Le Flux embrasé] \\ (quête de groupe : facultative, à ignorer en solo)
 [G 38.58,27.81 Searing Gorge]Parler à *Hansel Heavyhands* \\ Accepter [QA7723 Maudits gros doigts] \\ Accepter [QA7724 Une menace incandescente] \\ Accepter [QA7727 Incendosaures ? N'importosaures, plutôt]
@@ -13,7 +13,7 @@ Guidelime.registerGuide([==[
 [G 39.06,38.99 Searing Gorge]Parler à *Histoire de Velarok* \\ Accepter [QA3441 Châtiment divin]
 [G 39.06,38.99 Searing Gorge]Parler à *Histoire de Velarok* \\ [QC3441,1 Châtiment divin]
 [G 39.06,38.99 Searing Gorge]Parler à *Histoire de Velarok* \\ Rendre [QT3441 Châtiment divin] \\ Accepter [QA3442 La flamme parfaite]
-[OC][L 33.2,43.58 Searing Gorge][L 27.56,45.45 Searing Gorge]Tuer *Golems de guerre lourds* et *Grandes araignées de lave* \\ [QC7723,1 Maudits gros doigts] \\ [QC7724,1 Une menace incandescente] \\ [L 39.15,50.18 Searing Gorge][L 43.33,51.12 Searing Gorge][L 35.73,60.4 Searing Gorge][L 33.71,53.75 Searing Gorge]Tuer *Forges-vapeur Sombrefers*. Les fouiller pour *Tuyère de forge* \\ Tuer *Guetteurs Sombrefers*. Les fouiller pour *Longue-vue de guetteur* \\ [QC7728,1 OBJETS VOLES : Tuyère et longue-vue] \\ [QC7728,2 OBJETS VOLES : Tuyère et longue-vue]
+[OC][L 33.2,43.58 Searing Gorge][L 27.56,45.45 Searing Gorge]Tuer *Golems de guerre lourds* et *Araignées de lave incendiaires* \\ [QC7723,1 Maudits gros doigts] \\ [QC7724,1 Une menace incandescente] \\ [L 39.15,50.18 Searing Gorge][L 43.33,51.12 Searing Gorge][L 35.73,60.4 Searing Gorge][L 33.71,53.75 Searing Gorge]Tuer *Forges-vapeur Sombrefers*. Les fouiller pour *Tuyère de forge* \\ Tuer *Guetteurs Sombrefers*. Les fouiller pour *Longue-vue de guetteur* \\ [QC7728,1 OBJETS VOLES : Tuyère et longue-vue] \\ [QC7728,2 OBJETS VOLES : Tuyère et longue-vue]
 [G 30.1,76.16,70 Searing Gorge]Tuer *Elémentaires infernaux*, *Elémentaires flamboyants* et *Elémentaires de magma*. Les fouiller pour leurs *Coeurs des flammes* \\ Tuer *Golems de guerre lourds* et *Elémentaires de magma*. Les fouiller pour leurs *Huiles de golem* \\ Priorité à ces deux objectifs \\ [QC3442,1 La flamme parfaite] \\ [QC3442,2 La flamme parfaite]
 [G 39.06,38.99 Searing Gorge]Parler à *Histoire de Velarok* \\ Rendre [QT3442 La flamme parfaite] \\ Accepter [QA3443 Forger le manche]
 [OC][G 47.54,46.89 Searing Gorge]Sauter sur la plateforme en dessous et entrer dans la grotte. Suivre la flèche

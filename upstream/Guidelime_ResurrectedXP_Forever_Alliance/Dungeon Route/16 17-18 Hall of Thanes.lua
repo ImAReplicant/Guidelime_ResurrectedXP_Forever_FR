@@ -21,16 +21,16 @@ Guidelime.registerGuide([==[
 [OC][G 35.73,47.76,10 Ironforge][G 32.68,44.31,10 Ironforge]Follow the lime waypoints in order
 [OC][G 34.82,54.05,10 Ironforge]Drop down onto the ramp below
 [G 32.2,44.44 Ironforge]Talk to *Thom Filch* \\ Accept [QA96403 Important Heirlooms]
-[OC]For *Important Heirlooms*, loot the *Dwarven Heirlooms* on the ground as you go. For *The Restless Dead*, kill *Enraged Apparitions* and *Tormented Souls*. [QC96403 Important Heirlooms][QC96394 The Restless Dead]
 [OC][G 27.78,47.89 Ironforge]Enter the Hall of Thanes
 Talk to *Ghostly Attendant* \\ Accept [QA96395 An Ancient Grudge]
+[OC]For *Important Heirlooms*, loot the *Dwarven Heirlooms* on the ground as you go. For *The Restless Dead*, kill *Enraged Apparitions* and *Tormented Souls*. [QC96403,1 Important Heirlooms][QC96394,1 The Restless Dead][QC96394,2 The Restless Dead]
 Kill *Faldrim Anvilmar* \\ [QC96395,1 An Ancient Grudge]
 [OC]Return to the *Ghostly Attendant*
 Talk to *Ghostly Attendant* \\ Turn in [QT96395 An Ancient Grudge]
 Kill *Enraged Apparitions* and *Tormented Souls* \\ Complete this now as you may not have a chance to finish it later \\ [QC96394,1 The Restless Dead] \\ [QC96394,2 The Restless Dead]
 [OC]Loot the *Dwarven Heirlooms* on the ground through the Hall of Thanes \\ You can collect plenty of these at the end of the dungeon as well \\ [QC96403,1 Important Heirlooms]
 Kill *Durgen Dirgehammer*. Loot him for *Durgen Dirgehammer's Head* \\ [QC96393,1 Old Ironforge Incursion]
-Click the *Treaty of Understanding* \\ Accept [QA98423 The Treaty of Understanding]
+Loot and use the *Treaty of Understanding* \\ Accept [QA98423 The Treaty of Understanding][UI281030-]
 Loot the *Dwarven Heirlooms* on the ground through the Hall of Thanes \\ [QC96403,1 Important Heirlooms]
 [OC]Exit the Hall of Thanes. Fastest way is running straight down the corridor from the final boss room
 [G 32.2,44.44 Ironforge]Talk to *Thom Filch* \\ Turn in [QT96403 Important Heirlooms]

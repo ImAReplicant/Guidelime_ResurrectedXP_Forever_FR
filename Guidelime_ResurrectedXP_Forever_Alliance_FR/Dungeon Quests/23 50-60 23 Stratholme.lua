@@ -16,7 +16,6 @@ Si vous n'avez pas fini Kirtonos le Héraut, faire d'abord Scholomance pour lanc
 [O][L 71.89,48.28 Eastern Plaguelands]Si vous voulez récolter de l'eau bénite dans Stratholme, parler à *Leonid* et accepter [QA5243 Les demeures du Sacré]. Cocher cette étape pour ignorer la quête.
 [G 71.89,48.28 Eastern Plaguelands]Parler à *Leonid* \\ Rendre [QT5462 Le moribond, Ras Murmegivre] \\ Accepter [QA5463 Le cadeau de Menethil] \\ Si vous ignorez cette chaîne, cocher cette étape avant d'entrer dans Stratholme.
 [G 70.88,48.43 Eastern Plaguelands]Parler à *Smokey LaRue* \\ Accepter [QA5214 Le grand Ezra Grimm]
-[OC][L 71.8,48.52 Eastern Plaguelands]Parler à *Jessica Chambers* \\ Lier votre pierre de foyer à [S Light's Hope Chapel] \\ (ignorer si votre pierre de foyer est déjà liée à la chapelle de l'Espoir de la Lumière)[TAR16256-]
 [OC]Se rendre à Terrordale
 [G 11.35,26.6 Eastern Plaguelands]Parler à *Egan* \\ Rendre [QT5281 Âmes tourmentées] \\ Accepter [QA5282 Âmes tourmentées]
 [OC][G 26.69,10.44 Eastern Plaguelands]Entrer dans Stratholme
@@ -38,7 +37,7 @@ Utiliser *Libérateur d'Egan* sur *Citoyens spectraux* et *Citoyen fantomatique*
 Tuer *Morts-vivants*. Les fouiller pour leurs *Echantillons de chair pestiférées* \\ [QC5212,1 La chair ne ment pas]
 [OC]Se rendre à Terrordale
 [G 11.35,26.6 Eastern Plaguelands]Parler à *Egan* \\ Rendre [QT5282 Âmes tourmentées]
-[O]Retourner à l'auberge [H Light's Hope Chapel] \\ (uniquement si votre pierre de foyer est prête) \\ Si vous revenez autrement, cocher cette étape.
+[OC]Se rendre à la chapelle de l'Espoir de la Lumière, aux Maleterres de l'Est
 [O][L 71.63,50.08 Eastern Plaguelands]Parler à *Le duc Nicholas Zverenhoff* \\ Rendre [QT5263 Au-dessus et au-delà] \\ Accepter [QA5264 Seigneur Maxwell Tyrosus]
 [O][L 71.9,48.41 Eastern Plaguelands]Parler à *Seigneur Maxwell Tyrosus* \\ Rendre [QT5264 Seigneur Maxwell Tyrosus] \\ Accepter [QA5265 Siège de l'Aube d'argent]
 [O][L 71.96,48.41 Eastern Plaguelands]Cliquer sur *Siège de l'Aube d'argent*, un petit coffre à côté de Maxwell \\ Rendre [QT5265 Siège de l'Aube d'argent]

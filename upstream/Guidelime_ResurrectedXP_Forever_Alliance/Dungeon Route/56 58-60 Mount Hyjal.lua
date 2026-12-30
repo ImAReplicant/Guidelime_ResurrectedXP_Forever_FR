@@ -4,7 +4,6 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 59-59 Winterspring/Silithus part 1]
 [G 61.63,38.61 Winterspring]Talk to *Felnok Steelspring* \\ Turn in [QT4808 Felnok Steelspring] \\ Accept [QA4809 Chillwind Horns]
-[G 61.63,38.61 Winterspring]Talk to *Felnok Steelspring* \\ Accept [QA4809 Chillwind Horns]
 [O][L 61.35,38.84 Winterspring]Talk to *Innkeeper Vizzie* \\ Set your Hearthstone to *Everlook* \\ (Skip if you are already in Mount Hyjal or if your Hearthstone is already set to Everlook: tick it off)[TAR11118-]
 [G 61.92,38.3 Winterspring]Talk to *Witch Doctor Mau'ari* \\ Accept [QA969 Luck Be With You]
 [O][L 60.76,37.79 Winterspring]Talk to *Evie Whirlbrew* \\ Accept [QA92859 Shroud of the Winter Wilds] \\ (Skip if you are already in Mount Hyjal: tick it off)
@@ -19,7 +18,6 @@ Guidelime.registerGuide([==[
 [O][A IT281234<1][L 60.78,37.8 Winterspring]Talk to *Evie Whirlbrew* if you already completed *Shroud of the Winter Wilds* and have no *Potion of Winterspring Shrouding* left \\ Collect 5 *Chillwind Chimaera Fur* and 5 *Winterspring Owl Feathers* and turn in the repeatable quest before entering Darkwhisper Gorge \\ Accept [QA98462 Shroud of the Winter Wilds] \\ Turn in [QT98462 Shroud of the Winter Wilds] \\ (Skip if you are already in Mount Hyjal: tick it off)
 [OC]Travel south to Dun Mandarr
 [G 58.99,59.78 Winterspring]Click the *Damaged Crate* on the ground \\ Turn in [QT4861 Enraged Wildkin] \\ Accept [QA4863 Enraged Wildkin] \\ (Skip if you are already in Mount Hyjal: tick it off)
-[O][L 58.99,59.78 Winterspring]Click the *Damaged Crate* on the ground \\ Accept [QA4863 Enraged Wildkin] \\ (Skip if you are already in Mount Hyjal: tick it off)
 [G 61.44,60.69 Winterspring]Click on *Jaron's Wagon* \\ Turn in [QT4863 Enraged Wildkin] \\ Accept [QA4864 Enraged Wildkin] \\ (Skip if you are already in Mount Hyjal: tick it off)
 [G 61.4,60.73 Winterspring]Loot *Jaron's Supplies* on the ground \\ [QC4864,1 Enraged Wildkin] \\ (Skip if you are already in Mount Hyjal: tick it off)
 [OC]Kill *Crazed Owlbeasts*, *Moontouched Owlbeasts* and *Berserk Owlbeasts*. Loot them for a *Blue-feathered Amulet* \\ [QC4864,2 Enraged Wildkin] \\ (Skip if you are already in Mount Hyjal)

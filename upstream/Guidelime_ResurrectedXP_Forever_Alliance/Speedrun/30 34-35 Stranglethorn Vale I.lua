@@ -85,13 +85,12 @@ Guidelime.registerGuide([==[
 [OC][L 75.2,48.8 Duskwood]Talk to *Jonathan Carevin* \\ Turn in [QT1043 The Scythe of Elune]
 [A Mage][OC][G 53.01,86.64 Stormwind City]Teleport to Stormwind City
 [A Mage][G 48.21,87.22 Stormwind City]Talk to *Jennea* \\ [T]Train your class spells[TAR5498-][TAR5497-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 27.53,77.79 Stranglethorn Vale]Talk to *Gyll* \\ Fly to Stormwind \\ (Only if you are in Stranglethorn Vale)[TAR2859-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 77.49,44.29 Duskwood]Talk to *Felicia Maline* \\ Fly to Stormwind \\ (Only if you are in Duskwood)[TAR2409-]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][OC][G 63.83,80.96 Stormwind City]Go to the marked location
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 27.53,77.79 Stranglethorn Vale][L 77.49,44.29 Duskwood][G 64.84,72.16,150 Stormwind City]Fly to Stormwind: talk to *Gyll* if you are in Booty Bay, or to *Felicia Maline* if you are in Darkshire[TAR2859-][TAR2409-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Withdraw the following items from your bank: \\ *Farren's Report* \\ *Cleverly Encrypted Letter* \\ *Alterac Granite* \\ *Draught of Water Breathing* (If you have one)[TAR2456-]
-[A Shaman,Warlock][OC][G 63.83,80.96 Stormwind City]Go to the marked location
 [A Shaman,Warlock][OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Withdraw the following items from your bank: \\ *Farren's Report* \\ *Cleverly Encrypted Letter* \\ *Alterac Granite*[TAR2456-]
-[OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Deposit the following items into your bank: \\ Deposit any *Green Hills of Stranglethorn - Pages* you found[TAR2456-]
+[O][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Deposit the following items into your bank: \\ Deposit any *Green Hills of Stranglethorn - Pages* you found \\ Tick this step when you are done at the bank or skip it.[TAR2456-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][OC][G 63.83,80.96 Stormwind City]Go to the marked location
+[A Shaman,Warlock][OC][G 63.83,80.96 Stormwind City]Go to the marked location
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Druid][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy a *Draught of Water Breathing* from the Auction House \\ Collect [CI5996,1][TAR15659-]
 [A Shaman][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy some *Shiny Fish Scales* from the Auction House. Buy a stack of 20 if they are cheap \\ Collect [CI17057,10][TAR15659-]
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Travel to the Stormwind Cathedral
@@ -106,8 +105,8 @@ Guidelime.registerGuide([==[
 [A Hunter][G 67.35,36.25 Stormwind City]Talk to *Einris Brightspear* \\ [T]Train your class spells[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* \\ [T]Train your pet spells[TAR2879-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 66.99,33.38,25 Stormwind City]Go via this waypoint
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Enter the Deeprun Tram. Take the Tram to Ironforge \\ Level your *First Aid* if needed while waiting for the Tram
-[A Mage][OC][G 68.99,30.96,30 Stormwind City]Teleport to Ironforge
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 69.2,30.7 Stormwind City]Enter the Deeprun Tram. Take the Tram to Ironforge \\ Level your *First Aid* if needed while waiting for the Tram \\ If you are already in Ironforge, tick this step.
+[A Mage][G 50,50,480 Ironforge]Teleport to Ironforge
 [G 67.91,17.5,25 Ironforge][G 69.93,21.25 Ironforge]Talk to *Roetten Stonehammer* \\ *Roetten Stonehammer* patrols the Hall of Explorers \\ Accept [QA1453 Reclaimers' Business in Desolace]
 [G 74.64,11.74 Ironforge]Talk to *Prospector Stormpike* \\ Turn in [QT514 Letter to Stormpike]
 [A Warlock][G 74.18,9.37 Ironforge]Talk to *Krom Stoutarm* \\ Turn in [QT1758 Tome of the Cabal]

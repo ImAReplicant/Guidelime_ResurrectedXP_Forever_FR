@@ -4,10 +4,10 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 32-33 Hillsbrad/Arathi]
 [OC]This segment has a long grinding session, you can substitute that for a Gnomeregan run
-[A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Go to the marked location \\ (Skip if you are already in Ironforge)
-[A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to [F]Ironforge[TAR1571-]
 [OC]Abandon *Highland Hides* \\ Abandon *Horrors in the Highland* \\ Abandon *Lost in the Thicket Things* \\ Abandon *Songblade Search*
-[A Shaman][OC][L 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* to [T]train your class spells. At level 30 or higher, also accept *Call of Air* if you want to visit Refuge Pointe.[TAR258098-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Go to the marked location \\ (Skip if you are already in Ironforge)
+[A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][G 50,50,480 Ironforge]Talk to *Shellei Brondir* \\ Fly to [F Ironforge][TAR1571-]
+[A Shaman][O][L 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* to [T]train your class spells. At level 30 or higher, also accept *Call of Air* if you want to visit Refuge Pointe. Tick this step if you skip the training.[TAR258098-]
 [A Mage][A Teleport: Ironforge][A IT17031][OC]Teleport to Ironforge
 [A Mage][OC][L 9.49,59.69 Wetlands][L 69.2,30.7 Stormwind City]If you cannot teleport to Ironforge (missing spell or Rune of Teleportation), fly from *Shellei Brondir* in Menethil Harbor to [F Ironforge] or take the Deeprun Tram from Stormwind City.[TAR1571-]
 [A Mage][G 50,50,480 Ironforge]Arrive in Ironforge.
@@ -35,7 +35,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 49.64,44.47 Stormwind City]Talk to *Thomas* \\ *Thomas* walks around through the Cathedral \\ Accept [QA1274 The Missing Diplomat]
 [A Druid][G 35.85,67.38 Stormwind City]Talk to *Sheldras Moontree* \\ [T]Train your class spells \\ (Skip this if you already know Travel Form: tick it off)[TAR5504-]
 [A Hunter][OC][L 67.35,36.25 Stormwind City]Talk to *Einris Brightspear* \\ [T]Train your class spells \\ (From level 30)[TAR5515-]
-[A Hunter][OC][L 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* \\ [T]Train your pet spells \\ Make sure you have your *Nature* and *Frost* resistances maxed on your pet. Talk to *Karrina Mekenda* to respec it if you don't have enough pet training points \\ (From level 30)[TAR2879-]
+[A Hunter][OC][L 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* \\ Train your pet spells \\ Make sure you have your *Nature* and *Frost* resistances maxed on your pet. Talk to *Karrina Mekenda* to respec it if you don't have enough pet training points \\ (From level 30)[TAR2879-]
 [G 80.26,44.13,25 Stormwind City]Talk to *Bishop DeLavey* \\ Turn in [QT1274 The Missing Diplomat] \\ Accept [QA1241 The Missing Diplomat]
 [A IT2794][G 77.07,30.21 Stormwind City]Talk to *Milton Sheaf* \\ If you found *An Old History Book* you may turn it in \\ Turn in [QA337-][QT337 An Old History Book] \\ Accept [QA538 Southshore][UI2794-]
 [A Hunter][OC][L 67.35,36.25 Stormwind City][T]If you hit level 30 turning in the next few quests in Stormwind, remember to train class/pet skills if you haven't already[TAR5515-]
@@ -72,9 +72,9 @@ Guidelime.registerGuide([==[
 [G 84.6,69.37 Elwynn Forest]Talk to *Marshal Haggard* \\ Turn in [QT74 The Legend of Stalvan] \\ Accept [QA75 The Legend of Stalvan]
 [G 85.7,69.53 Elwynn Forest]Head upstairs in the House \\ Open *Marshal Haggard's Chest*. Loot it for *A Faded Journal Page* \\ [QC75,1 The Legend of Stalvan]
 [G 84.6,69.37 Elwynn Forest]Talk to *Marshal Haggard* \\ Turn in [QT75 The Legend of Stalvan] \\ Accept [QA78 The Legend of Stalvan]
-[A Human,Paladin][G 72.59,51.42 Elwynn Forest]Use the *Symbol of Life* on *Henze Faulk* \\ [QC1786,1 The Tome of Divinity][UI6866-]
-[A Human,Paladin][OC][G 72.59,51.42 Elwynn Forest]Talk to *Henze Faulk* \\ Turn in [QT1786 The Tome of Divinity] \\ Accept [QA1787 The Tome of Divinity]
-[A Human,Paladin][OC][G 74.2,46.8,60 Elwynn Forest]Kill *Defias Rogue Wizards*. Loot them for the *Defias Script* \\ [QC1787,1 The Tome of Divinity]
+[A Human,Paladin][OC][L 72.59,51.42 Elwynn Forest]Use the *Symbol of Life* on *Henze Faulk*[TAR6172-][UI6866-]
+[A Human,Paladin][G 72.59,51.42 Elwynn Forest]Talk to *Henze Faulk* \\ Turn in [QT1786 The Tome of Divinity] \\ Accept [QA1787 The Tome of Divinity]
+[A Human,Paladin][G 74.2,46.8,60 Elwynn Forest]Kill *Defias Rogue Wizards*. Loot them for the *Defias Script* \\ [QC1787,1 The Tome of Divinity]
 [OC][G 28.1,31.4,100 Duskwood]Travel towards *Abercrombie* in Duskwood
 [OC]Kill *Black Widow Hatchlings* on the way to *Abercrombie*. Loot them for *Vials of Spider Venom* \\ Don't go out of your way to complete this objective now, you will complete it later \\ [QC101,2 The Totem of Infliction]
 [G 28.11,31.47 Duskwood]Talk to *Abercrombie* \\ Turn in [QT159 Juice Delivery] \\ Accept [QA133 Ghoulish Effigy]
@@ -190,8 +190,8 @@ Guidelime.registerGuide([==[
 [A Warlock][G 39.24,84.96 Stormwind City]Talk to *Demisette Cloyce* \\ Skip this step if you picked up the same quest from Ironforge earlier \\ Accept [QA4738 In Search of Menara Voidrender]
 [A Paladin,Priest][OC][G 52.57,50.36,20 Stormwind City]Travel to the Stormwind Cathedral
 [A Paladin][G 49.71,48.63,10 Stormwind City][G 49.6,49.83 Stormwind City]Talk to *Arthur the Faithful* \\ [T]Train your class spells[TAR5491-]
-[A Human,Paladin][OC][G 49.53,44.98 Stormwind City]Talk to *Gazin Tenorm* \\ Turn in [QT1787 The Tome of Divinity] \\ Accept [QA1788 The Tome of Divinity]
-[A Human,Paladin][OC][L 50.48,47.49 Stormwind City]Talk to *Duthorian Rall* \\ Turn in [QT1788 The Tome of Divinity]
+[A Human,Paladin][G 49.53,44.98 Stormwind City]Talk to *Gazin Tenorm* \\ Turn in [QT1787 The Tome of Divinity] \\ Accept [QA1788 The Tome of Divinity]
+[A Human,Paladin][G 50.48,47.49 Stormwind City]Talk to *Duthorian Rall* \\ Turn in [QT1788 The Tome of Divinity]
 [A Priest][G 49.5,45.22 Stormwind City]Talk to *Brother Joshua* \\ [T]Train your class spells[TAR5489-]
 [A IT2794][OC]Abandon Retrieval for Mauren \\ Abandon Bloom of the Heavens
 [A IT2794][O][L 77.88,48.94 Stormwind City]Talk to *Lord Baurles K. Wishock* \\ Turn in [QT336 A Noble Brew]
@@ -207,8 +207,8 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 69.2,30.7 Stormwind City]Enter the Deeprun Tram. Take the Tram to Ironforge \\ Level your *First Aid* if needed while waiting for the Tram
 [A Mage][OC]Teleport to Ironforge
 [G 67.91,17.5,25 Ironforge][G 69.93,21.25 Ironforge]Talk to *Roetten Stonehammer* \\ *Roetten Stonehammer* patrols the Hall of Explorers \\ Accept [QA1453 Reclaimers' Business in Desolace]
-[A Leatherworking150][G 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy a *Hillman's Cloak* and a *Bolt of Woolen Cloth* to complete an optional quest coming up in Hillsbrad Foothills \\ Buy 4 *Lesser Bloodstone Ore* to complete an optional quest coming up in Stranglethorn Vale \\ You may also craft the *Hillman's Cloak* with Leatherworking \\ Skip this step if you cannot acquire them \\ Collect [CI3719,1] \\ Collect [CI2997,1] \\ Collect [CI4278,4][TAR9859-][TAR8720-][TAR8671-]
-[A Leatherworking<150][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy a *Hillman's Cloak* and a *Bolt of Woolen Cloth* to complete an optional quest coming up in Hillsbrad Foothills \\ Buy 4 *Lesser Bloodstone Ore* to complete an optional quest coming up in Stranglethorn Vale \\ Skip this step if you cannot acquire them \\ Collect [CI3719,1] \\ Collect [CI2997,1] \\ Collect [CI4278,4][TAR9859-][TAR8720-][TAR8671-]
+[A Leatherworking150][O][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge][L 23.8,71.8 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy a *Hillman's Cloak* and a *Bolt of Woolen Cloth* to complete an optional quest coming up in Hillsbrad Foothills \\ Buy 4 *Lesser Bloodstone Ore* to complete an optional quest coming up in Stranglethorn Vale \\ You may also craft the *Hillman's Cloak* with Leatherworking \\ Collect [CI3719,1] \\ Collect [CI2997,1] \\ Collect [CI4278,4] \\ Tick this step when you are done, even if you did not buy everything.[TAR9859-][TAR8720-][TAR8671-]
+[A Leatherworking<150][O][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy a *Hillman's Cloak* and a *Bolt of Woolen Cloth* to complete an optional quest coming up in Hillsbrad Foothills \\ Buy 4 *Lesser Bloodstone Ore* to complete an optional quest coming up in Stranglethorn Vale \\ Collect [CI3719,1] \\ Collect [CI2997,1] \\ Collect [CI4278,4] \\ Tick this step when you are done, even if you did not buy everything.[TAR9859-][TAR8720-][TAR8671-]
 [A Shaman][OC][L 55.51,47.75 Ironforge]Talk to *Gryth* \\ Fly to [F]Loch Modan \\ (Only if you are on Call of Water)[TAR1573-]
 [A Shaman][OC][L 41.77,19.03 Loch Modan]Talk to *Norric Lochthane* \\ Turn in [QT94505 Call of Water]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock,Druid][OC][L 55.5,47.7 Ironforge]Talk to *Gryth Thurden* \\ Fly to [F]Wetlands[TAR1573-]

@@ -22,9 +22,6 @@ Guidelime.registerGuide([==[
 [G 38.23,52.78,50 Darkshore]Use *Tharnariun's Hope* on a *Rabid Thistle Bear* \\ You can waste the trap and make the quest impossible to complete! If it happens to you you need to return to the questgiver and ask for another trap \\ [QC2118,1 Plagued Lands][UI7586-]
 [G 36.63,46.25 Darkshore]Click the *Buzzbox 827* on the ground \\ Turn in [QT983 Buzzbox 827] \\ Accept [QA1001 Buzzbox 411]
 [G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT3524 Washed Ashore] \\ Accept [QA4681 Washed Ashore]
-[OC][G 36.81,44.14,8 Darkshore]Go via this waypoint
-[OC][G 35.74,43.71,12 Darkshore]Travel toward *Cerellean Whiteclaw* on the dock
-[G 35.74,43.71 Darkshore]Talk to *Cerellean Whiteclaw* \\ Accept [QA963 For Love Eternal]
 [OC][L 33.59,40.36 Darkshore][L 30.94,45.79 Darkshore][L 33.03,48.13 Darkshore]Kill *Darkshore Threshers*. Loot them for their *Thresher Eyes* \\ [QC1001,1 Buzzbox 411]
 [OC][G 31.84,46.3,40 Darkshore]Swim out to the *Skeletal Sea Turtle*
 [G 31.84,46.3 Darkshore]Open the *Skeletal Sea Turtle*. Loot it for the *Sea Turtle Remains* \\ [QC4681,1 Washed Ashore]
@@ -33,11 +30,11 @@ Guidelime.registerGuide([==[
 [G 39.37,43.48 Darkshore]Talk to *Terenthis* \\ Turn in [QT984 How Big a Threat?] \\ Accept [QA985 How Big a Threat?] \\ Accept [QA4761 Thundris Windweaver]
 [G 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Accept [QA982 Deep Ocean, Vast Sea]
 [A IT5469>4][A Cooking10][G 37.7,40.7 Darkshore]Talk to *Alanndarian Nightsong* \\ Accept [QA2178 Easy Strider Living] \\ Turn in [QT2178 Easy Strider Living]
+[O][OR][L 37.39,40.13 Darkshore]While visiting *Thundris Windweaver*, accept [QA958 Tools of the Highborne]. [XP16 Skip this pickup at level 16 or higher.]
+[O][OR][L 37.39,40.13 Darkshore]While visiting *Thundris Windweaver*, accept [QA954 Bashal'Aran]. [XP18 Skip this pickup at level 18 or higher.]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 37.45,40.5 Darkshore]Talk to *Dalmond* inside \\ [V]Buy as many *Small Brown Pouches* or *Brown Leather Satchels* as you need from him[TAR4182-]
 [A Hunter][OC][G 37.45,40.5 Darkshore]Talk to *Dalmond* inside \\ [V]Buy as many *Small Brown Pouches* or *Brown Leather Satchels* as you need from him \\ Buy *Sharp Arrows* or *Heavy Shots* from him until your Quiver/Ammo Pouch is full[TAR4182-]
 [G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT4761 Thundris Windweaver] \\ Accept [QA4762 The Cliffspring River]
-[OC][L 37.39,40.13 Darkshore]Accept [QA954 Bashal'Aran] if you are below level 18.
-[OC][L 37.39,40.13 Darkshore]Accept [QA958 Tools of the Highborne] if you are below level 16.
 [OC][G 35.44,35.83,55 Darkshore][L 36.7,30 Darkshore][L 38.73,28.25 Darkshore][L 40.17,28.76 Darkshore]Kill *Darkshore Threshers*. Loot them for their *Thresher Eyes* \\ [QC1001,1 Buzzbox 411]
 [OC]Press Escape, then go into -> Options -> Controls \\ Check "Enable Interact Key" and bind the "Interact with Target" option to a key
 [G 38.21,28.75 Darkshore]==BE AWARE OF YOUR BREATH METER== \\ Swim underwater to the outside of the back of the boat \\ On the arrow location, press your "Interact with Target" keybind to loot the *Silver Dawning's Lockbox* from outside the boat \\ If you don't want to do this, swim underwater into the bottom floor of the boat then loot the *Silver Dawning's Lockbox* inside \\ [QC982,1 Deep Ocean, Vast Sea]

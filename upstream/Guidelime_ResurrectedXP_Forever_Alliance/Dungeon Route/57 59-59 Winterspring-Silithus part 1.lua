@@ -16,13 +16,13 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 71.29,72.23 Stormwind City]Go to the marked location \\ (Skip if you are already in Winterspring)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to [F Booty Bay] \\ (Skip if you are already in Winterspring)[TAR352-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][G 25.8,73.1 Stranglethorn Vale]Take the Boat to Ratchet \\ (Skip if you are already in Winterspring)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][G 63.08,37.16 The Barrens]After the boat arrives in Ratchet, walk to Bragok at the flight point. \\ If you are already in Winterspring, tick this step and skip the Ratchet flight.
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][G 63.08,37.16,30 The Barrens]After the boat arrives in Ratchet, walk to Bragok at the flight point. \\ If you are already in Winterspring, tick this step and skip the Ratchet flight.
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock][OC][L 63.08,37.16 The Barrens]Talk to *Bragok* \\ Fly to [F Everlook] \\ (Skip if you are already in Winterspring)[TAR16227-]
 [A Hunter][OC][L 60.39,37.92 Winterspring]Talk to *Azzleby* \\ Stable your pet. You will tame a *Winterspring Screecher* shortly[TAR11119-]
 [A Hunter][OC][L 59.6,18 Winterspring]Cast *Tame Beast* on a *Winterspring Screecher* to tame it \\ Attack mobs with it to learn *Claw (Rank 8)* \\ Click here for more info about pet training: https://www.wow-petopia.com/classic/training.php
 [A Hunter][OC]Travel to Everlook
 [A Hunter][OC][L 60.39,37.92 Winterspring]Talk to *Azzleby* \\ Withdraw your pet[TAR11119-]
-[OC][L 61.45,36.97 Winterspring]Talk to *Izzy Coppergrab* \\ Withdraw the following items from your bank: \\ *Tinkee's Letter*[TAR13917-] \\ If you are carrying The Dragon's Eye, also withdraw your *Fragment of the Dragon's Eye* for the optional Haleh delivery.
+[OC][L 61.45,36.97 Winterspring]Talk to *Izzy Coppergrab* \\ Withdraw the following items from your bank: \\ *Tinkee's Letter*, if you banked it[TAR13917-] \\ If you are carrying The Dragon's Eye, also withdraw your *Fragment of the Dragon's Eye* for the optional Haleh delivery.
 [G 61.36,38.84 Winterspring]Talk to *Innkeeper Vizzie* \\ Set your Hearthstone to [S Everlook][TAR11118-]
 [G 61.63,38.61 Winterspring]Talk to *Felnok Steelspring* \\ Turn in [QT4808 Felnok Steelspring] \\ Accept [QA4809 Chillwind Horns]
 [A Hunter][G 61.92,38.3 Winterspring]Talk to *Witch Doctor Mau'ari* \\ Accept [QA969 Luck Be With You]
@@ -64,10 +64,10 @@ Guidelime.registerGuide([==[
 [G 51.68,45.1 Moonglade]Talk to *Rabine Saturna* \\ Turn in [QT6762 Rabine Saturna] \\ Accept [QA1124 Wasteland]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][O][G 48.1,67.35 Moonglade]Talk to *Sindrayl* \\ Get the [P Moonglade] Flight path[TAR10897-]
 [A Hardcore][L 48.1,67.35 Moonglade][TAR10897-]Talk to *Sindrayl* \\ Fly to Felwood [F Talonbranch Glade]
-[A Softcore][O][L 49.4,31 Felwood]Head back into the *Furbolg* cave \\ Open your Reputation pane and mark "*At War*" with Timbermaw Hold \\ Once the General chat changes to Felwood, die to the *Furbolgs* intentionally \\ Die and respawn at the Spirit Healer in Felwood[TAR6491-]
-[A Softcore][O]After respawning in Felwood, open your Reputation pane and uncheck "*At War*" with Timbermaw Hold if you enabled it for this shortcut and it is still checked
-[A Softcore][O][G 40.84,66.78 Felwood]Go to the marked location
-[A Softcore][O][L 40.84,66.78 Felwood]Continue south to the slime pond. Ensure you are at the arrow location \\ Die and respawn at the Spirit Healer[TAR6491-]
+[A Softcore][O][L 49.4,31 Felwood]Head back into the *Furbolg* cave \\ Open your Reputation pane and mark "*At War*" with Timbermaw Hold \\ Once the General chat changes to Felwood, die to the *Furbolgs* intentionally \\ Die and respawn at the Spirit Healer in Felwood \\ (Tick this off once you have respawned in Felwood, or if you are not using this shortcut)[TAR6491-]
+[A Softcore][O]After respawning in Felwood, open your Reputation pane and uncheck "*At War*" with Timbermaw Hold if you enabled it for this shortcut and it is still checked \\ (Tick this off once you have done so, or if you did not use the shortcut)
+[A Softcore][O][G 40.84,66.78 Felwood]Go to the marked location \\ (Tick this off if you are not using the slime pond shortcut)
+[A Softcore][O][L 40.84,66.78 Felwood]Continue south to the slime pond. Ensure you are at the arrow location \\ Die and respawn at the Spirit Healer \\ (Tick this off once you have respawned, or if you are not using this shortcut)[TAR6491-]
 [O][L 51.21,82.1 Felwood]Talk to *Greta Mosshoof* \\ Turn in [QT5242 A Final Blow]
 [G 51.35,82.01 Felwood]Talk to *Jessir Moonbow* \\ Turn in [QT5385 The Remains of Trey Lightforge]
 [O][L 51.14,81.75 Felwood]Talk to *Kelek Skykeeper* \\ Turn in [QT5128 Words of the High Chief]
@@ -84,11 +84,11 @@ Guidelime.registerGuide([==[
 [A Softcore][OC]Open *Eridan's Supplies* for the *Book of Aquor*, *Silvery Claws* and *Irontree Heart* \\ Collect [CI11169,1] \\ Collect [CI11172,11] \\ Collect [CI11173,1] \\ (Only if you turned in Silver Heart)[UI11617-]
 [A Softcore][OC][L 68.98,41.63 Tanaris]Travel to Lost Rigger Cove \\ (Only if you turned in Silver Heart)
 [A Softcore][OC][L 70.43,49.9 Tanaris]Use the *Book of Aquor* to summon *Aquementas* at the stone summoning circle within Lost Rigger Cove \\ (Only if you turned in Silver Heart)[UI11617-][UI11169-]
-[A Softcore][OC][L 70.43,49.9 Tanaris]Kill *Aquementas* \\ [QC4005,1 Aquementas][UI11617-][UI11169-]
+[A Softcore][O][L 70.43,49.9 Tanaris]Kill *Aquementas* \\ [QC4005,1 Aquementas] \\ (Tick this off if you are skipping *Aquementas*)[UI11617-][UI11169-]
 [A Hardcore][OC]Open *Eridan's Supplies* for the *Book of Aquor*, *Silvery Claws* and *Irontree Heart* \\ Collect [CI11169,1] \\ Collect [CI11172,11] \\ Collect [CI11173,1] \\ (Only if you turned in Silver Heart)[UI11617-]
 [A Hardcore][OC][L 68.98,41.63 Tanaris]Travel to Lost Rigger Cove \\ (Only if you turned in Silver Heart)
 [A Hardcore][OC][L 70.43,49.9 Tanaris]Use the *Book of Aquor* to summon *Aquementas* at the stone summoning circle within Lost Rigger Cove \\ (Only if you turned in Silver Heart)[UI11617-][UI11169-]
-[A Hardcore][OC][L 70.43,49.9 Tanaris]Kill *Aquementas* \\ [QC4005,1 Aquementas][UI11617-][UI11169-]
+[A Hardcore][O][L 70.43,49.9 Tanaris]Kill *Aquementas* \\ [QC4005,1 Aquementas] \\ (Tick this off if you are skipping *Aquementas*)[UI11617-][UI11169-]
 [OC]Travel to Gadgetzan
 [L 51.01,29.34 Tanaris][TAR7823-]Talk to *Bera Stonehammer* \\ Fly to Un'Goro Crater [F Marshal's Refuge]
 [A Softcore][OC][L 41.92,2.7 Un'Goro Crater]Talk to *J.D. Collie* \\ Turn in [QT4005 Aquementas] \\ Accept [QA3961 Linken's Adventure]
@@ -110,7 +110,7 @@ Guidelime.registerGuide([==[
 [OC][G 28.71,21.43,40 Un'Goro Crater][G 29.78,10.25,40 Un'Goro Crater]Follow the lime waypoints in order
 [OC][G 88.4,23.81,60 Silithus]Travel to Silithus
 [G 81.87,18.93 Silithus]Talk to *Layo Starstrike* \\ Turn in [QT1124 Wasteland] \\ Accept [QA1125 The Spirits of Southwind]
-[O]Skip to the part 2 of the guide once you have enough xp to ding 60 \\ (Tick this off once your XP plus the quests you can still turn in are enough for level 60)
+[O]Skip to the part 2 of the guide once you have enough xp to ding 60 \\ (Tick this off once your XP plus the quests you can still turn in are enough for level 60) \\ Continue with [LI 59-60 Winterspring/Silithus part 2]
 [A Cooking285][OC]Travel to Cenarion Hold
 [A Cooking285][G 51.89,39.16 Silithus]Talk to *Calandrath* \\ Accept [QA8307 Desert Recipe]
 [A Cooking<285][OC]Travel to Cenarion Hold
@@ -170,7 +170,7 @@ Guidelime.registerGuide([==[
 [A Softcore][A IT11179][OC][L 50.58,34.45 Silithus]If *It's Dangerous to Go Alone* is complete, talk to *Cloud Skydancer* \\ Fly to Un'Goro Crater [F Marshal's Refuge][TAR15177-]
 [A Softcore][A IT11179][O][L 44.66,8.1 Un'Goro Crater]Talk to *Linken* \\ Turn in [QT3962 It's Dangerous to Go Alone]
 [OC]Abandon *It's Dangerous to Go Alone* ONLY if it is still incomplete and you are skipping it — if it is complete, keep it for the optional *Linken* turn-in
-[A IT11179<1][O][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Talk to *Cloud Skydancer* or *Gryfe* \\ Fly to [F Tanaris][TAR15177-][TAR10583-]
+[A IT11179<1][O][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Talk to *Cloud Skydancer* or *Gryfe* \\ Choose the flight to *Gadgetzan*, Tanaris[TAR15177-][TAR10583-]
 [O][L 50.89,26.96 Tanaris]Talk to *Alchemist Pestlezugg* if *Pawn Captures Queen* is ready or if you still need its follow-up \\ Turn in [QT4507 Pawn Captures Queen] \\ Accept [QA4508 Calm Before the Storm]
 [OC]Abandon *Pawn Captures Queen* only if it is incomplete and you are skipping it.
 [G 51.57,26.76 Tanaris]Talk to *Tran'rek* \\ Turn in [QT4504 Super Sticky]

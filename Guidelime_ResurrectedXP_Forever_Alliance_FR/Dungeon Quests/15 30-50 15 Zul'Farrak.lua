@@ -48,7 +48,7 @@ Tuer *Trolls*. Les fouiller pour leur *Agent durcissant troll* \\ [QC3042,1 Agen
 [O][G 51.57,26.76 Tanaris]Parler à *Tran'rek* \\ Rendre [QT2865 Les carapaces de Scarabées] \\ Cocher cet arrêt facultatif si vous reportez la récompense.
 [OC][G 66.99,22.35,100 Tanaris]Se rendre au port de Steamwheedle
 [G 66.99,22.35 Tanaris]Parler à *Yeh'kinya* \\ Rendre [QT3527 La prophétie de Mosh'aru]
-[OC][G 70.58,62.69,200 Thousand Needles]Se rendre aux plaines Chatoyantes
+[A IT8707][OC][G 70.58,62.69,200 Thousand Needles]Se rendre aux plaines Chatoyantes
 [O][L 78.14,77.12 Thousand Needles]Parler à *Wizzle Brassbolts* \\ Rendre [QT2770 Gahz'rilla] \\ Ignorer cette étape (et abandonner *Gahz'rilla*) si *Gahz'rilla* n'a pas été invoqué
 [OC]Se rendre au marais de Dustwallow
 [G 46.02,57.1 Dustwallow Marsh]Parler à *Tabetha* \\ Rendre [QT2846 La tiare des abysses]

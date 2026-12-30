@@ -13,12 +13,12 @@ Guidelime.registerGuide([==[
 [OC]Parler à *Warosh* et *Bijou* dans le pic de Blackrock inférieur
 Parler à *Warosh* \\ Accepter [QA4867 Urok Hurleruine]
 Parler à *Bijou* \\ Accepter [QA5001 Les effets de Bijou]
+[O][OR][QC4867,1 -]Fouiller un *Pique de fortune* sur le côté gauche après avoir traversé 2 ponts. Sert à invoquer puis tuer *Urok Hurleruine* plus tard \\ Cocher cette étape si un autre membre du groupe le porte. \\ Récupérer [CI12533,1]
+[O][OR][QC4867,1 -]Tuer *Généralissime Omokk* et faire fouiller *Tête d'Omokk* par un membre du groupe (nécessaire avec *Pique de fortune* pour invoquer *Urok Hurleruine*). \\ Un seul *Tête d'Omokk* tombe par mort — cocher ou ignorer cette étape si un autre membre du groupe le détient. \\ Récupérer [CI12534,1]
 [O]Fouiller *Cinquième tablette Mosh'aru* derrière *Chasseresse des ombres Vosh'gajin* \\ Fouiller *Sixième tablette Mosh'aru* derrière *Maître de guerre Voone* \\ [QC4788,1 Les dernières tablettes] \\ [QC4788,2 Les dernières tablettes]
 [O]Fouiller *Les effets de Bijou* au sol \\ C'est une caisse qui apparaît à un endroit aléatoire du pic de Blackrock inférieur. On la trouve généralement parmi les *Trolls* ou *Orcs* en allant vers *Matriarche Couveuse* \\ [QC5001,1 Les effets de Bijou]
 Tuer *Matriarche Couveuse* puis fouiller *Oeufs d'araignée du pic* dans la zone \\ Noter que cela peut faire apparaître de petits *Jeunes araignées du pic* \\ [QC4862,1 Mauvais]
-[OR][QC4867,1 -]Fouiller un *Pique de fortune* sur le côté gauche après avoir traversé 2 ponts. Sert à invoquer puis tuer *Urok Hurleruine* plus tard \\ Récupérer [CI12533,1]
-[OC]Tuer *Généralissime Omokk* et faire fouiller *Tête d'Omokk* par un membre du groupe (nécessaire avec *Pique de fortune* pour invoquer *Urok Hurleruine*). \\ Un seul *Tête d'Omokk* tombe par mort — cocher ou ignorer cette étape si un autre membre du groupe le détient.
-Faire utiliser *Tête d'Omokk* par le membre du groupe qui détient à la fois *Pique de fortune* et *Pique de fortune* sur *Autel des offrandes d'Urok* (tas de crânes) pour lancer le combat \\ Pendant les vagues d'ogres, vous pouvez cliquer sur le tas *Défi d'Urok* isolé pour tuer instantanément un ogre proche \\ Tuer les vagues de *Ogre*, puis enfin *Urok Hurleruine*. Le fouiller pour *Mojo de Warosh* \\ [QC4867,1 Urok Hurleruine][UI12533-]
+Demander au membre du groupe qui porte *Tête d'Omokk* et *Pique de fortune* d'utiliser *Tête d'Omokk* à *Autel des offrandes d'Urok* (le tas de crânes) pour lancer le combat \\ Pendant les vagues d'ogres, vous pouvez cliquer sur le tas *Défi d'Urok* isolé pour tuer instantanément un ogre proche \\ Tuer les vagues de *Ogre*, puis enfin *Urok Hurleruine*. Le fouiller pour *Mojo de Warosh* \\ [QC4867,1 Urok Hurleruine][UI12534-]
 Utiliser *Cage de jeune worg vide* sur un des petits près de *Halycon* avant que votre groupe ne tue les petits \\ [QC4729,1 Les animaux exotiques de Kibler][UI12262-]
 Tuer *Halycon* \\ [QC4701,1 Abattez-la]
 [O]Tuer *Seigneur Wyrmthalak*. Le fouiller pour *Ordres du général Drakkisath* \\ Utiliser *Ordres du général Drakkisath* pour lancer la quête \\ Accepter [QA5089 Ordres du général Drakkisath][UI12780-]

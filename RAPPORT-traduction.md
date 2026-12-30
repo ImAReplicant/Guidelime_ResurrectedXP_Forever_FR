@@ -8,12 +8,12 @@ ou textes absents des bases frFR de Guidelime. Pour les traduire, ajouter une en
 
 | Element | Distincts | Traduits | Reste | Occurrences restantes |
 |---|---|---|---|---|
-| Clauses | 6307 | 6307 | 0 | 0 / 47101 (0.0%) |
-| Noms | 4816 | 4816 | 0 | 0 / 29577 (0.0%) |
-| Titres de quetes | 1655 | 1655 | 0 | 0 / 17435 (0.0%) |
-| Titres de quetes cites dans la prose | 288 | 288 | 0 | 0 / 926 (0.0%) |
-| Descriptions de guides | 21 | 21 | 0 | 0 / 172 (0.0%) |
-| Vols | 41 | 41 | 0 | 0 / 292 (0.0%) |
+| Clauses | 6437 | 6437 | 0 | 0 / 47859 (0.0%) |
+| Noms | 4837 | 4837 | 0 | 0 / 30040 (0.0%) |
+| Titres de quetes | 1652 | 1652 | 0 | 0 / 17492 (0.0%) |
+| Titres de quetes cites dans la prose | 291 | 291 | 0 | 0 / 937 (0.0%) |
+| Descriptions de guides | 23 | 23 | 0 | 0 / 172 (0.0%) |
+| Vols | 42 | 42 | 0 | 0 / 307 (0.0%) |
 
 ## Noms abreges resolus par suffixe (69)
 

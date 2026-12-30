@@ -34,8 +34,10 @@ Guidelime.registerGuide([==[
 [G 83.89,39.19 Dun Morogh]Talk to *Hammerfoot* \\ Turn in [QT417 A Pilot's Revenge] (choose reward 1)
 [OC][G 83.01,40.31,30 Dun Morogh]Go via this waypoint
 [OC][G 81.23,42.66,30 Dun Morogh]Run back through the tunnel
-[OC][G 79.61,49.94,20 Dun Morogh][G 81.1,49.76,20 Dun Morogh][G 81.6,50.01,20 Dun Morogh][G 83.59,49.18,20 Dun Morogh]Follow the lime waypoints in order
-[OC][G 84.26,48.93,20 Dun Morogh]Kite a *Scarred Crag Boar* en route \\ Do the Mountain Skip. Remember to drop down carefully
+[A Softcore][OC][G 79.61,49.94,20 Dun Morogh][G 81.1,49.76,20 Dun Morogh][G 81.6,50.01,20 Dun Morogh][G 83.59,49.18,20 Dun Morogh]Follow the lime waypoints in order
+[A Softcore][OC][G 84.26,48.93,20 Dun Morogh]Kite a *Scarred Crag Boar* en route \\ Do the Mountain Skip. Remember to drop down carefully
+[A Hardcore][OC][G 80.56,52.75,70 Dun Morogh][G 82.52,53.17,20 Dun Morogh]Follow the lime waypoints in order
+[A Hardcore][OC][G 84.32,51.22,20 Dun Morogh]Kite a *Scarred Crag Boar* along the road to the South Gate Pass
 [OC][G 19.01,61.88 Loch Modan]Kite a *Scarred Crag Boar* through the tunnel \\ Be careful as they cast *Charge* (Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range) \\ Travel through the tunnel to Loch Modan
 [OC]Try to kite a nearby *Elder Black Bear* or *Forest Lurker* into the Bunker with you (remember to deal 51%+ damage to get credit) \\ Loot the *Elder Black Bears* for their *Bear Meat* \\ Loot the *Forest Lurkers* for their *Spider Ichor* \\ *Cobbleflint*, *Gravelgaw*, and *Wallbang* won't assist you \\ Collect 3x *Bear Meat* \\ Collect 3x *Spider Ichor*
 [G 22.07,73.13 Loch Modan]Talk to *Cobbleflint* \\ Accept [QA224 In Defense of the King's Lands]

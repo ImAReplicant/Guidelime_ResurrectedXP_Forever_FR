@@ -20,7 +20,8 @@ Guidelime.registerGuide([==[
 [G 47.7,41.4 Elwynn Forest][XP3+1110 Grind to 1110+/1400xp on your way back to town]
 [G 47.7,41.4 Elwynn Forest][V]vendor trash
 [G 48.92,41.61 Elwynn Forest]Talk to *Marshal McBride* \\ Turn in [QT15 Investigate Echo Ridge] \\ Accept [QA21 Skirmish at Echo Ridge]
-[G 49.3,40.7,15 Elwynn Forest][G 49.5,40,15 Elwynn Forest][G 49.66,39.4 Elwynn Forest]Go upstairs \\ Talk to *Khelden Bremen* \\ Turn in [QT3104 Glyphic Letter] \\ Train your class spells
+[G 49.3,40.7,15 Elwynn Forest][G 49.5,40,15 Elwynn Forest][G 49.66,39.4 Elwynn Forest]Go upstairs \\ Talk to *Khelden Bremen* \\ Turn in [QT3104 Glyphic Letter]
+[O][L 49.66,39.4 Elwynn Forest]Talk to *Khelden Bremen* \\ Train your class spells \\ Tick this step once you have trained or if you skip it.[TAR198-]
 [G 48.17,42.94 Elwynn Forest]Talk to *Deputy Willem* \\ Accept [QA18 Brotherhood of Thieves]
 [G 53.7,52.2,60 Elwynn Forest][G 55.7,47.4,60 Elwynn Forest][G 54.7,41.9,60 Elwynn Forest]Kill Defias Thugs. Loot them for Bandanas \\ [QC18,1 Brotherhood of Thieves]
 [G 48.17,42.94 Elwynn Forest]Talk to *Deputy Willem* \\ Turn in [QT18 Brotherhood of Thieves] \\ Accept [QA6 Bounty on Garrick Padfoot] \\ Accept [QA3903 Milly Osworth]
@@ -116,12 +117,12 @@ Hearth to [H Goldshire]
 [G 56.42,30.52 Westfall]Talk to *Salma Saldean* \\ Turn in [QT36 Westfall Stew]
 [A Softcore][OC][G 51.7,49.4,150 Westfall]Die and respawn at the Spirit Healer, or run to Sentinel Hill
 [G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Turn in [QT109 Report to Gryan Stoutmantle]
+[XP10 Grind near Sentinel Hill to level 10]
 [G 57,47.17 Westfall]vendor trash \\ Talk to *Quartermaster Lewis* \\ Accept [QA6181 A Swift Message]
-[G 56.42,30.52 Westfall][XP9+3750 Grind to 3750+/6500xp]
 [G 56.6,52.6 Westfall]Get the Sentinel Hill flight path \\ Talk to *Thor* \\ Turn in [QT6181 A Swift Message] \\ Accept [QA6281 Continue to Stormwind]
 [G 56.6,52.6 Westfall][G 70.95,72.5,100 Stormwind City]Talk to *Thor* \\ Fly to [F Stormwind][TAR523-] \\ Tick this step if you already reached Stormwind.
 [G 63.16,74.42 Stormwind City]Choose rockets. These have very good damage, and can be used for splitpulling \\ Talk to *Morgan Pestle* \\ Turn in [QT61 Shipment to Stormwind]
-[G 63.86,69.08 Stormwind City][T]Train 1h Swords
+[G 63.86,69.08 Stormwind City]Train 1h Swords [LE OneHandedSwords 1 -] (Tick this off if you do not learn 1h Swords)
 [G 77.16,60.96 Stormwind City]Talk to *Osric Strang* \\ Turn in [QT6281 Continue to Stormwind] \\ Vendor and Repair
 [OC][G 59.76,33.8 Stormwind City]Talk to *Grimand Elmore* \\ Turn in [QT1097 Elmore's Task]
 [G 59.76,33.8 Stormwind City]Talk to *Grimand Elmore* \\ Accept [QA353 Stormpike's Delivery]
@@ -147,7 +148,7 @@ Talk to *Monty* \\ Turn in [QT6661 Deeprun Rat Roundup]
 [OC][G 68.9,55.9 Dun Morogh][V]vendor trash, repair
 [G 68.7,56 Dun Morogh]Talk to *Senator Mehr Stonehallow* \\ Turn in [QT433 The Public Servant]
 Grind to [XP11]
-[G 68.6,54.7 Dun Morogh]vendor trash, buy x30 level 5 drink from Kazan \\ [T]Train Cooking from Ghilm. You'll need this to pick up 2 extra quests later
+[G 68.6,54.7 Dun Morogh]vendor trash, buy x30 level 5 drink from Kazan \\ Train Cooking from Ghilm [SK Cooking 1 -] (tick this off if you do not learn Cooking). You'll need this to pick up 2 extra quests later
 [G 83.89,39.19 Dun Morogh]Talk to *Pilot Hammerfoot* \\ Accept [QA419 The Lost Pilot]
 [G 79.7,36.2 Dun Morogh]Click *A Dwarven Corpse* on the ground. \\ Turn in [QT419 The Lost Pilot] \\ Accept [QA417 A Pilot's Revenge]
 [G 80,36.4 Dun Morogh]Kill Mangeclaw. Loot him for his Claw \\ [QC417,1 A Pilot's Revenge]

@@ -32,10 +32,10 @@ Retourner à l'auberge [H Menethil] \\ Acheter nourriture/eau si nécessaire
 [G 9.86,57.49 Wetlands]Entrer dans la caserne \\ Parler à *Capitaine Stoutfist* \\ Accepter [QA98221 Tiré des cendres] \\ Accepter [QA464 Bannières de guerre]
 [G 11.5,52.1 Wetlands]Parler à *Tarrel Rockweaver* \\ Rendre [QT306 À la recherche de l'équipe de fouilles]
 [G 15.84,40.19,70 Wetlands][G 19.65,40.08,70 Wetlands]AoE les murlocs de la zone. Attention, ils résistent au givre : garder votre morsure de froid pour un gros pull à Blizzard \\ Si Morsure de froid est en recharge, tuer le reste des murlocs avec une relative sécurité en spammant Explosion des Arcanes si Nova de givre est résistée au pull (voir la vidéo) \\ [QC279,1 Griffes des profondeurs] \\ [QC279,2 Griffes des profondeurs]
-[G 45.98,34.17 Wetlands]AoE quelques gnolls en retournant vers ceux farmés du niveau 22 au 24. Les fouiller pour une partie du silex nécessaire \\ Les trappeurs lancent un filet, les paludiers courent vite et frappent plus fort (25 %), et les brutes tapent très fort \\ Récupérer [CI2611,5]
+[OR][QC277,1-][G 45.98,34.17 Wetlands]AoE quelques gnolls en retournant vers ceux farmés du niveau 22 au 24. Les fouiller pour une partie du silex nécessaire \\ Les trappeurs lancent un filet, les paludiers courent vite et frappent plus fort (25 %), et les brutes tapent très fort \\ Récupérer [CI2611,5]
 [OC][L 64.69,55.48 Wetlands]Commencer aussi à AoE le petit pull de paludiers aux arbres juste au nord du camp de gnolls le plus au nord, jusqu'à avoir tout votre silex \\ [QC277,1 Feu interdit]
 [G 63.97,63.3,120 Wetlands][G 62.69,69.21,120 Wetlands][G 55.86,74.99,120 Wetlands][G 61.64,72.37,120 Wetlands]Faire des allers-retours entre les quatre camps de gnolls principaux en les AoE tous \\ [XP25 AoE les gnolls jusqu'au niveau 25]
-[G 45.98,34.17 Wetlands]Finir de récupérer le silex sur les gnolls \\ Les trappeurs lancent un filet, les paludiers courent vite et frappent plus fort (25 %), et les brutes tapent très fort \\ Récupérer [CI2611,9]
+[G 45.98,34.17 Wetlands]Finir de récupérer le silex sur les gnolls \\ Les trappeurs lancent un filet, les paludiers courent vite et frappent plus fort (25 %), et les brutes tapent très fort \\ [QC277,1 Feu interdit]
 [G 56.36,40.48 Wetlands]Continuer d'AoE les gnolls jusqu'à ce qu'il reste moins de 2 minutes à la recharge de votre pierre de foyer \\ Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT277 Feu interdit] \\ Accepter [QA275 Fièvre sur le pays]
 Retourner à l'auberge [H Menethil Harbor] \\ Acheter nourriture/eau si nécessaire
 [G 10.69,60.95 Wetlands][V]Acheter de la boisson niveau 25 à l'aubergiste \\ Penser à invoquer de la nourriture niveau 15 au lieu de l'acheter (et NE PAS acheter de nourriture niveau 25)
@@ -78,8 +78,9 @@ Retourner à l'auberge [H Menethil Harbor] \\ Acheter nourriture/eau si nécessa
 [G 8.32,58.58 Wetlands]Parler à *Karl Boran* \\ Rendre [QT286 Rapporter la statuette]
 Farmer jusqu'au [XP26]
 [OC]Se téléporter à Hurlevent
-[A Human,NightElf,Dwarf,Gnome,Skyborne][G 49.56,85.8 Stormwind City]Parler à Jennea \\ Accepter [QA1939 Grand sorcier Andromath] \\ Apprendre vos sorts de niveau 26
-[A Human,NightElf,Dwarf,Gnome,Skyborne][G 48.72,87.62 Stormwind City]Passer le portail vert, puis rendre immédiatement à votre gauche \\ Parler à *Grand sorcier Andromath* \\ Rendre [QT1939 Grand sorcier Andromath] \\ Accepter [QA1938 Traité d'Ur sur la Magie des Ombres]
+[A Human,Gnome,Skyborne][G 49.56,85.8 Stormwind City]Parler à Jennea \\ Accepter [QA1939 Grand sorcier Andromath] \\ Apprendre vos sorts de niveau 26
+[A NightElf,Dwarf][G 49.56,85.8 Stormwind City]Parler à *Jennea Cannon* \\ [T]Apprendre vos sorts de niveau 26[TAR5497-]
+[A Human,Gnome,Skyborne][G 48.72,87.62 Stormwind City]Passer le portail vert, puis rendre immédiatement à votre gauche \\ Parler à *Grand sorcier Andromath* \\ Rendre [QT1939 Grand sorcier Andromath] \\ Accepter [QA1938 Traité d'Ur sur la Magie des Ombres]
 [O]Avant le vol existant vers les Carmines, retirer les *Glyphe d'Azora*, *Caisse de fers à cheval*, *Fournitures pour Sven*, *Tête de Tharil'zun* ou *Miroir de Marie* déjà récoltés pour les quêtes que vous avez encore. \\ Le guide suivant propose des retours facultatifs pour ces objets portés. Aucune nouvelle chasse n'est nécessaire pour ces retours. \\ Cocher ce rappel une fois terminé.
 [OC]Déposer le tissu et/ou acheter d'autres runes de téléportation si besoin \\ Vous aurez besoin plus tard de 12 piles de laine, de soie, de tisse-mage et de tissu runique
 [L 70.96,72.52 Stormwind City][TAR352-]Prendre le vol vers [F Comté-du-Lac]

@@ -10,10 +10,10 @@ Guidelime.registerGuide([==[
 [O]AoE gnolls. Loot them for Shadowhide Pendants \\ [QC91,1 Solomon's Law]
 [G 75.08,37.08 Redridge Mountains]Kill Lieutenant Fangore. Be careful as he pulls as a pack of 3. You can split pull them all with Blizzard if needed \\ Loot his paw \\ [QC180,1 Wanted: Lieutenant Fangore]
 Finish this before you go on \\ AoE gnolls. Loot them for Shadowhide Pendants \\ [QC91,1 Solomon's Law]
-[A Human,NightElf,Dwarf,Gnome,Skyborne][G 73.79,47.66 Redridge Mountains]Go to the top floor of the tower. Loot the Blue book sticking out of the bookcase \\ Do not pull Morganth. Be careful as the Servants have high Arcane resistance and Mana burn \\ Be careful of the slayers, as they execute you when you're below 20% hp \\ [QC1938,1 Ur's Treatise on Shadow Magic]
+[A Human,Gnome,Skyborne][G 73.79,47.66 Redridge Mountains]Go to the top floor of the tower. Loot the Blue book sticking out of the bookcase \\ Do not pull Morganth. Be careful as the Servants have high Arcane resistance and Mana burn \\ Be careful of the slayers, as they execute you when you're below 20% hp \\ [QC1938,1 Ur's Treatise on Shadow Magic]
 [A IT1083][O][L 79.41,46.8 Redridge Mountains]Click the *Old Lion Statue* near the Tower of Ilgalar \\ Turn in [QT94 A Watchful Eye] \\ To postpone this optional visit, tick this step off.
 [OC]Teleport to Stormwind
-[A Human,NightElf,Dwarf,Gnome,Skyborne][G 48.72,87.62 Stormwind City]Go through the green portal, on your left \\ Talk to *High Sorcerer Andromath* \\ Turn in [QT1938 Ur's Treatise on Shadow Magic] \\ Accept [QA1940 Pristine Spider Silk]
+[A Human,Gnome,Skyborne][G 48.72,87.62 Stormwind City]Go through the green portal, on your left \\ Talk to *High Sorcerer Andromath* \\ Turn in [QT1938 Ur's Treatise on Shadow Magic] \\ Accept [QA1940 Pristine Spider Silk]
 [L 70.96,72.52 Stormwind City][TAR352-]Fly to [F Darkshire]
 [G 75.79,45.3 Duskwood]Inside the house \\ Talk to *Madame Eva* \\ Accept [QA66 The Legend of Stalvan]
 [A IT1946][O][L 79.81,48.02 Duskwood]Talk to *Viktori Prism'Antras* \\ Turn in [QT177 Look To The Stars] \\ If you want the later Zzarc'Vul objective, manually accept Viktori's next *Look To The Stars* quest after this hand-in. \\ To postpone this optional visit, tick this step off.
@@ -22,8 +22,8 @@ Finish this before you go on \\ AoE gnolls. Loot them for Shadowhide Pendants \\
 [G 72.53,46.85 Duskwood]Talk to *Clerk Daltry* \\ Turn in [QT66 The Legend of Stalvan] \\ Accept [QA67 The Legend of Stalvan]
 [G 49.86,77.72 Duskwood]Run to the Defias Farm. Click the dirt mound \\ Be careful as there are stealthed mobs around that slow, and mobs can run easily through the wall into the barn and awkwardly pull mobs \\ Turn in [QT95 Sven's Revenge] \\ Accept [QA230 Sven's Camp]
 [OC][G 45.12,67.03 Duskwood]If Stitches has killed the questgiver, skip this and turn in some other time \\ Talk to *Watcher Dodds* \\ Turn in [QT245 Eight-Legged Menaces]
-[A Human,NightElf,Dwarf,Gnome,Skyborne][G 31.7,41.98 Duskwood]AoE spiders for Vials of Spider Venom en route to Abercrombie. \\ [QC101,2 The Totem of Infliction]
-[A Human,NightElf,Dwarf,Gnome,Skyborne][G 31.7,41.98 Duskwood]AoE spiders for Pristine Spider Silk. \\ [QC1940,1 Pristine Spider Silk]
+[G 31.7,41.98 Duskwood]AoE spiders for Vials of Spider Venom en route to Abercrombie. \\ [QC101,2 The Totem of Infliction]
+[A Human,Gnome,Skyborne][G 31.7,41.98 Duskwood]AoE spiders for Pristine Spider Silk. \\ [QC1940,1 Pristine Spider Silk]
 [G 28.11,31.46 Duskwood]Talk to *Abercrombie* \\ Turn in [QT157 Deliver the Thread] \\ Accept [QA158 Zombie Juice]
 [O][L 28.11,31.46 Duskwood]Talk to *Abercrombie* \\ Turn in [QT165 The Hermit] \\ To postpone this optional visit, tick this step off.
 [G 7.81,34.06 Duskwood]AoE all the nearby ghouls en route \\ Talk to *Sven Yorgen* \\ Turn in [QT230 Sven's Camp] \\ Accept [QA262 The Shadowy Figure]
@@ -57,7 +57,7 @@ Hearth to [H Darkshire] \\ Buy food/water if needed
 [G 44.3,65.8 Elwynn Forest]Go upstairs. Loot the brown chest \\ [QC70,1 The Legend of Stalvan]
 [OC]Teleport to Stormwind
 [G 48.2,87.21 Stormwind City][T]Train your class spells
-[A Human,NightElf,Dwarf,Gnome,Skyborne][G 51.83,83.49 Stormwind City]Go through the green portal. Run into the clothes shop. Turn in \\ Wait out the RP event then turn in again. Choose the Blouse \\ Talk to *Wynne Larson* \\ Turn in [QT1940 Pristine Spider Silk] \\ Turn in [QA1942-][QT1942 Astral Knot Garment]
+[A Human,Gnome,Skyborne][G 51.83,83.49 Stormwind City]Go through the green portal. Run into the clothes shop. Turn in \\ Wait out the RP event then turn in again. Choose the Blouse \\ Talk to *Wynne Larson* \\ Turn in [QT1940 Pristine Spider Silk] \\ Turn in [QA1942-][QT1942 Astral Knot Garment]
 [G 42.53,72.36 Stormwind City][G 42.47,72.06 Stormwind City]Talk to *Caretaker Folsom* \\ Turn in [QT70 The Legend of Stalvan] \\ Accept [QA72 The Legend of Stalvan] \\ Click the *Sealed Crate* \\ Turn in [QT72 The Legend of Stalvan] \\ Accept [QA74 The Legend of Stalvan]
 [G 49.64,44.47 Stormwind City]Talk to *Thomas*, the child who patrols around the Cathedral \\ Accept [QA1274 The Missing Diplomat]
 [G 52.65,50.43,30 Stormwind City][G 49.94,46 Stormwind City]Go into Stormwind Cathedral \\ Talk to *Bishop Farthing* \\ Turn in [QT269 Seeking Wisdom] \\ Accept [QA270 The Doomed Fleet]
@@ -106,8 +106,7 @@ Hearth to [H Darkshire] \\ If your hearthstone is still on cooldown, AoE grind g
 [G 72.74,71.83,120 Duskwood][G 61.98,81.51,120 Duskwood][G 63.63,51.01,120 Duskwood]Kill Nightbane Vile Fangs and Nightbane Tainted Ones \\ [QC222,1 Worgen in the Woods] \\ [QC222,2 Worgen in the Woods]
 [OC][OR]While grinding in Duskwood, look for *An Old History Book* on humanoids. Right-click the book to start its quest.[CI2794,1-][QA337-][UI2794-]
 [XP31+40000 AoE grind the worgens to 31 & 40000/50800]
-[OR][G 63.63,51.01,120 Duskwood]Loot *An Old History Book* from Duskwood humanoids before leaving the worgen camps.[CI2794,1-][QA337-]
-[G 75.3,48.04 Duskwood]Right-click *An Old History Book* to accept [QA337 An Old History Book] on the way back to Darkshire.[UI2794-]
+[A IT2794][O]Right-click *An Old History Book* to accept [QA337 An Old History Book] before you go to Stormwind.[UI2794-]
 [G 75.3,48.04 Duskwood]Talk to *Calor* \\ Turn in [QT222 Worgen in the Woods] \\ Accept [QA223 Worgen in the Woods]
 [G 75.32,49.02 Duskwood]Go inside \\ Talk to *Jonathan Carevin* \\ Turn in [QT223 Worgen in the Woods]
 [OC]Teleport to Stormwind
@@ -118,7 +117,7 @@ Hearth to [H Darkshire] \\ If your hearthstone is still on cooldown, AoE grind g
 [G 73.92,61.36,20 Stormwind City][G 74.26,59.17 Stormwind City]When you handin the quest, this will start a 1v3 against you. Just frost nova and nuke Dashel \\ Talk to *Dashel Stonefist* \\ Turn in [QT1246 The Missing Diplomat] \\ Accept [QA1447 The Missing Diplomat]
 [G 74.26,59.17 Stormwind City][QC1447,1 The Missing Diplomat] \\ Talk to *Dashel Stonefist* \\ Turn in [QT1447 The Missing Diplomat] \\ Accept [QA1247 The Missing Diplomat]
 [G 66.03,74.1 Stormwind City]Talk to *Elling Trias* \\ Turn in [QT1247 The Missing Diplomat] \\ Accept [QA1248 The Missing Diplomat]
-[G 77.08,30.19 Stormwind City]Go to the Library and talk to *Milton Sheaf* \\ Turn in [QT337 An Old History Book] \\ Accept [QA538 Southshore]
+[O][L 77.08,30.19 Stormwind City]Go to the Library and talk to *Milton Sheaf* \\ Turn in [QT337 An Old History Book] \\ Accept [QA538 Southshore] \\ Tick this step if you never found the book.
 Teleport to Ironforge \\ [T]Train your level 32 spells
 [L 55.5,47.74 Ironforge][TAR1573-]Fly to [F Menethil Harbor]
 ]==], "RestedXP Forever Mage AoE (A)")

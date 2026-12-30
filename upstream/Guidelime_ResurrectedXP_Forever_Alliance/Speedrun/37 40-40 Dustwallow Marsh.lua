@@ -6,17 +6,25 @@ Guidelime.registerGuide([==[
 [G 10.69,60.95 Wetlands]Talk to *Innkeeper Helbrek* \\ Set your Hearthstone to [S Wetlands][TAR1464-]
 [A First Aid225][OC][G 7.27,62.53,25 Wetlands]Travel to the Menethil Harbor Dock
 [A First Aid225][OC][G 5.08,63.41 Wetlands]Level your *First Aid* while waiting \\ Take the boat to Theramore
-[A First Aid225][OC][L 67.8,49.8 Dustwallow Marsh]Talk to *Jensen Farran* \\ [V]Delete all *Razor Arrows* you have and fill your quiver with *Jagged Arrows* instead \\ (From level 40)[TAR4892-]
-[A First Aid225][OC][L 67.8,49.8 Dustwallow Marsh]Talk to *Jensen Farran* \\ [V]Restock on *Razor Arrows* if needed. Buy a couple stacks of *Jagged Arrows* if you're close to level 40 \\ (Skip if you are already level 40 or higher)[TAR4892-]
+[A First Aid225][A NightElf][OC]If this is an alt character and you have over 90 gold total on your account, send yourself gold and head to Darnassus to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (Skip if you are already in Darnassus) \\ (Skip this if you already know Apprentice Riding)
+[A First Aid225][A NightElf][OC][L 55.89,89.46 Teldrassil]Take the purple portal into Darnassus \\ (Only if you are in Teldrassil) \\ (Skip this if you already know Apprentice Riding)
+[A First Aid225][A NightElf][OC][L 38.69,15.86 Darnassus]Talk to *Jartsam* \\ [T]Train *Apprentice Riding* \\ (Only if you are in Darnassus)[TAR4753-]
+[A First Aid225][A NightElf][OC][L 29.47,41.4 Darnassus]Take the purple portal to Rut'theran Village \\ (Only if you are in Darnassus)
+[A First Aid225][A NightElf][OC][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Fly to Dustwallow Marsh \\ (Only if you are in Teldrassil)[TAR3838-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Talk to *Doctor Gustaf VanHowzen* \\ Accept [QA6624 Triage]
+[A First Aid225][O][L 67.8,49.8 Dustwallow Marsh]Talk to *Jensen Farran* \\ [V]If you are level 40 or higher, buy *Jagged Arrows* to replace your *Razor Arrows*. Below level 40, restock on *Razor Arrows* if needed and buy a couple of stacks of *Jagged Arrows* if you are close to 40. Tick this step if you skip the purchase.[TAR4892-]
+[A First Aid<225][A NightElf][OC]If this is an alt character and you have over 90 gold total on your account, send yourself gold and head to Darnassus to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (Skip if you are already in Darnassus) \\ (Skip this if you already know Apprentice Riding)
+[A First Aid<225][A NightElf][OC][L 55.89,89.46 Teldrassil]Take the purple portal into Darnassus \\ (Only if you are in Teldrassil) \\ (Skip this if you already know Apprentice Riding)
+[A First Aid<225][A NightElf][OC][L 38.69,15.86 Darnassus]Talk to *Jartsam* \\ [T]Train *Apprentice Riding* \\ (Only if you are in Darnassus)[TAR4753-]
+[A First Aid<225][A NightElf][OC][L 29.47,41.4 Darnassus]Take the purple portal to Rut'theran Village \\ (Only if you are in Darnassus)
+[A First Aid<225][A NightElf][OC][L 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Fly to Dustwallow Marsh \\ (Only if you are in Teldrassil)[TAR3838-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Channel the *Triage Bandage* on the *Alliance Soldiers*. Prioritize *Critically Injured Soldiers* first \\ [QC6624,1 Triage][UI16991-]
 [A First Aid225][G 67.76,48.97 Dustwallow Marsh]Talk to *Doctor Gustaf VanHowzen* \\ Turn in [QT6624 Triage]
 [A First Aid225][A IT16991][O]After collecting your Triage reward, discard any leftover *Triage Bandages*.
 [A First Aid<225][OC][G 7.27,62.53,25 Wetlands]Travel to the Menethil Harbor Dock
 [A First Aid<225][OC][G 5.08,63.41 Wetlands]Level your *First Aid* while waiting \\ Take the boat to Theramore
-[A First Aid<225][OC][L 67.8,49.8 Dustwallow Marsh]Talk to *Jensen Farran* \\ [V]Delete all *Razor Arrows* you have and fill your quiver with *Jagged Arrows* instead \\ (From level 40)[TAR4892-]
-[A First Aid<225][OC][L 67.8,49.8 Dustwallow Marsh]Talk to *Jensen Farran* \\ [V]Restock on *Razor Arrows* if needed. Buy a couple stacks of *Jagged Arrows* if you're close to level 40 \\ (Skip if you are already level 40 or higher)[TAR4892-]
 [G 68.21,48.62 Dustwallow Marsh]Talk to *Captain Garran Vimes* \\ Accept [QA1286 The Deserters]
+[A First Aid<225][O][L 67.8,49.8 Dustwallow Marsh]Talk to *Jensen Farran* \\ [V]If you are level 40 or higher, buy *Jagged Arrows* to replace your *Razor Arrows*. Below level 40, restock on *Razor Arrows* if needed and buy a couple of stacks of *Jagged Arrows* if you are close to 40. Tick this step if you skip the purchase.[TAR4892-]
 [G 66.34,45.47 Dustwallow Marsh]Talk to *Morgan Stern* \\ Turn in [QT1260 Morgan Stern]
 [G 66.34,45.47 Dustwallow Marsh]Talk to *Morgan Stern* \\ Accept [QA1204 Mudrock Soup and Bugs]
 [G 65.54,45.45 Dustwallow Marsh]Talk to *Guard Jameson* \\ Accept [QA98233 Sword in the Slime]
@@ -61,6 +69,11 @@ Guidelime.registerGuide([==[
 [G 77.78,77.26 Thousand Needles]Talk to *Kravel Koalbeard* \\ Wait about 10 seconds for his conversation before accepting Back to Booty Bay \\ Turn in [QT1117 Rumors for Kravel] \\ Accept [QA1118 Back to Booty Bay]
 [OC][G 80.33,76.1 Thousand Needles]Talk to *Razzeric* \\ Turn in [QT1187 Razzeric's Tweaking]
 [OC][L 80.33,76.1 Thousand Needles]Talk to *Razzeric* \\ Accept [QA1188 Safety First]
-[OC]Hearth to [H Menethil] \\ Buy food/water if needed
-[L 9.49,59.69 Wetlands][TAR1571-]Talk to *Shellei* \\ Fly to [F Ironforge]
+Hearth to [H Menethil] \\ Buy food/water if needed
+[A Skyborne][OC][G 12.63,51.94 Alterac Mountains]If this is an alt character and you have over 90 gold total on your account, send yourself gold and travel to Dalaran. Take the zeppelin to Zephras Isle to acquire your mount \\ If you do not have enough gold and cannot afford this, skip this step \\ (Skip this if you already know Apprentice Riding)
+[A Skyborne][OC][L 53.83,81.32 Zephras Isle]Talk to *Genn Fairweather*. \\ [T]Train *Apprentice Riding* \\ (Only if you are in Zephras Isle)[TAR265756-]
+[A Skyborne][OC]Take the zeppelin back to Dalaran \\ (Only if you are in Zephras Isle)
+[A Human,NightElf,Dwarf,Gnome][OC][G 9.49,59.69 Wetlands]Go to the marked location \\ (Skip if you are already in Badlands) (Skip if you are already in Loch Modan) (Skip if you are already in Ironforge)
+[A Human,NightElf,Dwarf,Gnome][OC][L 9.49,59.69 Wetlands][L 49.34,52.27 Hillsbrad Foothills]Talk to *Shellei Brondir* or *Darla Harris* \\ Fly to [F]Ironforge \\ (Skip if you are already in Badlands) \\ (Skip if you are already in Loch Modan)[TAR1571-][TAR2432-]
+[A Skyborne][OC][L 9.49,59.69 Wetlands][L 49.34,52.27 Hillsbrad Foothills]Talk to *Shellei Brondir* or *Darla Harris* \\ Fly to [F]Ironforge \\ (Skip if you are already in Badlands) \\ (Skip if you are already in Loch Modan)[TAR1571-][TAR2432-]
 ]==], "RestedXP Forever Speedrun (A)")

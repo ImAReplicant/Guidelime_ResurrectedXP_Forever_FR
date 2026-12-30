@@ -110,7 +110,7 @@ Guidelime.registerGuide([==[
 [OC][L 41.39,80.56 Darkshore]Click the *Buzzbox 525* on the ground \\ Turn in [QT1003 Buzzbox 525]
 [G 43.56,76.29 Darkshore]Talk to *Onu* \\ Turn in [QT950 Return to Onu] \\ Accept [QA951 Mathystra Relics]
 [A Hunter][G 38.54,86.05 Darkshore][XP17 Grind to level 17]
-[A Hunter][O][G 35.72,83.7 Darkshore]Talk to *Prospector Remtravel* \\ You may have to wait for him to respawn or for others to finish the escort \\ Turn in [QT729 The Absent Minded Prospector]
+[A Hunter][G 35.72,83.7 Darkshore]Talk to *Prospector Remtravel* \\ You may have to wait for him to respawn or for others to finish the escort \\ Turn in [QT729 The Absent Minded Prospector]
 [A Hunter][G 35.72,83.69 Darkshore]Talk to *Prospector Remtravel*. This will start an escort \\ Accept [QA731 The Absent Minded Prospector] \\ This quest is VERY difficult. You can skip this step and come back at level 19 \\ Click here for a video guide: https://www.youtube.com/watch?v=crQAvyRIceU \\ (Hold Shift at the NPC, or Guidelime accepts this quest at once)
 [A Hunter]Escort *Prospector Remtravel* through the Excavation \\ This quest is VERY difficult. You can skip this step and come back at level 19 \\ Click here for a video guide: https://www.youtube.com/watch?v=crQAvyRIceU \\ [QC731,1 The Absent Minded Prospector]
 [A Hunter][G 31.25,87.42 Darkshore]Click the *Beached Sea Creature* \\ Accept [QA4733 Beached Sea Creature] \\ This quest can be VERY difficult. Engage the *Murlocs* 1 by 1, otherwise you may aggro multiple at the same time \\ Be aware of *Greymist Oracles*' *Lightning Bolt* damage, they can also heal with *Healing Wave* \\ Click here for a video guide: https://youtu.be/lfQM3Q-Ag5A
@@ -130,7 +130,7 @@ Guidelime.registerGuide([==[
 [OC][G 36.81,44.14,8 Darkshore]Go via this waypoint
 [OC][G 35.74,43.71,12 Darkshore]Return to *Cerellean Whiteclaw* on the dock
 [OC][G 35.74,43.71 Darkshore]Talk to *Cerellean Whiteclaw* \\ Turn in [QT963 For Love Eternal]
-[OC]Abandon For Love Eternal
+[OC]If *For Love Eternal* is complete, turn it in to *Cerellean Whiteclaw* above; only abandon it if it is still unfinished and you are choosing to leave it behind
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4728 Beached Sea Creature] \\ Turn in [QT4730 Beached Sea Creature] \\ Turn in [QT4731 Beached Sea Turtle]
 [A Hunter][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4728 Beached Sea Creature] \\ Turn in [QT4730 Beached Sea Creature] \\ Turn in [QT4731 Beached Sea Turtle] \\ Turn in [QT4732 Beached Sea Turtle] \\ Turn in [QT4733 Beached Sea Creature] \\ Accept [QA87760 Holy Diver]
 [OC][L 36.1,44.93 Darkshore]Talk to *Gubber Blump* \\ Turn in [QT1138 Fruit of the Sea]
@@ -197,8 +197,8 @@ Guidelime.registerGuide([==[
 [A Human,Dwarf,Gnome,Skyborne][A IT5387][OC]If you equip the *Enchanted Moonstalker Cloak*, make sure you save your current cloak for later as the *Enchanted Moonstalker Cloak* is lost upon a later turn in \\ Equip the *Enchanted Moonstalker Cloak* If it's better than your current Cloak[UI5387-]
 [A Human,Dwarf,Skyborne,Hunter][OC][G 33.17,40.18,15 Darkshore]Travel to the dock of the Darnassus boat
 [A Human,Dwarf,Skyborne,Hunter][OC][G 33.21,39.88 Darkshore]Take the boat to Darnassus
-[A Human,Dwarf,Skyborne,Hunter][A IT6889][A Cooking<50][OC]While waiting for the Boat on the dock: \\ Create a *Basic Campfire* (under the General Tab of your Spellbook) \\ (Only if you have Simple Wood) \\ (Only if you have Flint and Tinder)
-[A Human,Dwarf,Skyborne,Hunter][A IT6889][A Cooking<50][OC]You need 50 *Cooking* for a quest in Duskwood later \\ *Cook* the Small Eggs and *Mild Spices* into *Herb Baked Eggs* \\ (Only if you have Flint and Tinder)
+[A Human,Dwarf,Skyborne,Hunter][A IT6889][A Cooking1][A Cooking<50][OC]While waiting for the Boat on the dock: \\ Create a *Basic Campfire* (under the General Tab of your Spellbook) \\ (Only if you have Simple Wood) \\ (Only if you have Flint and Tinder)
+[A Human,Dwarf,Skyborne,Hunter][A IT6889][A Cooking1][A Cooking<50][OC]You need 50 *Cooking* for a quest in Duskwood later \\ *Cook* the Small Eggs and *Mild Spices* into *Herb Baked Eggs* \\ (Only if you have Flint and Tinder)
 [A Human,Dwarf,Skyborne,Hunter][G 58.39,94.01 Teldrassil]Talk to *Vesprystus* \\ Get the [P Teldrassil] Flight Path[TAR3838-]
 [A Human,Dwarf,Skyborne,Hunter][OC][G 55.95,89.88 Teldrassil]Take the purple portal into Darnassus
 [A Human,Dwarf,Skyborne,Hunter][G 40.38,8.54 Darnassus]Talk to *Jocaste* \\ [T]Train your class spells[TAR4146-]
@@ -215,25 +215,25 @@ Guidelime.registerGuide([==[
 [A Skyborne,Hunter,Druid][OC]Hearth to [H Auberdine] \\ (Only if your Hearthstone is ready)
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT4727 Beached Sea Turtle]
 [A Hunter][G 36.7,45.12,8 Darkshore][G 36.62,45.6 Darkshore]Talk to *Gwennyth Bly'Leggonde* \\ Turn in [QT87760 Holy Diver]
-[OC][L 36.1,44.93 Darkshore]Talk to *Gubber Blump* \\ Turn in [QT1138 Fruit of the Sea]
+[O][L 36.1,44.93 Darkshore]Talk to *Gubber Blump* \\ Turn in [QT1138 Fruit of the Sea] \\ If this quest is unfinished, tick this step.
 [A NightElf][G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT4763 The Blackwood Corrupted]
 [A NightElf][O]Delete the Blackwood Grain Sample from your bags, as it's no longer needed [CI12342,0-]
 [A NightElf][O]Delete the Blackwood Nut Sample from your bags, as it's no longer needed [CI12343,0-]
 [A NightElf][O]Delete the Blackwood Fruit Sample from your bags, as it's no longer needed [CI12341,0-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A IT6889][A Cooking1][A Cooking<50][G 37.45,40.5 Darkshore]Talk to *Dalmond* \\ Buy a *Flint and Tinder* and a *Simple Wood* from him \\ This is for leveling up your *Cooking* while on the boat soon \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR4182-]
 [A NightElf,Hunter][G 37.45,40.5 Darkshore]Talk to *Dalmond* \\ [V]Stock up on *Sharp Arrows*[TAR4182-]
 [A NightElf][G 38.84,43.42 Darkshore]Talk to *Tharnariun Treetender* \\ Turn in [QT2139 Tharnariun's Hope]
 [A NightElf][OC][G 39.37,43.48 Darkshore]Talk to *Terenthis* \\ Turn in [QT986 A Lost Master] \\ Accept [QA993 A Lost Master]
 [A NightElf][A IT5387][OC]If you equip the *Enchanted Moonstalker Cloak*, make sure you save your current cloak for later as the *Enchanted Moonstalker Cloak* is lost upon a later turn in \\ Equip the *Enchanted Moonstalker Cloak* If it's better than your current Cloak[UI5387-]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A IT6889][A Cooking<50][G 37.45,40.5 Darkshore]Talk to *Dalmond* \\ Buy a *Flint and Tinder* and a *Simple Wood* from him \\ This is for leveling up your *Cooking* while on the boat soon \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR4182-]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Cooking<50][A IT6889][OC][G 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ [V]Buy *Mild Spices* from him until you have *Mild Spices* equal or more than the amount of *Small Eggs* that you currently have \\ Collect 50x *Mild Spices* \\ Collect 50x *Small Egg*[TAR6301-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A Cooking1][A Cooking<50][A IT6889][OC][G 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ [V]Buy *Mild Spices* from him until you have *Mild Spices* equal or more than the amount of *Small Eggs* that you currently have \\ Collect 50x *Mild Spices* \\ Collect 50x *Small Egg*[TAR6301-]
 [A Warrior,Paladin,Rogue,Priest,Mage,Warlock,Druid][OC][G 30.77,41,15 Darkshore]Travel to the dock of the Stormwind City boat
 [A Shaman][OC][G 32.43,43.74,15 Darkshore]Travel to the dock of the Menethil Harbor boat
 [A Warrior,Paladin,Rogue][OC][G 30.73,40.99 Darkshore]Level your *First Aid* while waiting for the boat \\ Take the boat to Stormwind City
 [A Priest,Mage,Warlock,Druid][OC][G 30.73,40.99 Darkshore]Take the boat to Stormwind City
 [A Shaman][OC][G 32.29,44.05 Darkshore]Take the boat to Menethil Harbor
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A IT6889][A Cooking<50][OC]While waiting for the Boat on the dock: \\ Create a *Basic Campfire* (under the General Tab of your Spellbook)
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A IT6889][A Cooking<50][OC]You need 50 *Cooking* for a quest in Duskwood later \\ *Cook* the Small Eggs and *Mild Spices* into *Herb Baked Eggs*
-[A Shaman][OC][L 10.76,56.72 Wetlands]Talk to *Neal Allen* \\ [V]Buy a *Bronze Tube* \\ This is a limited supply item. Skip this step if *Neal Allen* doesn't have one \\ (Only if you have at least 8s)[TAR1448-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A IT6889][A Cooking1][A Cooking<50][OC]While waiting for the Boat on the dock: \\ Create a *Basic Campfire* (under the General Tab of your Spellbook)
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][A IT6889][A Cooking1][A Cooking<50][OC]You need 50 *Cooking* for a quest in Duskwood later \\ *Cook* the Small Eggs and *Mild Spices* into *Herb Baked Eggs*
+[A Shaman][OC][L 10.76,56.72 Wetlands]Talk to *Neal Allen* \\ Buy a *Bronze Tube* \\ This is a limited supply item. Skip this step if *Neal Allen* doesn't have one \\ (Only if you have at least 8s)[TAR1448-]
 [A Shaman][L 9.49,59.69 Wetlands][TAR1571-]Talk to *Shellei* \\ Fly to [F Ironforge]
 [A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells[TAR258098-]
 [A Shaman][OC][L 50.83,5.61 Ironforge]Talk to *Gerrig Bonegrip* \\ Turn in [QT968 The Powers Below]

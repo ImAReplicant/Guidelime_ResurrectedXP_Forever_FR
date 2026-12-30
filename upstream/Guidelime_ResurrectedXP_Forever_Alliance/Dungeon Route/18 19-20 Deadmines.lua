@@ -11,10 +11,8 @@ Guidelime.registerGuide([==[
 [A NightElf][OC]Exit Stormwind. Travel to Westfall
 [A Dwarf,Hunter][OC]Exit Stormwind. Travel to Westfall
 [G 56.33,47.52 Westfall]Talk to *Gryan Stoutmantle* \\ Accept [QA65 The Defias Brotherhood]
-[A Human,Gnome][OC][G 56.55,52.64 Westfall]Go to the marked location
-[A Human,Gnome][OC][L 56.55,52.64 Westfall]Talk to *Thor* \\ Fly to [F Lakeshire]. If Lakeshire is unavailable, tick this flight and follow the road east through Elwynn Forest into Redridge Mountains.[TAR523-]
-[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 56.55,52.64 Westfall]Go to the marked location
-[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 56.55,52.64 Westfall]Talk to *Thor* \\ Fly to [F Lakeshire]. If Lakeshire is unavailable, tick this flight and follow the road east through Elwynn Forest into Redridge Mountains.[TAR523-]
+[A Human,Gnome][L 71.29,72.23 Stormwind City][L 56.55,52.64 Westfall][G 16,66,330 Redridge Mountains]Talk to *Dungar Longdrink* in Stormwind, or to *Thor* if you are at Sentinel Hill \\ Fly to [F Lakeshire]. If Lakeshire is unavailable, follow the road east through Elwynn Forest into Redridge Mountains.[TAR352-][TAR523-]
+[A Dwarf,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 71.29,72.23 Stormwind City][L 56.55,52.64 Westfall][G 16,66,330 Redridge Mountains]Talk to *Dungar Longdrink* in Stormwind, or to *Thor* if you are at Sentinel Hill \\ Fly to [F Lakeshire]. If Lakeshire is unavailable, follow the road east through Elwynn Forest into Redridge Mountains.[TAR352-][TAR523-]
 [A NightElf][OC][G 56.55,52.64 Westfall]Talk to *Thor* \\ Get the [P Westfall] flight path[TAR523-]
 [A Dwarf,Hunter][OC][G 56.55,52.64 Westfall]Talk to *Thor* \\ Get the [P Westfall] flight path[TAR523-]
 [OC][L 10.37,71.26 Redridge Mountains]Travel to Redridge Mountains
@@ -128,12 +126,13 @@ Kill *Edwin VanCleef*. Loot him for his *Head* \\ [QC166,1 The Defias Brotherhoo
 [A Hunter][G 67.35,36.25 Stormwind City]Talk to *Einris Brightspear* \\ [T]Train your class spells[TAR5515-]
 [A Hunter][G 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* \\ [T]Train your pet spells[TAR2879-]
 [G 62.63,34.11 Stormwind City]Talk to *Shoni the Shilent* \\ Turn in [QT2040 Underground Assault]
+[O][L 57.74,47.87 Stormwind City]Talk to *Baros Alexston* \\ Turn in [QT373 The Unsent Letter] \\ Accept [QA389 Bazil Thredd]
 [A Shaman][OC][G 66.99,33.38,25 Stormwind City]Go via this waypoint
 [A Shaman][OC][G 69.2,30.7 Stormwind City]Enter the Deeprun Tram. Take the Tram to Ironforge
 [A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ Accept [QA94494 Call of Water]
-[A Shaman][OC][L 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells[TAR258098-]
-[A Shaman][OC][G 78,52,5 Ironforge]Enter the Deeprun Tram. Take the tram to Stormwind
-[O][L 57.74,47.87 Stormwind City]Talk to *Baros Alexston* \\ Turn in [QT373 The Unsent Letter] \\ Accept [QA389 Bazil Thredd]
+[A Shaman][O][L 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells \\ Tick this step if you skip the training.[TAR258098-]
+[A Shaman][OC][G 78,52,5 Ironforge]Enter the Deeprun Tram
+[A Shaman][G 66.3,34,520 Stormwind City]Take the tram to Stormwind
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Go via this waypoint
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Travel to The Slaughtered Lamb and go downstairs
 [A Warlock][G 39.89,84.19 Stormwind City]Talk to *Ursula Deline* \\ [T]Train your class spells[TAR5495-]

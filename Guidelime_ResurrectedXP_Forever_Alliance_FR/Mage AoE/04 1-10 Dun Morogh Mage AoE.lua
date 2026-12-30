@@ -21,7 +21,8 @@ Guidelime.registerGuide([==[
 [G 28.7,77.5 Dun Morogh]Monter ici et tuer des troggs si ce n'est pas déjà fait \\ [QC170,1 Une nouvelle menace]
 [OC][G 25,76 Dun Morogh]Si vous avez été trop lent et raté la quête chronométrée, abandonner l'exemplaire échoué dans votre journal s'il y est encore, retourner voir *Nori Pridedrift* et accepter [QA3364 Une livraison de thé brûlant] de nouveau, puis continuer avec *Durnan Furcutter* à l'étape suivante.
 [G 28.8,66.4 Dun Morogh]Parler à *Durnan Furcutter* \\ Rendre [QT3364 Une livraison de thé brûlant] \\ Accepter [QA3365 Rapporter la Tasse] \\ vendre les objets inutiles
-[G 28.71,66.37 Dun Morogh]Parler à *Marryk Nurribit* \\ Rendre [QT3114 Note de service glyphée] \\ Apprendre vos sorts de classe
+[G 28.71,66.37 Dun Morogh]Parler à *Marryk Nurribit* \\ Rendre [QT3114 Note de service glyphée]
+[O][L 28.71,66.37 Dun Morogh]Parler à *Marryk Nurribit* \\ Apprendre vos sorts de classe \\ Cocher cette étape une fois l'apprentissage fait, ou si vous le passez.[TAR944-]
 [G 29.7,71.2 Dun Morogh]Ressortir du bunker \\ Parler à *Balir Frosthammer* \\ Rendre [QT170 Une nouvelle menace]
 [G 30,71.5 Dun Morogh]Vendre, acheter 10 eaux \\ Récupérer [CI159,10]
 [G 26.3,79.2,30 Dun Morogh][G 22.7,79.3,30 Dun Morogh][G 20.9,75.7,30 Dun Morogh]Tuer des jeunes trolls Crins-de-givre \\ [QC182,1 La caverne des trolls]
@@ -113,7 +114,7 @@ Retourner à l'auberge [H Kharanos]
 [OC][G 68.9,55.9 Dun Morogh][V]vendre les objets inutiles, réparer
 [G 68.7,56 Dun Morogh]Parler à *Sénateur Mehr Stonehallow* \\ Rendre [QT433 Le serviteur public]
 [G 67.1,59.7,40 Dun Morogh][G 70.7,58.2,40 Dun Morogh][G 71,53.9,40 Dun Morogh][XP10 Farmer jusqu'au niveau 10 sur les troggs]
-[G 68.6,54.7 Dun Morogh]vendre les objets inutiles, acheter jusqu'à 30 boissons niveau 5 à Kazan \\ [T]Apprendre la Cuisine auprès de Ghilm. Cela vous servira à prendre 2 quêtes supplémentaires plus tard
+[G 68.6,54.7 Dun Morogh]vendre les objets inutiles, acheter jusqu'à 30 boissons niveau 5 à Kazan \\ Apprendre Cuisine auprès de Ghilm [SK Cooking 1 -] (cocher l'étape si vous n'apprenez pas Cuisine). Vous en aurez besoin pour prendre 2 quêtes supplémentaires plus tard
 [G 83.8,39.2 Dun Morogh]Parler à *Pilote Hammerfoot* \\ Accepter [QA419 Le pilote perdu]
 [G 79.7,36.2 Dun Morogh]Farmer en chemin. Cliquer sur *Un cadavre de nain* au sol. \\ Rendre [QT419 Le pilote perdu] \\ Accepter [QA417 La revanche du pilote]
 [G 80,36.4 Dun Morogh]Tuer Griffe galeuse. Le fouiller pour sa Griffe \\ [QC417,1 La revanche du pilote]

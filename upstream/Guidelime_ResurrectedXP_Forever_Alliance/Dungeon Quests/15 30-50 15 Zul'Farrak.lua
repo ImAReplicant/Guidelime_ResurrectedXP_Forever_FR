@@ -48,7 +48,7 @@ Kill *Trolls*. Loot them for their *Troll Temper* \\ [QC3042,1 Troll Temper]
 [O][G 51.57,26.76 Tanaris]Talk to *Tran'rek* \\ Turn in [QT2865 Scarab Shells] \\ Tick this optional stop if you are leaving the reward for later.
 [OC][G 66.99,22.35,100 Tanaris]Travel to Steamwheedle Port
 [G 66.99,22.35 Tanaris]Talk to *Yeh'kinya* \\ Turn in [QT3527 The Prophecy of Mosh'aru]
-[OC][G 70.58,62.69,200 Thousand Needles]Travel to the Shimmering Flats
+[A IT8707][OC][G 70.58,62.69,200 Thousand Needles]Travel to the Shimmering Flats
 [O][L 78.14,77.12 Thousand Needles]Talk to *Wizzle Brassbolts* \\ Turn in [QT2770 Gahz'rilla] \\ Skip this step (and abandon *Gahz'rilla*) if *Gahz'rilla* was not summoned
 [OC]Travel to Dustwallow Marsh
 [G 46.02,57.1 Dustwallow Marsh]Talk to *Tabetha* \\ Turn in [QT2846 Tiara of the Deep]

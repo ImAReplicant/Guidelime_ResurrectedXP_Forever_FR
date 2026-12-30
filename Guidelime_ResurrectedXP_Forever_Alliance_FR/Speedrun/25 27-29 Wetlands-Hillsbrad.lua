@@ -5,18 +5,18 @@ Guidelime.registerGuide([==[
 [NX 29-30 Orneval]
 [NX 29-32 Bois de la Pénombre]
 [OC]Abandonner L'œil attentif
-[A Mage][OC][L 48.21,87.22 Stormwind City]Parler à *Elsharin* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR5498-]
+[A Mage][O][L 48.21,87.22 Stormwind City]Parler à *Elsharin* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28) \\ Cocher cette étape si vous passez l'apprentissage.[TAR5498-]
 [A Mage][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Mage][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Mage][G 40.14,85.3 Stormwind City]Parler à *Zardeth de la Griffe noire* \\ Accepter [QA335 Un noble brassage]
-[OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
-[OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ *Une page de journal déchirée* \\ *Fiole de suc de zombie* \\ *Doigt de squelette* \\ *Fiole de venin d'araignée*[TAR2456-]
-[A Hunter][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Pierre de Relu* \\ *Fossile de Flagongut*[TAR2456-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Druid][OC][G 42.27,81.7,20 Stormwind City]Passer par ce point de passage
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Druid][OC][G 40.72,84.87,15 Stormwind City]Se rendre à L'Agneau assassiné et descendre
 [A Warlock][OC][L 40.72,84.87 Stormwind City]Se rendre à L'Agneau assassiné et descendre \\ (à partir du niveau 28)
-[A Warlock][OC][L 39.89,84.19 Stormwind City]Parler à *Ursula Deline* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR5495-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 40.14,85.3 Stormwind City]Parler à *Zardeth de la Griffe noire* \\ Accepter [QA335 Un noble brassage]
+[A Warlock][O][L 39.89,84.19 Stormwind City]Parler à *Ursula Deline* en bas de L'Agneau assassiné \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28) \\ Cocher cette étape si vous passez l'apprentissage.[TAR5495-]
+[OC][G 63.83,80.96 Stormwind City]Aller à l'endroit indiqué
+[OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Déposer les objets suivants à la banque : \\ *Une page de journal déchirée* \\ *Fiole de suc de zombie* \\ *Doigt de squelette* \\ *Fiole de venin d'araignée*[TAR2456-]
+[A Hunter][OC][L 63.83,80.96 Stormwind City]Parler à *Newton Burnside* \\ Retirer les objets suivants de votre banque : \\ *Pierre de Relu* \\ *Fossile de Flagongut*[TAR2456-]
 [A Paladin,Priest][OC][L 52.57,50.36 Stormwind City]Se rendre à la cathédrale de Hurlevent \\ (à partir du niveau 28)
 [A Paladin][OC][L 49.6,49.83 Stormwind City]Parler à *Arthur le Fidèle* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR5491-]
 [A Priest][OC][L 49.5,45.22 Stormwind City]Parler à *Frère Joshua* \\ [T]Apprendre vos sorts de classe \\ (à partir du niveau 28)[TAR5489-]
@@ -46,8 +46,9 @@ Guidelime.registerGuide([==[
 [OC][L 11.8,57.99 Wetlands]Parler à *Sidonie* \\ Rendre [QT470 En creusant dans la vase]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 8.36,58.53 Wetlands]Parler à *Karl Boran* \\ Accepter [QA281 Récupération de marchandises]
 [A Hunter][G 8.36,58.53 Wetlands]Parler à *Karl Boran* \\ Rendre [QT279 Griffes des profondeurs] \\ Accepter [QA281 Récupération de marchandises]
-[G 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Rendre [QT469 Livraison quotidienne] \\ Rendre [QT484 Les peaux de jeune crocilisque] \\ Accepter [QA471 Les devoirs de l'apprenti]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 8.54,55.73 Wetlands]Parler à *James Halloran* \\ Accepter [QA98815 Cuir des hautes-terres]
+[O][L 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Rendre [QT469 Livraison quotidienne]
+[G 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Rendre [QT484 Les peaux de jeune crocilisque] \\ Accepter [QA471 Les devoirs de l'apprenti] \\ (si *Les peaux de jeune crocilisque* n'est ni prête à rendre ni terminée, cocher celle-ci et *Cuir des hautes-terres* puis continuer)
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 8.54,55.73 Wetlands]Parler à *James Halloran* \\ Accepter [QA98815 Cuir des hautes-terres] \\ (uniquement si vous avez rendu *Les peaux de jeune crocilisque* : sinon cocher l'étape)
 [A Hunter][OC][L 8.54,55.73 Wetlands]Parler à *James Halloran* \\ Accepter [QA98815 Cuir des hautes-terres]
 [G 7.93,55.82 Wetlands]Parler à *Sylessa Murmesoir* à l'étage \\ Accepter [QA98208 Fleur des cieux]
 [OC][G 10.28,56.33,20 Wetlands]Passer par ce point de passage
@@ -156,15 +157,12 @@ Guidelime.registerGuide([==[
 [A IT270865][OC][G 38.81,52.39 Wetlands]Parler à *Prospecteur Whelgar* \\ Utiliser *Relique des Titans* pour lancer la quête \\ Accepter [QA95810 La relique égarée] \\ Rendre [QT95810 La relique égarée] \\ Accepter [QA98824 Prisme préhistorique][UI270865-]
 [OC][L 38.81,52.39 Wetlands]Parler à *Prospecteur Whelgar* \\ Accepter [QA98824 Prisme préhistorique] \\ (uniquement si vous avez rendu La relique égarée)
 [G 49.8,18.26 Wetlands][G 49.91,18.23 Wetlands]Parler à *Longbraid le Macabre* et *Rhag Garmason* \\ Rendre [QT472 La chute de Dun Modr] \\ Accepter [QA631 Le viaduc de Thandol]
-[G 51.29,7.95 Wetlands]Descendre l'escalier en spirale sous le viaduc de Thandol et cliquer sur *Cadavre d'Ebenezer Rustlocke*. S'assurer d'être à fond de vie et éviter ou contrôler les deux *Saboteurs Sombrefers* élites (passer cette étape si vous ne voulez pas poursuivre la chaîne du viaduc de Thandol) \\ Rendre [QT631 Le viaduc de Thandol] \\ Accepter [QA632 Le viaduc de Thandol]
 [OC][L 49.67,18.23 Wetlands][L 49.8,18.26 Wetlands][L 50.05,18.17 Wetlands]Parler à *Motley Garmason*, *Longbraid le Macabre* et *Ashlan Stonesmirk* \\ Accepter [QA303 La guerre contre les Sombrefer] \\ Accepter [QA304 Une tâche sinistre] \\ Accepter [QA88756 Retour explosif] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
-[OC][L 60.01,24.35 Wetlands]Tuer *Nains Sombrefers*, *Tunneliers Sombrefers*, *Saboteurs Sombrefers* et *Démolisseurs Sombrefers* \\ Fouiller *Explosifs volés* au sol \\ *Saboteurs Sombrefers* lancent *Sapeur explosion* en mourant, infligeant des dégâts de Feu à proximité \\ *Démolisseurs Sombrefers* lance *Bombes* en continu à distance \\ [QC303,1 La guerre contre les Sombrefer] \\ [QC303,2 La guerre contre les Sombrefer] \\ [QC303,3 La guerre contre les Sombrefer] \\ [QC303,4 La guerre contre les Sombrefer] \\ [QC88756,1 Retour explosif] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
+[OC][L 60.01,24.35 Wetlands]Tuer *Nains Sombrefers*, *Tunneliers Sombrefers*, *Saboteurs Sombrefers* et *Démolisseurs Sombrefers* \\ Fouiller *Explosifs volés* au sol \\ *Saboteurs Sombrefers* lancent *Sapeur explosion* en mourant, infligeant des dégâts de Feu à proximité \\ *Démolisseurs Sombrefers* lancera *Bombes* en continu à distance \\ [QC303,1 La guerre contre les Sombrefer] \\ [QC303,2 La guerre contre les Sombrefer] \\ [QC303,3 La guerre contre les Sombrefer] \\ [QC303,4 La guerre contre les Sombrefer] \\ [QC88756,1 Retour explosif] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
 [OC][L 62.48,28.41 Wetlands]Tuer *Balgaras le Crasseux*. Le fouiller pour son *Oreille* \\ S'il n'est pas dans les camps au sud, il peut aussi apparaître dans l'un des bâtiments au nord à Dun Modr \\ [QC304,1 Une tâche sinistre] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
-[OC][L 46.77,16.57 Wetlands]Tuer *Nains Sombrefers*, *Tunneliers Sombrefers*, *Saboteurs Sombrefers* et *Démolisseurs Sombrefers* \\ Fouiller *Explosifs volés* au sol \\ *Saboteurs Sombrefers* lancent *Sapeur explosion* en mourant, infligeant des dégâts de Feu à proximité \\ *Démolisseurs Sombrefers* lance *Bombes* en continu à distance \\ [QC303,1 La guerre contre les Sombrefer] \\ [QC303,2 La guerre contre les Sombrefer] \\ [QC303,3 La guerre contre les Sombrefer] \\ [QC303,4 La guerre contre les Sombrefer] \\ [QC88756,1 Retour explosif] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
-[OC][L 50.05,18.17 Wetlands]Parler à *Ashlan Stonesmirk* \\ Rendre [QT88756 Retour explosif] \\ (quête de groupe : facultative, à ignorer en solo)
-[OC][L 49.67,18.23 Wetlands]Parler à *Motley Garmason* \\ Rendre [QT303 La guerre contre les Sombrefer] \\ (quête de groupe : facultative, à ignorer en solo)
-[OC][L 49.8,18.26 Wetlands]Parler à *Longbraid le Macabre* \\ Rendre [QT304 Une tâche sinistre] \\ (quête de groupe : facultative, à ignorer en solo)
-[G 51.29,7.95 Wetlands]Cliquer sur *Cadavre d'Ebenezer Rustlocke* \\ S'assurer d'être à fond de vie avant de descendre l'escalier en spirale. Il y a deux *Saboteurs Sombrefers* élites. Lancer vos contrôles dessus en descendant puis passer en courant \\ Rendre [QT631 Le viaduc de Thandol] \\ Accepter [QA632 Le viaduc de Thandol] \\ Vidéo explicative : https://youtu.be/awe7f-iI-ic
+[OC][L 46.77,16.57 Wetlands]Tuer *Nains Sombrefers*, *Tunneliers Sombrefers*, *Saboteurs Sombrefers* et *Démolisseurs Sombrefers* \\ Fouiller *Explosifs volés* au sol \\ *Saboteurs Sombrefers* lancent *Sapeur explosion* en mourant, infligeant des dégâts de Feu à proximité \\ *Démolisseurs Sombrefers* lancera *Bombes* en continu à distance \\ [QC303,1 La guerre contre les Sombrefer] \\ [QC303,2 La guerre contre les Sombrefer] \\ [QC303,3 La guerre contre les Sombrefer] \\ [QC303,4 La guerre contre les Sombrefer] \\ [QC88756,1 Retour explosif] \\ Tuer aussi *Balgaras le Crasseux* s'il vous faut encore son *Oreille* \\ [QC304,1 Une tâche sinistre] \\ (quête de groupe (3+ joueurs) : facultative, à ignorer en solo)
+[OC][L 50.05,18.17 Wetlands]Parler à *Ashlan Stonesmirk*, *Motley Garmason* et *Longbraid le Macabre* \\ Rendre [QT88756 Retour explosif] \\ Rendre [QT303 La guerre contre les Sombrefer] \\ Rendre [QT304 Une tâche sinistre] \\ (quête de groupe : facultative, à ignorer en solo)
+[G 51.29,7.95 Wetlands]Cliquer sur *Cadavre d'Ebenezer Rustlocke* \\ S'assurer d'être à fond de vie avant de descendre l'escalier en spirale. Il y a deux *Saboteurs Sombrefers* élites. Lancer vos contrôles dessus en descendant puis passer en courant \\ (ignorer si vous ne voulez pas poursuivre la chaîne du viaduc de Thandol : cocher l'étape) \\ Rendre [QT631 Le viaduc de Thandol] \\ Accepter [QA632 Le viaduc de Thandol] \\ Vidéo explicative : https://youtu.be/awe7f-iI-ic
 [G 49.91,18.23 Wetlands]Parler à *Rhag Garmason* \\ Rendre [QT632 Le viaduc de Thandol] \\ Accepter [QA633 Le viaduc de Thandol]
 [G 43.24,92.64 Arathi Highlands]Parler à *Foggy MacKreel* \\ Sauter d'abord sur la chaîne invisible, puis sur la poutre cassée du pont. Toutes les classes peuvent faire ce saut. Si vous n'y arrivez pas, ignorer cette étape \\ Accepter [QA647 Le tord-boyaux de MacKreel] \\ Vidéo explicative : https://youtu.be/YZn1Uy47cb8
 [OC]Attention : Le tord-boyaux de MacKreel est une quête à durée limitée. Vous avez 15 minutes pour la livrer, ne faire pas de pause pendant ce segment !
@@ -184,7 +182,7 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][G 50.41,58.8 Hillsbrad Foothills]Aller à l'endroit indiqué
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Parler à *Wesley* \\ Mettre votre familier à l'écurie. Vous apprivoiserez un *Ancienne Rampemousse* bientôt[TAR9978-]
 [G 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le [P Southshore] Point de vol[TAR2432-]
-[A Hunter][G 56.6,53.8 Hillsbrad Foothills]Lancer *Apprivoiser une bête* sur un *Ancienne Rampemousse* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 4)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php[TAR2348-]
+[A Hunter][G 56.6,53.8 Hillsbrad Foothills]Laisser d'abord votre propre familier à *Wesley* à l'écurie d'Austrivage s'il est encore avec vous \\ Lancer *Apprivoiser une bête* sur un *Ancienne Rampemousse* pour l'apprivoiser \\ Attaquer des monstres avec pour apprendre *Morsure (rang 4)* \\ Plus d'infos sur l'apprentissage des familiers : https://www.wow-petopia.com/classic/training.php[TAR2348-]
 [A Hunter][OC][G 50.41,58.8 Hillsbrad Foothills]Aller à l'endroit indiqué
 [A Hunter][OC][G 55.72,57.03,60 Hillsbrad Foothills][G 59.83,45.23,60 Hillsbrad Foothills]Suivre les points de passage lime dans l'ordre
 [A Hunter][OC][L 50.41,58.8 Hillsbrad Foothills]Parler à *Wesley* \\ Reprendre votre familier à l'écurie. Penser à utiliser *Dressage des bêtes* pour lui apprendre Morsure *(rang 4)*[TAR9978-]

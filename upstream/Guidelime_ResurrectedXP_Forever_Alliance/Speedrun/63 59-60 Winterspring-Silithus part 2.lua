@@ -27,11 +27,11 @@ Guidelime.registerGuide([==[
 [O][L 51.68,45.1 Moonglade]If you are in Everlook, fly to Moonglade with *Maethrya* \\ Talk to *Rabine Saturna* \\ Turn in [QT6845 Uncovering Past Secrets]
 [O][L 44.88,35.6 Moonglade]Talk to *Umber* \\ *Umber* may be patrolling through Nighthaven \\ Accept [QA1185 Under the Chitin Was...] \\ Turn in [QA1185-][QT1185 Under the Chitin Was...]
 [OC]Travel to Felwood
-[OC][L 48.1,67.35 Moonglade]Talk to *Sindrayl* \\ Fly to Felwood \\ (Only if you are in Moonglade)[TAR10897-]
-[OC][L 62.33,36.61 Winterspring]Talk to *Maethrya* \\ Fly to Felwood \\ (Only if you are in Winterspring)[TAR11138-]
+[OC][L 48.1,67.35 Moonglade]Talk to *Sindrayl* \\ Fly to *Talonbranch Glade*, Felwood \\ (Only if you are in Moonglade)[TAR10897-]
+[OC][L 62.33,36.61 Winterspring]Talk to *Maethrya* \\ Fly to *Talonbranch Glade*, Felwood \\ (Only if you are in Winterspring)[TAR11138-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 62.77,10.57,70 Felwood]Go to the marked location
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 62.77,10.57 Felwood]Grind *Furbolgs* at Felpaw Village until you have enough XP to ding 60, then fly to Darnassus \\ (Include XP from quests you can still turn in)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 48.1,67.35 Moonglade]Talk to *Sindrayl* \\ Fly to Teldrassil \\ (Only if you are in Moonglade)[TAR10897-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 48.1,67.35 Moonglade]Talk to *Sindrayl* \\ Fly to *Rut'theran Village*, Teldrassil \\ (Only if you are in Moonglade)[TAR10897-]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 62.49,24.24 Felwood][TAR12578-]Approach *Mishellena* if flying from Felwood \\ Tick off this approach if you are flying from Moonglade
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 58.4,94,70 Teldrassil]Fly to *Rut'theran Village*, Teldrassil \\ Use *Mishellena* in Felwood or *Sindrayl* if you are still in Moonglade
 [A Mage][OC][G 62.77,10.57 Felwood]Go to the marked location
@@ -39,9 +39,9 @@ Guidelime.registerGuide([==[
 [A Mage][G 38.33,80.95,520 Darnassus]Teleport to Darnassus when you have enough XP from your remaining hand-ins. If you enter the city another way, tick this step on arrival.
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 55.5,92.05 Teldrassil]Talk to *Erelas Ambersky* \\ Turn in [QT4901 Guardians of the Altar]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 55.5,92.05 Teldrassil]Talk to *Erelas Ambersky* \\ Accept [QA4902 Wildkin of Elune]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][O][L 38.33,80.95 Darnassus]Talk to *Astarii Starseeker* \\ Turn in [QT3378 Prayer to Elune]
 [A Mage][G 38.33,80.95 Darnassus]Talk to *Astarii Starseeker* in the Temple of the Moon. Turn in [QT3378 Prayer to Elune]. Tick this step if you are postponing the hand-in.
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 55.89,89.46 Teldrassil]Take the purple portal into Darnassus
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][O][L 38.33,80.95 Darnassus]Talk to *Astarii Starseeker* \\ Turn in [QT3378 Prayer to Elune]
 [A Mage][G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ Turn in [QT4986 Glyphed Oaken Branch]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 41.83,85.62 Darnassus]Talk to *Gracina Spiritmight* upstairs \\ Turn in [QT4508 Calm Before the Storm] \\ Accept [QA4510 Calm Before the Storm]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][O][L 39.38,42.43 Darnassus]Talk to *Idriana* \\ Turn in [QT4510 Calm Before the Storm]
@@ -51,8 +51,8 @@ Guidelime.registerGuide([==[
 [A Mage][OC][G 55.89,89.46 Teldrassil]Take the purple portal into Darnassus
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ Turn in [QT4986 Glyphed Oaken Branch]
 [G 34.81,9.26 Darnassus]Talk to *Arch Druid Fandral Staghelm* at the top floor of the tree \\ Turn in [QT4902 Wildkin of Elune]
-[A Mage][OC][L 41.83,85.62 Darnassus]Talk to *Gracina Spiritmight* upstairs \\ Turn in [QT4508 Calm Before the Storm] \\ Accept [QA4510 Calm Before the Storm]
-[A Mage][OC][L 39.38,42.43 Darnassus]Talk to *Idriana* \\ Turn in [QT4510 Calm Before the Storm]
+[A Mage][O][L 41.83,85.62 Darnassus]Talk to *Gracina Spiritmight* upstairs \\ Turn in [QT4508 Calm Before the Storm] \\ Accept [QA4510 Calm Before the Storm]
+[A Mage][O][L 39.38,42.43 Darnassus]Talk to *Idriana* \\ Turn in [QT4510 Calm Before the Storm]
 [A Mage][A IT11954>9]Finish your Darnassus hand-ins. Tick this step when you are ready to leave the city.
 [A Mage][A IT11954>9][O][L 75.77,23.39 Ironforge]For your last delivery, cast *Teleport: Ironforge* using a *Rune of Teleportation*. If you cannot teleport, take the purple portal to Rut'theran Village, then the boats to Auberdine and Menethil Harbor. Fly from Menethil to Ironforge if the connection is available, or follow the road through Dun Algaz to Loch Modan and west through Dun Morogh to Ironforge. Talk to *Laris Geardawdle* in the Hall of Explorers. \\ Turn in [QT4513 A Little Slime Goes a Long Way]
 Congratulations on finishing the RestedXP 1-60 Speedrun Guide! Thank you for using RestedXP.

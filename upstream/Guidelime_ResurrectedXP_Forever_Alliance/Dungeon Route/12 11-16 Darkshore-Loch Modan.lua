@@ -44,7 +44,8 @@ Guidelime.registerGuide([==[
 [A Druid][OC][L 44.15,45.23 Moonglade]Talk to *Silva Fil'naveth* \\ Fly to Darnassus [F]Teldrassil[TAR11800-]
 [A Druid][G 56.25,92.44 Teldrassil]Talk to *Nessa Shadowsong* \\ Turn in [QT6343 Return to Nessa]
 [A Druid][OC][G 55.95,89.88 Teldrassil]Take the purple portal into Darnassus
-[A Druid][G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ Turn in [QT6001 Body and Heart] \\ Train your class spells
+[A Druid][G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ Turn in [QT6001 Body and Heart]
+[A Druid][O][L 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ Train your class spells \\ Tick this step once you have trained or if you skip it.[TAR4217-]
 [A Druid][OC][G 28.52,39.89 Darnassus]Travel through the purple portal to Rut'theran Village
 [A Druid][OC][G 58.4,94.02 Teldrassil]Go to the marked location
 [A Druid][OC][L 58.4,94.02 Teldrassil]Talk to *Vesprystus* \\ Fly to [F Darkshore][TAR3838-]
@@ -60,11 +61,12 @@ Guidelime.registerGuide([==[
 [A Warrior,Rogue][A Mining1][OC]Cast *Find Minerals*
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.11,41.17 Darkshore]Talk to *Gorbold Steelhand* \\ Accept [QA982 Deep Ocean, Vast Sea] \\ (From level 13)
 [A IT5469>4][A Cooking10][G 37.7,40.7 Darkshore]Talk to *Alanndarian Nightsong* \\ Accept [QA2178 Easy Strider Living] \\ Turn in [QT2178 Easy Strider Living]
-[A Rogue][OC][L 37.58,40.35 Darkshore]Talk to *Naram Longclaw* \\ [V]Buy a *Jambiya* from him if you can afford it \\ Collect 1x *Jambiya* \\ (If it is an upgrade)[TAR4183-]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 37.45,40.5 Darkshore]Talk to *Dalmond* inside \\ [V]Buy as many *Small Brown Pouches* or *Brown Leather Satchels* as you need from him[TAR4182-]
+[O][OR][L 37.39,40.13 Darkshore]While visiting *Thundris Windweaver*, accept [QA958 Tools of the Highborne]. [XP16 Skip this pickup at level 16 or higher.]
+[O][OR][L 37.39,40.13 Darkshore]While visiting *Thundris Windweaver*, accept [QA954 Bashal'Aran]. [XP18 Skip this pickup at level 18 or higher.]
+[A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][OC][G 37.45,40.5 Darkshore]Talk to *Dalmond* inside \\ [V]Buy as many *Small Brown Pouches* or *Brown Leather Satchels* as you need from him[TAR4182-]
+[A Rogue][OC][G 37.45,40.5 Darkshore]Talk to *Dalmond* inside \\ Buy as many *Small Brown Pouches* or *Brown Leather Satchels* as you need from him[TAR4182-]
+[A Rogue][OC][L 37.58,40.35 Darkshore]Talk to *Naram Longclaw* \\ Buy a *Jambiya* from him if you can afford it \\ Collect 1x *Jambiya* \\ (If it is an upgrade)[TAR4183-]
 [A Hunter][OC][G 37.45,40.5 Darkshore]Talk to *Dalmond* inside \\ [V]Buy as many *Small Brown Pouches* or *Brown Leather Satchels* as you need from him \\ Buy *Sharp Arrows* or *Heavy Shots* from him until your Quiver/Ammo Pouch is full[TAR4182-]
-[OC][OR][L 37.39,40.13 Darkshore]While visiting *Thundris Windweaver*, accept [QA958 Tools of the Highborne]. [XP16 Skip this pickup at level 16 or higher.]
-[OC][OR][L 37.39,40.13 Darkshore]While visiting *Thundris Windweaver*, accept [QA954 Bashal'Aran]. [XP18 Skip this pickup at level 18 or higher.]
 [G 37.39,40.13 Darkshore]Talk to *Thundris Windweaver* \\ Turn in [QT4761 Thundris Windweaver] \\ Accept [QA4762 The Cliffspring River]
 [OC]Press Escape, then go into -> Options -> Controls \\ Check "Enable Interact Key" and bind the "Interact with Target" option to a key \\ (If you took Deep Ocean, Vast Sea)
 [OC][L 38.21,28.75 Darkshore]==BE AWARE OF YOUR BREATH METER== \\ Swim underwater to the outside of the back of the boat \\ On the arrow location, press your "Interact with Target" keybind to loot the *Silver Dawning's Lockbox* from outside the boat \\ If you don't want to do this, swim underwater into the bottom floor of the boat then loot the *Silver Dawning's Lockbox* inside \\ [QC982,1 Deep Ocean, Vast Sea]
@@ -88,7 +90,7 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC]Hearth to [H Auberdine] \\ (Only if your Hearthstone is ready)
 [A Druid][OC]Hearth to [H Auberdine] \\ (Only if your Hearthstone is ready)
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock][OC][L 37.7,43.39 Darkshore]Return to Auberdine \\ (Only if your Hearthstone is on cooldown)
-[A Druid][OC][G 37.7,43.39 Darkshore]Return to Auberdine
+[A Druid][G 37.7,43.39,90 Darkshore]Return to Auberdine
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Hunter][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Turn in [QT4811 The Red Crystal] \\ Accept [QA4812 As Water Cascades]
 [A Druid][G 37.7,43.39 Darkshore]Talk to *Sentinel Glynda Nal'Shea* \\ Accept [QA4812 As Water Cascades]
 [G 37.77,44 Darkshore]Use the *Empty Water Tube* at the Auberdine moonwell \\ [QC4812,1 As Water Cascades][UI14338-]
@@ -167,7 +169,7 @@ Talk to *Monty* on the middle platform in the Deeprun Tram on the Ironforge side
 Use the *Rat Catcher's Flute* on *Deeprun Rats* in the Deeprun Tram \\ [QC6661,1 Deeprun Rat Roundup][UI17117-]
 Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 Deeprun Rat Roundup]
 [OC]Leave the tram and enter Ironforge
-[G 69.18,50.56 Ironforge]Talk to *Gnoarn* \\ Accept [QA2039 Find Bingles]
+[G 69.18,50.56 Ironforge]Talk to *Gnoarn* \\ Accept [QA2039 Find Bingles] \\ (Skip if you are above level 14: tick it off)
 [G 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Get the [P Ironforge] flight path[TAR1573-]
 [A Warrior][G 65.9,88.41 Ironforge]Talk to *Bilban Tosslespanner* \\ [T]Train your class spells[TAR5114-]
 [A Warrior][G 62.24,89.63 Ironforge]Talk to *Bixi Wobblebonk*. \\ Train *Thrown*. [LE Thrown 1 -]
@@ -189,6 +191,8 @@ Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 De
 [G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Turn in [QT96391 Underground Map] \\ Accept [QA96393 Old Ironforge Incursion]
 [OC][G 16.49,58.42,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 20.75,64.33,20 Loch Modan][G 21.39,66.36,20 Loch Modan]Follow the lime waypoints in order
 [OC][G 21.5,67.84 Loch Modan]Travel through the South Gate Pass into Loch Modan
+[OC](If you are above level 14, skip ahead to: Talk to Thorgrum Borrelson, Get the Thelsamar flight path if you haven't already)
+[OC](If you are above level 15, skip ahead to: Talk to Thorgrum Borrelson, Get the Thelsamar flight path if you haven't already)
 [G 22.07,73.13 Loch Modan]Talk to *Mountaineer Cobbleflint* \\ Accept [QA224 In Defense of the King's Lands]
 [OC][G 23.27,75.65,12 Loch Modan]Go via this waypoint
 [OC][G 23.12,73.93,12 Loch Modan]Enter the Bunker. Go to the top floor
@@ -199,11 +203,11 @@ Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 De
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Talk to *Mountaineer Kadrell* \\ *Mountaineer Kadrell* patrols the road through Thelsamar \\ Accept [QA416 Rat Catching]
 [G 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Get the [P Thelsamar] flight path[TAR1572-]
 [OC]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ Save any Chunks of Boar Meat to use for leveling *Cooking* later \\ Don't go out of your way to complete this right now. You'll come back to Loch Modan soon
+[OC]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ Save any Chunks of Boar Meat to use for leveling *Cooking* later \\ Don't go out of your way to complete this right now. You'll come back to Loch Modan soon \\ (Skip if you are already in Algaz Station)
 [OC][G 24.78,70.17,10 Loch Modan]Go via this waypoint
 [OC][G 23.73,75.52,15 Loch Modan]Run up the dirt path then drop down into the bunker
-[G 23.23,73.67 Loch Modan]Talk to *Captain Rugelfuss* inside the bunker \\ Turn in [QT267 The Trogg Threat]
-[G 22.07,73.13 Loch Modan]Talk to *Mountaineer Cobbleflint* \\ Turn in [QT224 In Defense of the King's Lands]
-[OC]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ Save any Chunks of Boar Meat to use for leveling *Cooking* later \\ Don't go out of your way to complete this right now. You'll come back to Loch Modan soon \\ (Skip if you are already in Algaz Station)
+[OC][G 23.23,73.67 Loch Modan]Talk to *Captain Rugelfuss* inside the bunker \\ Turn in [QT267 The Trogg Threat]
+[OC][G 22.07,73.13 Loch Modan]Talk to *Mountaineer Cobbleflint* \\ Turn in [QT224 In Defense of the King's Lands]
 [OC][G 23.49,18.01,15 Loch Modan]Travel to Algaz Station
 [OC][G 24.28,17.96,12 Loch Modan]Enter the Bunker. Go to the top floor
 [O][L 24.76,18.4 Loch Modan]Talk to *Mountaineer Stormpike* inside the bunker \\ If you picked up the optional quest, turn in [QT1339 Mountaineer Stormpike's Task]. If you did not take it, tick this step.
@@ -224,8 +228,9 @@ Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 De
 [OC][G 35.27,47.75,10 Loch Modan]Go via this waypoint
 [OC][G 35.43,48.24,12 Loch Modan]Enter the Stoutlager Inn
 [G 34.83,49.28 Loch Modan]Talk to *Vidra Hearthstove* \\ Accept [QA418 Thelsamar Blood Sausages] \\ Turn in [QT418 Thelsamar Blood Sausages]
-[G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Talk to *Jern Hornhelm* \\ Accept [QA436 Ironband's Excavation]
+[G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Talk to *Jern Hornhelm* \\ Accept [QA436 Ironband's Excavation] \\ (Skip if you are above level 15: tick it off)
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Talk to *Mountaineer Kadrell* \\ *Mountaineer Kadrell* patrols the road through Thelsamar \\ Turn in [QT416 Rat Catching]
+[OC](If you are above level 15, skip ahead to: Talk to Thorgrum Borrelson, Get the Thelsamar flight path if you haven't already)
 [G 48.07,39.69,20 Loch Modan]Click the *Discarded Fishing Toolbox* on the lake floor \\ NOTE: This can spawn in one of many different locations. Swim around until you see the exclamation point on your minimap \\ Be careful of high level *Young Threshadon* \\ Accept [QA86614 Silver of the Waves]
 [G 64.89,66.66 Loch Modan]Talk to *Magmar Fellhew* \\ Turn in [QT436 Ironband's Excavation]
 [G 65.93,65.62 Loch Modan]Talk to *Prospector Ironband* \\ Accept [QA298 Excavation Progress Report]
@@ -250,6 +255,7 @@ Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 De
 [A Softcore][OC]Jump out of the lodge and die to the mobs below \\ Die and respawn at the Thelsamar graveyard
 [G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Talk to *Jern Hornhelm* \\ Turn in [QT298 Excavation Progress Report] \\ Accept [QA301 Report to Ironforge]
 [G 40.28,39.28,5 Loch Modan][G 39.62,39.64 Loch Modan]Talk to *Khara Deepwater* \\ Turn in [QT86614 Silver of the Waves]
+[OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Get the [P Thelsamar] flight path if you haven't already[TAR1572-]
 [A Druid][OC]Cast Teleport: Moonglade
 [A Druid][L 44.15,45.23 Moonglade][TAR11800-]Talk to *Silva Fil'naveth* \\ Fly to Rutheran Village [F Teldrassil]
 [A Druid][OC][G 55.95,89.88 Teldrassil]Take the purple portal into Darnassus

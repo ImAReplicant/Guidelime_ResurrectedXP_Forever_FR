@@ -10,10 +10,10 @@ Guidelime.registerGuide([==[
 [O]AoE les gnolls. Les fouiller pour des Pendentifs sombrepoil \\ [QC91,1 La loi de Solomon]
 [G 75.08,37.08 Redridge Mountains]Tuer le lieutenant Fangore. Attention : il arrive en pack de 3. Vous pouvez les split pull avec Blizzard si besoin \\ Fouiller sa patte \\ [QC180,1 ON RECHERCHE : lieutenant Fangore]
 Terminer ceci avant de continuer \\ AoE les gnolls. Les fouiller pour des Pendentifs sombrepoil \\ [QC91,1 La loi de Solomon]
-[A Human,NightElf,Dwarf,Gnome,Skyborne][G 73.79,47.66 Redridge Mountains]Aller au dernier étage de la tour. Fouiller le livre bleu qui dépasse de la bibliothèque \\ Ne pas tirer Morganth. Attention : les serviteurs ont une forte résistance aux Arcanes et lancent Brûlure de mana \\ Attention aux tueurs : ils vous achèvent sous 20 % de vie \\ [QC1938,1 Traité d'Ur sur la Magie des Ombres]
+[A Human,Gnome,Skyborne][G 73.79,47.66 Redridge Mountains]Aller au dernier étage de la tour. Fouiller le livre bleu qui dépasse de la bibliothèque \\ Ne pas tirer Morganth. Attention : les serviteurs ont une forte résistance aux Arcanes et lancent Brûlure de mana \\ Attention aux tueurs : ils vous achèvent sous 20 % de vie \\ [QC1938,1 Traité d'Ur sur la Magie des Ombres]
 [A IT1083][O][L 79.41,46.8 Redridge Mountains]Cliquer sur *Statue du vieux lion* près de la tour d'Ilgalar \\ Rendre [QT94 L'œil attentif] \\ Pour reporter cette visite facultative, cocher cette étape.
 [OC]Se téléporter à Hurlevent
-[A Human,NightElf,Dwarf,Gnome,Skyborne][G 48.72,87.62 Stormwind City]Passer le portail vert, à votre gauche \\ Parler à *Grand sorcier Andromath* \\ Rendre [QT1938 Traité d'Ur sur la Magie des Ombres] \\ Accepter [QA1940 Soie d'araignée en parfait état]
+[A Human,Gnome,Skyborne][G 48.72,87.62 Stormwind City]Passer le portail vert, à votre gauche \\ Parler à *Grand sorcier Andromath* \\ Rendre [QT1938 Traité d'Ur sur la Magie des Ombres] \\ Accepter [QA1940 Soie d'araignée en parfait état]
 [L 70.96,72.52 Stormwind City][TAR352-]Prendre le vol vers [F Darkshire]
 [G 75.79,45.3 Duskwood]Dans la maison \\ Parler à *Madame Eva* \\ Accepter [QA66 La légende de Stalvan]
 [A IT1946][O][L 79.81,48.02 Duskwood]Parler à *Viktori Prism'Antras* \\ Rendre [QT177 Les yeux dans les étoiles] \\ Si vous voulez l'objectif ultérieur de Zzarc'Vul, accepter manuellement la prochaine quête *Les yeux dans les étoiles* de Viktori après ce rendu. \\ Pour reporter cette visite facultative, cocher cette étape.
@@ -22,8 +22,8 @@ Terminer ceci avant de continuer \\ AoE les gnolls. Les fouiller pour des Penden
 [G 72.53,46.85 Duskwood]Parler à *Greffier Daltry* \\ Rendre [QT66 La légende de Stalvan] \\ Accepter [QA67 La légende de Stalvan]
 [G 49.86,77.72 Duskwood]Courir jusqu'à la ferme des Défias. Cliquer sur le monticule de terre \\ Attention : il y a des monstres camouflés qui ralentissent, et des monstres peuvent traverser le mur de la grange et aggro d'autres monstres de façon gênante \\ Rendre [QT95 La vengeance de Sven] \\ Accepter [QA230 Le camp de Sven]
 [OC][G 45.12,67.03 Duskwood]Si Stitches a tué le donneur de quête, ignorer ceci et rendre une autre fois \\ Parler à *Gardien Dodds* \\ Rendre [QT245 Les plaies à huit pattes]
-[A Human,NightElf,Dwarf,Gnome,Skyborne][G 31.7,41.98 Duskwood]AoE des araignées pour des Fioles de venin d'araignée en allant vers Abercrombie. \\ [QC101,2 Le Totem d'affliction]
-[A Human,NightElf,Dwarf,Gnome,Skyborne][G 31.7,41.98 Duskwood]AoE des araignées pour de la Soie d'araignée immaculée. \\ [QC1940,1 Soie d'araignée en parfait état]
+[G 31.7,41.98 Duskwood]AoE des araignées pour des Fioles de venin d'araignée en allant vers Abercrombie. \\ [QC101,2 Le Totem d'affliction]
+[A Human,Gnome,Skyborne][G 31.7,41.98 Duskwood]AoE des araignées pour de la Soie d'araignée immaculée. \\ [QC1940,1 Soie d'araignée en parfait état]
 [G 28.11,31.46 Duskwood]Parler à *Abercrombie* \\ Rendre [QT157 Apporter la mèche] \\ Accepter [QA158 Suc de zombie]
 [O][L 28.11,31.46 Duskwood]Parler à *Abercrombie* \\ Rendre [QT165 L'ermite] \\ Pour reporter cette visite facultative, cocher cette étape.
 [G 7.81,34.06 Duskwood]AoE toutes les goules proches en chemin \\ Parler à *Sven Yorgen* \\ Rendre [QT230 Le camp de Sven] \\ Accepter [QA262 L'obscure silhouette]
@@ -57,7 +57,7 @@ Retourner à l'auberge [H Darkshire] \\ Acheter nourriture/eau si nécessaire
 [G 44.3,65.8 Elwynn Forest]Monter à l'étage. Fouiller le coffre marron \\ [QC70,1 La légende de Stalvan]
 [OC]Se téléporter à Hurlevent
 [G 48.2,87.21 Stormwind City][T]Apprendre vos sorts de classe
-[A Human,NightElf,Dwarf,Gnome,Skyborne][G 51.83,83.49 Stormwind City]Passer le portail vert. Courir jusqu'à la boutique de vêtements. Rendre \\ Attendre la fin de l'événement RP puis rendre de nouveau. Choisir la blouse \\ Parler à *Wynne Larson* \\ Rendre [QT1940 Soie d'araignée en parfait état] \\ Rendre [QA1942-][QT1942 L'Habit du noeud astral]
+[A Human,Gnome,Skyborne][G 51.83,83.49 Stormwind City]Passer le portail vert. Courir jusqu'à la boutique de vêtements. Rendre \\ Attendre la fin de l'événement RP puis rendre de nouveau. Choisir la blouse \\ Parler à *Wynne Larson* \\ Rendre [QT1940 Soie d'araignée en parfait état] \\ Rendre [QA1942-][QT1942 L'Habit du noeud astral]
 [G 42.53,72.36 Stormwind City][G 42.47,72.06 Stormwind City]Parler à *Conservateur Folsom* \\ Rendre [QT70 La légende de Stalvan] \\ Accepter [QA72 La légende de Stalvan] \\ Cliquer sur *Caisse scellée* \\ Rendre [QT72 La légende de Stalvan] \\ Accepter [QA74 La légende de Stalvan]
 [G 49.64,44.47 Stormwind City]Parler à *Thomas*, l'enfant qui patrouille autour de la cathédrale \\ Accepter [QA1274 Un diplomate a disparu]
 [G 52.65,50.43,30 Stormwind City][G 49.94,46 Stormwind City]Entrer dans la cathédrale de Hurlevent \\ Parler à *Evêque Farthing* \\ Rendre [QT269 À la recherche de la sagesse] \\ Accepter [QA270 La Flotte perdue]
@@ -106,8 +106,7 @@ Retourner à l'auberge [H Darkshire] \\ Si votre pierre de foyer est encore en r
 [G 72.74,71.83,120 Duskwood][G 61.98,81.51,120 Duskwood][G 63.63,51.01,120 Duskwood]Tuer des Crocs immondes Plaie-de-nuit et des Contaminés Plaie-de-nuit \\ [QC222,1 Worgens dans les bois] \\ [QC222,2 Worgens dans les bois]
 [OC][OR]En farmant dans le bois de la Pénombre, chercher *Un vieux livre d'histoire* sur les humanoïdes. Clic droit sur le livre pour lancer sa quête.[CI2794,1-][QA337-][UI2794-]
 [XP31+40000 Farmer les worgens en AoE jusqu'au niveau 31 et 40000/50800xp]
-[OR][G 63.63,51.01,120 Duskwood]Fouiller *Un vieux livre d'histoire* sur les humanoïdes du bois de la Pénombre avant de quitter les camps de worgens.[CI2794,1-][QA337-]
-[G 75.3,48.04 Duskwood]Clic droit sur *Un vieux livre d'histoire* pour accepter [QA337 Un vieux livre d'histoire] sur le chemin du retour à Sombre-Comté.[UI2794-]
+[A IT2794][O]Clic droit sur *Un vieux livre d'histoire* pour accepter [QA337 Un vieux livre d'histoire] avant d'aller à Hurlevent.[UI2794-]
 [G 75.3,48.04 Duskwood]Parler à *Calor* \\ Rendre [QT222 Worgens dans les bois] \\ Accepter [QA223 Worgens dans les bois]
 [G 75.32,49.02 Duskwood]Entrer \\ Parler à *Jonathan Carevin* \\ Rendre [QT223 Worgens dans les bois]
 [OC]Se téléporter à Hurlevent
@@ -118,7 +117,7 @@ Retourner à l'auberge [H Darkshire] \\ Si votre pierre de foyer est encore en r
 [G 73.92,61.36,20 Stormwind City][G 74.26,59.17 Stormwind City]Quand vous rendez la quête, cela lancera un 1 contre 3 contre vous. Nova de givre et descendre Dashel \\ Parler à *Dashel Stonefist* \\ Rendre [QT1246 Un diplomate a disparu] \\ Accepter [QA1447 Un diplomate a disparu]
 [G 74.26,59.17 Stormwind City][QC1447,1 Un diplomate a disparu] \\ Parler à *Dashel Stonefist* \\ Rendre [QT1447 Un diplomate a disparu] \\ Accepter [QA1247 Un diplomate a disparu]
 [G 66.03,74.1 Stormwind City]Parler à *Elling Trias* \\ Rendre [QT1247 Un diplomate a disparu] \\ Accepter [QA1248 Un diplomate a disparu]
-[G 77.08,30.19 Stormwind City]Aller à la bibliothèque et parler à *Milton Sheaf* \\ Rendre [QT337 Un vieux livre d'histoire] \\ Accepter [QA538 Austrivage]
+[O][L 77.08,30.19 Stormwind City]Aller à la bibliothèque et parler à *Milton Sheaf* \\ Rendre [QT337 Un vieux livre d'histoire] \\ Accepter [QA538 Austrivage] \\ Cocher cette étape si vous n'avez jamais trouvé le livre.
 Se téléporter à Forgefer \\ [T]Apprendre vos sorts de niveau 32
 [L 55.5,47.74 Ironforge][TAR1573-]Prendre le vol vers [F Port de Menethil]
 ]==], "RestedXP Forever Mage AoE (A) FR")

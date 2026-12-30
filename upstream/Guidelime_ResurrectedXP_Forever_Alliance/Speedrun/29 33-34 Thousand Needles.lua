@@ -6,15 +6,15 @@ Guidelime.registerGuide([==[
 [OC][G 7.27,62.53,25 Wetlands]Travel to the Menethil Harbor Dock
 [OC][G 5.08,63.41 Wetlands]Take the boat to Theramore \\ Level your *First Aid* while waiting
 [G 67.48,51.3 Dustwallow Marsh]Talk to *Baldruc* \\ Get the [P Theramore] Flight Path[TAR4321-]
+[G 66.44,51.46 Dustwallow Marsh]Talk to *Helenia Olden* \\ Buy 3 *Soothing Spices* from her \\ Collect [CI3713,3][TAR4897-]
 [A Hunter][G 67.8,49.8 Dustwallow Marsh]Talk to *Jensen Farran* \\ [V]Restock on *Razor Arrows* if needed[TAR4892-]
 [G 67.88,48.24 Dustwallow Marsh]Talk to *Clerk Lendry* upstairs in the Keep \\ Turn in [QT1302 James Hyal]
 [G 67.92,48.54 Dustwallow Marsh]Talk to *Commander Samaul* \\ Turn in [QT1264 The Missing Diplomat] \\ Accept [QA1265 The Missing Diplomat]
 [A Hunter][OC][G 66,45.5 Dustwallow Marsh]Go to the marked location
-[A Hunter][OC][L 66,45.5 Dustwallow Marsh]Talk to *Michael* \\ Withdraw your pet from the Stable. Remember to use *Beast Training* to teach it *Bite (Rank 5)*[TAR10047-]
+[A Hunter][OC][L 66,45.5 Dustwallow Marsh]Talk to *Michael* \\ If you still have the temporary *Plains Creeper*, abandon only that pet once you have learned *Bite (Rank 5)* \\ Withdraw your regular pet from the Stable. Remember to use *Beast Training* to teach it *Bite (Rank 5)*[TAR10047-]
 [G 66.59,45.22 Dustwallow Marsh]Talk to *Innkeeper Janene* \\ Set your Hearthstone to [S Theramore][TAR6272-]
 [A Warrior,Paladin,Priest,Shaman,Mage,Warlock,Druid][G 66.46,45.15 Dustwallow Marsh]Talk to *Fiora Longears* \\ Accept [QA1135 Highperch Venom] \\ (Skip if you are above level 33: tick it off)
 [A Hunter,Rogue][G 66.46,45.15 Dustwallow Marsh]Talk to *Fiora Longears* \\ Accept [QA1135 Highperch Venom]
-[G 66.44,51.46 Dustwallow Marsh]Talk to *Helenia Olden* \\ Buy 3 *Soothing Spices* from her \\ Collect [CI3713,3][TAR4897-]
 [G 59.72,41.17 Dustwallow Marsh][G 59.65,41.24 Dustwallow Marsh]Travel to the Sentry Point Tower \\ Talk to *Archmage Tervosh* \\ Stay in *Archmage Tervosh's* Line of Sight as he will buff you with *Proudmoore's Defense* which gives 10 Stamina and 40 Armor \\ [QC1265,1 The Missing Diplomat] \\ Turn in [QT1265 The Missing Diplomat] \\ Accept [QA1266 The Missing Diplomat]
 [G 55.44,26.27 Dustwallow Marsh]Talk to *"Swamp Eye" Jarl* \\ Accept [QA1218 Soothing Spices] \\ Turn in [QT1218 Soothing Spices]
 [G 55.44,25.92 Dustwallow Marsh]Click the *Loose Dirt* \\ Accept [QA1219 The Orc Report]
@@ -47,8 +47,8 @@ Use *Henrig Lonebrow's Journal* to start the quest \\ Accept [QA1100 Lonebrow's 
 [G 77.78,77.26 Thousand Needles]Talk to *Kravel Koalbeard* \\ Turn in [QT1110 Rocket Car Parts] \\ Accept [QA1111 Wharfmaster Dizzywig] \\ Accept [QA5762 Hemet Nesingwary]
 [OC][G 51.01,29.35,150 Tanaris]Travel to Tanaris
 [G 51.01,29.34 Tanaris]Talk to *Bera Stonehammer* \\ Get the [P Tanaris] Flight Path[TAR7823-]
-[A Warrior,Rogue][OC]Hearth to [H Theramore] \\ Buy food if needed
-[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid][OC]Hearth to [H Theramore] \\ Buy food/water if needed
+[A Warrior,Rogue]Hearth to [H Theramore] \\ Buy food if needed \\ If you are already in Theramore or cannot use your Hearthstone, tick this step.
+[A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Hearth to [H Theramore] \\ Buy food/water if needed \\ If you are already in Theramore or cannot use your Hearthstone, tick this step.
 [G 66.46,45.15 Dustwallow Marsh]Talk to *Fiora Longears* \\ Turn in [QT1135 Highperch Venom]
 [OC][G 68.23,48.82,25 Dustwallow Marsh]Travel upstairs in the Keep
 [G 68.12,48.2 Dustwallow Marsh]Talk to the *Theramore Lieutenant* \\ Turn in [QT1219 The Orc Report] \\ Accept [QA1220 Captain Vimes]

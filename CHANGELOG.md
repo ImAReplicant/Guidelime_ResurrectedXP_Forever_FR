@@ -7,6 +7,40 @@ où la version amont est celle de l'addon anglais (`## Version` de son `.toc`).
 La section d'une version est lue par les joueurs : les détails d'outillage (`glossaire/`, `tools/`, `CI`,
 `RAPPORT-`) vont dans le corps du commit, pas ici.
 
+## [1.11.0-fr.1] — 2026-12-27
+
+Guides anglais mis à jour : la monture niveau 40, Riverglades et les départs. La traduction
+française suit et **aucun texte anglais ne reste** dans les guides.
+
+### Inclus depuis la 1.10.2-fr.2
+- Les guides **Quêtes de donjons** (27 donjons, des Mortemines à Hache-tripes) et **Mage AoE**
+  (20 guides de farm AoE pour mage, dont la route avancée pour mages humains et gnomes) sont
+  traduits : l'addon français couvre désormais les **172 guides** de l'addon d'origine.
+- Les noms suivent ce que le client français affiche : les noms de famille qu'il garde en anglais
+  restent en anglais, ses titres traduits le restent aussi, et les noms de PNJ, d'objets et
+  d'objectifs de quête viennent du client quand il les connaît.
+
+### Nouveau
+- **Monture** : étapes *Apprenti cavalier* à partir du niveau 40, adaptées à chaque race et classe —
+  zeppelin depuis Dalaran vers Zéphras pour les Skyborne, maîtres de Dun Morogh pour les nains et
+  gnomes, forêt d'Elwynn pour les humains, Carmines pour le reste — avec le rappel d'envoyer de
+  l'or depuis un personnage secondaire.
+- **Riverglades** : les quatre guides autonomes de la zone et les routes qui la traversent sont
+  repris (quêtes réordonnées, escortes de Hurley et de Kerlonian, livraisons), avec les quêtes
+  *Ramenez-moi sa tête*, *Des têtes à couper*, *Le groin de Snargl* et
+  *AVIS DE RECHERCHE : Vieil Appât-Pourri*.
+
+### Modifié
+- Départs et trajets plus explicites : tram des profondeurs entre Hurlevent et Forgefer, quai du
+  bateau d'Auberdine ou du port de Menethil, et l'étape à cocher quand on est déjà sur place.
+- Les chapitres alternatifs sans Mont Hyjal (Maleterres de l'Ouest) disent maintenant dans leur
+  description qu'ils remplacent la route par défaut.
+- Les étapes d'apprentissage et d'achat disent désormais quoi cocher quand on passe l'étape.
+
+### Corrigé
+- Routes revues aux Terres ingrates (41-42), dans la vallée de Strangleronce et le marais des
+  Chagrins, au marais de Dustwallow, à Gangrebois, au Berceau-de-l'Hiver et à Silithus (59-60).
+
 ## [1.10.2-fr.3] — 2026-12-24
 
 ### Nouveau

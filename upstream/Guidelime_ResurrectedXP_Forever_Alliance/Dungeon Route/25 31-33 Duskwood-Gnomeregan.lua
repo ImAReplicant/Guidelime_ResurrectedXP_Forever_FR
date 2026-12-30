@@ -3,11 +3,11 @@ Guidelime.registerGuide([==[
 [D RestedXP Forever leveling route that includes dungeon runs, 1-60. Dungeons in this route: AP, BRD, COD, DM, ES, GNOMER, HOT, MARA, RFC, RFD, ROL, STOCKS, ULDA, ZF. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 33-34 Hillsbrad/Arathi/Dalaran]
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Go to the marked location \\ (Skip if you are already in Ironforge)
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Talk to *Shellei Brondir* \\ Fly to [F]Ironforge[TAR1571-]
 [OC]Abandon any of the following elite quests you were not able to complete \\ Abandon Defeat Nek'rosh \\ Abandon Bring Back a Bang \\ Abandon The Dark Iron War \\ Abandon A Grim Task \\ Abandon Forced Disarmament \\ Abandon Death to the Dragonmaw \\ Abandon Stopping the Cycle \\ Abandon Understanding Our Present \\ Abandon Fire Taboo
 [OC]If you are not planning on running the Wetlands Excavation dungeon again, abandon the following quests: \\ Abandon Highland Hides \\ Abandon Horrors in the Highland \\ Abandon Lost in the Thicket Things \\ Abandon Songblade Search
-[A Shaman][OC][L 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* to [T]train your class spells. At level 30 or higher, also accept *Call of Air* if you want to visit Refuge Pointe.[TAR258098-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Go to the marked location \\ (Skip if you are already in Ironforge)
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][G 50,50,480 Ironforge]Talk to *Shellei Brondir* \\ Fly to [F Ironforge][TAR1571-]
+[A Shaman][O][L 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* to [T]train your class spells. At level 30 or higher, also accept *Call of Air* if you want to visit Refuge Pointe. Tick this step if you skip the training.[TAR258098-]
 [A Mage][OC]Teleport to Ironforge
 [A Mage][G 27.18,8.6 Ironforge]Talk to *Dink* \\ [T]Train your class spells[TAR7312-]
 [A Mage][G 31.33,27.8 Ironforge]Talk to *Ginny Longberry* \\ Buy 3 *Rune of Teleportation* from her \\ Collect [CI17031,3][TAR5151-]
@@ -219,19 +219,19 @@ Guidelime.registerGuide([==[
 [G 46,48.64,10 Dun Morogh][G 45.89,49.38 Dun Morogh]Talk to *Ozzie Togglevolt* \\ Turn in [QT2926 Gnogaine]
 [G 45.89,49.38 Dun Morogh]Talk to *Ozzie Togglevolt* \\ Accept [QA2962 The Only Cure is More Green Glow]
 [OC][L 22.05,39.1 Dun Morogh]Travel to Gnomeregan
-[G 19.76,31.95 Dun Morogh]Kill *Troggs* and *Gnomes*. Loot them for a *White Punch Card* \\ Collect 1x *White Punch Card* \\ Kill *Techbot*. Loot him for his *Memory Core* \\ This quest is completed while OUTSIDE of the dungeon \\ [QC2922,1 Save Techbot's Brain!]
-[G 21.91,36.24,50 Dun Morogh]Kill *Troggs* and *Gnomes*. Loot them for a *White Punch Card* \\ Collect [CI9279,1] \\ This quest is completed while OUTSIDE of the dungeon
-[G 21.98,32.58 Dun Morogh][L 21.65,32.54 Dun Morogh][L 21.92,30.96 Dun Morogh][L 22.12,30.99 Dun Morogh]Use the *White Punch Card* at the *Matrix Punchograph 3005-A* \\ This quest is completed while OUTSIDE of the dungeon \\ Collect [CI9280,1]
+[G 19.76,31.95 Dun Morogh]Kill *Techbot*. Loot him for his *Memory Core* \\ This quest is completed while OUTSIDE of the dungeon \\ [QC2922,1 Save Techbot's Brain!]
+[OR][QC2930,1 -][G 21.91,36.24,50 Dun Morogh]Kill *Troggs* and *Gnomes*. Loot them for a *White Punch Card* \\ Collect [CI9279,1][CI9280,1-][CI9282,1-][CI9281,1-] \\ This quest is completed while OUTSIDE of the dungeon
+[A IT9279][OR][QC2930,1 -][G 21.98,32.58 Dun Morogh][L 21.65,32.54 Dun Morogh][L 21.92,30.96 Dun Morogh][L 22.12,30.99 Dun Morogh]Use the *White Punch Card* at the *Matrix Punchograph 3005-A* \\ This quest is completed while OUTSIDE of the dungeon \\ Collect [CI9280,1][CI9282,1-][CI9281,1-]
 [O]Kill all *Gnomeregan Mobs*. Loot them for their *Robo-mechanical Guts* \\ [QC2928,1 Gyrodrillmatic Excavationators]
 [OC][G 20.26,35.88,40 Dun Morogh]Go via this waypoint
-[OC][G 17.47,39.1 Dun Morogh]Enter the Gnomeregan instance portal
-Use the *Yellow Punch Card* at the *Matrix Punchograph 3005-B* \\ The console looking machine is located at the gnomish safe zone at the bottom floor, next to the big circular room where the slimes are located \\ Collect [CI9282,1]
+[OC][G 17.47,39.1,20 Dun Morogh]Enter the Gnomeregan instance portal \\ If you were summoned or are already inside, tick this off.
+[A IT9280]Use the *Yellow Punch Card* at the *Matrix Punchograph 3005-B* \\ The console looking machine is located at the gnomish safe zone at the bottom floor, next to the big circular room where the slimes are located \\ Collect [CI9282,1]
 Talk to *Kernobee* \\ This will start an escort quest. *Kernobee* spawns randomly in The Dormitory, right outside of the gnomish safe zone \\ Accept [QA2904 A Fine Mess]
 Escort *Kernobee* back to the start of the dungeon \\ [QC2904,1 A Fine Mess]
 Use the *Heavy Leaden Collection Phial* on a *Irradiated Slime* or *Irradiated Horror* \\ The *Irradiated Slime* or *Irradiated Horror* must be ALIVE when you use it \\ Note: You must turn this quest in within 2 hours of acquiring the *High Potency Radioactive Fallout* \\ [QC2962,1 The Only Cure is More Green Glow][UI9364-]
 [O]Open the *Artificial Extrapolators*. Loot them for *Essential Artificials* \\ The Extrapolators respawn after a few minutes. Revisit them if you still need more \\ [QC2924,1 Essential Artificials]
-Use the *Blue Punch Card* at the *Matrix Punchograph 3005-C* \\ The Punchograph is located on the suspended platform right next to the *Electrocutioner 6000* \\ Collect [CI9281,1][TAR6235-]
-Use the *Red Punch Card* at the *Matrix Punchograph 3005-D* \\ [QC2930,1 Data Rescue]
+[A IT9282]Use the *Blue Punch Card* at the *Matrix Punchograph 3005-C* \\ The Punchograph is located on the suspended platform right next to the *Electrocutioner 6000* \\ Collect [CI9281,1][TAR6235-]
+[A IT9281]Use the *Red Punch Card* at the *Matrix Punchograph 3005-D* \\ [QC2930,1 Data Rescue]
 Kill *Mekgineer Thermaplugg* \\ [QC2929,1 The Grand Betrayal]
 [A IT9326][O]Use the *Grime-Encrusted Ring* to accept [QA2945 Grime-Encrusted Ring][QT2945-][UI9326-] \\ Take the ring to *The Sparklematic 5200* in the Clean Zone near the instance entrance. Bring your group for the trip back, then turn it in at the machine. Tick this step if you are postponing the return.
 [O]Only after handing in the *Grime-Encrusted Ring*, click *The Sparklematic 5200* again. Accept [QA2947 Return of the Ring]. Tick this step if you are skipping the follow-up.

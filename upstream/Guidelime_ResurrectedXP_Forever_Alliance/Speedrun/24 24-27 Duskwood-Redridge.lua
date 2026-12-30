@@ -29,10 +29,10 @@ Guidelime.registerGuide([==[
 [A Rogue,Warlock][G 63.87,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train 1h Swords[TAR11867-]
 [A Priest,Druid][G 63.87,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train Daggers[TAR11867-]
 [A Mage][G 63.87,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train 1h Swords \\ Train Daggers[TAR11867-]
-[A Cooking<50][A Mage][OC][G 63.11,74.9 Stormwind City]Talk to *Kyra Boucher* \\ Buy a *Rune of Teleportation* from her \\ Collect [CI17031,1][TAR1275-]
-[A Cooking50][A Mage][OC][G 63.11,74.9 Stormwind City]Talk to *Kyra Boucher* \\ Buy a *Rune of Teleportation* from her \\ Collect [CI17031,1][TAR1275-]
-[A Cooking<50][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Duskwood shortly \\ This will save you time as you won't need to run around looking for mobs to kill. Skip this step if you wish to not buy any \\ Note: You should also level your *Cooking* to 50 for an easy 2,000XP quest in Duskwood. Buy as many *Chunk of Boar Meat* or Stringy Wolf Meat as you need to level it to 50. You can cook them once you get to the Inn at Duskwood \\ *Lean Wolf Flank* \\ *Gooey Spider Leg* \\ *Flask of Oil* \\ Collect [CI1015,10] \\ Collect [CI2251,6] \\ Collect [CI814,5][TAR15659-] \\ If you have no *Bronze Tube* and still need to give one to *Viktori Prism'Antras* for *Look To The Stars*, check the auction house for one while you are here.
-[A Cooking50][G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Duskwood shortly \\ This will save you time as you won't need to run around looking for mobs to kill. Skip this step if you wish to not buy any \\ *Lean Wolf Flank* \\ *Gooey Spider Leg* \\ *Flask of Oil* \\ Collect [CI1015,10] \\ Collect [CI2251,6] \\ Collect [CI814,5][TAR15659-] \\ If you have no *Bronze Tube* and still need to give one to *Viktori Prism'Antras* for *Look To The Stars*, check the auction house for one while you are here.
+[A Cooking<50][A Mage][O][G 63.11,74.9 Stormwind City]Talk to *Kyra Boucher* \\ Buy a *Rune of Teleportation* from her \\ If you cannot or do not want to buy one, tick this step. \\ Collect [CI17031,1][TAR1275-]
+[A Cooking50][A Mage][O][G 63.11,74.9 Stormwind City]Talk to *Kyra Boucher* \\ Buy a *Rune of Teleportation* from her \\ If you cannot or do not want to buy one, tick this step. \\ Collect [CI17031,1][TAR1275-]
+[A Cooking<50][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Duskwood shortly \\ This will save you time as you won't need to run around looking for mobs to kill. \\ Note: You should also level your *Cooking* to 50 for an easy 2,000XP quest in Duskwood. Buy as many *Chunk of Boar Meat* or Stringy Wolf Meat as you need to level it to 50. You can cook them once you get to the Inn at Duskwood \\ *Lean Wolf Flank* \\ *Gooey Spider Leg* \\ *Flask of Oil* \\ Collect [CI1015,10] \\ Collect [CI2251,6] \\ Collect [CI814,5][TAR15659-] \\ If you have no *Bronze Tube* and still need to give one to *Viktori Prism'Antras* for *Look To The Stars*, check the auction house for one while you are here. \\ Tick this step when you are done, even if you did not buy everything.
+[A Cooking50][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Duskwood shortly \\ This will save you time as you won't need to run around looking for mobs to kill. \\ *Lean Wolf Flank* \\ *Gooey Spider Leg* \\ *Flask of Oil* \\ Collect [CI1015,10] \\ Collect [CI2251,6] \\ Collect [CI814,5][TAR15659-] \\ If you have no *Bronze Tube* and still need to give one to *Viktori Prism'Antras* for *Look To The Stars*, check the auction house for one while you are here. \\ Tick this step when you are done, even if you did not buy everything.
 [A NightElf,Dwarf,Gnome,Skyborne][OC][G 74.76,93.38 Stormwind City]Head to Elwynn Forest \\ (Skip if you are above level 24)
 [A Human][OC][L 71.29,72.23 Stormwind City]Talk to *Dungar Longdrink* \\ Fly to Westfall \\ (Skip if you are above level 24)[TAR352-]
 [G 7.72,33.3 Duskwood]Talk to *Lars* \\ Do NOT accept the quest Sven's Revenge from *Sven Yorgen* \\ Accept [QA226 Wolves at Our Heels] \\ (Skip if you are above level 24: tick it off)
@@ -143,9 +143,9 @@ Guidelime.registerGuide([==[
 [A NightElf,Dwarf,Gnome,Skyborne,Hunter][OC][G 93.93,10.67,60 Duskwood]Travel to Redridge Mountains
 [A NightElf,Dwarf,Gnome,Skyborne,Hunter][G 25.5,59.42 Redridge Mountains]Talk to *Ariena Stormfeather* \\ Get the [P Redridge Mountains] flight path[TAR931-]
 [A Human][OC][G 77.49,44.29 Duskwood]Go to the marked location
-[A Human][OC][L 77.49,44.29 Duskwood]Talk to *Felicia Maline* \\ Fly to Redridge Mountains [F]Lakeshire[TAR2409-]
+[A Human][L 77.49,44.29 Duskwood][G 16,66,330 Redridge Mountains]Talk to *Felicia Maline* \\ Fly to Redridge Mountains [F Lakeshire] \\ Tick this step if you have nothing left to do in Redridge.[TAR2409-]
 [A NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][G 77.49,44.29 Duskwood]Go to the marked location
-[A NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 77.49,44.29 Duskwood]Talk to *Felicia Maline* \\ Fly to Redridge Mountains [F]Lakeshire[TAR2409-]
+[A NightElf,Dwarf,Gnome,Skyborne,Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][L 77.49,44.29 Duskwood][G 16,66,330 Redridge Mountains]Talk to *Felicia Maline* \\ Fly to Redridge Mountains [F Lakeshire] \\ Tick this step if you have nothing left to do in Redridge.[TAR2409-]
 [A Hunter][G 26.44,57.85 Redridge Mountains]Talk to *Guard Howe* \\ Accept [QA128 Blackrock Bounty]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 28.41,48.96 Redridge Mountains]Talk to *Marshal Marris* \\ Accept [QA20 Blackrock Menace] \\ (Skip if you are above level 25: tick it off)
 [A Hunter][G 28.41,48.96 Redridge Mountains]Talk to *Marshal Marris* \\ Accept [QA20 Blackrock Menace] \\ Accept [QA98387 Blackrock Blockade] \\ (Skip if you are above level 26: tick it off)
@@ -179,15 +179,11 @@ Guidelime.registerGuide([==[
 [A Hunter][O][L 28.41,48.96 Redridge Mountains]Talk to *Marshal Marris* \\ Turn in [QT219 Missing In Action]
 [A Hunter][G 28.41,48.96 Redridge Mountains]Talk to *Marshal Marris* \\ Turn in [QT20 Blackrock Menace] \\ Turn in [QT98387 Blackrock Blockade]
 [A Hunter][O][L 22.64,47.38 Redridge Mountains]Talk to *Dockmaster Baren* \\ Turn in [QT127 Selling Fish]
-[A Hunter][OC][G 28.41,48.96 Redridge Mountains]Talk to *Marshal Marris* \\ Turn in [QT20 Blackrock Menace]
-[A Hunter][OC][G 28.41,48.96 Redridge Mountains]Talk to *Marshal Marris* \\ Turn in [QT98387 Blackrock Blockade]
-[OC][L 27.01,48.7 Redridge Mountains]Talk to *Foreman Oslow* \\ Turn in [QT98386 Alther's Mill]
-[OC][L 25.76,46.44 Redridge Mountains]Talk to *Dorin Songblade* \\ Accept [QA95772 Songblade Search] \\ (Only if you are in Redridge Mountains)
-[A Hunter][OC][L 22.64,47.38 Redridge Mountains]Talk to *Dockmaster Baren* \\ Turn in [QT150 Murloc Poachers]
-[OC][L 21.17,46.58 Redridge Mountains]Talk to *Guard Berton* \\ Accept [QA386 What Comes Around...] \\ (Only if you are in Redridge Mountains)
-[A Hunter][OC][L 24.89,44.45 Redridge Mountains]Talk to *Magistrate Solomon* \\ Turn in [QT95999 WANTED: Incinerator Gar'im] \\ Turn in [QT180 Wanted: Lieutenant Fangore]
-[A Hunter][OC][L 24.89,44.45 Redridge Mountains]Talk to *Magistrate Solomon* \\ Turn in [QT95999 WANTED: Incinerator Gar'im]
-[A Hunter][OC][G 24.89,44.45 Redridge Mountains]Talk to *Magistrate Solomon* \\ Turn in [QT180 Wanted: Lieutenant Fangore]
+[A Hunter][O][L 24.89,44.45 Redridge Mountains]Talk to *Magistrate Solomon* \\ Turn in [QT95999 WANTED: Incinerator Gar'im] \\ Turn in [QT180 Wanted: Lieutenant Fangore] \\ If you are leaving one of the two unfinished, tick this step.
+[A Hunter][O][L 22.64,47.38 Redridge Mountains]Talk to *Dockmaster Baren* \\ Turn in [QT150 Murloc Poachers] \\ If this quest is unfinished, tick this step.
+[O][L 27.01,48.7 Redridge Mountains]Talk to *Foreman Oslow* \\ Turn in [QT98386 Alther's Mill] \\ If this quest is unfinished, tick this step.
+[O][L 25.76,46.44 Redridge Mountains]Talk to *Dorin Songblade* \\ Accept [QA95772 Songblade Search] \\ (Only if you are in Redridge Mountains: otherwise tick this step)
+[O][L 21.17,46.58 Redridge Mountains]Talk to *Guard Berton* \\ Accept [QA386 What Comes Around...] \\ (Only if you are in Redridge Mountains: otherwise tick this step)
 [A Hunter][G 24.62,44.26 Redridge Mountains]Talk to *Bailiff Conacher* \\ Turn in [QT91 Solomon's Law]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 24.62,44.26 Redridge Mountains]Talk to *Bailiff Conacher* \\ Accept [QA91 Solomon's Law] \\ (Skip if you are above level 27: tick it off)
 [A Hunter][OC][L 26.44,57.85 Redridge Mountains]Talk to *Guard Howe* \\ Turn in [QT128 Blackrock Bounty]
@@ -255,8 +251,8 @@ Guidelime.registerGuide([==[
 [G 54.8,63.4 Duskwood]Finish killing *Young Black Ravagers* and *Black Ravagers* \\ [QC96137,1 Ira's Dagger] \\ [QC96137,2 Ira's Dagger] \\ (Only if you are on Ira's Dagger: otherwise tick it off)
 [OC][G 18.37,56.36,150 Duskwood]Travel to Raven Hill Cemetery
 [G 18.37,56.36 Duskwood]Talk to *Jitters* \\ Turn in [QT453 Finding the Shadowy Figure] \\ Accept [QA268 Return to Sven] \\ Turn in [QT240 Return to Jitters]
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O]Look for the *Lost Knight* a spectral ghost NPC. You might find it anywhere at the Raven Hill Cementary \\ If you find it, kill it and loot it for *Grant's Shield*. Use it to aaccept the quest \\ Accept [QA79362 Grant's Shield][UI281147-]
-[A Hunter][O]Look for the *Lost Knight* a spectral ghost NPC. You might find it anywhere at the Raven Hill Cementary \\ Use *Eagle Eye* and *Track Undead* to look for it \\ If you find it, kill it and loot it for *Grant's Shield*. Use it to aaccept the quest \\ Accept [QA79362 Grant's Shield][UI281147-]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O]Look for the *Lost Knight* a spectral ghost NPC. You might find it anywhere at the Raven Hill Cemetery \\ If you find it, kill it and loot it for *Grant's Shield*. Use it to accept the quest \\ Accept [QA79362 Grant's Shield][UI281147-]
+[A Hunter][O]Look for the *Lost Knight* a spectral ghost NPC. You might find it anywhere at the Raven Hill Cemetery \\ Use *Eagle Eye* and *Track Undead* to look for it \\ If you find it, kill it and loot it for *Grant's Shield*. Use it to accept the quest \\ Accept [QA79362 Grant's Shield][UI281147-]
 [OC][QC79362,1 Grant's Shield] \\ Kill *Skeletal Fiends* and *Skeletal Horrors*. Loot them for *Grant's Mace*
 [G 21.21,47.07 Duskwood]Kill *Skeletal Fiends* and *Skeletal Horrors*. Loot them for their *Rot Blossoms* \\ [QC57,1 The Night Watch] \\ [QC57,2 The Night Watch] \\ [QC156,1 Gather Rot Blossoms]
 [G 21.21,47.07 Duskwood]Kill *Skeletal Fiends* and *Skeletal Horrors*. [QC57,1 The Night Watch] \\ [QC57,2 The Night Watch]

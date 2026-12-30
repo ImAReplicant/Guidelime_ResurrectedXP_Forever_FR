@@ -9,7 +9,7 @@ Guidelime.registerGuide([==[
 [OC]Abandon *It's Dangerous to Go Alone* ONLY if it is still incomplete and you are skipping it — if it is complete, keep it for the optional *Linken* turn-in
 [O][L 50.89,26.96 Tanaris]Talk to *Alchemist Pestlezugg* if *Pawn Captures Queen* is ready or if you still need its follow-up \\ Turn in [QT4507 Pawn Captures Queen] \\ Accept [QA4508 Calm Before the Storm] \\ If you are in Silithus or Un'Goro and the Tanaris taxi step is hidden, use *Cloud Skydancer* or *Gryfe* to reach Gadgetzan first.
 [OC]Abandon *Pawn Captures Queen* only if it is incomplete and you are skipping it.
-[A IT11179<1][OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Talk to *Cloud Skydancer* or *Gryfe* \\ Fly to [F Tanaris][TAR15177-][TAR10583-]
+[A IT11179<1][OC][L 45.23,5.83 Un'Goro Crater][L 50.58,34.45 Silithus][G 51.01,29.34,150 Tanaris]Talk to *Cloud Skydancer* or *Gryfe* \\ Choose the flight to *Gadgetzan*, Tanaris[TAR15177-][TAR10583-]
 [G 51.57,26.76 Tanaris]Talk to *Tran'rek* \\ Turn in [QT4504 Super Sticky]
 [A Warrior,Rogue]Hearth to [H Everlook] \\ Buy food if needed
 [A Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid]Hearth to [H Everlook] \\ Buy food/water if needed
@@ -50,7 +50,7 @@ Guidelime.registerGuide([==[
 [A Mage][OC][G 55.89,89.46 Teldrassil]Take the purple portal into Darnassus
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][G 35.37,8.4 Darnassus]Talk to *Mathrengyl Bearwalker* \\ Turn in [QT4986 Glyphed Oaken Branch]
 [G 34.81,9.26 Darnassus]Talk to *Arch Druid Fandral Staghelm* at the top floor of the tree \\ Turn in [QT4902 Wildkin of Elune]
-[A Mage][OC][L 41.83,85.62 Darnassus]Talk to *Gracina Spiritmight* upstairs \\ Turn in [QT4508 Calm Before the Storm] \\ Accept [QA4510 Calm Before the Storm] \\ (Only if you turned in Pawn Captures Queen)
-[A Mage][OC][L 39.38,42.43 Darnassus]Talk to *Idriana* \\ Turn in [QT4510 Calm Before the Storm]
+[A Mage][O][L 41.83,85.62 Darnassus]Talk to *Gracina Spiritmight* upstairs \\ Turn in [QT4508 Calm Before the Storm] \\ Accept [QA4510 Calm Before the Storm] \\ (Only if you turned in Pawn Captures Queen)
+[A Mage][O][L 39.38,42.43 Darnassus]Talk to *Idriana* \\ Turn in [QT4510 Calm Before the Storm]
 Congratulations on finishing the RestedXP 1-60 Dungeon Guide! Thank you for using RestedXP.
 ]==], "RestedXP Forever Dungeon Route (A)")

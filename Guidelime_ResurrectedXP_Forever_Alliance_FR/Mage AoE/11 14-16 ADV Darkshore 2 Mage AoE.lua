@@ -49,8 +49,7 @@ Guidelime.registerGuide([==[
 [OC][L 37.12,43.62 Darkshore]Parler à *Allyndia* \\ Acheter jusqu'à 15 *Jus de melon*, 5 pour chaque tranche de 5 pièces d'argent que vous pouvez dépenser \\ Récupérer [CI1205,5] \\ (uniquement si vous pouvez dépenser au moins 5 pièces d'argent)[TAR4191-]
 [OC][G 37.45,43.1,20 Darkshore][G 37.47,42.4,20 Darkshore]Suivre les points de passage lime dans l'ordre
 [G 37.44,41.84 Darkshore]Parler à *Archéologue Hollee* \\ Accepter [QA729 Les absences du Prospecteur]
-[OC][L 37.45,40.5 Darkshore]Parler à *Dalmond* \\ [V]Acheter autant de *Petites sacoches marron* que nécessaire ou possible \\ (uniquement si vous avez au moins 5 pièces d'argent) \\ (uniquement si vous avez moins de 25 pièces d'argent)[TAR4182-]
-[OC][L 37.45,40.5 Darkshore]Parler à *Dalmond* \\ [V]Acheter *Sacoche marron en cuir* chez lui \\ (uniquement si vous avez au moins 25 pièces d'argent)[TAR4182-]
+[OC][L 37.45,40.5 Darkshore]Parler à *Dalmond* \\ [V]Avec au moins 25 pièces d'argent, lui acheter un *Sacoche marron en cuir*. Avec moins, acheter autant de *Petites sacoches marron* que nécessaire/possible \\ (uniquement si vous avez au moins 5 pièces d'argent)[TAR4182-]
 [G 37.39,40.13 Darkshore]Parler à *Thundris* \\ Rendre [QT4762 La Bondissante] \\ Accepter [QA4763 La corruption des Noirbois]
 [A Cooking10][G 37.69,40.66 Darkshore]Parler à *Alanndarian* \\ Accepter [QA2178 Brouet de trotteur] \\ Rendre [QT2178 Brouet de trotteur]
 [G 38.11,41.16 Darkshore]Parler à *Gorbold Main-d'acier* \\ Rendre [QT982 Océan profond, mer immense] (choisir la récompense 2)

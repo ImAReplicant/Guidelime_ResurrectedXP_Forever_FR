@@ -49,4 +49,9 @@ Guidelime.registerGuide([==[
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Rendre [QT1204 Soupe de Rochefange aux insectes]
 [G 66.34,45.47 Dustwallow Marsh]Parler à *Morgan Stern* \\ Accepter [QA1258 ... Et des bestioles]
 [OC][L 68.21,48.62 Dustwallow Marsh]Parler à *Capitaine Garran Vimaire* \\ Rendre [QT1287 Les déserteurs]
+[A NightElf][OC]S'il s'agit d'un personnage secondaire et que vous avez plus de 90 pièces d'or au total sur votre compte, envoyez-vous de l'or, puis se rendre à Darnassus pour obtenir votre monture \\ Si vous n'avez pas assez d'or et ne pouvez pas vous le permettre, passer cette étape \\ (ignorer si vous êtes déjà à Darnassus) \\ (ignorer si vous connaissez déjà Apprenti cavalier)
+[A NightElf][OC][L 55.89,89.46 Teldrassil]Prendre le portail violet vers Darnassus \\ (uniquement si vous êtes à Teldrassil) \\ (ignorer si vous connaissez déjà Apprenti cavalier)
+[A NightElf][OC][L 38.69,15.86 Darnassus]Parler à *Jartsam* \\ [T]Apprendre *Apprenti cavalier* \\ (uniquement si vous êtes à Darnassus)[TAR4753-]
+[A NightElf][OC][L 29.47,41.4 Darnassus]Prendre le portail violet vers le village de Rut'theran \\ (uniquement si vous êtes à Darnassus)
+[A NightElf][OC][L 58.39,94.01 Teldrassil]Parler à *Vesprystus* \\ Prendre le vol vers [F]Désolace \\ (uniquement si vous êtes à Teldrassil)[TAR3838-]
 ]==], "RestedXP Forever Speedrun (A) FR")

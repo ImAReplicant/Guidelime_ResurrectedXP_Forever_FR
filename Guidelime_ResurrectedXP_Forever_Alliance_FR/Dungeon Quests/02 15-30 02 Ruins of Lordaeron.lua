@@ -3,14 +3,20 @@ Guidelime.registerGuide([==[
 [D Guides de quêtes de donjon RestedXP Forever : prendre et terminer toutes les quêtes d'un donjon. Converti depuis le guide RestedXP pour Guidelime.]
 [GA Alliance]
 [OC]Vous allez maintenant faire les ruines de Lordaeron \\ Toutes les quêtes se prennent à l'intérieur du donjon
-[L 55.5,47.74 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Si vous n'avez pas le point de vol des Paluns, ignorer cette étape \\ Prendre le vol vers [F Port de Menethil]
-[OC][G 53.37,35.03,30 Dun Morogh][G 51.25,36.6,30 Dun Morogh][G 45.25,39.71,70 Dun Morogh][G 41.27,38.91,80 Dun Morogh]Suivre les points de passage lime dans l'ordre
-[OC][G 37.91,37.7,100 Dun Morogh]Sortir de Forgefer. Se rendre au point de deathskip de Dun Morogh vers les Paluns \\ (ignorer si vous êtes déjà aux Paluns)
-[OC][G 30.74,34.27,15 Dun Morogh][G 30.81,33.55,15 Dun Morogh][G 31.06,32.54,15 Dun Morogh][G 31.44,32.36,15 Dun Morogh][G 31.67,29.64,15 Dun Morogh][G 32.21,28.78,15 Dun Morogh][G 32.64,27.74,15 Dun Morogh][G 32.7,26.32,15 Dun Morogh]Suivre les points de passage lime dans l'ordre
-[OC][G 32.7,26.38 Dun Morogh]Monter la montagne, puis descendre en passant le motif déchiqueté jusqu'à ce que la zone devienne les Paluns \\ (ignorer si vous êtes déjà au port de Menethil)
+[OC][L 55.5,47.74 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Si vous n'avez pas le point de vol des Paluns, ignorer cette étape \\ Prendre le vol vers [F Port de Menethil]
+[A Softcore][OC][G 53.37,35.03,30 Dun Morogh][G 51.25,36.6,30 Dun Morogh][G 45.25,39.71,70 Dun Morogh][G 41.27,38.91,80 Dun Morogh]Suivre les points de passage lime dans l'ordre
+[A Softcore][OC][G 37.91,37.7,100 Dun Morogh]Sortir de Forgefer. Se rendre au point de deathskip de Dun Morogh vers les Paluns \\ (ignorer si vous êtes déjà aux Paluns)
+[A Softcore][OC][G 30.74,34.27,15 Dun Morogh][G 30.81,33.55,15 Dun Morogh][G 31.06,32.54,15 Dun Morogh][G 31.44,32.36,15 Dun Morogh][G 31.67,29.64,15 Dun Morogh][G 32.21,28.78,15 Dun Morogh][G 32.64,27.74,15 Dun Morogh][G 32.7,26.32,15 Dun Morogh]Suivre les points de passage lime dans l'ordre
+[A Softcore][OC][G 32.7,26.38 Dun Morogh]Monter la montagne, puis descendre en passant le motif déchiqueté jusqu'à ce que la zone devienne les Paluns \\ (ignorer si vous êtes déjà au port de Menethil)
 [A Softcore][OC][G 31.43,25.32 Dun Morogh]Aller à l'emplacement indiqué (ignorer si vous êtes déjà au port de Menethil)
 [A Softcore][OC][L 31.43,25.32 Dun Morogh][L 11.73,43.3 Wetlands]Sauter de la montagne vers le nord ou le nord-ouest \\ Mourir et réapparaître auprès de *Gardien des âmes* de la baie de Baradin \\ (ignorer si vous êtes déjà au port de Menethil)[TAR6491-]
-[OC][G 10.89,54.78 Wetlands]Nager jusqu'au port de Menethil
+[A Softcore][OC][G 10.89,54.78 Wetlands]Nager jusqu'au port de Menethil
+[A Hardcore][OC][G 78,51.4 Ironforge]Se rendre au port de Menethil par la mer plutôt que par le saut mortel depuis la montagne. Prendre le tram des profondeurs \\ La route par Dun Algaz et les Paluns est plus risquée : elle passe devant des élites de niveau 28-32, dont *Nightveiled Rotheap*
+[A Hardcore][OC][G 55,50,600 Stormwind City]Prendre le tram vers Hurlevent
+[A Hardcore][OC][G 22.61,56.08,15 Stormwind City]Aller au quai du bateau d'Auberdine
+[A Hardcore][OC][G 33.5,43.5,400 Darkshore]Prendre le bateau vers Auberdine
+[A Hardcore][OC][G 32.44,43.71,15 Darkshore]Aller au quai du bateau du port de Menethil
+[A Hardcore][OC][G 7.5,58,250 Wetlands]Prendre le bateau vers le port de Menethil
 [OC][G 9.49,59.69,35 Wetlands]Aller au maître de vol du port de Menethil.
 [G 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le point de vol des Paluns [P Menethil Harbor] \\ (ignorer si vous avez déjà ce point de vol : cocher l'étape) \\ (ignorer si vous êtes déjà dans les contreforts de Hillsbrad : cocher l'étape) \\ (ignorer si vous êtes déjà aux ruines de Lordaeron : cocher l'étape)[TAR1571-]
 [OC][G 4.65,57.12 Wetlands]Prendre le bateau vers Austrivage

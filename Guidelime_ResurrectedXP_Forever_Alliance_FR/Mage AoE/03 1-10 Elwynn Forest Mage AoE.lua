@@ -20,7 +20,8 @@ Guidelime.registerGuide([==[
 [G 47.7,41.4 Elwynn Forest][XP3+1110 Farmer jusqu'à 1110+/1400xp en retournant en ville]
 [G 47.7,41.4 Elwynn Forest][V]vendre les objets inutiles
 [G 48.92,41.61 Elwynn Forest]Parler à *Maréchal McBride* \\ Rendre [QT15 Enquête sur la crête aux échos] \\ Accepter [QA21 La bataille de la Crête aux échos]
-[G 49.3,40.7,15 Elwynn Forest][G 49.5,40,15 Elwynn Forest][G 49.66,39.4 Elwynn Forest]Monter à l'étage \\ Parler à *Khelden Bremen* \\ Rendre [QT3104 Lettre glyphée] \\ Apprendre vos sorts de classe
+[G 49.3,40.7,15 Elwynn Forest][G 49.5,40,15 Elwynn Forest][G 49.66,39.4 Elwynn Forest]Monter à l'étage \\ Parler à *Khelden Bremen* \\ Rendre [QT3104 Lettre glyphée]
+[O][L 49.66,39.4 Elwynn Forest]Parler à *Khelden Bremen* \\ Apprendre vos sorts de classe \\ Cocher cette étape une fois l'apprentissage fait, ou si vous le passez.[TAR198-]
 [G 48.17,42.94 Elwynn Forest]Parler à *Adjoint Willem* \\ Accepter [QA18 La confrérie des voleurs]
 [G 53.7,52.2,60 Elwynn Forest][G 55.7,47.4,60 Elwynn Forest][G 54.7,41.9,60 Elwynn Forest]Tuer des voyous défias. Les fouiller pour des Foulards \\ [QC18,1 La confrérie des voleurs]
 [G 48.17,42.94 Elwynn Forest]Parler à *Adjoint Willem* \\ Rendre [QT18 La confrérie des voleurs] \\ Accepter [QA6 La prime pour Garrick Padfoot] \\ Accepter [QA3903 Milly Osworth]
@@ -116,12 +117,12 @@ Retourner à l'auberge [H Goldshire]
 [G 56.42,30.52 Westfall]Parler à *Salma Saldean* \\ Rendre [QT36 Le ragoût de la marche de l'Ouest]
 [A Softcore][OC][G 51.7,49.4,150 Westfall]Mourir et réapparaître auprès du Gardien des esprits, ou courir jusqu'à la colline des Sentinelles
 [G 56.33,47.52 Westfall]Parler à *Gryan Stoutmantle* \\ Rendre [QT109 Aller voir Gryan Stoutmantle]
+[XP10 Farmer près de la colline des Sentinelles jusqu'au niveau 10]
 [G 57,47.17 Westfall]vendre les objets inutiles \\ Parler à *Intendant Lewis* \\ Accepter [QA6181 Un message rapide]
-[G 56.42,30.52 Westfall][XP9+3750 Farmer jusqu'à 3750+/6500 xp]
 [G 56.6,52.6 Westfall]Prendre le point de vol de la colline des Sentinelles \\ Parler à *Thor* \\ Rendre [QT6181 Un message rapide] \\ Accepter [QA6281 Continuer vers Hurlevent]
 [G 56.6,52.6 Westfall][G 70.95,72.5,100 Stormwind City]Parler à *Thor* \\ Prendre le vol vers [F Hurlevent][TAR523-] \\ Cocher cette étape si vous êtes déjà arrivé à Hurlevent.
 [G 63.16,74.42 Stormwind City]Choisir les roquettes. Elles font très mal et servent au split pull \\ Parler à *Morgan Pestle* \\ Rendre [QT61 Une cargaison pour Hurlevent]
-[G 63.86,69.08 Stormwind City][T]Apprendre Épées à une main
+[G 63.86,69.08 Stormwind City]Apprendre Épées à une main [LE OneHandedSwords 1 -] (cocher si vous n'apprenez pas 1h Swords)
 [G 77.16,60.96 Stormwind City]Parler à *Osric Strang* \\ Rendre [QT6281 Continuer vers Hurlevent] \\ Vendre et réparer
 [OC][G 59.76,33.8 Stormwind City]Parler à *Grimand Elmore* \\ Rendre [QT1097 La quête d'Elmore]
 [G 59.76,33.8 Stormwind City]Parler à *Grimand Elmore* \\ Accepter [QA353 Livraison pour Foudrepique]
@@ -147,7 +148,7 @@ Parler à *Monty* \\ Rendre [QT6661 Chasse au rat dans les profondeurs]
 [OC][G 68.9,55.9 Dun Morogh][V]vendre les objets inutiles, réparer
 [G 68.7,56 Dun Morogh]Parler à *Sénateur Mehr Stonehallow* \\ Rendre [QT433 Le serviteur public]
 Farmer jusqu'au [XP11]
-[G 68.6,54.7 Dun Morogh]vendre les objets inutiles, acheter 30 boissons niveau 5 à Kazan \\ [T]Apprendre la Cuisine auprès de Ghilm. Cela vous servira à prendre 2 quêtes supplémentaires plus tard
+[G 68.6,54.7 Dun Morogh]vendre les objets inutiles, acheter 30 boissons niveau 5 à Kazan \\ Apprendre Cuisine auprès de Ghilm [SK Cooking 1 -] (cocher l'étape si vous n'apprenez pas Cuisine). Vous en aurez besoin pour prendre 2 quêtes supplémentaires plus tard
 [G 83.89,39.19 Dun Morogh]Parler à *Pilote Hammerfoot* \\ Accepter [QA419 Le pilote perdu]
 [G 79.7,36.2 Dun Morogh]Cliquer sur *Un cadavre de nain* au sol. \\ Rendre [QT419 Le pilote perdu] \\ Accepter [QA417 La revanche du pilote]
 [G 80,36.4 Dun Morogh]Tuer Griffe galeuse. Le fouiller pour sa Griffe \\ [QC417,1 La revanche du pilote]

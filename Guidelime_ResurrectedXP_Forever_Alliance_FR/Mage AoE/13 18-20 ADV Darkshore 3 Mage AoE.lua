@@ -50,17 +50,17 @@ Escorter *Therylune* \\ S'assurer que *Therylune* reste dans la distance d'affic
 [G 36.62,45.6 Darkshore][G 36.09,44.93 Darkshore]Parler à *Gwennyth* et *Gubber* \\ Rendre [QT4728 La créature marine échouée] \\ Rendre [QT4730 La créature marine échouée] \\ Rendre [QT4731 La tortue de mer échouée] \\ Rendre [QT4732 La tortue de mer échouée] \\ Rendre [QT4733 La créature marine échouée] \\ Rendre [QT1138 Fruit de la mer] (choisir la récompense 2)
 [G 37.73,43.38 Darkshore]Parler à *Glynda* \\ Rendre [QT4740 On recherche : Fondeboue !]
 [G 39.37,43.48 Darkshore][G 38.32,43.04 Darkshore]Parler à *Terenthis* et *Gershala* \\ Rendre [QT986 Un maître perdu] \\ Rendre [QT3765 La dépravation au loin]
-[A IT6889>19][A Cooking<50][G 38.11,41.16 Darkshore]Parler à *Gorbold Main-d'acier* \\ Acheter 20 *Épices douces* chez lui \\ Récupérer [CI2678,20][TAR6301-]
-[A IT6889>14][A Cooking<50][G 38.11,41.16 Darkshore]Parler à *Gorbold Main-d'acier* \\ Acheter 15 *Épices douces* chez lui \\ Récupérer [CI2678,15][TAR6301-]
-[A IT6889>9][A Cooking<50][G 38.11,41.16 Darkshore]Parler à *Gorbold Main-d'acier* \\ Acheter 10 *Épices douces* chez lui \\ Récupérer [CI2678,10][TAR6301-]
-[A IT6889>4][A Cooking<50][G 38.11,41.16 Darkshore]Parler à *Gorbold Main-d'acier* \\ Acheter 5 *Épices douces* chez lui \\ Récupérer [CI2678,5][TAR6301-]
-[A Cooking<50][G 37.45,40.5 Darkshore]Parler à *Dalmond* \\ Acheter un *Bois simple* et *Silex et amadou* chez lui \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR4182-]
+[A IT6889>19][A Cooking1][A Cooking<50][G 38.11,41.16 Darkshore]Parler à *Gorbold Main-d'acier* \\ Acheter 20 *Épices douces* chez lui \\ Récupérer [CI2678,20][TAR6301-]
+[A IT6889>14][A Cooking1][A Cooking<50][G 38.11,41.16 Darkshore]Parler à *Gorbold Main-d'acier* \\ Acheter 15 *Épices douces* chez lui \\ Récupérer [CI2678,15][TAR6301-]
+[A IT6889>9][A Cooking1][A Cooking<50][G 38.11,41.16 Darkshore]Parler à *Gorbold Main-d'acier* \\ Acheter 10 *Épices douces* chez lui \\ Récupérer [CI2678,10][TAR6301-]
+[A IT6889>4][A Cooking1][A Cooking<50][G 38.11,41.16 Darkshore]Parler à *Gorbold Main-d'acier* \\ Acheter 5 *Épices douces* chez lui \\ Récupérer [CI2678,5][TAR6301-]
+[A Cooking1][A Cooking<50][G 37.45,40.5 Darkshore]Parler à *Dalmond* \\ Acheter un *Bois simple* et *Silex et amadou* chez lui \\ Récupérer [CI4470,1] \\ Récupérer [CI4471,1][TAR4182-]
 [G 37.44,41.84 Darkshore]Parler à *Archéologue Hollee* \\ Rendre [QT731 Les absences du Prospecteur] \\ Accepter [QA741 Les absences du Prospecteur]
 [OC][G 37.47,42.45,20 Darkshore][G 37.44,43.03,20 Darkshore][G 36.85,44.05,20 Darkshore][G 32.96,41.88,20 Darkshore]Suivre les points de passage lime dans l'ordre
 [OC][G 33.23,39.91,50 Darkshore]Se diriger vers le bateau de Darnassus
-[A Cooking<50][OC]Lancer *Feu de camp basique* sur le bateau (ou le quai si le bateau n'est pas encore visible) \\ Sort de 5 secondes d'incantation
-[A IT769][A Cooking<50][OC]Cuisiner les Morceaux de viande de sanglier en *Viande de sanglier rôtie*
-[A IT6889][A Cooking<50][OC]Cuisiner *Petits œufs* avec *Épices douces* pour obtenir *Œufs cuits aux herbes*
+[A Cooking1][A Cooking<50][OC]Lancer *Feu de camp basique* sur le bateau (ou le quai si le bateau n'est pas encore visible) \\ Sort de 5 secondes d'incantation
+[A IT769][A Cooking1][A Cooking<50][OC]Cuisiner les Morceaux de viande de sanglier en *Viande de sanglier rôtie*
+[A IT6889][A Cooking1][A Cooking<50][OC]Cuisiner *Petits œufs* avec *Épices douces* pour obtenir *Œufs cuits aux herbes*
 [OC]Commencer à spammer *Invocation d'eau r2* pour invoquer autant d'eau que possible
 [G 54.91,96.25,100 Teldrassil]Prendre le bateau vers Teldrassil
 [OC][G 55.52,93.68,60 Teldrassil][G 56.8,92.9,40 Teldrassil]Suivre les points de passage lime dans l'ordre

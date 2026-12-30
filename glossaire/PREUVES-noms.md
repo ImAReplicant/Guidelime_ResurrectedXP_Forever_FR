@@ -5,7 +5,7 @@ quand le nom seul n'existe pas dans les bases, on cherche une entité qui le con
 (« Scalding Whelp ») et son nom français donne le mot (« Dragonnet »). Le JSON du glossaire ne porte
 pas de commentaire, d'où ce fichier : c'est la trace de la vérification.
 
-couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`, `noms-58.json`, `noms-59.json`, `noms-60.json`, `noms-61.json`, `noms-62.json`, `noms-63.json`, `noms-64.json`, `noms-65.json`, `noms-66.json`, `noms-67.json`, `noms-68.json`
+couvre les lots : `noms-49.json`, `noms-50.json`, `noms-51.json`, `noms-53.json`, `noms-54.json`, `noms-55.json`, `noms-56.json`, `noms-57.json`, `noms-58.json`, `noms-59.json`, `noms-60.json`, `noms-61.json`, `noms-62.json`, `noms-63.json`, `noms-64.json`, `noms-65.json`, `noms-66.json`, `noms-67.json`, `noms-68.json`, `noms-69.json`
 
 Les lots antérieurs (`noms-05` à `noms-47`) précèdent cette trace et n'y figurent pas : leurs noms
 viennent des bases Guidelime ou d'un appariement par identifiant, sans forme composée à citer.
@@ -393,6 +393,36 @@ plus bas, qui donne la valeur livree.
 | `Westbrook Garrison` | garnison du ruisseau de l'ouest | `auto_noms.json` : « Garnison du ruisseau de l'ouest » |
 | `Darkshire` | Sombre-Comté | `auto_noms.json` : « Sombre-comté » ; la majuscule suit le style des clauses voisines (`Comté-du-Lac`, `Comté-de-l'Or`) |
 
+## Noms de la version 1.11.0 (noms-69)
+
+Dix noms restaient en anglais après la mise à jour 1.11.0 : sept sont adossés à une forme composée
+des bases, trois viennent du contenu Forever sans entité côté client (`Raw Winter Squid`,
+`Twice Reordered Package`, `Pellet Gun`) et sont traduits de façon descriptive, comme les noms
+communs sans forme composée ci-dessous. `Nightveiled Rotheap`, rare ajouté par Forever aux Paluns,
+est un nom propre absent des bases et du dump : il reste en anglais.
+
+| Nom du guide | Forme composée vérifiée | Preuve | Nom frFR du client |
+|---|---|---|---|
+| `Apprentice Riding` | Apprentice Riding | `trad/manuel` : « S'il vous manque encore Apprenti cavalier » (clauses 1.10.2) | Apprenti cavalier |
+| `Power Crystal` | Blue Power Crystal | `machine/client.json` : « Cristal de puissance bleu » (objet d'inventaire, comme les liens `[CI11186,7]` de la même étape) | Cristal de puissance bleu |
+| `Carcass` | Picked Carcass | `machine/wowhead.json` | Carcasse nettoyée |
+| `Fizzgrimble's Mysterious Crate` | Fizzgrimble's Mysterious Crate | `machine/client.json` : « Aubergiste Fizzgrimble » (le client garde Fizzgrimble, la base Guidelime dit « Rouspétille ») | Caisse mystérieuse de Fizzgrimble |
+| `Hungry Crocolisks` | Crocolisk Hunting | `machine/client.json` | Chasse aux crocilisques |
+| `Raw Winter Squid` | Raw Winter Squid | Wowhead /forever/ `item:13755` : entité Forever absente des bases | Calmar d'hiver cru |
+| `Twice Reordered Package` | Twice Reordered Package | Wowhead /forever/ : objet de quête Forever absent des bases | Colis commandé deux fois |
+| `Nightveiled Rotheap` | Nightveiled Rotheap | Wowhead /forever/ : nom propre Forever absent des bases | Nightveiled Rotheap |
+| `Pellet Gun` | Pellet Gun | Wowhead /forever/ `item:238501` : objet Forever absent des bases | Fusil à plombs |
+| `Shark` | Coral Shark | `machine/questie.json` | Requin du corail |
+
+Deux entités voisines, deux noms : l'objet d'inventaire `Power Crystal` est traduit par le client
+(« Cristal de puissance bleu », comme les liens `[CI11186,7]` de la même étape), tandis que l'objet
+ramassable au sol `Power Crystals` reste en anglais, décision de `correction/noms-verifies.json`
+(Wowhead dit « Powers Crystaux »). Les deux lignes sont distinctes pour ne pas confondre les preuves.
+
+| Nom du guide | Forme composée vérifiée | Preuve | Nom frFR du client |
+|---|---|---|---|
+| `Power Crystals` | Power Crystals | `correction/noms-verifies.json` : identité, le client garde l'anglais | Power Crystals |
+
 ## Noms de vols (section `vols`)
 
 Le nom d'une balise `[F …]` s'affiche tel quel en jeu. Il sert aussi de clé de recherche du maître
@@ -441,6 +471,7 @@ fait foi, pas `-Vanilla` (qui garde « Stormwind, Elwynn » là où Camelot dit 
 | `Thorium Point` | Halte du Thorium | `FlightmasterDB_Locales-Camelot.lua` frFR[74] : « Halte du Thorium, Gorge des Vents brûlants » |
 | `Westfall` | Colline des sentinelles | `FlightmasterDB_Locales-Camelot.lua` frFR[4] : « Colline des sentinelles, marche de l'Ouest » |
 | `Wetlands` | Port de Menethil | `FlightmasterDB_Locales-Camelot.lua` frFR[7] : « Port de Menethil, les Paluns » |
+| `Western Plaguelands` | Camp du Noroît | seul maître de vol Alliance des Maleterres de l'Ouest : `FlightmasterDB_Locales-Camelot.lua` frFR (« Camp du Noroît, Maleterres de l'Ouest »), comme `Chillwind Camp` |
 
 Les 37 noms sont vérifiés de la même façon : chacun résout vers le maître de vol Alliance que la
 balise anglaise visait, ou vers le seul maître de la zone pour les balises qui nomment une zone.
@@ -501,7 +532,7 @@ typographique, la base porte l apostrophe ASCII).
 
 Clés du lot `noms-66.json` : `Conjure Water r2`, `Conjure Water r3`, `Mist Veil Lockbox`, `Mountaineers`, `Silver Dawning Lockbox`.
 
-Lot `noms-63.json`, `noms-65.json`, `noms-66.json`, `noms-67.json`, `noms-68.json` : Wowhead /forever/ et le dump client
+Lot `noms-63.json`, `noms-65.json`, `noms-66.json`, `noms-67.json`, `noms-68.json`, `noms-69.json` : Wowhead /forever/ et le dump client
 montrent que Forever garde en anglais les noms de famille que les bases frFR de Guidelime
 traduisaient (retail). Les formes courtes suivent donc le client, pas la base :
 

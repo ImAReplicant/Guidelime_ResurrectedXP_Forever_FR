@@ -24,7 +24,8 @@ Guidelime.registerGuide([==[
 [G 25.08,75.71 Dun Morogh][L 24.98,75.96 Dun Morogh]Parler à *Grelin Whitebeard* et *Nori Pridedrift* \\ Rendre [QT218 Le journal volé] \\ Accepter [QA282 Les observations de Senir] \\ Accepter [QA3364 Une livraison de thé brûlant] \\ Note : *Une livraison de thé brûlant* a un minuteur de 5 minutes — le livrer directement à *Durnan Furcutter* à Anvilmar avant tout passage chez le marchand facultatif
 [OC][L 28.63,68.43 Dun Morogh]Entrer à Anvilmar
 [OC][L 28.66,67.74 Dun Morogh]Parler à *Rybrad Coldbank* \\ [V]Vendre les objets inutiles (seulement après avoir rendu *Une livraison de thé brûlant* ou s'il vous reste beaucoup de temps sur le minuteur de 5 minutes)[TAR945-]
-[G 28.77,66.37 Dun Morogh][G 28.71,66.37 Dun Morogh]Parler à *Durnan Furcutter* et *Marryk Nurribit* \\ Rendre [QT3364 Une livraison de thé brûlant] \\ Accepter [QA3365 Rapporter la Tasse] \\ Rendre [QT3114 Note de service glyphée] \\ Apprendre vos sorts de classe (Intelligence des Arcanes, Éclair de givre)
+[G 28.77,66.37 Dun Morogh][G 28.71,66.37 Dun Morogh]Parler à *Durnan Furcutter* et *Marryk Nurribit* \\ Rendre [QT3364 Une livraison de thé brûlant] \\ Accepter [QA3365 Rapporter la Tasse] \\ Rendre [QT3114 Note de service glyphée]
+[O][L 28.71,66.37 Dun Morogh]Parler à *Marryk Nurribit* \\ Apprendre vos sorts de classe (Intelligence des Arcanes, Éclair de givre) \\ Cocher cette étape une fois l'apprentissage fait, ou si vous le passez.[TAR944-]
 [O][L 27.86,76.48 Dun Morogh]Tuer TOUS les *Troggs Mâcherocs* que vous voyez et *Troggs Mâcherocs forcenés* \\ [QC170,1 Une nouvelle menace] \\ [QC170,2 Une nouvelle menace]
 [OC][L 29.71,71.25 Dun Morogh]Parler à *Balir Frosthammer* \\ Rendre [QT170 Une nouvelle menace] (choisir la récompense 3)
 [G 24.98,75.96 Dun Morogh]Parler à *Nori Pridedrift* \\ Rendre [QT3365 Rapporter la Tasse]
@@ -131,7 +132,7 @@ Guidelime.registerGuide([==[
 [G 70.74,56.23,30 Dun Morogh]Tuer *Brises-crâne Mâcherocs* \\ [QC432,1 Ces satanés troggs !]
 [OC][L 68.87,55.96 Dun Morogh]Parler à *Frast Dokner* \\ [V]Vendre les objets inutiles[TAR1698-]
 [G 69.08,56.33 Dun Morogh][G 68.67,55.97 Dun Morogh]Parler à *Stonebrow* et *Mehr* \\ Rendre [QT432 Ces satanés troggs !] \\ Rendre [QT433 Le serviteur public]
-[G 69.33,55.46 Dun Morogh]Parler à *Dank Coupebruine* \\ [T]Apprendre *Minage*[TAR1701-]
+[G 69.33,55.46 Dun Morogh]Parler à *Dank Coupebruine* \\ Apprendre *Minage* [SK Mining 1 -] (cocher si vous n'apprenez pas Minage)[TAR1701-]
 [OC][G 70.35,55.28,5 Dun Morogh]Passer par ce point de passage
 [OC][G 70.52,54.75,12 Dun Morogh]Prendre le raccourci par derrière *Dank Coupebruine* \\ Vidéo du raccourci : https://youtu.be/G2IscpFZVeQ?t=4034
 [OC][G 70.97,50.7,50 Dun Morogh][G 72.9,49.79,50 Dun Morogh]Suivre les points de passage lime dans l'ordre
@@ -145,8 +146,10 @@ Guidelime.registerGuide([==[
 [OC][G 83.01,40.31,30 Dun Morogh]Passer par ce point de passage
 [OC][G 81.23,42.66,30 Dun Morogh]Revenir par le tunnel
 [G 78.73,49.77 Dun Morogh]Attention : *Sangliers des rochers balafrés* et *Anciens sangliers des rochers* lancent *Charge* (instantané sur soi : augmente la vitesse de déplacement pendant 3 secondes et inflige 40-100 dégâts de mêlée au contact. Utilisable seulement à distance), et *Ours Griffeglaces* lancent *Griffeglace* (instantané en mêlée : inflige 4 dégâts de mêlée supplémentaires) \\ [XP9+5450 Farmer jusqu'à 5450+/6500 xp]
-[OC][G 79.61,49.94,20 Dun Morogh][G 81.1,49.76,20 Dun Morogh][G 81.6,50.01,20 Dun Morogh][G 83.59,49.18,20 Dun Morogh]Suivre les points de passage lime dans l'ordre
-[OC][G 84.26,48.93,20 Dun Morogh]Kite un *Sanglier des rochers balafré* en chemin \\ Attention : ils lancent *Charge* (instantané sur soi : augmente la vitesse de déplacement pendant 3 secondes et inflige 40-100 dégâts de mêlée au contact. Utilisable seulement à distance) \\ Faire le saut de la montagne. Penser à descendre prudemment
+[A Softcore][OC][G 79.61,49.94,20 Dun Morogh][G 81.1,49.76,20 Dun Morogh][G 81.6,50.01,20 Dun Morogh][G 83.59,49.18,20 Dun Morogh]Suivre les points de passage lime dans l'ordre
+[A Softcore][OC][G 84.26,48.93,20 Dun Morogh]Kite un *Sanglier des rochers balafré* en chemin \\ Attention : ils lancent *Charge* (instantané sur soi : augmente la vitesse de déplacement pendant 3 secondes et inflige 40-100 dégâts de mêlée au contact. Utilisable seulement à distance) \\ Faire le saut de la montagne. Penser à descendre prudemment
+[A Hardcore][OC][G 80.56,52.75,70 Dun Morogh][G 82.52,53.17,20 Dun Morogh]Suivre les points de passage lime dans l'ordre
+[A Hardcore][OC][G 84.32,51.22,20 Dun Morogh]Kiter un *Sanglier des rochers balafré* le long de la route jusqu'au col de la porte sud \\ Attention : ils lancent *Charge* (instantané sur soi : augmente la vitesse de déplacement pendant 3 secondes et inflige 40-100 dégâts de mêlée au contact. Utilisable seulement à distance)
 [OC]Attention : les *Sangliers des rochers balafrés* lancent *Charge* (instantané sur soi : augmente la vitesse de déplacement pendant 3 secondes et inflige 40-100 dégâts de mêlée au contact. Utilisable seulement à distance) \\ [XP9+5990 Farmer jusqu'à 5990+/6500 xp]
 [G 86.28,48.81 Dun Morogh]Parler à *Barleybrew* \\ Rendre [QT413 La bière Shimmer] \\ Accepter [QA414 Bière à Kadrell]
 [G 86.36,47.36 Dun Morogh][XP9+6320 Farmer jusqu'à 6320+/6500 xp] \\ Attention : les *Sangliers des rochers balafrés* lancent *Charge* (instantané sur soi : augmente la vitesse de déplacement pendant 3 secondes et inflige 40-100 dégâts de mêlée au contact. Utilisable seulement à distance)

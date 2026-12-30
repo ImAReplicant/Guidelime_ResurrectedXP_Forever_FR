@@ -13,12 +13,12 @@ Guidelime.registerGuide([==[
 [G 46.47,51.9,55 Elwynn Forest]Click the green *Kobold Tracks* on the ground \\ Use the *Kobold Tracking Kit* to track them on your minimap \\ [QC91772,1 Shhh! We're Hunting Kobolds][UI247970-]
 [A Warrior,Rogue][G 41.71,65.54 Elwynn Forest]Talk to *Smith Argus* \\ This will allow you to make *Rough Sharpening Stones* which increase your melee damage by 2 \\ If you don't want to do this, skip this step \\ Train *Blacksmithing* [SK Blacksmithing 1 -] (Tick this off if you do not learn Blacksmithing)[TAR514-]
 [A Paladin][G 41.71,65.54 Elwynn Forest]Talk to *Smith Argus* \\ This will allow you to make *Rough Weightstones* which increase your melee damage by 2 \\ If you don't want to do this, skip this step \\ Train *Blacksmithing* [SK Blacksmithing 1 -] (Tick this off if you do not learn Blacksmithing)[TAR514-]
-[A Warrior][OC][L 41.53,65.9 Elwynn Forest]Talk to *Corina Steele* \\ [V]Buy a *Gladius* from her if you can afford it \\ Collect 1x *Gladius* \\ (Only if you have at least 5s 36c) \\ (If it is an upgrade)[TAR54-]
+[A Warrior][A IT2488<1][O][L 41.53,65.9 Elwynn Forest]Talk to *Corina Steele* \\ Buy a *Gladius* from her if you can afford it (5s 36c) \\ Collect [CI2488,1] \\ Buy it only if it is an upgrade. Tick this step if you cannot afford it or are skipping it.[TAR54-]
 [A Warrior][A IT2488][OC]Equip the *Gladius* \\ (If it is an upgrade)[UI2488-]
 [A Rogue][OC][L 41.53,65.9 Elwynn Forest]Talk to *Corina Steele* \\ Buy a *Tomahawk* or *Stiletto* from her if you can afford it \\ (If it is an upgrade)[TAR54-] Tick this step when finished.
 [A Rogue][A IT2490][OC]Equip the *Tomahawk* \\ (If it is an upgrade)[UI2490-]
 [A Rogue][A IT2494][OC]Equip the *Stiletto* \\ (If it is an upgrade)[UI2494-]
-[A Paladin][OC][L 41.53,65.9 Elwynn Forest]Talk to *Corina Steele* \\ [V]Buy a *Wooden Mallet* from her if you can afford it \\ Collect 1x *Wooden Mallet* \\ (If it is an upgrade)[TAR54-]
+[A Paladin][A IT2493<1][O][L 41.53,65.9 Elwynn Forest]Talk to *Corina Steele* \\ Buy a *Wooden Mallet* from her if you can afford it \\ Collect [CI2493,1] \\ Tick this step if you cannot afford it or are skipping the upgrade.[TAR54-]
 [A Paladin][A IT2493][OC]Equip the *Wooden Mallet* \\ (If it is an upgrade)[UI2493-]
 [O][L 42.11,65.93 Elwynn Forest]At *Marshal Dughan*, if you have the kobold quest ready, turn in [QT91772 Shhh! We're Hunting Kobolds]. Then, if offered, accept [QA91775 Book Return]. Tick this step if you are leaving without the book handoff.
 [A Priest,Mage,Warlock][OC][L 41.71,65.79 Elwynn Forest]Talk to *Andrew Krighton* \\ [V]Vendor Trash[TAR2046-]
@@ -38,7 +38,8 @@ Guidelime.registerGuide([==[
 [A Rogue][OC][L 43.88,66.55 Elwynn Forest]Travel upstairs in the Inn \\ (Only if you have at least 1s)
 [A Priest,Mage][OC][G 43.88,66.55,9 Elwynn Forest]Travel upstairs in the Inn
 [A Mage][G 43.25,66.19 Elwynn Forest]Talk to *Zaldimar Wefhellt* \\ [T]Train your class spells[TAR328-]
-[A Priest][G 43.28,65.72 Elwynn Forest]Talk to *Priestess Josetta* \\ Turn in [QT5623 In Favor of the Light] \\ Accept [QA5624 Garments of the Light] \\ Train your class spells
+[A Priest][G 43.28,65.72 Elwynn Forest]Talk to *Priestess Josetta* \\ Turn in [QT5623 In Favor of the Light] \\ Accept [QA5624 Garments of the Light]
+[A Priest][O][L 43.28,65.72 Elwynn Forest]Talk to *Priestess Josetta* \\ Train your class spells \\ Tick this step once you have trained or if you skip it.[TAR377-]
 [A Rogue][OC][L 43.87,65.94 Elwynn Forest]Talk to *Keryn Sylvius* \\ [T]Train your class spells \\ (Only if you have at least 1s)[TAR917-]
 [A Warrior][A IT414<7][G 43.77,65.8 Elwynn Forest]Talk to *Innkeeper Farley* \\ [V]Buy *Dalaran Sharp* from him until you're down to 1 Silver \\ Collect 20x *Dalaran Sharp*[TAR295-]
 [A Rogue][A IT414<7][G 43.77,65.8 Elwynn Forest]Talk to *Innkeeper Farley* \\ Buy up to 20 *Dalaran Sharp* from him if you can afford it \\ Keep at least [CI414,7]. Tick this step if you cannot buy that many. [TAR295-]
@@ -52,33 +53,33 @@ Guidelime.registerGuide([==[
 [O][L 31.15,85.36 Elwynn Forest][L 32.52,85.44 Elwynn Forest][L 31.08,81.49 Elwynn Forest][L 36.18,87.8 Elwynn Forest][L 41.73,86.99 Elwynn Forest][L 37.74,78.26 Elwynn Forest][L 41.58,69.5 Elwynn Forest]Kill *Stonetusk Boars*. Loot them for their Chunks of Boar Meat \\ Collect [CI769,4]
 [A Cooking<50][O][L 32.52,85.44 Elwynn Forest][L 31.08,81.49 Elwynn Forest][L 36.18,87.8 Elwynn Forest][L 41.73,86.99 Elwynn Forest][L 37.74,78.26 Elwynn Forest][L 41.58,69.5 Elwynn Forest]Kill *Stonetusk Boars*. Loot them for their Chunks of Boar Meat \\ This will be used to level your *Cooking* later \\ You need 50 *Cooking* for a quest in Darkshire later. \\ Don't go out of your way to farm this now. Simply kill and loot all the boars you're passing by \\ Collect [CI769,50]
 [G 34.49,84.25 Elwynn Forest][G 34.66,84.48 Elwynn Forest]Talk to *"Auntie" Bernice Stonefield* and *Ma Stonefield* \\ Accept [QA85 Lost Necklace] \\ Accept [QA88 Princess Must Die!]
-[A Warrior,Rogue][A IT2862<1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
-[A Paladin][A IT3239<1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Sharpening Stones* \\ Collect 5x *Rough Sharpening Stone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Weightstones* (optional) \\ Collect 5x *Rough Weightstone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
-[A Warrior,Rogue][A IT2862][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing)[UI2862-]
-[A Paladin][A IT3239][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing)[UI3239-]
+[A Warrior,Rogue][A IT2862<1][A Blacksmithing1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
+[A Paladin][A IT3239<1][A Blacksmithing1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
+[A Warrior,Rogue][A IT2862][A Blacksmithing1][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing)[UI2862-]
+[A Paladin][A IT3239][A Blacksmithing1][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing)[UI3239-]
 [OC][L 37.81,85.4 Elwynn Forest]Kill *Kobold Tunnelers* and *Kobold Miners*. Loot them for their *Kobold Candles* and *Gold Dust* \\ [QC60,1 Kobold Candles] \\ [QC47,1 Gold Dust Exchange] \\ [QC91775,2-] \\ While on *Book Return*, also loot any *Lost Books* you still need.
 [G 43.13,85.72 Elwynn Forest]Talk to *Billy Maclure* \\ Turn in [QT85 Lost Necklace] \\ Accept [QA86 Pie for Billy]
 [G 43.15,89.63 Elwynn Forest]Talk to *Maybell Maclure* \\ Accept [QA106 Young Lovers]
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Druid][OC][L 42.36,89.37 Elwynn Forest]Talk to *Joshua Maclure* \\ [V]Vendor trash[TAR258-]
 [A Priest,Mage,Warlock][OC][L 42.36,89.37 Elwynn Forest]Talk to *Joshua Maclure* \\ [V]Buy as much *Ice Cold Milk* as you can afford[TAR258-]
-[A Warrior,Rogue][A IT2862<1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
-[A Paladin][A IT3239<1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Sharpening Stones* \\ Collect 5x *Rough Sharpening Stone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Weightstones* (optional) \\ Collect 5x *Rough Weightstone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
-[A Warrior,Rogue][A IT2862][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing)[UI2862-]
-[A Paladin][A IT3239][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing)[UI3239-]
+[A Warrior,Rogue][A IT2862<1][A Blacksmithing1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect 1x *Rough Stone* \\ (Only if you know Blacksmithing)
+[A Paladin][A IT3239<1][A Blacksmithing1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect 1x *Rough Stone* \\ (Only if you know Blacksmithing)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
+[A Warrior,Rogue][A IT2862][A Blacksmithing1][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing)[UI2862-]
+[A Paladin][A IT3239][A Blacksmithing1][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing)[UI3239-]
 [OC][L 37.81,85.4 Elwynn Forest]Kill *Kobold Tunnelers* and *Kobold Miners*. Loot them for their *Kobold Candles* and *Gold Dust* \\ [QC60,1 Kobold Candles] \\ [QC47,1 Gold Dust Exchange] \\ [QC91775,2-] \\ While on *Book Return*, also loot any *Lost Books* you still need.
 [G 29.84,86 Elwynn Forest]Talk to *Tommy Joe Stonefield* \\ Turn in [QT106 Young Lovers] \\ Accept [QA111 Speak with Gramma]
 [G 34.49,84.25 Elwynn Forest]Talk to *"Auntie" Bernice Stonefield* \\ Turn in [QT86 Pie for Billy] \\ Accept [QA84 Back to Billy]
 [G 34.95,83.86 Elwynn Forest]Talk to *Gramma Stonefield* inside \\ Turn in [QT111 Speak with Gramma] \\ Accept [QA107 Note to William]
-[A Warrior,Rogue][A IT2862<1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
-[A Paladin][A IT3239<1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Sharpening Stones* \\ Collect 5x *Rough Sharpening Stone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Weightstones* (optional) \\ Collect 5x *Rough Weightstone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
-[A Warrior,Rogue][A IT2862][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing)[UI2862-]
-[A Paladin][A IT3239][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing)[UI3239-]
+[A Warrior,Rogue][A IT2862<1][A Blacksmithing1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
+[A Paladin][A IT3239<1][A Blacksmithing1][OC]Kill *Kobold Tunnelers* and *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
+[A Warrior,Rogue][A IT2862][A Blacksmithing1][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing)[UI2862-]
+[A Paladin][A IT3239][A Blacksmithing1][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing)[UI3239-]
 [OC][L 39.14,82.87 Elwynn Forest]Kill *Kobold Tunnelers* and *Kobold Miners*. Loot them for their *Kobold Candles* and *Gold Dust* \\ [QC60,1 Kobold Candles] \\ [QC47,1 Gold Dust Exchange] \\ [QC91775,2-] \\ While on *Book Return*, also loot any *Lost Books* you still need.
 [G 43.13,85.72 Elwynn Forest]Talk to *Billy Maclure* \\ Turn in [QT84 Back to Billy] \\ Accept [QA87 Goldtooth]
 [G 39.92,80.11 Elwynn Forest]Enter one of the larger open spaces in Fargodeep Mine \\ [QC62,1 The Fargodeep Mine]
@@ -98,9 +99,9 @@ Guidelime.registerGuide([==[
 [A Paladin][OC][L 41.53,65.9 Elwynn Forest]Talk to *Corina Steele* \\ [V]Vendor Trash[TAR54-]
 [A Hunter,Priest,Shaman,Mage,Warlock,Druid][OC][G 41.53,65.9 Elwynn Forest]Talk to *Corina Steele* \\ [V]Vendor Trash[TAR54-]
 [A Rogue][OC][L 41.53,65.9 Elwynn Forest]Talk to *Corina Steele* \\ [V]Vendor Trash[TAR54-]
-[A Warrior][OC][L 41.53,65.9 Elwynn Forest]Talk to *Corina Steele* \\ [V]Buy a *Gladius* from her if you can afford it \\ Collect 1x *Gladius* \\ (If it is an upgrade)[TAR54-]
+[A Warrior][A IT2488<1][O][L 41.53,65.9 Elwynn Forest]Talk to *Corina Steele* \\ Buy a *Gladius* from her if you can afford it \\ Collect [CI2488,1] \\ Buy it only if it is an upgrade. Tick this step if you cannot afford it or are skipping it.[TAR54-]
 [A Warrior][A IT2488][OC]Equip the *Gladius* \\ (If it is an upgrade)[UI2488-]
-[A Rogue][OC][L 41.53,65.9 Elwynn Forest]Talk to *Corina Steele* \\ [V]Buy a *Tomahawk* from her if you can afford it \\ Collect 1x *Tomahawk* \\ (If it is an upgrade)[TAR54-]
+[A Rogue][A IT2490<1][O][L 41.53,65.9 Elwynn Forest]Talk to *Corina Steele* \\ Buy a *Tomahawk* from her if you can afford it \\ Collect [CI2490,1] \\ Buy it only if it is an upgrade. Tick this step if you cannot afford it or are skipping it.[TAR54-]
 [A Rogue][A IT2490][OC]Equip the *Tomahawk* \\ (If it is an upgrade)[UI2490-]
 [A Rogue,IT2494<1][O][L 41.53,65.9 Elwynn Forest]Talk to *Corina Steele* \\ Buy a *Stiletto* from her if you can afford it \\ Collect [CI2494,1] \\ Buy it only if it is an upgrade. Tick this step if you cannot afford it or are skipping it.[TAR54-]
 [A Rogue][A IT2494][OC]Equip the *Stiletto* \\ (If it is an upgrade)[UI2494-]
@@ -117,7 +118,8 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin][OC][L 43.88,66.55 Elwynn Forest]Travel upstairs in the Inn \\ (Only if you have at least 1s)
 [A Rogue,Priest,Mage][OC][G 43.88,66.55,9 Elwynn Forest]Travel upstairs in the Inn
 [A Mage][G 43.25,66.19 Elwynn Forest]Talk to *Zaldimar Wefhellt* \\ [T]Train your class spells[TAR328-]
-[A Priest][G 43.28,65.72 Elwynn Forest]Talk to *Priestess Josetta* \\ Turn in [QT5624 Garments of the Light] \\ Train your class spells
+[A Priest][G 43.28,65.72 Elwynn Forest]Talk to *Priestess Josetta* \\ Turn in [QT5624 Garments of the Light]
+[A Priest][O][L 43.28,65.72 Elwynn Forest]Talk to *Priestess Josetta* \\ Train your class spells \\ Tick this step once you have trained or if you skip it.[TAR377-]
 [A Rogue][G 43.87,65.94 Elwynn Forest]Talk to *Keryn Sylvius* \\ [T]Train your class spells[TAR917-]
 [A Cooking<50][O][L 52.24,62.92 Elwynn Forest][L 53.84,60.95 Elwynn Forest][L 56.79,60.34 Elwynn Forest][L 59.03,60.67 Elwynn Forest]Kill *Mangy Wolves*. Loot them for their Stringy Wolf Meat \\ Don't go out of your way to farm this now. Simply kill and loot all the wolves you're passing by \\ Collect [CI2672,50] \\ (Skip if you are already in Jasperlode Mine)
 [A Warrior,Paladin,Rogue][OC][L 43.39,65.55 Elwynn Forest]Talk to *Michelle Belle* \\ [T]Train *First Aid* \\ (Only if you have at least 1s)[TAR2329-]
@@ -136,26 +138,25 @@ Guidelime.registerGuide([==[
 [A Softcore][G 50.83,65.45,50 Elwynn Forest]Loot the *Junk Piles* on the ground for *Shiny Junk* \\ If you are unable to loot these due to too many *Murlocs*, skip this step \\ [QC99143,1 Bottles and Baubles]
 [OC][L 47.6,62.3 Elwynn Forest]Talk to *Lee Brown* \\ Turn in [QT99143 Bottles and Baubles]
 [G 47.5,62.2 Elwynn Forest]Talk to *Jason Mathers* \\ Turn in [QT99128 Slimy Menace] \\ Accept [QA99129 A Man About a Murloc]
-[A Warrior,Rogue][A IT2862<1][OC]Kill *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
-[A Paladin][A IT3239<1][OC]Kill *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Sharpening Stones* \\ Collect 5x *Rough Sharpening Stone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Weightstones* (optional) \\ Collect 5x *Rough Weightstone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing)
-[A Warrior,Rogue][A IT2862][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing)[UI2862-]
-[A Paladin][A IT3239][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing)[UI3239-]
+[A Warrior,Rogue][A IT2862<1][A Blacksmithing1][OC]Kill *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
+[A Paladin][A IT3239<1][A Blacksmithing1][OC]Kill *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing)
+[A Warrior,Rogue][A IT2862][A Blacksmithing1][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing)[UI2862-]
+[A Paladin][A IT3239][A Blacksmithing1][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing)[UI3239-]
 [OC][G 61.65,53.61,15 Elwynn Forest]Enter the Jasperlode Mine
 [G 60.39,50.16 Elwynn Forest]Follow the path through middle to explore Jasperlode Mine \\ [QC76,1 The Jasperlode Mine]
 [A Cooking<50][O][L 69.35,67.45 Elwynn Forest][L 67.24,63.88 Elwynn Forest][L 63.75,64.71 Elwynn Forest]Kill *Gray Forest Wolves*. Loot them for their Stringy Wolf Meat \\ Don't go out of your way to farm this now. Simply kill and loot all the wolves you're passing by \\ Collect [CI2672,50]
-[OC][L 61.38,48.93 Elwynn Forest]Kill *Geosculptor Yip*. Loot him for the *Geomancy for Curious Young Wizards* \\ He will summon three *Rumblers*. Skip this step if you are unable to kill him \\ [QC91777,1 Rare Books]
-[OC][L 62.11,48.01 Elwynn Forest]Kill *Mother Fang*. Loot her for the *Arcane Explainer: Magical Stuff in Simple Words* \\ She Nets and Poisons. Skip this step if you are unable to kill her \\ [QC91777,2 Rare Books]
+[OC][L 61.38,48.93 Elwynn Forest][L 62.11,48.01 Elwynn Forest]Kill *Geosculptor Yip*. Loot him for the *Geomancy for Curious Young Wizards* \\ He will summon three *Rumblers*. \\ [QC91777,1 Rare Books] \\ Kill *Mother Fang*. Loot her for the *Arcane Explainer: Magical Stuff in Simple Words* \\ She Nets and Poisons. \\ Skip either one if you are unable to kill it \\ [QC91777,2 Rare Books]
 [OC][L 58.44,52.61 Elwynn Forest]Use the marked crossing in the hills to return to Northshire Abbey for your weapon reward \\ (Only if Rare Books is complete)
 [OC][L 49.6,40.41 Elwynn Forest]Talk to *Brother Paxton* \\ Turn in [QT91777 Rare Books]
 [OC][L 58.56,53.29 Elwynn Forest]Travel back to the hills you just ran over for a shortcut to eastern Elwynn Forest \\ (Only if you turned in Rare Books)
-[A Warrior,Rogue][A IT2862<1][OC]Kill *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)
-[A Paladin][A IT3239<1][OC]Kill *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect [CI2835,1] \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)
-[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Sharpening Stones* \\ Collect 5x *Rough Sharpening Stone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)
-[A Paladin][A IT2835][A Blacksmithing1][OC]*Blacksmith* the Rough Stones into *Rough Weightstones* (optional) \\ Collect 5x *Rough Weightstone* \\ Collect 5x *Rough Stone* \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)
-[A Warrior,Rogue][A IT2862][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)[UI2862-]
-[A Paladin][A IT3239][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)[UI3239-]
+[A Warrior,Rogue][A IT2862<1][A Blacksmithing1][OC]Kill *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect 1x *Rough Stone* \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)
+[A Paladin][A IT3239<1][A Blacksmithing1][OC]Kill *Kobold Miners*. Open *Battered Chests*. Loot them for their Rough Stones \\ Collect 1x *Rough Stone* \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)
+[A Warrior,Rogue][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Sharpening Stones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)
+[A Paladin][A IT2835][A Blacksmithing1][OC]Optionally *Blacksmith* your *Rough Stones* into up to 5x *Rough Weightstones* (1x *Rough Stone* each) \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)
+[A Warrior,Rogue][A IT2862][A Blacksmithing1][OC]Use the *Rough Sharpening Stone* on your current weapon \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)[UI2862-]
+[A Paladin][A IT3239][A Blacksmithing1][OC]Use the *Rough Weightstone* on your current weapon \\ (Only if you know Blacksmithing) \\ (Only if you are in Jasperlode Mine)[UI3239-]
 [OC][L 61.82,53.87 Elwynn Forest]Exit Jasperlode Mine \\ (Only if you are in Jasperlode Mine)
 [OC]Kite a *Young Forest Bear* toward *Guard Thomas* \\ Accept *Protect the Frontier* from *Guard Thomas* before the guards kill the nearby *Young Forest Bear* to get credit. If it dies first, kill the bears normally later.
 [G 73.97,72.18 Elwynn Forest]Talk to *Guard Thomas* \\ Turn in [QT35 Further Concerns] \\ Accept [QA37 Find the Lost Guards] \\ Accept [QA52 Protect the Frontier]
@@ -233,7 +234,8 @@ Guidelime.registerGuide([==[
 [A Hunter][G 41.15,66.22 Elwynn Forest]Talk to *Josephine Carson* \\ Turn in [QT94863 Taming the Beast] \\ Accept [QA94864 Taming the Beast]
 [A Hunter][G 44.66,80.28,40 Elwynn Forest]Use the *Taming Rod* on a *Young Forest Bear* \\ Ensure you have dismissed your previous *Gray Forest Wolf* \\ [QC94864,1 Taming the Beast][UI266254-]
 [A Hunter][G 41.15,66.22 Elwynn Forest]Talk to *Josephine Carson* \\ Turn in [QT94864 Taming the Beast] \\ Accept [QA94793 Training the Beast]
-[A Hunter][G 41.79,66.37 Elwynn Forest]Talk to *Isaac Chan* \\ Turn in [QT94793 Training the Beast] \\ Train your pet spells
+[A Hunter][G 41.79,66.37 Elwynn Forest]Talk to *Isaac Chan* \\ Turn in [QT94793 Training the Beast]
+[A Hunter][O][L 41.79,66.37 Elwynn Forest]Talk to *Isaac Chan* \\ Train your pet spells \\ Tick this step once you have trained or if you skip it.[TAR258930-]
 [A Warrior][OC][L 41.09,65.77 Elwynn Forest]Talk to *Lyria Du Lac* \\ Accept [QA1638 A Warrior's Training] \\ Train your class spells \\ (Only if you have at least 50s)
 [A Warrior][G 41.09,65.77 Elwynn Forest]Talk to *Lyria Du Lac* \\ Do not train as you need to save your money for later \\ Accept [QA1638 A Warrior's Training]
 [A Paladin][OC][L 41.1,66.04 Elwynn Forest]Talk to *Brother Wilhelm* \\ [T]Train your class spells \\ (Level 10-11 only)[TAR927-]
@@ -284,7 +286,7 @@ Guidelime.registerGuide([==[
 [A Warrior][OC][L 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train 2h Swords \\ (Only if you have at least 30s)[TAR11867-]
 [A Paladin][G 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train 2h Swords[TAR11867-]
 [A Rogue][OC][L 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train 1h Swords \\ (Only if you have at least 55s)[TAR11867-]
-[A Priest][G 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train Staves[TAR11867-]
+[A Priest][G 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ Train Staves [SK Staves 1 -] (Tick this off if you do not learn Staves)[TAR11867-]
 [A Mage][O][L 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ Train 1h Swords [LE OneHandedSwords 1 -] \\ (Only if you have at least 20s)[TAR11867-]
 [A Warlock][OC][L 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ Train 1h Swords and Staves \\ (Only if you have at least 20s)[TAR11867-]
 [A Warlock][G 63.88,69.08 Stormwind City]Talk to *Woo Ping* \\ [T]Train Staves[TAR11867-]
@@ -299,9 +301,9 @@ Guidelime.registerGuide([==[
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Go via this waypoint
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Travel to The Slaughtered Lamb and go downstairs
 [A Warlock][G 39.22,85.25 Stormwind City]Talk to *Gakin the Darkbinder* \\ Turn in [QT1685 Gakin's Summons] \\ Accept [QA1688 Surena Caledon]
+[A Warlock][O][L 42.11,65.93 Elwynn Forest]In Goldshire, talk to *Marshal Dughan* \\ Turn in [QT123 The Collector] \\ Tick this step if you did not take *The Collector*.
 [A Warlock][A Hardcore][OC][G 42.11,65.93 Elwynn Forest]Exit Stormwind
 [A Warlock][OC][G 42.11,65.93 Elwynn Forest]Travel to Goldshire
-[A Warlock][OC][L 42.11,65.93 Elwynn Forest]Talk to *Marshal Dughan* \\ Turn in [QT176 Wanted: "Hogger"] \\ Turn in [QT123 The Collector] \\ (If you took The Collector)
 [A Warlock][G 42.11,65.93 Elwynn Forest]Talk to *Marshal Dughan* \\ Turn in [QT176 Wanted: "Hogger"]
 [A Warlock][A Cooking<50][O][L 49.92,72.96 Elwynn Forest][L 54.44,75.88 Elwynn Forest][L 57.62,76.21 Elwynn Forest][L 61.91,78.27 Elwynn Forest][L 65.62,78.39 Elwynn Forest]Kill *Rockhide Boars*. Loot them for their Chunks of Boar Meat \\ Don't go out of your way to farm this now. Simply kill and loot all the boars you're passing by \\ Collect [CI769,50] \\ (Skip if you are already in Brackwell Pumpkin Patch)
 [A Warlock][A IT6215][OC]Equip the *Balanced Fighting Stick* \\ (If it is an upgrade)[UI6215-]
@@ -394,7 +396,7 @@ Talk to *Monty* inside the Deeprun Tram \\ Turn in [QT6661 Deeprun Rat Roundup]
 [G 70.7,56.4,40 Dun Morogh]Kill *Rockjaw Skullthumpers* inside the cave. \\ [QC432,1 Those Blasted Troggs!]
 [G 69.08,56.33 Dun Morogh][G 68.67,55.97 Dun Morogh]Talk to *Foreman Stonebrow* and *Senator Mehr Stonehallow* \\ Turn in [QT432 Those Blasted Troggs!] \\ Turn in [QT433 The Public Servant]
 [O]Kill *Rockjaw Ambushers*. Loot them for the *Empty Powder Keg* \\ Use the *Empty Powder Keg* to start the quest \\ NOTE: This item has a low drop rate. Skip this step if you do not find it by the time you are done with the *Dark Iron Spies* \\ Accept [QA95213 Stolen Blasting Powder][UI268548-]
-[OC][L 69.2,54.8 Dun Morogh]Talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
+[OC][L 69.2,54.8 Dun Morogh]If you accepted *Stolen Blasting Powder* from an *Empty Powder Keg*, talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
 [A Priest,Shaman,Mage,Warlock,Druid][OC][L 68.61,54.64 Dun Morogh]Talk to *Kazan Mogosh* \\ [V]Buy up to 20 *Ice Cold Milk* from him \\ (Skip if you are already level 15 or higher)[TAR1237-]
 [OC]Kill *Rockjaw Ambushers*. Loot them for their *Stolen Blasting Powder* \\ [QC95214,1 Stolen Blasting Powder]
 [G 77.9,62.3 Dun Morogh]Kill *Dark Iron Spies*. Loot them for the *Dark Iron Map* \\ Use the *Dark Iron Map* to start the quest \\ [QC96390,1 Nip 'Em in the Bud] \\ Accept [QA96391 Underground Map][UI274268-]
@@ -402,7 +404,7 @@ Talk to *Monty* inside the Deeprun Tram \\ Turn in [QT6661 Deeprun Rat Roundup]
 [OC][L 69.2,54.8 Dun Morogh]Talk to *Quarrymaster Thesten* \\ Turn in [QT95214 Stolen Blasting Powder]
 [G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Turn in [QT96390 Nip 'Em in the Bud] \\ Turn in [QT96391 Underground Map]
 [O]At *Earthseer Farsen*, accept [QA96393 Old Ironforge Incursion] if you plan to run the dungeon. Tick this step if you are leaving without it. \\ Carry it for later. The speedrun skips the dungeon. When you have a group, open *RestedXP Forever Dungeon Quests (A)* and select *15-30 01 Hall of Thanes*. Follow the steps for quests you already hold. Loot *Durgen Dirgehammer's Head* in the dungeon and return it to *King Magni Bronzebeard* in Ironforge.
-[OC][L 69.2,54.8 Dun Morogh]Talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
+[OC][L 69.2,54.8 Dun Morogh]If you accepted *Stolen Blasting Powder* from an *Empty Powder Keg*, talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
 [OC][L 74.8,56.6 Dun Morogh]Kill *Rockjaw Ambushers*. Loot them for their *Stolen Blasting Powder* \\ [QC95214,1 Stolen Blasting Powder]
 [OC][L 69.2,54.8 Dun Morogh]Talk to *Quarrymaster Thesten* \\ Turn in [QT95214 Stolen Blasting Powder]
 [G 81.2,42.7,45 Dun Morogh][G 83.89,39.19 Dun Morogh]Talk to *Pilot Hammerfoot* \\ Accept [QA419 The Lost Pilot]

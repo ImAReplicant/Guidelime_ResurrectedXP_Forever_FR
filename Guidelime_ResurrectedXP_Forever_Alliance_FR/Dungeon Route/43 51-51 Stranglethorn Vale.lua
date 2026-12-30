@@ -4,7 +4,6 @@ Guidelime.registerGuide([==[
 [GA Alliance]
 [NX 51-52 Gorges des Sillons de feu]
 [G 26.69,73.61 Stranglethorn Vale]Parler à *Capitaine Hecklebury Smotts* \\ Accepter [QA8551 Le coffre du capitaine]
-[O][L 27.38,74.11 Stranglethorn Vale]Parler à *Caravanier Ruzzgot* à la baie du Butin \\ Rendre [QT95295 Je connais un type…] \\ Pour reporter cette visite facultative, cocher cette étape.
 [G 27.62,76.73 Stranglethorn Vale]Parler à *Fin Fizracket* \\ Accepter [QA348 La fièvre de Strangleronce] \\ (ignorer si vous êtes au-dessus du niveau 51 : cocher l'étape)
 [G 27.78,77.07 Stranglethorn Vale]Parler à *MacKinley "Loup des mers"* \\ Rendre [QT2874 Livraison à MacKinley]
 [G 27.14,77.45 Stranglethorn Vale]Parler à *Whiskey Slim* \\ Rendre [QT580 La bibine perdue de Whiskey Slim]
@@ -26,7 +25,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 38.53,80.58 Stranglethorn Vale]Parler à *Princesse Poobah* \\ Accepter [QA630 Message dans une bouteille]
 [A Hunter][G 40.94,83.89 Stranglethorn Vale]Tuer *Roi Mukla*. Le fouiller pour *Clé de chaîne* \\ Vous pouvez kiter *Roi Mukla* autour du grand arbre \\ [QC630,1 Message dans une bouteille] \\ Vidéo de référence : https://youtu.be/SafLjdv2l24
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 40.94,83.89 Stranglethorn Vale]Tuer *Roi Mukla*. Le fouiller pour *Clé de chaîne* \\ Vous pouvez kiter *Roi Mukla* autour du grand arbre \\ Vidéo de référence : https://youtu.be/SafLjdv2l24 \\ [QC630,1 Message dans une bouteille] \\ (quête de groupe (2+ joueurs) : facultative, à ignorer en solo)
-[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 38.53,80.58 Stranglethorn Vale]Parler à *Princesse Poobah* \\ Rendre [QT630 Message dans une bouteille]
+[A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][O][L 38.53,80.58 Stranglethorn Vale]Parler à *Princesse Poobah* \\ Rendre [QT630 Message dans une bouteille] \\ Cocher cette étape si vous passez cette quête.
 [A Hunter][G 38.53,80.58 Stranglethorn Vale]Parler à *Princesse Poobah* \\ Rendre [QT630 Message dans une bouteille]
 [A Warrior,Paladin,Rogue][O][L 36.95,69.73 Stranglethorn Vale]Tuer *Gorlash*. Le fouiller pour *Coffre de Smotts* \\ Ne pas essayer de le faire en solo sauf si vous êtes en groupe ou avez vos cooldowns et potions prêts \\ Le kiter si besoin jusqu'à l'entrée de la baie du Butin pour que les gardes vous aident \\ Cocher ou passer cette étape si vous voulez reporter ce combat \\ Vidéo de référence : https://www.youtube.com/watch?v=u6mK4UjYWiA \\ [QC8551,1 Le coffre du capitaine]
 [A Hunter,Priest,Shaman,Mage,Warlock,Druid][O][L 36.95,69.73 Stranglethorn Vale]Tuer *Gorlash*. Le fouiller pour *Coffre de Smotts* \\ Le kiter si besoin jusqu'à l'entrée de la baie du Butin pour que les gardes vous aident \\ Cocher ou passer cette étape si vous voulez reporter ce combat \\ Vidéo de référence : https://www.youtube.com/watch?v=u6mK4UjYWiA \\ [QC8551,1 Le coffre du capitaine]

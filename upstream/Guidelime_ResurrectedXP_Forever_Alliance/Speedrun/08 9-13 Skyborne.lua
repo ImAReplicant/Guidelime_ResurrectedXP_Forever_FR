@@ -77,17 +77,17 @@ Kill *Ornery Galestriders*. Loot them for *Lowlands Galestrider Tenderloins*. \\
 [G 47.51,78.44 Zephras Isle]Talk to *Aamelia Windfield*. \\ Turn in the quest immediately; Aamelia will soon return to her original location. \\ Turn in [QT92693 Standing Our Ground] \\ Accept [QA92703 Deliver the News]
 [OC]Hearth to [H Valanaar] \\ (Only if your Hearthstone is ready)
 [G 62.18,72.62,160 Zephras Isle]Reach Valanaar. If you enter town away from the inn or are bypassing this visit, tick this step.
-[A Paladin,Priest,Mage,Warlock,Druid][G 62.18,72.62 Zephras Isle]Talk to *Donaal Downbreeze*. \\ Vendor trash \\ Buy *Ice Cold Milk* [CI1179,20] \\ Don't sell *Stringy Meat*, *Small Eggs*, or *Strider Meat*. \\ We need them for Cooking later.[TAR255940-]
-[A Hunter][G 62.18,72.62 Zephras Isle]Talk to *Donaal Downbreeze*. \\ Buy *Forest Mushroom Cap* from him. You will use this to feed your pet later \\ Vendor trash \\ Buy *Ice Cold Milk* [CI1179,20] \\ Collect [CI4604,5] \\ Don't sell *Stringy Meat*, *Small Eggs*, or *Strider Meat*. \\ We need them for Cooking later.[TAR255940-]
+[A Paladin,Priest,Mage,Warlock,Druid][O][L 62.18,72.62 Zephras Isle]Talk to *Donaal Downbreeze*. \\ Vendor trash \\ Buy up to 20 total *Ice Cold Milk* as desired \\ Collect [CI1179,20] \\ Don't sell *Stringy Meat*, *Small Eggs*, or *Strider Meat*. \\ We need them for Cooking later. \\ Tick this step if you are buying less or nothing.[TAR255940-]
+[A Hunter][O][L 62.18,72.62 Zephras Isle]Talk to *Donaal Downbreeze*. \\ Vendor trash \\ Buy 5 *Forest Mushroom Caps* to feed your pet later, and up to 20 total *Ice Cold Milk* as desired \\ Collect [CI4604,5] \\ Collect [CI1179,20] \\ Don't sell *Stringy Meat*, *Small Eggs*, or *Strider Meat*. \\ We need them for Cooking later. \\ Tick this step if you are buying less or nothing.[TAR255940-]
 [A Warrior,Paladin,Shaman][O][L 62.11,73.33 Zephras Isle]Talk to *Alvarion Windfield* on the second floor. \\ Turn in [QT92703 Deliver the News] (choose reward 1)
 [A Hunter,Mage,Warlock][O][L 62.11,73.33 Zephras Isle]Talk to *Alvarion Windfield* on the second floor. \\ Turn in [QT92703 Deliver the News]
 [A Rogue][O][L 62.11,73.33 Zephras Isle]Talk to *Alvarion Windfield* on the second floor. \\ Turn in [QT92703 Deliver the News] (choose reward 3)
 [A Priest,Druid][O][L 62.11,73.33 Zephras Isle]Talk to *Alvarion Windfield* on the second floor. \\ Turn in [QT92703 Deliver the News] (choose reward 2)
-[A Warrior,Paladin][A IT277106<1][A IT263312][O]Equip the *Planting Shovel* if it is an upgrade, then tick this reminder.[UI263312-]
-[A Shaman][A IT277109<1][A IT263312][O]Equip the *Planting Shovel* if it is an upgrade, then tick this reminder.[UI263312-]
-[A Priest][A IT277108<1][A IT263314][O]Equip the *Roofing Hammer* if it is an upgrade, then tick this reminder.[UI263314-]
-[A Druid][A IT277109<1][A IT263314][O]Equip the *Roofing Hammer* if it is an upgrade, then tick this reminder.[UI263314-]
-[A Rogue][A IT277107<1][A IT263313][O]Equip the *Trusty Wrench* if it is an upgrade, then tick this reminder.[UI263313-]
+[A Warrior,Paladin][A IT263312][O]Equip the *Planting Shovel* if it is an upgrade, then tick this reminder.[UI263312-]
+[A Shaman][A IT263312][O]Equip the *Planting Shovel* if it is an upgrade, then tick this reminder.[UI263312-]
+[A Priest][A IT263314][O]Equip the *Roofing Hammer* if it is an upgrade, then tick this reminder.[UI263314-]
+[A Druid][A IT263314][O]Equip the *Roofing Hammer* if it is an upgrade, then tick this reminder.[UI263314-]
+[A Rogue][A IT263313][O]Equip the *Trusty Wrench* if it is an upgrade, then tick this reminder.[UI263313-]
 [A Warrior,Rogue,Shaman][OC][L 62.18,72.62 Zephras Isle]Talk to *Donaal Downbreeze*. \\ [V]Vendor trash \\ Don't sell *Stringy Meat*, *Small Eggs*, or *Strider Meat*. \\ We need them for Cooking later.[TAR255940-]
 [A Mage][G 62.89,77.32 Zephras Isle]Talk to *Belann Windwood*. \\ Accept [QA93791 Speak with Belann] \\ Turn in [QT93791 Speak with Belann] \\ Accept [QA93797 Boughs in the Wind]
 [A Warrior][G 59.89,72.87 Zephras Isle]Talk to *Seena Skybreaker*. \\ Accept [QA94003 The Skybreaker Bulwark]
@@ -207,7 +207,7 @@ Kill *Ornery Galestriders*. Loot them for *Lowlands Galestrider Tenderloins*. \\
 [G 55.27,59.58,35 Zephras Isle]Kill *Al'Aketh Assassins*. \\ Be careful: *Al'Aketh Assassins* use *Slam* to knock you down and *Sinister Strike* alongside their melee attacks. \\ [QC98512,1 Al'Aketh Assassins]
 [G 56.8,61.1 Zephras Isle]Talk to *Fendaal Windstone*. \\ Turn in [QT98512 Al'Aketh Assassins]
 [A Druid][G 54.28,65.8 Zephras Isle]Kill *Ur'endra* inside the cave. \\ [QC94638,1 Strength and Mercy]
-[A Druid][OC][L 69.8,61.66 Zephras Isle]Jump off the lower mountain and use *Walk on Air* to fly toward the questgiver.
+[A Druid][OC][L 69.8,61.66 Zephras Isle]Jump off the lower mountain and use *Walk on Air* to fly toward the questgiver. \\ (Only if Walk on Air is ready)
 [A Druid][G 69.8,61.66 Zephras Isle]Talk to *Urs'endris*. \\ Turn in [QT94638 Strength and Mercy]
 [A Druid][OC]Kill *Al'Aketh Brawlers*, *Al'Aketh Preachers*, and *Al'Aketh Pillagers* along the way. \\ Loot them for *Al'Aketh Windstone Charms*. \\ You will make progress here but likely finish the quest at another location later. \\ [QC92834,1 Avenged Tenfold]
 [A Druid][OC][G 59.59,66.7,30 Zephras Isle]Follow the path down toward the crawler hunting grounds.
@@ -334,14 +334,13 @@ Kill *Shadowgale Shrieklings*. Loot them for *Shriekling Talons* and *Pristine S
 [G 66.63,79.95 Zephras Isle]Talk to *Elaadrin Evengale*. \\ Turn in [QT93089 What Comes Next] \\ Accept [QA94946 The Magical City of Dalaran]
 [OC]Abandon any remaining "Camping 101" quests. \\ Abandon Camping 101: Mining \\ Abandon Camping 101: Skinning \\ Abandon Camping 101: Cooking \\ Abandon Camping 101: Herbalism \\ Abandon Camping 101: First Aid \\ Abandon Camping 101: Fishing \\ Abandon Camping 101: Alchemy \\ Abandon Camping 101: Blacksmithing \\ Abandon Camping 101: Tailoring \\ Abandon Camping 101: Enchanting \\ Abandon Camping 101: Leatherworking \\ Abandon Camping 101: Engineering \\ Abandon WANTED: Vulgara the Insatiable \\ Abandon A Grand Adventure \\ (If Guidelime brings back the earlier line that accepts *Camping 101: Engineering* once you abandon it: tick that line off)
 [OC]The zeppelin can arrive at any time during its 6-minute cycle. While you wait, complete the following: \\ Vendor trash and repair your gear. \\ Cook food and gain campfire buffs for later. \\ Equip upgrades and select talents.
-[OC]Talk to *Denaaris Stargale*. \\ Accept [QA94947 Welcome to Azeroth]
 [OC][G 65.81,83.44 Zephras Isle]Take the Zeppelin to Dalaran City \\ (Skip if you are already in Alterac Mountains)
 [G 12.3,56.31 Alterac Mountains]Do not jump off the zeppelin early, as you may be pushed off the platform. \\ Talk to *Denaaris Stargale*. \\ Turn in [QT94946 The Magical City of Dalaran] \\ Accept [QA94947 Welcome to Azeroth]
 [A Druid][G 11.71,56.53 Alterac Mountains]Talk to *Alfina Nightgaze*. \\ Accept [QA94912 Child of Nature]
 [G 12.05,56.25 Alterac Mountains]Click on the *Portal* \\ [QC94947,1 Welcome to Azeroth]
 [A Druid][G 35.84,67.39 Stormwind City]Talk to *Sheldras Moontree* \\ Turn in [QT94912 Child of Nature] \\ Accept [QA94914 Moonglade]
 [A Hunter][G 55.09,69.77 Stormwind City]Talk to *Catherine Leland* \\ Buy one *Shiny Bauble* and three *Nightcrawlers* from her. This is for a 900xp quest \\ Collect [CI6529,1] \\ Collect [CI6530,3][TAR5494-]
-[A Hunter][A Cooking<50][G 64.84,72.16 Stormwind City]Talk to *Thurman Mullby* \\ Buy a *Simple Wood* and a *Flint and Tinder* from him \\ This is used to make *Basic Campfires* on Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1] \\ (Only if you know Cooking: otherwise tick it off)[TAR1285-]
+[A Hunter][A Cooking1][A Cooking<50][G 64.84,72.16 Stormwind City]Talk to *Thurman Mullby* \\ Buy a *Simple Wood* and a *Flint and Tinder* from him \\ This is used to make *Basic Campfires* on Boats to level your *Cooking* skill without losing time \\ You need 50 *Cooking* for a quest in Duskwood later \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR1285-]
 [O][A Hunter][A Cooking<50][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy Chunks of Boar Meat and/or Stringy Wolf Meat to level your *Cooking* with later \\ You need 50 *Cooking* for a quest in Darkshire later \\ Tick this step to skip the optional purchase \\ Buy the following items for faster turn-ins at Westfall and Darkshore shortly: \\ *Strider Meat* \\ *Darkshore Grouper* \\ Chunks of Boar Meat \\ Stringy Wolf Meat \\ Collect [CI5469,5] \\ Collect [CI12238,6] \\ Collect 50x *Chunk of Boar Meat* \\ Collect 50x *Stringy Wolf Meat*[TAR15659-]
 [A Hunter][A Cooking50][O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ If you don't want to or can't do this, skip this step \\ Buy the following items for faster turn-ins at Westfall and Darkshore shortly: \\ *Strider Meat* \\ *Darkshore Grouper* \\ Collect [CI5469,5] \\ Collect [CI12238,6][TAR15659-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock][G 48.05,89.03,9 Stormwind City][G 49.24,87.17,8 Stormwind City][G 48.67,87.46,8 Stormwind City][G 49.43,86.8,8 Stormwind City][G 52.43,86.1,20 Stormwind City][G 54.24,84.6,20 Stormwind City][G 54.82,82.13,20 Stormwind City][G 53.7,78.7,20 Stormwind City][G 55.68,76.2,20 Stormwind City][G 57.98,73.16,20 Stormwind City][G 60.28,67.92,20 Stormwind City][G 62.92,65.95,20 Stormwind City][G 64.43,66.45,20 Stormwind City][G 66.15,64.05,20 Stormwind City][G 67.36,64.42,20 Stormwind City][G 68.79,61.09,20 Stormwind City][G 67.36,57.07,20 Stormwind City][G 80.05,38.61 Stormwind City]Talk to *Highlord Bolvar Fordragon* inside the Keep. \\ Turn in [QT94947 Welcome to Azeroth] \\ Accept [QA98021 Journey to Sentinel Hill]

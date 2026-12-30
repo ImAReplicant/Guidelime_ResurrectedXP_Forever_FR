@@ -123,7 +123,9 @@ Guidelime.registerGuide([==[
 [OC]Ouvrir *Sacs d'avoine* au sol. Les fouiller pour *Poignées d'avoine* \\ Sort de 5 secondes d'incantation \\ [QC151,1 Pauvre Vieille Blanchy !]
 [G 56.04,31.23 Westfall][G 56.42,30.52 Westfall]Parler à *Saldean le fermier* puis à *Salma* à l'intérieur \\ Accepter [QA9 Les champs de mort] \\ Rendre [QT36 Le ragoût de la marche de l'Ouest] \\ Accepter [QA38 Le ragoût de la marche de l'Ouest] \\ Accepter [QA22 La tourte au foie de Broche-tripes]
 [OC][G 56.33,47.52,20 Westfall]Faire TRÈS attention à *Gardiens des moissons* et *Golems des moissons* en chemin \\ Se diriger vers *Gryan*
-[G 56.33,47.52 Westfall][G 56.42,47.62 Westfall][G 57,47.17 Westfall]Parler à *Gryan*, *Capitaine Danuvin*, puis *Lewis* à l'intérieur \\ Rendre [QT109 Aller voir Gryan Stoutmantle] \\ Accepter [QA12 La milice du peuple] \\ Accepter [QA102 Patrouilles dans la marche de l'Ouest] \\ Accepter [QA6181 Un message rapide]
+[G 56.33,47.52 Westfall][G 56.42,47.62 Westfall]Parler à *Gryan* puis à *Capitaine Danuvin* \\ Rendre [QT109 Aller voir Gryan Stoutmantle] \\ Accepter [QA12 La milice du peuple] \\ Accepter [QA102 Patrouilles dans la marche de l'Ouest]
+[XP10 Farmer près de la colline des Sentinelles jusqu'au niveau 10]
+[G 57,47.17 Westfall]Parler à *Lewis* à l'intérieur \\ Accepter [QA6181 Un message rapide]
 [G 56.56,52.64 Westfall]Parler à *Thor* \\ Rendre [QT6181 Un message rapide] \\ Accepter [QA6281 Continuer vers Hurlevent]
 [G 56.56,52.64 Westfall][G 70.95,72.5,100 Stormwind City]Parler à *Thor* \\ Prendre le vol vers [F Hurlevent][TAR523-] \\ Cocher cette étape si vous êtes déjà arrivé à Hurlevent.
 [OC][G 68.5,74.87,20 Stormwind City][G 64.65,70.4,20 Stormwind City][G 63.83,72.28,20 Stormwind City][G 63.43,74.57,12 Stormwind City]Suivre les points de passage lime dans l'ordre
@@ -155,7 +157,7 @@ Parler à *Monty* \\ Rendre [QT6661 Chasse au rat dans les profondeurs]
 [G 18.14,51.45 Ironforge]Parler à *Brassefeu l'aubergiste* \\ Lier votre pierre de foyer à [S Ironforge][TAR5111-]
 [OC][G 33.05,63.11,20 Ironforge]Passer par ce point de passage
 [OC][G 35.93,60.13,30 Ironforge]Entrer dans la banque de Forgefer
-[O][L 35.93,60.13 Ironforge]Parler à *Bailey Mantepierre* \\ Avant de quitter Forgefer, déposer ceux de ces objets que vous avez : \\ *Tube en bronze* \\ *Caisse d'Osric*[TAR2461-]
+[OC][L 35.93,60.13 Ironforge]Parler à *Bailey Mantepierre* \\ Avant de quitter Forgefer, déposer ceux de ces objets que vous avez : \\ *Tube en bronze* \\ *Caisse d'Osric*[TAR2461-]
 [OC][G 15.16,85.7,20 Ironforge]Passer par ce point de passage
 [OC][G 59.84,49.56 Dun Morogh]Sortir de Forgefer
 ]==], "RestedXP Forever Mage AoE avancé (A) FR")

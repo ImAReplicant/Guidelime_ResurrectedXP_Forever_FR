@@ -13,17 +13,16 @@ Guidelime.registerGuide([==[
 [G 51.79,93.6 Stormwind City]Talk to *Angus Stern* \\ Accept [QA1260 Morgan Stern]
 [G 51.18,73.03,25 Stormwind City][G 51.8,74.23 Stormwind City]Talk to *Mazen Mac'Nadir* inside a house outside of the Mage Quarter. \\ Accept [QA1363 Mazen's Behest]
 [G 51.4,73.81 Stormwind City]Talk to *Acolyte Dellis* up stairs \\ Turn in [QT1363 Mazen's Behest] \\ Accept [QA1364 Mazen's Behest] \\ (Above level 40, turn in the first part, then tick this step if you are skipping the follow-up.)
+[O][L 69.45,40.39 Stormwind City]Talk to *Brohann Caskbelly* \\ Accept [QA1448 In Search of The Temple] \\ (From level 38) \\ If you skip In Search of The Temple, tick off its remaining optional steps.
+[O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Riverglades shortly \\ Skip this step if you wish to not buy any \\ *Mageweave Cloth* \\ *Solid Sharpening Stone* \\ Collect [CI4338,20] \\ Collect [CI7964,8][TAR15659-]
 [A Paladin,Priest][OC][L 52.57,50.36 Stormwind City]Travel to the Stormwind Cathedral \\ (From level 38)
 [A Paladin][OC][L 49.6,49.83 Stormwind City]Talk to *Arthur the Faithful* \\ [T]Train your class spells \\ (From level 38)[TAR5491-]
 [A Priest][OC][L 49.5,45.22 Stormwind City]Talk to *Brother Joshua* \\ [T]Train your class spells \\ (From level 38)[TAR5489-]
-[O][L 69.45,40.39 Stormwind City]Talk to *Brohann Caskbelly* \\ Accept [QA1448 In Search of The Temple] \\ (From level 38) \\ If you skip In Search of The Temple, tick off its remaining optional steps.
 [A Warrior][OC][L 80.55,59.87 Stormwind City]Talk to *Wu* or *Ilsa* \\ [T]Train your class spells \\ (From level 38)[TAR5479-][TAR5480-]
 [A Rogue][OC][L 77.44,65.31 Stormwind City]Talk to *Osborne* \\ [T]Train your class spells \\ (From level 38)[TAR918-]
-[A Hunter][OC][L 67.35,36.25 Stormwind City]Talk to *Einris Brightspear* \\ [T]Train your class spells \\ (From level 38)[TAR5515-]
-[A Hunter][OC][L 67.32,36.81 Stormwind City]Talk to *Karrina Mekenda* \\ [T]Train your pet spells \\ (From level 38)[TAR2879-]
+[A Hunter][O][L 67.35,36.25 Stormwind City]Talk to *Einris Brightspear* and *Karrina Mekenda* \\ Train your class spells and your pet spells \\ (From level 38) \\ Tick this step when you are done or if you skip it.[TAR5515-][TAR2879-]
 [A Mage][OC][G 63.83,80.96 Stormwind City]Go to the marked location
 [A Mage][OC][L 63.83,80.96 Stormwind City]Talk to *Newton Burnside* \\ Deposit the following items into your bank: \\ *Silk Cloth* - Ensure you have 15 for later[TAR2456-]
-[O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Riverglades shortly \\ Skip this step if you wish to not buy any \\ *Mageweave Cloth* \\ *Solid Sharpening Stone* \\ Collect [CI4338,20] \\ Collect [CI7964,8][TAR15659-]
 [OC][G 71.29,72.23 Stormwind City]Go to the marked location
 [L 71.29,72.23 Stormwind City][TAR352-]Talk to *Dungar Longdrink* \\ Fly to [F Duskwood]
 [G 73.59,46.89 Duskwood]Talk to *Commander Althea Ebonlocke* \\ She may be dead or busy fighting *Stitches* if he attacks Darkshire. If that happens consider grinding mobs near the town until she respawns or changing your layer (if possible) \\ Turn in [QT228 Mor'Ladim] \\ Accept [QA229 The Daughter Who Lived]

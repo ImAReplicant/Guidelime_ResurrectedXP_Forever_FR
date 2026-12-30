@@ -34,8 +34,10 @@ Guidelime.registerGuide([==[
 [G 83.89,39.19 Dun Morogh]Parler à *Pilote Martèlepied* \\ Rendre [QT417 La revanche du pilote] (choisir la récompense 1)
 [OC][G 83.01,40.31,30 Dun Morogh]Passer par ce point de passage
 [OC][G 81.23,42.66,30 Dun Morogh]Revenir par le tunnel
-[OC][G 79.61,49.94,20 Dun Morogh][G 81.1,49.76,20 Dun Morogh][G 81.6,50.01,20 Dun Morogh][G 83.59,49.18,20 Dun Morogh]Suivre les points de passage lime dans l'ordre
-[OC][G 84.26,48.93,20 Dun Morogh]Kite un *Sanglier des rochers balafré* en chemin \\ Faire le saut de la montagne. Penser à descendre prudemment
+[A Softcore][OC][G 79.61,49.94,20 Dun Morogh][G 81.1,49.76,20 Dun Morogh][G 81.6,50.01,20 Dun Morogh][G 83.59,49.18,20 Dun Morogh]Suivre les points de passage lime dans l'ordre
+[A Softcore][OC][G 84.26,48.93,20 Dun Morogh]Kite un *Sanglier des rochers balafré* en chemin \\ Faire le saut de la montagne. Penser à descendre prudemment
+[A Hardcore][OC][G 80.56,52.75,70 Dun Morogh][G 82.52,53.17,20 Dun Morogh]Suivre les points de passage lime dans l'ordre
+[A Hardcore][OC][G 84.32,51.22,20 Dun Morogh]Kiter un *Sanglier des rochers balafré* le long de la route jusqu'au col de la porte sud
 [OC][G 19.01,61.88 Loch Modan]Kite un *Sanglier des rochers balafré* à travers le tunnel \\ Attention : ils lancent *Charge* (instantané sur soi : augmente la vitesse de déplacement pendant 3 secondes et inflige 40-100 dégâts de mêlée au contact. Utilisable seulement à distance) \\ Traverser le tunnel vers Loch Modan
 [OC]Essayer de kite un *Ancien ours noir* ou *Rôdeuse des forêts* voisin dans le bunker avec vous (penser à infliger au moins 51 % des dégâts pour valider) \\ Fouiller les *Anciens ours noirs* pour leur *Viande d'ours* \\ Fouiller les *Rôdeuses des forêts* pour leur *Ichor d'araignée* \\ *Montagnard Pave-silex*, *Montagnard Gravegalle* et *Montagnard Cognemur* ne vous attaqueront pas \\ Récupérer 3x *Viande d'ours* \\ Récupérer 3x *Ichor d'araignée*
 [G 22.07,73.13 Loch Modan]Parler à *Montagnard Pave-silex* \\ Accepter [QA224 À la défense des terres du roi]

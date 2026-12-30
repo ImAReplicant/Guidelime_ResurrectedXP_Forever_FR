@@ -53,7 +53,7 @@ Guidelime.registerGuide([==[
 [G 10.37,71.26 Redridge Mountains]Talk to *Guard Parker* \\ Accept [QA244 Encroaching Gnolls]
 [G 25.65,60 Redridge Mountains]Talk to *Deputy Feldon* \\ Be careful of high level mobs en route \\ Turn in [QT244 Encroaching Gnolls]
 [L 25.5,59.42 Redridge Mountains][TAR931-]Talk to *Ariena Stormfeather* \\ Get the Redridge Mountains flight path \\ Fly to [F Stormwind]
-[G 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Westfall: \\ If you don't want to or can't do this, skip this step \\ *Stringy Vulture Meat* \\ *Murloc Eye* \\ *Goretusk Snout* \\ *Okra* \\ *Goretusk Liver* \\ Collect [CI729,3] \\ Collect [CI730,3] \\ Collect [CI731,3] \\ Collect [CI732,3] \\ Collect [CI723,8][TAR15659-]
+[O][L 61.16,70.68 Stormwind City]Talk to *Auctioneer Jaxon* \\ Buy the following items for faster turn ins at Westfall: \\ *Stringy Vulture Meat* \\ *Murloc Eye* \\ *Goretusk Snout* \\ *Okra* \\ *Goretusk Liver* \\ Collect [CI729,3] \\ Collect [CI730,3] \\ Collect [CI731,3] \\ Collect [CI732,3] \\ Collect [CI723,8] \\ Tick this step when you are done, even if you did not buy everything.[TAR15659-]
 [A Warlock][OC][G 42.27,81.7,20 Stormwind City]Go via this waypoint
 [A Warlock][OC][G 40.72,84.87,15 Stormwind City]Travel to The Slaughtered Lamb and go downstairs
 [A Warlock][G 39.89,84.19 Stormwind City]Talk to *Ursula Deline* \\ [T]Train your class spells[TAR5495-]

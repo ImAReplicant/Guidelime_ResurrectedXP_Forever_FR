@@ -6,7 +6,6 @@ Guidelime.registerGuide([==[
 [A IT13704<1][OC]Vous ou quelqu'un de votre groupe devez avoir *Clé squelette* pour entrer dans Scholomance (un voleur avec 300 en Crochetage peut aussi ouvrir la porte) \\ Pour obtenir votre propre clé, suivre les quêtes du commandant Ashlam Valorfist au camp du Souffle-glacé, aux Maleterres de l'Ouest.
 [OC]Se rendre à la chapelle de l'Espoir de la Lumière, aux Maleterres de l'Est
 [G 71.66,49.94 Eastern Plaguelands]Parler à *Betina Bigglezink* \\ Accepter [QA5529 Portée contaminée]
-[OC][L 71.8,48.52 Eastern Plaguelands]Parler à *Jessica Chambers* \\ Lier votre pierre de foyer à [S Light's Hope Chapel] \\ (ignorer si votre pierre de foyer est déjà liée à la chapelle de l'Espoir de la Lumière)[TAR16256-]
 [OC]Se rendre aux Maleterres de l'Ouest
 [G 43.4,83.6 Western Plaguelands]Parler à *Weldon Barov* \\ Accepter [QA5343 Fortune de la famille Barov]
 [OC]Se rendre à l'entrée de Scholomance
@@ -34,7 +33,8 @@ Fouiller *Titres de propriété* dans Scholomance \\ *Titre de propriété d'Aus
 [O]Utiliser *Souvenir lié* sur *Ras Murmegivre* \\ (deuxième passe : uniquement si vous êtes sur *La Liche, Ras Murmegivre*) \\ Tuer *Ras Murmegivre* dans Scholomance. Le fouiller pour sa *Tête* \\ [QC5466,1 La Liche, Ras Murmegivre][UI13752-]
 [O][G 70.22,73.71,50 Western Plaguelands][G 70.54,73.99 Western Plaguelands]Retourner voir *Magistrat Marduke* devant l'instance \\ Équiper *Spectral Essence* pour le voir. Si vous l'avez perdu, en demander un autre à *Eva Sarkhoff* \\ Parler à *Magistrat Marduke* \\ Rendre [QT5466 La Liche, Ras Murmegivre][UI13544-]
 [G 43.4,83.6 Western Plaguelands]Parler à *Weldon Barov* \\ Rendre [QT5343 Fortune de la famille Barov]
-[OC]Retourner à l'auberge [H Light's Hope Chapel] \\ (uniquement si votre pierre de foyer est prête)
+[OC][G 42.92,85.06 Western Plaguelands]Aller à l'endroit indiqué
+[OC][L 42.92,85.06 Western Plaguelands]Parler à *Bibilfaz Featherwhistle* \\ Prendre le vol vers [F]Maleterres de l'Est[TAR12596-]
 [OC]Se rendre à la chapelle de l'Espoir de la Lumière, aux Maleterres de l'Est
 [G 71.66,49.94 Eastern Plaguelands]Parler à *Betina Bigglezink* \\ Rendre [QT5529 Portée contaminée]
 [A IT13920]Utiliser *L'écaille de dragon luisante* pour accepter [QA5582 L'écaille de dragon luisante] \\ Parler à *Betina Bigglezink* \\ Rendre [QT5582 L'écaille de dragon luisante]

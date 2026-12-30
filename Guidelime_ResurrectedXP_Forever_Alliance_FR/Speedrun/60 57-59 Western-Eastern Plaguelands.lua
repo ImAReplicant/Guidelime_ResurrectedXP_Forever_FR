@@ -1,12 +1,12 @@
 Guidelime.registerGuide([==[
 [N 57-59 Maleterres de l'Ouest/de l'Est][GL OFF]
-[D Route speedrun RestedXP Forever (sans donjons), 1-60. Converti depuis le guide RestedXP pour Guidelime.]
+[D Route speedrun RestedXP Forever (sans donjon), 1-60. Converti depuis le guide RestedXP pour Guidelime. Ce chapitre n'est pas proposé par la route par défaut, qui passe par 56-57 Maleterres de l'Ouest et 57-60 Mont Hyjal. C'est la variante sans le Mont Hyjal.]
 [GA Alliance]
 [NX 59-59 Berceau-de-l'Hiver/Silithus partie 1]
 [L 55.49,47.73 Ironforge][TAR1573-]Parler à *Gryth Thurden* \\ Prendre le vol vers [F Austrivage]
 [G 51.17,58.93 Hillsbrad Foothills]Parler à *Anderson l'aubergiste* \\ Lier votre pierre de foyer à [S Southshore][TAR2352-]
 [A Hardcore][OC][G 49.34,52.27 Hillsbrad Foothills]Aller à l'endroit indiqué
-[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F]Maleterres de l'Ouest[TAR2432-]
+[A Hardcore][L 49.34,52.27 Hillsbrad Foothills]Parler à *Darla Harris* \\ Prendre le vol vers [F Camp du Noroît][TAR2432-]
 [A Softcore][OC][G 39.46,81.23,100 Alterac Mountains]Se diriger vers *Lieutenant Haggerdin* dans les monts Alterac
 [A Softcore][G 39.46,81.23 Alterac Mountains]Parler à *Lieutenant Haggerdin* \\ Rendre [QT7261 L'impératif souverain]
 [A Softcore][OC][G 42.7,84.03 Western Plaguelands]Se rendre aux Maleterres de l'Ouest

@@ -35,11 +35,12 @@ Guidelime.registerGuide([==[
 [A Softcore][OC][G 38.2,24.2 Feralas]Aller à l'endroit indiqué
 [A Softcore][OC][L 38.2,24.2 Feralas]Mourir à l'ouest de la zone des géants de montagne et réapparaître à Fort Plume-de-lune[TAR6491-]
 [A Hardcore][OC][G 31.78,45.5 Feralas][L 38.2,24.2 Feralas]Se rendre à Fort Plume-de-lune. Traverser à la nage est plus rapide que d'attendre le bateau \\ Vous pouvez aussi utiliser le déblocage du site pour aller à Fort Plume-de-lune depuis le versant ouest de la montagne. L'emplacement est marqué sur votre carte \\ Cliquer ICI : https://us.battle.net/support/en/help/product/wow/197/834/solution
-[A Warrior,Rogue][OC][G 31.04,43.12 Feralas]Parler à *Mardrack Greenwell* \\ Une session de farm arrive \\ [V]Acheter de la nourriture si nécessaire
-[A Paladin,Priest,Shaman,Warlock,Druid][OC][G 31.04,43.12 Feralas]Parler à *Mardrack Greenwell* \\ Une session de farm arrive \\ [V]Acheter nourriture/eau si nécessaire
-[A Hunter][OC][G 31.04,43.12 Feralas][L 30.64,43.43 Feralas]Parler à *Mardrack Greenwell* et *Faralorn* \\ Une session de farm arrive \\ [V]Acheter nourriture/eau si nécessaire \\ [V]Acheter des munitions si nécessaire
 [G 31.78,45.5 Feralas]Parler à *Troyas Moonbreeze* \\ Rendre [QT2942 La Pierre du matin]
+[A Hunter][O][L 30.64,43.43 Feralas]Avant de reprendre votre vol, parler à *Faralorn* \\ Acheter des munitions si nécessaire \\ Cocher cette étape une fois terminé ou si vous n'en avez pas besoin.[TAR7942-]
 [O][L 30.63,42.71 Feralas]Parler à *Pratt McGrubben* \\ Rendre [QT7733 Qualité améliorée]
 [A IT18969][O][G 30.63,42.71 Feralas]Utiliser *Peau de yéti en parfait état* pour accepter [QA7735 Une peau de yéti en parfait état], puis parler à *Pratt McGrubben* pour rendre [QT7735 Une peau de yéti en parfait état].[UI18969-]
+[A Warrior,Rogue][OC][G 31.04,43.12 Feralas]Parler à *Mardrack Greenwell* \\ Une session de farm arrive \\ [V]Acheter de la nourriture si nécessaire
+[A Paladin,Priest,Shaman,Warlock,Druid][OC][G 31.04,43.12 Feralas]Parler à *Mardrack Greenwell* \\ Une session de farm arrive \\ [V]Acheter nourriture/eau si nécessaire
+[A Hunter][OC][G 31.04,43.12 Feralas]Parler à *Mardrack Greenwell* \\ Une session de farm arrive \\ [V]Acheter nourriture/eau si nécessaire
 [L 30.24,43.25 Feralas][TAR8019-]Parler à *Fyldren Moonfeather* \\ Prendre le vol vers [F Ratchet]
 ]==], "RestedXP Forever Speedrun (A) FR")

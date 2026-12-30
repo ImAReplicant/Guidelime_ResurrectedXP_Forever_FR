@@ -3,7 +3,7 @@ Guidelime.registerGuide([==[
 [D RestedXP Forever speedrun route (no dungeons), 1-60. Converted from the RestedXP guide for Guidelime.]
 [GA Alliance]
 [NX 51-51 Blasted Lands]
-[OC]Make sure you to keep all the *Silk Cloth* you find during this segment for a quest later \\ Collect [CI4306,15]
+[OC]Make sure you keep all the *Silk Cloth* you find during this segment for a quest later \\ Collect [CI4306,15]
 [A Warrior,Hunter,Priest,Shaman,Mage,Warlock][G 38.8,28.51 Searing Gorge]Talk to *Master Smith Burninate* \\ Accept [QA7722 What the Flux?]
 [A Paladin,Rogue,Druid][OC][L 38.8,28.51 Searing Gorge]Talk to *Master Smith Burninate* \\ Accept [QA7722 What the Flux?] \\ (Group quest: optional, skip it when solo)
 [G 38.58,27.81 Searing Gorge]Talk to *Hansel Heavyhands* \\ Accept [QA7723 Curse These Fat Fingers] \\ Accept [QA7724 Fiery Menace!] \\ Accept [QA7727 Incendosaurs? Whateverosaur is More Like It]
@@ -13,7 +13,7 @@ Guidelime.registerGuide([==[
 [G 39.06,38.99 Searing Gorge]Talk to *Velarok Windblade* \\ Accept [QA3441 Divine Retribution]
 [G 39.06,38.99 Searing Gorge]Talk to *Velarok Windblade* \\ [QC3441,1 Divine Retribution]
 [G 39.06,38.99 Searing Gorge]Talk to *Velarok Windblade* \\ Turn in [QT3441 Divine Retribution] \\ Accept [QA3442 The Flawless Flame]
-[OC][L 33.2,43.58 Searing Gorge][L 27.56,45.45 Searing Gorge]Kill *Heavy War Golems* and *Greater Lava Spiders* \\ [QC7723,1 Curse These Fat Fingers] \\ [QC7724,1 Fiery Menace!] \\ [L 39.15,50.18 Searing Gorge][L 43.33,51.12 Searing Gorge][L 35.73,60.4 Searing Gorge][L 33.71,53.75 Searing Gorge]Kill *Dark Iron Steamsmiths*. Loot them for the *Smithing Tuyere* \\ Kill *Dark Iron Lookouts*. Loot them for the *Lookout's Spyglass* \\ [QC7728,1 STOLEN: Smithing Tuyere and Lookout's Spyglass] \\ [QC7728,2 STOLEN: Smithing Tuyere and Lookout's Spyglass]
+[OC][L 33.2,43.58 Searing Gorge][L 27.56,45.45 Searing Gorge]Kill *Heavy War Golems* and *Searing Lava Spiders* \\ [QC7723,1 Curse These Fat Fingers] \\ [QC7724,1 Fiery Menace!] \\ [L 39.15,50.18 Searing Gorge][L 43.33,51.12 Searing Gorge][L 35.73,60.4 Searing Gorge][L 33.71,53.75 Searing Gorge]Kill *Dark Iron Steamsmiths*. Loot them for the *Smithing Tuyere* \\ Kill *Dark Iron Lookouts*. Loot them for the *Lookout's Spyglass* \\ [QC7728,1 STOLEN: Smithing Tuyere and Lookout's Spyglass] \\ [QC7728,2 STOLEN: Smithing Tuyere and Lookout's Spyglass]
 [G 30.1,76.16,70 Searing Gorge]Kill *Inferno Elementals*, *Blazing Elementals* and *Magma Elementals*. Loot them for their *Heart of Flames* \\ Kill *Heavy War Golems* and *Magma Elementals*. Loot them for their *Golem Oils* \\ Prioritize these two objectives \\ [QC3442,1 The Flawless Flame] \\ [QC3442,2 The Flawless Flame]
 [G 39.06,38.99 Searing Gorge]Talk to *Velarok Windblade* \\ Turn in [QT3442 The Flawless Flame] \\ Accept [QA3443 Forging the Shaft]
 [OC][G 47.54,46.89 Searing Gorge]Jump down to the platform below and enter the cave. Follow the arrow
@@ -52,7 +52,7 @@ Guidelime.registerGuide([==[
 [A IT10000][O]Use the *Margol's Horn* to accept The Horn of the Beast [QA3181 The Horn of the Beast][UI10000-]
 [G 74.45,19.29 Searing Gorge]Escort *Dorius* to the Loch Modan Pass Gate \\ [QC3367,1 Suntara Stones]
 [G 74.45,19.29 Searing Gorge]Click the *Singed Letter* on the ground \\ If the *Singed Letter* has not spawned, you will need to abandon Suntara Stones and complete the escort again. This is a bug with WoW Classic \\ Turn in [QT3367 Suntara Stones] \\ Accept [QA3368 Suntara Stones]
-[OC][L 18.2,83.8 Loch Modan]==PAY ATTENTION TO THE UPCOMING SECTION== \\ Press Escape, then go into -> Options -> Controls \\ Check "Enable Interact Key" and bind the "Interact with Target" option to a key \\ Cross through the tunnel leading from Searing Gorge to Loch Modan. Open it using the interact button. You DO NOT need to have they key \\ Travel to Loch Modan \\ Click here for video reference: https://youtu.be/TFK1Ml8Ce-U \\ (If you took The Horn of the Beast)
+[OC][L 18.2,83.8 Loch Modan]==PAY ATTENTION TO THE UPCOMING SECTION== \\ Press Escape, then go into -> Options -> Controls \\ Check "Enable Interact Key" and bind the "Interact with Target" option to a key \\ Cross through the tunnel leading from Searing Gorge to Loch Modan. Open it using the interact button. You DO NOT need to have the key \\ Travel to Loch Modan \\ Click here for video reference: https://youtu.be/TFK1Ml8Ce-U \\ (If you took The Horn of the Beast)
 [OC][L 18.19,84.03 Loch Modan]Talk to *Mountaineer Pebblebitty* \\ Turn in [QT3181 The Horn of the Beast]
 [OC][L 18.19,84.03 Loch Modan]Talk to *Mountaineer Pebblebitty* \\ Accept [QA3182 Proof of Deed]
 [OC][L 33.8,50.8 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to [F]Searing Gorge \\ (If you took Proof of Deed)

@@ -29,7 +29,7 @@ Talk to *Monty* on the middle platform in the Deeprun Tram on the Ironforge side
 Use the *Rat Catcher's Flute* on *Deeprun Rats* in the Deeprun Tram \\ [QC6661,1 Deeprun Rat Roundup][UI17117-]
 Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 Deeprun Rat Roundup]
 [OC]Leave the tram and enter Ironforge
-[G 69.18,50.56 Ironforge]Talk to *Gnoarn* \\ Accept [QA2039 Find Bingles]
+[G 69.18,50.56 Ironforge]Talk to *Gnoarn* \\ Accept [QA2039 Find Bingles] \\ (Skip if you are above level 14: tick it off)
 [G 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Get the [P Ironforge] flight path[TAR1573-]
 [A Warrior][G 65.9,88.41 Ironforge]Talk to *Bilban Tosslespanner* \\ [T]Train your class spells[TAR5114-]
 [A Warrior][G 62.24,89.63 Ironforge]Talk to *Bixi Wobblebonk*. \\ Train *Thrown*. [LE Thrown 1 -]
@@ -45,6 +45,7 @@ Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 De
 [G 63.08,49.85 Dun Morogh]Talk to *Rudra Amberstill* \\ Turn in [QT314 Protecting the Herd]
 [OC][G 16.49,58.42,20 Loch Modan][G 19.59,62.73,20 Loch Modan][G 20.75,64.33,20 Loch Modan][G 21.39,66.36,20 Loch Modan]Follow the lime waypoints in order
 [OC][G 21.5,67.84 Loch Modan]Travel through the South Gate Pass into Loch Modan
+[OC](If you are above level 15, skip ahead to: Talk to Thorgrum Borrelson, Fly to Ironforge)
 [G 22.07,73.13 Loch Modan]Talk to *Mountaineer Cobbleflint* \\ Accept [QA224 In Defense of the King's Lands]
 [OC][G 23.27,75.65,12 Loch Modan]Go via this waypoint
 [OC][G 23.12,73.93,12 Loch Modan]Enter the Bunker. Go to the top floor
@@ -58,8 +59,8 @@ Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 De
 [OC]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ Save any Chunks of Boar Meat to use for leveling *Cooking* later \\ Don't go out of your way to complete this right now. You'll come back to Loch Modan soon
 [OC][G 24.78,70.17,10 Loch Modan]Go via this waypoint
 [OC][G 23.73,75.52,15 Loch Modan]Run up the dirt path then drop down into the bunker
-[G 23.23,73.67 Loch Modan]Talk to *Captain Rugelfuss* inside the bunker \\ Turn in [QT267 The Trogg Threat]
-[G 22.07,73.13 Loch Modan]Talk to *Mountaineer Cobbleflint* \\ Turn in [QT224 In Defense of the King's Lands]
+[OC][G 23.23,73.67 Loch Modan]Talk to *Captain Rugelfuss* inside the bunker \\ Turn in [QT267 The Trogg Threat]
+[OC][G 22.07,73.13 Loch Modan]Talk to *Mountaineer Cobbleflint* \\ Turn in [QT224 In Defense of the King's Lands]
 [OC]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ Save any Chunks of Boar Meat to use for leveling *Cooking* later \\ Don't go out of your way to complete this right now. You'll come back to Loch Modan soon
 [OC][G 23.49,18.01,15 Loch Modan]Travel to Algaz Station
 [OC][G 24.28,17.96,12 Loch Modan]Enter the Bunker. Go to the top floor
@@ -81,8 +82,9 @@ Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 De
 [OC][G 35.27,47.75,10 Loch Modan]Go via this waypoint
 [OC][G 35.43,48.24,12 Loch Modan]Enter the Stoutlager Inn
 [G 34.83,49.28 Loch Modan]Talk to *Vidra Hearthstove* \\ Accept [QA418 Thelsamar Blood Sausages] \\ Turn in [QT418 Thelsamar Blood Sausages]
-[G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Talk to *Jern Hornhelm* \\ Accept [QA436 Ironband's Excavation]
+[G 37.17,47.94,8 Loch Modan][G 37.24,47.38 Loch Modan]Talk to *Jern Hornhelm* \\ Accept [QA436 Ironband's Excavation] \\ (Skip if you are above level 15: tick it off)
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Talk to *Mountaineer Kadrell* \\ *Mountaineer Kadrell* patrols the road through Thelsamar \\ Turn in [QT416 Rat Catching]
+[OC](If you are above level 15, skip ahead to: Talk to Thorgrum Borrelson)
 [G 48.07,39.69,20 Loch Modan]Click the *Discarded Fishing Toolbox* on the lake floor \\ NOTE: This can spawn in one of many different locations. Swim around until you see the exclamation point on your minimap \\ Be careful of high level *Young Threshadon* \\ Accept [QA86614 Silver of the Waves]
 [G 64.89,66.66 Loch Modan]Talk to *Magmar Fellhew* \\ Turn in [QT436 Ironband's Excavation]
 [G 65.93,65.62 Loch Modan]Talk to *Prospector Ironband* \\ Accept [QA298 Excavation Progress Report]

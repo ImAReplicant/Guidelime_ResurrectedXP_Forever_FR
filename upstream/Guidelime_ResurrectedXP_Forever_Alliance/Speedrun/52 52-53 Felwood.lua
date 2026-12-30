@@ -35,10 +35,9 @@ Guidelime.registerGuide([==[
 [G 35.17,59.78 Felwood]Use the *Empty Canteen* at the Moon Well in the center of Jaedenar \\ [QC5157,1 Collection of the Corrupt Water][UI12922-]
 [G 36.99,61.23,30 Felwood][G 38.55,59.66,40 Felwood][G 41.2,52.91,40 Felwood][G 42.08,47.29 Felwood]Click the *Statue of Malorn* in the pool. \\ Accept [QA86611 Stag Lord's Bauble]
 [G 41.54,43.01,50 Felwood]Kill *Entropic Beasts* and *Entropic Horrors* \\ Watch out for *Infernal Sentries*. \\ [QC5156,1 Verifying the Corruption] \\ [QC5156,2 Verifying the Corruption] \\ [QC5156,3 Verifying the Corruption]
-[OC]Kill *Jadefire Hellcallers*, *Jadefire Betrayers* and *Jadefire Trickster*. Loot them for *Jadefire Felbind*. \\ [QC4906,1 Further Corruption] \\ [QC4906,2 Further Corruption] \\ [QC4906,3 Further Corruption] \\ [QC939,1 Flute of Xavaric]
+[OC]Kill *Jadefire Hellcallers*, *Jadefire Betrayers* and *Jadefire Trickster*. \\ [QC4906,1 Further Corruption] \\ [QC4906,2 Further Corruption] \\ [QC4906,3 Further Corruption]
 [G 38.98,22.31 Felwood]Kill *Xavaric*. Loot him for the *Flute of Xavaric* \\ Use the *Flute of Xavaric* to start the quest \\ [QC4906,4 Further Corruption] \\ Accept [QA939 Flute of Xavaric][UI11668-]
 [G 38.98,22.31,70 Felwood]Kill *Jadefire Hellcallers*, *Jadefire Betrayers* and *Jadefire Trickster*. Loot them for *Jadefire Felbind*. \\ [QC4906,1 Further Corruption] \\ [QC4906,2 Further Corruption] \\ [QC4906,3 Further Corruption] \\ [QC939,1 Flute of Xavaric]
-[G 38.98,22.31,70 Felwood]Kill *Jadefire Hellcallers*, *Jadefire Betrayers* and *Jadefire Tricksters*. [QC4906,1 Further Corruption] \\ [QC4906,2 Further Corruption] \\ [QC4906,3 Further Corruption]
 [A Warlock][OC][L 46.4,24.6 Felwood]Kill *Irontree Stompers*, *Irontree Wanderers* and *Withered Protectors*. Loot them for *Rotting Wood*. \\ [QC8421,1 The Wrong Stuff]
 [A Warlock][O][L 41.52,44.99 Felwood]When you have the Rotting Wood and Bloodvenom Essence, return to *Impsy* to turn in [QT8421 The Wrong Stuff]. Tick this step if you are postponing the return.
 [G 50.44,15.15,40 Felwood]Kill *Warpwood Moss Flayers* and *Warpwood Shredders*. Loot them for *Blood Amber*. \\ [QC4101,1 Cleansing Felwood]

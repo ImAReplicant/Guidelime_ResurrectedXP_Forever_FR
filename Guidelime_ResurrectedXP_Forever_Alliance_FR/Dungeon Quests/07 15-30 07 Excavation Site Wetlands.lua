@@ -21,7 +21,7 @@ Guidelime.registerGuide([==[
 Tuer *Raptors*. Les fouiller pour leurs *Peaux de raptor* \\ S'il en manque encore à votre groupe après le donjon, courir dans les hautes herbes pour faire apparaître plus de *Raptors* \\ [QC98815,1 Cuir des hautes-terres]
 Tuer *Horreur des hautes-terres*. Le fouiller pour *Cœur-racine horrible* \\ [QC95646,1 Horreurs dans les hautes-terres]
 Parler à *Daewyn Lame-chantante* \\ Rendre [QT95772 À la recherche de Lame-chantante] \\ Accepter [QA95795 Chute dans les marais]
-Parler à *Ardin Grassman* \\ Rendre [QT95647 Perdu dans les fourrés] \\ Accepter [QA95809 Cœur tressé]
+Parler à *Ardin Grassman* \\ [QC95647,1 Perdu dans les fourrés] \\ Rendre [QT95647 Perdu dans les fourrés] \\ Accepter [QA95809 Cœur tressé]
 [O]Tuer *Gardien des reliques*. Le fouiller pour *Relique des Titans* \\ Utiliser *Relique des Titans* pour lancer la quête \\ Récupérer [CI270865,1] \\ Accepter [QA95810 La relique égarée][UI270865-]
 [OC]Remercier votre groupe pour la session, puis quitter le groupe pour être téléporté au cimetière des Paluns après 1 minute. C'est plus rapide que de sortir du donjon à pied
 [G 56.37,40.4 Wetlands]Parler à *Rethiel le Gouverneur vert* \\ Rendre [QT95646 Horreurs dans les hautes-terres]
@@ -30,7 +30,7 @@ Parler à *Ardin Grassman* \\ Rendre [QT95647 Perdu dans les fourrés] \\ Accept
 [G 11.86,58.84 Wetlands]Parler à *Caitlin Grassman* \\ Rendre [QT95809 Cœur tressé]
 [G 8.51,55.7 Wetlands]Parler à *James Halloran* \\ Rendre [QT98815 Cuir des hautes-terres]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 9.49,59.69 Wetlands]Aller à l'endroit indiqué
-[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][L 9.49,59.69 Wetlands]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer][TAR1571-]
+[A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][L 9.49,59.69 Wetlands][G 50,50,480 Ironforge]Parler à *Shellei Brondir* \\ Prendre le vol vers [F Forgefer] \\ Cocher cette étape si vous vous rendez aux Carmines autrement.[TAR1571-]
 [A Mage][OC]Se téléporter à Forgefer
 [O][L 69.93,18.55 Ironforge]Parler à *Grand Explorateur Magellas* \\ Rendre [QT98824 Prisme préhistorique]
 [A Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Warlock,Druid][OC][G 55.49,47.72 Ironforge]Aller à l'endroit indiqué

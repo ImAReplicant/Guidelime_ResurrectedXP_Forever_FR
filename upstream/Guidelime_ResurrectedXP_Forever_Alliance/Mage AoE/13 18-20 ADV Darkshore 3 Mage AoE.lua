@@ -50,17 +50,17 @@ Escort *Therylune* \\ Make sure *Therylune* stays in render range or you will fa
 [G 36.62,45.6 Darkshore][G 36.09,44.93 Darkshore]Talk to *Gwennyth* and *Gubber* \\ Turn in [QT4728 Beached Sea Creature] \\ Turn in [QT4730 Beached Sea Creature] \\ Turn in [QT4731 Beached Sea Turtle] \\ Turn in [QT4732 Beached Sea Turtle] \\ Turn in [QT4733 Beached Sea Creature] \\ Turn in [QT1138 Fruit of the Sea] (choose reward 2)
 [G 37.73,43.38 Darkshore]Talk to *Glynda* \\ Turn in [QT4740 WANTED: Murkdeep!]
 [G 39.37,43.48 Darkshore][G 38.32,43.04 Darkshore]Talk to *Terenthis* and *Gershala* \\ Turn in [QT986 A Lost Master] \\ Turn in [QT3765 The Corruption Abroad]
-[A IT6889>19][A Cooking<50][G 38.11,41.16 Darkshore]Talk to *Gorbold* \\ Buy 20 *Mild Spices* from him \\ Collect [CI2678,20][TAR6301-]
-[A IT6889>14][A Cooking<50][G 38.11,41.16 Darkshore]Talk to *Gorbold* \\ Buy 15 *Mild Spices* from him \\ Collect [CI2678,15][TAR6301-]
-[A IT6889>9][A Cooking<50][G 38.11,41.16 Darkshore]Talk to *Gorbold* \\ Buy 10 *Mild Spices* from him \\ Collect [CI2678,10][TAR6301-]
-[A IT6889>4][A Cooking<50][G 38.11,41.16 Darkshore]Talk to *Gorbold* \\ Buy 5 *Mild Spices* from him \\ Collect [CI2678,5][TAR6301-]
-[A Cooking<50][G 37.45,40.5 Darkshore]Talk to *Dalmond* \\ Buy a *Simple Wood* and *Flint and Tinder* from him \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR4182-]
+[A IT6889>19][A Cooking1][A Cooking<50][G 38.11,41.16 Darkshore]Talk to *Gorbold* \\ Buy 20 *Mild Spices* from him \\ Collect [CI2678,20][TAR6301-]
+[A IT6889>14][A Cooking1][A Cooking<50][G 38.11,41.16 Darkshore]Talk to *Gorbold* \\ Buy 15 *Mild Spices* from him \\ Collect [CI2678,15][TAR6301-]
+[A IT6889>9][A Cooking1][A Cooking<50][G 38.11,41.16 Darkshore]Talk to *Gorbold* \\ Buy 10 *Mild Spices* from him \\ Collect [CI2678,10][TAR6301-]
+[A IT6889>4][A Cooking1][A Cooking<50][G 38.11,41.16 Darkshore]Talk to *Gorbold* \\ Buy 5 *Mild Spices* from him \\ Collect [CI2678,5][TAR6301-]
+[A Cooking1][A Cooking<50][G 37.45,40.5 Darkshore]Talk to *Dalmond* \\ Buy a *Simple Wood* and *Flint and Tinder* from him \\ Collect [CI4470,1] \\ Collect [CI4471,1][TAR4182-]
 [G 37.44,41.84 Darkshore]Talk to *Hollee* \\ Turn in [QT731 The Absent Minded Prospector] \\ Accept [QA741 The Absent Minded Prospector]
 [OC][G 37.47,42.45,20 Darkshore][G 37.44,43.03,20 Darkshore][G 36.85,44.05,20 Darkshore][G 32.96,41.88,20 Darkshore]Follow the lime waypoints in order
 [OC][G 33.23,39.91,50 Darkshore]Travel toward the Darnassus Boat
-[A Cooking<50][OC]Cast *Basic Campfire* on the Boat (or Dock if the boat isn't visible yet) \\ This has a 5 second cast time
-[A IT769][A Cooking<50][OC]Cook any Chunks of Boar Meat into *Roasted Boar Meat*
-[A IT6889][A Cooking<50][OC]Cook any *Small Eggs* with *Mild Spices* into *Herb Baked Eggs*
+[A Cooking1][A Cooking<50][OC]Cast *Basic Campfire* on the Boat (or Dock if the boat isn't visible yet) \\ This has a 5 second cast time
+[A IT769][A Cooking1][A Cooking<50][OC]Cook any Chunks of Boar Meat into *Roasted Boar Meat*
+[A IT6889][A Cooking1][A Cooking<50][OC]Cook any *Small Eggs* with *Mild Spices* into *Herb Baked Eggs*
 [OC]Start spam casting *Conjure Water r2* to conjure as much water as possible
 [G 54.91,96.25,100 Teldrassil]Take the Boat to Teldrassil
 [OC][G 55.52,93.68,60 Teldrassil][G 56.8,92.9,40 Teldrassil]Follow the lime waypoints in order

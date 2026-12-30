@@ -36,10 +36,9 @@ Guidelime.registerGuide([==[
 [OC][G 17.85,85.1,70 Alterac Mountains][G 11.31,82.74,70 Alterac Mountains]Follow the lime waypoints in order
 [OC][G 67.99,47.36,50 Silverpine Forest]Travel to the City of Dalaran dungeon \\ Do not go inside Dalaran. The entrance is via a sewer on the outside of Dalaran, on the western side
 [G 68.62,45.13 Silverpine Forest]Talk to *Image of Archmage Modera* \\ Turn in [QT92432 An Alarming Request] \\ Accept [QA92458 Heart of Disruption] \\ Accept [QA92457 Starving Arcane]
-[G 9.19,60.09,5 Alterac Mountains]Enter the City of Dalaran dungeon
 [O]Kill *Seeking Remnants*, *Saturated Remnants* and *Mana Echoes* \\ NOTE: You may not be able to complete this quest in just one run. Consider running the dungeon again, or abandon the quest "Starving Arcane" \\ [QC92457,1 Starving Arcane] \\ [QC92457,2 Starving Arcane] \\ [QC92457,3 Starving Arcane]
 [OC]For *A Green Sample*, kill the *Fel Ancient* and click the *Fel Plant* afterward. For *Power Overwhelming*, kill the *Arcanic Enigma*.  \\ [QC92456,1 A Green Sample] \\ [QC92489,1 Power Overwhelming]
-Kill the *Shade of the Archmage*. Loot it for the *Arcane Mote* \\ [QC92458,1 Heart of Disruption]
+[G 9.19,60.09,20 Alterac Mountains]Enter the City of Dalaran dungeon \\ Kill the *Shade of the Archmage*. Loot it for the *Arcane Mote* \\ [QC92458,1 Heart of Disruption]
 [OC]Kill the *Fel Ancient*. Click the *Fel Plant* on the ground after \\ [QC92456,1 A Green Sample]
 Kill the *Arcanic Enigma* \\ [QC92489,1 Power Overwhelming]
 Kill the *Fel Ancient*. Click the *Fel Plant* on the ground after \\ [QC92456,1 A Green Sample]
@@ -78,7 +77,7 @@ Kill the *Fel Ancient*. Click the *Fel Plant* on the ground after \\ [QC92456,1 
 [A Hunter][G 46.4,45.6 Arathi Highlands]Talk to *Targot Jinglepocket* \\ [V]Buy up to a stack of *Wild Hog Shank* to serve as pet food[TAR15124-]
 [G 45.83,47.54 Arathi Highlands]Talk to *Captain Nials* \\ Turn in [QT681 Northfold Manor]
 [OC][L 45.83,47.54 Arathi Highlands]Talk to *Captain Nials*. \\ Accept [QA95315 The Riverglades Report] \\ (From level 36)
-[A Hunter][G 41.6,47.8,40 Arathi Highlands][G 41.8,58.6,40 Arathi Highlands][G 49,50.2,40 Arathi Highlands][G 48,58.6 Arathi Highlands]Cast *Eagle Eye* to try and find a *Plains Creeper*. Some of their locations are marked on your map \\ Cast *Tame Beast* on a *Plains Creeper* to tame it \\ Attack mobs with it to learn *Bite (Rank 5)* \\ Click here for more info about pet training: https://www.wow-petopia.com/classic/training.php[TAR2563-]
+[A Hunter][G 41.6,47.8,40 Arathi Highlands][G 41.8,58.6,40 Arathi Highlands][G 49,50.2,40 Arathi Highlands][G 48,58.6 Arathi Highlands]Cast *Eagle Eye* to try and find a *Plains Creeper*. Some of their locations are marked on your map \\ Cast *Tame Beast* on a *Plains Creeper* to tame it \\ Attack mobs with it to learn *Bite (Rank 5)* \\ Once you have learned it, abandon this temporary *Plains Creeper*. You get your regular pet back from the stable master in Theramore \\ Click here for more info about pet training: https://www.wow-petopia.com/classic/training.php[TAR2563-]
 [OC][L 60.19,53.85 Arathi Highlands]Talk to *Quae* \\ Don't go out of your way to find the *Forsaken Courier*. You can skip this step and finish it later \\ Turn in [QT658 Hints of a New Plague?]
 [A Druid][OC]Cast Teleport: Moonglade
 [A Druid][G 52.53,40.56 Moonglade]Teleport to Moonglade \\ Talk to *Loganaar* \\ [T]Train your class spells[TAR12042-]

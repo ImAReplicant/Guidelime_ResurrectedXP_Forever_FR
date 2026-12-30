@@ -23,7 +23,8 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Hunter,Rogue,Shaman,Mage,Warlock,Druid][G 47.34,52.19 Dun Morogh]Talk to *Maxan Anvol* \\ Accept [QA99158 Dawn in the Mountains]
 [A Priest][G 47.34,52.19 Dun Morogh]Talk to *Maxan Anvol* \\ Turn in [QT5626 In Favor of the Light] \\ Accept [QA5625 Garments of the Light] \\ Accept [QA99158 Dawn in the Mountains]
 [A Priest][G 45.8,54.57 Dun Morogh]Cast *Lesser Heal* (Rank 2) and then *Power Word: Fortitude* on *Mountaineer Dolf* outside \\ [QC5625,1 Garments of the Light]
-[A Priest][G 47.34,52.19 Dun Morogh]Talk to *Maxan Anvol* inside \\ Turn in [QT5625 Garments of the Light] \\ Train your class spells
+[A Priest][G 47.34,52.19 Dun Morogh]Talk to *Maxan Anvol* inside \\ Turn in [QT5625 Garments of the Light]
+[A Dwarf,Gnome,Priest][O][L 47.34,52.19 Dun Morogh]Talk to *Maxan Anvol* inside \\ Train your class spells \\ Tick this step once you have trained or if you skip it.[TAR1226-]
 [A Mage][G 47.5,52.08 Dun Morogh]Talk to *Magis Sparkmantle* inside upstairs \\ [T]Train your class spells[TAR1228-]
 [A Paladin][G 47.6,52.07 Dun Morogh]Talk to *Azar Stronghammer* inside upstairs \\ [T]Train your class spells[TAR1232-]
 [A Shaman][G 47.59,51.95 Dun Morogh]Talk to *Ingrid Dunwald* inside upstairs \\ [T]Train your class spells
@@ -119,7 +120,7 @@ Guidelime.registerGuide([==[
 [A Hunter][G 63.08,49.85 Dun Morogh]Talk to *Rudra Amberstill* \\ Turn in [QT314 Protecting the Herd]
 [A Hunter][G 69.08,56.33 Dun Morogh]Talk to *Foreman Stonebrow* \\ Accept [QA432 Those Blasted Troggs!]
 [A Hunter][G 70.07,57.03,45 Dun Morogh]Kill 6 *Rockjaw Skullthumpers* outside the mine. \\ If you loot an *Empty Powder Keg*, use it to accept *Stolen Blasting Powder* (optional). \\ [QC432,1 Those Blasted Troggs!][UI268548-]
-[A Hunter][OC][L 69.2,54.8 Dun Morogh]Talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
+[A Hunter][OC][L 69.2,54.8 Dun Morogh]If you accepted *Stolen Blasting Powder* from an *Empty Powder Keg*, talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
 [A Hunter][G 69.08,56.33 Dun Morogh]Talk to *Foreman Stonebrow* \\ Turn in [QT432 Those Blasted Troggs!]
 [A Hunter][G 81.2,42.7,45 Dun Morogh][G 83.89,39.19 Dun Morogh]Talk to *Pilot Hammerfoot* \\ Accept [QA419 The Lost Pilot]
 [A Hunter][G 79.67,36.17 Dun Morogh]Click the *Dwarven Corpse* on the ground \\ Turn in [QT419 The Lost Pilot] \\ Accept [QA417 A Pilot's Revenge]
@@ -138,12 +139,13 @@ Guidelime.registerGuide([==[
 [A Hunter][OC][XP10-1720 Grind until you are 1720xp away from level 10]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC][L 31.21,39.19 Dun Morogh][XP8+4525 Grind to 4525+/5400xp]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 31.21,39.19,60 Dun Morogh][XP9 Grind to level 9]
-[A Softcore][OC]Die and respawn at the *Spirit Healer* \\ (Skip if you are already in Thunderbrew Distillery)[TAR6491-]
+[A Softcore][OC]Die and respawn at the *Spirit Healer*[TAR6491-]
 [G 46.77,53.81 Dun Morogh]Talk to *Senir Whitebeard* \\ Accept [QA291 The Reports]
 [G 49.43,48.41 Dun Morogh]Talk to *Pilot Bellowfiz* \\ Turn in [QT320 Return to Bellowfiz]
 [A Hunter][G 46,48.64,8 Dun Morogh][G 45.85,49.36 Dun Morogh]Talk to *Razzle Sprysprocket* \\ Turn in [QT412 Operation Recombobulation]
 [A Hunter][XP10 Grind to level 10]
-[A Hunter][G 45.81,53.04 Dun Morogh]Talk to *Grif Wildheart* \\ Accept [QA6064 Taming the Beast] \\ Train your class spells
+[A Hunter][G 45.81,53.04 Dun Morogh]Talk to *Grif Wildheart* \\ Accept [QA6064 Taming the Beast]
+[A Dwarf,Hunter][O][L 45.81,53.04 Dun Morogh]Talk to *Grif Wildheart* \\ Train your class spells \\ Tick this step once you have trained or if you skip it.[TAR1231-]
 [A Hunter][G 48.3,56.9 Dun Morogh]Use the *Taming Rod* on a *Large Crag Boar* \\ [QC6064,1 Taming the Beast][UI15911-]
 [A Hunter][G 45.81,53.04 Dun Morogh]Talk to *Grif Wildheart* \\ Turn in [QT6064 Taming the Beast] \\ Accept [QA6084 Taming the Beast]
 [A Hunter][G 49.4,59.4 Dun Morogh]Use the *Taming Rod* on a *Snow Leopard* \\ [QC6084,1 Taming the Beast][UI15913-]
@@ -151,9 +153,9 @@ Guidelime.registerGuide([==[
 [A Hunter][G 50.4,59.7 Dun Morogh]Use the *Taming Rod* on a *Ice Claw Bear* \\ [QC6085,1 Taming the Beast][UI15908-]
 [A Hunter][G 45.81,53.04 Dun Morogh]Talk to *Grif Wildheart* \\ Turn in [QT6085 Taming the Beast] \\ Accept [QA6086 Training the Beast]
 [G 50.44,49.09 Dun Morogh]Talk to *Beldin Steelgrill* \\ Accept [QA96408 A Visitor to Dun Morogh]
+[A Warrior][OC]Grind until you have 10s30c worth of vendorables
 [A Warrior][OC][G 47.58,41.58,40 Dun Morogh][G 50.19,40.79,20 Dun Morogh]Follow the lime waypoints in order
 [A Warrior][OC][G 14.9,87.1,40 Ironforge]Travel to Ironforge
-[A Warrior][OC]Grind until you have 10s30c worth of vendorables \\ (Only if you have less than 10s 30c)
 [A Warrior][G 62.24,89.63 Ironforge]Talk to *Bixi Wobblebonk* or *Buliwyf Stonehand* \\ [T]If you are in a party or have someone to help you kill *Vagash* now, train 2h Maces from *Buliwyf Stonehand*, otherwise train Thrown from *Bixi Wobblebonk*. If you aren't sure which to train, just train Thrown[TAR13084-][TAR11865-]
 [A Warrior][OC][L 62.38,88.67 Ironforge]Talk to *Brenwyn Wintersteel* downstairs \\ Buy the *Keen Throwing Knives* from her \\ Collect [CI3107,1] \\ (If it is an upgrade) \\ (From level 11)[TAR5120-]
 [A Warrior][OC][L 62.38,88.67 Ironforge]Talk to *Brenwyn Wintersteel* downstairs \\ Buy the *Balanced Throwing Daggers* from her \\ Collect [CI2946,1] \\ (Skip if you are already level 11 or higher) \\ (If it is an upgrade)[TAR5120-]
@@ -170,8 +172,8 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Warlock,Druid][G 62.54,46.2 Dun Morogh]Kill *Vagash*. Loot him for his *Fang* \\ Kite him to the guard south of the ranch. Make sure you do 51%+ damage to him \\ Watch the video below before you attempt to kill *Vagash*. It can be soloed on any class \\ Click here for video reference: https://www.youtube.com/watch?v=ZJX6sCkm5JY \\ [QC314,1 Protecting the Herd]
 [A Mage][G 62.54,46.2 Dun Morogh]Kill *Vagash*. Loot him for his *Fang* \\ Kite him to the guard south of the ranch. Make sure you do 51%+ damage to him \\ Watch the video below before you attempt to kill *Vagash*. It can be soloed on any class \\ Click here for video reference: https://youtu.be/70PX093soq4?si=-cIoU8WWdbC0IdHZ&t=3193 \\ [QC314,1 Protecting the Herd]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 63.08,49.85 Dun Morogh]Talk to *Rudra Amberstill* \\ Turn in [QT314 Protecting the Herd]
-[A Cooking<10][O][L 66.36,51.02 Dun Morogh]Kill *Large Crag Boars*. Loot them for their Chunks of Boar Meat \\ Collect [CI769,10] \\ (Skip if you are already in Gol'Bolar Quarry)
-[A Cooking<50][O][L 66.36,51.02 Dun Morogh]Kill *Large Crag Boars*. Loot them for their Chunks of Boar Meat \\ Don't go out of your way to farm this now. Simply kill and loot all the boars you're passing by \\ Collect [CI769,50] \\ (Skip if you are already in Gol'Bolar Quarry)
+[A Cooking<10][O][L 66.36,51.02 Dun Morogh]On the way to Gol'Bolar Quarry, kill *Large Crag Boars*. Loot them for their Chunks of Boar Meat \\ Collect [CI769,10]
+[A Cooking<50][O][L 66.36,51.02 Dun Morogh]On the way to Gol'Bolar Quarry, kill *Large Crag Boars*. Loot them for their Chunks of Boar Meat \\ Don't go out of your way to farm this now. Simply kill and loot all the boars you're passing by \\ Collect [CI769,50]
 [G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Turn in [QT96408 A Visitor to Dun Morogh] \\ Accept [QA96392 Farsen's Watch]
 [OC][L 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* to view his farsight \\ You can cancel the Farsight once the objective completes
 [OC]Press ESCAPE to cancel the Farsight
@@ -192,13 +194,13 @@ Guidelime.registerGuide([==[
 [A Cooking<10][O][L 70.84,51.78 Dun Morogh][L 73.53,50.85 Dun Morogh][L 75.35,48.53 Dun Morogh][L 79.88,46.81 Dun Morogh][L 81.04,43.46 Dun Morogh][L 80.58,36.04 Dun Morogh]Kill *Scarred Crag Boars* and *Elder Crag Boars*. Loot them for their Chunks of Boar Meat \\ Collect [CI769,10]
 [A Cooking<50][O][L 70.84,51.78 Dun Morogh][L 73.53,50.85 Dun Morogh][L 75.35,48.53 Dun Morogh][L 79.88,46.81 Dun Morogh][L 81.04,43.46 Dun Morogh][L 80.58,36.04 Dun Morogh]Kill *Scarred Crag Boars* and *Elder Crag Boars*. Loot them for their Chunks of Boar Meat \\ Don't go out of your way to farm this now. Simply kill and loot all the boars you're passing by \\ Collect [CI769,50]
 [O]Kill *Rockjaw Ambushers*. Loot them for the *Empty Powder Keg* \\ Use the *Empty Powder Keg* to start the quest \\ NOTE: This item has a low drop rate. Skip this step if you do not find it by the time you are done with the *Dark Iron Spies* \\ Accept [QA95213 Stolen Blasting Powder][UI268548-]
-[OC][L 69.2,54.8 Dun Morogh]Talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
+[OC][L 69.2,54.8 Dun Morogh]If you accepted *Stolen Blasting Powder* from an *Empty Powder Keg*, talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
 [OC]Kill *Rockjaw Ambushers*. Loot them for their *Stolen Blasting Powder* \\ [QC95214,1 Stolen Blasting Powder]
 [G 77.9,62.3 Dun Morogh]Kill *Dark Iron Spies*. Loot them for the *Dark Iron Map* \\ Use the *Dark Iron Map* to start the quest \\ [QC96390,1 Nip 'Em in the Bud] \\ Accept [QA96391 Underground Map][UI274268-]
 [OC][L 74.8,56.6 Dun Morogh]Kill *Rockjaw Ambushers*. Loot them for their *Stolen Blasting Powder* \\ [QC95214,1 Stolen Blasting Powder]
 [OC][L 69.2,54.8 Dun Morogh]Talk to *Quarrymaster Thesten* \\ Turn in [QT95214 Stolen Blasting Powder]
 [G 64.9,58.5 Dun Morogh]Talk to *Earthseer Farsen* \\ Turn in [QT96390 Nip 'Em in the Bud] \\ Turn in [QT96391 Underground Map] \\ Accept [QA96393 Old Ironforge Incursion]
-[OC][L 69.2,54.8 Dun Morogh]Talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
+[OC][L 69.2,54.8 Dun Morogh]If you accepted *Stolen Blasting Powder* from an *Empty Powder Keg*, talk to *Quarrymaster Thesten* \\ Turn in [QT95213 Stolen Blasting Powder] \\ Accept [QA95214 Stolen Blasting Powder]
 [OC][L 74.8,56.6 Dun Morogh]Kill *Rockjaw Ambushers*. Loot them for their *Stolen Blasting Powder* \\ [QC95214,1 Stolen Blasting Powder]
 [OC][L 69.2,54.8 Dun Morogh]Talk to *Quarrymaster Thesten* \\ Turn in [QT95214 Stolen Blasting Powder]
 [OC][G 80.56,52.75,70 Dun Morogh][G 82.52,53.17,20 Dun Morogh]Follow the lime waypoints in order
@@ -223,9 +225,9 @@ Guidelime.registerGuide([==[
 [A Hunter][G 36.6,48.3 Loch Modan]Talk to *Grenhild Darktalon* \\ Accept [QA86667 Snowbound]
 [A Dwarf,Gnome][G 37.02,47.81 Loch Modan]Talk to *Brock Stoneseeker* \\ Accept [QA6387 Honor Students]
 [G 36.72,41.97,15 Loch Modan][G 37.24,43.19,15 Loch Modan][G 37.33,45.63,15 Loch Modan][G 36.77,46.2,15 Loch Modan][G 35.19,46.88,15 Loch Modan][G 32.67,49.71,20 Loch Modan]Talk to *Mountaineer Kadrell* \\ *Mountaineer Kadrell* patrols the road through Thelsamar \\ Turn in [QT414 Stout to Kadrell] \\ Accept [QA416 Rat Catching] \\ Accept [QA1339 Mountaineer Stormpike's Task]
-[A Cooking<10][O]Kill *Mountain Boars* in Loch Modan. Loot them for their Chunks of Boar Meat \\ This will be used to level your *Cooking* later \\ You need 10 *Cooking* for a quest in Auberdine later \\ Collect [CI769,10] \\ (Skip if you are already in Algaz Station)
-[A Cooking<50][O]Kill *Mountain Boars* in Loch Modan. Loot them for their Chunks of Boar Meat \\ This will be used to level your *Cooking* later \\ You need 50 *Cooking* for a quest in Darkshire later \\ Don't go out of your way to farm this now. Simply kill and loot all the boars you're passing by \\ Collect [CI769,50] \\ (Skip if you are already in Algaz Station)
-[OC]Kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ Save any Chunks of Boar Meat to use for leveling *Cooking* later \\ Don't go out of your way to complete this right now. You'll come back to Loch Modan soon \\ (Skip if you are already in Algaz Station)
+[A Cooking<10][O]On the way to Algaz Station, kill *Mountain Boars* in Loch Modan. Loot them for their Chunks of Boar Meat \\ This will be used to level your *Cooking* later \\ You need 10 *Cooking* for a quest in Auberdine later \\ Collect [CI769,10]
+[A Cooking<50][O]On the way to Algaz Station, kill *Mountain Boars* in Loch Modan. Loot them for their Chunks of Boar Meat \\ This will be used to level your *Cooking* later \\ You need 50 *Cooking* for a quest in Darkshire later \\ Don't go out of your way to farm this now. Simply kill and loot all the boars you're passing by \\ Collect [CI769,50]
+[OC]On the way to Algaz Station, kill *Elder Black Bears*. Loot them for their *Bear Meat* \\ Kill *Mountain Boars*. Loot them for their *Boar Intestines* \\ Kill *Forest Lurkers*. Loot them for their *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ Save any Chunks of Boar Meat to use for leveling *Cooking* later \\ Don't go out of your way to complete this right now. You'll come back to Loch Modan soon
 [OC][G 23.49,18.01,15 Loch Modan]Travel to Algaz Station
 [OC][G 24.28,17.96,12 Loch Modan]Enter the Bunker. Go to the top floor
 [G 24.77,18.4 Loch Modan]Talk to *Mountaineer Stormpike* inside the bunker \\ Turn in [QT1339 Mountaineer Stormpike's Task] \\ Accept [QA1338 Stormpike's Order] \\ Accept [QA307 Filthy Paws]
@@ -238,7 +240,7 @@ Guidelime.registerGuide([==[
 [A Rogue][G 83.89,39.19 Dun Morogh]Talk to *Pilot Hammerfoot* \\ Choose the *Craftsman's Dagger*. Save it for later \\ Turn in [QT417 A Pilot's Revenge] (choose reward 1)
 [A Warrior,Rogue][OC]Hearth to [H Thelsamar] \\ Buy food if needed \\ (Only if your Hearthstone is ready)
 [A Paladin,Priest,Shaman,Mage,Warlock,Druid][OC]Hearth to [H Thelsamar] \\ Buy food/water if needed \\ (Only if your Hearthstone is ready)
-[A Hunter][A Softcore][OC]Die and respawn at the *Spirit Healer* \\ (Skip if you are already in Stoutlager Inn) \\ (Skip if you are already in Thelsamar)[TAR6491-]
+[A Hunter][A Softcore][OC]Die and respawn at the *Spirit Healer*[TAR6491-]
 [OC][L 34.83,49.28 Loch Modan]Talk to *Vidra Hearthstove* inside \\ Turn in [QT418 Thelsamar Blood Sausages]
 [A Dwarf,Gnome][G 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Turn in [QT6387 Honor Students] \\ Accept [QA6391 Ride to Ironforge]
 [A Human,NightElf,Skyborne][OC][L 33.94,50.95 Loch Modan]Talk to *Thorgrum Borrelson* \\ Fly to [F Ironforge][TAR1572-]
@@ -246,11 +248,12 @@ Guidelime.registerGuide([==[
 [A Dwarf,Gnome][OC][G 56.71,41.94,20 Ironforge][G 55.75,38.13,20 Ironforge][G 51.57,29.96,15 Ironforge][G 49.65,28.2,12 Ironforge]Follow the lime waypoints in order
 [A Dwarf,Gnome][OC][G 51.52,26.31,10 Ironforge]Travel toward *Golnir Bouldertoe* inside the building
 [A Dwarf,Gnome][G 51.52,26.31 Ironforge]Talk to *Golnir Bouldertoe* inside \\ Turn in [QT6391 Ride to Ironforge] \\ Accept [QA6388 Gryth Thurden]
-[A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ Accept [QA94449 Call of Fire] \\ Train your class spells
+[A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ Accept [QA94449 Call of Fire]
+[A Shaman][G 47.17,13.87 Ironforge]Talk to *Eldrun Stormbreaker* \\ [T]Train your class spells \\ Tick this step if you have already trained or if you skip it.[TAR258098-]
 [OC][G 44.03,50.07,20 Ironforge]Go via this waypoint
 [OC][G 39.55,57.49,12 Ironforge]Travel toward *Senator Barin Redstone*
 [G 39.55,57.49 Ironforge]Talk to *Senator Barin Redstone* \\ Turn in [QT291 The Reports]
-[G 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Do NOT fly anywhere \\ Turn in [QT6388 Gryth Thurden] \\ Accept [QA6392 Return to Brock]
+[A Dwarf,Gnome][G 55.5,47.74 Ironforge]Talk to *Gryth Thurden* \\ Do NOT fly anywhere \\ Turn in [QT6388 Gryth Thurden] \\ Accept [QA6392 Return to Brock]
 [A Shaman][OC][L 62.55,88.71 Ironforge]Talk to *Kelomir Ironhand* \\ Buy a *Quarter Staff* \\ Collect [CI854,1] \\ (Only if you have at least 28s 71c) \\ (If it is an upgrade)[TAR5121-]
 [A Shaman][A IT854][OC]Equip the *Quarter Staff* \\ (If it is an upgrade)[UI854-]
 [A Shaman][G 61.17,89.51 Ironforge]Talk to *Buliwyf Stonehand* and *Bixi Wobblebonk* \\ [T]Train any weapon skills you desire with left over money[TAR11865-]
@@ -261,12 +264,13 @@ Guidelime.registerGuide([==[
 [A Warrior][A IT2946][OC]Equip the *Balanced Throwing Daggers* \\ (If it is an upgrade)[UI2946-]
 [A Hunter][OC][G 66.85,83.37,15 Ironforge]Go via this waypoint
 [A Hunter][OC][G 70.86,85.83,15 Ironforge]Travel toward *Belia Thundergranite*
-[A Hunter][G 70.86,85.83 Ironforge]Talk to *Belia Thundergranite* \\ Turn in [QT6086 Training the Beast] \\ Train your pet spells
+[A Hunter][G 70.86,85.83 Ironforge]Talk to *Belia Thundergranite* \\ Turn in [QT6086 Training the Beast]
+[A Dwarf,Hunter][G 70.86,85.83 Ironforge]Talk to *Belia Thundergranite* \\ [T]Train your pet spells \\ Tick this step if you have already trained or if you skip it.[TAR10090-]
 [A Hunter][G 69.88,82.91 Ironforge]Talk to *Regnus Thundergranite* \\ [T]Train your class spells[TAR5117-]
 [A Dwarf,Priest][G 23.22,7.19 Ironforge]Talk to *High Priest Rohan* \\ [T]Train your class spells[TAR11406-]
 [A Priest,Mage,Warlock][O][G 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Buy the following if you can afford it: \\ *Minor Wizard Oil* and *Smoked Sagefish* \\ Also check for any high DPS *Wand* upgrades that you can use now/soon \\ These will provide a high DPS increase in early levels. If you don't want to or can't do this, skip this step \\ Collect [CI20744,1] \\ Collect [CI21072,20] \\ (Auction House)[TAR9859-][TAR8720-][TAR8671-]
-[A Cooking<50][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy Chunks of Boar Meat and/or Stringy Wolf Meat to level your *Cooking* with later \\ You need 50 *Cooking* for a quest in Darkshire later \\ If you don't want to or can't do this, skip this step \\ Buy the following items for a faster turn in at Loch Modan shortly and to level your *Cooking* skill with: \\ *Boar Intestines* \\ *Bear Meat* \\ *Spider Ichor* \\ Chunks of Boar Meat \\ Stringy Wolf Meat \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ Collect 50x *Chunk of Boar Meat* \\ Collect 50x *Stringy Wolf Meat* \\ (Skip if you already turned in Thelsamar Blood Sausages) \\ (Skip if you are already in Dun Morogh)[TAR9859-][TAR8720-][TAR8671-]
-[A Cooking50][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ If you don't want to or can't do this, skip this step \\ Buy the following items for a faster turn in at Loch Modan shortly: \\ *Boar Intestines* \\ *Bear Meat* \\ *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ (Skip if you already turned in Thelsamar Blood Sausages) \\ (Skip if you are already in Dun Morogh)[TAR9859-][TAR8720-][TAR8671-]
+[A Cooking<50][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ Buy Chunks of Boar Meat and/or Stringy Wolf Meat to level your *Cooking* with later \\ You need 50 *Cooking* for a quest in Darkshire later \\ If you don't want to or can't do this, skip this step \\ Buy the following items for a faster turn in at Loch Modan shortly and to level your *Cooking* skill with: \\ *Boar Intestines* \\ *Bear Meat* \\ *Spider Ichor* \\ Chunks of Boar Meat \\ Stringy Wolf Meat \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ Collect 50x *Chunk of Boar Meat* \\ Collect 50x *Stringy Wolf Meat* \\ (Skip if you already turned in Thelsamar Blood Sausages)[TAR9859-][TAR8720-][TAR8671-]
+[A Cooking50][OC][L 23.8,71.8 Ironforge][L 25.8,75.5 Ironforge][L 24.2,74.6 Ironforge]Talk to an *Ironforge Auctioneer* \\ If you don't want to or can't do this, skip this step \\ Buy the following items for a faster turn in at Loch Modan shortly: \\ *Boar Intestines* \\ *Bear Meat* \\ *Spider Ichor* \\ Collect [CI3172,3] \\ Collect [CI3173,3] \\ Collect [CI3174,3] \\ (Skip if you already turned in Thelsamar Blood Sausages)[TAR9859-][TAR8720-][TAR8671-]
 [A Dwarf,Paladin][G 18.1,51.6 Ironforge]Talk to *Innkeeper Firebrew* \\ Set your Hearthstone to [S Ironforge] \\ (Skip this if your Hearthstone is already set to Ironforge: tick it off)[TAR5111-]
 [A Hunter][OC]Hearth to [H Thelsamar] \\ Buy food/water if needed \\ (Only if your Hearthstone is ready and bound to Thelsamar. Skip if you are already in Loch Modan.)
 [A Hunter][OC][L 55.5,47.74 Ironforge]If you are still in Ironforge and did not hearth to Thelsamar, talk to *Gryth Thurden* \\ Fly to [F Loch Modan][TAR1573-]
@@ -274,14 +278,15 @@ Guidelime.registerGuide([==[
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Talk to *Monty* on the middle platform in the Deeprun Tram \\ Accept [QA6661 Deeprun Rat Roundup]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Use the *Rat Catcher's Flute* on *Deeprun Rats* in the Deeprun Tram \\ [QC6661,1 Deeprun Rat Roundup][UI17117-]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid]Talk to *Monty* on the middle platform in the Deeprun Tram \\ Turn in [QT6661 Deeprun Rat Roundup] \\ Accept [QA6662 Me Brother, Nipsy]
-[A Human,NightElf,Gnome,Skyborne,Warrior,Paladin][OC]Take the Deeprun Tram to the Stormwind side \\ Level your *First Aid* while waiting for the Tram to Stormwind City if needed \\ Talk to *Nipsy* on the middle platform on the Stormwind side of the Deeprun Tram \\ Turn in [QT6662 Me Brother, Nipsy] \\ (Only if you are in Deeprun Tram)
-[A Dwarf,Warrior,Paladin,Rogue][OC]Take the Deeprun Tram to the Stormwind side \\ Level your *First Aid* while waiting for the Tram to Stormwind City if needed \\ Talk to *Nipsy* on the middle platform on the Stormwind side of the Deeprun Tram \\ Turn in [QT6662 Me Brother, Nipsy] \\ (Only if you are in Deeprun Tram)
-[A Human,NightElf,Gnome,Skyborne,Rogue][OC]Take the Deeprun Tram to the Stormwind side \\ Level your *First Aid* while waiting for the Tram to Stormwind City if needed \\ You will need your *First Aid* to be 80 for a quest at level 24 \\ Talk to *Nipsy* on the middle platform on the Stormwind side of the Deeprun Tram \\ Turn in [QT6662 Me Brother, Nipsy] \\ (Only if you are in Deeprun Tram)
-[A Priest,Shaman,Mage,Warlock,Druid][OC]Take the Deeprun Tram to the Stormwind side \\ Talk to *Nipsy* on the middle platform on the Stormwind side of the Deeprun Tram \\ Turn in [QT6662 Me Brother, Nipsy] \\ (Only if you are in Deeprun Tram)
+[A Human,NightElf,Gnome,Skyborne,Warrior,Paladin][OC]Take the Deeprun Tram to the Stormwind side \\ Level your *First Aid* while waiting for the Tram to Stormwind City if needed \\ Talk to *Nipsy* on the middle platform on the Stormwind side of the Deeprun Tram \\ Turn in [QT6662 Me Brother, Nipsy]
+[A Dwarf,Warrior,Paladin,Rogue][OC]Take the Deeprun Tram to the Stormwind side \\ Level your *First Aid* while waiting for the Tram to Stormwind City if needed \\ Talk to *Nipsy* on the middle platform on the Stormwind side of the Deeprun Tram \\ Turn in [QT6662 Me Brother, Nipsy]
+[A Human,NightElf,Gnome,Skyborne,Rogue][OC]Take the Deeprun Tram to the Stormwind side \\ Level your *First Aid* while waiting for the Tram to Stormwind City if needed \\ You will need your *First Aid* to be 80 for a quest at level 24 \\ Talk to *Nipsy* on the middle platform on the Stormwind side of the Deeprun Tram \\ Turn in [QT6662 Me Brother, Nipsy]
+[A Priest,Shaman,Mage,Warlock,Druid][OC]Take the Deeprun Tram to the Stormwind side \\ Talk to *Nipsy* on the middle platform on the Stormwind side of the Deeprun Tram \\ Turn in [QT6662 Me Brother, Nipsy]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][OC]Enter Stormwind
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 59.72,33.79 Stormwind City]Talk to *Grimand Elmore* \\ Accept [QA353 Stormpike's Delivery]
 [A Warrior,Paladin,Rogue,Priest,Shaman,Mage,Warlock,Druid][G 64.62,37.24 Stormwind City]Talk to *Furen Longbeard* \\ Turn in [QT1338 Stormpike's Order]
-[A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.42,59.81 Stormwind City]Talk to *Ilsa Corbin* \\ Train your class spells \\ Accept [QA1638 A Warrior's Training]
+[A Warrior][G 78.54,63.23,15 Stormwind City][G 81.74,59.54,15 Stormwind City][G 80.42,59.81 Stormwind City]Talk to *Ilsa Corbin* \\ Accept [QA1638 A Warrior's Training]
+[A Warrior][O][L 80.42,59.81 Stormwind City]Talk to *Ilsa Corbin* \\ Train your class spells \\ Tick this step once you have trained or if you skip it.[TAR5480-]
 [A Warrior][OC][G 76.06,64.35,17 Stormwind City]Go via this waypoint
 [A Warrior][OC][G 75.15,55.31,12 Stormwind City]Enter the Tavern
 [A Warrior][G 77.13,53.25 Stormwind City]Talk to *Harry Burlguard* \\ Turn in [QT1638 A Warrior's Training] \\ Accept [QA1639 Bartleby the Drunk]
