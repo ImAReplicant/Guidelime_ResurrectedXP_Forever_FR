@@ -12,9 +12,17 @@ La section d'une version est lue par les joueurs : les détails d'outillage (`gl
 Guides anglais mis à jour : la monture niveau 40, Riverglades et les départs. La traduction
 française suit et **aucun texte anglais ne reste** dans les guides.
 
+### Inclus depuis la 1.10.2-fr.2
+- Les guides **Quêtes de donjons** (27 donjons, des Mortemines à Hache-tripes) et **Mage AoE**
+  (20 guides de farm AoE pour mage, dont la route avancée pour mages humains et gnomes) sont
+  traduits : l'addon français couvre désormais les **172 guides** de l'addon d'origine.
+- Les noms suivent ce que le client français affiche : les noms de famille qu'il garde en anglais
+  restent en anglais, ses titres traduits le restent aussi, et les noms de PNJ, d'objets et
+  d'objectifs de quête viennent du client quand il les connaît.
+
 ### Nouveau
 - **Monture** : étapes *Apprenti cavalier* à partir du niveau 40, adaptées à chaque race et classe —
-  zeppelin depuis Dalaran vers Zephras pour les Skyborne, maîtres de Dun Morogh pour les nains et
+  zeppelin depuis Dalaran vers Zéphras pour les Skyborne, maîtres de Dun Morogh pour les nains et
   gnomes, forêt d'Elwynn pour les humains, Carmines pour le reste — avec le rappel d'envoyer de
   l'or depuis un personnage secondaire.
 - **Riverglades** : les quatre guides autonomes de la zone et les routes qui la traversent sont
